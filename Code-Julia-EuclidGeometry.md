@@ -8,17 +8,25 @@ Shared geometric intersection helpers used by Euclid animation scripts.
 intersection calculations so content modules can reuse one canonical
 implementation instead of duplicating geometry math.
 
-Public functions: `circle_circle_intersections_xy`, `circle_line_intersections_xy`, and `line_intersection_3d`.
-
 
 ## Related Guides
 
 - [ArchitectureSummary](Guides-ArchitectureSummary#module-map-odin--julia)
 - [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
+## Public API
+
+### Functions
+
+- [`circle_circle_intersections_xy`](#symbol-julia-EuclidGeometry-function-circle-circle-intersections-xy)
+
+- [`circle_line_intersections_xy`](#symbol-julia-EuclidGeometry-function-circle-line-intersections-xy)
+
+- [`line_intersection_3d`](#symbol-julia-EuclidGeometry-function-line-intersection-3d)
+
 ## Source Files
 
-- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/julia/geometry.jl)
+- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/geometry.jl)
 
 ## Functions
 
@@ -35,7 +43,7 @@ circle_circle_intersections_xy(
     atol::Float32=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/julia/geometry.jl#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/geometry.jl#L95)
 
     circle_circle_intersections_xy(center1, radius1, center2, radius2; atol=1f-5)
 
@@ -61,7 +69,7 @@ circle_line_intersections_xy(
     atol::Float32=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/julia/geometry.jl#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/geometry.jl#L36)
 
     circle_line_intersections_xy(line_a, line_b, center, radius; atol=1f-5)
 
@@ -88,7 +96,7 @@ line_intersection_3d(
     atol::Float32=1f-4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/julia/geometry.jl#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/geometry.jl#L167)
 
     line_intersection_3d(a1, a2, b1, b2; atol=1f-4)
 

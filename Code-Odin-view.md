@@ -2,17 +2,17 @@
 
 # Odin Package `view`
 
-Source: [`src/view`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view)
+Source: [`src/view`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view)
 
 Here is where we initialize the application state and load up the window, running
 the loop for the lifetime of this instance.
 
 ## Source Files
 
-- [`src/view/elements.odin`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin)
-- [`src/view/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin)
-- [`src/view/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin)
-- [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin)
+- [`src/view/elements.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin)
+- [`src/view/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin)
+- [`src/view/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin)
+- [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin)
 
 ## Procedures
 
@@ -24,7 +24,7 @@ the loop for the lifetime of this instance.
 accumulate_and_update_systems :: proc(state: ^Euclid_General_State) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L511)
 
 Run fixed-step simulation updates and return interpolation alpha for rendering.
 
@@ -36,7 +36,7 @@ Run fixed-step simulation updates and return interpolation alpha for rendering.
 average_shadow_height :: proc(points: []Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1080)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1080)
 
 Compute average height across one point slice for shadow alpha attenuation.
 
@@ -48,7 +48,7 @@ Compute average height across one point slice for shadow alpha attenuation.
 begin_startup_phase :: proc(label: string, progress: f32) -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L177)
 
 Display and begin timing one blocking startup phase.
 
@@ -60,7 +60,7 @@ Display and begin timing one blocking startup phase.
 begin_stroke3d_mode :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L560)
 
 Bind stroke3d shader and upload per-frame lighting/render uniforms.
 
@@ -75,7 +75,7 @@ Notes:
 build_pen_polygon_crossing :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, polygon: ^core.Shapes_Polygon_Draw, crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L883)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L883)
 
 Build one pen/polygon crossing event using z=0 clipping as stage one.
 
@@ -87,7 +87,7 @@ Build one pen/polygon crossing event using z=0 clipping as stage one.
 build_shape_cache_task :: proc(task: thread.Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L56)
 
 Build interpolated shape draw data on a frame-preparation worker.
 
@@ -99,7 +99,7 @@ Build interpolated shape draw data on a frame-preparation worker.
 compass_draw_joint1_leg_last :: proc(comp: ^core.Shapes_Compass_Draw, c0, c1, c2: Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L531)
 
 Decide if joint1->pivot should be drawn last to preserve hinge-side layering.
 
@@ -115,7 +115,7 @@ Notes:
 compile_dynview_task :: proc(task: thread.Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L62)
 
 Compile invalidated Dynview text and layout caches on a frame-preparation worker.
 
@@ -127,7 +127,7 @@ Compile invalidated Dynview text and layout caches on a frame-preparation worker
 compute_sweep_delta :: proc(start_theta, end_theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L598)
 
 Compute positive angular sweep between start and end angles.
 
@@ -139,7 +139,7 @@ Compute positive angular sweep between start and end angles.
 create_simulation_executor :: proc(state: ^Euclid_General_State) -> ^Simulation_Executor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L19)
 
 Create and start the persistent fixed-step worker pool.
 
@@ -151,7 +151,7 @@ Create and start the persistent fixed-step worker pool.
 destroy_simulation_executor :: proc(executor: ^Simulation_Executor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L33)
 
 Finish queued simulation work and release persistent worker resources.
 
@@ -163,7 +163,7 @@ Finish queued simulation work and release persistent worker resources.
 draw_Shapes_points_high_cached :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L233)
 
 Render cached high-layer tool visuals and active markers with stroke3d mode.
 
@@ -181,7 +181,7 @@ Returns:
 draw_Shapes_points_high_merged_cached :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L204)
 
 Render cached higher-layer items after shadows and particles.
 
@@ -199,7 +199,7 @@ Returns:
 draw_Shapes_points_low_cached :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L191)
 
 Render cached low-layer geometry items (labels, primitives, and polygons).
 
@@ -217,7 +217,7 @@ Returns:
 draw_Shapes_points_shadows_cached :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L260)
 
 Render cached shadow overlays for pen and compass tool geometry.
 
@@ -235,7 +235,7 @@ Returns:
 draw_Shapes_shapes_shadows_cached :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L274)
 
 Render floor shadows for cached low-layer geometry when any defining point is above the surface.
 
@@ -251,7 +251,7 @@ Notes:
 draw_cached_circle :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1381)
 
 Render one cached circle/arc draw item.
 
@@ -263,7 +263,7 @@ Render one cached circle/arc draw item.
 draw_cached_circle_high :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L405)
 
 Draw one cached circle only when it belongs to the merged higher layer.
 
@@ -275,7 +275,7 @@ Draw one cached circle only when it belongs to the merged higher layer.
 draw_cached_circle_is_elevated :: proc(c: ^core.Shapes_Circle_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L352)
 
 Return true when a cached circle draw item belongs to the elevated layer.
 
@@ -287,7 +287,7 @@ Return true when a cached circle draw item belongs to the elevated layer.
 draw_cached_circle_low :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L398)
 
 Draw one cached circle only when it belongs to the lower geometry layer.
 
@@ -299,7 +299,7 @@ Draw one cached circle only when it belongs to the lower geometry layer.
 draw_cached_circle_shadow :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1244)
 
 Render one cached circle/arc floor shadow.
 
@@ -311,7 +311,7 @@ Render one cached circle/arc floor shadow.
 draw_cached_compass :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1658)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1658)
 
 Render one cached compass tool draw item.
 
@@ -323,7 +323,7 @@ Render one cached compass tool draw item.
 draw_cached_compass_active_dot :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1684)
 
 Render active-end indicator for cached compass tool.
 
@@ -335,7 +335,7 @@ Render active-end indicator for cached compass tool.
 draw_cached_compass_full :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L448)
 
 Render one full cached compass item for the merged higher layer.
 
@@ -347,7 +347,7 @@ Render one full cached compass item for the merged higher layer.
 draw_cached_compass_shadow :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1782)
 
 Render floor shadow for cached compass tool geometry.
 
@@ -359,7 +359,7 @@ Render floor shadow for cached compass tool geometry.
 draw_cached_filledcircle :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1430)
 
 Render one cached filled-circle draw item.
 
@@ -371,7 +371,7 @@ Render one cached filled-circle draw item.
 draw_cached_filledcircle_high :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L419)
 
 Draw one cached filled circle only when it belongs to the merged higher layer.
 
@@ -383,7 +383,7 @@ Draw one cached filled circle only when it belongs to the merged higher layer.
 draw_cached_filledcircle_is_elevated :: proc(c: ^core.Shapes_Filled_Circle_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L358)
 
 Return true when a cached filled-circle draw item belongs to the elevated layer.
 
@@ -395,7 +395,7 @@ Return true when a cached filled-circle draw item belongs to the elevated layer.
 draw_cached_filledcircle_low :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L412)
 
 Draw one cached filled circle only when it belongs to the lower geometry layer.
 
@@ -407,7 +407,7 @@ Draw one cached filled circle only when it belongs to the lower geometry layer.
 draw_cached_filledcircle_shadow :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1305)
 
 Render one cached filled-circle floor shadow.
 
@@ -419,7 +419,7 @@ Render one cached filled-circle floor shadow.
 draw_cached_item_high_merged :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L301)
 
 Draw one cached item only when it belongs to the merged higher layer.
 
@@ -431,7 +431,7 @@ Draw one cached item only when it belongs to the merged higher layer.
 draw_cached_item_low :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L281)
 
 Draw one cached item only when it belongs to the lower geometry layer.
 
@@ -443,7 +443,7 @@ Draw one cached item only when it belongs to the lower geometry layer.
 draw_cached_item_shadow :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L322)
 
 Draw one cached item's floor shadow when that item can cast one.
 
@@ -455,7 +455,7 @@ Draw one cached item's floor shadow when that item can cast one.
 draw_cached_label :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Label_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1154)
 
 Render one cached label draw item.
 
@@ -467,7 +467,7 @@ Render one cached label draw item.
 draw_cached_line :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw, keep_above: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1362)
 
 Render one cached line draw item.
 
@@ -479,7 +479,7 @@ Render one cached line draw item.
 draw_cached_line_high :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L393)
 
 Draw one cached line only when it belongs to the merged higher layer.
 
@@ -491,7 +491,7 @@ Draw one cached line only when it belongs to the merged higher layer.
 draw_cached_line_is_elevated :: proc(l: ^core.Shapes_Line_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L346)
 
 Return true when a cached line draw item belongs to the elevated layer.
 
@@ -503,7 +503,7 @@ Return true when a cached line draw item belongs to the elevated layer.
 draw_cached_line_low :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L388)
 
 Draw one cached line only when it belongs to the lower geometry layer.
 
@@ -515,7 +515,7 @@ Draw one cached line only when it belongs to the lower geometry layer.
 draw_cached_line_shadow :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1220)
 
 Render one cached line floor shadow.
 
@@ -527,7 +527,7 @@ Render one cached line floor shadow.
 draw_cached_pen :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1568)
 
 Render one cached pen tool draw item.
 
@@ -539,7 +539,7 @@ Render one cached pen tool draw item.
 draw_cached_pen_active_dot :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1577)
 
 Render active-end indicator for cached pen tool.
 
@@ -551,7 +551,7 @@ Render active-end indicator for cached pen tool.
 draw_cached_pen_full :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L440)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L440)
 
 Render one full cached pen item for the merged higher layer.
 
@@ -563,7 +563,7 @@ Render one full cached pen item for the merged higher layer.
 draw_cached_pen_shadow :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1705)
 
 Render floor shadow for cached pen tool geometry.
 
@@ -575,7 +575,7 @@ Render floor shadow for cached pen tool geometry.
 draw_cached_point :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1355)
 
 Render one cached point draw item.
 
@@ -587,7 +587,7 @@ Render one cached point draw item.
 draw_cached_point_high :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L381)
 
 Draw one cached point only when it belongs to the merged higher layer.
 
@@ -599,7 +599,7 @@ Draw one cached point only when it belongs to the merged higher layer.
 draw_cached_point_is_elevated :: proc(p: ^core.Shapes_Point_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L341)
 
 Return true when a cached point draw item belongs to the elevated layer.
 
@@ -611,7 +611,7 @@ Return true when a cached point draw item belongs to the elevated layer.
 draw_cached_point_low :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L374)
 
 Draw one cached point only when it belongs to the lower geometry layer.
 
@@ -623,7 +623,7 @@ Draw one cached point only when it belongs to the lower geometry layer.
 draw_cached_point_shadow :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1208)
 
 Render one cached point floor shadow.
 
@@ -635,7 +635,7 @@ Render one cached point floor shadow.
 draw_cached_polygon :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1552)
 
 Render one cached polygon draw item.
 
@@ -647,7 +647,7 @@ Render one cached polygon draw item.
 draw_cached_polygon_high :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L433)
 
 Draw one cached polygon only when it belongs to the merged higher layer.
 
@@ -659,7 +659,7 @@ Draw one cached polygon only when it belongs to the merged higher layer.
 draw_cached_polygon_is_elevated :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L364)
 
 Return true when any cached polygon vertex belongs to the elevated layer.
 
@@ -671,7 +671,7 @@ Return true when any cached polygon vertex belongs to the elevated layer.
 draw_cached_polygon_low :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L426)
 
 Draw one cached polygon only when it belongs to the lower geometry layer.
 
@@ -683,7 +683,7 @@ Draw one cached polygon only when it belongs to the lower geometry layer.
 draw_cached_polygon_shadow :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1531)
 
 Render one cached polygon floor shadow.
 
@@ -695,7 +695,7 @@ Render one cached polygon floor shadow.
 draw_cached_polygon_triangles :: proc(cache: ^core.Shapes_Draw_Cache, poly: ^core.Shapes_Polygon_Draw, projected: []Vector2, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1504)
 
 Draw all cached triangles for a polygon using projected vertex positions.
 
@@ -707,7 +707,7 @@ Draw all cached triangles for a polygon using projected vertex positions.
 draw_drawing_surface :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L150)
 
 Render the base isometric drawing plane and its border triangles.
 
@@ -725,7 +725,7 @@ Returns:
 draw_frame :: proc(state: ^Euclid_General_State, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L550)
 
 Render one full frame including world, particles, UI panels, and capture step.
 
@@ -737,7 +737,7 @@ Render one full frame including world, particles, UI panels, and capture step.
 draw_low_particle_instances :: proc(state: ^Euclid_General_State, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L117)
 
 Draw staged dust instances in one GPU draw call.
 
@@ -749,7 +749,7 @@ Draw staged dust instances in one GPU draw call.
 draw_low_particles_immediate :: proc(ps: ^Particle_System, state: ^Euclid_General_State, screens: []Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L165)
 
 Render staged low particles through the original immediate-mode path.
 
@@ -761,7 +761,7 @@ Render staged low particles through the original immediate-mode path.
 draw_outside_arc_compass_cached :: proc(p0, p1, p2: Vector3, state: ^Euclid_General_State, brush_size: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1598)
 
 Render compass top arc segment that lies outside the swing angle.
 
@@ -773,7 +773,7 @@ Render compass top arc segment that lies outside the swing angle.
 draw_outside_arc_compass_shadow_cached :: proc(p0, p1, p2: Vector3, state: ^Euclid_General_State, brush_size: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1718)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1718)
 
 Render floor-shadow arc segment outside the compass swing angle.
 
@@ -785,7 +785,7 @@ Render floor-shadow arc segment outside the compass swing angle.
 draw_particle_quad :: proc(state: ^Euclid_General_State, screen: Vector2, diameter: f32, col: rl.Color) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L478)
 
 Draw one particle as a textured quad, preserving world-space size.
 
@@ -806,7 +806,7 @@ Returns:
 draw_pen_polygon_crossing :: proc(state: ^Euclid_General_State, crossing: ^Pen_Polygon_Crossing) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1058)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1058)
 
 Draw interleaving for one crossing pen/polygon pair.
 
@@ -818,7 +818,7 @@ Draw interleaving for one crossing pen/polygon pair.
 draw_pen_segment_fragment :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, point0, point1: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L872)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L872)
 
 Draw one world-space pen segment fragment with standard cached pen styling.
 
@@ -830,7 +830,7 @@ Draw one world-space pen segment fragment with standard cached pen styling.
 draw_startup_frame :: proc(progress: f32, show_julia_warning := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L87)
 
 Draw one dependency-free startup frame with spinner and progress bar.
 
@@ -842,7 +842,7 @@ Draw one dependency-free startup frame with spinner and progress bar.
 draw_stroke3d_segment :: proc(state: ^Euclid_General_State, p0, p1: Vector2, thickness: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L516)
 
 Draw one segment with stroke3d lighting when available, else standard line draw.
 
@@ -854,7 +854,7 @@ Draw one segment with stroke3d lighting when available, else standard line draw.
 end_startup_phase :: proc(label: string, started_at: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L184)
 
 Log elapsed wall time for one completed startup phase.
 
@@ -866,7 +866,7 @@ Log elapsed wall time for one completed startup phase.
 end_stroke3d_mode :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L589)
 
 Flush pending batch and unbind stroke3d shader mode.
 
@@ -881,7 +881,7 @@ Notes:
 ensure_dust_instancing :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L328)
 
 Lazily create shader and buffer resources for screen-space dust instancing.
 
@@ -893,7 +893,7 @@ Lazily create shader and buffer resources for screen-space dust instancing.
 ensure_dust_texture :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L427)
 
 Lazily create a soft circular dust texture for textured-quad rendering.
 
@@ -911,7 +911,7 @@ Returns:
 find_pen_polygon_crossing :: proc(state: ^Euclid_General_State, out_crossing: ^Pen_Polygon_Crossing) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L996)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L996)
 
 Find one pen/polygon crossing pair in current high merged cache items.
 
@@ -923,7 +923,7 @@ Find one pen/polygon crossing pair in current high merged cache items.
 finish_julia_startup_request :: proc(service: ^julia.Julia_Runtime_Service, request_id: u64, expected_kind: julia.Julia_Event_Kind, progress: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L137)
 
 Draw startup frames until the requested Julia worker event is available.
 
@@ -935,7 +935,7 @@ Draw startup frames until the requested Julia worker event is available.
 finish_startup_worker :: proc(worker: ^thread.Thread, progress: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L124)
 
 Keep drawing and pumping window events until one startup worker is ready.
 
@@ -947,7 +947,7 @@ Keep drawing and pumping window events until one startup worker is ready.
 free_animations_state :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L385)
 
 Release runtime state allocations and finalize Julia/GIF runtime resources.
 
@@ -962,7 +962,7 @@ Notes:
 get_stroke3d_render_scale :: proc() -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L481)
 
 Compute render-to-screen scale factors for shader-space thickness correction.
 
@@ -974,7 +974,7 @@ Compute render-to-screen scale factors for shader-space thickness correction.
 has_any_elevated_shadow_point :: proc(points: []Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L636)
 
 Return true when any cached point in one slice is above the drawing surface.
 
@@ -986,7 +986,7 @@ Return true when any cached point in one slice is above the drawing surface.
 init_stroke3d_shader :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L75)
 
 Initialize stroke3d shader handles and uniform locations from packaged assets.
 
@@ -1004,7 +1004,7 @@ Returns:
 initialize_application_with_loading :: proc(settings: ^Euclid_Run_Settings) -> (: ^Euclid_General_State, : ^julia.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L238)
 
 Initialize application phases while the startup window remains responsive.
 
@@ -1016,7 +1016,7 @@ Initialize application phases while the startup window remains responsive.
 initialize_window_resources :: proc(state: ^Euclid_General_State, settings: ^Euclid_Run_Settings, font_preparation: ^view_core.Baseline_Font_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L415)
 
 Initialize audio, icon, shader, and font resources after application state exists.
 
@@ -1028,7 +1028,7 @@ Initialize audio, icon, shader, and font resources after application state exist
 initiate_animations_state :: proc(julia_service: ^julia.Julia_Runtime_Service, settings: ^Euclid_Run_Settings) -> ^Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L287)
 
 Allocate and initialize persistent runtime state for simulation and rendering.
 
@@ -1043,7 +1043,7 @@ Notes:
 join_simulation_tasks :: proc(executor: ^Simulation_Executor, task_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L68)
 
 Wait for every task in the current batch and drain its completion record.
 
@@ -1055,7 +1055,7 @@ Wait for every task in the current batch and drain its completion record.
 load_dust_instancing_buffers :: proc(dust_render: ^core.Dust_Render_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L379)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L379)
 
 Create the static quad and reusable dynamic instance buffers.
 
@@ -1067,7 +1067,7 @@ Create the static quad and reusable dynamic instance buffers.
 load_dust_instancing_shader :: proc(dust_render: ^core.Dust_Render_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L353)
 
 Load the packaged dust shader and resolve its required uniforms.
 
@@ -1079,7 +1079,7 @@ Load the packaged dust shader and resolve its required uniforms.
 make_shadow_color :: proc(source: rl.Color, avg_height: f32) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L624)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L624)
 
 Build a shadow color using computed alpha attenuation.
 
@@ -1091,7 +1091,7 @@ Build a shadow color using computed alpha attenuation.
 open_window :: proc(settings: ^Euclid_Run_Settings) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L399)
 
 Open the startup window without requiring packaged assets or application state.
 
@@ -1106,7 +1106,7 @@ Notes:
 plane_signed_distance :: proc(point, plane_point, plane_normal: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L739)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L739)
 
 Compute signed distance from one point to one plane.
 
@@ -1118,7 +1118,7 @@ Compute signed distance from one point to one plane.
 point_in_triangle :: proc(point, a, b, c: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L766)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L766)
 
 Return true when one 3D point lies inside one triangle using barycentric weights.
 
@@ -1130,7 +1130,7 @@ Return true when one 3D point lies inside one triangle using barycentric weights
 point_inside_polygon :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, point: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L838)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L838)
 
 Return true when one point lies inside any cached triangle of one polygon.
 
@@ -1142,7 +1142,7 @@ Return true when one point lies inside any cached triangle of one polygon.
 polygon_plane :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, plane_point, plane_normal: ^Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L792)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L792)
 
 Resolve one stable polygon plane from cached polygon triangles.
 
@@ -1154,7 +1154,7 @@ Resolve one stable polygon plane from cached polygon triangles.
 prepare_assets_with_loading :: proc(progress: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L167)
 
 Prepare packaged assets while keeping the startup window responsive.
 
@@ -1166,7 +1166,7 @@ Prepare packaged assets while keeping the startup window responsive.
 prepare_assets_worker :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L113)
 
 Prepare packaged assets on the startup worker's independent temp allocator.
 
@@ -1178,7 +1178,7 @@ Prepare packaged assets on the startup worker's independent temp allocator.
 prepare_fonts_worker :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L118)
 
 Prepare baseline font glyphs and atlases without touching GPU resources.
 
@@ -1190,7 +1190,7 @@ Prepare baseline font glyphs and atlases without touching GPU resources.
 project_cached_polygon_vertices :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw, projected: []Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1483)
 
 Batch-project cached polygon vertices into screen space.
 
@@ -1202,7 +1202,7 @@ Batch-project cached polygon vertices into screen space.
 project_iso_points_batch_with_components :: proc(state: ^Euclid_General_State, world_points: []Vector3, xs, ys, zs: []f32, out: []Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1115)
 
 Batch-project world points by first decomposing into x/y/z SoA component slices.
 
@@ -1214,7 +1214,7 @@ Batch-project world points by first decomposing into x/y/z SoA component slices.
 project_to_floor_shadow :: proc(p: Vector3, scale: Iso_Scale) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1094)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1094)
 
 Project a 3D point onto the floor plane using light direction.
 
@@ -1226,7 +1226,7 @@ Project a 3D point onto the floor plane using light direction.
 release_dust_instancing_resources :: proc(dust_render: ^core.Dust_Render_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L299)
 
 Release all complete or partially initialized dust instancing resources.
 
@@ -1238,7 +1238,7 @@ Release all complete or partially initialized dust instancing resources.
 render_high_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L252)
 
 Render alive high-layer particles and update high-layer render counters.
 
@@ -1257,7 +1257,7 @@ Returns:
 render_low_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L52)
 
 Render alive low-layer particles and update low-layer render counters.
 
@@ -1276,7 +1276,7 @@ Returns:
 render_particle_ember_mid_index :: proc(state: ^Euclid_General_State, ps: ^Particle_System, i: int, screen: Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L500)
 
 Render one mid-layer ember particle with lifetime-based alpha fade.
 
@@ -1288,7 +1288,7 @@ Render one mid-layer ember particle with lifetime-based alpha fade.
 render_particle_flicker_high_index :: proc(ps: ^Particle_System, i: int, screen: Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L522)
 
 Render one high-layer flicker particle only while its lit window is active.
 
@@ -1300,7 +1300,7 @@ Render one high-layer flicker particle only while its lit window is active.
 render_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L214)
 
 Render alive mid-layer particles and update mid-layer render counters.
 
@@ -1319,7 +1319,7 @@ Returns:
 run_parallel_frame_preparation :: proc(state: ^core.Euclid_General_State, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L93)
 
 Prepare frame-owned shape and text caches concurrently before rendering.
 
@@ -1331,7 +1331,7 @@ Prepare frame-owned shape and text caches concurrently before rendering.
 run_parallel_simulation_step :: proc(executor: ^Simulation_Executor, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L80)
 
 Submit independent fixed-step systems and wait for the complete batch.
 
@@ -1343,7 +1343,7 @@ Submit independent fixed-step systems and wait for the complete batch.
 run_window_loop :: proc(settings: ^Euclid_Run_Settings) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L201)
 
 Run full app lifecycle loop: init state/window, fixed updates, frame draw, cleanup.
 
@@ -1365,7 +1365,7 @@ Returns:
 segment_has_length :: proc(point0, point1: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L722)
 
 Return true when one segment has enough length to render reliably.
 
@@ -1377,7 +1377,7 @@ Return true when one segment has enough length to render reliably.
 segment_plane_intersection :: proc(point0, point1: Vector3, plane_point, plane_normal: Vector3, out: ^Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L744)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L744)
 
 Compute one segment/plane intersection point if the denominator is stable.
 
@@ -1389,7 +1389,7 @@ Compute one segment/plane intersection point if the denominator is stable.
 set_stroke3d_segment :: proc(state: ^Euclid_General_State, p0, p1: Vector2, thickness: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L502)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L502)
 
 Update stroke3d segment uniforms for endpoints and stroke radius.
 
@@ -1401,7 +1401,7 @@ Update stroke3d segment uniforms for endpoints and stroke radius.
 set_stroke3d_uniform_float :: proc(state: ^Euclid_General_State, location: i32, value: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L461)
 
 Set a float uniform on the stroke3d shader when location is valid.
 
@@ -1413,7 +1413,7 @@ Set a float uniform on the stroke3d shader when location is valid.
 set_stroke3d_uniform_vec2 :: proc(state: ^Euclid_General_State, location: i32, value: Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L471)
 
 Set a vec2 uniform on the stroke3d shader when location is valid.
 
@@ -1425,7 +1425,7 @@ Set a vec2 uniform on the stroke3d shader when location is valid.
 shadow_alpha_from_height :: proc(avg_height: f32) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L617)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L617)
 
 Compute shadow alpha attenuation from average object height.
 
@@ -1437,7 +1437,7 @@ Compute shadow alpha attenuation from average object height.
 shadow_point_is_elevated :: proc(point: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L631)
 
 Return true when one point should cast a floor shadow.
 
@@ -1449,7 +1449,7 @@ Return true when one point should cast a floor shadow.
 shadow_to_screen :: proc(p: Vector3, state: ^Euclid_General_State) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L1109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L1109)
 
 Project a floor-shadow point into 2D screen coordinates.
 
@@ -1461,7 +1461,7 @@ Project a floor-shadow point into 2D screen coordinates.
 shutdown_julia_runtime :: proc(service: ^julia.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L354)
 
 Ask the Julia owner thread to tear down Julia, then release the service.
 
@@ -1473,7 +1473,7 @@ Ask the Julia owner thread to tear down Julia, then release the service.
 shutdown_particle_render_resources :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L287)
 
 Release particle renderer resources created at runtime.
 
@@ -1491,7 +1491,7 @@ Returns:
 shutdown_stroke3d_shader :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L132)
 
 Unload stroke3d shader resources and mark shader state as unavailable.
 
@@ -1509,7 +1509,7 @@ Returns:
 shutdown_window_resources :: proc(state: ^Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L452)
 
 Shutdown state-dependent render and audio resources before closing the window.
 
@@ -1524,7 +1524,7 @@ Notes:
 solve_constraints_task :: proc(task: thread.Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L49)
 
 Solve point-system constraints on a simulation worker.
 
@@ -1536,7 +1536,7 @@ Solve point-system constraints on a simulation worker.
 stage_low_particle_instances :: proc(ps: ^Particle_System, state: ^Euclid_General_State, screens: []Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/particles.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/particles.odin#L86)
 
 Compact live low particles into fixed GPU instance staging arrays.
 
@@ -1548,7 +1548,7 @@ Compact live low particles into fixed GPU instance staging arrays.
 tool_plane_side :: proc(distance: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L728)
 
 Classify one plane distance with tool-front priority in near-equal cases.
 
@@ -1560,7 +1560,7 @@ Classify one plane distance with tool-front priority in near-equal cases.
 update_average_fps :: proc(state: ^Euclid_General_State, frame_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/view.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/view.odin#L463)
 
 Update rolling FPS statistics used for average-FPS overlay display.
 
@@ -1572,7 +1572,7 @@ Update rolling FPS statistics used for average-FPS overlay display.
 update_particles_task :: proc(task: thread.Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/simulation_executor.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/simulation_executor.odin#L43)
 
 Run one particle-system fixed step on a simulation worker.
 
@@ -1584,7 +1584,7 @@ Run one particle-system fixed step on a simulation worker.
 z_split_clip_segment_halfspace :: proc(point0, point1: Vector3, keep_above: bool, out0, out1: ^Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L685)
 
 Clip one segment against either z<=0 or z>0 halfspace.
 
@@ -1596,7 +1596,7 @@ Clip one segment against either z<=0 or z>0 halfspace.
 z_split_intersection_with_plane :: proc(point0, point1: Vector3) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L673)
 
 Compute one segment intersection point against the z=0 plane.
 
@@ -1608,7 +1608,7 @@ Compute one segment intersection point against the z=0 plane.
 z_split_lower_fragment_color :: proc(color: rl.Color) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L716)
 
 Apply 0.25x alpha attenuation for lower z-split fragments.
 
@@ -1620,7 +1620,7 @@ Apply 0.25x alpha attenuation for lower z-split fragments.
 z_split_point_in_halfspace :: proc(point: Vector3, keep_above: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L657)
 
 Return true when one point belongs to the selected z-halfspace.
 
@@ -1632,7 +1632,7 @@ Return true when one point belongs to the selected z-halfspace.
 z_split_segment_crosses_plane :: proc(point0, point1: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L666)
 
 Return true when one segment strictly crosses z=0.
 
@@ -1644,6 +1644,6 @@ Return true when one segment strictly crosses z=0.
 z_split_sign :: proc(z: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/view/elements.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/view/elements.odin#L646)
 
 Classify one z value against the split plane using a symmetric epsilon dead-zone.
