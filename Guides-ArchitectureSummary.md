@@ -291,7 +291,7 @@ Selection, reset, and reload use a narrow synchronous lifecycle barrier after
 asynchronous animation work quiesces. Julia initialization, callback execution,
 reload, exception inspection, and shutdown always remain on the owner thread.
 
-See [JuliaThreadArchitecture.md](JuliaThreadArchitecture.md) for the complete
+See [JuliaThreadArchitecture.md](Guides-JuliaThreadArchitecture) for the complete
 request/event model, slot lifecycles, backpressure, publication rules, reload
 state machine, diagnostics, shutdown policy, and current constraints.
 
@@ -436,7 +436,7 @@ Choose the owning module first, then touch that module's highlighted files.
 1. Register it via `add_child_animation_interface` in the relevant group init script.
 1. If bridge functionality is missing, add symmetric Odin export + Julia wrapper.
 
-Review [AnimationsStyle.md](AnimationsStyle.md) for considerations on how to
+Review [AnimationsStyle.md](Guides-AnimationsStyle) for considerations on how to
 make animations "fit in".
 
 ---

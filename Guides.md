@@ -2,20 +2,20 @@
 
 # Guides
 
-- [Animation Style](AnimationsStyle.md)
+- [Animation Style](Guides-AnimationsStyle)
   Animation lifecycle, visual style, and view-text conventions.
 
-- [Architecture Summary](ArchitectureSummary.md)
+- [Architecture Summary](Guides-ArchitectureSummary)
   System boundaries, ownership, and subsystem architecture.
 
-- [Coding Standards](CodingStandards.md)
+- [Coding Standards](Guides-CodingStandards)
   Mandatory Odin, Julia, testing, and maintainability conventions.
 
-- [Julia Thread Architecture](JuliaThreadArchitecture.md)
+- [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
   Embedded Julia ownership, command flow, and thread lifecycle.
 
-- [LaTeX Support](LaTeXSupport.md)
+- [LaTeX Support](Guides-LaTeXSupport)
   Supported document and math syntax, output, and fallback behavior.
 
-- [Wiki Composition](WikiComposition.md)
+- [Wiki Composition](Guides-WikiComposition)
   Wiki namespace ownership, producer outputs, and Content catalogue extension contract.

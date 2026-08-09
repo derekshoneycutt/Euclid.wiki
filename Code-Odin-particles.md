@@ -2,14 +2,14 @@
 
 # Odin Package `particles`
 
-Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles)
+Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles)
 
 Simple particle system kinda took off away from me a bit here, but it has a few important
 points to discuss:
 
 ## Source Files
 
-- [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin)
+- [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin)
 
 ## Procedures
 
@@ -21,7 +21,7 @@ points to discuss:
 cache_dust_collision_pair :: proc(ps: ^Particle_System, ia, ib: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1152)
 
 Cache one detected dust collision pair in the static per-frame pair list.
 
@@ -33,7 +33,7 @@ Cache one detected dust collision pair in the static per-frame pair list.
 clamp_xy_bounds_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L860)
 
 Clamp one low-layer dust particle's x/y position to dust bounds and apply bounce damping.
 
@@ -45,7 +45,7 @@ Clamp one low-layer dust particle's x/y position to dust bounds and apply bounce
 compute_sweep_delta :: proc(start_theta, end_theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1057)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1057)
 
 Compute positive sweep delta between start and end angles.
 
@@ -57,7 +57,7 @@ Compute positive sweep delta between start and end angles.
 dust_grid_cell_index :: proc(x, y: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1106)
 
 Map x/y position into the dust collision grid cell index.
 
@@ -69,7 +69,7 @@ Map x/y position into the dust collision grid cell index.
 emit_circle_dust :: proc(ps: ^Particle_System, center, start, finish: Vector3, offset: f32, col: rl.Color, sample_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1069)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1069)
 
 Emit dust samples along a circular/arc sweep between start and finish points.
 
@@ -81,7 +81,7 @@ Emit dust samples along a circular/arc sweep between start and finish points.
 emit_circle_kind_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, kp: ^Shapes_Point, col: rl.Color, sample_count: int, abort_on_invalid: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L471)
 
 Emit burst dust for a single shapes draw item.
 
@@ -96,7 +96,7 @@ Returns:
 emit_flicker_particles :: proc(ps: ^Particle_System, x, y, z: f32, color: rl.Color, count: int = 1) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L132)
 
 Emit high-layer flicker particles at a 2D origin.
 
@@ -118,7 +118,7 @@ Returns:
 emit_label_burst :: proc(ps: ^Particle_System, p: Vector3, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L461)
 
 Emit label burst dust for one position.
 
@@ -130,7 +130,7 @@ Emit label burst dust for one position.
 emit_line_dust :: proc(ps: ^Particle_System, a, b: Vector3, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L911)
 
 Emit dust samples along a line segment between two points.
 
@@ -142,7 +142,7 @@ Emit dust samples along a line segment between two points.
 emit_line_kind_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, kp: ^Shapes_Point, col: rl.Color, abort_on_invalid: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L530)
 
 Emit burst dust for one line kind, resolving its two child endpoints.
 
@@ -157,7 +157,7 @@ Returns:
 emit_point_burst :: proc(ps: ^Particle_System, p: Vector3, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L454)
 
 Emit point burst dust for one position.
 
@@ -169,7 +169,7 @@ Emit point burst dust for one position.
 emit_point_like_kind_burst :: proc(ps: ^Particle_System, kp: ^Shapes_Point, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L509)
 
 Emit burst dust for label/point kinds using the host position.
 
@@ -181,7 +181,7 @@ Emit burst dust for label/point kinds using the host position.
 emit_polygon_edge_dust :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, first_child_id: int, vertex_count: int, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1013)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1013)
 
 Emit dust along each edge of a polygon resolved from shapes child-point links.
 
@@ -196,7 +196,7 @@ Notes:
 emit_polygon_fill_dust :: proc(ps: ^Particle_System, vertices: ^[12]Vector3, vertex_count: int, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L959)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L959)
 
 Emit dust samples inside a polygon with area-scaled density.
 
@@ -208,7 +208,7 @@ Emit dust samples inside a polygon with area-scaled density.
 emit_polygon_kind_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, kp: ^Shapes_Point, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L557)
 
 Emit burst dust for polygon edge kinds.
 
@@ -220,7 +220,7 @@ Emit burst dust for polygon edge kinds.
 emit_shapes_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, kp: ^Shapes_Point, col: rl.Color, abort_on_invalid: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L578)
 
 Emit burst dust for a single shapes draw item.
 
@@ -235,7 +235,7 @@ Returns:
 emit_shapes_clear_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, iso_scale: ^Iso_Scale = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L362)
 
 Emit dust bursts across all currently drawable shapes items.
 
@@ -254,7 +254,7 @@ Returns:
 emit_shapes_hide_burst :: proc(ps: ^Particle_System, ks: ^Shapes_Point_System, index: int, kick_dust: bool = true, iso_scale: ^Iso_Scale = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L325)
 
 Emit dust burst particles for a specific drawable shapes item.
 
@@ -275,7 +275,7 @@ Returns:
 emit_silence :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L851)
 
 Advance spawn timer without emitting particles.
 
@@ -287,7 +287,7 @@ Advance spawn timer without emitting particles.
 emit_trail_particles :: proc(ps: ^Particle_System, dt, tip_x, tip_y, tip_z: f32, tip_color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L155)
 
 Emit Ember particles over time and attach burnout-style/Flicker effects.
 
@@ -310,7 +310,7 @@ Returns:
 integrate_particle_positions_soa_batch :: proc(pos_x, pos_y, pos_z: []f32, vel_x, vel_y, vel_z: []f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L630)
 
 Integrate positions for one SoA particle bucket using velocity.
 
@@ -333,7 +333,7 @@ Returns:
 is_burst_drawable_kind :: proc(kind: Shapes_Point_Type) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L442)
 
 Check whether a shapes shape kind participates in dust burst emission.
 
@@ -345,7 +345,7 @@ Check whether a shapes shape kind participates in dust burst emission.
 kick_existing_dust :: proc(ps: ^Particle_System, iso_scale: ^Iso_Scale = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L301)
 
 Kick currently alive dust particles to create burst-like disturbance and fade.
 
@@ -363,7 +363,7 @@ Returns:
 kick_existing_dust_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L275)
 
 Kick currently alive dust particles to create burst-like disturbance and fade.
 
@@ -381,7 +381,7 @@ Returns:
 normalize_theta :: proc(theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1048)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1048)
 
 Normalize angle to non-negative range by adding one full turn when needed.
 
@@ -393,7 +393,7 @@ Normalize angle to non-negative range by adding one full turn when needed.
 particle_random_u32 :: proc(ps: ^Particle_System) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L641)
 
 Advance deterministic particle-system random state.
 
@@ -405,7 +405,7 @@ Advance deterministic particle-system random state.
 push_dust_away_from_xy :: proc(ps: ^Particle_System, x, y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L227)
 
 Push nearby dust particles away from a 2D contact position.
 
@@ -425,7 +425,7 @@ Returns:
 push_dust_away_from_xy_index :: proc(ps: ^Particle_System, i: int, x, y, push_radius, push_radius_sq: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L186)
 
 Push nearby dust particles away from a 2D contact position.
 
@@ -445,7 +445,7 @@ Returns:
 push_dust_away_from_xy_large :: proc(ps: ^Particle_System, x, y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L252)
 
 Push nearby dust particles away from a 2D contact position.
 
@@ -465,7 +465,7 @@ Returns:
 random_f32_range :: proc(ps: ^Particle_System, min_v, max_v: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L654)
 
 Generate a deterministic float in the inclusive [min_v, max_v] range.
 
@@ -477,7 +477,7 @@ Generate a deterministic float in the inclusive [min_v, max_v] range.
 random_i32_range :: proc(ps: ^Particle_System, min_v, max_v: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L660)
 
 Generate a deterministic integer in the inclusive [min_v, max_v] range.
 
@@ -489,7 +489,7 @@ Generate a deterministic integer in the inclusive [min_v, max_v] range.
 reserve_dead_high_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L707)
 
 Reserve a high-layer slot using ring-buffer indexing.
 
@@ -504,7 +504,7 @@ Notes:
 reserve_dead_low_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L685)
 
 Reserve a low-layer slot for dust particles, preferring dead entries.
 
@@ -519,7 +519,7 @@ Notes:
 reserve_dead_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L728)
 
 Reserve a mid-layer slot using ring-buffer indexing.
 
@@ -534,7 +534,7 @@ Notes:
 reset_particles :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L666)
 
 Reset particle-system runtime counters and mark all particle slots as dead.
 
@@ -546,7 +546,7 @@ Reset particle-system runtime counters and mark all particle slots as dead.
 resolve_dust_collisions :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1198)
 
 Build temporary dust grid buckets and resolve pairwise dust collisions.
 
@@ -558,7 +558,7 @@ Build temporary dust grid buckets and resolve pairwise dust collisions.
 resolve_dust_collisions_on_grid :: proc(ps: ^Particle_System, cy, cx, ca, na: int, radius_sq, min_sep: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1164)
 
 Resolve dust collisions for one cell against configured neighbor cells.
 
@@ -570,7 +570,7 @@ Resolve dust collisions for one cell against configured neighbor cells.
 resolve_dust_pair :: proc(ps: ^Particle_System, ia, ib: int, min_sep, radius_sq: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1113)
 
 Resolve one dust-particle pair collision with positional and velocity response.
 
@@ -582,7 +582,7 @@ Resolve one dust-particle pair collision with positional and velocity response.
 sample_triangle_point :: proc(ps: ^Particle_System, a, b, c: Vector3) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L941)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L941)
 
 Sample one random point in a triangle using barycentric folding.
 
@@ -594,7 +594,7 @@ Sample one random point in a triangle using barycentric folding.
 spawn_burnout_ember_particle :: proc(ps: ^Particle_System, tip_x, tip_y, tip_z: f32, tip_color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L817)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L817)
 
 Spawn one burnout-style ember particle near the provided tool-tip position.
 
@@ -606,7 +606,7 @@ Spawn one burnout-style ember particle near the provided tool-tip position.
 spawn_dust_particle_index :: proc(ps: ^Particle_System, i: int, origin: Vector3, col: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L879)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L879)
 
 Spawn one low-layer dust particle around an origin with random kick values.
 
@@ -618,7 +618,7 @@ Spawn one low-layer dust particle around an origin with random kick values.
 spawn_ember_particle :: proc(ps: ^Particle_System, tip_x, tip_y, tip_z: f32, tip_color: rl.Color) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L746)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L746)
 
 Spawn one ember particle near the provided tool-tip position.
 
@@ -630,7 +630,7 @@ Spawn one ember particle near the provided tool-tip position.
 spawn_flicker_particle :: proc(ps: ^Particle_System, origin: Vector3, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L783)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L783)
 
 Spawn one high-layer flicker particle at an origin with random drift.
 
@@ -642,7 +642,7 @@ Spawn one high-layer flicker particle at an origin with random drift.
 triangle_area_3d :: proc(a, b, c: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L928)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L928)
 
 Compute unsigned 3D area for one triangle.
 
@@ -654,7 +654,7 @@ Compute unsigned 3D area for one triangle.
 update_high_flicker_particle_index :: proc(ps: ^Particle_System, i: int, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1267)
 
 Scalar update for one high-layer flicker particle (preserves RNG order).
 
@@ -666,7 +666,7 @@ Scalar update for one high-layer flicker particle (preserves RNG order).
 update_mid_ember_particles :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1245)
 
 Batch update for mid-layer ember particles.
 
@@ -678,7 +678,7 @@ Batch update for mid-layer ember particles.
 update_particle_dust_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1299)
 
 Update one low-layer dust particle physics, floor bounce, bounds clamp, and size fade.
 
@@ -690,7 +690,7 @@ Update one low-layer dust particle physics, floor bounce, bounds clamp, and size
 update_particle_flicker_high_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L1282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L1282)
 
 Update one high-layer flicker particle position, drift, and lit-frame state.
 
@@ -702,7 +702,7 @@ Update one high-layer flicker particle position, drift, and lit-frame state.
 update_particles :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/particles/particles.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/particles/particles.odin#L398)
 
 Advance particle simulation for dust, Ember, and Flicker layers.
 

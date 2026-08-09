@@ -4,7 +4,7 @@
 
 Generated API documentation extracted from source comments without executing modules.
 
-- [Odin-Julia bridge](Bridge/Home.md) (116)
-- [Odin packages](Odin/Home.md) (12)
-- [Julia modules](Julia/Home.md) (4)
-- [All documented symbols](Symbols.md)
+- [Odin-Julia bridge](Code-Bridge) (116)
+- [Odin packages](Code-Odin) (12)
+- [Julia modules](Code-Julia) (4)
+- [All documented symbols](Code-Symbols)

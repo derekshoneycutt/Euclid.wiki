@@ -4,14 +4,14 @@
 
 Documentation for the Euclid application, its code, and authored guides.
 
-## [Code](Code/Home.md)
+## [Code](Code)
 
 Generated Odin and Julia API reference.
 
-## [Content](Content/Home.md)
+## [Content](Content)
 
 Euclid propositions and animation catalogues.
 
-## [Guides](Guides/Home.md)
+## [Guides](Guides)
 
 Authored architecture, coding, animation, and syntax guides.

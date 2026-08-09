@@ -2,7 +2,7 @@
 
 # Odin Package `core`
 
-Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core)
+Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core)
 
 Defines the core structures used in the Euclid Application.
 The general bias is to just allocate memory upfront inside EuclidGeneralState and
@@ -11,13 +11,13 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 
 ## Related Guides
 
-- [ArchitectureSummary](../../Guides/ArchitectureSummary.md#allocation-strategy-init-first-with-explicit-exceptions)
-- [CodingStandards](../../Guides/CodingStandards.md#global-rules)
+- [ArchitectureSummary](Guides-ArchitectureSummary#allocation-strategy-init-first-with-explicit-exceptions)
+- [CodingStandards](Guides-CodingStandards#global-rules)
 
 ## Source Files
 
-- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core/core.odin)
-- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core/font_styles.odin)
+- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core/core.odin)
+- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core/font_styles.odin)
 
 ## Procedures
 
@@ -29,7 +29,7 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 font_has_flag :: proc(flags, flag: Font_Variant_Flags) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core/font_styles.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core/font_styles.odin#L26)
 
 Return true when one requested variant-flag bit is present.
 
@@ -41,7 +41,7 @@ Return true when one requested variant-flag bit is present.
 font_resolve_weight_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Weight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core/font_styles.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core/font_styles.odin#L31)
 
 Resolve one weight from possibly multiple weight bits by choosing the heaviest bit set.
 
@@ -53,6 +53,6 @@ Resolve one weight from possibly multiple weight bits by choosing the heaviest b
 font_weight_rank :: proc(weight: Font_Weight) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/f34cda5e44270866ea90428665b3d5debc281903/src/core/font_styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/core/font_styles.odin#L4)
 
 Return canonical weight ordering rank for heaviest-flag resolution.

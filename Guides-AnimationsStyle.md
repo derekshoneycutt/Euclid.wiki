@@ -190,7 +190,7 @@ Tool crossing guidance for 3D plane barriers:
 - Surface/plane drag strokes should be reserved for intentional emphasis passes,
   not as a default substitute for the existing surface.
 - For square or plane primitives, use the vertex order documented in
-  [ArchitectureSummary.md](ArchitectureSummary.md) so the face actually renders.
+  [ArchitectureSummary.md](Guides-ArchitectureSummary) so the face actually renders.
 
 ## Point Labels
 
@@ -309,7 +309,7 @@ the only carrier of meaning.
 
 This is a bounded LaTeX-like language, not a TeX engine. Do not author macros,
 packages, general environments, tables, lists, sections, or alignment layouts.
-Consult [LaTeXSupport.md](LaTeXSupport.md) for the exact supported grammar.
+Consult [LaTeXSupport.md](Guides-LaTeXSupport) for the exact supported grammar.
 
 ### Text Hierarchy And Density
 
