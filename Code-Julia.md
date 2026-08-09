@@ -6,6 +6,8 @@
 
 - [`EuclidGeometry`](Code-Julia-EuclidGeometry) - Shared geometric intersection helpers used by Euclid animation scripts.
 
+- [`EuclidLatex`](Code-Julia-EuclidLatex) - Parse supported LaTeX into deterministic dynview programs and plain-text fallbacks.
+
 - [`EuclidRepl`](Code-Julia-EuclidRepl) - EuclidRepl
 
 - [`OdinJuliaBridge`](Code-Julia-OdinJuliaBridge) - Julia wrapper layer over the Odin bridge API used by Euclid animations.

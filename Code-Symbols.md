@@ -2,8 +2,14 @@
 
 # Documented Symbols
 
+- `EuclidLatex.accent_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-accent-payload-op)
+
 - `dynview.accent_script_clearance` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-accent-script-clearance)
+
+- `EuclidLatex.accent_with_script_suffix` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-accent-with-script-suffix)
 
 - `bridge.accept_julia_event` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-accept-julia-event)
@@ -167,6 +173,9 @@
 - `dynview.append_copy_payload_slice` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-copy-payload-slice)
 
+- `EuclidLatex.append_math_block_blob!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-append-math-block-blob)
+
 - `shapes.append_next_constraint_child` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-append-next-constraint-child)
 
@@ -242,11 +251,17 @@
 - `ui.apply_wheel_scroll` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-wheel-scroll)
 
+- `EuclidLatex.array_preamble_is_valid` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-array-preamble-is-valid)
+
 - `EuclidAnimations.as_vec3` (`function`)
   [Reference](Code-Julia-EuclidAnimations#symbol-julia-EuclidAnimations-function-as-vec3)
 
 - `bridge.assert_julia_runtime_owner` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-assert-julia-runtime-owner)
+
+- `EuclidLatex.atom_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-atom-payload-op)
 
 - `OdinJuliaBridge.attach_child_point` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-attach-child-point)
@@ -272,6 +287,18 @@
 - `OdinJuliaBridge.bridge_color` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-bridge-color)
 
+- `EuclidLatex.bridge_delimiter_kind` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-delimiter-kind)
+
+- `EuclidLatex.bridge_math_block_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-math-block-payload)
+
+- `EuclidLatex.bridge_math_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-math-payload-op)
+
+- `EuclidLatex.bridge_math_payload_preorder` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-math-payload-preorder)
+
 - `shapes.build_draw_cache` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-build-draw-cache)
 
@@ -295,6 +322,15 @@
 
 - `particles.cache_dust_collision_pair` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-cache-dust-collision-pair)
+
+- `EuclidLatex.cache_max_entries` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-cache-max-entries)
+
+- `EuclidLatex.cache_order_remove_key!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-cache-order-remove-key)
+
+- `EuclidLatex.cache_order_touch_key!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-cache-order-touch-key)
 
 - `shapes.cache_push_circle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-cache-push-circle)
@@ -323,6 +359,9 @@
 - `shapes.cache_push_polygon` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-cache-push-polygon)
 
+- `EuclidLatex.cache_size` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-cache-size)
+
 - `bridge.call_current_animation_get_view_text_direct` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-call-current-animation-get-view-text-direct)
 
@@ -334,6 +373,9 @@
 
 - `bridge.call_include_packaged_script` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-call-include-packaged-script)
+
+- `EuclidLatex.can_merge_adjacent_atom_runs` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-can-merge-adjacent-atom-runs)
 
 - `view_core.cancel_gif_capture_with_note` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-cancel-gif-capture-with-note)
@@ -443,6 +485,9 @@
 - `particles.clamp_xy_bounds_index` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-clamp-xy-bounds-index)
 
+- `EuclidLatex.classify_latex_mode` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-classify-latex-mode)
+
 - `bridge.clean_julia_interface_instance` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-clean-julia-interface-instance)
 
@@ -460,6 +505,9 @@
 
 - `shapes.clear_animation_data` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-clear-animation-data)
+
+- `EuclidLatex.clear_cache!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-clear-cache)
 
 - `OdinJuliaBridge.clear_compass_active` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-clear-compass-active)
@@ -521,6 +569,9 @@
 - `ui_dynview.command_draw_color` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-command-draw-color)
 
+- `EuclidLatex.command_to_text_operator` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-command-to-text-operator)
+
 - `bridge.commit_scene_command_batch` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-commit-scene-command-batch)
 
@@ -538,6 +589,9 @@
 
 - `view.compile_dynview_task` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-compile-dynview-task)
+
+- `EuclidLatex.compile_emit_program` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-compile-emit-program)
 
 - `dynview.compile_end_block` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-end-block)
@@ -578,6 +632,9 @@
 - `dynview.compile_text_run` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-text-run)
 
+- `EuclidLatex.compiled_program_for` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-compiled-program-for)
+
 - `dynview.compiled_scratchpad_text_or_fallback` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compiled-scratchpad-text-or-fallback)
 
@@ -599,14 +656,71 @@
 - `bridge.consume_animation_cycle_boundary` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-consume-animation-cycle-boundary)
 
+- `EuclidLatex.consume_document_color_name!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-color-name)
+
+- `EuclidLatex.consume_document_forced_break!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-forced-break)
+
+- `EuclidLatex.consume_document_math!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-math)
+
+- `EuclidLatex.consume_document_math_run!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-math-run)
+
+- `EuclidLatex.consume_document_newlines!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-newlines)
+
+- `EuclidLatex.consume_document_prose_or_break!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-prose-or-break)
+
+- `EuclidLatex.consume_document_run!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-run)
+
+- `EuclidLatex.consume_document_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-shape)
+
+- `EuclidLatex.consume_document_shape_options!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-shape-options)
+
+- `EuclidLatex.consume_document_style!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-style)
+
+- `EuclidLatex.consume_document_text!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-text)
+
+- `EuclidLatex.consume_document_textcolor!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-textcolor)
+
 - `ui_dynview.consume_flow_command` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-consume-flow-command)
+
+- `EuclidLatex.consume_forced_break_whitespace!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-forced-break-whitespace)
 
 - `ui_dynview.consume_large_op_command` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-consume-large-op-command)
 
 - `ui_dynview.consume_linebreak` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-consume-linebreak)
+
+- `EuclidLatex.consume_matrix_cell_separator!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-matrix-cell-separator)
+
+- `EuclidLatex.consume_matrix_environment_end!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-matrix-environment-end)
+
+- `EuclidLatex.consume_matrix_row_separator!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-matrix-row-separator)
+
+- `EuclidLatex.consume_script_payload!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-script-payload)
+
+- `EuclidLatex.consume_scripts!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-scripts)
+
+- `EuclidLatex.consume_single_script_text_token!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-single-script-text-token)
 
 - `ui_dynview.consume_text_based_command` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-consume-text-based-command)
@@ -778,6 +892,42 @@
 
 - `EuclidAnimations.displacement_from_vector_and_length` (`function`)
   [Reference](Code-Julia-EuclidAnimations#symbol-julia-EuclidAnimations-function-displacement-from-vector-and-length)
+
+- `EuclidLatex.document_command_matches` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-command-matches)
+
+- `EuclidLatex.document_math_delimiters` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-math-delimiters)
+
+- `EuclidLatex.document_math_starts_at_cursor` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-math-starts-at-cursor)
+
+- `EuclidLatex.document_run_style_id` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-run-style-id)
+
+- `EuclidLatex.document_shape_allowed_options` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-allowed-options)
+
+- `EuclidLatex.document_shape_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-command)
+
+- `EuclidLatex.document_shape_option_bool` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-bool)
+
+- `EuclidLatex.document_shape_option_color` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-color)
+
+- `EuclidLatex.document_shape_option_dimension` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-dimension)
+
+- `EuclidLatex.document_shape_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload)
+
+- `EuclidLatex.document_shape_width_rule` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-width-rule)
+
+- `EuclidLatex.document_style_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-style-command)
 
 - `ui_dynview.draw_accent_bar_item` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-accent-bar-item)
@@ -1376,6 +1526,12 @@
 - `bridge.emit_label_show_dust_push` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-emit-label-show-dust-push)
 
+- `EuclidLatex.emit_latex_dynview!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-emit-latex-dynview)
+
+- `EuclidLatex.emit_latex_view_text!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-emit-latex-view-text)
+
 - `particles.emit_line_dust` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-emit-line-dust)
 
@@ -1592,8 +1748,17 @@
 - `core.font_weight_rank` (`procedure`)
   [Reference](Code-Odin-core#symbol-odin-odin-src-core-procedure-font-weight-rank)
 
+- `EuclidLatex.format_script_token` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-format-script-token)
+
+- `EuclidLatex.fraction_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-fraction-payload-op)
+
 - `dynview.fraction_side_padding` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-fraction-side-padding)
+
+- `EuclidLatex.fraction_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-fraction-text)
 
 - `dynview.fraction_vertical_gap` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-fraction-vertical-gap)
@@ -1958,6 +2123,9 @@
 - `view_core.gif_write_bytes_to_file` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-write-bytes-to-file)
 
+- `EuclidLatex.grouped_parent_with_script_suffix` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-grouped-parent-with-script-suffix)
+
 - `ui.handle_input_box` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-handle-input-box)
 
@@ -2032,6 +2200,9 @@
 
 - `bridge.include_packaged_script_failure` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-include-packaged-script-failure)
+
+- `EuclidLatex.index_after_horizontal_whitespace` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-index-after-horizontal-whitespace)
 
 - `audio.init_chalk_runtime` (`procedure`)
   [Reference](Code-Odin-audio#symbol-odin-odin-src-audio-procedure-init-chalk-runtime)
@@ -2225,6 +2396,15 @@
 - `dynview.invalidate` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-invalidate)
 
+- `EuclidLatex.invalidate_cache_for_grammar!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-invalidate-cache-for-grammar)
+
+- `EuclidLatex.invalidate_cache_for_source!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-invalidate-cache-for-source)
+
+- `EuclidLatex.invalidate_cache_for_style!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-invalidate-cache-for-style)
+
 - `bridge.invoke_julia_compatibility_task` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-invoke-julia-compatibility-task)
 
@@ -2246,6 +2426,15 @@
 - `EuclidRepl.is_full_sweep_request` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-is-full-sweep-request)
 
+- `EuclidLatex.is_leading_matrix_row_whitespace` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-leading-matrix-row-whitespace)
+
+- `EuclidLatex.is_matrix_like_environment` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-matrix-like-environment)
+
+- `EuclidLatex.is_plain_math_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-plain-math-atom)
+
 - `bridge.is_point_index_in_bounds` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-is-point-index-in-bounds)
 
@@ -2263,6 +2452,12 @@
 
 - `ui.is_scratchpad_selected` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-is-scratchpad-selected)
+
+- `EuclidLatex.is_script_segment` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-script-segment)
+
+- `EuclidLatex.is_text_token_stop_char` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-text-token-stop-char)
 
 - `bridge.is_valid_constraint_kind_value` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-is-valid-constraint-kind-value)
@@ -2338,6 +2533,66 @@
 
 - `dynview.large_op_visible_text` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-large-op-visible-text)
+
+- `EuclidLatex.large_operator_command_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-large-operator-command-text)
+
+- `EuclidLatex.large_operator_with_limits` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-large-operator-with-limits)
+
+- `EuclidLatex.latex_array_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-array-run)
+
+- `EuclidLatex.latex_atom_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-atom-run)
+
+- `EuclidLatex.latex_fraction_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-fraction-run)
+
+- `EuclidLatex.latex_matrix_cell_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-matrix-cell-run)
+
+- `EuclidLatex.latex_matrix_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-matrix-run)
+
+- `EuclidLatex.latex_overline_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-overline-run)
+
+- `EuclidLatex.latex_run_non_matrix_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-run-non-matrix-text)
+
+- `EuclidLatex.latex_run_serialized_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-run-serialized-text)
+
+- `EuclidLatex.latex_source_atom_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-source-atom-text)
+
+- `EuclidLatex.latex_source_for_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-source-for-payload)
+
+- `EuclidLatex.latex_source_for_program` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-source-for-program)
+
+- `EuclidLatex.latex_source_for_recursive_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-source-for-recursive-payload)
+
+- `EuclidLatex.latex_sqrt_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-sqrt-run)
+
+- `EuclidLatex.latex_stretch_delimiter_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-stretch-delimiter-run)
+
+- `EuclidLatex.latex_sub_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-sub-run)
+
+- `EuclidLatex.latex_sup_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-sup-run)
+
+- `EuclidLatex.latex_to_plain_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-to-plain-text)
+
+- `EuclidLatex.latex_underline_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-latex-underline-run)
 
 - `dynview.layout_advance_after_line` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-advance-after-line)
@@ -2489,6 +2744,15 @@
 - `dynview.mark_stream_error` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-mark-stream-error)
 
+- `EuclidLatex.math_block_mode_codes` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-math-block-mode-codes)
+
+- `EuclidLatex.math_payload_ops_for_runs` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-math-payload-ops-for-runs)
+
+- `EuclidLatex.math_payload_style_id` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-math-payload-style-id)
+
 - `dynview.math_program_from_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-from-command)
 
@@ -2525,14 +2789,50 @@
 - `dynview.matrix_aligned_cell_x` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-aligned-cell-x)
 
+- `EuclidLatex.matrix_builders_empty` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-builders-empty)
+
+- `EuclidLatex.matrix_cell_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-cell-payload-op)
+
 - `dynview.matrix_column_gap` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-column-gap)
 
 - `dynview.matrix_dims_from_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-dims-from-command)
 
+- `EuclidLatex.matrix_dims_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-dims-text)
+
+- `EuclidLatex.matrix_environment_metadata_ok` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-environment-metadata-ok)
+
+- `EuclidLatex.matrix_environment_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-environment-run)
+
+- `EuclidLatex.matrix_like_env_metadata` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-like-env-metadata)
+
+- `EuclidLatex.matrix_parse_fallback` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-parse-fallback)
+
+- `EuclidLatex.matrix_payload_fallback_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-payload-fallback-text)
+
+- `EuclidLatex.matrix_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-payload-op)
+
+- `EuclidLatex.matrix_payload_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-payload-text)
+
 - `dynview.matrix_row_gap` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-row-gap)
+
+- `EuclidLatex.matrix_rows_valid` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-rows-valid)
+
+- `EuclidLatex.matrix_serialized_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-serialized-text)
 
 - `dynview.measure_math_program` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-measure-math-program)
@@ -2576,6 +2876,9 @@
 - `ui_dynview.normalize_angle_degrees` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-normalize-angle-degrees)
 
+- `EuclidLatex.normalize_array_preamble_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-normalize-array-preamble-text)
+
 - `particles.normalize_theta` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-normalize-theta)
 
@@ -2603,20 +2906,89 @@
 - `bridge.parse_animation_stable_id` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-parse-animation-stable-id)
 
+- `EuclidLatex.parse_array_alignment_preamble` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-array-alignment-preamble)
+
+- `EuclidLatex.parse_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-atom)
+
+- `EuclidLatex.parse_command_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-command-atom)
+
 - `main.parse_command_line` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-command-line)
 
 - `main.parse_command_line_param` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-command-line-param)
 
+- `EuclidLatex.parse_document_sequence!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-sequence)
+
+- `EuclidLatex.parse_document_shape_bool` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-shape-bool)
+
+- `EuclidLatex.parse_document_shape_color` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-shape-color)
+
+- `EuclidLatex.parse_document_shape_dimension` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-shape-dimension)
+
+- `EuclidLatex.parse_document_shape_options` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-shape-options)
+
 - `main.parse_dust_particle_max_param` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-dust-particle-max-param)
+
+- `EuclidLatex.parse_large_operator_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-large-operator-atom)
+
+- `EuclidLatex.parse_latex` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-latex)
+
+- `EuclidLatex.parse_latex_document` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-latex-document)
+
+- `EuclidLatex.parse_mathbb_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-mathbb-atom)
+
+- `EuclidLatex.parse_mathbb_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-mathbb-command)
+
+- `EuclidLatex.parse_matrix_dims_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-matrix-dims-text)
+
+- `EuclidLatex.parse_matrix_environment` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-matrix-environment)
+
+- `EuclidLatex.parse_matrix_rows` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-matrix-rows)
+
+- `EuclidLatex.parse_optional_single_rune_index` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-optional-single-rune-index)
+
+- `EuclidLatex.parse_positive_int` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-positive-int)
 
 - `dynview.parse_positive_int` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-parse-positive-int)
 
+- `EuclidLatex.parse_required_group_as_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-required-group-as-text)
+
+- `EuclidLatex.parse_required_group_runs` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-required-group-runs)
+
+- `EuclidLatex.parse_runs_until_right` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-runs-until-right)
+
 - `main.parse_runtime_flag` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-runtime-flag)
+
+- `EuclidLatex.parse_script_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-script-text)
+
+- `EuclidLatex.parse_sequence` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-sequence)
 
 - `main.parse_short_disable_flag` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-disable-flag)
@@ -2630,6 +3002,21 @@
 - `main.parse_short_flags_param` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-flags-param)
 
+- `EuclidLatex.parse_special_text_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-special-text-command)
+
+- `EuclidLatex.parse_sqrt_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-sqrt-run)
+
+- `EuclidLatex.parse_stretch_delimiter_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-stretch-delimiter-run)
+
+- `EuclidLatex.parse_stretch_delimiter_token` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-stretch-delimiter-token)
+
+- `EuclidLatex.parse_structured_math_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-structured-math-command)
+
 - `files.parse_tar_entry_metadata` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-parse-tar-entry-metadata)
 
@@ -2639,14 +3026,41 @@
 - `files.parse_tar_octal_i64` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-parse-tar-octal-i64)
 
+- `EuclidLatex.parse_text_operator_atom` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-text-operator-atom)
+
+- `EuclidLatex.parse_unicode_command` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-unicode-command)
+
 - `main.parse_window_flag` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-window-flag)
 
 - `particles.particle_random_u32` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-particle-random-u32)
 
+- `EuclidLatex.payload_for_non_script_segment` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-payload-for-non-script-segment)
+
+- `EuclidLatex.payload_op_accepts_scripts` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-payload-op-accepts-scripts)
+
+- `EuclidLatex.payload_op_with_script` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-payload-op-with-script)
+
 - `ui_dynview.pie_point` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-pie-point)
+
+- `EuclidLatex.plain_text_for_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-plain-text-for-payload)
+
+- `EuclidLatex.plain_text_for_program` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-plain-text-for-program)
+
+- `EuclidLatex.plain_text_for_recursive_payload` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-plain-text-for-recursive-payload)
+
+- `EuclidLatex.plain_text_for_runs` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-plain-text-for-runs)
 
 - `view.plane_signed_distance` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-plane-signed-distance)
@@ -2696,6 +3110,9 @@
 - `files.prepare_unpack_directory` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-prepare-unpack-directory)
 
+- `EuclidLatex.prime_latex!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-prime-latex)
+
 - `main.print_command_line_help` (`procedure`)
   [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-print-command-line-help)
 
@@ -2711,6 +3128,9 @@
 - `view.project_to_floor_shadow` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-project-to-floor-shadow)
 
+- `EuclidLatex.prune_cache!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-prune-cache)
+
 - `bridge.publish_available_animation_tick` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-publish-available-animation-tick)
 
@@ -2719,6 +3139,12 @@
 
 - `bridge.publish_julia_interface_reload` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-publish-julia-interface-reload)
+
+- `EuclidLatex.push_document_line_break!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-push-document-line-break)
+
+- `EuclidLatex.push_document_text!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-push-document-text)
 
 - `particles.push_dust_away_from_xy` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-push-dust-away-from-xy)
@@ -2741,8 +3167,20 @@
 - `bridge.push_dust_if_floor_crossing` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-push-dust-if-floor-crossing)
 
+- `EuclidLatex.push_matrix_cell!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-push-matrix-cell)
+
+- `EuclidLatex.push_matrix_row!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-push-matrix-row)
+
+- `EuclidLatex.push_script_fallback_payload!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-push-script-fallback-payload)
+
 - `dynview.radical_lead_width` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-radical-lead-width)
+
+- `EuclidLatex.radical_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-radical-payload-op)
 
 - `dynview.radical_root_low_offset` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-radical-root-low-offset)
@@ -2756,8 +3194,14 @@
 - `particles.random_i32_range` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-random-i32-range)
 
+- `EuclidLatex.read_command_token` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-read-command-token)
+
 - `files.read_tar_header` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-read-tar-header)
+
+- `EuclidLatex.read_text_token` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-read-text-token)
 
 - `OdinJuliaBridge.rebuild_child_count` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-rebuild-child-count)
@@ -2867,6 +3311,30 @@
 - `EuclidRepl.render_transform_spec!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-render-transform-spec)
 
+- `EuclidLatex.replay_document_display_math!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-display-math)
+
+- `EuclidLatex.replay_document_filled_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-filled-shape)
+
+- `EuclidLatex.replay_document_outline_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-outline-shape)
+
+- `EuclidLatex.replay_document_run!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-run)
+
+- `EuclidLatex.replay_document_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-shape)
+
+- `EuclidLatex.replay_emit_document!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-emit-document)
+
+- `EuclidLatex.replay_emit_math_block!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-emit-math-block)
+
+- `EuclidLatex.replay_emit_program!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-emit-program)
+
 - `ui.request_scratchpad_completion` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-request-scratchpad-completion)
 
@@ -2918,11 +3386,17 @@
 - `bridge.resolve_base_module` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-base-module)
 
+- `EuclidLatex.resolve_cache_entry` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-resolve-cache-entry)
+
 - `shapes.resolve_constraint_first_child` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-resolve-constraint-first-child)
 
 - `shapes.resolve_constraint_targets` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-resolve-constraint-targets)
+
+- `EuclidLatex.resolve_document_text_color` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-resolve-document-text-color)
 
 - `particles.resolve_dust_collisions` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-resolve-dust-collisions)
@@ -2992,6 +3466,9 @@
 
 - `EuclidRepl.run_active_job_frame!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-run-active-job-frame)
+
+- `EuclidLatex.run_has_no_content` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-run-has-no-content)
 
 - `view.run_parallel_frame_preparation` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-run-parallel-frame-preparation)
@@ -3101,6 +3578,9 @@
 - `dynview.script_draw_offsets` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-script-draw-offsets)
 
+- `EuclidLatex.script_payload_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-script-payload-text)
+
 - `dynview.script_visual_padding` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-script-visual-padding)
 
@@ -3142,6 +3622,9 @@
 
 - `bridge.select_default_animation` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-select-default-animation)
+
+- `EuclidLatex.serialize_matrix_like_run` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-serialize-matrix-like-run)
 
 - `OdinJuliaBridge.set_animation_meta` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-set-animation-meta)
@@ -3314,6 +3797,9 @@
 - `bridge.simulate_drawing_sound` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-simulate-drawing-sound)
 
+- `EuclidLatex.skip_environment_body!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-skip-environment-body)
+
 - `files.slice_tar_entry_data` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-slice-tar-entry-data)
 
@@ -3404,11 +3890,20 @@
 - `bridge.store_scratchpad_async_result` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-store-scratchpad-async-result)
 
+- `EuclidLatex.stretch_delimiter_payload_op` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-stretch-delimiter-payload-op)
+
 - `dynview.stretch_delimiter_side_padding` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-stretch-delimiter-side-padding)
 
+- `EuclidLatex.stretch_delimiter_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-stretch-delimiter-text)
+
 - `dynview.stretch_delimiter_width` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-stretch-delimiter-width)
+
+- `EuclidLatex.stretch_right_delimiter` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-stretch-right-delimiter)
 
 - `dynview.style_ascent_descent` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-style-ascent-descent)
@@ -3484,6 +3979,9 @@
 
 - `bridge.to_u8` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-to-u8)
+
+- `EuclidLatex.tokenize_latex` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-tokenize-latex)
 
 - `view.tool_plane_side` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-tool-plane-side)
@@ -3562,6 +4060,21 @@
 
 - `audio.trigger_hit_sound` (`procedure`)
   [Reference](Code-Odin-audio#symbol-odin-odin-src-audio-procedure-trigger-hit-sound)
+
+- `EuclidLatex.trim_leading_matrix_newline_whitespace` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-trim-leading-matrix-newline-whitespace)
+
+- `EuclidLatex.trim_matrix_cell_edge_whitespace` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-trim-matrix-cell-edge-whitespace)
+
+- `EuclidLatex.trim_matrix_cell_first_edge!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-trim-matrix-cell-first-edge)
+
+- `EuclidLatex.trim_matrix_cell_last_edge!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-trim-matrix-cell-last-edge)
+
+- `EuclidLatex.trim_matrix_cell_start_token!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-trim-matrix-cell-start-token)
 
 - `files.trim_tar_field` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-trim-tar-field)
@@ -3650,6 +4163,9 @@
 - `bridge.update_running_animations` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-update-running-animations)
 
+- `EuclidLatex.valid_matrix_payload_text` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-valid-matrix-payload-text)
+
 - `bridge.valid_scene_point_index` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-valid-scene-point-index)
 
@@ -3718,6 +4234,9 @@
 
 - `ui.walk_draw_tree_roots` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-walk-draw-tree-roots)
+
+- `EuclidLatex.whole_math_source` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-whole-math-source)
 
 - `ui_dynview.wrap_if_full` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-wrap-if-full)

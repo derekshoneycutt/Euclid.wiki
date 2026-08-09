@@ -2,11 +2,11 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin)
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a8
 init_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L39)
 
 Initialize the chalk stream and start playback.
 
@@ -34,7 +34,7 @@ Notes:
 register_compass_tip1_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L87)
 
 Record the first compass tip's latest position for the next audio update.
 
@@ -50,7 +50,7 @@ Notes:
 register_compass_tip2_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L105)
 
 Record the second compass tip's latest position for the next audio update.
 
@@ -66,7 +66,7 @@ Notes:
 register_pen_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L69)
 
 Record the pen tip's latest position for the next audio update.
 
@@ -82,7 +82,7 @@ Notes:
 register_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, previous_pos: ^Vector3, has_previous: ^bool, previous_contact: ^bool, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L138)
 
 Track the largest contact speed seen from one tool tip stream.
 
@@ -98,7 +98,7 @@ Notes:
 shutdown_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L55)
 
 Tear down the chalk stream and clear its initialized state.
 
@@ -114,7 +114,7 @@ Notes:
 trigger_hit_sound :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L122)
 
 Raise a brief hit envelope when a tool tip touches the floor plane.
 
@@ -129,7 +129,7 @@ Notes:
 update_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d373dd69a89b39fa60d5978280885f92673c66d/src/audio/chalk.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/6542857d01d35a1091b9b5d8eeec20007edd5c85/src/audio/chalk.odin#L173)
 
 Drain processed audio buffers and write the next chalk synth frame.
 
