@@ -54,7 +54,7 @@ caching. Rendering remains host-owned and is reached through the Odin-Julia brid
 
 ## Source Files
 
-- [`src/julia/latex.jl`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl)
+- [`src/julia/latex.jl`](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl)
 
 ## Constants
 
@@ -63,10 +63,10 @@ caching. Rendering remains host-owned and is reached through the Odin-Julia brid
 ### `PARSER_GRAMMAR_VERSION`
 
 ```julia
-const PARSER_GRAMMAR_VERSION = Int32(15)
+const PARSER_GRAMMAR_VERSION = Int32(16)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L31)
 
 
 
@@ -80,7 +80,7 @@ const PARSER_GRAMMAR_VERSION = Int32(15)
 accent_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2801)
 
 Return one recursive accent payload op from one structured run.
 
@@ -92,7 +92,7 @@ Return one recursive accent payload op from one structured run.
 accent_with_script_suffix(base::String, sup::String, sub::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1785)
 
 Append optional canonical script suffixes to a base segment string.
 
@@ -104,7 +104,7 @@ Append optional canonical script suffixes to a base segment string.
 append_math_block_blob!(io::IOBuffer, text::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3048)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3096)
 
 Append one string to a shared math-block blob and return byte offset/length.
 
@@ -116,7 +116,7 @@ Append one string to a shared math-block blob and return byte offset/length.
 array_preamble_is_valid(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L983)
 
 Validate normalized array preamble symbols for phase-1 `l/c/r` support.
 
@@ -128,7 +128,7 @@ Validate normalized array preamble symbols for phase-1 `l/c/r` support.
 atom_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2764)
 
 Return one atom payload op from one normalized atom run.
 
@@ -140,7 +140,7 @@ Return one atom payload op from one normalized atom run.
 bridge_delimiter_kind(delimiter::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1842)
 
 Map delimiter token text to bridge delimiter kind constants.
 
@@ -161,7 +161,7 @@ bridge_math_block_payload(
     mathbb_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3081)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3129)
 
 Encode one recursive payload program as recursive bridge ops plus shared text blob.
 
@@ -180,7 +180,7 @@ bridge_math_payload_op(
     mathbb_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2964)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3012)
 
 Build one bridge math op payload from one recursive payload op.
 
@@ -197,7 +197,7 @@ bridge_math_payload_preorder(
     mathbb_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3056)
 
 Flatten recursive payload ops into preorder bridge ops and return direct child count.
 
@@ -209,7 +209,7 @@ Flatten recursive payload ops into preorder bridge ops and return direct child c
 cache_max_entries()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L525)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L533)
 
 Return hard cache-entry limit used for automatic eviction.
 
@@ -221,7 +221,7 @@ Return hard cache-entry limit used for automatic eviction.
 cache_order_remove_key!(key::Tuple{String, Int32, Int32})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L536)
 
 Drop one cached key from insertion-order bookkeeping if present.
 
@@ -233,7 +233,7 @@ Drop one cached key from insertion-order bookkeeping if present.
 cache_order_touch_key!(key::Tuple{String, Int32, Int32})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L537)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L545)
 
 Mark one cache key as most recently inserted/resolved.
 
@@ -245,7 +245,7 @@ Mark one cache key as most recently inserted/resolved.
 cache_size()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L530)
 
 Return current cache entry count.
 
@@ -257,7 +257,7 @@ Return current cache entry count.
 can_merge_adjacent_atom_runs(prev::LatexRun, run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1738)
 
 Return true when two atom runs can be merged into one normalized atom run.
 
@@ -269,7 +269,7 @@ Return true when two atom runs can be merged into one normalized atom run.
 classify_latex_mode(source::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2001)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2046)
 
 Return the best initial mode estimate for one `text/latex` fragment.
 
@@ -281,7 +281,7 @@ Return the best initial mode estimate for one `text/latex` fragment.
 clear_cache!()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L523)
 
 Clear all cached parse/compile entries.
 
@@ -293,7 +293,7 @@ Clear all cached parse/compile entries.
 command_to_text_operator(command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1652)
 
 Convert one LaTeX operator command name to its upright text form.
 
@@ -305,7 +305,7 @@ Convert one LaTeX operator command name to its upright text form.
 compile_emit_program(runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1884)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1929)
 
 Compile normalized runs to the recursive payload representation.
 
@@ -317,9 +317,21 @@ Compile normalized runs to the recursive payload representation.
 compiled_program_for(source::AbstractString; style_profile::Integer=DEFAULT_STYLE_PROFILE)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1961)
 
 Return compiled emit program for one latex input string.
+
+<a id="symbol-julia-EuclidLatex-function-consume-command-delimiter-whitespace"></a>
+
+### `consume_command_delimiter_whitespace!`
+
+```julia
+consume_command_delimiter_whitespace!(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L699)
+
+Consume one command-delimiter whitespace run from the next text token.
 
 <a id="symbol-julia-EuclidLatex-function-consume-document-color-name"></a>
 
@@ -329,7 +341,7 @@ Return compiled emit program for one latex input string.
 consume_document_color_name!(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2080)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2125)
 
 Consume one required braced textcolor name at the parser cursor.
 
@@ -344,7 +356,7 @@ consume_document_forced_break!(
     command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2423)
 
 Consume one forced line-break command and its attached source whitespace.
 
@@ -356,7 +368,7 @@ Consume one forced line-break command and its attached source whitespace.
 consume_document_math!(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2153)
 
 Read a delimited math fragment and its document run kind at the parser cursor.
 
@@ -371,7 +383,7 @@ consume_document_math_run!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2435)
 
 Consume one inline or display math fragment into a document run.
 
@@ -387,7 +399,7 @@ consume_document_newlines!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2171)
 
 Consume document whitespace beginning with a source newline.
 
@@ -403,7 +415,7 @@ consume_document_prose_or_break!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2450)
 
 Consume document prose, newlines, or one forced line-break command.
 
@@ -419,7 +431,7 @@ consume_document_run!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2468)
 
 Parse and append one document run at the current cursor.
 
@@ -437,7 +449,7 @@ consume_document_shape!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2381)
 
 Consume one Euclid inline-shape command into a structured document run.
 
@@ -449,7 +461,7 @@ Consume one Euclid inline-shape command into a structured document run.
 consume_document_shape_options!(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2293)
 
 Read one optional bracketed shape-option payload.
 
@@ -466,7 +478,7 @@ consume_document_style!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2218)
 
 Consume one recognized styled command and append its flattened child runs.
 
@@ -482,7 +494,7 @@ consume_document_text!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2195)
 
 Consume plain document text up to the next syntax character.
 
@@ -498,7 +510,7 @@ consume_document_textcolor!(
     inherited::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2233)
 
 Consume a textcolor command while inheriting unresolved names from context.
 
@@ -510,7 +522,7 @@ Consume a textcolor command while inheriting unresolved names from context.
 consume_forced_break_whitespace!(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2410)
 
 Consume source whitespace attached to one forced line-break command.
 
@@ -522,7 +534,7 @@ Consume source whitespace attached to one forced line-break command.
 consume_matrix_cell_separator!(token::LatexToken, idx::Base.RefValue{Int}, row_cells::Vector{Vector{LatexRun}}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1211)
 
 Consume one matrix cell separator token (`&`) when present.
 
@@ -542,7 +554,7 @@ consume_matrix_environment_end!(
     pending_row_break::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1242)
 
 Consume one matrix environment end marker and finalize builders when valid.
 
@@ -559,7 +571,7 @@ consume_matrix_row_separator!(
     cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1221)
 
 Consume one matrix row separator token (`\`) when present.
 
@@ -571,7 +583,7 @@ Consume one matrix row separator token (`\`) when present.
 consume_script_payload!(payloads::Vector{MathPayloadOp}, run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2985)
 
 Append one script run to prior payload when possible, otherwise append fallback payload.
 
@@ -583,7 +595,7 @@ Append one script run to prior payload when possible, otherwise append fallback 
 consume_scripts!(runs::Vector{LatexRun}, tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1615)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1660)
 
 Consume trailing super/subscript tokens and append mapped script runs.
 
@@ -595,7 +607,7 @@ Consume trailing super/subscript tokens and append mapped script runs.
 consume_single_script_text_token!(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1659)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1704)
 
 Consume exactly one character from a plain-text token for unbraced scripts.
 
@@ -607,7 +619,7 @@ Consume exactly one character from a plain-text token for unbraced scripts.
 document_command_matches(parser::LatexDocumentParser, command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2252)
 
 Return true when a complete command name begins at the parser cursor.
 
@@ -619,7 +631,7 @@ Return true when a complete command name begins at the parser cursor.
 document_math_delimiters(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2092)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2137)
 
 Return delimiters and document run kind for math at the parser cursor.
 
@@ -631,7 +643,7 @@ Return delimiters and document run kind for math at the parser cursor.
 document_math_starts_at_cursor(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2147)
 
 Return true when the document parser is at a supported math opener.
 
@@ -643,7 +655,7 @@ Return true when the document parser is at a supported math opener.
 document_run_style_id(run::LatexDocumentRun, text_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2518)
 
 Return the bridge style id for one flat document text run.
 
@@ -655,7 +667,7 @@ Return the bridge style id for one flat document text run.
 document_shape_allowed_options(kind::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2328)
 
 Return the allowed option names for one Euclid shape kind.
 
@@ -667,7 +679,7 @@ Return the allowed option names for one Euclid shape kind.
 document_shape_command(parser::LatexDocumentParser)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2259)
 
 Return the recognized Euclid inline-shape command at the parser cursor.
 
@@ -680,7 +692,7 @@ document_shape_option_bool(
     options::Dict{String,String}, key::String, default::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2352)
 
 Resolve one optional shape boolean.
 
@@ -692,7 +704,7 @@ Resolve one optional shape boolean.
 document_shape_option_color(options::Dict{String,String})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2337)
 
 Resolve one optional shape color and report whether it is valid.
 
@@ -705,7 +717,7 @@ document_shape_option_dimension(
     options::Dict{String,String}, key::String, default::Float32)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2344)
 
 Resolve one optional positive shape dimension.
 
@@ -717,7 +729,7 @@ Resolve one optional positive shape dimension.
 document_shape_payload(kind::Symbol, options::Dict{String,String})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2367)
 
 Build one validated Euclid shape payload from parsed options.
 
@@ -729,7 +741,7 @@ Build one validated Euclid shape payload from parsed options.
 document_shape_width_rule(kind::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2360)
 
 Return the width option name and default for one shape kind.
 
@@ -741,7 +753,7 @@ Return the width option name and default for one shape kind.
 document_style_command(parser::LatexDocumentParser, font_flags::Int32)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2051)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2096)
 
 Return a recognized styled-document command and its accumulated flag.
 
@@ -763,7 +775,7 @@ emit_latex_dynview!(
         OdinJuliaBridge.BRIDGE_DYNVIEW_FONT_FLAG_REGULAR))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3215)
 
 Emit one latex string as a standalone dynview block with fallback copy payload.
 
@@ -781,7 +793,7 @@ emit_latex_view_text!(
     text_style::Integer=OdinJuliaBridge.BRIDGE_DYNVIEW_STYLE_OUTPUT)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2624)
 
 Attempt whole-fragment LaTeX dynview emission and always return the supplied fallback.
 
@@ -793,7 +805,7 @@ Attempt whole-fragment LaTeX dynview emission and always return the supplied fal
 format_script_token(marker::Symbol, script_text::String, was_grouped::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1680)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1725)
 
 Format script suffix text without Unicode conversion for phase-1 behavior.
 
@@ -805,7 +817,7 @@ Format script suffix text without Unicode conversion for phase-1 behavior.
 fraction_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2789)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2837)
 
 Return one recursive fraction payload op from one structured run.
 
@@ -817,7 +829,7 @@ Return one recursive fraction payload op from one structured run.
 fraction_text(numerator::String, denominator::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1757)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1802)
 
 Build canonical fraction text from numerator/denominator strings.
 
@@ -829,7 +841,7 @@ Build canonical fraction text from numerator/denominator strings.
 grouped_parent_with_script_suffix(parent::String, sup::String, sub::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1797)
 
 Append scripts to a grouped parent payload for recursive script wrappers.
 
@@ -841,7 +853,7 @@ Append scripts to a grouped parent payload for recursive script wrappers.
 index_after_horizontal_whitespace(source::String, start::Int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2401)
 
 Return the first source index after contiguous horizontal whitespace.
 
@@ -853,7 +865,7 @@ Return the first source index after contiguous horizontal whitespace.
 invalidate_cache_for_grammar!(grammar_version::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L596)
 
 Drop all cached entries for one parser grammar version id.
 
@@ -865,7 +877,7 @@ Drop all cached entries for one parser grammar version id.
 invalidate_cache_for_source!(source::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L562)
 
 Drop all cached entries for one exact source string.
 
@@ -877,9 +889,21 @@ Drop all cached entries for one exact source string.
 invalidate_cache_for_style!(style_profile::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L579)
 
 Drop all cached entries for one style-profile id.
+
+<a id="symbol-julia-EuclidLatex-function-is-ascii-space-char"></a>
+
+### `is_ascii_space_char`
+
+```julia
+is_ascii_space_char(c::Char)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L693)
+
+Return true when one char is ASCII horizontal/vertical whitespace.
 
 <a id="symbol-julia-EuclidLatex-function-is-leading-matrix-row-whitespace"></a>
 
@@ -889,7 +913,7 @@ Drop all cached entries for one style-profile id.
 is_leading_matrix_row_whitespace(token::LatexToken, row_cells::Vector{Vector{LatexRun}}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1200)
 
 Return true when token is ignorable whitespace before the first cell in one row.
 
@@ -901,7 +925,7 @@ Return true when token is ignorable whitespace before the first cell in one row.
 is_matrix_like_environment(env_name::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L923)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L968)
 
 Return true when one environment name is matrix-like and supported.
 
@@ -913,7 +937,7 @@ Return true when one environment name is matrix-like and supported.
 is_plain_math_atom(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1037)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1082)
 
 Return true when run is one plain math atom with no structured children.
 
@@ -925,7 +949,7 @@ Return true when run is one plain math atom with no structured children.
 is_script_segment(segment::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2934)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2982)
 
 Return true when this segment is one of the script marker segments.
 
@@ -937,7 +961,7 @@ Return true when this segment is one of the script marker segments.
 is_text_token_stop_char(c::Char)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L690)
 
 Read one plain-text token until the next control/syntax character.
 
@@ -949,7 +973,7 @@ Read one plain-text token until the next control/syntax character.
 large_operator_command_text(kind::Int32)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1825)
 
 Map large-operator kind code to canonical LaTeX command text.
 
@@ -961,7 +985,7 @@ Map large-operator kind code to canonical LaTeX command text.
 large_operator_with_limits(base::String, sup::String, sub::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1768)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1813)
 
 Append display-style lower/upper limits in canonical LaTeX order for large operators.
 
@@ -973,7 +997,7 @@ Append display-style lower/upper limits in canonical LaTeX order for large opera
 latex_array_run(rows::Int, cols::Int, cells::Vector{LatexRun}, preamble::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L519)
 
 Return one array run payload with row/column metadata and normalized alignment preamble.
 
@@ -985,7 +1009,7 @@ Return one array run payload with row/column metadata and normalized alignment p
 latex_atom_run(text::String, role::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L481)
 
 Return one normal atom run payload.
 
@@ -997,7 +1021,7 @@ Return one normal atom run payload.
 latex_fraction_run(numerator_children::Vector{LatexRun}, denominator_children::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L500)
 
 Return one fraction run payload with numerator and denominator child runs.
 
@@ -1009,7 +1033,7 @@ Return one fraction run payload with numerator and denominator child runs.
 latex_matrix_cell_run(children::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L511)
 
 Return one matrix-cell run payload wrapping child runs for a single cell.
 
@@ -1021,7 +1045,7 @@ Return one matrix-cell run payload wrapping child runs for a single cell.
 latex_matrix_run(rows::Int, cols::Int, cells::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L515)
 
 Return one matrix run payload with row/column metadata and row-major cell runs.
 
@@ -1033,7 +1057,7 @@ Return one matrix run payload with row/column metadata and row-major cell runs.
 latex_overline_run(children::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L490)
 
 Return one overline accent run payload.
 
@@ -1045,7 +1069,7 @@ Return one overline accent run payload.
 latex_run_non_matrix_text(run::LatexRun, child_text::String, secondary_child_text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1540)
 
 Serialize one non-matrix run segment into deterministic plain-text LaTeX form.
 
@@ -1057,7 +1081,7 @@ Serialize one non-matrix run segment into deterministic plain-text LaTeX form.
 latex_run_serialized_text(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1566)
 
 Serialize one semantic run back into deterministic plain-text LaTeX form.
 
@@ -1069,7 +1093,7 @@ Serialize one semantic run back into deterministic plain-text LaTeX form.
 latex_source_atom_text(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1982)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2027)
 
 Return the canonical source text for one payload atom, preserving mathbb styling when known.
 
@@ -1081,7 +1105,7 @@ Return the canonical source text for one payload atom, preserving mathbb styling
 latex_source_for_payload(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1967)
 
 Render one recursive payload op to canonical LaTeX-ish source.
 
@@ -1093,7 +1117,7 @@ Render one recursive payload op to canonical LaTeX-ish source.
 latex_source_for_program(program::Vector{MathPayloadOp})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1932)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1977)
 
 Render one recursive program back to canonical LaTeX-ish source.
 
@@ -1105,7 +1129,7 @@ Render one recursive program back to canonical LaTeX-ish source.
 latex_source_for_recursive_payload(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1844)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1889)
 
 Render one recursive non-script payload op to canonical LaTeX-ish source.
 
@@ -1117,7 +1141,7 @@ Render one recursive non-script payload op to canonical LaTeX-ish source.
 latex_sqrt_run(children::Vector{LatexRun}, index_text::AbstractString="")
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L496)
 
 Return one square-root radical run payload.
 
@@ -1129,7 +1153,7 @@ Return one square-root radical run payload.
 latex_stretch_delimiter_run(left::String, right::String, children::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L504)
 
 Return one stretch-delimiter run payload with left/right delimiters and inner runs.
 
@@ -1141,7 +1165,7 @@ Return one stretch-delimiter run payload with left/right delimiters and inner ru
 latex_sub_run(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L487)
 
 Return one subscript script-segment run payload.
 
@@ -1153,7 +1177,7 @@ Return one subscript script-segment run payload.
 latex_sup_run(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L484)
 
 Return one superscript script-segment run payload.
 
@@ -1165,7 +1189,7 @@ Return one superscript script-segment run payload.
 latex_to_plain_text(source::AbstractString; style_profile::Integer=DEFAULT_STYLE_PROFILE)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1995)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2040)
 
 Resolve latex input to plain Unicode/text fallback.
 
@@ -1177,7 +1201,7 @@ Resolve latex input to plain Unicode/text fallback.
 latex_underline_run(children::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L493)
 
 Return one underline accent run payload.
 
@@ -1189,7 +1213,7 @@ Return one underline accent run payload.
 math_block_mode_codes(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3056)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3104)
 
 Return bridge accent/radical mode codes for one payload op.
 
@@ -1201,7 +1225,7 @@ Return bridge accent/radical mode codes for one payload op.
 math_payload_ops_for_runs(runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2947)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2995)
 
 Build recursive payload ops from normalized runs without flattening structured children.
 
@@ -1213,7 +1237,7 @@ Build recursive payload ops from normalized runs without flattening structured c
 math_payload_style_id(kind::Int32, role::Symbol, text_style::Integer, math_style::Integer, mathbb_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2678)
 
 Resolve bridge style id from payload role and kind.
 
@@ -1225,7 +1249,7 @@ Resolve bridge style id from payload role and kind.
 matrix_builders_empty(row_cells::Vector{Vector{LatexRun}}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1197)
 
 Return true when current matrix builders have no active row/cell content.
 
@@ -1237,7 +1261,7 @@ Return true when current matrix builders have no active row/cell content.
 matrix_cell_payload_op(cell_run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2826)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2874)
 
 Return one matrix-cell payload op with cell children wrapped into one root payload.
 
@@ -1249,7 +1273,7 @@ Return one matrix-cell payload op with cell children wrapped into one root paylo
 matrix_dims_text(rows::Int, cols::Int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L508)
 
 Return compact matrix dimension text for one matrix run.
 
@@ -1264,7 +1288,7 @@ matrix_environment_metadata_ok(
     matrix_rows::Vector{Vector{Vector{LatexRun}}})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L982)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1027)
 
 Return true when matrix-like environment metadata is compatible with parsed cell shape.
 
@@ -1281,7 +1305,7 @@ matrix_environment_run(
     array_preamble::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1000)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1045)
 
 Return one matrix-like semantic run for parsed environment name and cells.
 
@@ -1293,7 +1317,7 @@ Return one matrix-like semantic run for parsed environment name and cells.
 matrix_like_env_metadata(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1516)
 
 Return canonical environment metadata for one matrix-like run.
 
@@ -1305,7 +1329,7 @@ Return canonical environment metadata for one matrix-like run.
 matrix_parse_fallback()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L965)
 
 Return fallback atom used when environment parsing fails.
 
@@ -1317,7 +1341,7 @@ Return fallback atom used when environment parsing fails.
 matrix_payload_fallback_text(op::MathPayloadOp, cell_text_fn::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1831)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1876)
 
 Render matrix payload fallback text preserving original source shape when available.
 
@@ -1329,7 +1353,7 @@ Render matrix payload fallback text preserving original source shape when availa
 matrix_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2862)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2910)
 
 Return one recursive matrix payload op from one structured run.
 
@@ -1341,7 +1365,7 @@ Return one recursive matrix payload op from one structured run.
 matrix_payload_text(rows::Int, cols::Int, children::Vector{MathPayloadOp}, cell_text_fn::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1800)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1845)
 
 Render one recursive matrix payload op to canonical LaTeX-ish source.
 
@@ -1353,7 +1377,7 @@ Render one recursive matrix payload op to canonical LaTeX-ish source.
 matrix_rows_valid(matrix_rows::Vector{Vector{Vector{LatexRun}}})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1337)
 
 Return true when all matrix rows are non-empty and have equal column counts.
 
@@ -1365,7 +1389,7 @@ Return true when all matrix rows are non-empty and have equal column counts.
 matrix_serialized_text(rows::Int, cols::Int, cells::Vector{LatexRun}, env_name::String, preamble::String="")
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1490)
 
 Serialize one matrix-like semantic run back into deterministic plain-text LaTeX form.
 
@@ -1377,9 +1401,21 @@ Serialize one matrix-like semantic run back into deterministic plain-text LaTeX 
 normalize_array_preamble_text(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L927)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L972)
 
 Normalize one array alignment preamble by removing all whitespace.
+
+<a id="symbol-julia-EuclidLatex-function-normalize-text-whitespace"></a>
+
+### `normalize_text_whitespace`
+
+```julia
+normalize_text_whitespace(text::AbstractString)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L696)
+
+Normalize plain-text token spacing markers to Unicode output text.
 
 <a id="symbol-julia-EuclidLatex-function-parse-array-alignment-preamble"></a>
 
@@ -1389,7 +1425,7 @@ Normalize one array alignment preamble by removing all whitespace.
 parse_array_alignment_preamble(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L998)
 
 Parse and validate one required `{...}` array alignment preamble.
 
@@ -1401,7 +1437,7 @@ Parse and validate one required `{...}` array alignment preamble.
 parse_atom(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L774)
 
 Parse one atom token into a semantic run list.
 
@@ -1416,7 +1452,7 @@ parse_command_atom(
     idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L790)
 
 Parse one command token into a semantic run list.
 
@@ -1432,7 +1468,7 @@ parse_document_sequence!(
     stop_on_rbrace::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2440)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2488)
 
 Parse document runs recursively until source end or one closing brace.
 
@@ -1444,7 +1480,7 @@ Parse document runs recursively until source end or one closing brace.
 parse_document_shape_bool(text::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2274)
 
 Parse one strict shape boolean value.
 
@@ -1456,7 +1492,7 @@ Parse one strict shape boolean value.
 parse_document_shape_color(text::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2282)
 
 Parse one optional shape color through the bridge color vocabulary.
 
@@ -1468,7 +1504,7 @@ Parse one optional shape color through the bridge color vocabulary.
 parse_document_shape_dimension(text::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2268)
 
 Parse one finite positive shape dimension.
 
@@ -1480,7 +1516,7 @@ Parse one finite positive shape dimension.
 parse_document_shape_options(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2306)
 
 Parse comma-separated shape options while rejecting empty and duplicate keys.
 
@@ -1492,7 +1528,7 @@ Parse comma-separated shape options while rejecting empty and duplicate keys.
 parse_large_operator_atom(command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L833)
 
 Parse display-style large operators that accept stacked upper/lower limits.
 
@@ -1504,7 +1540,7 @@ Parse display-style large operators that accept stacked upper/lower limits.
 parse_latex(source::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L702)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L743)
 
 Parse latex into semantic text/math runs for phase-1 emission.
 
@@ -1516,7 +1552,7 @@ Parse latex into semantic text/math runs for phase-1 emission.
 parse_latex_document(source::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2507)
 
 Parse the supported document-mode LaTeX subset, returning `nothing` on failure.
 
@@ -1531,7 +1567,7 @@ parse_mathbb_atom(
     idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L824)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L869)
 
 Parse `\mathbb{...}` commands into Unicode set glyphs when mapped.
 
@@ -1543,7 +1579,7 @@ Parse `\mathbb{...}` commands into Unicode set glyphs when mapped.
 parse_mathbb_command(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1638)
 
 Parse `\mathbb{...}` content and map A-Z to Unicode double-struck glyphs.
 
@@ -1555,7 +1591,7 @@ Parse `\mathbb{...}` content and map A-Z to Unicode double-struck glyphs.
 parse_matrix_dims_text(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L908)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L953)
 
 Parse compact matrix dimension text (`rows,cols`) into `(rows, cols, valid)`.
 
@@ -1567,7 +1603,7 @@ Parse compact matrix dimension text (`rows,cols`) into `(rows, cols, valid)`.
 parse_matrix_environment(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1357)
 
 Parse one matrix-like `\begin{...}` environment into a matrix-compatible run.
 
@@ -1579,7 +1615,7 @@ Parse one matrix-like `\begin{...}` environment into a matrix-compatible run.
 parse_matrix_rows(tokens::Vector{LatexToken}, idx::Base.RefValue{Int}, env_name::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1271)
 
 Parse matrix-like cell grid rows until matching `\end{...}` and return row-major rows/cells.
 
@@ -1591,7 +1627,7 @@ Parse matrix-like cell grid rows until matching `\end{...}` and return row-major
 parse_optional_single_rune_index(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1590)
 
 Parse optional `[n]` index text and accept only one rune in this phase.
 
@@ -1603,7 +1639,7 @@ Parse optional `[n]` index text and accept only one rune in this phase.
 parse_positive_int(text::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L936)
 
 Parse positive integer text, returning `(value, valid)` for matrix metadata fields.
 
@@ -1615,7 +1651,7 @@ Parse positive integer text, returning `(value, valid)` for matrix metadata fiel
 parse_required_group_as_text(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1632)
 
 Parse one required `{...}` group and return its flattened text.
 
@@ -1627,7 +1663,7 @@ Parse one required `{...}` group and return its flattened text.
 parse_required_group_runs(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1622)
 
 Parse one required `{...}` group and return semantic child runs.
 
@@ -1639,7 +1675,7 @@ Parse one required `{...}` group and return semantic child runs.
 parse_runs_until_right(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1444)
 
 Parse runs until a matching `\right` marker at current nesting depth.
 
@@ -1651,7 +1687,7 @@ Parse runs until a matching `\right` marker at current nesting depth.
 parse_script_text(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1684)
 
 Parse one script payload, either grouped (`{...}`) or single-atom.
 
@@ -1663,7 +1699,7 @@ Parse one script payload, either grouped (`{...}`) or single-atom.
 parse_sequence(tokens::Vector{LatexToken}, idx::Base.RefValue{Int}, stop_on_rbrace::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L751)
 
 Parse a token sequence, optionally stopping at a closing brace token.
 
@@ -1678,7 +1714,7 @@ parse_special_text_command(
     idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L847)
 
 Parse special command forms that produce plain text runs.
 
@@ -1690,7 +1726,7 @@ Parse special command forms that produce plain text runs.
 parse_sqrt_run(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1583)
 
 Parse one sqrt run with optional single-rune bracket index.
 
@@ -1702,7 +1738,7 @@ Parse one sqrt run with optional single-rune bracket index.
 parse_stretch_delimiter_run(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1469)
 
 Parse one `\left ... \right` expression and validate delimiter tokens.
 
@@ -1714,7 +1750,7 @@ Parse one `\left ... \right` expression and validate delimiter tokens.
 parse_stretch_delimiter_token(tokens::Vector{LatexToken}, idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1399)
 
 Parse one delimiter token after `\left` or `\right` and return canonical delimiter text.
 
@@ -1729,7 +1765,7 @@ parse_structured_math_command(
     idx::Base.RefValue{Int})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L896)
 
 Parse structured math commands that produce child-run nodes.
 
@@ -1741,7 +1777,7 @@ Parse structured math commands that produce child-run nodes.
 parse_text_operator_atom(command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L842)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L887)
 
 Parse upright text-operator commands.
 
@@ -1753,7 +1789,7 @@ Parse upright text-operator commands.
 parse_unicode_command(command::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L860)
 
 Parse direct Unicode command substitutions.
 
@@ -1765,7 +1801,7 @@ Parse direct Unicode command substitutions.
 payload_for_non_script_segment(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2959)
 
 Return recursive payload op for a non-script structured run, or nothing if none applies.
 
@@ -1777,7 +1813,7 @@ Return recursive payload op for a non-script structured run, or nothing if none 
 payload_op_accepts_scripts(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2692)
 
 Return true when one recursive payload op can host script attachments.
 
@@ -1789,7 +1825,7 @@ Return true when one recursive payload op can host script attachments.
 payload_op_with_script(op::MathPayloadOp, segment::Symbol, script_token::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2704)
 
 Lift one payload op into a script-attach payload and set one script field.
 
@@ -1801,7 +1837,7 @@ Lift one payload op into a script-attach payload and set one script field.
 plain_text_for_payload(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1973)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2018)
 
 Render one recursive payload op to plain-text fallback form.
 
@@ -1813,7 +1849,7 @@ Render one recursive payload op to plain-text fallback form.
 plain_text_for_program(program::Vector{MathPayloadOp})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1990)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2035)
 
 Render one recursive program to a plain-text fallback payload.
 
@@ -1825,7 +1861,7 @@ Render one recursive program to a plain-text fallback payload.
 plain_text_for_recursive_payload(op::MathPayloadOp)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1982)
 
 Render one recursive payload op to plain-text fallback form.
 
@@ -1837,7 +1873,7 @@ Render one recursive payload op to plain-text fallback form.
 plain_text_for_runs(runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2759)
 
 Return one plain-text fallback string for a run vector.
 
@@ -1849,7 +1885,7 @@ Return one plain-text fallback string for a run vector.
 prime_latex!(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2653)
 
 Prime document parsing, math compilation, and dynview bridge emission before first display.
 
@@ -1861,7 +1897,7 @@ Prime document parsing, math compilation, and dynview bridge emission before fir
 prune_cache!(limit::Integer=PARSE_CACHE_MAX_ENTRIES)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L552)
 
 Trim cache entries so at most `limit` entries remain.
 
@@ -1873,7 +1909,7 @@ Trim cache entries so at most `limit` entries remain.
 push_document_line_break!(runs::Vector{LatexDocumentRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2042)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2087)
 
 Append one document line break, suppressing runs beyond a blank line.
 
@@ -1889,7 +1925,7 @@ push_document_text!(
     color::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2023)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2068)
 
 Append text while merging adjacent document runs with the same style and color.
 
@@ -1901,7 +1937,7 @@ Append text while merging adjacent document runs with the same style and color.
 push_matrix_cell!(row_cells::Vector{Vector{LatexRun}}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1075)
 
 Append one normalized matrix cell to the active matrix-row buffer.
 
@@ -1913,7 +1949,7 @@ Append one normalized matrix cell to the active matrix-row buffer.
 push_matrix_row!(matrix_rows::Vector{Vector{Vector{LatexRun}}}, row_cells::Vector{Vector{LatexRun}}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1190)
 
 Append one completed matrix row and reset row/cell builders.
 
@@ -1925,7 +1961,7 @@ Append one completed matrix row and reset row/cell builders.
 push_script_fallback_payload!(payloads::Vector{MathPayloadOp}, run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2942)
 
 Append one script payload op when no compatible prior payload exists.
 
@@ -1937,7 +1973,7 @@ Append one script payload op when no compatible prior payload exists.
 radical_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2819)
 
 Return one recursive radical payload op from one structured run.
 
@@ -1949,7 +1985,7 @@ Return one recursive radical payload op from one structured run.
 read_command_token(source::String, slash_i::Int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L669)
 
 Read one LaTeX command token beginning at a backslash byte index.
 
@@ -1961,7 +1997,7 @@ Read one LaTeX command token beginning at a backslash byte index.
 read_text_token(source::String, start_i::Int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L726)
 
 Read one plain-text token until the next control/syntax character.
 
@@ -1977,7 +2013,7 @@ replay_document_display_math!(
     text_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2526)
 
 Replay one display-math run with surrounding breaks when not already present.
 
@@ -1990,7 +2026,7 @@ replay_document_filled_shape!(
     state_ptr::Ptr{Cvoid}, shape::LatexDocumentShape, style_id::Int32)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2568)
 
 Replay one filled point, circle, or box shape.
 
@@ -2003,7 +2039,7 @@ replay_document_outline_shape!(
     state_ptr::Ptr{Cvoid}, shape::LatexDocumentShape, style_id::Int32)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2542)
 
 Replay one line or outline shape through the matching bridge primitive.
 
@@ -2015,7 +2051,7 @@ Replay one line or outline shape through the matching bridge primitive.
 replay_document_run!(state_ptr::Ptr{Cvoid}, runs::Vector{LatexDocumentRun}, i::Int, text_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2594)
 
 Replay one parsed document run into the currently open dynview block.
 
@@ -2028,7 +2064,7 @@ replay_document_shape!(
     state_ptr::Ptr{Cvoid}, run::LatexDocumentRun, text_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2583)
 
 Replay one structured Euclid inline shape.
 
@@ -2040,7 +2076,7 @@ Replay one structured Euclid inline shape.
 replay_emit_document!(state_ptr::Ptr{Cvoid}, runs::Vector{LatexDocumentRun}, text_style::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2616)
 
 Replay parsed document runs into the currently open dynview block.
 
@@ -2066,7 +2102,7 @@ replay_emit_math_block!(
         OdinJuliaBridge.BRIDGE_DYNVIEW_FONT_FLAG_REGULAR))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L3116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L3164)
 
 Replay a compiled recursive program as one atomic non-wrapping math block.
 
@@ -2084,7 +2120,7 @@ replay_emit_program!(
         OdinJuliaBridge.BRIDGE_DYNVIEW_FONT_FLAG_REGULAR))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2660)
 
 Replay a compiled recursive program to the currently open dynview block.
 
@@ -2096,7 +2132,7 @@ Replay a compiled recursive program to the currently open dynview block.
 resolve_cache_entry(source::AbstractString; style_profile::Integer=DEFAULT_STYLE_PROFILE)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1889)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1934)
 
 Compile and cache one latex string for the given grammar/style key.
 
@@ -2110,7 +2146,7 @@ resolve_document_text_color(
     inherited::Union{Nothing,OdinJuliaBridge.BridgeColor})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2066)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2111)
 
 Resolve a document text color by LaTeX, Julia palette, then Colors.jl vocabulary.
 
@@ -2122,7 +2158,7 @@ Resolve a document text color by LaTeX, Julia palette, then Colors.jl vocabulary
 run_has_no_content(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1735)
 
 Merge adjacent runs with identical semantic role.
 
@@ -2134,7 +2170,7 @@ Merge adjacent runs with identical semantic role.
 script_payload_text(script_token::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1767)
 
 Extract script payload text from canonical script token form.
 
@@ -2146,7 +2182,7 @@ Extract script payload text from canonical script token form.
 serialize_matrix_like_run(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1526)
 
 Serialize matrix-like run, preserving environment kind and validated dimensions.
 
@@ -2158,7 +2194,7 @@ Serialize matrix-like run, preserving environment kind and validated dimensions.
 skip_environment_body!(tokens::Vector{LatexToken}, idx::Base.RefValue{Int}, env_name::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L963)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1008)
 
 Advance token cursor to matching `\end{...}` after environment-parse failure recovery.
 
@@ -2170,7 +2206,7 @@ Advance token cursor to matching `\end{...}` after environment-parse failure rec
 stretch_delimiter_payload_op(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2855)
 
 Return one recursive stretch-delimiter payload op from one structured run.
 
@@ -2182,7 +2218,7 @@ Return one recursive stretch-delimiter payload op from one structured run.
 stretch_delimiter_text(left::String, inner::String, right::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1466)
 
 Return canonical text for one structured stretch-delimiter expression.
 
@@ -2194,7 +2230,7 @@ Return canonical text for one structured stretch-delimiter expression.
 stretch_right_delimiter(run::LatexRun)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1760)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1805)
 
 Return right delimiter text from one stretch-delimiter run.
 
@@ -2206,7 +2242,7 @@ Return right delimiter text from one stretch-delimiter run.
 tokenize_latex(source::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L613)
 
 Tokenize source into command/group/script/plain-text tokens.
 
@@ -2218,7 +2254,7 @@ Tokenize source into command/group/script/plain-text tokens.
 trim_leading_matrix_newline_whitespace(text::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1140)
 
 Trim leading whitespace only when it includes a line break at matrix/array cell start.
 
@@ -2230,7 +2266,7 @@ Trim leading whitespace only when it includes a line break at matrix/array cell 
 trim_matrix_cell_edge_whitespace(cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1083)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1128)
 
 Trim matrix/array cell edge whitespace from first/last plain atom runs only.
 
@@ -2242,7 +2278,7 @@ Trim matrix/array cell edge whitespace from first/last plain atom runs only.
 trim_matrix_cell_first_edge!(runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1040)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1085)
 
 Trim left edge whitespace from first matrix/array cell run when plain atom text.
 
@@ -2254,7 +2290,7 @@ Trim left edge whitespace from first matrix/array cell run when plain atom text.
 trim_matrix_cell_last_edge!(runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1061)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1106)
 
 Trim right edge whitespace from last matrix/array cell run when plain atom text.
 
@@ -2266,7 +2302,7 @@ Trim right edge whitespace from last matrix/array cell run when plain atom text.
 trim_matrix_cell_start_token!(tokens::Vector{LatexToken}, idx::Base.RefValue{Int}, cell_runs::Vector{LatexRun})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1165)
 
 Drop leading whitespace from one text token when it starts a matrix/array cell.
 
@@ -2278,7 +2314,7 @@ Drop leading whitespace from one text token when it starts a matrix/array cell.
 valid_matrix_payload_text(rows_text::String, cols_text::String, children::Vector{MathPayloadOp}, cell_text_fn::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L1821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L1866)
 
 Render matrix payload fallback text when matrix metadata is valid.
 
@@ -2290,6 +2326,6 @@ Render matrix payload fallback text when matrix metadata is valid.
 whole_math_source(source::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/julia/latex.jl#L2015)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/latex.jl#L2060)
 
 Remove one complete outer math delimiter pair, or return `nothing`.

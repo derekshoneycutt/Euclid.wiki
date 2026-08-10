@@ -2,7 +2,7 @@
 
 # Odin Package `core`
 
-Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core)
+Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core)
 
 Defines the core structures used in the Euclid Application.
 The general bias is to just allocate memory upfront inside EuclidGeneralState and
@@ -16,8 +16,8 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 
 ## Source Files
 
-- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core/core.odin)
-- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core/font_styles.odin)
+- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core/core.odin)
+- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core/font_styles.odin)
 
 ## Procedures
 
@@ -29,7 +29,7 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 font_has_flag :: proc(flags, flag: Font_Variant_Flags) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core/font_styles.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core/font_styles.odin#L26)
 
 Return true when one requested variant-flag bit is present.
 
@@ -41,7 +41,7 @@ Return true when one requested variant-flag bit is present.
 font_resolve_weight_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Weight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core/font_styles.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core/font_styles.odin#L31)
 
 Resolve one weight from possibly multiple weight bits by choosing the heaviest bit set.
 
@@ -53,6 +53,6 @@ Resolve one weight from possibly multiple weight bits by choosing the heaviest b
 font_weight_rank :: proc(weight: Font_Weight) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/68d81266603fe8f7c671ee59f84e3b3c3c52a16c/src/core/font_styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/core/font_styles.odin#L4)
 
 Return canonical weight ordering rank for heaviest-flag resolution.

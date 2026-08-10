@@ -656,6 +656,9 @@
 - `bridge.consume_animation_cycle_boundary` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-consume-animation-cycle-boundary)
 
+- `EuclidLatex.consume_command_delimiter_whitespace!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-command-delimiter-whitespace)
+
 - `EuclidLatex.consume_document_color_name!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-consume-document-color-name)
 
@@ -2408,6 +2411,9 @@
 - `bridge.invoke_julia_compatibility_task` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-invoke-julia-compatibility-task)
 
+- `EuclidLatex.is_ascii_space_char` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-ascii-space-char)
+
 - `files.is_assets_unpack_ready` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-is-assets-unpack-ready)
 
@@ -2878,6 +2884,9 @@
 
 - `EuclidLatex.normalize_array_preamble_text` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-normalize-array-preamble-text)
+
+- `EuclidLatex.normalize_text_whitespace` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-normalize-text-whitespace)
 
 - `particles.normalize_theta` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-normalize-theta)
