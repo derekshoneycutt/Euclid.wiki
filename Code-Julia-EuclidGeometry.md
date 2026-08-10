@@ -26,7 +26,7 @@ implementation instead of duplicating geometry math.
 
 ## Source Files
 
-- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/geometry.jl)
+- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/julia/geometry.jl)
 
 ## Functions
 
@@ -43,7 +43,7 @@ circle_circle_intersections_xy(
     atol::Float32=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/geometry.jl#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/julia/geometry.jl#L95)
 
     circle_circle_intersections_xy(center1, radius1, center2, radius2; atol=1f-5)
 
@@ -69,7 +69,7 @@ circle_line_intersections_xy(
     atol::Float32=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/geometry.jl#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/julia/geometry.jl#L36)
 
     circle_line_intersections_xy(line_a, line_b, center, radius; atol=1f-5)
 
@@ -96,7 +96,7 @@ line_intersection_3d(
     atol::Float32=1f-4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/abac305f768bbec18a4fd73d30081fe1f6a174ba/src/julia/geometry.jl#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/julia/geometry.jl#L167)
 
     line_intersection_3d(a1, a2, b1, b2; atol=1f-4)
 

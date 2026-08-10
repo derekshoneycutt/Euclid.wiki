@@ -12,5 +12,6 @@
   - [Architecture Summary](Guides-ArchitectureSummary)
   - [Coding Standards](Guides-CodingStandards)
   - [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
+  - [Scratchpad Architecture](Guides-ScratchpadArchitecture)
   - [LaTeX Support](Guides-LaTeXSupport)
   - [Wiki Composition](Guides-WikiComposition)

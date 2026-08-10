@@ -14,6 +14,9 @@
 - [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
   Embedded Julia ownership, command flow, and thread lifecycle.
 
+- [Scratchpad Architecture](Guides-ScratchpadArchitecture)
+  Interactive Julia terminal, evaluation pipeline, session model, and frame hook lifecycle.
+
 - [LaTeX Support](Guides-LaTeXSupport)
   Supported document and math syntax, output, and fallback behavior.
 
