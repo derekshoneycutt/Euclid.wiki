@@ -2,17 +2,67 @@
 
 # Odin Package `shapes`
 
-Source: [`src/shapes`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes)
+Source: [`src/shapes`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes)
 
 We only create the shapes and their constraints here. It is pretty simple at that.
 
 ## Source Files
 
-- [`src/shapes/constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin)
-- [`src/shapes/shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin)
-- [`src/shapes/system.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin)
+- [`src/shapes/constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin)
+- [`src/shapes/shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin)
+- [`src/shapes/system.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin)
+
+## Constants
+
+<a id="symbol-odin-odin-src-shapes-constant-CONSTRAINT-APPLY-HANDLERS"></a>
+
+### `CONSTRAINT_APPLY_HANDLERS`
+
+```odin
+CONSTRAINT_APPLY_HANDLERS :: [Shapes_Constraint_Kind]Constraint_Apply_Handler{.Floor = apply_constraint_floor_entry, .SnapToFloor = apply_constraint_snaptofloor_entry, .SnapPoint = apply_constraint_snappoint_entry, .Distance = apply_constraint_distance_entry, .MaxAngle = apply_constraint_maxangle_entry, .MinAngle = apply_constraint_minangle_entry, .CenterPivot = apply_constraint_centerpivot_entry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L32)
+
+Dispatch table mapping each constraint kind to its apply handler.
+
+<a id="symbol-odin-odin-src-shapes-constant-CONSTRAINT-ERROR-HANDLERS"></a>
+
+### `CONSTRAINT_ERROR_HANDLERS`
+
+```odin
+CONSTRAINT_ERROR_HANDLERS :: [Shapes_Constraint_Kind]Constraint_Error_Handler{.Floor = get_constraint_error_floor_entry, .SnapToFloor = get_constraint_error_snaptofloor_entry, .SnapPoint = get_constraint_error_snappoint_entry, .Distance = get_constraint_error_distance_entry, .MaxAngle = get_constraint_error_maxangle_entry, .MinAngle = get_constraint_error_minangle_entry, .CenterPivot = get_constraint_error_centerpivot_entry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L16)
+
+Dispatch table mapping each constraint kind to its error handler.
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-shapes-procedure-Constraint-Apply-Handler"></a>
+
+### `Constraint_Apply_Handler`
+
+```odin
+Constraint_Apply_Handler :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L27)
+
+Uniform handler shape for applying one constraint mutation to its targets.
+
+<a id="symbol-odin-odin-src-shapes-procedure-Constraint-Error-Handler"></a>
+
+### `Constraint_Error_Handler`
+
+```odin
+Constraint_Error_Handler :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L11)
+
+Uniform handler shape for computing one constraint's error from its targets.
 
 <a id="symbol-odin-odin-src-shapes-procedure-append-next-constraint-child"></a>
 
@@ -22,7 +72,7 @@ We only create the shapes and their constraints here. It is pretty simple at tha
 append_next_constraint_child :: proc(targets: ^Constraint_Targets, points: ^[MAX_SHAPESPOINTS]Shapes_Point, len_points: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L688)
 
 Append the next child from the linked child chain into targets when available.
 
@@ -34,7 +84,7 @@ Append the next child from the linked child chain into targets when available.
 apply_all_constraints :: proc(system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L73)
 
 Apply each active constraint to the point system in forward order.
 
@@ -52,7 +102,7 @@ Returns:
 apply_all_constraints_reverse :: proc(system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L88)
 
 Apply each active constraint to the point system in reverse order.
 
@@ -70,7 +120,7 @@ Returns:
 apply_all_constraints_to_error :: proc(system: ^Shapes_Point_System, allow_error: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L104)
 
 Iteratively apply constraints until total error is at or below the allowed threshold.
 
@@ -89,7 +139,7 @@ Returns:
 apply_constraint :: proc(constraint: ^Shapes_Constraint, points: ^[MAX_SHAPESPOINTS]Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L274)
 
 Apply one constraint mutation pass to the referenced points.
 
@@ -108,9 +158,21 @@ Returns:
 apply_constraint_centerpivot :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L638)
 
 Apply center-pivot constraint by moving pivot to midpoint of outer points.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-centerpivot-entry"></a>
+
+### `apply_constraint_centerpivot_entry`
+
+```odin
+apply_constraint_centerpivot_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L257)
+
+Adapt a three-point center-pivot constraint applier to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-distance"></a>
 
@@ -120,12 +182,24 @@ Apply center-pivot constraint by moving pivot to midpoint of outer points.
 apply_constraint_distance :: proc(constraint: ^Shapes_Constraint, point1, point2: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L491)
 
 Apply distance constraint to two points using depend_on ownership mode.
 
 Notes:
 - depend_on > 0 moves point1, == 0 moves both, < 0 moves point2.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-distance-entry"></a>
+
+### `apply_constraint_distance_entry`
+
+```odin
+apply_constraint_distance_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L228)
+
+Adapt a two-point distance constraint applier to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-floor"></a>
 
@@ -135,9 +209,21 @@ Notes:
 apply_constraint_floor :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L451)
 
 Apply floor constraint response to keep a point at or above floor height.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-floor-entry"></a>
+
+### `apply_constraint_floor_entry`
+
+```odin
+apply_constraint_floor_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L210)
+
+Adapt a single-host floor constraint applier to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-maxangle"></a>
 
@@ -147,9 +233,21 @@ Apply floor constraint response to keep a point at or above floor height.
 apply_constraint_maxangle :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L525)
 
 Apply max-angle constraint by rotating one or both limbs toward limit.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-maxangle-entry"></a>
+
+### `apply_constraint_maxangle_entry`
+
+```odin
+apply_constraint_maxangle_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L237)
+
+Adapt a three-point max-angle constraint applier to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-minangle"></a>
 
@@ -159,9 +257,21 @@ Apply max-angle constraint by rotating one or both limbs toward limit.
 apply_constraint_minangle :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L588)
 
 Apply min-angle constraint by rotating one or both limbs outward to limit.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-minangle-entry"></a>
+
+### `apply_constraint_minangle_entry`
+
+```odin
+apply_constraint_minangle_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L247)
+
+Adapt a three-point min-angle constraint applier to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-snappoint"></a>
 
@@ -171,9 +281,21 @@ Apply min-angle constraint by rotating one or both limbs outward to limit.
 apply_constraint_snappoint :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L480)
 
 Apply snap-point constraint by setting point position to restriction target.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-snappoint-entry"></a>
+
+### `apply_constraint_snappoint_entry`
+
+```odin
+apply_constraint_snappoint_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L222)
+
+Adapt a snap-point constraint applier to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-snaptofloor"></a>
 
@@ -183,9 +305,21 @@ Apply snap-point constraint by setting point position to restriction target.
 apply_constraint_snaptofloor :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L466)
 
 Apply snap-to-floor constraint by forcing point height to floor level.
+
+<a id="symbol-odin-odin-src-shapes-procedure-apply-constraint-snaptofloor-entry"></a>
+
+### `apply_constraint_snaptofloor_entry`
+
+```odin
+apply_constraint_snaptofloor_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L216)
+
+Adapt a snap-to-floor constraint applier to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-build-draw-cache"></a>
 
@@ -195,7 +329,7 @@ Apply snap-to-floor constraint by forcing point height to floor level.
 build_draw_cache :: proc(point_system: ^Shapes_Point_System, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L121)
 
 Build the draw cache from current point-system state using interpolation alpha.
 
@@ -214,7 +348,7 @@ Returns:
 cache_push_circle :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L865)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L893)
 
 Push a cached circle draw item into the draw-cache item list.
 
@@ -229,7 +363,7 @@ Notes:
 cache_push_compass :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L1007)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L1043)
 
 Update cached compass tool draw data and compass draw-enable flag.
 
@@ -241,7 +375,7 @@ Update cached compass tool draw data and compass draw-enable flag.
 cache_push_draw_item :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L797)
 
 Dispatch one visible point-system shape into its cached draw-item representation.
 
@@ -253,7 +387,7 @@ Dispatch one visible point-system shape into its cached draw-item representation
 cache_push_filledcircle :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L901)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L930)
 
 Push a cached filled-circle draw item into the draw-cache item list.
 
@@ -268,7 +402,7 @@ Notes:
 cache_push_label :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L794)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L820)
 
 Push a cached label draw item into the draw-cache item list.
 
@@ -280,7 +414,7 @@ Push a cached label draw item into the draw-cache item list.
 cache_push_line :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L841)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L868)
 
 Push a cached line draw item into the draw-cache item list.
 
@@ -292,7 +426,7 @@ Push a cached line draw item into the draw-cache item list.
 cache_push_pen :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L983)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L1018)
 
 Update cached pen tool draw data and pen draw-enable flag.
 
@@ -304,7 +438,7 @@ Update cached pen tool draw data and pen draw-enable flag.
 cache_push_point :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L820)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L847)
 
 Push a cached point draw item into the draw-cache item list.
 
@@ -316,7 +450,7 @@ Push a cached point draw item into the draw-cache item list.
 cache_push_polygon :: proc(point_system: ^Shapes_Point_System, source_index: int, src: ^Shapes_Point, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L934)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L964)
 
 Push a cached polygon draw item into the draw-cache item list.
 
@@ -328,7 +462,7 @@ Push a cached polygon draw item into the draw-cache item list.
 clear_animation_data :: proc(point_system: ^Shapes_Point_System, particle_system: ^core.Particle_System, iso_scale: ^core.Iso_Scale = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L93)
 
 Clear animation-owned points and constraints while preserving baseline tool setup.
 
@@ -347,7 +481,7 @@ Returns:
 cross2_xy :: proc(a, b, c: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L482)
 
 Compute signed XY cross product of edges AB and AC.
 
@@ -359,7 +493,7 @@ Compute signed XY cross product of edges AB and AC.
 draw_cache_circle_depth_and_flatness :: proc(circle: Shapes_Circle_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L201)
 
 Return representative depth and flatness for one cached circle item.
 
@@ -371,7 +505,7 @@ Return representative depth and flatness for one cached circle item.
 draw_cache_compass_depth_and_flatness :: proc(compass: Shapes_Compass_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L227)
 
 Return representative depth and flatness for one cached compass item.
 
@@ -383,7 +517,7 @@ Return representative depth and flatness for one cached compass item.
 draw_cache_coord_is_flat :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L153)
 
 Return true when one z coordinate should count as on-surface for cache sorting.
 
@@ -395,7 +529,7 @@ Return true when one z coordinate should count as on-surface for cache sorting.
 draw_cache_filledcircle_depth_and_flatness :: proc(circle: Shapes_Filled_Circle_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L210)
 
 Return representative depth and flatness for one cached filled-circle item.
 
@@ -407,7 +541,7 @@ Return representative depth and flatness for one cached filled-circle item.
 draw_cache_item_depth_and_flatness :: proc(point_system: ^Shapes_Point_System, item: ^Shapes_Draw_Cache_Item) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L241)
 
 Return representative depth and flatness for one cached low-geometry item.
 
@@ -423,7 +557,7 @@ Notes:
 draw_cache_item_should_precede :: proc(lhs_depth: f32, lhs_flat: bool, rhs_depth: f32, rhs_flat: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L271)
 
 Return true when lhs should be drawn earlier than rhs in the low-cache pass.
 
@@ -439,7 +573,7 @@ Notes:
 draw_cache_line_depth_and_flatness :: proc(line: Shapes_Line_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L193)
 
 Return representative depth and flatness for one cached line item.
 
@@ -451,7 +585,7 @@ Return representative depth and flatness for one cached line item.
 draw_cache_next_item_slot :: proc(point_system: ^Shapes_Point_System) -> (: ^Shapes_Draw_Cache_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L396)
 
 Reserve and return the next draw-cache item slot.
 
@@ -463,7 +597,7 @@ Reserve and return the next draw-cache item slot.
 draw_cache_pen_depth_and_flatness :: proc(pen: Shapes_Pen_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L219)
 
 Return representative depth and flatness for one cached pen item.
 
@@ -475,7 +609,7 @@ Return representative depth and flatness for one cached pen item.
 draw_cache_point_is_flat :: proc(point: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L158)
 
 Return true when one cached point lies on the drawing surface within epsilon.
 
@@ -487,7 +621,7 @@ Return true when one cached point lies on the drawing surface within epsilon.
 draw_cache_polygon_centroid_and_flatness :: proc(point_system: ^Shapes_Point_System, poly: ^Shapes_Polygon_Draw) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L168)
 
 Compute one polygon centroid and whether all cached polygon vertices are flat.
 
@@ -499,7 +633,7 @@ Compute one polygon centroid and whether all cached polygon vertices are flat.
 draw_cache_reserve_polygon_triangles :: proc(point_system: ^Shapes_Point_System, count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L427)
 
 Reserve a contiguous polygon triangle range in the draw-cache pool.
 
@@ -511,7 +645,7 @@ Reserve a contiguous polygon triangle range in the draw-cache pool.
 draw_cache_reserve_polygon_vertices :: proc(point_system: ^Shapes_Point_System, count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L409)
 
 Reserve a contiguous polygon vertex range in the draw-cache pool.
 
@@ -523,7 +657,7 @@ Reserve a contiguous polygon vertex range in the draw-cache pool.
 draw_cache_reset :: proc(point_system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L142)
 
 Reset draw-cache counters and tool draw flags before cache rebuild.
 
@@ -535,7 +669,7 @@ Reset draw-cache counters and tool draw flags before cache rebuild.
 draw_cache_visual_depth :: proc(point: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L163)
 
 Compute one visual depth scalar matching the isometric layering heuristic.
 
@@ -547,7 +681,7 @@ Compute one visual depth scalar matching the isometric layering heuristic.
 emit_polygon_fallback_fan :: proc(point_system: ^Shapes_Point_System, count: int, want_ccw: bool, triangle_start: int, triangle_count: ^int, base_vertex: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L616)
 
 Emit fallback fan triangulation for degenerate/non-ear-clippable polygons.
 
@@ -559,7 +693,7 @@ Emit fallback fan triangulation for degenerate/non-ear-clippable polygons.
 emit_polygon_last_ring_triangle :: proc(point_system: ^Shapes_Point_System, ring: []Shapes_Polygon_Ring_Node, count: int, node: int, want_ccw: bool, triangle_start: int, triangle_count: ^int, base_vertex: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L572)
 
 Emit the final triangle from the remaining active 3-node ring.
 
@@ -571,7 +705,7 @@ Emit the final triangle from the remaining active 3-node ring.
 emit_polygon_triangle :: proc(point_system: ^Shapes_Point_System, triangle_start: int, triangle_count: ^int, base_vertex: int, a, b, c: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L502)
 
 Append one triangle into the cached polygon triangle index pool.
 
@@ -583,7 +717,7 @@ Append one triangle into the cached polygon triangle index pool.
 finalize_polygon_triangle_reservation :: proc(point_system: ^Shapes_Point_System, first_triangle: int, triangle_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L787)
 
 Shrink reserved triangle range to the actual emitted triangle count.
 
@@ -595,7 +729,7 @@ Shrink reserved triangle range to the actual emitted triangle count.
 freeze_system_indices :: proc(point_system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L78)
 
 Freeze animation insertion starts at current point/constraint indices.
 
@@ -613,7 +747,7 @@ Returns:
 get_constraint_error :: proc(constraint: ^Shapes_Constraint, points: ^[MAX_SHAPESPOINTS]Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L188)
 
 Compute the error contribution of a single constraint against system points.
 
@@ -632,9 +766,21 @@ Returns:
 get_constraint_error_centerpivot :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L426)
 
 Compute center-pivot error as pivot distance from the segment midpoint.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-centerpivot-entry"></a>
+
+### `get_constraint_error_centerpivot_entry`
+
+```odin
+get_constraint_error_centerpivot_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L171)
+
+Adapt a three-point center-pivot constraint error handler to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-distance"></a>
 
@@ -644,9 +790,21 @@ Compute center-pivot error as pivot distance from the segment midpoint.
 get_constraint_error_distance :: proc(constraint: ^Shapes_Constraint, point1, point2: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L339)
 
 Compute distance-constraint error between two points.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-distance-entry"></a>
+
+### `get_constraint_error_distance_entry`
+
+```odin
+get_constraint_error_distance_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L141)
+
+Adapt a two-point distance constraint error handler to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-floor"></a>
 
@@ -656,9 +814,21 @@ Compute distance-constraint error between two points.
 get_constraint_error_floor :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L299)
 
 Compute floor-constraint error for a single point.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-floor-entry"></a>
+
+### `get_constraint_error_floor_entry`
+
+```odin
+get_constraint_error_floor_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L123)
+
+Adapt a single-host constraint error handler to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-maxangle"></a>
 
@@ -668,9 +838,21 @@ Compute floor-constraint error for a single point.
 get_constraint_error_maxangle :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L358)
 
 Compute max-angle constraint error for a three-point angle.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-maxangle-entry"></a>
+
+### `get_constraint_error_maxangle_entry`
+
+```odin
+get_constraint_error_maxangle_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L151)
+
+Adapt a three-point max-angle constraint error handler to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-minangle"></a>
 
@@ -680,9 +862,21 @@ Compute max-angle constraint error for a three-point angle.
 get_constraint_error_minangle :: proc(constraint: ^Shapes_Constraint, point1, pivot, point2: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L392)
 
 Compute min-angle constraint error for a three-point angle.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-minangle-entry"></a>
+
+### `get_constraint_error_minangle_entry`
+
+```odin
+get_constraint_error_minangle_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L161)
+
+Adapt a three-point min-angle constraint error handler to the target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-snappoint"></a>
 
@@ -692,9 +886,21 @@ Compute min-angle constraint error for a three-point angle.
 get_constraint_error_snappoint :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L325)
 
 Compute snap-point error as distance from point position to restriction target.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-snappoint-entry"></a>
+
+### `get_constraint_error_snappoint_entry`
+
+```odin
+get_constraint_error_snappoint_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L135)
+
+Adapt a snap-point constraint error handler to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-snaptofloor"></a>
 
@@ -704,9 +910,21 @@ Compute snap-point error as distance from point position to restriction target.
 get_constraint_error_snaptofloor :: proc(constraint: ^Shapes_Constraint, point: ^Shapes_Point) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L312)
 
 Compute snap-to-floor error for a single point with allowance tolerance.
+
+<a id="symbol-odin-odin-src-shapes-procedure-get-constraint-error-snaptofloor-entry"></a>
+
+### `get_constraint_error_snaptofloor_entry`
+
+```odin
+get_constraint_error_snaptofloor_entry :: proc(constraint: ^Shapes_Constraint, targets: ^Constraint_Targets) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L129)
+
+Adapt a snap-to-floor constraint error handler to the uniform target shape.
 
 <a id="symbol-odin-odin-src-shapes-procedure-get-total-constraint-error"></a>
 
@@ -716,7 +934,7 @@ Compute snap-to-floor error for a single point with allowance tolerance.
 get_total_constraint_error :: proc(system: ^Shapes_Point_System) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L56)
 
 Compute the summed error across all active constraints in the point system.
 
@@ -734,7 +952,7 @@ Returns:
 init_circle :: proc(system: ^Shapes_Point_System, center_pos: Vector3, radius: f32, start_theta, end_theta: f32, color: rl.Color, brush_size: f32) -> Shapes_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L118)
 
 Create a circle shape host with start/end arc child points.
 
@@ -758,7 +976,7 @@ Returns:
 init_compass :: proc(system: ^Shapes_Point_System, limb_length: f32, color: rl.Color, brush_size: f32) -> Shapes_Compass {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L432)
 
 Create a compass tool shape with limb, floor, center-pivot, and lock constraints.
 
@@ -779,7 +997,7 @@ Returns:
 init_filledcircle :: proc(system: ^Shapes_Point_System, center_pos: Vector3, radius: f32, start_theta, end_theta: f32, color: rl.Color, brush_size: f32) -> Shapes_Filled_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L174)
 
 Create a filled-circle shape host with start/end arc child points.
 
@@ -803,7 +1021,7 @@ Returns:
 init_label :: proc(system: ^Shapes_Point_System, label: rune, decoration_kind: core.Shapes_Label_Decoration_Kind, pos: Vector3, color: rl.Color, brush_size: f32) -> (: ^Shapes_Point, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L23)
 
 Create a drawable label point and append it to the point system.
 
@@ -826,7 +1044,7 @@ Returns:
 init_line :: proc(system: ^Shapes_Point_System, point1_pos, point2_pos: Vector3, color: rl.Color, brush_size: f32) -> Shapes_Line {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L78)
 
 Create a line shape host plus two endpoint child points.
 
@@ -848,7 +1066,7 @@ Returns:
 init_pen :: proc(system: ^Shapes_Point_System, length_value: f32, color: rl.Color, brush_size: f32) -> Shapes_Pen {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L372)
 
 Create a pen tool shape with floor and lock constraints.
 
@@ -869,7 +1087,7 @@ Returns:
 init_pentagon :: proc(system: ^Shapes_Point_System, point1, point2, point3, point4, point5: Vector3, color: rl.Color) -> Shapes_Pentagon {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L320)
 
 Create a pentagon shape host plus five child points.
 
@@ -893,7 +1111,7 @@ Returns:
 init_point :: proc(system: ^Shapes_Point_System, pos: Vector3, color: rl.Color, brush_size: f32) -> (: ^Shapes_Point, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L52)
 
 Create a drawable point and append it to the point system.
 
@@ -915,7 +1133,7 @@ Returns:
 init_polygon_ring_nodes :: proc(ring: []Shapes_Polygon_Ring_Node, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L519)
 
 Initialize an active doubly-linked ring over count polygon vertices.
 
@@ -927,7 +1145,7 @@ Initialize an active doubly-linked ring over count polygon vertices.
 init_square :: proc(system: ^Shapes_Point_System, point1, point2, point3, point4: Vector3, color: rl.Color) -> Shapes_Square {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L271)
 
 Create a square shape host plus four child points.
 
@@ -950,7 +1168,7 @@ Returns:
 init_triangle :: proc(system: ^Shapes_Point_System, point1, point2, point3: Vector3, color: rl.Color) -> Shapes_Triangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/shapes.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/shapes.odin#L228)
 
 Create a triangle shape host plus three child points.
 
@@ -972,7 +1190,7 @@ Returns:
 is_polygon_ear_node :: proc(ring: []Shapes_Polygon_Ring_Node, vertices: []Vector3, node, prev, next: int, want_ccw: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L539)
 
 Return true when node is a valid ear candidate under current winding.
 
@@ -984,7 +1202,7 @@ Return true when node is a valid ear candidate under current winding.
 is_valid_constraint_point_index :: proc(index, len_points: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L661)
 
 Return whether an index references a valid point slot in the fixed point array.
 
@@ -996,7 +1214,7 @@ Return whether an index references a valid point slot in the fixed point array.
 lerped_child_positions :: proc(point_system: ^Shapes_Point_System, src: ^Shapes_Point, alpha: f32, out: []Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L366)
 
 Interpolate a contiguous child-point chain into out in child-link order.
 
@@ -1011,7 +1229,7 @@ Notes:
 lerped_point_position :: proc(point_system: ^Shapes_Point_System, index: int, alpha: f32) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L343)
 
 Compute interpolated point position between previous and current vectors.
 
@@ -1026,7 +1244,7 @@ Notes:
 make_draw_base :: proc(source_index: int, src: ^Shapes_Point) -> Shapes_Draw_Base {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L445)
 
 Build the common draw-base metadata shared by cached draw item variants.
 
@@ -1038,7 +1256,7 @@ Build the common draw-base metadata shared by cached draw item variants.
 point_in_triangle_xy :: proc(p, a, b, c: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L491)
 
 Test whether p lies inside or on the boundary of triangle ABC in XY.
 
@@ -1050,7 +1268,7 @@ Test whether p lies inside or on the boundary of triangle ABC in XY.
 polygon_signed_area_xy :: proc(vertices: []Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L464)
 
 Compute signed polygon area on the XY plane.
 
@@ -1059,10 +1277,10 @@ Compute signed polygon area on the XY plane.
 ### `reserve_polygon_cache_ranges`
 
 ```odin
-reserve_polygon_cache_ranges :: proc(point_system: ^Shapes_Point_System, vertex_count: int) -> (: int, : int, : int, : bool) {...}
+reserve_polygon_cache_ranges :: proc(point_system: ^Shapes_Point_System, vertex_count: int) -> Polygon_Cache_Range_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L748)
 
 Reserve vertex and triangle cache ranges for one polygon draw item.
 
@@ -1074,7 +1292,7 @@ Reserve vertex and triangle cache ranges for one polygon draw item.
 resolve_constraint_first_child :: proc(host: ^Shapes_Point, constraint: ^Shapes_Constraint, points: ^[MAX_SHAPESPOINTS]Shapes_Point, len_points: int) -> (: ^Shapes_Point, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L666)
 
 Resolve the first child for a constraint host, including optional child_offset traversal.
 
@@ -1086,7 +1304,7 @@ Resolve the first child for a constraint host, including optional child_offset t
 resolve_constraint_targets :: proc(constraint: ^Shapes_Constraint, points: ^[MAX_SHAPESPOINTS]Shapes_Point) -> (: Constraint_Targets, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L707)
 
 Resolve host/children targets needed by get_constraint_error and apply_constraint.
 
@@ -1102,7 +1320,7 @@ Notes:
 rollback_polygon_cache_ranges :: proc(point_system: ^Shapes_Point_System, vertex_count: int, reserved_triangle_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L751)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L777)
 
 Roll back previously reserved polygon cache ranges.
 
@@ -1114,7 +1332,7 @@ Roll back previously reserved polygon cache ranges.
 rotate_around_axis :: proc(vec, axis: Vector3, angle: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L578)
 
 Rotate a vector around an axis by a given angle in radians.
 
@@ -1129,7 +1347,7 @@ Notes:
 sort_draw_cache_low :: proc(point_system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L296)
 
 Stable-sort low cached geometry items by representative visual depth.
 
@@ -1146,7 +1364,7 @@ Notes:
 triangulate_polygon_ear_clip :: proc(point_system: ^Shapes_Point_System, base_vertex: int, vertices: []Vector3, triangle_start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L675)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L696)
 
 Triangulate a polygon into cached triangle indices using ear clipping.
 
@@ -1158,7 +1376,7 @@ Triangulate a polygon into cached triangle indices using ear clipping.
 triangulate_polygon_ear_loop :: proc(point_system: ^Shapes_Point_System, ring: []Shapes_Polygon_Ring_Node, vertices: []Vector3, count: int, want_ccw: bool, triangle_start: int, triangle_count: ^int, base_vertex: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L648)
 
 Run the main ear-removal loop and return remaining active ring node count.
 
@@ -1170,7 +1388,7 @@ Run the main ear-removal loop and return remaining active ring node count.
 update_last_cache_vectors :: proc(point_system: ^Shapes_Point_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/system.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/system.odin#L63)
 
 Snapshot current point positions into per-point previous_position for interpolation.
 
@@ -1190,6 +1408,6 @@ Returns:
 Constraint_Targets :: struct {host: ^Shapes_Point, children: [3]^Shapes_Point, child_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/shapes/constraints.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/shapes/constraints.odin#L43)
 
 Local resolved constraint targets used by get/apply constraint logic.

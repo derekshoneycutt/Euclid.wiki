@@ -2,7 +2,7 @@
 
 # Odin Package `core`
 
-Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core)
+Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core)
 
 Defines the core structures used in the Euclid Application.
 The general bias is to just allocate memory upfront inside EuclidGeneralState and
@@ -16,8 +16,46 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 
 ## Source Files
 
-- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core/core.odin)
-- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core/font_styles.odin)
+- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/core.odin)
+- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin)
+
+## Constants
+
+<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-FLAG-ORDER"></a>
+
+### `FONT_WEIGHT_FLAG_ORDER`
+
+```odin
+FONT_WEIGHT_FLAG_ORDER :: []Font_Variant_Flags{.Light, .Regular, .Medium, .SemiBold, .Bold, .ExtraBold, .Black}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L10)
+
+Weight bits in canonical order; used to pick the heaviest requested weight.
+
+<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-ORDER"></a>
+
+### `FONT_WEIGHT_ORDER`
+
+```odin
+FONT_WEIGHT_ORDER :: []Font_Weight{.Light, .Regular, .Medium, .SemiBold, .Bold, .ExtraBold, .Black}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L15)
+
+Weight value matched one-to-one with FONT_WEIGHT_FLAG_ORDER entries.
+
+<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-RANKS"></a>
+
+### `FONT_WEIGHT_RANKS`
+
+```odin
+FONT_WEIGHT_RANKS :: [Font_Weight]int{.Light = 1, .Regular = 2, .Medium = 3, .SemiBold = 4, .Bold = 5, .ExtraBold = 6, .Black = 7}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L4)
+
+Canonical weight ordering ranks for heaviest-flag resolution.
 
 ## Procedures
 
@@ -29,7 +67,7 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 font_has_flag :: proc(flags, flag: Font_Variant_Flags) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core/font_styles.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L26)
 
 Return true when one requested variant-flag bit is present.
 
@@ -41,7 +79,7 @@ Return true when one requested variant-flag bit is present.
 font_resolve_weight_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Weight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core/font_styles.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L31)
 
 Resolve one weight from possibly multiple weight bits by choosing the heaviest bit set.
 
@@ -53,6 +91,60 @@ Resolve one weight from possibly multiple weight bits by choosing the heaviest b
 font_weight_rank :: proc(weight: Font_Weight) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/core/font_styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/font_styles.odin#L20)
 
 Return canonical weight ordering rank for heaviest-flag resolution.
+
+## Structs
+
+<a id="symbol-odin-odin-src-core-struct-Bridge-Box-Edge-Colors"></a>
+
+### `Bridge_Box_Edge_Colors`
+
+```odin
+Bridge_Box_Edge_Colors :: struct {edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color, edge4: Bridge_Color}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/core.odin#L104)
+
+Four independent edge colors for one inline box atom, grouped so the
+C export signature stays within the bridge parameter budget.
+
+<a id="symbol-odin-odin-src-core-struct-Bridge-Pentagon-Colors"></a>
+
+### `Bridge_Pentagon_Colors`
+
+```odin
+Bridge_Pentagon_Colors :: struct {fill: Bridge_Color, edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color, edge4: Bridge_Color, edge5: Bridge_Color}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/core.odin#L84)
+
+Fill plus five edge colors for one inline pentagon atom, grouped so the
+C export signature stays within the bridge parameter budget.
+
+<a id="symbol-odin-odin-src-core-struct-Bridge-Pie-Colors"></a>
+
+### `Bridge_Pie_Colors`
+
+```odin
+Bridge_Pie_Colors :: struct {fill: Bridge_Color, arc: Bridge_Color}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/core.odin#L113)
+
+Fill and arc colors for one inline pie-section atom, grouped so the
+C export signature stays within the bridge parameter budget.
+
+<a id="symbol-odin-odin-src-core-struct-Bridge-Triangle-Colors"></a>
+
+### `Bridge_Triangle_Colors`
+
+```odin
+Bridge_Triangle_Colors :: struct {fill: Bridge_Color, edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/core/core.odin#L95)
+
+Fill plus three edge colors for one inline triangle atom, grouped so the
+C export signature stays within the bridge parameter budget.

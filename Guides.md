@@ -17,6 +17,9 @@
 - [Scratchpad Architecture](Guides-ScratchpadArchitecture)
   Interactive Julia terminal, evaluation pipeline, session model, and frame hook lifecycle.
 
+- [Testing Strategy](Guides-TestingStrategy)
+  Semantic trace, deterministic harness execution, scenario testing, and E2E direction.
+
 - [LaTeX Support](Guides-LaTeXSupport)
   Supported document and math syntax, output, and fallback behavior.
 

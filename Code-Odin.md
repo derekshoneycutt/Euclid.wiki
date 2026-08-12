@@ -12,11 +12,15 @@
 
 - [`files`](Code-Odin-files) - The main point here is to unpack assets.pkg from next to the executable into a
 
-- [`main`](Code-Odin-main) - No package summary.
+- [`main`](Code-Odin-main-odin-src) - No package summary.
+
+- [`main`](Code-Odin-main-odin-src-harness) - No package summary.
 
 - [`particles`](Code-Odin-particles) - Simple particle system kinda took off away from me a bit here, but it has a few important
 
 - [`shapes`](Code-Odin-shapes) - We only create the shapes and their constraints here. It is pretty simple at that.
+
+- [`trace`](Code-Odin-trace) - Semantic trace foundation for bounded JSONL diagnostics.
 
 - [`ui`](Code-Odin-ui) - Shared UI constants and basic drawing helpers for panel modules.
 

@@ -2,11 +2,11 @@
 
 # Odin Package `main`
 
-Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src)
+Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src)
 
 ## Source Files
 
-- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin)
+- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752af
 main :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L15)
 
 The main entry point for the Euclid application
 
@@ -30,7 +30,7 @@ The main entry point for the Euclid application
 parse_command_line :: proc() -> core.Euclid_Run_Settings {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L218)
 
  Parse command-line parameters into complete application startup settings.
 
@@ -42,7 +42,7 @@ parse_command_line :: proc() -> core.Euclid_Run_Settings {...}
 parse_command_line_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L196)
 
  Parse a single command line argument, updating settings accordingly.
 
@@ -54,7 +54,7 @@ parse_command_line_param :: proc(arg: string, settings: ^core.Euclid_Run_Setting
 parse_dust_particle_max_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L37)
 
  Parse one bounded dust-capacity option and report whether it matched.
 
@@ -66,7 +66,7 @@ parse_dust_particle_max_param :: proc(arg: string, settings: ^core.Euclid_Run_Se
 parse_runtime_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L76)
 
  Apply one runtime-performance flag and report whether it matched.
 
@@ -78,7 +78,7 @@ parse_runtime_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> 
 parse_short_disable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L117)
 
  Apply one uppercase short flag that disables an application setting.
 
@@ -90,7 +90,7 @@ parse_short_disable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings
 parse_short_enable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L97)
 
  Apply one lowercase short flag that enables an application setting.
 
@@ -102,7 +102,7 @@ parse_short_enable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings)
 parse_short_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L137)
 
  Apply one short flag, including the non-setting help flag.
 
@@ -114,7 +114,7 @@ parse_short_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> boo
 parse_short_flags_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L151)
 
  Parse one combined short-option argument such as -vasg.
 
@@ -126,7 +126,7 @@ parse_short_flags_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings
 parse_window_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L59)
 
  Apply one window-configuration flag and report whether it matched.
 
@@ -138,6 +138,6 @@ parse_window_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> b
 print_command_line_help :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/b6625c4cf0f7752afac1664f93c5d65b405dd8af/src/main.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/main.odin#L166)
 
  Print supported application options and their defaults.

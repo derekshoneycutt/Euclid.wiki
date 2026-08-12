@@ -13,5 +13,6 @@
   - [Coding Standards](Guides-CodingStandards)
   - [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
   - [Scratchpad Architecture](Guides-ScratchpadArchitecture)
+  - [Testing Strategy](Guides-TestingStrategy)
   - [LaTeX Support](Guides-LaTeXSupport)
   - [Wiki Composition](Guides-WikiComposition)

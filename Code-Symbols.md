@@ -20,6 +20,9 @@
 - `ui.accumulate_offscreen_child_rows` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-accumulate-offscreen-child-rows)
 
+- `bridge.activate_packaged_julia_project` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-activate-packaged-julia-project)
+
 - `bridge.active_animation_query_snapshot` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-active-animation-query-snapshot)
 
@@ -161,8 +164,44 @@
 - `bridge.animation_tick_matches_current` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-animation-tick-matches-current)
 
+- `bridge.animation_tick_reject_reason` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-animation-tick-reject-reason)
+
+- `trace.append_builder_text` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-builder-text)
+
+- `trace.append_checkpoint_compass_summary` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-compass-summary)
+
+- `trace.append_checkpoint_counter_fields` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-counter-fields)
+
+- `trace.append_checkpoint_identity_fields` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-identity-fields)
+
+- `trace.append_checkpoint_pen_summary` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-pen-summary)
+
+- `trace.append_checkpoint_point` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-point)
+
+- `trace.append_checkpoint_point_position` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-point-position)
+
+- `trace.append_checkpoint_points` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-points)
+
+- `trace.append_checkpoint_tool_summary` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-checkpoint-tool-summary)
+
 - `dynview.append_compiled_byte` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-compiled-byte)
+
+- `dynview.append_compiled_group` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-compiled-group)
+
+- `dynview.append_compiled_optional_group` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-compiled-optional-group)
 
 - `dynview.append_compiled_text_slice` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-compiled-text-slice)
@@ -173,14 +212,74 @@
 - `dynview.append_copy_payload_slice` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-append-copy-payload-slice)
 
+- `trace.append_event_identity_fields` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-event-identity-fields)
+
+- `trace.append_event_payload_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-event-payload-field)
+
+- `trace.append_json_bool_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-bool-field)
+
+- `trace.append_json_color_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-color-field)
+
+- `trace.append_json_comma_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-comma-field)
+
+- `trace.append_json_escaped_body` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-escaped-body)
+
+- `trace.append_json_number_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-number-field)
+
+- `trace.append_json_separator` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-separator)
+
+- `trace.append_json_signed_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-signed-field)
+
+- `trace.append_json_string` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-string)
+
+- `trace.append_json_string_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-string-field)
+
+- `trace.append_json_vector3_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-json-vector3-field)
+
 - `EuclidLatex.append_math_block_blob!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-append-math-block-blob)
 
 - `shapes.append_next_constraint_child` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-append-next-constraint-child)
 
+- `trace.append_optional_bool_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-bool-field)
+
+- `trace.append_optional_color_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-color-field)
+
+- `trace.append_optional_float_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-float-field)
+
+- `trace.append_optional_int_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-int-field)
+
+- `trace.append_optional_separator` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-separator)
+
+- `trace.append_optional_vector_field` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-optional-vector-field)
+
+- `trace.append_point_event_optional_fields` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-point-event-optional-fields)
+
 - `bridge.append_scene_command` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-append-scene-command)
+
+- `trace.append_tool_event_optional_fields` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-append-tool-event-optional-fields)
 
 - `shapes.apply_all_constraints` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-all-constraints)
@@ -209,23 +308,80 @@
 - `shapes.apply_constraint_centerpivot` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-centerpivot)
 
+- `shapes.apply_constraint_centerpivot_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-centerpivot-entry)
+
 - `shapes.apply_constraint_distance` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-distance)
+
+- `shapes.apply_constraint_distance_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-distance-entry)
 
 - `shapes.apply_constraint_floor` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-floor)
 
+- `shapes.apply_constraint_floor_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-floor-entry)
+
 - `shapes.apply_constraint_maxangle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-maxangle)
+
+- `shapes.apply_constraint_maxangle_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-maxangle-entry)
 
 - `shapes.apply_constraint_minangle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-minangle)
 
+- `shapes.apply_constraint_minangle_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-minangle-entry)
+
 - `shapes.apply_constraint_snappoint` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-snappoint)
 
+- `shapes.apply_constraint_snappoint_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-snappoint-entry)
+
 - `shapes.apply_constraint_snaptofloor` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-snaptofloor)
+
+- `shapes.apply_constraint_snaptofloor_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-apply-constraint-snaptofloor-entry)
+
+- `bridge.apply_emit_flicker_particle` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-emit-flicker-particle)
+
+- `bridge.apply_emit_trailing_particle` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-emit-trailing-particle)
+
+- `main.apply_harness_arg` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-apply-harness-arg)
+
+- `bridge.apply_hide_compass` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-hide-compass)
+
+- `bridge.apply_hide_pen` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-hide-pen)
+
+- `bridge.apply_hide_point` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-hide-point)
+
+- `bridge.apply_hide_point_batch` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-hide-point-batch)
+
+- `bridge.apply_lock_compass_joint1` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-lock-compass-joint1)
+
+- `bridge.apply_lock_compass_joint2` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-lock-compass-joint2)
+
+- `bridge.apply_lock_pen_joint1` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-lock-pen-joint1)
+
+- `bridge.apply_move_pen_joint2` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-move-pen-joint2)
+
+- `bridge.apply_notify_animation_cycle_boundary` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-notify-animation-cycle-boundary)
 
 - `ui.apply_scratchpad_async_result` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-scratchpad-async-result)
@@ -245,8 +401,47 @@
 - `ui.apply_scratchpad_submit_result` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-scratchpad-submit-result)
 
+- `bridge.apply_set_animation_meta` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-animation-meta)
+
+- `bridge.apply_set_compass_active` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-compass-active)
+
+- `bridge.apply_set_drawing_sound_enabled` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-drawing-sound-enabled)
+
+- `bridge.apply_set_pen_active` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-pen-active)
+
+- `bridge.apply_set_point_brush` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-point-brush)
+
+- `bridge.apply_set_point_color` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-point-color)
+
+- `bridge.apply_set_point_offset` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-point-offset)
+
+- `bridge.apply_set_point_position` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-set-point-position)
+
+- `bridge.apply_show_compass` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-show-compass)
+
+- `bridge.apply_show_pen` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-show-pen)
+
+- `bridge.apply_show_point` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-show-point)
+
+- `bridge.apply_simulate_drawing_sound` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-apply-simulate-drawing-sound)
+
 - `ui.apply_tree_hit` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-tree-hit)
+
+- `ui.apply_tree_toolbar_hit` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-tree-toolbar-hit)
 
 - `ui.apply_wheel_scroll` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-apply-wheel-scroll)
@@ -259,6 +454,9 @@
 
 - `bridge.assert_julia_runtime_owner` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-assert-julia-runtime-owner)
+
+- `trace.assign_run_id` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-assign-run-id)
 
 - `EuclidLatex.atom_payload_op` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-atom-payload-op)
@@ -281,14 +479,23 @@
 - `view.begin_stroke3d_mode` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-begin-stroke3d-mode)
 
+- `trace.begin_trace` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-begin-trace)
+
 - `dynview.block_format_for_kind` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-block-format-for-kind)
+
+- `core.Bridge_Box_Edge_Colors` (`struct`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-struct-Bridge-Box-Edge-Colors)
 
 - `OdinJuliaBridge.bridge_color` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-bridge-color)
 
 - `EuclidLatex.bridge_delimiter_kind` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-delimiter-kind)
+
+- `bridge.BRIDGE_DYNVIEW_OP_KIND_TO_COMMAND` (`constant`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-constant-BRIDGE-DYNVIEW-OP-KIND-TO-COMMAND)
 
 - `EuclidLatex.bridge_math_block_payload` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-math-block-payload)
@@ -298,6 +505,30 @@
 
 - `EuclidLatex.bridge_math_payload_preorder` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-bridge-math-payload-preorder)
+
+- `core.Bridge_Pentagon_Colors` (`struct`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-struct-Bridge-Pentagon-Colors)
+
+- `core.Bridge_Pie_Colors` (`struct`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-struct-Bridge-Pie-Colors)
+
+- `core.Bridge_Triangle_Colors` (`struct`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-struct-Bridge-Triangle-Colors)
+
+- `OdinJuliaBridge.BridgeBoxEdgeColors` (`struct`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-struct-BridgeBoxEdgeColors)
+
+- `OdinJuliaBridge.BridgePentagonColors` (`struct`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-struct-BridgePentagonColors)
+
+- `OdinJuliaBridge.BridgePieColors` (`struct`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-struct-BridgePieColors)
+
+- `OdinJuliaBridge.BridgeTriangleColors` (`struct`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-struct-BridgeTriangleColors)
+
+- `trace.build_configuration_payload` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-build-configuration-payload)
 
 - `shapes.build_draw_cache` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-build-draw-cache)
@@ -310,6 +541,9 @@
 
 - `ui.build_slider_knob` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-build-slider-knob)
+
+- `ui_dynview.build_stretch_delimiter_geometry` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-build-stretch-delimiter-geometry)
 
 - `ui.build_tree_view_panels` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-build-tree-view-panels)
@@ -377,6 +611,9 @@
 - `EuclidLatex.can_merge_adjacent_atom_runs` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-can-merge-adjacent-atom-runs)
 
+- `ui.cancel_gif_capture_if_paused_mid_capture` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-cancel-gif-capture-if-paused-mid-capture)
+
 - `view_core.cancel_gif_capture_with_note` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-cancel-gif-capture-with-note)
 
@@ -388,6 +625,15 @@
 
 - `bridge.capture_animation_query_snapshot` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-capture-animation-query-snapshot)
+
+- `view.capture_checkpoint_animation_fields` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-capture-checkpoint-animation-fields)
+
+- `view.capture_checkpoint_points` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-capture-checkpoint-points)
+
+- `view.capture_checkpoint_tools` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-capture-checkpoint-tools)
 
 - `bridge.capture_flag_command` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-capture-flag-command)
@@ -427,6 +673,9 @@
 
 - `bridge.capture_scalar_command` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-capture-scalar-command)
+
+- `trace.category_enabled` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-category-enabled)
 
 - `OdinJuliaBridge.ccall` (`macro`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-macro-ccall)
@@ -572,6 +821,9 @@
 - `EuclidLatex.command_to_text_operator` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-command-to-text-operator)
 
+- `bridge.commit_pending_animation_reset` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-commit-pending-animation-reset)
+
 - `bridge.commit_scene_command_batch` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-commit-scene-command-batch)
 
@@ -584,6 +836,12 @@
 - `dynview.compile_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-command)
 
+- `dynview.Compile_Command_Handler` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-Compile-Command-Handler)
+
+- `dynview.COMPILE_COMMAND_HANDLERS` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-COMPILE-COMMAND-HANDLERS)
+
 - `dynview.compile_copyable_text_run` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-copyable-text-run)
 
@@ -595,6 +853,33 @@
 
 - `dynview.compile_end_block` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-end-block)
+
+- `dynview.compile_handle_begin_block` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-begin-block)
+
+- `dynview.compile_handle_end_block` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-end-block)
+
+- `dynview.compile_handle_inline_box` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-box)
+
+- `dynview.compile_handle_inline_circle` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-circle)
+
+- `dynview.compile_handle_inline_filled_box` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-filled-box)
+
+- `dynview.compile_handle_inline_filled_circle` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-filled-circle)
+
+- `dynview.compile_handle_inline_line` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-line)
+
+- `dynview.compile_handle_inline_pie_section` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-inline-pie-section)
+
+- `dynview.compile_handle_newline` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-handle-newline)
 
 - `dynview.compile_if_needed` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-compile-if-needed)
@@ -646,6 +931,24 @@
 
 - `ui.compute_ui_regions` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-compute-ui-regions)
+
+- `trace.configure_from_settings` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-configure-from-settings)
+
+- `trace.configured_output_path` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-configured-output-path)
+
+- `shapes.Constraint_Apply_Handler` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-Constraint-Apply-Handler)
+
+- `shapes.CONSTRAINT_APPLY_HANDLERS` (`constant`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-constant-CONSTRAINT-APPLY-HANDLERS)
+
+- `shapes.Constraint_Error_Handler` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-Constraint-Error-Handler)
+
+- `shapes.CONSTRAINT_ERROR_HANDLERS` (`constant`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-constant-CONSTRAINT-ERROR-HANDLERS)
 
 - `shapes.Constraint_Targets` (`struct`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-struct-Constraint-Targets)
@@ -767,6 +1070,9 @@
 - `view_core.copy_target_payload` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-copy-target-payload)
 
+- `trace.copy_trace_text` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-copy-trace-text)
+
 - `bridge.copy_view_snapshot_to_runtime` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-copy-view-snapshot-to-runtime)
 
@@ -848,11 +1154,17 @@
 - `bridge.create_new_triangle` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-create-new-triangle)
 
+- `view.create_runtime_session` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-create-runtime-session)
+
 - `view.create_simulation_executor` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-create-simulation-executor)
 
 - `shapes.cross2_xy` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-cross2-xy)
+
+- `bridge.current_animation_generation` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-current-animation-generation)
 
 - `bridge.current_view_snapshot_text` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-current-view-snapshot-text)
@@ -872,8 +1184,20 @@
 - `dynview.delimiter_is_right` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-delimiter-is-right)
 
+- `ui_dynview.Delimiter_Line_Handler` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-Delimiter-Line-Handler)
+
+- `ui_dynview.DELIMITER_LINE_HANDLERS` (`constant`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-constant-DELIMITER-LINE-HANDLERS)
+
 - `dynview.delimiter_text` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-delimiter-text)
+
+- `dynview.DELIMITER_TEXTS` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-DELIMITER-TEXTS)
+
+- `files.destroy_asset_root_config` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-destroy-asset-root-config)
 
 - `bridge.destroy_julia_interface_instance` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-destroy-julia-interface-instance)
@@ -911,6 +1235,12 @@
 - `EuclidLatex.document_shape_allowed_options` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-allowed-options)
 
+- `EuclidLatex.document_shape_box_dimensions` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-box-dimensions)
+
+- `EuclidLatex.document_shape_box_edge_colors` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-box-edge-colors)
+
 - `EuclidLatex.document_shape_command` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-command)
 
@@ -920,17 +1250,56 @@
 - `EuclidLatex.document_shape_option_color` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-color)
 
+- `EuclidLatex.document_shape_option_color_or` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-color-or)
+
 - `EuclidLatex.document_shape_option_dimension` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-option-dimension)
 
 - `EuclidLatex.document_shape_payload` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload)
 
+- `EuclidLatex.document_shape_payload_angle` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-angle)
+
+- `EuclidLatex.document_shape_payload_basic` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-basic)
+
+- `EuclidLatex.document_shape_payload_box` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-box)
+
+- `EuclidLatex.document_shape_payload_pentagon` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-pentagon)
+
+- `EuclidLatex.document_shape_payload_perpendicular` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-perpendicular)
+
+- `EuclidLatex.document_shape_payload_semicircle` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-semicircle)
+
+- `EuclidLatex.document_shape_payload_triangle` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-payload-triangle)
+
+- `EuclidLatex.document_shape_pentagon_colors` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-pentagon-colors)
+
+- `EuclidLatex.document_shape_pentagon_dimensions` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-pentagon-dimensions)
+
+- `EuclidLatex.document_shape_triangle_colors` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-triangle-colors)
+
+- `EuclidLatex.document_shape_triangle_dimensions` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-triangle-dimensions)
+
 - `EuclidLatex.document_shape_width_rule` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-shape-width-rule)
 
 - `EuclidLatex.document_style_command` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-document-style-command)
+
+- `trace.drain_trace` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-drain-trace)
 
 - `ui_dynview.draw_accent_bar_item` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-accent-bar-item)
@@ -1030,6 +1399,15 @@
 
 - `view.draw_cached_filledcircle_shadow` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-cached-filledcircle-shadow)
+
+- `ui_dynview.draw_cached_inline_advanced_item` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-cached-inline-advanced-item)
+
+- `ui_dynview.draw_cached_inline_basic_item` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-cached-inline-basic-item)
+
+- `ui_dynview.draw_cached_inline_filled_item` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-cached-inline-filled-item)
 
 - `ui_dynview.draw_cached_inline_item` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-cached-inline-item)
@@ -1136,6 +1514,18 @@
 - `view_core.draw_copy_icons` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-draw-copy-icons)
 
+- `ui_dynview.draw_delimiter_angle` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-delimiter-angle)
+
+- `ui_dynview.draw_delimiter_bracket` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-delimiter-bracket)
+
+- `ui_dynview.draw_delimiter_double_vert` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-delimiter-double-vert)
+
+- `ui_dynview.draw_delimiter_vert` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-delimiter-vert)
+
 - `view.draw_drawing_surface` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-drawing-surface)
 
@@ -1184,6 +1574,9 @@
 - `ui_dynview.draw_math_program_at` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-math-program-at)
 
+- `ui_dynview.draw_matrix_cells` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-matrix-cells)
+
 - `ui_dynview.draw_normalized_cubic_segment` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-normalized-cubic-segment)
 
@@ -1204,6 +1597,15 @@
 
 - `view.draw_pen_segment_fragment` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-pen-segment-fragment)
+
+- `ui_dynview.draw_pentagon_shape` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-pentagon-shape)
+
+- `ui_dynview.draw_perpendicular_shape` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-perpendicular-shape)
+
+- `ui_dynview.draw_pie_section_outline` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-pie-section-outline)
 
 - `view_core.draw_play_icon` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-draw-play-icon)
@@ -1295,8 +1697,20 @@
 - `view.draw_startup_frame` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-startup-frame)
 
+- `ui_dynview.draw_stretch_delimiter_brace` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-stretch-delimiter-brace)
+
 - `ui_dynview.draw_stretch_delimiter_glyph` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-stretch-delimiter-glyph)
+
+- `ui_dynview.draw_stretch_delimiter_line_family` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-stretch-delimiter-line-family)
+
+- `ui_dynview.draw_stretch_delimiter_paren` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-stretch-delimiter-paren)
+
+- `ui_dynview.draw_stretch_delimiter_text_fallback` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-stretch-delimiter-text-fallback)
 
 - `view.draw_stroke3d_segment` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-draw-stroke3d-segment)
@@ -1319,6 +1733,9 @@
 - `ui.draw_text_button` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-text-button)
 
+- `ui_dynview.draw_text_run_item` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-text-run-item)
+
 - `view_core.draw_tree_disclosure_icon` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-draw-tree-disclosure-icon)
 
@@ -1337,6 +1754,9 @@
 - `ui.draw_tree_view` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-tree-view)
 
+- `ui_dynview.draw_triangle_shape` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-draw-triangle-shape)
+
 - `ui.draw_ui_panels` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-draw-ui-panels)
 
@@ -1348,6 +1768,9 @@
 
 - `particles.dust_grid_cell_index` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-dust-grid-cell-index)
+
+- `bridge.dynview_append_math_text_payloads` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-append-math-text-payloads)
 
 - `bridge.dynview_append_text_payload` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-append-text-payload)
@@ -1379,11 +1802,20 @@
 - `bridge.dynview_import_child_program` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-import-child-program)
 
+- `bridge.Dynview_Import_Context` (`struct`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-struct-Dynview-Import-Context)
+
 - `bridge.dynview_import_fraction_children` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-import-fraction-children)
 
 - `bridge.dynview_import_math_program_from_ops` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-import-math-program-from-ops)
+
+- `bridge.dynview_import_one_op` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-import-one-op)
+
+- `bridge.dynview_import_op_children` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-import-op-children)
 
 - `OdinJuliaBridge.dynview_inline_box` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-box)
@@ -1396,6 +1828,12 @@
 
 - `bridge.dynview_inline_box_brush` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-box-brush)
+
+- `OdinJuliaBridge.dynview_inline_box_edges` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-box-edges)
+
+- `bridge.dynview_inline_box_edges` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-box-edges)
 
 - `OdinJuliaBridge.dynview_inline_circle` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-circle)
@@ -1433,11 +1871,29 @@
 - `bridge.dynview_inline_line_brush` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-line-brush)
 
+- `OdinJuliaBridge.dynview_inline_pentagon` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-pentagon)
+
+- `bridge.dynview_inline_pentagon` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-pentagon)
+
+- `OdinJuliaBridge.dynview_inline_perpendicular` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-perpendicular)
+
+- `bridge.dynview_inline_perpendicular` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-perpendicular)
+
 - `OdinJuliaBridge.dynview_inline_pie_section` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-pie-section)
 
 - `bridge.dynview_inline_pie_section` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-pie-section)
+
+- `OdinJuliaBridge.dynview_inline_triangle` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-inline-triangle)
+
+- `bridge.dynview_inline_triangle` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-inline-triangle)
 
 - `OdinJuliaBridge.dynview_line_break` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-line-break)
@@ -1451,11 +1907,20 @@
 - `bridge.dynview_math_block` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-block)
 
+- `bridge.dynview_math_block_args_valid` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-block-args-valid)
+
 - `OdinJuliaBridge.dynview_math_block_from_ops` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-dynview-math-block-from-ops)
 
 - `bridge.dynview_math_block_from_ops` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-block-from-ops)
+
+- `bridge.dynview_math_capacity_available` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-capacity-available)
+
+- `bridge.dynview_math_command_from_op` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-command-from-op)
 
 - `bridge.dynview_math_command_kind_from_bridge` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-math-command-kind-from-bridge)
@@ -1471,6 +1936,9 @@
 
 - `bridge.dynview_push_command` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-push-command)
+
+- `bridge.dynview_read_validated_op` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-read-validated-op)
 
 - `bridge.dynview_require_buffer` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-dynview-require-buffer)
@@ -1664,8 +2132,17 @@
 - `view.finish_startup_worker` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-startup-worker)
 
+- `trace.finish_trace` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-finish-trace)
+
 - `bridge.floor_contact_sign` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-floor-contact-sign)
+
+- `ui_dynview.Flow_Command_Handler` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-Flow-Command-Handler)
+
+- `ui_dynview.FLOW_COMMAND_HANDLERS` (`constant`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-constant-FLOW-COMMAND-HANDLERS)
 
 - `ui_dynview.flow_consume_inline_box` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-box)
@@ -1682,14 +2159,62 @@
 - `ui_dynview.flow_consume_inline_line` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-line)
 
+- `ui_dynview.flow_consume_inline_pentagon` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-pentagon)
+
+- `ui_dynview.flow_consume_inline_perpendicular` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-perpendicular)
+
 - `ui_dynview.flow_consume_inline_pie_section` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-pie-section)
+
+- `ui_dynview.flow_consume_inline_triangle` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-inline-triangle)
 
 - `ui_dynview.flow_consume_text_run` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-consume-text-run)
 
+- `ui_dynview.flow_draw_text_line` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-draw-text-line)
+
+- `ui_dynview.flow_handle_inline_box` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-box)
+
+- `ui_dynview.flow_handle_inline_circle` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-circle)
+
+- `ui_dynview.flow_handle_inline_filled_box` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-filled-box)
+
+- `ui_dynview.flow_handle_inline_filled_circle` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-filled-circle)
+
+- `ui_dynview.flow_handle_inline_line` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-line)
+
+- `ui_dynview.flow_handle_inline_pentagon` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-pentagon)
+
+- `ui_dynview.flow_handle_inline_perpendicular` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-perpendicular)
+
+- `ui_dynview.flow_handle_inline_pie_section` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-pie-section)
+
+- `ui_dynview.flow_handle_inline_triangle` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-handle-inline-triangle)
+
+- `ui_dynview.flow_inline_shape_frame` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-flow-inline-shape-frame)
+
+- `trace.flush_overflow_notice` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-flush-overflow-notice)
+
 - `ui.flush_scratchpad_history_reset` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-flush-scratchpad-history-reset)
+
+- `trace.flush_trace` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-flush-trace)
 
 - `view_core.font_codepoint_is_supported` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-font-codepoint-is-supported)
@@ -1745,11 +2270,23 @@
 - `view_core.font_variant_filename` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-font-variant-filename)
 
+- `view_core.FONT_VARIANT_FILENAMES` (`constant`)
+  [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-constant-FONT-VARIANT-FILENAMES)
+
 - `view_core.font_variant_slot_index` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-font-variant-slot-index)
 
+- `core.FONT_WEIGHT_FLAG_ORDER` (`constant`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-constant-FONT-WEIGHT-FLAG-ORDER)
+
+- `core.FONT_WEIGHT_ORDER` (`constant`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-constant-FONT-WEIGHT-ORDER)
+
 - `core.font_weight_rank` (`procedure`)
   [Reference](Code-Odin-core#symbol-odin-odin-src-core-procedure-font-weight-rank)
+
+- `core.FONT_WEIGHT_RANKS` (`constant`)
+  [Reference](Code-Odin-core#symbol-odin-odin-src-core-constant-FONT-WEIGHT-RANKS)
 
 - `EuclidLatex.format_script_token` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-format-script-token)
@@ -1838,23 +2375,44 @@
 - `shapes.get_constraint_error_centerpivot` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-centerpivot)
 
+- `shapes.get_constraint_error_centerpivot_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-centerpivot-entry)
+
 - `shapes.get_constraint_error_distance` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-distance)
+
+- `shapes.get_constraint_error_distance_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-distance-entry)
 
 - `shapes.get_constraint_error_floor` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-floor)
 
+- `shapes.get_constraint_error_floor_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-floor-entry)
+
 - `shapes.get_constraint_error_maxangle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-maxangle)
+
+- `shapes.get_constraint_error_maxangle_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-maxangle-entry)
 
 - `shapes.get_constraint_error_minangle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-minangle)
 
+- `shapes.get_constraint_error_minangle_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-minangle-entry)
+
 - `shapes.get_constraint_error_snappoint` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-snappoint)
 
+- `shapes.get_constraint_error_snappoint_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-snappoint-entry)
+
 - `shapes.get_constraint_error_snaptofloor` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-snaptofloor)
+
+- `shapes.get_constraint_error_snaptofloor_entry` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-get-constraint-error-snaptofloor-entry)
 
 - `OdinJuliaBridge.get_constraint_next_index` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-get-constraint-next-index)
@@ -1979,6 +2537,12 @@
 - `view_core.gif_capture_abort_session` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-capture-abort-session)
 
+- `view_core.gif_capture_advance_armed` (`procedure`)
+  [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-capture-advance-armed)
+
+- `view_core.gif_capture_advance_recording` (`procedure`)
+  [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-capture-advance-recording)
+
 - `view_core.gif_capture_begin_session` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-capture-begin-session)
 
@@ -2008,6 +2572,12 @@
 
 - `view_core.gif_capture_update_fixed_step` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-gif-capture-update-fixed-step)
+
+- `files.GIF_DITHER_KERNEL` (`constant`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-constant-GIF-DITHER-KERNEL)
+
+- `files.gif_encode_allocate_buffers` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-allocate-buffers)
 
 - `files.gif_encode_begin` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-begin)
@@ -2060,6 +2630,9 @@
 - `files.gif_encode_frame` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-frame)
 
+- `files.Gif_Encode_Frame_Input` (`struct`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-struct-Gif-Encode-Frame-Input)
+
 - `files.gif_encode_free` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-free)
 
@@ -2069,8 +2642,17 @@
 - `files.gif_encode_free_state` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-free-state)
 
+- `files.gif_encode_lzw_emit_new_code` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-lzw-emit-new-code)
+
+- `files.gif_encode_lzw_finish_stream` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-lzw-finish-stream)
+
 - `files.gif_encode_lzw_reset` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-lzw-reset)
+
+- `files.gif_encode_lzw_step_pixel` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-lzw-step-pixel)
 
 - `files.gif_encode_lzw_to_bitstream` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-lzw-to-bitstream)
@@ -2092,6 +2674,12 @@
 
 - `files.gif_encode_push_buffer` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-push-buffer)
+
+- `files.gif_encode_push_header` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-push-header)
+
+- `files.Gif_Encode_Quantize_Config` (`struct`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-struct-Gif-Encode-Quantize-Config)
 
 - `files.gif_encode_try_cook_depth` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-gif-encode-try-cook-depth)
@@ -2132,11 +2720,23 @@
 - `ui.handle_input_box` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-handle-input-box)
 
+- `trace.handle_overflow` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-handle-overflow)
+
 - `files.handle_packaged_asset_tar_entry` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-handle-packaged-asset-tar-entry)
 
 - `ui.handle_scrollbar_drag` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-handle-scrollbar-drag)
+
+- `main.Harness_Option` (`struct`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-struct-Harness-Option)
+
+- `main.Harness_Option_Setter` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-Harness-Option-Setter)
+
+- `main.HARNESS_OPTIONS` (`constant`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-constant-HARNESS-OPTIONS)
 
 - `view.has_any_elevated_shadow_point` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-has-any-elevated-shadow-point)
@@ -2249,14 +2849,17 @@
 - `shapes.init_triangle` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-init-triangle)
 
-- `view.initialize_application_with_loading` (`procedure`)
-  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-initialize-application-with-loading)
-
 - `bridge.initialize_julia_state_task` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-initialize-julia-state-task)
 
+- `trace.initialize_trace_state` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-initialize-trace-state)
+
 - `view.initialize_window_resources` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-initialize-window-resources)
+
+- `view.initialize_window_runtime_with_loading` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-initialize-window-runtime-with-loading)
 
 - `view.initiate_animations_state` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-initiate-animations-state)
@@ -2291,8 +2894,23 @@
 - `dynview.inline_line_metrics` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-line-metrics)
 
+- `dynview.inline_pentagon_item` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-pentagon-item)
+
+- `dynview.inline_perpendicular_item` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-perpendicular-item)
+
+- `dynview.inline_pie_section_cols` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-pie-section-cols)
+
 - `dynview.inline_pie_section_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-pie-section-item)
+
+- `dynview.inline_triangle_item` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-inline-triangle-item)
+
+- `ui.input_box_apply_caret_movement` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-apply-caret-movement)
 
 - `ui.input_box_apply_keyboard_events` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-apply-keyboard-events)
@@ -2348,6 +2966,9 @@
 - `ui.input_box_is_utf8_trailing_byte` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-is-utf8-trailing-byte)
 
+- `ui.Input_Box_Key_State` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Input-Box-Key-State)
+
 - `ui.input_box_local_mouse` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-local-mouse)
 
@@ -2384,6 +3005,9 @@
 - `ui.input_box_update_viewport_for_caret` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-update-viewport-for-caret)
 
+- `ui.input_box_utf8_lead_width` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-utf8-lead-width)
+
 - `ui.input_box_utf8_prefix_fit` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-utf8-prefix-fit)
 
@@ -2392,6 +3016,9 @@
 
 - `ui.input_box_visible_cols` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-input-box-visible-cols)
+
+- `ui.Integer_Slider_Params` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Integer-Slider-Params)
 
 - `particles.integrate_particle_positions_soa_batch` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-integrate-particle-positions-soa-batch)
@@ -2407,6 +3034,9 @@
 
 - `EuclidLatex.invalidate_cache_for_style!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-invalidate-cache-for-style)
+
+- `bridge.invoke_harness_scenario` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-invoke-harness-scenario)
 
 - `bridge.invoke_julia_compatibility_task` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-invoke-julia-compatibility-task)
@@ -2429,8 +3059,14 @@
 - `bridge.is_constraint_index_in_range` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-is-constraint-index-in-range)
 
+- `trace.is_enabled` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-is-enabled)
+
 - `EuclidRepl.is_full_sweep_request` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-is-full-sweep-request)
+
+- `trace.is_invalid` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-is-invalid)
 
 - `EuclidLatex.is_leading_matrix_row_whitespace` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-is-leading-matrix-row-whitespace)
@@ -2494,6 +3130,24 @@
 
 - `view.join_simulation_tasks` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-join-simulation-tasks)
+
+- `trace.json_quote` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-json-quote)
+
+- `bridge.JULIA_EVENT_HANDLERS` (`constant`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-constant-JULIA-EVENT-HANDLERS)
+
+- `bridge.julia_event_on_animation_tick` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-julia-event-on-animation-tick)
+
+- `bridge.julia_event_on_scratchpad` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-julia-event-on-scratchpad)
+
+- `bridge.julia_event_on_shutdown` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-julia-event-on-shutdown)
+
+- `bridge.julia_event_on_view_snapshot` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-julia-event-on-view-snapshot)
 
 - `bridge.julia_interface_handles_valid` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-julia-interface-handles-valid)
@@ -2627,11 +3281,20 @@
 - `dynview.layout_consume_inline_line` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-line)
 
+- `dynview.layout_consume_inline_pentagon` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-pentagon)
+
+- `dynview.layout_consume_inline_perpendicular` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-perpendicular)
+
 - `dynview.layout_consume_inline_pie_section` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-pie-section)
 
 - `dynview.layout_consume_inline_shape_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-shape-command)
+
+- `dynview.layout_consume_inline_triangle` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-inline-triangle)
 
 - `dynview.layout_consume_math_block` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-math-block)
@@ -2648,6 +3311,9 @@
 - `dynview.layout_consume_visible_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-consume-visible-command)
 
+- `ui_dynview.Layout_Draw_Context` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Layout-Draw-Context)
+
 - `dynview.layout_finalize_after_inline_if_full` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-finalize-after-inline-if-full)
 
@@ -2663,8 +3329,17 @@
 - `dynview.layout_handle_block_markers` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-handle-block-markers)
 
+- `dynview.Layout_Inline_Shape_Handler` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-Layout-Inline-Shape-Handler)
+
+- `dynview.LAYOUT_INLINE_SHAPE_HANDLERS` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-LAYOUT-INLINE-SHAPE-HANDLERS)
+
 - `dynview.layout_item_line_span_for_block` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-item-line-span-for-block)
+
+- `ui_dynview.layout_line_outside_panel` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-layout-line-outside-panel)
 
 - `dynview.layout_max_cols` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-max-cols)
@@ -2678,11 +3353,23 @@
 - `dynview.layout_push_wrapped_text_segment` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-push-wrapped-text-segment)
 
+- `dynview.layout_reset_cache` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-reset-cache)
+
+- `dynview.layout_seed_line_accumulator` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-seed-line-accumulator)
+
 - `dynview.layout_set_empty_default` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-set-empty-default)
 
 - `dynview.layout_wrap_before_inline` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-wrap-before-inline)
+
+- `dynview.layout_wrap_one_segment` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-wrap-one-segment)
+
+- `dynview.layout_wrap_text_run` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-layout-wrap-text-run)
 
 - `shapes.lerped_child_positions` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-lerped-child-positions)
@@ -2701,6 +3388,9 @@
 
 - `ui.list_item_local_mouse` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-list-item-local-mouse)
+
+- `ui.list_item_run_press` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-list-item-run-press)
 
 - `view.load_dust_instancing_buffers` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-load-dust-instancing-buffers)
@@ -2733,7 +3423,13 @@
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-lock-pen-joint2)
 
 - `main.main` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-main)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-main)
+
+- `main.main` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-main)
+
+- `files.make_asset_root_config` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-make-asset-root-config)
 
 - `shapes.make_draw_base` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-make-draw-base)
@@ -2759,6 +3455,9 @@
 - `EuclidLatex.math_payload_style_id` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-math-payload-style-id)
 
+- `dynview.math_program_accent_item_entry` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-accent-item-entry)
+
 - `dynview.math_program_from_command` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-from-command)
 
@@ -2768,8 +3467,17 @@
 - `dynview.math_program_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-item)
 
+- `dynview.Math_Program_Item_Handler` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-Math-Program-Item-Handler)
+
+- `dynview.MATH_PROGRAM_ITEM_HANDLERS` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-MATH-PROGRAM-ITEM-HANDLERS)
+
 - `dynview.math_program_large_op_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-large-op-item)
+
+- `dynview.math_program_large_op_item_entry` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-large-op-item-entry)
 
 - `dynview.math_program_recursive_accent_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-recursive-accent-item)
@@ -2789,14 +3497,29 @@
 - `dynview.math_program_recursive_stretch_delimiter_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-recursive-stretch-delimiter-item)
 
+- `dynview.math_program_script_item_entry` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-script-item-entry)
+
 - `dynview.math_program_text_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-text-item)
+
+- `dynview.math_program_text_item_entry` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-math-program-text-item-entry)
+
+- `dynview.matrix_aggregate_dims` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-aggregate-dims)
 
 - `dynview.matrix_aligned_cell_x` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-aligned-cell-x)
 
+- `dynview.matrix_alignment_from_char` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-matrix-alignment-from-char)
+
 - `EuclidLatex.matrix_builders_empty` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-builders-empty)
+
+- `dynview.Matrix_Cell_Dims` (`struct`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-struct-Matrix-Cell-Dims)
 
 - `EuclidLatex.matrix_cell_payload_op` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-cell-payload-op)
@@ -2809,6 +3532,12 @@
 
 - `EuclidLatex.matrix_dims_text` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-dims-text)
+
+- `ui_dynview.Matrix_Draw_Cells` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Matrix-Draw-Cells)
+
+- `ui_dynview.Matrix_Draw_Geometry` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Matrix-Draw-Geometry)
 
 - `EuclidLatex.matrix_environment_metadata_ok` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-matrix-environment-metadata-ok)
@@ -2843,6 +3572,12 @@
 - `dynview.measure_math_program` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-measure-math-program)
 
+- `dynview.measure_matrix_cells` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-measure-matrix-cells)
+
+- `ui_dynview.measure_matrix_draw_cells` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-measure-matrix-draw-cells)
+
 - `ui.merge_tree_hit` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-merge-tree-hit)
 
@@ -2876,6 +3611,9 @@
 - `bridge.newest_completed_view_snapshot_index` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-newest-completed-view-snapshot-index)
 
+- `dynview.next_wrapped_line_start` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-next-wrapped-line-start)
+
 - `dynview.next_wrapped_text_span` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-next-wrapped-text-span)
 
@@ -2906,14 +3644,23 @@
 - `view.open_window` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-open-window)
 
+- `trace.output_mode_name` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-output-mode-name)
+
 - `files.packaged_asset_archive_modification_unix_nano` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-packaged-asset-archive-modification-unix-nano)
 
 - `files.packaged_asset_path` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-packaged-asset-path)
 
+- `files.packaged_asset_path_with_config` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-packaged-asset-path-with-config)
+
 - `bridge.parse_animation_stable_id` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-parse-animation-stable-id)
+
+- `main.parse_args` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-parse-args)
 
 - `EuclidLatex.parse_array_alignment_preamble` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-array-alignment-preamble)
@@ -2925,10 +3672,10 @@
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-command-atom)
 
 - `main.parse_command_line` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-command-line)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-command-line)
 
 - `main.parse_command_line_param` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-command-line-param)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-command-line-param)
 
 - `EuclidLatex.parse_document_sequence!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-sequence)
@@ -2946,7 +3693,7 @@
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-document-shape-options)
 
 - `main.parse_dust_particle_max_param` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-dust-particle-max-param)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-dust-particle-max-param)
 
 - `EuclidLatex.parse_large_operator_atom` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-large-operator-atom)
@@ -2972,6 +3719,9 @@
 - `EuclidLatex.parse_matrix_rows` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-matrix-rows)
 
+- `main.parse_option_value` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-parse-option-value)
+
 - `EuclidLatex.parse_optional_single_rune_index` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-optional-single-rune-index)
 
@@ -2991,25 +3741,28 @@
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-runs-until-right)
 
 - `main.parse_runtime_flag` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-runtime-flag)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-runtime-flag)
 
 - `EuclidLatex.parse_script_text` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-script-text)
+
+- `trace.parse_semantic_trace_argument` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-parse-semantic-trace-argument)
 
 - `EuclidLatex.parse_sequence` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-sequence)
 
 - `main.parse_short_disable_flag` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-disable-flag)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-short-disable-flag)
 
 - `main.parse_short_enable_flag` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-enable-flag)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-short-enable-flag)
 
 - `main.parse_short_flag` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-flag)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-short-flag)
 
 - `main.parse_short_flags_param` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-short-flags-param)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-short-flags-param)
 
 - `EuclidLatex.parse_special_text_command` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-special-text-command)
@@ -3042,7 +3795,7 @@
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-parse-unicode-command)
 
 - `main.parse_window_flag` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-parse-window-flag)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-parse-window-flag)
 
 - `particles.particle_random_u32` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-particle-random-u32)
@@ -3056,8 +3809,26 @@
 - `EuclidLatex.payload_op_with_script` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-payload-op-with-script)
 
+- `dynview.pie_angle_in_sweep` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-pie-angle-in-sweep)
+
+- `ui_dynview.pie_angle_in_sweep` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-pie-angle-in-sweep)
+
+- `dynview.pie_normalize_angle_degrees` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-pie-normalize-angle-degrees)
+
 - `ui_dynview.pie_point` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-pie-point)
+
+- `dynview.pie_positive_sweep_degrees` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-pie-positive-sweep-degrees)
+
+- `dynview.pie_section_bounds` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-pie-section-bounds)
+
+- `ui_dynview.pie_section_bounds` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-pie-section-bounds)
 
 - `EuclidLatex.plain_text_for_payload` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-plain-text-for-payload)
@@ -3123,10 +3894,13 @@
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-prime-latex)
 
 - `main.print_command_line_help` (`procedure`)
-  [Reference](Code-Odin-main#symbol-odin-odin-src-procedure-print-command-line-help)
+  [Reference](Code-Odin-main-odin-src#symbol-odin-odin-src-procedure-print-command-line-help)
 
 - `bridge.print_julia_exception` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-print-julia-exception)
+
+- `main.print_usage` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-print-usage)
 
 - `view.project_cached_polygon_vertices` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-project-cached-polygon-vertices)
@@ -3227,8 +4001,59 @@
 - `dynview.rebuild_layout_cache` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-rebuild-layout-cache)
 
+- `dynview.rebuild_one_copy_hit_target` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-rebuild-one-copy-hit-target)
+
 - `view_core.recompute_iso_scale_precompute` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-recompute-iso-scale-precompute)
+
+- `trace.record_animation_event` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-animation-event)
+
+- `trace.record_animation_event_ex` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-animation-event-ex)
+
+- `trace.record_checkpoint_snapshot` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-checkpoint-snapshot)
+
+- `view.record_checkpoint_trace_snapshot` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-record-checkpoint-trace-snapshot)
+
+- `bridge.record_completed_scratchpad_slot` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-record-completed-scratchpad-slot)
+
+- `trace.record_constraint_solve_summary` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-constraint-solve-summary)
+
+- `view.record_constraint_trace_summary` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-record-constraint-trace-summary)
+
+- `trace.record_event` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-event)
+
+- `trace.record_finish_summary` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-finish-summary)
+
+- `bridge.record_julia_event_failure` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-record-julia-event-failure)
+
+- `trace.record_particles_emitted` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-particles-emitted)
+
+- `trace.record_point_event` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-point-event)
+
+- `trace.record_runtime_event` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-runtime-event)
+
+- `trace.record_runtime_event_ex` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-runtime-event-ex)
+
+- `bridge.record_runtime_reload_event` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-record-runtime-reload-event)
+
+- `trace.record_tool_event` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-record-tool-event)
 
 - `EuclidRepl.reflect2d_points!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-reflect2d-points)
@@ -3290,11 +4115,17 @@
 - `bridge.release_superseded_completed_view_snapshots` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-release-superseded-completed-view-snapshots)
 
+- `trace.release_trace_temp_allocations` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-release-trace-temp-allocations)
+
 - `bridge.reload_packaged_assets_if_updated` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-reload-packaged-assets-if-updated)
 
 - `files.reload_packaged_assets_root` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-reload-packaged-assets-root)
+
+- `files.reload_packaged_assets_root_with_config` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-reload-packaged-assets-root-with-config)
 
 - `EuclidRepl.render_compass_highlight_pass!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-render-compass-highlight-pass)
@@ -3320,6 +4151,9 @@
 - `EuclidRepl.render_transform_spec!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-render-transform-spec)
 
+- `EuclidLatex.replay_document_angle_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-angle-shape)
+
 - `EuclidLatex.replay_document_display_math!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-display-math)
 
@@ -3329,11 +4163,20 @@
 - `EuclidLatex.replay_document_outline_shape!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-outline-shape)
 
+- `EuclidLatex.replay_document_pentagon_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-pentagon-shape)
+
+- `EuclidLatex.replay_document_perpendicular_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-perpendicular-shape)
+
 - `EuclidLatex.replay_document_run!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-run)
 
 - `EuclidLatex.replay_document_shape!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-shape)
+
+- `EuclidLatex.replay_document_triangle_shape!` (`function`)
+  [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-document-triangle-shape)
 
 - `EuclidLatex.replay_emit_document!` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-replay-emit-document)
@@ -3383,6 +4226,9 @@
 - `particles.reset_particles` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-reset-particles)
 
+- `trace.reset_runtime_state` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-reset-runtime-state)
+
 - `EuclidRepl.reset_scratchpad_session!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-reset-scratchpad-session)
 
@@ -3397,6 +4243,9 @@
 
 - `EuclidLatex.resolve_cache_entry` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-resolve-cache-entry)
+
+- `trace.resolve_categories` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-resolve-categories)
 
 - `shapes.resolve_constraint_first_child` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-resolve-constraint-first-child)
@@ -3419,6 +4268,9 @@
 - `files.resolve_executable_dir` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-resolve-executable-dir)
 
+- `files.resolve_executable_dir_with_config` (`procedure`)
+  [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-resolve-executable-dir-with-config)
+
 - `ui_dynview.resolve_font_for_style` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-resolve-font-for-style)
 
@@ -3431,11 +4283,17 @@
 - `bridge.resolve_main_module` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-main-module)
 
+- `bridge.resolve_packaged_julia_project_path` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-packaged-julia-project-path)
+
 - `bridge.resolve_packaged_script_include_path` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-packaged-script-include-path)
 
 - `bridge.resolve_parent_animation_by_stable_id` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-parent-animation-by-stable-id)
+
+- `bridge.resolve_pkg_activate_function` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-resolve-pkg-activate-function)
 
 - `files.resolve_unpack_targets` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-resolve-unpack-targets)
@@ -3476,6 +4334,15 @@
 - `EuclidRepl.run_active_job_frame!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-run-active-job-frame)
 
+- `view.run_deterministic_fixed_step` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-run-deterministic-fixed-step)
+
+- `main.run_harness_fixed_steps` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-run-harness-fixed-steps)
+
+- `bridge.run_harness_scenario_task` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-run-harness-scenario-task)
+
 - `EuclidLatex.run_has_no_content` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-run-has-no-content)
 
@@ -3488,14 +4355,35 @@
 - `view.run_window_loop` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-run-window-loop)
 
+- `view.run_windowed_fixed_step` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-run-windowed-fixed-step)
+
 - `particles.sample_triangle_point` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-sample-triangle-point)
 
 - `ui.scale_rect_about_center` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scale-rect-about-center)
 
+- `dynview.scan_wrapped_line_end` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-scan-wrapped-line-end)
+
+- `bridge.Scene_Command_Applier` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-Scene-Command-Applier)
+
+- `bridge.SCENE_COMMAND_APPLIERS` (`constant`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-constant-SCENE-COMMAND-APPLIERS)
+
+- `bridge.scene_command_batch_wellformed` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-scene-command-batch-wellformed)
+
 - `bridge.Scene_Command_Kind` (`constant`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-constant-Scene-Command-Kind)
+
+- `bridge.Scene_Command_Validator` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-Scene-Command-Validator)
+
+- `bridge.SCENE_COMMAND_VALIDATORS` (`constant`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-constant-SCENE-COMMAND-VALIDATORS)
 
 - `bridge.schedule_animation_tick` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-schedule-animation-tick)
@@ -3542,6 +4430,9 @@
 - `ui.scratchpad_parse_non_negative_int` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scratchpad-parse-non-negative-int)
 
+- `ui.scratchpad_pin_layout_to_bottom` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scratchpad-pin-layout-to-bottom)
+
 - `ui.scratchpad_prompt` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scratchpad-prompt)
 
@@ -3556,6 +4447,9 @@
 
 - `dynview.scratchpad_scroll_step_or_fallback` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-scratchpad-scroll-step-or-fallback)
+
+- `ui.scratchpad_sync_scroll` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scratchpad-sync-scroll)
 
 - `ui.scratchpad_terminal_layout` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scratchpad-terminal-layout)
@@ -3587,6 +4481,9 @@
 - `dynview.script_draw_offsets` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-script-draw-offsets)
 
+- `ui_dynview.Script_Draw_Params` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Script-Draw-Params)
+
 - `EuclidLatex.script_payload_text` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-script-payload-text)
 
@@ -3595,6 +4492,9 @@
 
 - `ui.scroll_container_begin` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scroll-container-begin)
+
+- `ui.Scroll_Container_Begin_Params` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Scroll-Container-Begin-Params)
 
 - `ui.scroll_container_end` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scroll-container-end)
@@ -3614,6 +4514,15 @@
 - `ui.scroll_container_try_capture_press` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scroll-container-try-capture-press)
 
+- `ui.Scroll_Overflow_Hint` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Scroll-Overflow-Hint)
+
+- `ui.scroll_overflow_hint` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scroll-overflow-hint)
+
+- `ui.Scrollbar_Drag_Context` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Scrollbar-Drag-Context)
+
 - `ui.scrollbar_thumb_height` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-scrollbar-thumb-height)
 
@@ -3629,17 +4538,29 @@
 - `view.segment_plane_intersection` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-segment-plane-intersection)
 
+- `bridge.select_animation_by_stable_id` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-select-animation-by-stable-id)
+
 - `bridge.select_default_animation` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-select-default-animation)
 
+- `trace.serialize_event_record` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-serialize-event-record)
+
 - `EuclidLatex.serialize_matrix_like_run` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-serialize-matrix-like-run)
+
+- `main.set_animation_id_option` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-animation-id-option)
 
 - `OdinJuliaBridge.set_animation_meta` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-set-animation-meta)
 
 - `bridge.set_animation_meta` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-set-animation-meta)
+
+- `main.set_asset_root_option` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-asset-root-option)
 
 - `OdinJuliaBridge.set_compass_active` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-set-compass-active)
@@ -3670,6 +4591,9 @@
 
 - `bridge.set_null_animations` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-set-null-animations)
+
+- `trace.set_output_path` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-set-output-path)
 
 - `OdinJuliaBridge.set_pen_active` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-set-pen-active)
@@ -3743,8 +4667,14 @@
 - `bridge.set_point_position_with_floor_dust_effects` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-set-point-position-with-floor-dust-effects)
 
+- `main.set_scenario_option` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-scenario-option)
+
 - `ui.set_selected_animation` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-set-selected-animation)
+
+- `main.set_steps_option` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-steps-option)
 
 - `view.set_stroke3d_segment` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-set-stroke3d-segment)
@@ -3754,6 +4684,9 @@
 
 - `view.set_stroke3d_uniform_vec2` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-set-stroke3d-uniform-vec2)
+
+- `main.set_trace_output_option` (`procedure`)
+  [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-trace-output-option)
 
 - `view.shadow_alpha_from_height` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-shadow-alpha-from-height)
@@ -3766,6 +4699,9 @@
 
 - `files.should_continue_unpack` (`procedure`)
   [Reference](Code-Odin-files#symbol-odin-odin-src-files-procedure-should-continue-unpack)
+
+- `trace.should_fail_process` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-should-fail-process)
 
 - `OdinJuliaBridge.show_compass` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-show-compass)
@@ -3794,8 +4730,14 @@
 - `view.shutdown_particle_render_resources` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-shutdown-particle-render-resources)
 
+- `view.shutdown_runtime_session` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-shutdown-runtime-session)
+
 - `view.shutdown_stroke3d_shader` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-shutdown-stroke3d-shader)
+
+- `trace.shutdown_trace_and_exit_code` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-shutdown-trace-and-exit-code)
 
 - `view.shutdown_window_resources` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-shutdown-window-resources)
@@ -3890,6 +4832,9 @@
 - `EuclidRepl.start_job!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-start-job)
 
+- `trace.state_is_valid` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-state-is-valid)
+
 - `EuclidRepl.status` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-status)
 
@@ -3898,6 +4843,12 @@
 
 - `bridge.store_scratchpad_async_result` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-store-scratchpad-async-result)
+
+- `ui_dynview.Stretch_Delimiter_Glyph_Geometry` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Stretch-Delimiter-Glyph-Geometry)
+
+- `ui_dynview.Stretch_Delimiter_Glyph_Params` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Stretch-Delimiter-Glyph-Params)
 
 - `EuclidLatex.stretch_delimiter_payload_op` (`function`)
   [Reference](Code-Julia-EuclidLatex#symbol-julia-EuclidLatex-function-stretch-delimiter-payload-op)
@@ -3920,11 +4871,23 @@
 - `dynview.style_by_id` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-style-by-id)
 
+- `dynview.STYLE_DEFAULT` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-STYLE-DEFAULT)
+
+- `dynview.Style_Entry` (`struct`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-struct-Style-Entry)
+
 - `dynview.style_from_custom_font_flags` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-style-from-custom-font-flags)
 
+- `dynview.STYLE_TABLE` (`constant`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-constant-STYLE-TABLE)
+
 - `dynview.style_with_block_format` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-style-with-block-format)
+
+- `ui_dynview.Styled_Content_Params` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Styled-Content-Params)
 
 - `ui.submit_scratchpad_input_if_ready` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-submit-scratchpad-input-if-ready)
@@ -3974,14 +4937,23 @@
 - `ui_dynview.text_item_draw_x` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-text-item-draw-x)
 
+- `ui_dynview.Text_Run_Draw_Params` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Text-Run-Draw-Params)
+
 - `dynview.text_run_item` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-text-run-item)
 
 - `dynview.text_span_from_buffer` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-text-span-from-buffer)
 
+- `dynview.text_utf8_lead_width` (`procedure`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-text-utf8-lead-width)
+
 - `dynview.text_utf8_sequence_len` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-text-utf8-sequence-len)
+
+- `dynview.Text_Wrap_Context` (`struct`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-struct-Text-Wrap-Context)
 
 - `EuclidRepl.theta_from_center` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-theta-from-center)
@@ -3994,6 +4966,24 @@
 
 - `view.tool_plane_side` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-tool-plane-side)
+
+- `trace.trace_category_for_token` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-trace-category-for-token)
+
+- `trace.trace_category_mask` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-trace-category-mask)
+
+- `trace.Trace_Category_Token` (`struct`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-struct-Trace-Category-Token)
+
+- `trace.TRACE_CATEGORY_TOKENS` (`constant`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-constant-TRACE-CATEGORY-TOKENS)
+
+- `trace.trace_counters` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-trace-counters)
+
+- `trace.Trace_Point_Event_Fields` (`struct`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-struct-Trace-Point-Event-Fields)
 
 - `dynview.track_content` (`procedure`)
   [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-procedure-track-content)
@@ -4058,6 +5048,9 @@
 - `ui.tree_node_press_id` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-tree-node-press-id)
 
+- `ui.Tree_Walk_Context` (`struct`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Tree-Walk-Context)
+
 - `particles.triangle_area_3d` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-triangle-area-3d)
 
@@ -4102,6 +5095,9 @@
 
 - `bridge.try_submit_scratchpad_async` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-try-submit-scratchpad-async)
+
+- `ui.ui_rect_valid` (`procedure`)
+  [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-ui-rect-valid)
 
 - `view_core.ui_text` (`procedure`)
   [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-procedure-ui-text)
@@ -4178,6 +5174,36 @@
 - `bridge.valid_scene_point_index` (`procedure`)
   [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-valid-scene-point-index)
 
+- `bridge.validate_command_animation_meta` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-animation-meta)
+
+- `bridge.validate_command_compass_host` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-compass-host)
+
+- `bridge.validate_command_hide_point_batch` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-hide-point-batch)
+
+- `bridge.validate_command_lock_compass_joint1` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-lock-compass-joint1)
+
+- `bridge.validate_command_lock_compass_joint2` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-lock-compass-joint2)
+
+- `bridge.validate_command_lock_pen_joint1` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-lock-pen-joint1)
+
+- `bridge.validate_command_move_pen_joint2` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-move-pen-joint2)
+
+- `bridge.validate_command_noop` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-noop)
+
+- `bridge.validate_command_pen_host` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-pen-host)
+
+- `bridge.validate_command_point_index` (`procedure`)
+  [Reference](Code-Odin-bridge#symbol-odin-odin-src-bridge-procedure-validate-command-point-index)
+
 - `OdinJuliaBridge.validate_parent_child_chain` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-validate-parent-child-chain)
 
@@ -4235,6 +5261,9 @@
 - `ui.view_text_content_panel` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-view-text-content-panel)
 
+- `view.wait_for_julia_request` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-wait-for-julia-request)
+
 - `ui.walk_draw_child_nodes_limited` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-walk-draw-child-nodes-limited)
 
@@ -4249,6 +5278,18 @@
 
 - `ui_dynview.wrap_if_full` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-wrap-if-full)
+
+- `dynview.Wrapped_Line_Metrics` (`struct`)
+  [Reference](Code-Odin-dynview#symbol-odin-odin-src-dynview-struct-Wrapped-Line-Metrics)
+
+- `view_core.Wrapped_Text_Content_Params` (`struct`)
+  [Reference](Code-Odin-view-core#symbol-odin-odin-src-view-core-struct-Wrapped-Text-Content-Params)
+
+- `ui_dynview.Wrapped_Text_Metrics` (`struct`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Wrapped-Text-Metrics)
+
+- `trace.write_trace_line` (`procedure`)
+  [Reference](Code-Odin-trace#symbol-odin-odin-src-trace-procedure-write-trace-line)
 
 - `view.z_split_clip_segment_halfspace` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-z-split-clip-segment-halfspace)
