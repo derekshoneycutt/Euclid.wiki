@@ -2,19 +2,19 @@
 
 # Odin Package `dynview`
 
-Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview)
+Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview)
 
 ## Source Files
 
-- [`src/dynview/compile.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin)
-- [`src/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/dynview.odin)
-- [`src/dynview/layout_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin)
-- [`src/dynview/layout_math_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin)
-- [`src/dynview/layout_math_programs.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin)
-- [`src/dynview/layout_scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_scroll.odin)
-- [`src/dynview/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin)
-- [`src/dynview/text_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin)
-- [`src/dynview/tracking.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin)
+- [`src/dynview/compile.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin)
+- [`src/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/dynview.odin)
+- [`src/dynview/layout_build.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin)
+- [`src/dynview/layout_math_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin)
+- [`src/dynview/layout_math_programs.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin)
+- [`src/dynview/layout_scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_scroll.odin)
+- [`src/dynview/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin)
+- [`src/dynview/text_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin)
+- [`src/dynview/tracking.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin)
 
 ## Constants
 
@@ -23,12 +23,24 @@ Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee1
 ### `COMPILE_COMMAND_HANDLERS`
 
 ```odin
-COMPILE_COMMAND_HANDLERS :: [core.Dynview_Command_Kind]Compile_Command_Handler{.BeginBlock = compile_handle_begin_block, .EndBlock = compile_handle_end_block, .TextRun = compile_text_run, .MathGlyphRun = compile_text_run, .MathBlock = compile_text_run, .ScriptAttachRecursive = compile_script_attach_recursive, .FracRecursive = compile_text_run, .StretchDelimiterRecursive = compile_text_run, .MatrixRecursive = compile_text_run, .LargeOpRecursive = compile_large_op_recursive, .AccentBarRecursive = compile_text_run, .RadicalBarRecursive = compile_text_run, .CopyableTextRun = compile_copyable_text_run, .LineBreak = compile_handle_newline, .Divider = compile_handle_newline, .InlineLine = compile_handle_inline_line, .InlineBox = compile_handle_inline_box, .InlineCircle = compile_handle_inline_circle, .InlineFilledBox = compile_handle_inline_filled_box, .InlineFilledCircle = compile_handle_inline_filled_circle, .InlinePieSection = compile_handle_inline_pie_section, .InlinePerpendicular = compile_handle_inline_box, .InlineTriangle = compile_handle_inline_box, .InlinePentagon = compile_handle_inline_box}
+COMPILE_COMMAND_HANDLERS :: [core.Dynview_Command_Kind]Compile_Command_Handler{.Begin_Block = compile_handle_begin_block, .End_Block = compile_handle_end_block, .Text_Run = compile_text_run, .Math_Glyph_Run = compile_text_run, .Math_Block = compile_text_run, .Script_Attach = compile_script_attach_recursive, .Frac = compile_text_run, .Stretch_Delimiter = compile_text_run, .Matrix = compile_text_run, .Large_Op = compile_large_op_recursive, .Accent_Bar = compile_text_run, .Radical_Bar = compile_text_run, .Copyable_Text_Run = compile_copyable_text_run, .Line_Break = compile_handle_newline, .Divider = compile_handle_newline, .Inline_Line = compile_handle_inline_line, .Inline_Box = compile_handle_inline_box, .Inline_Circle = compile_handle_inline_circle, .Inline_Filled_Box = compile_handle_inline_filled_box, .Inline_Filled_Circle = compile_handle_inline_filled_circle, .Inline_Pie_Section = compile_handle_inline_pie_section, .Inline_Perpendicular = compile_handle_inline_box, .Inline_Triangle = compile_handle_inline_box, .Inline_Pentagon = compile_handle_inline_box}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L15)
 
 Dispatch table mapping each dynview command kind to its compile handler.
+
+<a id="symbol-odin-odin-src-dynview-constant-Compile-Command-Handler"></a>
+
+### `Compile_Command_Handler`
+
+```odin
+Compile_Command_Handler :: #type proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L8)
+
+Uniform handler shape for one dynview command kind during compilation.
 
 <a id="symbol-odin-odin-src-dynview-constant-DELIMITER-TEXTS"></a>
 
@@ -38,7 +50,7 @@ Dispatch table mapping each dynview command kind to its compile handler.
 DELIMITER_TEXTS :: [DELIMITER_KIND_COUNT]string{"(", ")", "[", "]", "{", "}", "|", "‖", "⌈", "⌉", "⌊", "⌋", "⟨", "⟩"}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L6)
 
 Draw text for each delimiter kind, indexed by kind minus one.
 
@@ -50,7 +62,7 @@ Draw text for each delimiter kind, indexed by kind minus one.
 DYNVIEW_STYLE_REVISION_PLAIN_TEXT :: 3
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/dynview.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/dynview.odin#L47)
 
 Style schema revision used for cache invalidation when style mapping changes.
 
@@ -59,26 +71,51 @@ Style schema revision used for cache invalidation when style mapping changes.
 ### `LAYOUT_INLINE_SHAPE_HANDLERS`
 
 ```odin
-LAYOUT_INLINE_SHAPE_HANDLERS :: [core.Dynview_Command_Kind]Layout_Inline_Shape_Handler{.BeginBlock = nil, .EndBlock = nil, .TextRun = nil, .MathGlyphRun = nil, .MathBlock = nil, .ScriptAttachRecursive = nil, .FracRecursive = nil, .StretchDelimiterRecursive = nil, .MatrixRecursive = nil, .LargeOpRecursive = nil, .AccentBarRecursive = nil, .RadicalBarRecursive = nil, .CopyableTextRun = nil, .LineBreak = nil, .Divider = nil, .InlineLine = layout_consume_inline_line, .InlineBox = layout_consume_inline_box, .InlineCircle = layout_consume_inline_circle, .InlineFilledBox = layout_consume_inline_filled_box, .InlineFilledCircle = layout_consume_inline_filled_circle, .InlinePieSection = layout_consume_inline_pie_section, .InlinePerpendicular = layout_consume_inline_perpendicular, .InlineTriangle = layout_consume_inline_triangle, .InlinePentagon = layout_consume_inline_pentagon}
+LAYOUT_INLINE_SHAPE_HANDLERS :: [core.Dynview_Command_Kind]Layout_Inline_Shape_Handler{.Begin_Block = nil, .End_Block = nil, .Text_Run = nil, .Math_Glyph_Run = nil, .Math_Block = nil, .Script_Attach = nil, .Frac = nil, .Stretch_Delimiter = nil, .Matrix = nil, .Large_Op = nil, .Accent_Bar = nil, .Radical_Bar = nil, .Copyable_Text_Run = nil, .Line_Break = nil, .Divider = nil, .Inline_Line = layout_consume_inline_line, .Inline_Box = layout_consume_inline_box, .Inline_Circle = layout_consume_inline_circle, .Inline_Filled_Box = layout_consume_inline_filled_box, .Inline_Filled_Circle = layout_consume_inline_filled_circle, .Inline_Pie_Section = layout_consume_inline_pie_section, .Inline_Perpendicular = layout_consume_inline_perpendicular, .Inline_Triangle = layout_consume_inline_triangle, .Inline_Pentagon = layout_consume_inline_pentagon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L26)
 
 Dispatch table mapping each inline-shape command kind to its layout handler.
 Non-inline-shape kinds map to nil and are rejected by the caller.
+
+<a id="symbol-odin-odin-src-dynview-constant-Layout-Inline-Shape-Handler"></a>
+
+### `Layout_Inline_Shape_Handler`
+
+```odin
+Layout_Inline_Shape_Handler :: #type proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L10)
+
+Uniform handler shape for one inline-shape layout command.
 
 <a id="symbol-odin-odin-src-dynview-constant-MATH-PROGRAM-ITEM-HANDLERS"></a>
 
 ### `MATH_PROGRAM_ITEM_HANDLERS`
 
 ```odin
-MATH_PROGRAM_ITEM_HANDLERS :: [core.Dynview_Command_Kind]Math_Program_Item_Handler{.BeginBlock = nil, .EndBlock = nil, .CopyableTextRun = nil, .LineBreak = nil, .Divider = nil, .MathBlock = nil, .InlineLine = nil, .InlineBox = nil, .InlineCircle = nil, .InlineFilledBox = nil, .InlineFilledCircle = nil, .InlinePieSection = nil, .InlinePerpendicular = nil, .InlineTriangle = nil, .InlinePentagon = nil, .TextRun = math_program_text_item_entry, .MathGlyphRun = math_program_text_item_entry, .ScriptAttachRecursive = math_program_script_item_entry, .FracRecursive = math_program_recursive_fraction_item, .StretchDelimiterRecursive = math_program_recursive_stretch_delimiter_item, .MatrixRecursive = math_program_recursive_matrix_item, .LargeOpRecursive = math_program_large_op_item_entry, .AccentBarRecursive = math_program_accent_item_entry, .RadicalBarRecursive = math_program_recursive_radical_item}
+MATH_PROGRAM_ITEM_HANDLERS :: [core.Dynview_Command_Kind]Math_Program_Item_Handler{.Begin_Block = nil, .End_Block = nil, .Copyable_Text_Run = nil, .Line_Break = nil, .Divider = nil, .Math_Block = nil, .Inline_Line = nil, .Inline_Box = nil, .Inline_Circle = nil, .Inline_Filled_Box = nil, .Inline_Filled_Circle = nil, .Inline_Pie_Section = nil, .Inline_Perpendicular = nil, .Inline_Triangle = nil, .Inline_Pentagon = nil, .Text_Run = math_program_text_item_entry, .Math_Glyph_Run = math_program_text_item_entry, .Script_Attach = math_program_script_item_entry, .Frac = math_program_recursive_fraction_item, .Stretch_Delimiter = math_program_recursive_stretch_delimiter_item, .Matrix = math_program_recursive_matrix_item, .Large_Op = math_program_large_op_item_entry, .Accent_Bar = math_program_accent_item_entry, .Radical_Bar = math_program_recursive_radical_item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L16)
 
 Dispatch table mapping each recursive math command kind to its item builder.
 Non-math kinds map to nil and are rejected by the caller.
+
+<a id="symbol-odin-odin-src-dynview-constant-Math-Program-Item-Handler"></a>
+
+### `Math_Program_Item_Handler`
+
+```odin
+Math_Program_Item_Handler :: #type proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L7)
+
+Build one layout-like child item for the command kinds supported inside math blocks.
+Uniform handler shape for building one math-program layout item.
 
 <a id="symbol-odin-odin-src-dynview-constant-STYLE-DEFAULT"></a>
 
@@ -88,7 +125,7 @@ Non-math kinds map to nil and are rejected by the caller.
 STYLE_DEFAULT :: Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin#L14)
 
 The shared default style used for unrecognized non-custom style ids.
 
@@ -97,51 +134,14 @@ The shared default style used for unrecognized non-custom style ids.
 ### `STYLE_TABLE`
 
 ```odin
-STYLE_TABLE :: []Style_Entry{{DYNVIEW_STYLE_PROMPT, Dynview_Text_Style{color = rl.Color{186, 198, 228, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_OUTPUT, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ERROR, Dynview_Text_Style{color = rl.Color{220, 95, 95, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, bold = true, font_flags = .Bold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ITALIC, Dynview_Text_Style{color = UI_TEXT_COLOR, italic = true, font_flags = core.Font_Variant_Flags(u32(core.Font_Variant_Flags.Regular) | u32(core.Font_Variant_Flags.Italic)), wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_CENTER, Dynview_Text_Style{color = UI_TEXT_COLOR, alignment = .Center, font_flags = .Regular, force_line_start = true, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_MEDIUM, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Medium, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_SEMIBOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .SemiBold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_EXTRABOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .ExtraBold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BLACK, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Black, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_UNDERLINE, Dynview_Text_Style{color = UI_TEXT_COLOR, underline = true, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_INLINE_ATOM, Dynview_Text_Style{color = rl.Color{170, 190, 218, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}}
+STYLE_TABLE :: []Style_Entry{{DYNVIEW_STYLE_PROMPT, Dynview_Text_Style{color = rl.Color{186, 198, 228, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_OUTPUT, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ERROR, Dynview_Text_Style{color = rl.Color{220, 95, 95, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, bold = true, font_flags = .Bold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ITALIC, Dynview_Text_Style{color = UI_TEXT_COLOR, italic = true, font_flags = core.Font_Variant_Flags(u32(core.Font_Variant_Flags.Regular) | u32(core.Font_Variant_Flags.Italic)), wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_CENTER, Dynview_Text_Style{color = UI_TEXT_COLOR, alignment = .Center, font_flags = .Regular, force_line_start = true, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_MEDIUM, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Medium, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_SEMIBOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Semibold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_EXTRABOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Extrabold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BLACK, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Black, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_UNDERLINE, Dynview_Text_Style{color = UI_TEXT_COLOR, underline = true, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_INLINE_ATOM, Dynview_Text_Style{color = rl.Color{170, 190, 218, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin#L22)
 
 Fixed host-owned styles keyed by style id.
 
 ## Procedures
-
-<a id="symbol-odin-odin-src-dynview-procedure-Compile-Command-Handler"></a>
-
-### `Compile_Command_Handler`
-
-```odin
-Compile_Command_Handler :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L8)
-
-Uniform handler shape for one dynview command kind during compilation.
-
-<a id="symbol-odin-odin-src-dynview-procedure-Layout-Inline-Shape-Handler"></a>
-
-### `Layout_Inline_Shape_Handler`
-
-```odin
-Layout_Inline_Shape_Handler :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int)
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L10)
-
-Uniform handler shape for one inline-shape layout command.
-
-<a id="symbol-odin-odin-src-dynview-procedure-Math-Program-Item-Handler"></a>
-
-### `Math_Program_Item_Handler`
-
-```odin
-Math_Program_Item_Handler :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool)
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L7)
-
-Build one layout-like child item for the command kinds supported inside math blocks.
-Uniform handler shape for building one math-program layout item.
 
 <a id="symbol-odin-odin-src-dynview-procedure-accent-script-clearance"></a>
 
@@ -151,7 +151,7 @@ Uniform handler shape for building one math-program layout item.
 accent_script_clearance :: proc(font_size, script_scale: f32, has_scripts: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L70)
 
 Add extra accent-bar clearance when script glyphs are present.
 
@@ -163,7 +163,7 @@ Add extra accent-bar clearance when script glyphs are present.
 append_compiled_byte :: proc(cache: ^core.Dynview_Compile_Cache, b: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L59)
 
  Append a compiled byte information to the give cache
 
@@ -175,7 +175,7 @@ append_compiled_byte :: proc(cache: ^core.Dynview_Compile_Cache, b: u8) -> i32 {
 append_compiled_group :: proc(cache: ^core.Dynview_Compile_Cache, prefix, body: string, close: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L246)
 
 Append a wrapped text group: prefix bytes, body bytes, then a closing byte.
 
@@ -184,10 +184,10 @@ Append a wrapped text group: prefix bytes, body bytes, then a closing byte.
 ### `append_compiled_optional_group`
 
 ```odin
-append_compiled_optional_group :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, offset, count: int, prefix: string, close: u8) -> i32 {...}
+append_compiled_optional_group :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, group: Compiled_Optional_Group) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L267)
 
 Append one wrapped group only when its body is non-empty.
 
@@ -199,7 +199,7 @@ Append one wrapped group only when its body is non-empty.
 append_compiled_text_slice :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, offset, count: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L70)
 
 Copy one command text slice into compiled plain-text cache with bounds checks.
 
@@ -211,7 +211,7 @@ Copy one command text slice into compiled plain-text cache with bounds checks.
 append_copy_payload_byte :: proc(cache: ^core.Dynview_Compile_Cache, b: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L93)
 
 Append one byte to compiled copy payload cache and report capacity errors.
 
@@ -223,9 +223,21 @@ Append one byte to compiled copy payload cache and report capacity errors.
 append_copy_payload_slice :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, offset, count: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L104)
 
 Copy one command copy-text slice into compiled copy payload cache.
+
+<a id="symbol-odin-odin-src-dynview-procedure-append-visible-copy-hit-target"></a>
+
+### `append_visible_copy_hit_target`
+
+```odin
+append_visible_copy_hit_target :: proc(cache: ^core.Dynview_Compile_Cache, block: core.Dynview_Copy_Block, layout: Copy_Hit_Target_Layout, rows: Visible_Copy_Block_Rows) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L656)
+
+Append the hit target for a visible copy block and return its hover bottom.
 
 <a id="symbol-odin-odin-src-dynview-procedure-block-format-for-kind"></a>
 
@@ -235,7 +247,7 @@ Copy one command copy-text slice into compiled copy payload cache.
 block_format_for_kind :: proc(block_kind: i32) -> Dynview_Block_Format {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L358)
 
 Return default block format values keyed by block kind.
 
@@ -247,7 +259,7 @@ Return default block format values keyed by block kind.
 chars_per_row_for_style :: proc(panel_width, text_padding, wrap_advance: f32, style: Dynview_Text_Style) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1357)
 
 Return max wrapped chars for a style using style-aware wrap scale.
 
@@ -259,7 +271,7 @@ Return max wrapped chars for a style using style-aware wrap scale.
 chars_per_text_row :: proc(width, wrap_advance: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L65)
 
 Estimate visible character capacity for one wrapped text row.
 
@@ -271,7 +283,7 @@ Estimate visible character capacity for one wrapped text row.
 compile_begin_block :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L135)
 
 Apply begin-block ordering rule.
 
@@ -283,7 +295,7 @@ Apply begin-block ordering rule.
 compile_command :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L559)
 
 Compile one command into cache and enforce the ordering contract.
 
@@ -295,7 +307,7 @@ Compile one command into cache and enforce the ordering contract.
 compile_copyable_text_run :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L318)
 
 Apply copyable-run compilation rule.
 
@@ -307,7 +319,7 @@ Apply copyable-run compilation rule.
 compile_end_block :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Compile_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L155)
 
 Apply end-block ordering rule.
 
@@ -319,7 +331,7 @@ Apply end-block ordering rule.
 compile_handle_begin_block :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L478)
 
 Adapt compile_begin_block (no command buffer) to the uniform table shape.
 
@@ -331,7 +343,7 @@ Adapt compile_begin_block (no command buffer) to the uniform table shape.
 compile_handle_end_block :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L487)
 
 Adapt compile_end_block (no command payload) to the uniform table shape.
 
@@ -343,7 +355,7 @@ Adapt compile_end_block (no command payload) to the uniform table shape.
 compile_handle_inline_box :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L514)
 
 Adapt compile_inline_box (no cache or buffer) to the uniform table shape.
 
@@ -355,7 +367,7 @@ Adapt compile_inline_box (no cache or buffer) to the uniform table shape.
 compile_handle_inline_circle :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L523)
 
 Adapt compile_inline_circle (no cache or buffer) to the uniform table shape.
 
@@ -367,7 +379,7 @@ Adapt compile_inline_circle (no cache or buffer) to the uniform table shape.
 compile_handle_inline_filled_box :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L532)
 
 Adapt compile_inline_filled_box (no cache or buffer) to the uniform shape.
 
@@ -379,7 +391,7 @@ Adapt compile_inline_filled_box (no cache or buffer) to the uniform shape.
 compile_handle_inline_filled_circle :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L541)
 
 Adapt compile_inline_filled_circle (no cache or buffer) to the uniform shape.
 
@@ -391,7 +403,7 @@ Adapt compile_inline_filled_circle (no cache or buffer) to the uniform shape.
 compile_handle_inline_line :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L505)
 
 Adapt compile_inline_line (no cache or buffer) to the uniform table shape.
 
@@ -403,7 +415,7 @@ Adapt compile_inline_line (no cache or buffer) to the uniform table shape.
 compile_handle_inline_pie_section :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L550)
 
 Adapt compile_inline_pie_section (no cache or buffer) to the uniform shape.
 
@@ -415,7 +427,7 @@ Adapt compile_inline_pie_section (no cache or buffer) to the uniform shape.
 compile_handle_newline :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L496)
 
 Adapt newline commands (no command payload) to the uniform table shape.
 
@@ -427,7 +439,7 @@ Adapt newline commands (no command payload) to the uniform table shape.
 compile_if_needed :: proc(runtime: ^core.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L717)
 
 Compile command buffer metadata plus plain-text stream projection when needed.
 
@@ -439,7 +451,7 @@ Compile command buffer metadata plus plain-text stream projection when needed.
 compile_inline_box :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L360)
 
 Apply inline-box compilation rule.
 
@@ -451,7 +463,7 @@ Apply inline-box compilation rule.
 compile_inline_circle :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L379)
 
 Apply inline-circle compilation rule.
 
@@ -463,7 +475,7 @@ Apply inline-circle compilation rule.
 compile_inline_filled_box :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L397)
 
 Apply inline-filled-box compilation rule.
 
@@ -475,7 +487,7 @@ Apply inline-filled-box compilation rule.
 compile_inline_filled_circle :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L416)
 
 Apply inline-filled-circle compilation rule.
 
@@ -487,7 +499,7 @@ Apply inline-filled-circle compilation rule.
 compile_inline_line :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L342)
 
 Apply inline-line compilation rule.
 
@@ -499,7 +511,7 @@ Apply inline-line compilation rule.
 compile_inline_pie_section :: proc(state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L434)
 
 Apply inline pie-section compilation rule.
 
@@ -511,7 +523,7 @@ Apply inline pie-section compilation rule.
 compile_is_needed :: proc(runtime: ^core.Dynview_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L725)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L756)
 
 Return whether the current command stream or layout inputs require compilation.
 
@@ -523,7 +535,7 @@ Return whether the current command stream or layout inputs require compilation.
 compile_large_op_recursive :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L280)
 
 Apply display-style large-operator compilation with canonical limits ordering.
 
@@ -535,7 +547,7 @@ Apply display-style large-operator compilation with canonical limits ordering.
 compile_newline_command :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Compile_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L452)
 
 Apply newline-like command rule shared by line-break and divider.
 
@@ -547,7 +559,7 @@ Apply newline-like command rule shared by line-break and divider.
 compile_script_attach_recursive :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L201)
 
 Apply recursive script-wrapper compilation using grouped parent serialization.
 
@@ -559,21 +571,9 @@ Apply recursive script-wrapper compilation using grouped parent serialization.
 compile_text_run :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L185)
 
 Apply text-run compilation rule.
-
-<a id="symbol-odin-odin-src-dynview-procedure-compiled-scratchpad-text-or-fallback"></a>
-
-### `compiled_scratchpad_text_or_fallback`
-
-```odin
-compiled_scratchpad_text_or_fallback :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, font_size, wrap_advance: f32, style_revision: u64, fallback_text: string) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L751)
-
-Compile scratchpad stream and return compiled text when validation succeeds.
 
 <a id="symbol-odin-odin-src-dynview-procedure-copy-target-payload"></a>
 
@@ -583,7 +583,7 @@ Compile scratchpad stream and return compiled text when validation succeeds.
 copy_target_payload :: proc(runtime: ^core.Dynview_System, target_index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L694)
 
 Return compiled copy payload string for one hit target index.
 
@@ -595,7 +595,7 @@ Return compiled copy payload string for one hit target index.
 count_wrapped_text_rows :: proc(text: string, max_chars: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L141)
 
 Count wrapped line rows needed for given text and width.
 
@@ -607,7 +607,7 @@ Count wrapped line rows needed for given text and width.
 decode_matrix_column_alignments :: proc(buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, cols: int) -> (: [16]Dynview_Matrix_Column_Alignment, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L162)
 
 Decode strict array alignment metadata; return all-center on any invalid shape.
 
@@ -619,7 +619,7 @@ Decode strict array alignment metadata; return all-center on any invalid shape.
 delimiter_base_width_factor :: proc(family: Dynview_Delimiter_Family) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L278)
 
 Return one recipe-like base width factor keyed by delimiter family.
 
@@ -631,7 +631,7 @@ Return one recipe-like base width factor keyed by delimiter family.
 delimiter_family :: proc(delimiter_kind: i32) -> Dynview_Delimiter_Family {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L241)
 
 Return family type for one delimiter kind.
 
@@ -643,7 +643,7 @@ Return family type for one delimiter kind.
 delimiter_is_right :: proc(delimiter_kind: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L264)
 
 Return true when delimiter kind is a right-side shape.
 
@@ -655,7 +655,7 @@ Return true when delimiter kind is a right-side shape.
 delimiter_text :: proc(delimiter_kind: i32) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L232)
 
 Return delimiter draw text for one supported delimiter kind.
 
@@ -667,7 +667,7 @@ Return delimiter draw text for one supported delimiter kind.
 effective_advance :: proc(style: Dynview_Text_Style, wrap_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L25)
 
 Return style-adjusted horizontal advance for one column unit.
 
@@ -679,9 +679,21 @@ Return style-adjusted horizontal advance for one column unit.
 fallback_row_count :: proc(panel: rl.Rectangle, wrap_advance: f32, fallback_text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_scroll.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_scroll.odin#L13)
 
 Return fallback wrapped row count for plain-text rendering.
+
+<a id="symbol-odin-odin-src-dynview-procedure-fraction-item"></a>
+
+### `fraction_item`
+
+```odin
+fraction_item :: proc(cmd: core.Dynview_Command, metrics: Fraction_Item_Metrics) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L347)
+
+Build one layout-like item for a recursive fraction with centered numerator and denominator.
 
 <a id="symbol-odin-odin-src-dynview-procedure-fraction-side-padding"></a>
 
@@ -691,7 +703,7 @@ Return fallback wrapped row count for plain-text rendering.
 fraction_side_padding :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L102)
 
 Return small horizontal side padding for fraction composition.
 
@@ -703,21 +715,9 @@ Return small horizontal side padding for fraction composition.
 fraction_vertical_gap :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L107)
 
 Return small vertical gap between fraction divider and child blocks.
-
-<a id="symbol-odin-odin-src-dynview-procedure-hash-text"></a>
-
-### `hash_text`
-
-```odin
-hash_text :: proc(text: string) -> u64 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L62)
-
-Compute a stable FNV-1a hash used for content-change tracking.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-box-cols"></a>
 
@@ -727,19 +727,31 @@ Compute a stable FNV-1a hash used for content-change tracking.
 inline_box_cols :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1395)
 
 Measure inline-box command in columns with bounded minimum/maximum spans.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-box-column-measure"></a>
+
+### `inline_box_column_measure`
+
+```odin
+inline_box_column_measure :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L643)
+
+Measure box-like inline items through the common column-measurer contract.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-box-item"></a>
 
 ### `inline_box_item`
 
 ```odin
-inline_box_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_box_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L585)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L699)
 
 Build a box inline item anchored around the text baseline zone.
 
@@ -751,19 +763,31 @@ Build a box inline item anchored around the text baseline zone.
 inline_circle_cols :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1421)
 
 Measure inline-circle command in columns with bounded minimum/maximum spans.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-circle-column-measure"></a>
+
+### `inline_circle_column_measure`
+
+```odin
+inline_circle_column_measure :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L654)
+
+Measure circle-like inline items through the common column-measurer contract.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-circle-item"></a>
 
 ### `inline_circle_item`
 
 ```odin
-inline_circle_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_circle_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L668)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L748)
 
 Build a circle inline item centered in the text baseline zone.
 
@@ -775,7 +799,7 @@ Build a circle inline item centered in the text baseline zone.
 inline_draw_color :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1212)
 
 Resolve inline draw color using per-item brush override with style fallback.
 
@@ -784,10 +808,10 @@ Resolve inline draw color using per-item brush override with style fallback.
 ### `inline_filled_box_item`
 
 ```odin
-inline_filled_box_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_filled_box_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L791)
 
 Build a filled-box inline item using the same geometry as outline boxes.
 
@@ -796,12 +820,24 @@ Build a filled-box inline item using the same geometry as outline boxes.
 ### `inline_filled_circle_item`
 
 ```odin
-inline_filled_circle_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_filled_circle_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L810)
 
 Build a filled-circle inline item using the same geometry as outline circles.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-layout-metrics"></a>
+
+### `inline_layout_metrics`
+
+```odin
+inline_layout_metrics :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style, measure_columns: Inline_Column_Measurer) -> Inline_Layout_Metrics {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L570)
+
+Compute the wrapping and baseline metrics shared by inline layout items.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-line-cols"></a>
 
@@ -811,9 +847,33 @@ Build a filled-circle inline item using the same geometry as outline circles.
 inline_line_cols :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, wrap_advance: f32, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1367)
 
 Measure inline-line command in columns with bounded minimum/maximum spans.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-line-column-measure"></a>
+
+### `inline_line_column_measure`
+
+```odin
+inline_line_column_measure :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L633)
+
+Measure line inline items using the cached wrap advance.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-line-item"></a>
+
+### `inline_line_item`
+
+```odin
+inline_line_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L676)
+
+Build a line inline item from the shared inline layout context.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-line-metrics"></a>
 
@@ -823,7 +883,7 @@ Measure inline-line command in columns with bounded minimum/maximum spans.
 inline_line_metrics :: proc(thickness, text_ascent, text_descent: f32) -> Inline_Line_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L523)
 
 Compute line-style inline stroke metrics centered on baseline zone.
 
@@ -832,10 +892,10 @@ Compute line-style inline stroke metrics centered on baseline zone.
 ### `inline_pentagon_item`
 
 ```odin
-inline_pentagon_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_pentagon_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L995)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L955)
 
 Build one inline-pentagon layout item from command metrics and style defaults.
 
@@ -844,10 +904,10 @@ Build one inline-pentagon layout item from command metrics and style defaults.
 ### `inline_perpendicular_item`
 
 ```odin
-inline_perpendicular_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_perpendicular_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L930)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L886)
 
 Build one perpendicular item using box-equivalent geometry.
 
@@ -859,19 +919,31 @@ Build one perpendicular item using box-equivalent geometry.
 inline_pie_section_cols :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1519)
 
 Measure inline pie-section command using tight wedge horizontal bounds.
+
+<a id="symbol-odin-odin-src-dynview-procedure-inline-pie-section-column-measure"></a>
+
+### `inline_pie_section_column_measure`
+
+```odin
+inline_pie_section_column_measure :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, max_cols: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L665)
+
+Measure pie-section inline items through the common column-measurer contract.
 
 <a id="symbol-odin-odin-src-dynview-procedure-inline-pie-section-item"></a>
 
 ### `inline_pie_section_item`
 
 ```odin
-inline_pie_section_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_pie_section_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L875)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L843)
 
 Build one pie-section item using circle-equivalent geometry.
 
@@ -880,10 +952,10 @@ Build one pie-section item using circle-equivalent geometry.
 ### `inline_triangle_item`
 
 ```odin
-inline_triangle_item :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, cols: int, text_ascent, text_descent: f32) -> core.Dynview_Layout_Item {...}
+inline_triangle_item :: proc(item_ctx: Inline_Item_Context) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L961)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L919)
 
 Build one triangle item using box-equivalent geometry.
 
@@ -895,7 +967,7 @@ Build one triangle item using box-equivalent geometry.
 invalidate :: proc(runtime: ^core.Dynview_System, mask: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L22)
 
 Mark compile cache invalid and accumulate invalidation reasons.
 
@@ -907,9 +979,21 @@ Mark compile cache invalid and accumulate invalidation reasons.
 large_op_glyph_scale :: proc(large_op_kind: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L323)
 
 Return glyph scale factor for display-style large operators.
+
+<a id="symbol-odin-odin-src-dynview-procedure-large-op-item"></a>
+
+### `large_op_item`
+
+```odin
+large_op_item :: proc(cmd: core.Dynview_Command, metrics: Large_Op_Metrics) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L280)
+
+Build one layout-like item for a display-style large operator with stacked limits.
 
 <a id="symbol-odin-odin-src-dynview-procedure-large-op-limit-gap"></a>
 
@@ -919,7 +1003,7 @@ Return glyph scale factor for display-style large operators.
 large_op_limit_gap :: proc(font_size, script_gap: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L341)
 
 Return vertical gap between large-operator glyph and stacked limits.
 
@@ -931,7 +1015,7 @@ Return vertical gap between large-operator glyph and stacked limits.
 large_op_limit_gap_for_kind :: proc(large_op_kind: i32, font_size, script_gap: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L346)
 
 Return the stacked-limit gap for one large operator kind.
 
@@ -943,9 +1027,21 @@ Return the stacked-limit gap for one large operator kind.
 large_op_limit_scale :: proc(script_scale: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L336)
 
 Return limit text scale factor for display-style large operators.
+
+<a id="symbol-odin-odin-src-dynview-procedure-large-op-metrics"></a>
+
+### `large_op_metrics`
+
+```odin
+large_op_metrics :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> Large_Op_Metrics {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L299)
+
+Calculate glyph and stacked-limit dimensions for one large operator.
 
 <a id="symbol-odin-odin-src-dynview-procedure-large-op-visible-text"></a>
 
@@ -955,7 +1051,7 @@ Return limit text scale factor for display-style large operators.
 large_op_visible_text :: proc(buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1325)
 
 Build display-style large-operator plain-text fallback using canonical command name.
 
@@ -964,10 +1060,10 @@ Build display-style large-operator plain-text fallback using canonical command n
 ### `layout_advance_after_line`
 
 ```odin
-layout_advance_after_line :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, line_height, base_ascent, base_descent: f32) {...}
+layout_advance_after_line :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, line_height: f32, base: Line_Base_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L207)
 
 Advance state after one line finalization.
 
@@ -979,7 +1075,7 @@ Advance state after one line finalization.
 layout_apply_block_spacing :: proc(ctx: ^Dynview_Layout_Build_Context, spacing: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1076)
 
 Apply before/after paragraph spacing at block boundaries.
 
@@ -991,7 +1087,7 @@ Apply before/after paragraph spacing at block boundaries.
 layout_apply_item_offsets :: proc(cache: ^core.Dynview_Compile_Cache, start_index, item_count: int, line_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L194)
 
 Apply per-item vertical offsets from finalized baseline metrics.
 
@@ -1003,7 +1099,7 @@ Apply per-item vertical offsets from finalized baseline metrics.
 layout_build_context :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator) -> Dynview_Layout_Build_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1048)
 
 Seed layout context from cached panel/font metrics.
 
@@ -1012,10 +1108,10 @@ Seed layout context from cached panel/font metrics.
 ### `layout_consume_inline_box`
 
 ```odin
-layout_consume_inline_box :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_box :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L738)
 
 Lay out one inline-box command and return the line touched.
 
@@ -1024,10 +1120,10 @@ Lay out one inline-box command and return the line touched.
 ### `layout_consume_inline_circle`
 
 ```odin
-layout_consume_inline_circle :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_circle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L699)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L781)
 
 Lay out one inline-circle command and return the line touched.
 
@@ -1036,10 +1132,10 @@ Lay out one inline-circle command and return the line touched.
 ### `layout_consume_inline_filled_box`
 
 ```odin
-layout_consume_inline_filled_box :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_filled_box :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L800)
 
 Lay out one inline-filled-box command and return the line touched.
 
@@ -1048,22 +1144,34 @@ Lay out one inline-filled-box command and return the line touched.
 ### `layout_consume_inline_filled_circle`
 
 ```odin
-layout_consume_inline_filled_circle :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_filled_circle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L819)
 
 Lay out one inline-filled-circle command and return the line touched.
+
+<a id="symbol-odin-odin-src-dynview-procedure-layout-consume-inline-item"></a>
+
+### `layout_consume_inline_item`
+
+```odin
+layout_consume_inline_item :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style, measure_columns: Inline_Column_Measurer, build_item: Inline_Item_Builder) -> (: i32, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L587)
+
+Place one inline item using shared style, wrapping, and line-finalization rules.
 
 <a id="symbol-odin-odin-src-dynview-procedure-layout-consume-inline-line"></a>
 
 ### `layout_consume_inline_line`
 
 ```odin
-layout_consume_inline_line :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_line :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L623)
 
 Lay out one inline-line command and return the line touched.
 
@@ -1072,10 +1180,10 @@ Lay out one inline-line command and return the line touched.
 ### `layout_consume_inline_pentagon`
 
 ```odin
-layout_consume_inline_pentagon :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_pentagon :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1023)
 
 Lay out one inline-pentagon command and return the line touched.
 
@@ -1084,10 +1192,10 @@ Lay out one inline-pentagon command and return the line touched.
 ### `layout_consume_inline_perpendicular`
 
 ```odin
-layout_consume_inline_perpendicular :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_perpendicular :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1081)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1003)
 
 Lay out one inline-perpendicular command and return the line touched.
 
@@ -1096,10 +1204,10 @@ Lay out one inline-perpendicular command and return the line touched.
 ### `layout_consume_inline_pie_section`
 
 ```odin
-layout_consume_inline_pie_section :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_pie_section :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1031)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L993)
 
 Lay out one inline pie-section command and return the line touched.
 
@@ -1111,7 +1219,7 @@ Lay out one inline pie-section command and return the line touched.
 layout_consume_inline_shape_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1165)
 
 Consume one visible inline-shape command using the matching layout helper.
 
@@ -1120,10 +1228,10 @@ Consume one visible inline-shape command using the matching layout helper.
 ### `layout_consume_inline_triangle`
 
 ```odin
-layout_consume_inline_triangle :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_inline_triangle :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1013)
 
 Lay out one inline-triangle command and return the line touched.
 
@@ -1132,10 +1240,10 @@ Lay out one inline-triangle command and return the line touched.
 ### `layout_consume_math_block`
 
 ```odin
-layout_consume_math_block :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_math_block :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L455)
 
 Lay out one premeasured recursive math block as an atomic non-wrapping inline item.
 
@@ -1147,10 +1255,10 @@ Lay out one premeasured recursive math block as an atomic non-wrapping inline it
 layout_consume_structured_math_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1151)
 
 Consume one visible math-structure command using the matching layout helper.
-Only top-level MathBlock is handled here; nested math-structure kinds are
+Only top-level Math_Block is handled here; nested math-structure kinds are
 consumed through their own recursion and are rejected at this layer.
 
 <a id="symbol-odin-odin-src-dynview-procedure-layout-consume-text-like-command"></a>
@@ -1161,7 +1269,7 @@ consumed through their own recursion and are rejected at this layer.
 layout_consume_text_like_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1137)
 
 Consume one visible text-like command using normal wrapped text flow.
 
@@ -1170,10 +1278,10 @@ Consume one visible text-like command using normal wrapped text flow.
 ### `layout_consume_text_run`
 
 ```odin
-layout_consume_text_run :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, text: string, style: Dynview_Text_Style, font_size: f32) -> (: i32, : int) {...}
+layout_consume_text_run :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, text: string, style: Dynview_Text_Style) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L307)
 
 Lay out one wrapped text command and return the last line touched.
 
@@ -1185,7 +1293,7 @@ Lay out one wrapped text command and return the last line touched.
 layout_consume_visible_command :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1180)
 
 Consume one visible dynview command and update copy-row span.
 
@@ -1194,10 +1302,10 @@ Consume one visible dynview command and update copy-row span.
 ### `layout_finalize_after_inline_if_full`
 
 ```odin
-layout_finalize_after_inline_if_full :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, max_cols: int, text_ascent, text_descent: f32) -> (: i32, : int) {...}
+layout_finalize_after_inline_if_full :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, metrics: Inline_Layout_Metrics) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L550)
 
 Finalize line after placing one inline item when row reaches capacity.
 
@@ -1209,9 +1317,21 @@ Finalize line after placing one inline item when row reaches capacity.
 layout_finalize_for_wrap :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, ascent, descent: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L252)
 
 Finalize current line when wrapping a multi-line item is required.
+
+<a id="symbol-odin-odin-src-dynview-procedure-layout-finalize-if-wrap-full"></a>
+
+### `layout_finalize_if_wrap_full`
+
+```odin
+layout_finalize_if_wrap_full :: proc(ctx: Text_Wrap_Context) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L343)
+
+Finalize the current wrapped line only when it is already at capacity.
 
 <a id="symbol-odin-odin-src-dynview-procedure-layout-finalize-line"></a>
 
@@ -1221,7 +1341,7 @@ Finalize current line when wrapping a multi-line item is required.
 layout_finalize_line :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, base_ascent, base_descent: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L223)
 
 Finalize one layout line and compute y-offsets from per-item ascent/descent.
 
@@ -1233,7 +1353,7 @@ Finalize one layout line and compute y-offsets from per-item ascent/descent.
 layout_finalize_metrics :: proc(ctx: ^Dynview_Layout_Build_Context) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1223)
 
 Finalize total layout metrics after all commands are consumed.
 
@@ -1245,7 +1365,7 @@ Finalize total layout metrics after all commands are consumed.
 layout_handle_block_markers :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1101)
 
 Update copy-span tracking for block lifecycle commands.
 
@@ -1257,7 +1377,7 @@ Update copy-span tracking for block lifecycle commands.
 layout_item_line_span_for_block :: proc(cache: ^core.Dynview_Compile_Cache, block_id: i32) -> Layout_Item_Line_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1283)
 
 Return the first/last layout line indices that contain visible items for block_id.
 
@@ -1269,7 +1389,7 @@ Return the first/last layout line indices that contain visible items for block_i
 layout_max_cols :: proc(cache: ^core.Dynview_Compile_Cache, style: Dynview_Text_Style) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L130)
 
 Return wrapped column capacity for one style in active panel.
 
@@ -1281,7 +1401,7 @@ Return wrapped column capacity for one style in active panel.
 layout_prepare_style_placement :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, style: Dynview_Text_Style, font_size: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L143)
 
 Enforce style-level line-start behavior before placing content.
 
@@ -1293,7 +1413,7 @@ Enforce style-level line-start behavior before placing content.
 layout_push_item :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, item: core.Dynview_Layout_Item) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L166)
 
 Reserve a new layout item slot and append a prepared item.
 
@@ -1302,10 +1422,10 @@ Reserve a new layout item slot and append a prepared item.
 ### `layout_push_wrapped_text_segment`
 
 ```odin
-layout_push_wrapped_text_segment :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, style: Dynview_Text_Style, metrics: Wrapped_Line_Metrics, should_break: bool) -> i32 {...}
+layout_push_wrapped_text_segment :: proc(ctx: Text_Wrap_Context, metrics: Wrapped_Line_Metrics, should_break: bool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L286)
 
 Consume one wrapped text segment and optionally force a line break.
 
@@ -1317,7 +1437,7 @@ Consume one wrapped text segment and optionally force a line break.
 layout_reset_cache :: proc(cache: ^core.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L121)
 
 Reset a cache structure for the dynview layout engine
 
@@ -1329,7 +1449,7 @@ Reset a cache structure for the dynview layout engine
 layout_seed_line_accumulator :: proc(acc: ^Dynview_Layout_Line_Accumulator, item_start: int, base_ascent, base_descent: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L118)
 
 Accumulate information based on a layout seed
 
@@ -1341,7 +1461,7 @@ Accumulate information based on a layout seed
 layout_set_empty_default :: proc(cache: ^core.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1033)
 
 Fill a one-line layout cache for an empty command stream.
 
@@ -1350,10 +1470,10 @@ Fill a one-line layout cache for an empty command stream.
 ### `layout_wrap_before_inline`
 
 ```odin
-layout_wrap_before_inline :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, max_cols, cols: int, text_ascent, text_descent: f32) -> i32 {...}
+layout_wrap_before_inline :: proc(cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, metrics: Inline_Layout_Metrics) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L535)
 
 Finalize line before placing one inline item if current row overflows.
 
@@ -1365,7 +1485,7 @@ Finalize line before placing one inline item if current row overflows.
 layout_wrap_one_segment :: proc(ctx: Text_Wrap_Context, start: int) -> (: int, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L355)
 
 Wrap one text segment at `start`, finalizing full rows, and return the next
 start index. A returned next_start <= start signals the loop should stop.
@@ -1378,7 +1498,7 @@ start index. A returned next_start <= start signals the loop should stop.
 layout_wrap_text_run :: proc(ctx: Text_Wrap_Context) -> (: i32, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L398)
 
 Wrap one text run into layout lines, finalizing a row whenever the line is full.
 
@@ -1390,9 +1510,45 @@ Wrap one text run into layout lines, finalizing a row whenever the line is full.
 mark_stream_error :: proc(runtime: ^core.Dynview_System, code: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L32)
 
 Mark stream invalid and preserve first error code for diagnostics/fallback.
+
+<a id="symbol-odin-odin-src-dynview-procedure-math-block-inline-metrics"></a>
+
+### `math_block_inline_metrics`
+
+```odin
+math_block_inline_metrics :: proc(layout: Math_Block_Layout) -> Inline_Layout_Metrics {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L443)
+
+Convert measured math block metrics into the shared inline placement shape.
+
+<a id="symbol-odin-odin-src-dynview-procedure-math-block-item"></a>
+
+### `math_block_item`
+
+```odin
+math_block_item :: proc(cmd: core.Dynview_Command, layout: Math_Block_Layout) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L424)
+
+Build the finalized layout item for one measured math program.
+
+<a id="symbol-odin-odin-src-dynview-procedure-math-block-layout-metrics"></a>
+
+### `math_block_layout_metrics`
+
+```odin
+math_block_layout_metrics :: proc(ctx: ^Dynview_Layout_Build_Context, cmd: core.Dynview_Command, style: Dynview_Text_Style) -> (: Math_Block_Layout, : i32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L493)
+
+Measure one math block and derive its line placement metrics.
 
 <a id="symbol-odin-odin-src-dynview-procedure-math-program-accent-item-entry"></a>
 
@@ -1402,7 +1558,7 @@ Mark stream invalid and preserve first error code for diagnostics/fallback.
 math_program_accent_item_entry :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L649)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L756)
 
 Adapt the accent-bar item builder (resolves its own style) to the table.
 
@@ -1414,7 +1570,7 @@ Adapt the accent-bar item builder (resolves its own style) to the table.
 math_program_from_command :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command) -> (: ^core.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L130)
 
 Return one precomputed math program slot when the command references a valid id.
 
@@ -1426,9 +1582,21 @@ Return one precomputed math program slot when the command references a valid id.
 math_program_from_id :: proc(cache: ^core.Dynview_Compile_Cache, program_id: i32) -> (: ^core.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L148)
 
 Return one precomputed child math program slot from a math-command reference.
+
+<a id="symbol-odin-odin-src-dynview-procedure-math-program-is-measurable"></a>
+
+### `math_program_is_measurable`
+
+```odin
+math_program_is_measurable :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, program: ^core.Dynview_Math_Program) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L792)
+
+Measure one flat child-command math program and cache its deterministic outer metrics.
 
 <a id="symbol-odin-odin-src-dynview-procedure-math-program-item"></a>
 
@@ -1438,7 +1606,7 @@ Return one precomputed child math program slot from a math-command reference.
 math_program_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L776)
 
 Build one layout item for a math-program command using the matching builder.
 
@@ -1450,8 +1618,9 @@ Build one layout item for a math-program command using the matching builder.
 math_program_large_op_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L336)
 
+Build one layout-like item for a display-style large operator with stacked limits.
 Build one layout-like item for a display-style large operator with stacked limits.
 
 <a id="symbol-odin-odin-src-dynview-procedure-math-program-large-op-item-entry"></a>
@@ -1462,7 +1631,7 @@ Build one layout-like item for a display-style large operator with stacked limit
 math_program_large_op_item_entry :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L659)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L766)
 
 Adapt the large-op item builder (returns no bool) to the table shape.
 
@@ -1474,7 +1643,7 @@ Adapt the large-op item builder (returns no bool) to the table shape.
 math_program_recursive_accent_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L618)
 
 Build one layout-like item for a recursive accent wrapper around a child math program.
 
@@ -1486,7 +1655,7 @@ Build one layout-like item for a recursive accent wrapper around a child math pr
 math_program_recursive_fraction_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L370)
 
 Build one layout-like item for a recursive fraction with centered numerator and denominator.
 
@@ -1498,7 +1667,7 @@ Build one layout-like item for a recursive fraction with centered numerator and 
 math_program_recursive_matrix_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L580)
 
 Build one layout-like item for a recursive matrix with row-major child cells.
 
@@ -1510,7 +1679,7 @@ Build one layout-like item for a recursive matrix with row-major child cells.
 math_program_recursive_radical_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L717)
 
 Build one layout-like item for a recursive radical wrapper around a child math program.
 
@@ -1522,7 +1691,7 @@ Build one layout-like item for a recursive radical wrapper around a child math p
 math_program_recursive_script_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L264)
 
 Build one layout-like item for a recursive script wrapper around a child math program.
 
@@ -1534,7 +1703,7 @@ Build one layout-like item for a recursive script wrapper around a child math pr
 math_program_recursive_stretch_delimiter_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L458)
 
 Build one layout-like item for a recursive stretch-delimiter wrapper.
 
@@ -1546,7 +1715,7 @@ Build one layout-like item for a recursive stretch-delimiter wrapper.
 math_program_script_item_entry :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L746)
 
 Adapt the script-attach item builder (resolves its own style) to the table.
 
@@ -1558,7 +1727,7 @@ Adapt the script-attach item builder (resolves its own style) to the table.
 math_program_text_item :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L174)
 
 Build one layout-like item for a text or math-glyph child command inside a math block.
 
@@ -1570,7 +1739,7 @@ Build one layout-like item for a text or math-glyph child command inside a math 
 math_program_text_item_entry :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: core.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L736)
 
 Adapt the text-run item builder (no style-independent result) to the table.
 
@@ -1582,7 +1751,7 @@ Adapt the text-run item builder (no style-independent result) to the table.
 matrix_aggregate_dims :: proc(dims: ^Matrix_Cell_Dims, rows, cols: int, font_size: f32, base_advance: f32) -> (draw_width, total_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L517)
 
 Aggregate matrix draw width and total height from per-column/row cell metrics.
 
@@ -1594,7 +1763,7 @@ Aggregate matrix draw width and total height from per-column/row cell metrics.
 matrix_aligned_cell_x :: proc(col_x, column_width, cell_width: f32, alignment: Dynview_Matrix_Column_Alignment) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L217)
 
 Resolve one cell x-position within a matrix column using l/c/r alignment rules.
 
@@ -1606,7 +1775,7 @@ Resolve one cell x-position within a matrix column using l/c/r alignment rules.
 matrix_alignment_from_char :: proc(ch: u8) -> (: Dynview_Matrix_Column_Alignment, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L202)
 
 Map one l/c/r alignment character to its matrix column alignment.
 
@@ -1618,7 +1787,7 @@ Map one l/c/r alignment character to its matrix column alignment.
 matrix_column_gap :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L118)
 
 Return horizontal gap used between matrix columns.
 
@@ -1630,9 +1799,33 @@ Return horizontal gap used between matrix columns.
 matrix_dims_from_command :: proc(buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command) -> Matrix_Dims {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L144)
 
 Read matrix row/column metadata from command text fields.
+
+<a id="symbol-odin-odin-src-dynview-procedure-matrix-item"></a>
+
+### `matrix_item`
+
+```odin
+matrix_item :: proc(cmd: core.Dynview_Command, metrics: Matrix_Item_Metrics) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L544)
+
+Build one layout-like item for a recursive matrix with row-major child cells.
+
+<a id="symbol-odin-odin-src-dynview-procedure-matrix-program-from-command"></a>
+
+### `matrix_program_from_command`
+
+```odin
+matrix_program_from_command :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, font_size: f32) -> (: Matrix_Program, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L561)
+
+Resolve and measure a matrix child program with a matching row-major cell count.
 
 <a id="symbol-odin-odin-src-dynview-procedure-matrix-row-gap"></a>
 
@@ -1642,7 +1835,7 @@ Read matrix row/column metadata from command text fields.
 matrix_row_gap :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L123)
 
 Return vertical gap used between matrix rows.
 
@@ -1654,7 +1847,7 @@ Return vertical gap used between matrix rows.
 measure_math_program :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, program: ^core.Dynview_Math_Program, font_size: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L803)
 
 Measure one flat child-command math program and cache its deterministic outer metrics.
 
@@ -1663,10 +1856,10 @@ Measure one flat child-command math program and cache its deterministic outer me
 ### `measure_matrix_cells`
 
 ```odin
-measure_matrix_cells :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cell_program: ^core.Dynview_Math_Program, rows, cols: int, font_size: f32, dims: ^Matrix_Cell_Dims) -> bool {...}
+measure_matrix_cells :: proc(ctx: Math_Measure_Context, cell_program: ^core.Dynview_Math_Program, rows, cols: int, dims: ^Matrix_Cell_Dims) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L489)
 
 Measure every matrix cell, accumulating column widths and row extents.
 
@@ -1678,7 +1871,7 @@ Measure every matrix cell, accumulating column widths and row extents.
 next_wrapped_line_start :: proc(text: string, line_end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L128)
 
 Compute the byte index where the next wrapped line begins after line_end.
 
@@ -1690,7 +1883,7 @@ Compute the byte index where the next wrapped line begins after line_end.
 next_wrapped_text_span :: proc(text: string, start: int, max_chars: int) -> Wrapped_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L74)
 
 Compute the next wrapped line span and next-start index.
 
@@ -1702,7 +1895,7 @@ Compute the next wrapped line span and next-start index.
 parse_positive_int :: proc(text: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L128)
 
 Parse one positive decimal integer from text.
 
@@ -1714,9 +1907,21 @@ Parse one positive decimal integer from text.
 pie_angle_in_sweep :: proc(angle_degrees, start_degrees, sweep_degrees: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1470)
 
 Return true when angle lies inside the inclusive start->end positive sweep.
+
+<a id="symbol-odin-odin-src-dynview-procedure-pie-include-angle"></a>
+
+### `pie_include_angle`
+
+```odin
+pie_include_angle :: proc(bounds: ^Pie_Section_Bounds, angle_degrees, radius: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1480)
+
+Expand one pie-section bounds record to include a point on its arc.
 
 <a id="symbol-odin-odin-src-dynview-procedure-pie-normalize-angle-degrees"></a>
 
@@ -1726,7 +1931,7 @@ Return true when angle lies inside the inclusive start->end positive sweep.
 pie_normalize_angle_degrees :: proc(angle: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1447)
 
 Normalize one degree angle into the [0, 360) range.
 
@@ -1738,7 +1943,7 @@ Normalize one degree angle into the [0, 360) range.
 pie_positive_sweep_degrees :: proc(start_degrees, end_degrees: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1459)
 
 Compute positive sweep degrees from start to end with wraparound.
 
@@ -1750,9 +1955,45 @@ Compute positive sweep degrees from start to end with wraparound.
 pie_section_bounds :: proc(radius, start_degrees, end_degrees: f32) -> Pie_Section_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1494)
 
 Compute tight wedge bounds including center and cardinal sweep crossings.
+
+<a id="symbol-odin-odin-src-dynview-procedure-pie-section-geometry"></a>
+
+### `pie_section_geometry`
+
+```odin
+pie_section_geometry :: proc(radius, reserved_width, start_angle, end_angle: f32) -> Pie_Section_Geometry {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L829)
+
+Compute the clipped draw bounds and center offsets for one pie section.
+
+<a id="symbol-odin-odin-src-dynview-procedure-radical-geometry"></a>
+
+### `radical_geometry`
+
+```odin
+radical_geometry :: proc(ctx: Radical_Geometry_Context) -> Radical_Geometry {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L682)
+
+Calculate radical bar, root hook, and optional index geometry around a child.
+
+<a id="symbol-odin-odin-src-dynview-procedure-radical-item"></a>
+
+### `radical_item`
+
+```odin
+radical_item :: proc(cmd: core.Dynview_Command, geometry: Radical_Geometry, script_scale: f32) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L658)
+
+Build one layout-like item for a recursive radical wrapper around a child math program.
 
 <a id="symbol-odin-odin-src-dynview-procedure-radical-lead-width"></a>
 
@@ -1762,7 +2003,7 @@ Compute tight wedge bounds including center and cardinal sweep crossings.
 radical_lead_width :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L83)
 
 Return reserved leading width for one rendered square-root marker.
 
@@ -1774,7 +2015,7 @@ Return reserved leading width for one rendered square-root marker.
 radical_root_low_offset :: proc(font_size, content_descent: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L95)
 
 Return baseline-to-hook-low offset for one radical sign, scaled by content depth.
 
@@ -1786,7 +2027,7 @@ Return baseline-to-hook-low offset for one radical sign, scaled by content depth
 radical_side_paddings :: proc(font_size, base_advance: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L88)
 
 Return asymmetric horizontal side padding for radical items.
 
@@ -1798,7 +2039,7 @@ Return asymmetric horizontal side padding for radical items.
 rebuild_compiled_plain_text :: proc(runtime: ^core.Dynview_System) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L578)
 
 Validate ordering contract and materialize stream text for host rendering.
 
@@ -1807,10 +2048,10 @@ Validate ordering contract and materialize stream text for host rendering.
 ### `rebuild_copy_hit_targets`
 
 ```odin
-rebuild_copy_hit_targets :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, scroll_y, text_padding, row_height, icon_size, icon_x_pad: f32) {...}
+rebuild_copy_hit_targets :: proc(runtime: ^core.Dynview_System, layout: Copy_Hit_Target_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L601)
 
 Rebuild scratchpad copy icon hit targets from compiled copy blocks.
 
@@ -1822,7 +2063,7 @@ Rebuild scratchpad copy icon hit targets from compiled copy blocks.
 rebuild_layout_cache :: proc(runtime: ^core.Dynview_System) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1247)
 
 Build deterministic line/item layout cache from current validated command stream.
 
@@ -1831,10 +2072,10 @@ Build deterministic line/item layout cache from current validated command stream
 ### `rebuild_one_copy_hit_target`
 
 ```odin
-rebuild_one_copy_hit_target :: proc(cache: ^core.Dynview_Compile_Cache, block: core.Dynview_Copy_Block, panel: rl.Rectangle, scroll_y, text_padding, icon_size, icon_x_pad: f32, last_hover_bottom: f32) -> f32 {...}
+rebuild_one_copy_hit_target :: proc(cache: ^core.Dynview_Compile_Cache, block: core.Dynview_Copy_Block, layout: Copy_Hit_Target_Layout, last_hover_bottom: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L628)
 
 Build one copy hit target for a block when its rows are visible on the panel.
 Returns the updated last-hover bottom edge (unchanged when nothing was added).
@@ -1844,10 +2085,10 @@ Returns the updated last-hover bottom edge (unchanged when nothing was added).
 ### `refresh_scratchpad_copy_targets`
 
 ```odin
-refresh_scratchpad_copy_targets :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, scroll_y, text_padding, row_height, icon_size, icon_x_pad: f32) {...}
+refresh_scratchpad_copy_targets :: proc(runtime: ^core.Dynview_System, layout: Copy_Hit_Target_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L770)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L782)
 
 Recompute copy hit-target cache for the current scratchpad panel and scroll.
 
@@ -1859,21 +2100,9 @@ Recompute copy hit-target cache for the current scratchpad panel and scroll.
 require_open_block :: proc(open_block: bool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L127)
 
 Require an open block before consuming block-scoped content commands.
-
-<a id="symbol-odin-odin-src-dynview-procedure-reset-command-buffer"></a>
-
-### `reset_command_buffer`
-
-```odin
-reset_command_buffer :: proc(runtime: ^core.Dynview_System) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L31)
-
-Reset per-frame command storage while advancing stream revision.
 
 <a id="symbol-odin-odin-src-dynview-procedure-scan-wrapped-line-end"></a>
 
@@ -1883,7 +2112,7 @@ Reset per-frame command storage while advancing stream revision.
 scan_wrapped_line_end :: proc(text: string, start, max_chars: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L98)
 
 Scan forward from start to the byte index that ends the current wrapped line.
 Prefers breaking at the last whitespace before the character budget is exceeded.
@@ -1893,10 +2122,10 @@ Prefers breaking at the last whitespace before the character budget is exceeded.
 ### `scratchpad_content_height_or_fallback`
 
 ```odin
-scratchpad_content_height_or_fallback :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, text_padding, wrap_advance, fallback_row_height: f32, fallback_text: string) -> f32 {...}
+scratchpad_content_height_or_fallback :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, fallback: Scratchpad_Fallback_Layout) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_scroll.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_scroll.odin#L23)
 
 Return total content height using cached line metrics, else fallback row math.
 
@@ -1908,7 +2137,7 @@ Return total content height using cached line metrics, else fallback row math.
 scratchpad_scroll_step_or_fallback :: proc(runtime: ^core.Dynview_System, fallback_row_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_scroll.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_scroll.odin#L43)
 
 Return scroll step derived from cached line metrics, else fallback to fixed row height.
 
@@ -1920,9 +2149,33 @@ Return scroll step derived from cached line metrics, else fallback to fixed row 
 scratchpad_text_or_fallback :: proc(runtime: ^core.Dynview_System, fallback_text: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/compile.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/compile.odin#L768)
 
 Return compiled text when validation succeeds without mutating compile state.
+
+<a id="symbol-odin-odin-src-dynview-procedure-script-attach-item"></a>
+
+### `script_attach_item`
+
+```odin
+script_attach_item :: proc(cmd: core.Dynview_Command, metrics: Script_Attach_Metrics) -> core.Dynview_Layout_Item {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L202)
+
+Build one layout-like item for a recursive script wrapper around a child math program.
+
+<a id="symbol-odin-odin-src-dynview-procedure-script-attach-metrics"></a>
+
+### `script_attach_metrics`
+
+```odin
+script_attach_metrics :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, child: ^core.Dynview_Math_Program, cmd: core.Dynview_Command, font_size: f32) -> Script_Attach_Metrics {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L225)
+
+Calculate script placement dimensions around an already measured child program.
 
 <a id="symbol-odin-odin-src-dynview-procedure-script-draw-offsets"></a>
 
@@ -1932,9 +2185,21 @@ Return compiled text when validation succeeds without mutating compile state.
 script_draw_offsets :: proc(font_size, script_scale, sup_raise, sub_drop: f32) -> Script_Draw_Offsets {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L50)
 
 Resolve script draw offsets using one shared model for layout and rendering.
+
+<a id="symbol-odin-odin-src-dynview-procedure-script-metrics"></a>
+
+### `script_metrics`
+
+```odin
+script_metrics :: proc(cache: ^core.Dynview_Compile_Cache, text: string, style_id: i32, scale, font_size: f32) -> Script_Metrics {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L98)
+
+Measure script text and its scaled typography for a recursive math item.
 
 <a id="symbol-odin-odin-src-dynview-procedure-script-visual-padding"></a>
 
@@ -1944,7 +2209,7 @@ Resolve script draw offsets using one shared model for layout and rendering.
 script_visual_padding :: proc(script_font_size: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L63)
 
 Return conservative script padding to avoid rasterized edge truncation.
 
@@ -1956,9 +2221,33 @@ Return conservative script padding to avoid rasterized edge truncation.
 secondary_math_program_from_command :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command) -> (: ^core.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L166)
 
 Return one secondary child math program from a command reference.
+
+<a id="symbol-odin-odin-src-dynview-procedure-set-enabled"></a>
+
+### `set_enabled`
+
+```odin
+set_enabled :: proc(runtime: ^core.Dynview_System, enabled: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L8)
+
+Toggle Dynview rendering and invalidate all cache inputs when it changes.
+
+<a id="symbol-odin-odin-src-dynview-procedure-stretch-delimiter-content"></a>
+
+### `stretch_delimiter_content`
+
+```odin
+stretch_delimiter_content :: proc(cache: ^core.Dynview_Compile_Cache, buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command, style: Dynview_Text_Style, font_size: f32) -> (: Stretch_Delimiter_Content, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L412)
+
+Build one layout-like item for a recursive stretch-delimiter wrapper.
 
 <a id="symbol-odin-odin-src-dynview-procedure-stretch-delimiter-side-padding"></a>
 
@@ -1968,7 +2257,7 @@ Return one secondary child math program from a command reference.
 stretch_delimiter_side_padding :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L112)
 
 Return small horizontal side padding for stretch-delimiter wrappers.
 
@@ -1980,9 +2269,21 @@ Return small horizontal side padding for stretch-delimiter wrappers.
 stretch_delimiter_width :: proc(style: Dynview_Text_Style, wrap_advance, font_size, content_height: f32, delimiter_kind: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L301)
 
 Return scaled delimiter width from one child content-height target.
+
+<a id="symbol-odin-odin-src-dynview-procedure-stretch-delimiter-widths"></a>
+
+### `stretch_delimiter_widths`
+
+```odin
+stretch_delimiter_widths :: proc(cache: ^core.Dynview_Compile_Cache, cmd: core.Dynview_Command, style: Dynview_Text_Style, dimensions: Stretch_Delimiter_Dimensions) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L439)
+
+Calculate the combined width of delimiter glyphs and their content padding.
 
 <a id="symbol-odin-odin-src-dynview-procedure-style-ascent-descent"></a>
 
@@ -1992,7 +2293,7 @@ Return scaled delimiter width from one child content-height target.
 style_ascent_descent :: proc(style: Dynview_Text_Style, font_size: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L31)
 
 Return style-aware ascent/descent estimates from active font size.
 
@@ -2004,7 +2305,7 @@ Return style-aware ascent/descent estimates from active font size.
 style_by_id :: proc(style_id: i32) -> Dynview_Text_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin#L135)
 
 Resolve one style id using the fixed host-owned style table.
 
@@ -2016,7 +2317,7 @@ Resolve one style id using the fixed host-owned style table.
 style_from_custom_font_flags :: proc(style_id: i32) -> (: Dynview_Text_Style, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin#L105)
 
 Resolve a style id using custom font flags encoded in the style id bits.
 
@@ -2028,7 +2329,7 @@ Resolve a style id using custom font flags encoded in the style id bits.
 style_with_block_format :: proc(style: Dynview_Text_Style, block_format: Dynview_Block_Format) -> Dynview_Text_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_helpers.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_helpers.odin#L376)
 
 Merge per-style values with active block format controls.
 
@@ -2040,7 +2341,7 @@ Merge per-style values with active block format controls.
 text_codepoint_count_span :: proc(text: string, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L44)
 
 Count UTF-8 codepoints in the byte range [start, end) of a string.
 
@@ -2052,7 +2353,7 @@ Count UTF-8 codepoints in the byte range [start, end) of a string.
 text_for_command :: proc(buffer: ^core.Dynview_Command_Buffer, cmd: core.Dynview_Command) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1343)
 
 Extract text slice from one text run command.
 
@@ -2064,7 +2365,7 @@ Extract text slice from one text run command.
 text_is_utf8_trailing_byte :: proc(b: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L10)
 
 Return whether one byte is a UTF-8 continuation byte (10xxxxxx).
 
@@ -2073,10 +2374,10 @@ Return whether one byte is a UTF-8 continuation byte (10xxxxxx).
 ### `text_run_item`
 
 ```odin
-text_run_item :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, wrap_advance: f32, line_start, line_byte_len, line_col_span: int, ascent, descent: f32) -> core.Dynview_Layout_Item {...}
+text_run_item :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, metrics: Wrapped_Line_Metrics) -> core.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L266)
 
 Build a text-run layout item for one wrapped line segment.
 
@@ -2088,7 +2389,7 @@ Build a text-run layout item for one wrapped line segment.
 text_span_from_buffer :: proc(buffer: ^core.Dynview_Command_Buffer, text_offset, text_len: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L1464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L1311)
 
 Extract a text span from the shared dynview byte buffer using explicit offset/length.
 
@@ -2100,7 +2401,7 @@ Extract a text span from the shared dynview byte buffer using explicit offset/le
 text_utf8_lead_width :: proc(b: u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L35)
 
 Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 
@@ -2112,21 +2413,9 @@ Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 text_utf8_sequence_len :: proc(text: string, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/text_core.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/text_core.odin#L15)
 
 Return UTF-8 sequence length from one byte index, clamped to available bytes.
-
-<a id="symbol-odin-odin-src-dynview-procedure-track-content"></a>
-
-### `track_content`
-
-```odin
-track_content :: proc(runtime: ^core.Dynview_System, text: string) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L71)
-
-Track text content keys and invalidate when text identity changes.
 
 <a id="symbol-odin-odin-src-dynview-procedure-track-font"></a>
 
@@ -2136,7 +2425,7 @@ Track text content keys and invalidate when text identity changes.
 track_font :: proc(runtime: ^core.Dynview_System, font_size, wrap_advance: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L62)
 
 Track font/wrap metrics and invalidate when text layout metrics shift.
 
@@ -2148,7 +2437,7 @@ Track font/wrap metrics and invalidate when text layout metrics shift.
 track_panel :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L45)
 
 Track panel dimensions and invalidate when layout bounds change.
 
@@ -2160,7 +2449,7 @@ Track panel dimensions and invalidate when layout bounds change.
 track_style :: proc(runtime: ^core.Dynview_System, style_revision: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/tracking.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/tracking.odin#L78)
 
 Track style schema version and invalidate when style mapping changes.
 
@@ -2174,7 +2463,7 @@ Track style schema version and invalidate when style mapping changes.
 Matrix_Cell_Dims :: struct {col_widths: [16]f32, row_ascents: [16]f32, row_descents: [16]f32, top_pad: f32, bottom_pad: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_math_programs.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_math_programs.odin#L34)
 
 Aggregated per-column and per-row cell metrics for one matrix layout.
 
@@ -2186,7 +2475,7 @@ Aggregated per-column and per-row cell metrics for one matrix layout.
 Style_Entry :: struct {id: i32, style: Dynview_Text_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/styles.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/styles.odin#L8)
 
 One fixed style entry: a style id and its resolved text style.
 
@@ -2198,7 +2487,7 @@ One fixed style entry: a style id and its resolved text style.
 Text_Wrap_Context :: struct {cache: ^core.Dynview_Compile_Cache, state: ^Dynview_Layout_State, acc: ^Dynview_Layout_Line_Accumulator, cmd: core.Dynview_Command, text: string, style: Dynview_Text_Style, max_cols: int, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L105)
 
 Shared environment for wrapping one text run into layout lines. Groups the
 cache/state/accumulator targets with the source command, text, style, and
@@ -2212,7 +2501,7 @@ typography metrics so the wrap helpers pass one coherent value.
 Wrapped_Line_Metrics :: struct {byte_start: int, byte_len: int, col_span: int, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/dynview/layout_build.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/dynview/layout_build.odin#L90)
 
 Per-segment wrapped line metrics: byte span within the source text, column
 span on the layout grid, and the line box vertical extents.

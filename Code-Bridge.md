@@ -18,7 +18,7 @@ ABI symbol: `add_child_animation_interface`
 
 ```julia
 add_child_animation_interface(
-    state_ptr::Ptr{Cvoid}, getViewText, init, loop, clean, name::String,
+    state_ptr::Ptr{Cvoid}, get_view_text, init, loop, clean, name::String,
     stable_id::String, parent_stable_id::String)
 ```
 
@@ -26,11 +26,11 @@ Typed ABI calls:
 
 ```julia
 add_child_animation_interface(
-        state_ptr::Ptr{Cvoid}, getViewText::Any, init::Any, loop::Any, clean::Any,
-        name::Cstring, stable_id::Cstring, parent_stable_id::Cstring)::Int64
+            state_ptr::Ptr{Cvoid}, callbacks::Ref{AnimationCallbacksABI},
+            name::Cstring, stable_id::Cstring, parent_stable_id::Cstring)::Int64
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L69)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L98)
 
 Add a new child animation for the application
 
@@ -39,7 +39,7 @@ Add a new child animation for the application
 Parameters:
 
 - `state_ptr` : The state of the Euclid application to pass to the API
-- `getViewText` : A function that should be called to retrieve the view text for the animation
+- `get_view_text` : A function that should be called to retrieve the view text for the animation
 - `init` : A function that should be called when the animation is being initialized
 - `loop` : A function that should be called when the animation is processing a frame of the loop
 - `clean` : A function that should be called when the animation is being cleaned and ended
@@ -53,19 +53,16 @@ Returns 1 on success and -1 on failure
 ### Odin export
 
 ```odin
-add_child_animation_interface :: proc(state: ^core.Euclid_General_State, getViewText, init, loop, clean: ^julialib.jl_value_t, name, stable_id: cstring, parent_stable_id: cstring) -> int {...}
+add_child_animation_interface :: proc(state: ^core.Euclid_General_State, callbacks: ^Animation_Callbacks, name, stable_id: cstring, parent_stable_id: cstring) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L82)
 
 Register a child animation interface and link it under an existing parent animation.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- getViewText: Julia function pointer used to bind animation callback behavior.
-- init: Julia function pointer used to bind animation callback behavior.
-- loop: Julia function pointer used to bind animation callback behavior.
-- clean: Julia function pointer used to bind animation callback behavior.
+- callbacks: Bundled Julia function pointers that define animation callback behavior.
 - name: Null-terminated animation label string from Julia.
 - stable_id: Null-terminated UUID identity string for restore/persistence.
 - parent_stable_id: Parent animation UUID string that receives the new child entry.
@@ -86,7 +83,7 @@ ABI symbol: `add_root_animation_interface`
 
 ```julia
 add_root_animation_interface(
-    state_ptr::Ptr{Cvoid}, getViewText, init, loop, clean, name::String,
+    state_ptr::Ptr{Cvoid}, get_view_text, init, loop, clean, name::String,
     stable_id::String)
 ```
 
@@ -94,11 +91,11 @@ Typed ABI calls:
 
 ```julia
 add_root_animation_interface(
-        state_ptr::Ptr{Cvoid}, getViewText::Any, init::Any, loop::Any, clean::Any,
-        name::Cstring, stable_id::Cstring)::Int64
+            state_ptr::Ptr{Cvoid}, callbacks::Ref{AnimationCallbacksABI},
+            name::Cstring, stable_id::Cstring)::Int64
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L42)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L68)
 
 Add a new root animation for the application
 
@@ -107,7 +104,7 @@ Add a new root animation for the application
 Parameters:
 
 - `state_ptr` : The state of the Euclid application to pass to the API
-- `getViewText` : A function that should be called to retrieve the view text for the animation
+- `get_view_text` : A function that should be called to retrieve the view text for the animation
 - `init` : A function that should be called when the animation is being initialized
 - `loop` : A function that should be called when the animation is processing a frame of the loop
 - `clean` : A function that should be called when the animation is being cleaned and ended
@@ -120,19 +117,16 @@ Returns 1 on success and -1 on failure
 ### Odin export
 
 ```odin
-add_root_animation_interface :: proc(state: ^core.Euclid_General_State, getViewText, init, loop, clean: ^julialib.jl_value_t, name, stable_id: cstring) -> int {...}
+add_root_animation_interface :: proc(state: ^core.Euclid_General_State, callbacks: ^Animation_Callbacks, name, stable_id: cstring) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L37)
 
 Register a top-level animation interface entry in the Julia animation registry.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- getViewText: Julia function pointer used to bind animation callback behavior.
-- init: Julia function pointer used to bind animation callback behavior.
-- loop: Julia function pointer used to bind animation callback behavior.
-- clean: Julia function pointer used to bind animation callback behavior.
+- callbacks: Bundled Julia function pointers that define animation callback behavior.
 - name: Null-terminated animation label string from Julia.
 - stable_id: Null-terminated UUID identity string for restore/persistence.
 
@@ -161,7 +155,7 @@ apply_all_constraints_bridge(
         state_ptr::Ptr{Cvoid}, UInt8(reverse)::UInt8)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L196)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L196)
 
 Apply all constraints once in forward or reverse order.
 
@@ -181,7 +175,7 @@ Returns: `Int32` status code
 apply_all_constraints_bridge :: proc(state: ^core.Euclid_General_State, reverse: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L298)
 
 Run constraint solver work through the bridge and report convergence/status outcomes.
 
@@ -206,17 +200,17 @@ ABI symbol: `apply_constraint_bridge`
 #### `apply_constraint_bridge`
 
 ```julia
-apply_constraint_bridge(state_ptr::Ptr{Cvoid}, constraintIndex::Integer)
+apply_constraint_bridge(state_ptr::Ptr{Cvoid}, constraint_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 apply_constraint_bridge(
-        state_ptr::Ptr{Cvoid}, Int32(constraintIndex)::Int32)::Int32
+        state_ptr::Ptr{Cvoid}, Int32(constraint_index)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L179)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L179)
 
 Apply one constraint by id.
 
@@ -225,7 +219,7 @@ Apply one constraint by id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `constraintIndex` : Constraint id to apply
+- `constraint_index` : Constraint id to apply
 
 Returns: `Int32` status code
 
@@ -233,16 +227,16 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-apply_constraint_bridge :: proc(state: ^core.Euclid_General_State, constraintIndex: i32) -> i32 {...}
+apply_constraint_bridge :: proc(state: ^core.Euclid_General_State, constraint_index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L271)
 
 Run constraint solver work through the bridge and report convergence/status outcomes.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- constraintIndex: Target point or constraint index for this bridge operation.
+- constraint_index: Target point or constraint index for this bridge operation.
 
 Returns:
 - Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
@@ -262,17 +256,17 @@ ABI symbol: `attach_child_point`
 
 ```julia
 attach_child_point(
-    state_ptr::Ptr{Cvoid}, parentIndex::Integer, childIndex::Integer)
+    state_ptr::Ptr{Cvoid}, parent_index::Integer, child_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 attach_child_point(
-        state_ptr::Ptr{Cvoid}, parentIndex::Int32, childIndex::Int32)::Int32
+        state_ptr::Ptr{Cvoid}, parent_index::Int32, child_index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1278)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1123)
 
 Attach a child point to a parent point chain.
 
@@ -281,8 +275,8 @@ Attach a child point to a parent point chain.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `parentIndex` : Parent point id
-- `childIndex` : Child point id to append
+- `parent_index` : Parent point id
+- `child_index` : Child point id to append
 
 Returns: `Int32` status code
 
@@ -290,17 +284,17 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-attach_child_point :: proc(state: ^core.Euclid_General_State, parentIndex, childIndex: i32) -> i32 {...}
+attach_child_point :: proc(state: ^core.Euclid_General_State, parent_index, child_index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L780)
 
 Attach a child point to the end of a parent's child chain.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- parentIndex: Parent point index.
-- childIndex: Child point index to append.
+- parent_index: Parent point index.
+- child_index: Child point index to append.
 
 Returns:
 - BRIDGE_STATUS_OK on success.
@@ -327,7 +321,7 @@ Typed ABI calls:
 clear_compass_active(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L516)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L516)
 
 Clear any compass active override state.
 
@@ -344,7 +338,7 @@ Parameters:
 clear_compass_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L441)
 
 Clear compass active marker state.
 
@@ -371,7 +365,7 @@ Typed ABI calls:
 clear_constraint(state_ptr::Ptr{Cvoid}, index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L129)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L129)
 
 Clear one constraint slot by id.
 
@@ -391,7 +385,7 @@ Returns: `Int32` status code
 clear_constraint :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L205)
 
 Clear one existing constraint slot and mark it disabled.
 
@@ -425,7 +419,7 @@ Typed ABI calls:
 clear_pen_active(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L297)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L297)
 
 Clear any pen active override state.
 
@@ -442,7 +436,7 @@ Parameters:
 clear_pen_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L201)
 
 Clear pen active marker state.
 
@@ -469,7 +463,7 @@ Typed ABI calls:
 clear_point_active_color(state_ptr::Ptr{Cvoid}, index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1226)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1070)
 
 Clear the active/selected color for a point by id.
 
@@ -489,7 +483,7 @@ Returns: `Int32` status code
 clear_point_active_color :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L750)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L705)
 
 Clear the optional active-highlight color on a point.
 
@@ -520,7 +514,7 @@ Typed ABI calls:
 clear_point_color(state_ptr::Ptr{Cvoid}, index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1177)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1021)
 
 Clear the display color for a point by id.
 
@@ -540,7 +534,7 @@ Returns: `Int32` status code
 clear_point_color :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L660)
 
 Clear the optional base color on a point.
 
@@ -571,7 +565,7 @@ Typed ABI calls:
 clear_point_position(state_ptr::Ptr{Cvoid}, index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1131)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L974)
 
 Clear a point position by id.
 
@@ -591,7 +585,7 @@ Returns: `Int32` status code
 clear_point_position :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L615)
 
 Clear the optional position field on a point.
 
@@ -622,7 +616,7 @@ Typed ABI calls:
 clear_shapes_animation_data(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L191)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L191)
 
 Clear animation-owned shapes points and constraints.
 
@@ -641,7 +635,7 @@ Returns: `Int32` status code
 clear_shapes_animation_data :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L79)
 
 Clear all animation-owned points and constraints.
 
@@ -669,10 +663,10 @@ Typed ABI calls:
 
 ```julia
 create_constraint(state_ptr::Ptr{Cvoid}, spec::BridgeConstraintSpec,
-        outIndex::Ref{Int32})::Int32
+        out_index::Ref{Int32})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L73)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L73)
 
 Create a new constraint from a bridge constraint spec.
 
@@ -689,17 +683,17 @@ Returns: `(status::Int32, index::Int32)` where index is -1 on failure
 ### Odin export
 
 ```odin
-create_constraint :: proc(state: ^core.Euclid_General_State, spec: Bridge_Constraint_Spec, outIndex: ^i32) -> i32 {...}
+create_constraint :: proc(state: ^core.Euclid_General_State, spec: Bridge_Constraint_Spec, out_index: ^i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L95)
 
 Create or mutate constraint records through validated bridge operations.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 - spec: Constraint specification payload used for create/update operations.
-- outIndex: Optional output pointer that receives the created constraint index.
+- out_index: Optional output pointer that receives the created constraint index.
 
 Returns:
 - Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
@@ -720,19 +714,20 @@ ABI symbol: `create_new_circle`
 ```julia
 create_new_circle(state_ptr::Ptr{Cvoid},
     x::Real, y::Real, z::Real,
-    radius::Real, startθ::Real, endθ::Real,
-    color::BridgeColor, brushSize::Real)
+    radius::Real, start_θ::Real, end_θ::Real;
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)),
+    brush_size::Real=0f0)
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_circle(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat},
-        radius::Cfloat, startθ::Cfloat, endθ::Cfloat,
-        color::BridgeColor, brushSize::Cfloat)::BridgeShapeCircle
+        arc::BridgeArcGeometry,
+        color::BridgeColor, brush_size::Cfloat)::BridgeShapeCircle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L384)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L373)
 
 Construct a new circle in the Euclid system to be shown on the surface
 
@@ -746,10 +741,10 @@ Parameters:
 - `z` : The z value for the position of the center point of the circle
 - `center` : A vector can be provided in [x, y, z] form instead of individual parameters
 - `radius` : The radius of the circle to draw
-- `startθ` : The starting angle in radians of the circle to draw
-- `endθ` : The ending angle in radians of the circle to draw
+- `start_θ` : The starting angle in radians of the circle to draw
+- `end_θ` : The ending angle in radians of the circle to draw
 - `color` : The color to show the circle with
-- `brushSize` : The size of the circle to show
+- `brush_size` : The size of the circle to show
 
 Returns: a `BridgeShapeCircle` describing the newly created circle
 
@@ -757,21 +752,19 @@ Returns: a `BridgeShapeCircle` describing the newly created circle
 ### Odin export
 
 ```odin
-create_new_circle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, radius, startTheta, endTheta: f32, color: Bridge_Color, brushSize: f32) -> core.Shapes_Circle {...}
+create_new_circle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, arc: core.Bridge_Arc_Geometry, color: Bridge_Color, brush_size: f32) -> core.Shapes_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L165)
 
 Create a new circle shape in the shapes system for Julia-driven animation state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 - center: 3D position used for shape/tool placement in world space.
-- radius: Circle radius in world units.
-- startTheta: Arc angle bound in radians.
-- endTheta: Arc angle bound in radians.
+- arc: Radius and arc angle bounds in radians.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Handle ids for the newly created circle host, center, and perimeter points.
@@ -789,19 +782,20 @@ ABI symbol: `create_new_filledcircle`
 ```julia
 create_new_filledcircle(state_ptr::Ptr{Cvoid},
     x::Real, y::Real, z::Real,
-    radius::Real, startθ::Real, endθ::Real,
-    color::BridgeColor, brushSize::Real)
+    radius::Real, start_θ::Real, end_θ::Real;
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)),
+    brush_size::Real=0f0)
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_filledcircle(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat},
-        radius::Cfloat, startθ::Cfloat, endθ::Cfloat,
-        color::BridgeColor, brushSize::Cfloat)::BridgeShapeFilledCircle
+        arc::BridgeArcGeometry,
+        color::BridgeColor, brush_size::Cfloat)::BridgeShapeFilledCircle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L464)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L439)
 
 Construct a new filled circle in the Euclid system to be shown on the surface
 
@@ -815,10 +809,10 @@ Parameters:
 - `z` : The z value for the position of the center point of the circle
 - `center` : A vector can be provided in [x, y, z] form instead of individual parameters
 - `radius` : The radius of the circle to draw
-- `startθ` : The starting angle in radians of the circle to draw
-- `endθ` : The ending angle in radians of the circle to draw
+- `start_θ` : The starting angle in radians of the circle to draw
+- `end_θ` : The ending angle in radians of the circle to draw
 - `color` : The color to show the circle with
-- `brushSize` : The size of the circle to show
+- `brush_size` : The size of the circle to show
 
 Returns: a `BridgeShapeCircle` describing the newly created circle
 
@@ -826,21 +820,19 @@ Returns: a `BridgeShapeCircle` describing the newly created circle
 ### Odin export
 
 ```odin
-create_new_filledcircle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, radius, startTheta, endTheta: f32, color: Bridge_Color, brushSize: f32) -> core.Shapes_Filled_Circle {...}
+create_new_filledcircle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, arc: core.Bridge_Arc_Geometry, color: Bridge_Color, brush_size: f32) -> core.Shapes_Filled_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L190)
 
 Create a new filledcircle shape in the shapes system for Julia-driven animation state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 - center: 3D position used for shape/tool placement in world space.
-- radius: Circle radius in world units.
-- startTheta: Arc angle bound in radians.
-- endTheta: Arc angle bound in radians.
+- arc: Radius and arc angle bounds in radians.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Handle ids for the newly created filled circle host, center, and perimeter points.
@@ -858,17 +850,17 @@ ABI symbol: `create_new_label`
 ```julia
 create_new_label(state_ptr::Ptr{Cvoid},
     label::UInt32, x::Real, y::Real, z::Real,
-    color::BridgeColor, brushSize::Real)
+    color::BridgeColor, brush_size::Real)
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_label(state_ptr::Ptr{Cvoid}, label::UInt32,
-        pos::NTuple{3, Cfloat}, color::BridgeColor, brushSize::Cfloat)::BridgePointView
+        pos::NTuple{3, Cfloat}, color::BridgeColor, brush_size::Cfloat)::BridgePointView
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L23)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L23)
 
 Construct a new label in the Euclid system to be shown at a point on the surface
 
@@ -883,7 +875,7 @@ Parameters:
 - `z` : The z value for the position of the point
 - `pos` : A vector can be provided in [x, y, z] form instead of individual parameters
 - `color` : The color to show the point with
-- `brushSize` : The size of the point to show
+- `brush_size` : The size of the point to show
 
 Returns: a `BridgePointView` describing the newly created point
 
@@ -891,10 +883,10 @@ Returns: a `BridgePointView` describing the newly created point
 ### Odin export
 
 ```odin
-create_new_label :: proc(state: ^core.Euclid_General_State, label: rune, pos: core.Vector3, color: Bridge_Color, brushSize: f32) -> Bridge_Point_View {...}
+create_new_label :: proc(state: ^core.Euclid_General_State, label: rune, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L27)
 
 Create a new label shape in the shapes system for Julia-driven animation state.
 
@@ -903,7 +895,7 @@ Parameters:
 - label: Rune glyph used by label point shapes.
 - pos: 3D position used for shape/tool placement in world space.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Snapshot struct for the newly created label host with resolved draw/style/child fields.
@@ -921,18 +913,18 @@ ABI symbol: `create_new_label_decorated`
 ```julia
 create_new_label_decorated(state_ptr::Ptr{Cvoid},
     label::UInt32, decoration_kind::Integer, x::Real, y::Real, z::Real,
-    color::BridgeColor, brushSize::Real)
+    color::BridgeColor, brush_size::Real)
 ```
 
 Typed ABI calls:
 
 ```julia
-create_new_label_decorated(state_ptr::Ptr{Cvoid}, label::UInt32,
-        Int32(decoration_kind)::Int32, pos::NTuple{3, Cfloat},
-        color::BridgeColor, brushSize::Cfloat)::BridgePointView
+create_new_label_decorated(state_ptr::Ptr{Cvoid},
+        glyph::BridgeLabelGlyph, pos::NTuple{3, Cfloat},
+        color::BridgeColor, brush_size::Cfloat)::BridgePointView
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L124)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L128)
 
 Construct a new decorated label in the Euclid system to be shown at a point.
 
@@ -948,21 +940,19 @@ Decorations:
 ### Odin export
 
 ```odin
-create_new_label_decorated :: proc(state: ^core.Euclid_General_State, label: rune, decoration_kind: i32, pos: core.Vector3, color: Bridge_Color, brushSize: f32) -> Bridge_Point_View {...}
+create_new_label_decorated :: proc(state: ^core.Euclid_General_State, glyph: core.Bridge_Label_Glyph, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L53)
 
 Create a new label shape in the shapes system for Julia-driven animation state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- label: Rune glyph used by label point shapes.
-- decoration_kind: Decoration enum encoded as integer.
-  none=0, prime=1, doubleprime=2, tripleprime=3, hat=4, bar=5.
+- glyph: Label rune and decoration kind.
 - pos: 3D position used for shape/tool placement in world space.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Snapshot struct for the newly created label host with resolved draw/style/child fields.
@@ -980,18 +970,19 @@ ABI symbol: `create_new_line`
 ```julia
 create_new_line(state_ptr::Ptr{Cvoid},
     x1::Real, y1::Real, z1::Real,
-    x2::Real, y2::Real, z2::Real,
-    color::BridgeColor, brushSize::Real)
+    x2::Real, y2::Real, z2::Real;
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)),
+    brush_size::Real=0f0)
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_line(state_ptr::Ptr{Cvoid}, pos1::NTuple{3, Cfloat},
-        pos2::NTuple{3, Cfloat}, color::BridgeColor, brushSize::Cfloat)::BridgeShapeLine
+        pos2::NTuple{3, Cfloat}, color::BridgeColor, brush_size::Cfloat)::BridgeShapeLine
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L313)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L318)
 
 Construct a new line in the Euclid system to be shown on the surface
 
@@ -1009,7 +1000,7 @@ Parameters:
 - `z2` : The z value for the position of the second point bounding the line
 - `pos2` : A vector can be provided in [x2, y2, z2] form instead of individual parameters
 - `color` : The color to show the line with
-- `brushSize` : The size of the line to show
+- `brush_size` : The size of the line to show
 
 Returns: a `BridgeShapeLine` describing the newly created line
 
@@ -1017,10 +1008,10 @@ Returns: a `BridgeShapeLine` describing the newly created line
 ### Odin export
 
 ```odin
-create_new_line :: proc(state: ^core.Euclid_General_State, point1, point2: core.Vector3, color: Bridge_Color, brushSize: f32) -> core.Shapes_Line {...}
+create_new_line :: proc(state: ^core.Euclid_General_State, point1, point2: core.Vector3, color: Bridge_Color, brush_size: f32) -> core.Shapes_Line {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L140)
 
 Create a new line shape in the shapes system for Julia-driven animation state.
 
@@ -1029,7 +1020,7 @@ Parameters:
 - point1: 3D position used for shape/tool placement in world space.
 - point2: 3D position used for shape/tool placement in world space.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Handle ids for the newly created line host and endpoint points.
@@ -1045,26 +1036,24 @@ ABI symbol: `create_new_pentagon`
 #### `create_new_pentagon`
 
 ```julia
-create_new_pentagon(state_ptr::Ptr{Cvoid},
-    x1::Real, y1::Real, z1::Real,
-    x2::Real, y2::Real, z2::Real,
-    x3::Real, y3::Real, z3::Real,
-    x4::Real, y4::Real, z4::Real,
-    x5::Real, y5::Real, z5::Real,
-    color::BridgeColor)
+create_new_pentagon(state_ptr::Ptr{Cvoid};
+    x1::Real=0f0, y1::Real=0f0, z1::Real=0f0,
+    x2::Real=0f0, y2::Real=0f0, z2::Real=0f0,
+    x3::Real=0f0, y3::Real=0f0, z3::Real=0f0,
+    x4::Real=0f0, y4::Real=0f0, z4::Real=0f0,
+    x5::Real=0f0, y5::Real=0f0, z5::Real=0f0,
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)))
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_pentagon(
-        state_ptr::Ptr{Cvoid},
-        pos1::NTuple{3, Cfloat}, pos2::NTuple{3, Cfloat}, pos3::NTuple{3, Cfloat},
-        pos4::NTuple{3, Cfloat}, pos5::NTuple{3, Cfloat},
+        state_ptr::Ptr{Cvoid}, vertices::BridgePentagonVertices,
         color::BridgeColor)::BridgeShapePentagon
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L769)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L665)
 
 Construct a new pentagon in the Euclid system to be shown on the surface
 
@@ -1083,20 +1072,16 @@ Returns: a `BridgeShapePentagon` describing the newly created pentagon
 ### Odin export
 
 ```odin
-create_new_pentagon :: proc(state: ^core.Euclid_General_State, point1, point2, point3, point4, point5: core.Vector3, color: Bridge_Color) -> core.Shapes_Pentagon {...}
+create_new_pentagon :: proc(state: ^core.Euclid_General_State, vertices: core.Bridge_Pentagon_Vertices, color: Bridge_Color) -> core.Shapes_Pentagon {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L260)
 
 Create a new pentagon shape in the shapes system for Julia-driven animation state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- point1: 3D position used for shape/tool placement in world space.
-- point2: 3D position used for shape/tool placement in world space.
-- point3: 3D position used for shape/tool placement in world space.
-- point4: 3D position used for shape/tool placement in world space.
-- point5: 3D position used for shape/tool placement in world space.
+- vertices: Five 3D vertex positions for the pentagon corners.
 - color: RGBA color payload in bridge format.
 
 Returns:
@@ -1115,17 +1100,17 @@ ABI symbol: `create_new_point`
 ```julia
 create_new_point(state_ptr::Ptr{Cvoid},
     x::Real, y::Real, z::Real,
-    color::BridgeColor, brushSize::Real)
+    color::BridgeColor, brush_size::Real)
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_point(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat},
-        color::BridgeColor, brushSize::Cfloat)::BridgePointView
+        color::BridgeColor, brush_size::Cfloat)::BridgePointView
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L247)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L251)
 
 Construct a new point in the Euclid system to be shown as a point on the surface
 
@@ -1139,7 +1124,7 @@ Parameters:
 - `z` : The z value for the position of the point
 - `pos` : A vector can be provided in [x, y, z] form instead of individual parameters
 - `color` : The color to show the point with
-- `brushSize` : The size of the point to show
+- `brush_size` : The size of the point to show
 
 Returns: a `BridgePointView` describing the newly created point
 
@@ -1147,10 +1132,10 @@ Returns: a `BridgePointView` describing the newly created point
 ### Odin export
 
 ```odin
-create_new_point :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color, brushSize: f32) -> Bridge_Point_View {...}
+create_new_point :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L84)
 
 Create a new point shape in the shapes system for Julia-driven animation state.
 
@@ -1158,7 +1143,7 @@ Parameters:
 - state: Global runtime state passed from the host application.
 - pos: 3D position used for shape/tool placement in world space.
 - color: RGBA color payload in bridge format.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 Returns:
 - Snapshot struct for the newly created point host with resolved draw/style/child fields.
@@ -1174,24 +1159,23 @@ ABI symbol: `create_new_square`
 #### `create_new_square`
 
 ```julia
-create_new_square(state_ptr::Ptr{Cvoid},
-    x1::Real, y1::Real, z1::Real,
-    x2::Real, y2::Real, z2::Real,
-    x3::Real, y3::Real, z3::Real,
-    x4::Real, y4::Real, z4::Real,
-    color::BridgeColor)
+create_new_square(state_ptr::Ptr{Cvoid};
+    x1::Real=0f0, y1::Real=0f0, z1::Real=0f0,
+    x2::Real=0f0, y2::Real=0f0, z2::Real=0f0,
+    x3::Real=0f0, y3::Real=0f0, z3::Real=0f0,
+    x4::Real=0f0, y4::Real=0f0, z4::Real=0f0,
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)))
 ```
 
 Typed ABI calls:
 
 ```julia
 create_new_square(
-        state_ptr::Ptr{Cvoid}, pos1::NTuple{3, Cfloat},
-        pos2::NTuple{3, Cfloat}, pos3::NTuple{3, Cfloat}, pos4::NTuple{3, Cfloat},
+        state_ptr::Ptr{Cvoid}, vertices::BridgeSquareVertices,
         color::BridgeColor)::BridgeShapeSquare
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L654)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L589)
 
 Construct a new square in the Euclid system to be shown on the surface
 
@@ -1224,19 +1208,16 @@ Returns: a `BridgeShapeSquare` describing the newly created square
 ### Odin export
 
 ```odin
-create_new_square :: proc(state: ^core.Euclid_General_State, point1, point2, point3, point4: core.Vector3, color: Bridge_Color) -> core.Shapes_Square {...}
+create_new_square :: proc(state: ^core.Euclid_General_State, vertices: core.Bridge_Square_Vertices, color: Bridge_Color) -> core.Shapes_Square {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L237)
 
 Create a new square shape in the shapes system for Julia-driven animation state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- point1: 3D position used for shape/tool placement in world space.
-- point2: 3D position used for shape/tool placement in world space.
-- point3: 3D position used for shape/tool placement in world space.
-- point4: 3D position used for shape/tool placement in world space.
+- vertices: Four 3D vertex positions for the square corners.
 - color: RGBA color payload in bridge format.
 
 Returns:
@@ -1253,11 +1234,11 @@ ABI symbol: `create_new_triangle`
 #### `create_new_triangle`
 
 ```julia
-create_new_triangle(state_ptr::Ptr{Cvoid},
-    x1::Real, y1::Real, z1::Real,
-    x2::Real, y2::Real, z2::Real,
-    x3::Real, y3::Real, z3::Real,
-    color::BridgeColor)
+create_new_triangle(state_ptr::Ptr{Cvoid};
+    x1::Real=0f0, y1::Real=0f0, z1::Real=0f0,
+    x2::Real=0f0, y2::Real=0f0, z2::Real=0f0,
+    x3::Real=0f0, y3::Real=0f0, z3::Real=0f0,
+    color::BridgeColor=BridgeColor(Uint8(0),Uint8(0),Uint8(0),Uint8(0)))
 ```
 
 Typed ABI calls:
@@ -1269,7 +1250,7 @@ create_new_triangle(
         color::BridgeColor)::BridgeShapeTriangle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L550)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L508)
 
 Construct a new triangle in the Euclid system to be shown on the surface
 
@@ -1301,7 +1282,7 @@ Returns: a `BridgeShapeTriangle` describing the newly created triangle
 create_new_triangle :: proc(state: ^core.Euclid_General_State, point1, point2, point3: core.Vector3, color: Bridge_Color) -> core.Shapes_Triangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L215)
 
 Create a new triangle shape in the shapes system for Julia-driven animation state.
 
@@ -1327,17 +1308,17 @@ ABI symbol: `detach_child_point`
 
 ```julia
 detach_child_point(
-    state_ptr::Ptr{Cvoid}, parentIndex::Integer, childIndex::Integer)
+    state_ptr::Ptr{Cvoid}, parent_index::Integer, child_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 detach_child_point(
-        state_ptr::Ptr{Cvoid}, parentIndex::Int32, childIndex::Int32)::Int32
+        state_ptr::Ptr{Cvoid}, parent_index::Int32, child_index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1297)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1142)
 
 Detach a child point from a parent point chain.
 
@@ -1346,8 +1327,8 @@ Detach a child point from a parent point chain.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `parentIndex` : Parent point id
-- `childIndex` : Child point id to remove
+- `parent_index` : Parent point id
+- `child_index` : Child point id to remove
 
 Returns: `Int32` status code
 
@@ -1355,17 +1336,17 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-detach_child_point :: proc(state: ^core.Euclid_General_State, parentIndex, childIndex: i32) -> i32 {...}
+detach_child_point :: proc(state: ^core.Euclid_General_State, parent_index, child_index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L897)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L863)
 
 Detach a child point from a parent's child chain.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- parentIndex: Parent point index.
-- childIndex: Child point index to remove.
+- parent_index: Parent point index.
+- child_index: Child point index to remove.
 
 Returns:
 - BRIDGE_STATUS_OK on success.
@@ -1396,7 +1377,7 @@ dynview_begin_block(
         Int32(block_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L17)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L17)
 
 Begin a host dynview block for subsequent content commands.
 
@@ -1409,7 +1390,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_begin_block :: proc(state: ^core.Euclid_General_State, block_kind, block_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L73)
 
 Start a new dynview block.
 
@@ -1446,7 +1427,7 @@ dynview_copyable_text_run(
         copy_text::Cstring)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L144)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L144)
 
 Emit a non-rendering copy payload segment for the currently open host dynview block.
 
@@ -1459,7 +1440,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_copyable_text_run :: proc(state: ^core.Euclid_General_State, copy_text: cstring) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L522)
 
 Append one non-rendering copyable payload segment to the current dynview block.
 
@@ -1491,7 +1472,7 @@ Typed ABI calls:
 dynview_end_block(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L676)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L672)
 
 End the currently open host dynview block.
 
@@ -1504,7 +1485,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_end_block :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L1173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1249)
 
 End the current dynview block.
 
@@ -1545,7 +1526,7 @@ dynview_inline_box(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L181)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L181)
 
 Emit one inline box atom inside the currently open host dynview block.
 
@@ -1559,7 +1540,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_box :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L621)
 
 Append one inline box atom to the current dynview block.
 
@@ -1599,14 +1580,12 @@ Typed ABI calls:
 ```julia
 dynview_inline_box_brush(
         state_ptr::Ptr{Cvoid},
-        Cfloat(width)::Cfloat,
-        Cfloat(height)::Cfloat,
-        Cfloat(stroke)::Cfloat,
+        dims::BridgeInlineBoxDims,
         Int32(style_id)::Int32,
         brush_color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L273)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L274)
 
 Emit one inline box atom with explicit brush color override.
 
@@ -1617,18 +1596,16 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_box_brush :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
+dynview_inline_box_brush :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L765)
 
 Append one inline box atom with an explicit brush color override.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- width: Box width in world units.
-- height: Box height in world units.
-- stroke: Box outline stroke thickness.
+- dims: Box width, height, and outline stroke thickness.
 - style_id: Style id assigned to the emitted atom.
 - brush_color: Brush color override for the atom.
 
@@ -1652,11 +1629,11 @@ dynview_inline_box_edges(
     width::Real,
     height::Real,
     stroke::Real,
-    style_id::Integer,
-    edge1_color::BridgeColor,
-    edge2_color::BridgeColor,
-    edge3_color::BridgeColor,
-    edge4_color::BridgeColor)
+    style_id::Integer;
+    edge1_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge2_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge3_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge4_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)))
 ```
 
 Typed ABI calls:
@@ -1664,14 +1641,12 @@ Typed ABI calls:
 ```julia
 dynview_inline_box_edges(
         state_ptr::Ptr{Cvoid},
-        Cfloat(width)::Cfloat,
-        Cfloat(height)::Cfloat,
-        Cfloat(stroke)::Cfloat,
+        dims::BridgeInlineBoxDims,
         Int32(style_id)::Int32,
         colors::BridgeBoxEdgeColors)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L590)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L619)
 
 Emit one inline box atom with four independently colored edges.
 
@@ -1682,12 +1657,22 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_box_edges :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32, colors: Bridge_Box_Edge_Colors) -> i32 {...}
+dynview_inline_box_edges :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, colors: Bridge_Box_Edge_Colors) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1072)
 
 Append one inline box atom with independently colored edges.
+
+Parameters:
+- state: Global runtime state passed from the host application.
+- dims: Box width, height, and stroke thickness.
+- style_id: Style id assigned to the emitted atom.
+- colors: Independent edge colors for the atom.
+
+Returns:
+- BRIDGE_STATUS_OK when the command is emitted.
+- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
 
 <a id="bridge-abi-dynview-inline-circle"></a>
 
@@ -1717,7 +1702,7 @@ dynview_inline_circle(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L201)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L201)
 
 Emit one inline circle atom inside the currently open host dynview block.
 
@@ -1731,7 +1716,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_circle :: proc(state: ^core.Euclid_General_State, radius, stroke: f32, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L668)
 
 Append one inline circle atom to the current dynview block.
 
@@ -1775,7 +1760,7 @@ dynview_inline_circle_brush(
         brush_color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L328)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L327)
 
 Emit one inline circle atom with explicit brush color override.
 
@@ -1789,7 +1774,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_circle_brush :: proc(state: ^core.Euclid_General_State, radius, stroke: f32, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L817)
 
 Append one inline circle atom with an explicit brush color override.
 
@@ -1829,14 +1814,13 @@ Typed ABI calls:
 ```julia
 dynview_inline_filled_box(
         state_ptr::Ptr{Cvoid},
-        Cfloat(width)::Cfloat,
-        Cfloat(height)::Cfloat,
+        size::BridgeInlineSize,
         Int32(style_id)::Int32,
         fill_color::BridgeColor,
         Cfloat(outline_stroke)::Cfloat)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L380)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L380)
 
 Emit one filled inline box atom.
 
@@ -1847,17 +1831,16 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_filled_box :: proc(state: ^core.Euclid_General_State, width, height: f32, style_id: i32, fill_color: Bridge_Color, outline_stroke: f32) -> i32 {...}
+dynview_inline_filled_box :: proc(state: ^core.Euclid_General_State, size: core.Bridge_Inline_Size, style_id: i32, fill_color: Bridge_Color, outline_stroke: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L792)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L868)
 
 Append one filled inline box atom with an optional outline stroke.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- width: Box width in world units.
-- height: Box height in world units.
+- size: Box width and height in world units.
 - style_id: Style id assigned to the emitted atom.
 - fill_color: Fill color for the atom.
 - outline_stroke: Optional outline stroke thickness.
@@ -1896,7 +1879,7 @@ dynview_inline_filled_circle(
         Cfloat(outline_stroke)::Cfloat)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L435)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L434)
 
 Emit one filled inline circle atom.
 
@@ -1910,7 +1893,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_filled_circle :: proc(state: ^core.Euclid_General_State, radius: f32, style_id: i32, fill_color: Bridge_Color, outline_stroke: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L844)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L920)
 
 Append one filled inline circle atom with an optional outline stroke.
 
@@ -1953,7 +1936,7 @@ dynview_inline_line(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L161)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L161)
 
 Emit one inline line atom inside the currently open host dynview block.
 
@@ -1967,7 +1950,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_line :: proc(state: ^core.Euclid_General_State, length, thickness: f32, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L574)
 
 Append one inline line atom to the current dynview block.
 
@@ -2011,7 +1994,7 @@ dynview_inline_line_brush(
         brush_color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L221)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L221)
 
 Emit one inline line atom with explicit brush color override.
 
@@ -2025,7 +2008,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_inline_line_brush :: proc(state: ^core.Euclid_General_State, length, thickness: f32, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L715)
 
 Append one inline line atom with an explicit brush color override.
 
@@ -2056,14 +2039,14 @@ dynview_inline_pentagon(
     width::Real,
     height::Real,
     stroke::Real,
-    style_id::Integer,
-    filled::Bool,
-    fill_color::BridgeColor,
-    edge1_color::BridgeColor,
-    edge2_color::BridgeColor,
-    edge3_color::BridgeColor,
-    edge4_color::BridgeColor,
-    edge5_color::BridgeColor)
+    style_id::Integer;
+    filled::Bool=false,
+    fill_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge1_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge2_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge3_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge4_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge5_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)))
 ```
 
 Typed ABI calls:
@@ -2071,15 +2054,13 @@ Typed ABI calls:
 ```julia
 dynview_inline_pentagon(
         state_ptr::Ptr{Cvoid},
-        Cfloat(width)::Cfloat,
-        Cfloat(height)::Cfloat,
-        Cfloat(stroke)::Cfloat,
+        dims::BridgeInlineBoxDims,
         Int32(style_id)::Int32,
         filled::Bool,
         colors::BridgePentagonColors)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L621)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L649)
 
 Emit one inline pentagon atom.
 
@@ -2090,12 +2071,23 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_pentagon :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32, filled: bool, colors: Bridge_Pentagon_Colors) -> i32 {...}
+dynview_inline_pentagon :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, filled: bool, colors: Bridge_Pentagon_Colors) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L1020)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1119)
 
 Append one inline pentagon atom with optional fill and five edge colors.
+
+Parameters:
+- state: Global runtime state passed from the host application.
+- dims: Pentagon width, height, and stroke thickness.
+- style_id: Style id assigned to the emitted atom.
+- filled: Whether the pentagon is filled.
+- colors: Fill and edge colors for the atom.
+
+Returns:
+- BRIDGE_STATUS_OK when the command is emitted.
+- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
 
 <a id="bridge-abi-dynview-inline-perpendicular"></a>
 
@@ -2123,15 +2115,12 @@ Typed ABI calls:
 ```julia
 dynview_inline_perpendicular(
         state_ptr::Ptr{Cvoid},
-        Cfloat(length)::Cfloat,
-        Cfloat(stem_height)::Cfloat,
-        Cfloat(stroke)::Cfloat,
+        dims::BridgeInlinePerpendicularDims,
         Int32(style_id)::Int32,
-        top_color::BridgeColor,
-        stem_color::BridgeColor)::Int32
+        colors::BridgePerpendicularColors)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L533)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L565)
 
 Emit one inline perpendicular atom.
 
@@ -2142,12 +2131,22 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_perpendicular :: proc(state: ^core.Euclid_General_State, length, stem_height, stroke: f32, style_id: i32, top_color, stem_color: Bridge_Color) -> i32 {...}
+dynview_inline_perpendicular :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Perpendicular_Dims, style_id: i32, colors: core.Bridge_Perpendicular_Colors) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L884)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L970)
 
 Append one inline perpendicular atom with two independently colored legs.
+
+Parameters:
+- state: Global runtime state passed from the host application.
+- dims: Top-bar length, stem height, and stroke thickness.
+- style_id: Style id assigned to the emitted atom.
+- colors: Top and stem colors for the atom.
+
+Returns:
+- BRIDGE_STATUS_OK when the command is emitted.
+- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
 
 <a id="bridge-abi-dynview-inline-pie-section"></a>
 
@@ -2167,7 +2166,7 @@ dynview_inline_pie_section(
     end_angle_degrees::Real,
     style_id::Integer,
     filled::Bool,
-    fill_color::BridgeColor,
+    fill_color::BridgeColor;
     arc_color::BridgeColor=fill_color,
     outline_stroke::Real=0)
 ```
@@ -2177,16 +2176,13 @@ Typed ABI calls:
 ```julia
 dynview_inline_pie_section(
         state_ptr::Ptr{Cvoid},
-        Cfloat(radius)::Cfloat,
-        Cfloat(start_angle_degrees)::Cfloat,
-        Cfloat(end_angle_degrees)::Cfloat,
+        geometry::BridgePieSectionGeometry,
         Int32(style_id)::Int32,
         filled::Bool,
-        colors::BridgePieColors,
-        Cfloat(outline_stroke)::Cfloat)::Int32
+        colors::BridgePieColors)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L492)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L494)
 
 Emit one filled inline pie section atom.
 
@@ -2198,21 +2194,19 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_pie_section :: proc(state: ^core.Euclid_General_State, radius, start_angle_degrees, end_angle_degrees: f32, style_id: i32, filled: bool, colors: Bridge_Pie_Colors, outline_stroke: f32) -> i32 {...}
+dynview_inline_pie_section :: proc(state: ^core.Euclid_General_State, geometry: core.Bridge_Pie_Section_Geometry, style_id: i32, filled: bool, colors: Bridge_Pie_Colors) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L1086)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1173)
 
 Append one filled inline pie-section atom with an optional outline stroke.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- radius: Circle radius in world units.
-- start_angle_degrees: Start angle for the pie section.
-- end_angle_degrees: End angle for the pie section.
+- geometry: Radius, sweep angles, and outline stroke for the section.
 - style_id: Style id assigned to the emitted atom.
-- fill_color: Fill color for the atom.
-- outline_stroke: Optional outline stroke thickness.
+- filled: Whether the section is filled.
+- colors: Fill and arc colors for the atom.
 
 Returns:
 - BRIDGE_STATUS_OK when the command is emitted.
@@ -2234,12 +2228,12 @@ dynview_inline_triangle(
     width::Real,
     height::Real,
     stroke::Real,
-    style_id::Integer,
-    filled::Bool,
-    fill_color::BridgeColor,
-    edge1_color::BridgeColor,
-    edge2_color::BridgeColor,
-    edge3_color::BridgeColor)
+    style_id::Integer;
+    filled::Bool=false,
+    fill_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge1_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge2_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)),
+    edge3_color::BridgeColor=BridgeColor(Uint8(0), Uint8(0), Uint8(0), Uint8(0)))
 ```
 
 Typed ABI calls:
@@ -2247,15 +2241,13 @@ Typed ABI calls:
 ```julia
 dynview_inline_triangle(
         state_ptr::Ptr{Cvoid},
-        Cfloat(width)::Cfloat,
-        Cfloat(height)::Cfloat,
-        Cfloat(stroke)::Cfloat,
+        dims::BridgeInlineBoxDims,
         Int32(style_id)::Int32,
         filled::Bool,
         colors::BridgeTriangleColors)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L562)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L592)
 
 Emit one inline triangle atom.
 
@@ -2266,12 +2258,23 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_inline_triangle :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32, filled: bool, colors: Bridge_Triangle_Colors) -> i32 {...}
+dynview_inline_triangle :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, filled: bool, colors: Bridge_Triangle_Colors) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L925)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1023)
 
 Append one inline triangle atom with optional fill and three edge colors.
+
+Parameters:
+- state: Global runtime state passed from the host application.
+- dims: Triangle width, height, and stroke thickness.
+- style_id: Style id assigned to the emitted atom.
+- filled: Whether the triangle is filled.
+- colors: Fill and edge colors for the atom.
+
+Returns:
+- BRIDGE_STATUS_OK when the command is emitted.
+- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
 
 <a id="bridge-abi-dynview-line-break"></a>
 
@@ -2293,7 +2296,7 @@ Typed ABI calls:
 dynview_line_break(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L667)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L663)
 
 Emit one line-break command inside the currently open host dynview block.
 
@@ -2306,7 +2309,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_line_break :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L1141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L1217)
 
 Insert an explicit line break in the current dynview block.
 
@@ -2343,7 +2346,7 @@ dynview_math_block(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L101)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L101)
 
 Emit one whole inline math block inside the currently open host dynview block.
 
@@ -2357,7 +2360,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_math_block :: proc(state: ^core.Euclid_General_State, latex_source: cstring, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L264)
 
 Append one whole inline math block.
 
@@ -2396,13 +2399,11 @@ dynview_math_block_from_ops(
             state_ptr::Ptr{Cvoid},
             plain_text::Cstring,
             Int32(style_id)::Int32,
-            ops_ptr::Ptr{BridgeDynviewMathOp},
-            op_count::Int32,
-            Int32(top_level_op_count)::Int32,
+            program::BridgeDynviewMathProgram,
             text_blob::Cstring)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L124)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L126)
 
 Emit one whole inline math block using a compiled flat math-op stream and shared text blob.
 
@@ -2413,10 +2414,10 @@ Returns a BRIDGE_STATUS_* code.
 ### Odin export
 
 ```odin
-dynview_math_block_from_ops :: proc(state: ^core.Euclid_General_State, plain_text: cstring, style_id: i32, ops: [^]Bridge_Dynview_Math_Op, op_count: i32, top_level_op_count: i32, text_blob: cstring) -> i32 {...}
+dynview_math_block_from_ops :: proc(state: ^core.Euclid_General_State, plain_text: cstring, style_id: i32, program: Bridge_Dynview_Math_Program, text_blob: cstring) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L391)
 
 Append one whole inline math block from a flat child-command payload.
 
@@ -2424,9 +2425,7 @@ Parameters:
 - state: Global runtime state passed from the host application.
 - plain_text: Plain-text copy payload for the math block.
 - style_id: Style id assigned to the emitted block command.
-- ops: Flat child-command program payload consumed by the importer.
-- op_count: Number of math ops in the payload.
-- top_level_op_count: Number of top-level ops in the payload.
+- program: Flat op payload with op counts consumed by the importer.
 - text_blob: Shared text blob backing the math op spans.
 
 Returns:
@@ -2458,7 +2457,7 @@ dynview_math_glyph_run(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L84)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L84)
 
 Emit a visible math-glyph run inside the currently open host dynview block.
 
@@ -2471,7 +2470,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_math_glyph_run :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L219)
 
 Append one visible math-glyph run to the current dynview block.
 
@@ -2504,7 +2503,7 @@ Typed ABI calls:
 dynview_reset_stream(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L7)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L7)
 
 Reset the host dynview stream for the current state/frame.
 
@@ -2517,7 +2516,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_reset_stream :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L37)
 
 Reset the dynview command stream for the current frame.
 
@@ -2551,7 +2550,7 @@ dynview_text_run(
         Int32(style_id)::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L29)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L29)
 
 Emit a visible text run inside the currently open host dynview block.
 
@@ -2564,7 +2563,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_text_run :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L120)
 
 Append one visible text run to the current dynview block.
 
@@ -2605,7 +2604,7 @@ dynview_text_run_brush(
         brush_color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/dynview.jl#L46)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/dynview.jl#L46)
 
 Emit a visible text run with an explicit brush color override.
 
@@ -2618,7 +2617,7 @@ Returns a BRIDGE_STATUS_* code.
 dynview_text_run_brush :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-dynview.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-dynview.odin#L167)
 
 Append one visible text run with an explicit brush color override.
 
@@ -2654,7 +2653,7 @@ emit_flicker_particle(
         state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat}, color::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L820)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L820)
 
 Emit a flicker-only particle at a 3D position.
 
@@ -2678,7 +2677,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 emit_flicker_particle :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L723)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L719)
 
 Emit flicker particles at a position using bridge color data.
 
@@ -2709,7 +2708,7 @@ emit_trailing_particle(
         state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat}, color::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L762)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L762)
 
 Emit a trailing particle at a 2D position.
 
@@ -2733,7 +2732,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 emit_trailing_particle :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L700)
 
 Emit trailing particles at a position using bridge color data.
 
@@ -2762,7 +2761,7 @@ Typed ABI calls:
 freeze_shapes_animation_boundary(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L176)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L176)
 
 Freeze current point and constraint indices as animation boundaries.
 
@@ -2781,7 +2780,7 @@ Returns: `Int32` status code
 freeze_shapes_animation_boundary :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L65)
 
 Freeze current point and constraint next indices as the animation boundary.
 
@@ -2811,7 +2810,7 @@ Typed ABI calls:
 get_animation_meta(state_ptr::Ptr{Cvoid}, pos::Cint)::Cfloat
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L711)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L711)
 
 Read one animation metadata slot by index.
 
@@ -2831,7 +2830,7 @@ Returns: slot value as `Real`
 get_animation_meta :: proc(state: ^core.Euclid_General_State, pos_abi: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L683)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L679)
 
 Read animation metadata from a slot index.
 
@@ -2862,7 +2861,7 @@ Typed ABI calls:
 get_bridge_feature_flags()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L106)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L136)
 
 Get the native bridge feature flags bitmask.
 
@@ -2877,7 +2876,7 @@ Returns: `Int32` feature flags
 get_bridge_feature_flags :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L149)
 
 Return bridge feature flags that advertise optional ABI capabilities.
 
@@ -2904,7 +2903,7 @@ Typed ABI calls:
 get_bridge_version()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L95)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L125)
 
 Get the native bridge version number.
 
@@ -2919,7 +2918,7 @@ Returns: `Int32` bridge API version
 get_bridge_version :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L140)
 
 Return the bridge ABI version expected by Julia-side integration code.
 
@@ -2946,7 +2945,7 @@ Typed ABI calls:
 get_compass_joint1_position(state_ptr::Ptr{Cvoid})::NTuple{3, Cfloat}
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L598)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L598)
 
 Get the current world position of compass joint 1.
 
@@ -2965,7 +2964,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_compass_joint1_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L534)
 
 Read compass joint1 position.
 
@@ -2995,7 +2994,7 @@ Typed ABI calls:
 get_compass_joint2_position(state_ptr::Ptr{Cvoid})::NTuple{3, Cfloat}
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L680)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L680)
 
 Get the current world position of compass joint 2.
 
@@ -3014,7 +3013,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_compass_joint2_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L635)
 
 Read compass joint2 position.
 
@@ -3044,7 +3043,7 @@ Typed ABI calls:
 get_compass_view(state_ptr::Ptr{Cvoid})::BridgeShapeCompass
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L131)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L131)
 
 Get the current compass shape view.
 
@@ -3063,7 +3062,7 @@ Returns: `BridgeShapeCompass`
 get_compass_view :: proc(state: ^core.Euclid_General_State) -> core.Shapes_Compass {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L29)
 
 Read the current compass shape handle from runtime state.
 
@@ -3093,7 +3092,7 @@ Typed ABI calls:
 get_constraint_capacity()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L9)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L9)
 
 Get the maximum number of shapes constraints supported by the bridge.
 
@@ -3108,7 +3107,7 @@ Returns: `Int32` constraint capacity
 get_constraint_capacity :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L11)
 
 Return compile-time capacity limits exposed by the bridge ABI.
 
@@ -3126,17 +3125,17 @@ ABI symbol: `get_constraint_error_bridge`
 #### `get_constraint_error_bridge`
 
 ```julia
-get_constraint_error_bridge(state_ptr::Ptr{Cvoid}, constraintIndex::Integer)
+get_constraint_error_bridge(state_ptr::Ptr{Cvoid}, constraint_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_constraint_error_bridge(state_ptr::Ptr{Cvoid},
-        Int32(constraintIndex)::Int32, outError::Ref{Cfloat})::Int32
+        Int32(constraint_index)::Int32, out_error::Ref{Cfloat})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L161)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L161)
 
 Get the current error value for one constraint.
 
@@ -3145,7 +3144,7 @@ Get the current error value for one constraint.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `constraintIndex` : Constraint id to inspect
+- `constraint_index` : Constraint id to inspect
 
 Returns: `(status::Int32, error::Cfloat)`
 
@@ -3153,17 +3152,17 @@ Returns: `(status::Int32, error::Cfloat)`
 ### Odin export
 
 ```odin
-get_constraint_error_bridge :: proc(state: ^core.Euclid_General_State, constraintIndex: i32, outError: ^f32) -> i32 {...}
+get_constraint_error_bridge :: proc(state: ^core.Euclid_General_State, constraint_index: i32, out_error: ^f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L241)
 
 Expose constraint error measurements from the solver for Julia-side control logic.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- constraintIndex: Target point or constraint index for this bridge operation.
-- outError: Output pointer that receives computed error for one constraint.
+- constraint_index: Target point or constraint index for this bridge operation.
+- out_error: Output pointer that receives computed error for one constraint.
 
 Returns:
 - Bridge integer value for the requested capability, index, or status code.
@@ -3188,7 +3187,7 @@ Typed ABI calls:
 get_constraint_next_index(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L24)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L24)
 
 Get the next constraint index in the shapes constraint system.
 
@@ -3207,7 +3206,7 @@ Returns: `Int32` next constraint index
 get_constraint_next_index :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L23)
 
 Return the next allocation index in the active runtime system for incremental creation.
 
@@ -3237,7 +3236,7 @@ Typed ABI calls:
 get_constraint_view(state_ptr::Ptr{Cvoid}, index::Int32)::BridgeConstraintView
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L56)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L56)
 
 Get one constraint view by id.
 
@@ -3257,7 +3256,7 @@ Returns: `BridgeConstraintView`
 get_constraint_view :: proc(state: ^core.Euclid_General_State, index: i32) -> Bridge_Constraint_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L54)
 
 Build a bridge-safe snapshot of a constraint entry and its optional child offset field.
 
@@ -3288,7 +3287,7 @@ Typed ABI calls:
 get_max_shapes_constraints()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L213)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L213)
 
 Get the maximum number of shapes constraints.
 
@@ -3303,7 +3302,7 @@ Returns: `Int32` max constraint count
 get_max_shapes_constraints :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L100)
 
 Read compile-time constraint capacity exposed by the bridge ABI.
 
@@ -3330,7 +3329,7 @@ Typed ABI calls:
 get_max_shapes_points()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L202)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L202)
 
 Get the maximum number of shapes points.
 
@@ -3345,7 +3344,7 @@ Returns: `Int32` max point count
 get_max_shapes_points :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L91)
 
 Read compile-time point capacity exposed by the bridge ABI.
 
@@ -3372,7 +3371,7 @@ Typed ABI calls:
 get_pen_joint1_position(state_ptr::Ptr{Cvoid})::NTuple{3, Cfloat}
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L373)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L373)
 
 Get the current world position of pen joint 1.
 
@@ -3391,7 +3390,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_pen_joint1_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L296)
 
 Read pen joint1 position.
 
@@ -3421,7 +3420,7 @@ Typed ABI calls:
 get_pen_joint2_position(state_ptr::Ptr{Cvoid})::NTuple{3, Cfloat}
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L449)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L449)
 
 Get the current world position of pen joint 2.
 
@@ -3440,7 +3439,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_pen_joint2_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L368)
 
 Read pen joint2 position.
 
@@ -3470,7 +3469,7 @@ Typed ABI calls:
 get_pen_view(state_ptr::Ptr{Cvoid})::BridgeShapePen
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L116)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L116)
 
 Get the current pen shape view.
 
@@ -3489,7 +3488,7 @@ Returns: `BridgeShapePen`
 get_pen_view :: proc(state: ^core.Euclid_General_State) -> core.Shapes_Pen {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L17)
 
 Read the current pen shape handle from runtime state.
 
@@ -3519,7 +3518,7 @@ Typed ABI calls:
 get_point_capacity()::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1037)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L880)
 
 Get the maximum number of shapes points supported by the bridge.
 
@@ -3534,7 +3533,7 @@ Returns: `Int32` point capacity
 get_point_capacity :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L519)
 
 Return maximum point capacity exposed by the bridge ABI.
 
@@ -3561,7 +3560,7 @@ Typed ABI calls:
 get_point_next_index(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1052)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L895)
 
 Get the next point index in the shapes point system.
 
@@ -3580,7 +3579,7 @@ Returns: `Int32` next point index
 get_point_next_index :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L531)
 
 Return the next point allocation index from runtime state.
 
@@ -3610,7 +3609,7 @@ Typed ABI calls:
 get_point_view(state_ptr::Ptr{Cvoid}, id::Cint)::BridgePointView
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L889)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L731)
 
 Get a point in the system according to it's id
 
@@ -3630,7 +3629,7 @@ Returns: a `BridgePointView` describing the retrieved point; valid=false if coul
 get_point_view :: proc(state: ^core.Euclid_General_State, index_abi: i32) -> Bridge_Point_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L322)
 
 Build a bridge-safe snapshot of a point entry and its optional fields.
 
@@ -3652,17 +3651,17 @@ ABI symbol: `get_shape_circle_view`
 #### `get_shape_circle_view`
 
 ```julia
-get_shape_circle_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_circle_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_circle_view(
-        state_ptr::Ptr{Cvoid}, Int32(hostId)::Int32)::BridgeShapeCircle
+        state_ptr::Ptr{Cvoid}, Int32(host_id)::Int32)::BridgeShapeCircle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L32)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L32)
 
 Get a `BridgeShapeCircle` view by host point id.
 
@@ -3671,7 +3670,7 @@ Get a `BridgeShapeCircle` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a circle shape
+- `host_id` : Host point id for a circle shape
 
 Returns: `BridgeShapeCircle`
 
@@ -3679,16 +3678,16 @@ Returns: `BridgeShapeCircle`
 ### Odin export
 
 ```odin
-get_shape_circle_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Circle {...}
+get_shape_circle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1069)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3704,17 +3703,17 @@ ABI symbol: `get_shape_filledcircle_view`
 #### `get_shape_filledcircle_view`
 
 ```julia
-get_shape_filledcircle_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_filledcircle_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_filledcircle_view(
-        state_ptr::Ptr{Cvoid}, Int32(hostId)::Int32)::BridgeShapeFilledCircle
+        state_ptr::Ptr{Cvoid}, Int32(host_id)::Int32)::BridgeShapeFilledCircle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L49)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L49)
 
 Get a `BridgeShapeFilledCircle` view by host point id.
 
@@ -3723,7 +3722,7 @@ Get a `BridgeShapeFilledCircle` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a filled circle shape
+- `host_id` : Host point id for a filled circle shape
 
 Returns: `BridgeShapeFilledCircle`
 
@@ -3731,16 +3730,16 @@ Returns: `BridgeShapeFilledCircle`
 ### Odin export
 
 ```odin
-get_shape_filledcircle_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Filled_Circle {...}
+get_shape_filledcircle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Filled_Circle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1104)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3756,17 +3755,17 @@ ABI symbol: `get_shape_line_view`
 #### `get_shape_line_view`
 
 ```julia
-get_shape_line_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_line_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_line_view(
-        state_ptr::Ptr{Cvoid}, Int32(hostId)::Int32)::BridgeShapeLine
+        state_ptr::Ptr{Cvoid}, Int32(host_id)::Int32)::BridgeShapeLine
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L15)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L15)
 
 Get a `BridgeShapeLine` view by host point id.
 
@@ -3775,7 +3774,7 @@ Get a `BridgeShapeLine` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a line shape
+- `host_id` : Host point id for a line shape
 
 Returns: `BridgeShapeLine`
 
@@ -3783,16 +3782,16 @@ Returns: `BridgeShapeLine`
 ### Odin export
 
 ```odin
-get_shape_line_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Line {...}
+get_shape_line_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Line {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1060)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1034)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3808,17 +3807,17 @@ ABI symbol: `get_shape_pentagon_view`
 #### `get_shape_pentagon_view`
 
 ```julia
-get_shape_pentagon_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_pentagon_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_pentagon_view(state_ptr::Ptr{Cvoid},
-        Int32(hostId)::Int32)::BridgeShapePentagon
+        Int32(host_id)::Int32)::BridgeShapePentagon
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L100)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L100)
 
 Get a `BridgeShapePentagon` view by host point id.
 
@@ -3827,7 +3826,7 @@ Get a `BridgeShapePentagon` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a pentagon shape
+- `host_id` : Host point id for a pentagon shape
 
 Returns: `BridgeShapePentagon`
 
@@ -3835,16 +3834,16 @@ Returns: `BridgeShapePentagon`
 ### Odin export
 
 ```odin
-get_shape_pentagon_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Pentagon {...}
+get_shape_pentagon_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Pentagon {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1221)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3860,17 +3859,17 @@ ABI symbol: `get_shape_square_view`
 #### `get_shape_square_view`
 
 ```julia
-get_shape_square_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_square_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_square_view(
-        state_ptr::Ptr{Cvoid}, Int32(hostId)::Int32)::BridgeShapeSquare
+        state_ptr::Ptr{Cvoid}, Int32(host_id)::Int32)::BridgeShapeSquare
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L83)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L83)
 
 Get a `BridgeShapeSquare` view by host point id.
 
@@ -3879,7 +3878,7 @@ Get a `BridgeShapeSquare` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a square shape
+- `host_id` : Host point id for a square shape
 
 Returns: `BridgeShapeSquare`
 
@@ -3887,16 +3886,16 @@ Returns: `BridgeShapeSquare`
 ### Odin export
 
 ```odin
-get_shape_square_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Square {...}
+get_shape_square_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Square {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1178)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3912,17 +3911,17 @@ ABI symbol: `get_shape_triangle_view`
 #### `get_shape_triangle_view`
 
 ```julia
-get_shape_triangle_view(state_ptr::Ptr{Cvoid}, hostId::Integer)
+get_shape_triangle_view(state_ptr::Ptr{Cvoid}, host_id::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
 get_shape_triangle_view(state_ptr::Ptr{Cvoid},
-        Int32(hostId)::Int32)::BridgeShapeTriangle
+        Int32(host_id)::Int32)::BridgeShapeTriangle
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L66)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L66)
 
 Get a `BridgeShapeTriangle` view by host point id.
 
@@ -3931,7 +3930,7 @@ Get a `BridgeShapeTriangle` view by host point id.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `hostId` : Host point id for a triangle shape
+- `host_id` : Host point id for a triangle shape
 
 Returns: `BridgeShapeTriangle`
 
@@ -3939,16 +3938,16 @@ Returns: `BridgeShapeTriangle`
 ### Odin export
 
 ```odin
-get_shape_triangle_view :: proc(state: ^core.Euclid_General_State, hostId: i32) -> core.Shapes_Triangle {...}
+get_shape_triangle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Triangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L1139)
 
 Resolve a typed shape view from a host point and validate expected child linkage indices.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- hostId: Host point index expected to own the requested shape kind.
+- host_id: Host point index expected to own the requested shape kind.
 
 Returns:
 - Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
@@ -3973,7 +3972,7 @@ Typed ABI calls:
 get_shapes_anim_constraints_start(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L161)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L161)
 
 Get the constraint start index for animation-owned constraint allocations.
 
@@ -3992,7 +3991,7 @@ Returns: `Int32` animation constraint start index
 get_shapes_anim_constraints_start :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L53)
 
 Read the first constraint index owned by animation data.
 
@@ -4022,7 +4021,7 @@ Typed ABI calls:
 get_shapes_anim_points_start(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L146)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L146)
 
 Get the point start index for animation-owned point allocations.
 
@@ -4041,7 +4040,7 @@ Returns: `Int32` animation point start index
 get_shapes_anim_points_start :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L41)
 
 Read the first point index owned by animation data.
 
@@ -4071,7 +4070,7 @@ Typed ABI calls:
 get_total_constraint_error_bridge(state_ptr::Ptr{Cvoid})::Cfloat
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L144)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L144)
 
 Get total current constraint error across the point system.
 
@@ -4090,7 +4089,7 @@ Returns: `Cfloat` total error
 get_total_constraint_error_bridge :: proc(state: ^core.Euclid_General_State) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L225)
 
 Expose constraint error measurements from the solver for Julia-side control logic.
 
@@ -4120,7 +4119,7 @@ Typed ABI calls:
 hide_compass(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L475)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L475)
 
 Hide the compass tool in the surface view.
 
@@ -4137,7 +4136,7 @@ Parameters:
 hide_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L404)
 
 Disable drawing for the compass host point.
 
@@ -4164,7 +4163,7 @@ Typed ABI calls:
 hide_pen(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L256)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L256)
 
 Hide the pen tool in the surface view.
 
@@ -4181,7 +4180,7 @@ Parameters:
 hide_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L164)
 
 Disable drawing for the pen host point.
 
@@ -4208,7 +4207,7 @@ Typed ABI calls:
 hide_point(state_ptr::Ptr{Cvoid}, id::Cint)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L917)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L759)
 
 Hide a point on the surface by point id.
 
@@ -4226,7 +4225,7 @@ Parameters:
 hide_point :: proc(state: ^core.Euclid_General_State, index_abi: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L394)
 
 Update point draw visibility and emit related visual effects where applicable.
 
@@ -4255,7 +4254,7 @@ hide_point_batch(
         state_ptr::Ptr{Cvoid}, arr::Ptr{Cint}, length(arr)::Cint)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L931)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L773)
 
 Hide multiple points in a single call. Kicks dust once and emits a burst for
 each visible point without re-kicking between them.
@@ -4273,7 +4272,7 @@ Parameters:
 hide_point_batch :: proc(state: ^core.Euclid_General_State, indices: [^]i32, count: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L418)
 
 Update point draw visibility and emit related visual effects where applicable.
 
@@ -4302,7 +4301,7 @@ Typed ABI calls:
 is_constraint_index_in_range(state_ptr::Ptr{Cvoid}, index::Int32)::UInt8
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L40)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L40)
 
 Check whether a constraint index is in the valid bridge range.
 
@@ -4322,7 +4321,7 @@ Returns: `UInt8` where non-zero means valid
 is_constraint_index_in_range :: proc(state: ^core.Euclid_General_State, index: i32) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L36)
 
 Report whether an index is currently within the valid bridge addressable range.
 
@@ -4353,7 +4352,7 @@ Typed ABI calls:
 is_point_index_in_range(state_ptr::Ptr{Cvoid}, index::Int32)::UInt8
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1068)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L911)
 
 Check whether a point index is in the valid bridge range.
 
@@ -4373,7 +4372,7 @@ Returns: `UInt8` where non-zero means valid
 is_point_index_in_range :: proc(state: ^core.Euclid_General_State, index: i32) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L544)
 
 Return whether a point index is within valid runtime bounds.
 
@@ -4410,7 +4409,7 @@ lock_compass_joint1(
         state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat}, sweep::Bool)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L536) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L542)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L536) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L542)
 
 Lock compass joint 1 at a world position.
 
@@ -4432,7 +4431,7 @@ Parameters:
 lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L457)
 
 Move compass joint1, optionally emit sweep dust, and enable its lock constraint.
 
@@ -4467,7 +4466,7 @@ lock_compass_joint2(
         state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat}, sweep::Bool)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L618) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L624)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L618) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L624)
 
 Lock compass joint 2 at a world position.
 
@@ -4489,7 +4488,7 @@ Parameters:
 lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L558)
 
 Move compass joint2, optionally emit sweep dust, and enable its lock constraint.
 
@@ -4522,7 +4521,7 @@ lock_pen_joint1(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat})::Cvoid
 lock_pen_joint1(state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L316) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L321)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L316) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L321)
 
 Lock pen joint 1 at a world position.
 
@@ -4543,7 +4542,7 @@ Parameters:
 lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L246)
 
 Move pen joint1 and enable its lock constraint at the same position.
 
@@ -4575,7 +4574,7 @@ lock_pen_joint2(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat})::Cvoid
 lock_pen_joint2(state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L392) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L397)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L392) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L397)
 
 Lock pen joint 2 at a world position.
 
@@ -4596,7 +4595,7 @@ Parameters:
 lock_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L318)
 
 Move pen joint2 and enable its lock constraint at the same position.
 
@@ -4630,7 +4629,7 @@ move_compass_joint1(state_ptr::Ptr{Cvoid},
         postupled::NTuple{3, Cfloat}, sweep::Bool)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L576) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L582)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L576) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L582)
 
 Move compass joint 1 to a world position.
 
@@ -4652,7 +4651,7 @@ Parameters:
 move_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L505)
 
 Move compass joint1 and optionally emit sweep dust.
 
@@ -4687,7 +4686,7 @@ move_compass_joint2(state_ptr::Ptr{Cvoid},
         postupled::NTuple{3, Cfloat}, sweep::Bool)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L658) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L664)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L658) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L664)
 
 Move compass joint 2 to a world position.
 
@@ -4709,7 +4708,7 @@ Parameters:
 move_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L611)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L606)
 
 Move compass joint2 and optionally emit sweep dust.
 
@@ -4742,7 +4741,7 @@ move_pen_joint1(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat})::Cvoid
 move_pen_joint1(state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L353) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L358)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L353) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L358)
 
 Move pen joint 1 to a world position.
 
@@ -4763,7 +4762,7 @@ Parameters:
 move_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L280)
 
 Move pen joint1 without changing lock constraint state.
 
@@ -4795,7 +4794,7 @@ move_pen_joint2(state_ptr::Ptr{Cvoid}, pos::NTuple{3, Cfloat})::Cvoid
 move_pen_joint2(state_ptr::Ptr{Cvoid}, postupled::NTuple{3, Cfloat})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L429) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L434)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L429) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L434)
 
 Move pen joint 2 to a world position.
 
@@ -4816,7 +4815,7 @@ Parameters:
 move_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L349)
 
 Move pen joint2 without changing lock constraint state.
 
@@ -4844,7 +4843,7 @@ Typed ABI calls:
 notify_animation_cycle_boundary(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L84)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L114)
 
 Notify the native host that the current animation has reached a cycle boundary.
 
@@ -4861,7 +4860,7 @@ Parameters:
 notify_animation_cycle_boundary :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L126)
 
 Mark that an animation cycle boundary occurred so host-side systems can consume it once.
 
@@ -4879,16 +4878,16 @@ ABI symbol: `rebuild_child_count`
 #### `rebuild_child_count`
 
 ```julia
-rebuild_child_count(state_ptr::Ptr{Cvoid}, parentIndex::Integer)
+rebuild_child_count(state_ptr::Ptr{Cvoid}, parent_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
-rebuild_child_count(state_ptr::Ptr{Cvoid}, parentIndex::Int32)::Int32
+rebuild_child_count(state_ptr::Ptr{Cvoid}, parent_index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1314)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1159)
 
 Recompute and store child count for a parent point chain.
 
@@ -4897,7 +4896,7 @@ Recompute and store child count for a parent point chain.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `parentIndex` : Parent point id
+- `parent_index` : Parent point id
 
 Returns: `Int32` status code
 
@@ -4905,20 +4904,20 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-rebuild_child_count :: proc(state: ^core.Euclid_General_State, parentIndex: i32) -> i32 {...}
+rebuild_child_count :: proc(state: ^core.Euclid_General_State, parent_index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L963)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L937)
 
 Recompute and store a parent's child_count by walking its child chain.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- parentIndex: Parent point index.
+- parent_index: Parent point index.
 
 Returns:
 - BRIDGE_STATUS_OK on success.
-- BRIDGE_STATUS_INVALID_INDEX when parentIndex is out of bounds.
+- BRIDGE_STATUS_INVALID_INDEX when parent_index is out of bounds.
 - BRIDGE_STATUS_INVALID_GRAPH when the child chain contains invalid indices or cycles.
 
 <a id="bridge-abi-set-animation-meta"></a>
@@ -4941,7 +4940,7 @@ Typed ABI calls:
 set_animation_meta(state_ptr::Ptr{Cvoid}, pos::Cint, metadata::Cfloat)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L695)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L695)
 
 Set one animation metadata slot by index.
 
@@ -4960,7 +4959,7 @@ Parameters:
 set_animation_meta :: proc(state: ^core.Euclid_General_State, pos_abi: i32, metadata: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L659)
 
 Store animation metadata at a slot index.
 
@@ -4989,7 +4988,7 @@ Typed ABI calls:
 set_compass_active(state_ptr::Ptr{Cvoid}, active::Cint, c::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L492)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L492)
 
 Set compass active state and active color.
 
@@ -5010,7 +5009,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 set_compass_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L421)
 
 Set compass active marker index and active highlight color.
 
@@ -5040,7 +5039,7 @@ set_constraint_enabled(state_ptr::Ptr{Cvoid}, index::Int32,
         UInt8(enabled)::UInt8)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L112)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L112)
 
 Enable or disable a constraint by id.
 
@@ -5061,7 +5060,7 @@ Returns: `Int32` status code
 set_constraint_enabled :: proc(state: ^core.Euclid_General_State, index: i32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L179)
 
 Enable or disable one existing constraint.
 
@@ -5096,7 +5095,7 @@ Typed ABI calls:
 set_drawing_sound_enabled(state_ptr::Ptr{Cvoid}, enabled::Bool)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L726)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L726)
 
 Enable or disable drawing sound emission for the active animation.
 
@@ -5114,7 +5113,7 @@ Parameters:
 set_drawing_sound_enabled :: proc(state: ^core.Euclid_General_State, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L216)
 
 Enable or disable drawing-sound accumulation.
 
@@ -5134,17 +5133,17 @@ ABI symbol: `set_null_animations`
 
 ```julia
 set_null_animations(
-    state_ptr::Ptr{Cvoid}, getViewText, init, loop, clean)
+    state_ptr::Ptr{Cvoid}, get_view_text, init, loop, clean)
 ```
 
 Typed ABI calls:
 
 ```julia
 set_null_animations(state_ptr::Ptr{Cvoid},
-        getViewText::Any, init::Any, loop::Any, clean::Any)::Cvoid
+        get_view_text::Any, init::Any, loop::Any, clean::Any)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/animations.jl#L17)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/animations.jl#L41)
 
 Set the null animation for the application
 
@@ -5153,7 +5152,7 @@ Set the null animation for the application
 Parameters:
 
 - `state_ptr` : The state of the Euclid application to pass to the API
-- `getViewText` : A function that should be called to retrieve the view text for the animation
+- `get_view_text` : A function that should be called to retrieve the view text for the animation
 - `init` : A function that should be called when the animation is being initialized
 - `loop` : A function that should be called when the animation is processing a frame of the loop
 - `clean` : A function that should be called when the animation is being cleaned and ended
@@ -5162,16 +5161,16 @@ Parameters:
 ### Odin export
 
 ```odin
-set_null_animations :: proc(state: ^core.Euclid_General_State, getViewText, init, loop, clean: ^julialib.jl_value_t) {...}
+set_null_animations :: proc(state: ^core.Euclid_General_State, get_view_text, init, loop, clean: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-animations.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-animations.odin#L15)
 
 Register Julia callbacks that define the null/default animation behavior.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- getViewText: Julia function pointer used to bind animation callback behavior.
+- get_view_text: Julia function pointer used to bind animation callback behavior.
 - init: Julia function pointer used to bind animation callback behavior.
 - loop: Julia function pointer used to bind animation callback behavior.
 - clean: Julia function pointer used to bind animation callback behavior.
@@ -5196,7 +5195,7 @@ Typed ABI calls:
 set_pen_active(state_ptr::Ptr{Cvoid}, active::Cint, c::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L273)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L273)
 
 Set pen active state and active color.
 
@@ -5217,7 +5216,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 set_pen_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L181)
 
 Set pen active marker index and active highlight color.
 
@@ -5247,7 +5246,7 @@ set_point_active_color(
         state_ptr::Ptr{Cvoid}, id::Cint, color::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1016)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L858)
 
 Set the active/selected color for a point by id.
 
@@ -5268,7 +5267,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 set_point_active_color :: proc(state: ^core.Euclid_General_State, index_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L505)
 
 Set one point active-highlight color when index is in bounds.
 
@@ -5299,7 +5298,7 @@ set_point_active_color_status(
         state_ptr::Ptr{Cvoid}, index::Int32, color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1197)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1041)
 
 Set the active/selected color for a point by id and return bridge status.
 
@@ -5322,7 +5321,7 @@ Returns: `Int32` status code
 set_point_active_color_status :: proc(state: ^core.Euclid_General_State, index: i32, color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L681)
 
 Set the optional active-highlight color on a point.
 
@@ -5345,16 +5344,16 @@ ABI symbol: `set_point_brush`
 #### `set_point_brush`
 
 ```julia
-set_point_brush(state_ptr::Ptr{Cvoid}, id::Integer, brushSize::Real)
+set_point_brush(state_ptr::Ptr{Cvoid}, id::Integer, brush_size::Real)
 ```
 
 Typed ABI calls:
 
 ```julia
-set_point_brush(state_ptr::Ptr{Cvoid}, id::Cint, brushSize::Cfloat)::Cvoid
+set_point_brush(state_ptr::Ptr{Cvoid}, id::Cint, brush_size::Cfloat)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L973)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L815)
 
 Set the rendered brush size for a point by id.
 
@@ -5364,23 +5363,23 @@ Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
 - `id` : Point id to update
-- `brushSize` : New point brush size
+- `brush_size` : New point brush size
 
 
 ### Odin export
 
 ```odin
-set_point_brush :: proc(state: ^core.Euclid_General_State, index_abi: i32, brushSize: f32) {...}
+set_point_brush :: proc(state: ^core.Euclid_General_State, index_abi: i32, brush_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L468)
 
 Set one point brush size when index is in bounds.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 - index: Target point or constraint index for this bridge operation.
-- brushSize: Stroke thickness for rendered point/shape geometry.
+- brush_size: Stroke thickness for rendered point/shape geometry.
 
 <a id="bridge-abi-set-point-brush-size"></a>
 
@@ -5399,10 +5398,11 @@ set_point_brush_size(state_ptr::Ptr{Cvoid}, index::Integer, brush::Real)
 Typed ABI calls:
 
 ```julia
-set_point_brush_size(state_ptr::Ptr{Cvoid}, index::Int32, brush::Cfloat)::Int32
+set_point_brush_size(
+        state_ptr::Ptr{Cvoid}, index::Int32, brush::Cfloat)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1243)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1087)
 
 Set brush size for a point by id and return bridge status.
 
@@ -5423,7 +5423,7 @@ Returns: `Int32` status code
 set_point_brush_size :: proc(state: ^core.Euclid_General_State, index: i32, brush: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L727)
 
 Set point brush size.
 
@@ -5455,7 +5455,7 @@ Typed ABI calls:
 set_point_color(state_ptr::Ptr{Cvoid}, id::Cint, color::BridgeColor)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L990)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L832)
 
 Set the display color for a point by id.
 
@@ -5476,7 +5476,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 set_point_color :: proc(state: ^core.Euclid_General_State, index_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L486)
 
 Set one point base color when index is in bounds.
 
@@ -5496,7 +5496,8 @@ ABI symbol: `set_point_color_status`
 #### `set_point_color_status`
 
 ```julia
-set_point_color_status(state_ptr::Ptr{Cvoid}, index::Integer, color::BridgeColor)
+set_point_color_status(
+    state_ptr::Ptr{Cvoid}, index::Integer, color::BridgeColor)
 ```
 
 Typed ABI calls:
@@ -5506,7 +5507,7 @@ set_point_color_status(
         state_ptr::Ptr{Cvoid}, index::Int32, color::BridgeColor)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1150)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L994)
 
 Set the display color for a point by id and return bridge status.
 
@@ -5529,7 +5530,7 @@ Returns: `Int32` status code
 set_point_color_status :: proc(state: ^core.Euclid_General_State, index: i32, color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L636)
 
 Set the optional base color on a point.
 
@@ -5562,7 +5563,7 @@ set_point_draw_enabled(state_ptr::Ptr{Cvoid}, index::Int32,
         UInt8(enabled)::UInt8)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1085)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L928)
 
 Enable or disable point drawing for a point id.
 
@@ -5583,7 +5584,7 @@ Returns: `Int32` status code
 set_point_draw_enabled :: proc(state: ^core.Euclid_General_State, index: i32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L561)
 
 Set point do_draw from a C ABI flag and emit label dust when enabling draw.
 
@@ -5615,7 +5616,7 @@ Typed ABI calls:
 set_point_offset(state_ptr::Ptr{Cvoid}, index::Int32, offset::Cfloat)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1260)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1105)
 
 Set offset for a point by id and return bridge status.
 
@@ -5636,7 +5637,7 @@ Returns: `Int32` status code
 set_point_offset :: proc(state: ^core.Euclid_General_State, index: i32, offset: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L751)
 
 Set point render offset.
 
@@ -5674,7 +5675,7 @@ set_point_position(
         state_ptr::Ptr{Cvoid}, id::Cint, postupled::NTuple{3, Cfloat})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L951) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L957)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L793) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L799)
 
 Update a point position by id.
 
@@ -5696,7 +5697,7 @@ Parameters:
 set_point_position :: proc(state: ^core.Euclid_General_State, index_abi: i32, pos: core.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L449)
 
 Set one point position when index is in bounds.
 
@@ -5731,7 +5732,7 @@ set_point_position_status(state_ptr::Ptr{Cvoid}, index::Int32,
         postupled::NTuple{3, Cfloat})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1108) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1114)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L951) | [Source 2](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L957)
 
 Set a point position by id and return bridge status.
 
@@ -5755,7 +5756,7 @@ Returns: `Int32` status code
 set_point_position_status :: proc(state: ^core.Euclid_General_State, index: i32, pos: core.Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L589)
 
 Set a point position with floor-crossing dust effects.
 
@@ -5787,7 +5788,7 @@ Typed ABI calls:
 show_compass(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L462)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L462)
 
 Show the compass tool in the surface view.
 
@@ -5804,7 +5805,7 @@ Parameters:
 show_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L389)
 
 Enable drawing for the compass host point.
 
@@ -5831,7 +5832,7 @@ Typed ABI calls:
 show_pen(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L243)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L243)
 
 Show the pen tool in the surface view.
 
@@ -5848,7 +5849,7 @@ Parameters:
 show_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L149)
 
 Enable drawing for the pen host point.
 
@@ -5875,7 +5876,7 @@ Typed ABI calls:
 show_point(state_ptr::Ptr{Cvoid}, id::Cint)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L904)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L746)
 
 Show a point on the surface by point id.
 
@@ -5893,7 +5894,7 @@ Parameters:
 show_point :: proc(state: ^core.Euclid_General_State, index_abi: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L375)
 
 Enable drawing for a point host index when the index is in range.
 
@@ -5921,7 +5922,7 @@ Typed ABI calls:
 simulate_drawing_sound(state_ptr::Ptr{Cvoid}, speed::Cfloat)::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L740)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L740)
 
 Inject drawing sound activity at a specific speed for scripted phases.
 
@@ -5939,13 +5940,13 @@ Parameters:
 simulate_drawing_sound :: proc(state: ^core.Euclid_General_State, speed: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L229)
 
-Accumulate drawing-sound activity for the current frame.
+Activate the steady drawing-sound texture for the current frame.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- speed: Requested speed; negative values are clamped to zero.
+- speed: Retained for ABI compatibility; texture level is contact-based.
 
 <a id="bridge-abi-solve-constraints-to-error"></a>
 
@@ -5958,18 +5959,18 @@ ABI symbol: `solve_constraints_to_error`
 #### `solve_constraints_to_error`
 
 ```julia
-solve_constraints_to_error(state_ptr::Ptr{Cvoid}, allowableError::Real,
-    maxIterations::Integer)
+solve_constraints_to_error(state_ptr::Ptr{Cvoid}, allowable_error::Real,
+    max_iterations::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
-solve_constraints_to_error(state_ptr::Ptr{Cvoid}, allowableError::Cfloat,
-        Int32(maxIterations)::Int32)::BridgeSolveResult
+solve_constraints_to_error(state_ptr::Ptr{Cvoid}, allowable_error::Cfloat,
+        Int32(max_iterations)::Int32)::BridgeSolveResult
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L215)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L215)
 
 Solve constraints until total error is below threshold or iteration budget is exhausted.
 
@@ -5978,8 +5979,8 @@ Solve constraints until total error is below threshold or iteration budget is ex
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `allowableError` : Error threshold target
-- `maxIterations` : Maximum solve iterations (native side clamps and defaults)
+- `allowable_error` : Error threshold target
+- `max_iterations` : Maximum solve iterations (native side clamps and defaults)
 
 Returns: `BridgeSolveResult`
 
@@ -5987,17 +5988,17 @@ Returns: `BridgeSolveResult`
 ### Odin export
 
 ```odin
-solve_constraints_to_error :: proc(state: ^core.Euclid_General_State, allowableError: f32, maxIterations: i32) -> Bridge_Solve_Result {...}
+solve_constraints_to_error :: proc(state: ^core.Euclid_General_State, allowable_error: f32, max_iterations: i32) -> Bridge_Solve_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L324)
 
 Run constraint solver work through the bridge and report convergence/status outcomes.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- allowableError: Target maximum total constraint error for iterative solving.
-- maxIterations: Maximum solve iterations to attempt before reporting non-convergence.
+- allowable_error: Target maximum total constraint error for iterative solving.
+- max_iterations: Maximum solve iterations to attempt before reporting non-convergence.
 
 Returns:
 - Structured solver outcome including status, iteration count, error bounds, and converged flag.
@@ -6025,7 +6026,7 @@ Typed ABI calls:
 unlock_compass_joint1(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L556)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L556)
 
 Unlock compass joint 1 so it can move freely.
 
@@ -6042,7 +6043,7 @@ Parameters:
 unlock_compass_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L491)
 
 Disable the lock constraint for compass joint1.
 
@@ -6069,7 +6070,7 @@ Typed ABI calls:
 unlock_compass_joint2(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L638)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L638)
 
 Unlock compass joint 2 so it can move freely.
 
@@ -6086,7 +6087,7 @@ Parameters:
 unlock_compass_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L592)
 
 Disable the lock constraint for compass joint2.
 
@@ -6113,7 +6114,7 @@ Typed ABI calls:
 unlock_pen_joint1(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L334)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L334)
 
 Unlock pen joint 1 so it can move freely.
 
@@ -6130,7 +6131,7 @@ Parameters:
 unlock_pen_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L267)
 
 Disable the lock constraint for pen joint1.
 
@@ -6157,7 +6158,7 @@ Typed ABI calls:
 unlock_pen_joint2(state_ptr::Ptr{Cvoid})::Cvoid
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L410)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L410)
 
 Unlock pen joint 2 so it can move freely.
 
@@ -6174,7 +6175,7 @@ Parameters:
 unlock_pen_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L336)
 
 Disable the lock constraint for pen joint2.
 
@@ -6193,17 +6194,17 @@ ABI symbol: `update_constraint`
 
 ```julia
 update_constraint(state_ptr::Ptr{Cvoid}, index::Integer,
-    specMask::Integer, spec::BridgeConstraintSpec)
+    spec_mask::Integer, spec::BridgeConstraintSpec)
 ```
 
 Typed ABI calls:
 
 ```julia
 update_constraint(state_ptr::Ptr{Cvoid}, index::Int32,
-        Int32(specMask)::Int32, spec::BridgeConstraintSpec)::Int32
+        Int32(spec_mask)::Int32, spec::BridgeConstraintSpec)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/constraints.jl#L94)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/constraints.jl#L94)
 
 Update selected fields on an existing constraint.
 
@@ -6213,8 +6214,8 @@ Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
 - `index` : Constraint id to update
-- `specMask` : Field selection mask using `CONSTRAINT_SPEC_*` constants
-- `spec` : Source values for fields selected in `specMask`
+- `spec_mask` : Field selection mask using `CONSTRAINT_SPEC_*` constants
+- `spec` : Source values for fields selected in `spec_mask`
 
 Returns: `Int32` status code
 
@@ -6222,17 +6223,17 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-update_constraint :: proc(state: ^core.Euclid_General_State, index: i32, specMask: i32, spec: Bridge_Constraint_Spec) -> i32 {...}
+update_constraint :: proc(state: ^core.Euclid_General_State, index: i32, spec_mask: i32, spec: Bridge_Constraint_Spec) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-constraints.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-constraints.odin#L143)
 
 Create or mutate constraint records through validated bridge operations.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 - index: Target point or constraint index for this bridge operation.
-- specMask: Bitmask selecting which fields from spec are applied during update.
+- spec_mask: Bitmask selecting which fields from spec are applied during update.
 - spec: Constraint specification payload used for create/update operations.
 
 Returns:
@@ -6252,16 +6253,17 @@ ABI symbol: `validate_parent_child_chain`
 #### `validate_parent_child_chain`
 
 ```julia
-validate_parent_child_chain(state_ptr::Ptr{Cvoid}, parentIndex::Integer)
+validate_parent_child_chain(state_ptr::Ptr{Cvoid}, parent_index::Integer)
 ```
 
 Typed ABI calls:
 
 ```julia
-validate_parent_child_chain(state_ptr::Ptr{Cvoid}, parentIndex::Int32)::Int32
+validate_parent_child_chain(
+        state_ptr::Ptr{Cvoid}, parent_index::Int32)::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/points.jl#L1330)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/points.jl#L1175)
 
 Validate a parent point child chain for bridge graph consistency.
 
@@ -6270,7 +6272,7 @@ Validate a parent point child chain for bridge graph consistency.
 Parameters:
 
 - `state_ptr` : The Euclid application state pointer passed to the native API
-- `parentIndex` : Parent point id
+- `parent_index` : Parent point id
 
 Returns: `Int32` status code
 
@@ -6278,20 +6280,20 @@ Returns: `Int32` status code
 ### Odin export
 
 ```odin
-validate_parent_child_chain :: proc(state: ^core.Euclid_General_State, parentIndex: i32) -> i32 {...}
+validate_parent_child_chain :: proc(state: ^core.Euclid_General_State, parent_index: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-points.odin#L1007)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-points.odin#L981)
 
 Validate a parent's child chain structure and metadata consistency.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- parentIndex: Parent point index.
+- parent_index: Parent point index.
 
 Returns:
 - BRIDGE_STATUS_OK when chain indices, cycle checks, child_count, and active_child are consistent.
-- BRIDGE_STATUS_INVALID_INDEX when parentIndex is out of bounds.
+- BRIDGE_STATUS_INVALID_INDEX when parent_index is out of bounds.
 - BRIDGE_STATUS_INVALID_GRAPH when chain or metadata invariants are broken.
 
 <a id="bridge-abi-validate-shapes-graph"></a>
@@ -6314,7 +6316,7 @@ Typed ABI calls:
 validate_shapes_graph(state_ptr::Ptr{Cvoid})::Int32
 ```
 
-[Source 1](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/bridge/tools.jl#L228)
+[Source 1](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/bridge/tools.jl#L228)
 
 Run native shapes graph validation.
 
@@ -6333,7 +6335,7 @@ Returns: `Int32` status code
 validate_shapes_graph :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/bridge/abi-tools.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/bridge/abi-tools.odin#L114)
 
 Validate point child chains and enabled constraint references.
 

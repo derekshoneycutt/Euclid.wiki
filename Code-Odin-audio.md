@@ -2,29 +2,96 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin)
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin)
+
+## Constants
+
+<a id="symbol-odin-odin-src-audio-constant-CHALK-LOWER-TURN-MIN-PERCENT"></a>
+
+### `CHALK_LOWER_TURN_MIN_PERCENT`
+
+```odin
+CHALK_LOWER_TURN_MIN_PERCENT :: 24
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L21)
+
+Keep lower and upper turnarounds in separate portions of the steady scrape.
+Choosing a new point after each pass varies the traversal length without
+jumping between unrelated samples in the middle of a pass.
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-audio-procedure-advance-chalk-hit"></a>
+
+### `advance_chalk_hit`
+
+```odin
+advance_chalk_hit :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L206)
+
+Read the next sample from the recording's contact transient.
+
+Notes:
+- Hit playback is independent of the sustained drag head and stops before
+  reaching the portion used for the continuous scrape.
+
+<a id="symbol-odin-odin-src-audio-procedure-advance-chalk-texture"></a>
+
+### `advance_chalk_texture`
+
+```odin
+advance_chalk_texture :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L180)
+
+Read the next adjacent drag sample and advance the wandering playback head.
+
+Notes:
+- The head reverses at each boundary instead of wrapping, avoiding an
+  end-to-start waveform splice.
+- Each completed pass chooses the opposite boundary again, making the next
+  traversal a different length without introducing a mid-stream jump.
+
+<a id="symbol-odin-odin-src-audio-procedure-choose-chalk-turnaround"></a>
+
+### `choose_chalk_turnaround`
+
+```odin
+choose_chalk_turnaround :: proc(runtime: ^Chalk_Audio_Runtime, minimum_percent, maximum_percent: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L36)
+
+Choose a quiet sample near a random point in one turnaround band.
+
+Notes:
+- Reversing close to a zero crossing reduces the click at the direction
+  change while preserving continuous, adjacent playback within each pass.
 
 <a id="symbol-odin-odin-src-audio-procedure-init-chalk-runtime"></a>
 
 ### `init_chalk_runtime`
 
 ```odin
-init_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
+init_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime, texture_path: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L66)
 
-Initialize the chalk stream and start playback.
+Load the chalk reference, initialize its stream, and start playback.
 
 Notes:
-- The stream is created once and immediately started so later updates can
-  push fresh audio buffers without waiting for a separate setup step.
+- Raylib converts the source to mono 44.1 kHz samples owned by the runtime.
+- Dragging traverses the steady center in alternating directions, while the
+  beginning of the recording remains available as a one-shot contact hit.
 
 <a id="symbol-odin-odin-src-audio-procedure-register-compass-tip1-motion"></a>
 
@@ -34,13 +101,12 @@ Notes:
 register_compass_tip1_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L127)
 
-Record the first compass tip's latest position for the next audio update.
+Record whether the first compass tip is touching the drawing plane.
 
 Notes:
-- The compass motion is tracked separately so the synth can react to its
-  movement across the drawing plane.
+- Either compass tip can sustain the shared chalk texture.
 
 <a id="symbol-odin-odin-src-audio-procedure-register-compass-tip2-motion"></a>
 
@@ -50,13 +116,12 @@ Notes:
 register_compass_tip2_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L138)
 
-Record the second compass tip's latest position for the next audio update.
+Record whether the second compass tip is touching the drawing plane.
 
 Notes:
-- The compass motion is tracked separately so the synth can react to its
-  movement across the drawing plane.
+- Either compass tip can sustain the shared chalk texture.
 
 <a id="symbol-odin-odin-src-audio-procedure-register-pen-tip-motion"></a>
 
@@ -66,29 +131,27 @@ Notes:
 register_pen_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L116)
 
-Record the pen tip's latest position for the next audio update.
+Record whether the pen tip is touching the drawing plane.
 
 Notes:
-- The pen motion is folded into the shared motion tracker so the synth can
-  convert stroke movement into audible energy.
+- Contact gates a steady chalk texture; movement speed does not affect it.
 
-<a id="symbol-odin-odin-src-audio-procedure-register-tip-motion"></a>
+<a id="symbol-odin-odin-src-audio-procedure-register-tip-contact"></a>
 
-### `register_tip_motion`
+### `register_tip_contact`
 
 ```odin
-register_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, previous_pos: ^Vector3, has_previous: ^bool, previous_contact: ^bool, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
+register_tip_contact :: proc(runtime: ^Chalk_Audio_Runtime, is_floor_contact: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L162)
 
-Track the largest contact speed seen from one tool tip stream.
+Mark drawing contact for the current frame.
 
 Notes:
-- The peak speed is used to scale the chalk synth's loudness while the tip is
-  in contact with the floor.
+- Any active tool tip sustains the same reference-calibrated texture.
 
 <a id="symbol-odin-odin-src-audio-procedure-shutdown-chalk-runtime"></a>
 
@@ -98,13 +161,15 @@ Notes:
 shutdown_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L99)
 
 Tear down the chalk stream and clear its initialized state.
 
 Notes:
 - Unloading the stream makes the runtime safe to restart later without
   leaving an active audio handle behind.
+- Wave samples returned by Raylib have independent ownership and must be
+  released separately from the audio stream.
 
 <a id="symbol-odin-odin-src-audio-procedure-trigger-hit-sound"></a>
 
@@ -114,12 +179,12 @@ Notes:
 trigger_hit_sound :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L149)
 
-Raise a brief hit envelope when a tool tip touches the floor plane.
+Start the reference recording's chalk-contact transient.
 
 Notes:
-- The envelope makes the next audio buffer carry a short contact-like pop.
+- Re-triggering restarts the transient from the beginning of the clip.
 
 <a id="symbol-odin-odin-src-audio-procedure-update-chalk-runtime"></a>
 
@@ -129,10 +194,11 @@ Notes:
 update_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/audio/chalk.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L226)
 
 Drain processed audio buffers and write the next chalk synth frame.
 
 Notes:
-- The runtime uses the current contact speed, grain state, and hit envelope to
-  fill each pending buffer with fresh synthetic samples.
+- Contact gates continuous playback of the reference's stable center.
+- Separate attack and release smoothing suppress clicks when contact starts
+  or ends; hit samples are mixed independently so a tap remains audible.

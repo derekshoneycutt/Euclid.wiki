@@ -24,9 +24,13 @@ implementation instead of duplicating geometry math.
 
 - [`line_intersection_3d`](#symbol-julia-EuclidGeometry-function-line-intersection-3d)
 
+- [`marker_geometry`](#symbol-julia-EuclidGeometry-function-marker-geometry)
+
+- [`reflect_about_axis_x_half`](#symbol-julia-EuclidGeometry-function-reflect-about-axis-x-half)
+
 ## Source Files
 
-- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/geometry.jl)
+- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl)
 
 ## Functions
 
@@ -36,14 +40,14 @@ implementation instead of duplicating geometry math.
 
 ```julia
 circle_circle_intersections_xy(
-    center1::Vector{Float32},
-    radius1::Float32,
-    center2::Vector{Float32},
-    radius2::Float32;
-    atol::Float32=1f-5)
+    center1::AbstractVector{<:Real},
+    radius1::Real,
+    center2::AbstractVector{<:Real},
+    radius2::Real;
+    atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/geometry.jl#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L136)
 
     circle_circle_intersections_xy(center1, radius1, center2, radius2; atol=1f-5)
 
@@ -62,14 +66,14 @@ Each point is returned as `[x, y, 0f0]`.
 
 ```julia
 circle_line_intersections_xy(
-    line_a::Vector{Float32},
-    line_b::Vector{Float32},
-    center::Vector{Float32},
-    radius::Float32;
-    atol::Float32=1f-5)
+    line_a::AbstractVector{<:Real},
+    line_b::AbstractVector{<:Real},
+    center::AbstractVector{<:Real},
+    radius::Real;
+    atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/geometry.jl#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L77)
 
     circle_line_intersections_xy(line_a, line_b, center, radius; atol=1f-5)
 
@@ -89,14 +93,14 @@ Each point is returned as `[x, y, 0f0]`.
 
 ```julia
 line_intersection_3d(
-    a1::Vector{Float32},
-    a2::Vector{Float32},
-    b1::Vector{Float32},
-    b2::Vector{Float32};
-    atol::Float32=1f-4)
+    a1::AbstractVector{<:Real},
+    a2::AbstractVector{<:Real},
+    b1::AbstractVector{<:Real},
+    b2::AbstractVector{<:Real};
+    atol::Real=1f-4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/julia/geometry.jl#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L207)
 
     line_intersection_3d(a1, a2, b1, b2; atol=1f-4)
 
@@ -112,3 +116,52 @@ Returns:
 - `Vector{Float32}` intersection point when the lines intersect (within `atol`)
 - `nothing` when the lines are parallel, skew, or do not intersect
 
+
+<a id="symbol-julia-EuclidGeometry-function-marker-geometry"></a>
+
+### `marker_geometry`
+
+```julia
+marker_geometry(
+    prev::Vector{Float32}, curr::Vector{Float32}, nxt::Vector{Float32}, radius)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L23)
+
+Generate marker geometry information from vector information
+
+<a id="symbol-julia-EuclidGeometry-function-reflect-about-axis-x-half"></a>
+
+### `reflect_about_axis_x_half`
+
+```julia
+reflect_about_axis_x_half(point::AbstractVector{<:Real})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L50)
+
+Reflect a point around the x axis half
+
+<a id="symbol-julia-EuclidGeometry-function-vec3-xy"></a>
+
+### `vec3_xy`
+
+```julia
+vec3_xy(x::Real, y::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L63)
+
+Build a z-zero 3D vector from x and y components.
+
+<a id="symbol-julia-EuclidGeometry-function-xy-components"></a>
+
+### `xy_components`
+
+```julia
+xy_components(v::AbstractVector{<:Real})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L55)
+
+Return the x and y components of a vector, requiring at least two.

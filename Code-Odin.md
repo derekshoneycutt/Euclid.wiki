@@ -20,6 +20,8 @@
 
 - [`shapes`](Code-Odin-shapes) - We only create the shapes and their constraints here. It is pretty simple at that.
 
+- [`test_helpers`](Code-Odin-test-helpers) - No package summary.
+
 - [`trace`](Code-Odin-trace) - Semantic trace foundation for bounded JSONL diagnostics.
 
 - [`ui`](Code-Odin-ui) - Shared UI constants and basic drawing helpers for panel modules.

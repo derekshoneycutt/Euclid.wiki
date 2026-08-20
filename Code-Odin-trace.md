@@ -2,7 +2,7 @@
 
 # Odin Package `trace`
 
-Source: [`src/trace`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace)
+Source: [`src/trace`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace)
 
 Semantic trace foundation for bounded JSONL diagnostics.
 This module owns trace configuration validation, fixed-capacity record buffering,
@@ -11,7 +11,8 @@ It is intentionally disabled by default and must remain inert when disabled.
 
 ## Source Files
 
-- [`src/trace/trace.odin`](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin)
+- [`src/trace/trace.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin)
+- [`src/trace/trace_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin)
 
 ## Constants
 
@@ -23,7 +24,7 @@ It is intentionally disabled by default and must remain inert when disabled.
 TRACE_CATEGORY_TOKENS :: []Trace_Category_Token{{"runtime", .Runtime}, {"animation", .Animation}, {"geometry", .Geometry}, {"tools", .Tools}, {"particles", .Particles}, {"view", .View}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L85)
 
 CLI category tokens accepted in the comma-separated selection list.
 
@@ -37,7 +38,7 @@ CLI category tokens accepted in the comma-separated selection list.
 append_builder_text :: proc(buffer: []u8, length: ^int, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L166)
 
 Append a text fragment to one bounded output builder.
 
@@ -57,7 +58,7 @@ Returns:
 append_checkpoint_compass_summary :: proc(payload_buffer: []u8, payload_len: ^int, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1684)
 
 Append the compass tool summary section of the checkpoint payload.
 
@@ -69,7 +70,7 @@ Append the compass tool summary section of the checkpoint payload.
 append_checkpoint_counter_fields :: proc(payload_buffer: []u8, payload_len: ^int, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1667)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1610)
 
 Append checkpoint lifecycle and counters to the payload.
 
@@ -81,7 +82,7 @@ Append checkpoint lifecycle and counters to the payload.
 append_checkpoint_identity_fields :: proc(payload_buffer: []u8, payload_len: ^int, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1637)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1580)
 
 Append checkpoint identity fields to the payload.
 
@@ -93,7 +94,7 @@ Append checkpoint identity fields to the payload.
 append_checkpoint_pen_summary :: proc(payload_buffer: []u8, payload_len: ^int, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1735)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1675)
 
 Append the pen tool summary section of the checkpoint payload.
 
@@ -105,21 +106,9 @@ Append the pen tool summary section of the checkpoint payload.
 append_checkpoint_point :: proc(payload_buffer: []u8, payload_len: ^int, point: ^core.Trace_Checkpoint_Point) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1533)
 
 Append one checkpoint point record to the payload.
-
-<a id="symbol-odin-odin-src-trace-procedure-append-checkpoint-point-position"></a>
-
-### `append_checkpoint_point_position`
-
-```odin
-append_checkpoint_point_position :: proc(payload_buffer: []u8, payload_len: ^int, point: ^core.Trace_Checkpoint_Point) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1576)
-
-Append one optional checkpoint point position field.
 
 <a id="symbol-odin-odin-src-trace-procedure-append-checkpoint-points"></a>
 
@@ -129,7 +118,7 @@ Append one optional checkpoint point position field.
 append_checkpoint_points :: proc(payload_buffer: []u8, payload_len: ^int, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1654)
 
 Append all checkpoint point records to the payload array.
 
@@ -138,10 +127,10 @@ Append all checkpoint point records to the payload array.
 ### `append_checkpoint_tool_summary`
 
 ```odin
-append_checkpoint_tool_summary :: proc(payload_buffer: []u8, payload_len: ^int, name: string, host_index: int, visible: bool, active_child: int) -> bool {...}
+append_checkpoint_tool_summary :: proc(payload_buffer: []u8, payload_len: ^int, tool: Trace_Checkpoint_Tool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1636)
 
 Append one tool summary object to the checkpoint payload.
 
@@ -153,7 +142,7 @@ Append one tool summary object to the checkpoint payload.
 append_event_identity_fields :: proc(state: ^core.Trace_State, record: ^Trace_Event_Record, out_buffer: []u8, out_len: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L362)
 
 Append event identity fields shared by all trace records.
 
@@ -174,7 +163,7 @@ Returns:
 append_event_payload_field :: proc(record: ^Trace_Event_Record, out_buffer: []u8, out_len: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L394)
 
 Append an optional payload field for one trace event.
 
@@ -194,7 +183,7 @@ Returns:
 append_json_bool_field :: proc(buffer: []u8, length: ^int, name: string, value: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L249)
 
 Append one JSON boolean field.
 
@@ -215,7 +204,7 @@ Returns:
 append_json_color_field :: proc(buffer: []u8, length: ^int, name: string, value: core.Bridge_Color) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1207)
 
 Append one JSON color array field.
 
@@ -236,7 +225,7 @@ Returns:
 append_json_comma_field :: proc(payload_buffer: []u8, payload_len: ^int, body: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1573)
 
 Append one pre-rendered field body with a leading comma separator.
 
@@ -248,7 +237,7 @@ Append one pre-rendered field body with a leading comma separator.
 append_json_escaped_body :: proc(buffer: []u8, length: ^int, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L190)
 
 Append one JSON string body with escaping, without surrounding quotes.
 
@@ -268,7 +257,7 @@ Returns:
 append_json_number_field :: proc(buffer: []u8, length: ^int, name: string, value: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L280)
 
 Append one JSON numeric field.
 
@@ -281,26 +270,6 @@ Parameters:
 Returns:
 - ok: true when the field fit and was appended.
 
-<a id="symbol-odin-odin-src-trace-procedure-append-json-separator"></a>
-
-### `append_json_separator`
-
-```odin
-append_json_separator :: proc(buffer: []u8, length: ^int, first_field: bool) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L314)
-
-Append a comma when this is not the first JSON field.
-
-Parameters:
-- buffer: Destination byte buffer.
-- length: Current valid length, updated on success.
-- first_field: true before writing the first field.
-
-Returns:
-- ok: true when any separator was appended successfully.
-
 <a id="symbol-odin-odin-src-trace-procedure-append-json-signed-field"></a>
 
 ### `append_json_signed_field`
@@ -309,7 +278,7 @@ Returns:
 append_json_signed_field :: proc(buffer: []u8, length: ^int, name: string, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L260)
 
 Append one signed integer JSON field.
 
@@ -321,7 +290,7 @@ Append one signed integer JSON field.
 append_json_string :: proc(buffer: []u8, length: ^int, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L229)
 
 Append one complete JSON string value with quotes and escaping.
 
@@ -341,7 +310,7 @@ Returns:
 append_json_string_field :: proc(buffer: []u8, length: ^int, name: string, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L300)
 
 Append one JSON string field.
 
@@ -362,7 +331,7 @@ Returns:
 append_json_vector3_field :: proc(buffer: []u8, length: ^int, name: string, value: core.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1181)
 
 Append one JSON vector3 array field.
 
@@ -375,6 +344,26 @@ Parameters:
 Returns:
 - ok: true when the field fit and was appended.
 
+<a id="symbol-odin-odin-src-trace-procedure-append-optional-animation-fields"></a>
+
+### `append_optional_animation_fields`
+
+```odin
+append_optional_animation_fields :: proc(payload_buffer: []u8, payload_len: ^int, event: Trace_Animation_Event) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1141)
+
+Append optional animation payload fields that are present on the event.
+
+Parameters:
+- payload_buffer: Destination byte buffer.
+- payload_len: Current valid length, updated on success.
+- event: Animation event payload source.
+
+Returns:
+- ok: true when all present fields fit and were appended.
+
 <a id="symbol-odin-odin-src-trace-procedure-append-optional-bool-field"></a>
 
 ### `append_optional_bool_field`
@@ -383,7 +372,7 @@ Returns:
 append_optional_bool_field :: proc(payload_buffer: []u8, payload_len: ^int, name: string, value: Maybe(bool)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1252)
 
 Append one optional boolean JSON field.
 
@@ -395,7 +384,7 @@ Append one optional boolean JSON field.
 append_optional_color_field :: proc(payload_buffer: []u8, payload_len: ^int, name: string, value: Maybe(core.Bridge_Color)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1296)
 
 Append one optional color JSON field.
 
@@ -407,7 +396,7 @@ Append one optional color JSON field.
 append_optional_float_field :: proc(payload_buffer: []u8, payload_len: ^int, name: string, value: Maybe(f32)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1280)
 
 Append one optional float JSON field using compact numeric formatting.
 
@@ -419,7 +408,7 @@ Append one optional float JSON field using compact numeric formatting.
 append_optional_int_field :: proc(payload_buffer: []u8, payload_len: ^int, name: string, value: Maybe(int)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1266)
 
 Append one optional integer JSON field.
 
@@ -431,7 +420,7 @@ Append one optional integer JSON field.
 append_optional_separator :: proc(payload_buffer: []u8, payload_len: ^int, present: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1228)
 
 Append one optional JSON field separator and marker when present.
 
@@ -443,7 +432,7 @@ Append one optional JSON field separator and marker when present.
 append_optional_vector_field :: proc(payload_buffer: []u8, payload_len: ^int, name: string, value: Maybe(core.Vector3)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1238)
 
 Append optional vector fields used by point and tool events.
 
@@ -455,7 +444,7 @@ Append optional vector fields used by point and tool events.
 append_point_event_optional_fields :: proc(payload_buffer: []u8, payload_len: ^int, fields: Trace_Point_Event_Fields) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1318)
 
 Append optional point-event fields to one payload buffer.
 
@@ -472,10 +461,10 @@ Returns:
 ### `append_tool_event_optional_fields`
 
 ```odin
-append_tool_event_optional_fields :: proc(payload_buffer: []u8, payload_len: ^int, joint_name: string, position: Maybe(core.Vector3), visible: Maybe(bool), active: Maybe(int)) -> bool {...}
+append_tool_event_optional_fields :: proc(payload_buffer: []u8, payload_len: ^int, fields: Trace_Tool_Event_Fields) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1386)
 
 Append optional tool-event fields to one payload buffer.
 
@@ -490,6 +479,25 @@ Parameters:
 Returns:
 - ok: true when all present optional fields were appended.
 
+<a id="symbol-odin-odin-src-trace-procedure-apply-trace-output-path"></a>
+
+### `apply_trace_output_path`
+
+```odin
+apply_trace_output_path :: proc(state: ^core.Trace_State, path_text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L610)
+
+Apply the optional trace output path, rejecting paths that exceed capacity.
+
+Parameters:
+- state: Trace state block owned by Euclid_General_State.
+- path_text: Requested output path; empty leaves stdout/sink mode unchanged.
+
+Returns:
+- ok: true when the path is absent or was applied.
+
 <a id="symbol-odin-odin-src-trace-procedure-assign-run-id"></a>
 
 ### `assign_run_id`
@@ -498,7 +506,7 @@ Returns:
 assign_run_id :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L539)
 
 Generate a stable per-run identity string for trace correlation.
 
@@ -516,7 +524,7 @@ Returns:
 begin_trace :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L682)
 
 Open the trace destination and write startup lifecycle records.
 
@@ -534,7 +542,7 @@ Returns:
 build_configuration_payload :: proc(state: ^core.Trace_State, out_buffer: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L419)
 
 Build the standard trace.configuration payload body.
 
@@ -554,7 +562,7 @@ Returns:
 category_enabled :: proc(state: ^core.Trace_State, category: Trace_Category) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L149)
 
 Report whether one category is enabled for publication.
 
@@ -565,6 +573,18 @@ Parameters:
 Returns:
 - allowed: true when the category passes filtering.
 
+<a id="symbol-odin-odin-src-trace-procedure-configure-enabled-trace"></a>
+
+### `configure_enabled_trace`
+
+```odin
+configure_enabled_trace :: proc(t: ^testing.T, state: ^app_core.Trace_State, output_path: string, strict: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L41)
+
+Initialize and begin a trace with the given output path and strictness.
+
 <a id="symbol-odin-odin-src-trace-procedure-configure-from-settings"></a>
 
 ### `configure_from_settings`
@@ -573,7 +593,7 @@ Returns:
 configure_from_settings :: proc(state: ^core.Trace_State, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L622)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L635)
 
 Configure trace state from validated command-line settings.
 
@@ -584,24 +604,6 @@ Parameters:
 Returns:
 - ok: true when trace configuration is valid and applied.
 
-<a id="symbol-odin-odin-src-trace-procedure-configured-output-path"></a>
-
-### `configured_output_path`
-
-```odin
-configured_output_path :: proc(config: ^Trace_Configuration) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L128)
-
-Return the configured output path text, or empty when unset.
-
-Parameters:
-- config: Trace configuration to inspect.
-
-Returns:
-- output_path: Current configured path text.
-
 <a id="symbol-odin-odin-src-trace-procedure-copy-trace-text"></a>
 
 ### `copy_trace_text`
@@ -610,7 +612,7 @@ Returns:
 copy_trace_text :: proc(destination: []u8, text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L132)
 
 Copy bounded text into one fixed-capacity trace field.
 
@@ -629,7 +631,7 @@ Returns:
 drain_trace :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L852)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L857)
 
 Drain queued trace records in monotonic sequence order.
 
@@ -639,6 +641,30 @@ Parameters:
 Returns:
 - ok: true when all available records drained successfully.
 
+<a id="symbol-odin-odin-src-trace-procedure-expect-checkpoint-payload-fields"></a>
+
+### `expect_checkpoint_payload_fields`
+
+```odin
+expect_checkpoint_payload_fields :: proc(t: ^testing.T, content: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L378)
+
+Assert the checkpoint snapshot serialized with the expected fields.
+
+<a id="symbol-odin-odin-src-trace-procedure-expect-phase3-payload-fields"></a>
+
+### `expect_phase3_payload_fields`
+
+```odin
+expect_phase3_payload_fields :: proc(t: ^testing.T, content: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L284)
+
+Assert the phase-3 events serialized with the expected payload fields.
+
 <a id="symbol-odin-odin-src-trace-procedure-finish-trace"></a>
 
 ### `finish_trace`
@@ -647,7 +673,7 @@ Returns:
 finish_trace :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L917)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L922)
 
 Finish trace output, emit summary when possible, and close destination.
 
@@ -665,7 +691,7 @@ Returns:
 flush_overflow_notice :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L785)
 
 Emit one overflow summary record when capacity becomes available.
 
@@ -683,7 +709,7 @@ Returns:
 flush_trace :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L896)
 
 Flush any pending trace records and destination buffers.
 
@@ -701,7 +727,7 @@ Returns:
 handle_overflow :: proc(state: ^core.Trace_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L767)
 
 Handle record overflow according to strict/diagnostic policy.
 
@@ -719,7 +745,7 @@ Returns:
 initialize_trace_state :: proc(state: ^core.Trace_State, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1746)
 
 Build one trace module instance from application settings.
 
@@ -738,7 +764,7 @@ Returns:
 is_enabled :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L109)
 
 Report whether trace collection is currently enabled and available.
 
@@ -748,24 +774,6 @@ Parameters:
 Returns:
 - enabled: true when trace events should be recorded.
 
-<a id="symbol-odin-odin-src-trace-procedure-is-invalid"></a>
-
-### `is_invalid`
-
-```odin
-is_invalid :: proc(state: ^core.Trace_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L72)
-
-Report whether strict trace validity has been lost.
-
-Parameters:
-- state: Trace state block owned by Euclid_General_State.
-
-Returns:
-- invalid: true when strict mode detected trace-invalidating loss or failure.
-
 <a id="symbol-odin-odin-src-trace-procedure-json-quote"></a>
 
 ### `json_quote`
@@ -774,7 +782,7 @@ Returns:
 json_quote :: proc(text: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1479)
 
 Render a string as a JSON-quoted value (with surrounding quotes).
 
@@ -786,7 +794,7 @@ Render a string as a JSON-quoted value (with surrounding quotes).
 output_mode_name :: proc(mode: Trace_Output_Mode) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L463)
 
 Convert trace output mode to a stable string token.
 
@@ -804,7 +812,7 @@ Returns:
 parse_semantic_trace_argument :: proc(settings: ^core.Euclid_Run_Settings, arg: string) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L980)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L985)
 
 Validate and apply CLI-provided semantic trace options.
 
@@ -816,6 +824,30 @@ Returns:
 - handled: true when the argument was recognized as semantic trace config.
 - ok: true when recognized arguments were valid.
 
+<a id="symbol-odin-odin-src-trace-procedure-prepare-trace-sandbox"></a>
+
+### `prepare_trace_sandbox`
+
+```odin
+prepare_trace_sandbox :: proc(t: ^testing.T, dir_name: string) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L21)
+
+Create a clean per-test trace sandbox directory under the OS temp directory.
+
+<a id="symbol-odin-odin-src-trace-procedure-read-text-file"></a>
+
+### `read_text_file`
+
+```odin
+read_text_file :: proc(t: ^testing.T, path: string) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L34)
+
+Read a file's full contents as a string.
+
 <a id="symbol-odin-odin-src-trace-procedure-record-animation-event"></a>
 
 ### `record_animation_event`
@@ -824,7 +856,7 @@ Returns:
 record_animation_event :: proc(state: ^core.Trace_State, event_name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1075)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1050)
 
 Record one animation lifecycle event.
 
@@ -840,10 +872,10 @@ Returns:
 ### `record_animation_event_ex`
 
 ```odin
-record_animation_event_ex :: proc(state: ^core.Trace_State, event_name: string, animation_generation: u64, animation_tick: u64, animation_id: string, reason: string) -> bool {...}
+record_animation_event_ex :: proc(state: ^core.Trace_State, event_name: string, event: Trace_Animation_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1108)
 
 Record one animation lifecycle event with structured payload fields.
 
@@ -866,7 +898,7 @@ Returns:
 record_checkpoint_snapshot :: proc(state: ^core.Trace_State, snapshot: ^core.Trace_Checkpoint_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1700)
 
 Record one canonical checkpoint snapshot captured after the deterministic worker join.
 
@@ -885,7 +917,7 @@ Returns:
 record_constraint_solve_summary :: proc(state: ^core.Trace_State, fixed_step: u64, simulation_time: f32, active_constraints: int, next_constraint_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1499)
 
 Record one post-solve constraint summary at a stable fixed-step boundary.
 
@@ -907,7 +939,7 @@ Returns:
 record_event :: proc(state: ^core.Trace_State, category: Trace_Category, event_name: string, payload_json: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L727)
 
 Reserve and enqueue one trace event record.
 
@@ -928,7 +960,7 @@ Returns:
 record_finish_summary :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L948)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L953)
 
 Build and enqueue the terminal trace.finished summary event.
 
@@ -943,10 +975,10 @@ Returns:
 ### `record_particles_emitted`
 
 ```odin
-record_particles_emitted :: proc(state: ^core.Trace_State, kind: string, layer: string, count: int, source: core.Vector3, color: core.Bridge_Color) -> bool {...}
+record_particles_emitted :: proc(state: ^core.Trace_State, emission: Trace_Particle_Emission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1451)
 
 Record one summarized particle emission event.
 
@@ -961,6 +993,18 @@ Parameters:
 Returns:
 - ok: true when the event was queued.
 
+<a id="symbol-odin-odin-src-trace-procedure-record-phase3-events"></a>
+
+### `record_phase3_events`
+
+```odin
+record_phase3_events :: proc(t: ^testing.T, state: ^app_core.Trace_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L252)
+
+Record the phase-3 geometry, tool, particle, and constraint events.
+
 <a id="symbol-odin-odin-src-trace-procedure-record-point-event"></a>
 
 ### `record_point_event`
@@ -969,7 +1013,7 @@ Returns:
 record_point_event :: proc(state: ^core.Trace_State, event_name: string, index: int, fields: Trace_Point_Event_Fields) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1352)
 
 Record one committed point state transition.
 
@@ -995,7 +1039,7 @@ Returns:
 record_runtime_event :: proc(state: ^core.Trace_State, event_name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1038)
 
 Record one runtime lifecycle event.
 
@@ -1014,7 +1058,7 @@ Returns:
 record_runtime_event_ex :: proc(state: ^core.Trace_State, event_name: string, runtime_generation: u64, reload_state: int, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1090)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1065)
 
 Record one runtime lifecycle event with structured payload fields.
 
@@ -1033,10 +1077,10 @@ Returns:
 ### `record_tool_event`
 
 ```odin
-record_tool_event :: proc(state: ^core.Trace_State, event_name: string, tool_name: string, joint_name: string, position: Maybe(core.Vector3), visible: Maybe(bool), active: Maybe(int)) -> bool {...}
+record_tool_event :: proc(state: ^core.Trace_State, event_name: string, tool_name: string, fields: Trace_Tool_Event_Fields) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1418)
 
 Record one committed tool state transition.
 
@@ -1052,24 +1096,6 @@ Parameters:
 Returns:
 - ok: true when the event was queued.
 
-<a id="symbol-odin-odin-src-trace-procedure-release-trace-temp-allocations"></a>
-
-### `release_trace_temp_allocations`
-
-```odin
-release_trace_temp_allocations :: proc() {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1032)
-
-Free temporary allocations accumulated while parsing trace configuration.
-
-Parameters:
-- none.
-
-Returns:
-- none.
-
 <a id="symbol-odin-odin-src-trace-procedure-reset-runtime-state"></a>
 
 ### `reset_runtime_state`
@@ -1078,7 +1104,7 @@ Returns:
 reset_runtime_state :: proc(state: ^core.Trace_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L517)
 
 Reset trace runtime counters and buffers without changing configuration.
 
@@ -1096,7 +1122,7 @@ Returns:
 resolve_categories :: proc(categories_text: string) -> (: Trace_Category_Set, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L570)
 
 Resolve effective category set from optional CLI selection text.
 
@@ -1107,6 +1133,54 @@ Returns:
 - categories: Parsed category set.
 - ok: true when text was valid.
 
+<a id="symbol-odin-odin-src-trace-procedure-seed-checkpoint-points"></a>
+
+### `seed_checkpoint_points`
+
+```odin
+seed_checkpoint_points :: proc(snapshot: ^app_core.Trace_Checkpoint_Snapshot) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L326)
+
+Seed the two checkpoint points on the snapshot.
+
+<a id="symbol-odin-odin-src-trace-procedure-seed-checkpoint-snapshot"></a>
+
+### `seed_checkpoint_snapshot`
+
+```odin
+seed_checkpoint_snapshot :: proc() -> app_core.Trace_Checkpoint_Snapshot {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L349)
+
+Build the bounded post-join checkpoint snapshot used by the test.
+
+<a id="symbol-odin-odin-src-trace-procedure-semantic-trace-argument-parsing-accepts-supported-forms"></a>
+
+### `semantic_trace_argument_parsing_accepts_supported_forms`
+
+```odin
+semantic_trace_argument_parsing_accepts_supported_forms :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L56)
+
+Verify the semantic-trace argument parser accepts the supported flag forms.
+
+<a id="symbol-odin-odin-src-trace-procedure-semantic-trace-argument-parsing-rejects-unknown-categories"></a>
+
+### `semantic_trace_argument_parsing_rejects_unknown_categories`
+
+```odin
+semantic_trace_argument_parsing_rejects_unknown_categories :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L86)
+
+Verify the semantic-trace argument parser rejects unknown categories.
+
 <a id="symbol-odin-odin-src-trace-procedure-serialize-event-record"></a>
 
 ### `serialize_event_record`
@@ -1115,7 +1189,7 @@ Returns:
 serialize_event_record :: proc(state: ^core.Trace_State, record: ^Trace_Event_Record, out_buffer: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L320)
 
 Serialize one trace event envelope and payload into JSONL bytes.
 
@@ -1128,24 +1202,29 @@ Returns:
 - out_len: Number of bytes written.
 - ok: true when serialization succeeded and fit in capacity.
 
-<a id="symbol-odin-odin-src-trace-procedure-set-output-path"></a>
+<a id="symbol-odin-odin-src-trace-procedure-set-trace-record-text"></a>
 
-### `set_output_path`
+### `set_trace_record_text`
 
 ```odin
-set_output_path :: proc(config: ^Trace_Configuration, output_path: string) -> bool {...}
+set_trace_record_text :: proc(destination: []u8, text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L16)
 
-Assign a bounded output path into trace configuration.
+Copy text into a fixed record buffer and return the written length.
 
-Parameters:
-- config: Trace configuration to update.
-- output_path: Candidate output path text.
+<a id="symbol-odin-odin-src-trace-procedure-set-trace-run-id"></a>
 
-Returns:
-- ok: true when the path was accepted into bounded storage.
+### `set_trace_run_id`
+
+```odin
+set_trace_run_id :: proc(state: ^app_core.Trace_State, run_id: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L11)
+
+Set the trace run id from a string.
 
 <a id="symbol-odin-odin-src-trace-procedure-should-fail-process"></a>
 
@@ -1155,7 +1234,7 @@ Returns:
 should_fail_process :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1021)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1026)
 
 Report whether strict-mode invalid state should fail the process.
 
@@ -1173,7 +1252,7 @@ Returns:
 shutdown_trace_and_exit_code :: proc(state: ^core.Trace_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L1759)
 
 Ensure trace shutdown and strict failure are reported before process exit.
 
@@ -1191,7 +1270,7 @@ Returns:
 state_is_valid :: proc(state: ^core.Trace_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L120)
 
 Report whether trace state is present and currently valid.
 
@@ -1209,7 +1288,7 @@ Returns:
 trace_category_for_token :: proc(token: string) -> (: core.Trace_Category, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L552)
 
 Look up one CLI category token, returning false when unrecognized.
 
@@ -1221,7 +1300,7 @@ Look up one CLI category token, returning false when unrecognized.
 trace_category_mask :: proc(categories: Trace_Category_Set) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L484)
 
 Convert the active category set into a stable integer mask for diagnostics.
 
@@ -1231,23 +1310,101 @@ Parameters:
 Returns:
 - mask: Integer mask with one bit per enabled category.
 
-<a id="symbol-odin-odin-src-trace-procedure-trace-counters"></a>
+<a id="symbol-odin-odin-src-trace-procedure-trace-checkpoint-snapshot-serializes-bounded-post-join-state"></a>
 
-### `trace_counters`
+### `trace_checkpoint_snapshot_serializes_bounded_post_join_state`
 
 ```odin
-trace_counters :: proc(state: ^core.Trace_State) -> core.Trace_Counters {...}
+trace_checkpoint_snapshot_serializes_bounded_post_join_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1043)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L406)
 
-Report trace state counters for diagnostics.
+Verify a checkpoint snapshot serializes the bounded post-join state.
 
-Parameters:
-- state: Trace state block owned by Euclid_General_State.
+<a id="symbol-odin-odin-src-trace-procedure-trace-disabled-state-is-inert-and-does-not-emit"></a>
 
-Returns:
-- counters: Snapshot of emitted and dropped counts.
+### `trace_disabled_state_is_inert_and_does_not_emit`
+
+```odin
+trace_disabled_state_is_inert_and_does_not_emit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L197)
+
+Verify a disabled trace is inert and emits no records.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-file-lifecycle-writes-started-config-and-finished-records"></a>
+
+### `trace_file_lifecycle_writes_started_config_and_finished_records`
+
+```odin
+trace_file_lifecycle_writes_started_config_and_finished_records :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L169)
+
+Verify the file lifecycle writes started, configuration, and finished records.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-json-serialization-escapes-strings-and-writes-envelope"></a>
+
+### `trace_json_serialization_escapes_strings_and_writes_envelope`
+
+```odin
+trace_json_serialization_escapes_strings_and_writes_envelope :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L97)
+
+Verify trace JSON serialization escapes strings and writes the envelope.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-phase2-structured-events-include-expected-payload-fields"></a>
+
+### `trace_phase2_structured_events_include_expected_payload_fields`
+
+```odin
+trace_phase2_structured_events_include_expected_payload_fields :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L213)
+
+Verify the phase-2 structured events include the expected payload fields.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-phase3-summary-events-include-geometry-tool-and-particle-payloads"></a>
+
+### `trace_phase3_summary_events_include_geometry_tool_and_particle_payloads`
+
+```odin
+trace_phase3_summary_events_include_geometry_tool_and_particle_payloads :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L304)
+
+Verify the phase-3 summary events include geometry, tool, and particle payloads.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-ring-wraps-and-preserves-monotonic-sequence-order"></a>
+
+### `trace_ring_wraps_and_preserves_monotonic_sequence_order`
+
+```odin
+trace_ring_wraps_and_preserves_monotonic_sequence_order :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L123)
+
+Verify the trace ring wraps while preserving monotonic sequence order.
+
+<a id="symbol-odin-odin-src-trace-procedure-trace-strict-overflow-marks-state-invalid"></a>
+
+### `trace_strict_overflow_marks_state_invalid`
+
+```odin
+trace_strict_overflow_marks_state_invalid :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace_tests.odin#L148)
+
+Verify a strict trace overflow marks the state invalid.
 
 <a id="symbol-odin-odin-src-trace-procedure-write-trace-line"></a>
 
@@ -1257,7 +1414,7 @@ Returns:
 write_trace_line :: proc(state: ^core.Trace_State, line: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L814)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L819)
 
 Write one serialized JSONL line to the configured trace destination.
 
@@ -1278,7 +1435,7 @@ Returns:
 Trace_Category_Token :: struct {name: string, category: core.Trace_Category}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L31)
 
 One CLI category token mapped to its trace category.
 
@@ -1290,7 +1447,7 @@ One CLI category token mapped to its trace category.
 Trace_Point_Event_Fields :: struct {from_position: Maybe(core.Vector3), to_position: Maybe(core.Vector3), visible: Maybe(bool), brush_size: Maybe(f32), offset: Maybe(f32), color: Maybe(core.Bridge_Color)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/2c6af7ee11c4ece3712f677c3632ca5ac7e85e4c/src/trace/trace.odin#L1332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/trace/trace.odin#L49)
 
 Append optional point-event fields to one payload buffer.
 
