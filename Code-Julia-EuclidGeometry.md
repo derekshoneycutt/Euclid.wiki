@@ -30,7 +30,7 @@ implementation instead of duplicating geometry math.
 
 ## Source Files
 
-- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl)
+- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl)
 
 ## Functions
 
@@ -47,7 +47,7 @@ circle_circle_intersections_xy(
     atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L136)
 
     circle_circle_intersections_xy(center1, radius1, center2, radius2; atol=1f-5)
 
@@ -73,7 +73,7 @@ circle_line_intersections_xy(
     atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L77)
 
     circle_line_intersections_xy(line_a, line_b, center, radius; atol=1f-5)
 
@@ -100,7 +100,7 @@ line_intersection_3d(
     atol::Real=1f-4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L207)
 
     line_intersection_3d(a1, a2, b1, b2; atol=1f-4)
 
@@ -126,7 +126,7 @@ marker_geometry(
     prev::Vector{Float32}, curr::Vector{Float32}, nxt::Vector{Float32}, radius)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L23)
 
 Generate marker geometry information from vector information
 
@@ -138,7 +138,7 @@ Generate marker geometry information from vector information
 reflect_about_axis_x_half(point::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L50)
 
 Reflect a point around the x axis half
 
@@ -150,7 +150,7 @@ Reflect a point around the x axis half
 vec3_xy(x::Real, y::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L63)
 
 Build a z-zero 3D vector from x and y components.
 
@@ -162,6 +162,6 @@ Build a z-zero 3D vector from x and y components.
 xy_components(v::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/geometry.jl#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/geometry.jl#L55)
 
 Return the x and y components of a vector, requiring at least two.

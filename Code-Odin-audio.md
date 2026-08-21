@@ -2,11 +2,11 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin)
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5
 CHALK_LOWER_TURN_MIN_PERCENT :: 24
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L21)
 
 Keep lower and upper turnarounds in separate portions of the steady scrape.
 Choosing a new point after each pass varies the traversal length without
@@ -34,7 +34,7 @@ jumping between unrelated samples in the middle of a pass.
 advance_chalk_hit :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L206)
 
 Read the next sample from the recording's contact transient.
 
@@ -50,7 +50,7 @@ Notes:
 advance_chalk_texture :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L180)
 
 Read the next adjacent drag sample and advance the wandering playback head.
 
@@ -68,7 +68,7 @@ Notes:
 choose_chalk_turnaround :: proc(runtime: ^Chalk_Audio_Runtime, minimum_percent, maximum_percent: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L36)
 
 Choose a quiet sample near a random point in one turnaround band.
 
@@ -84,7 +84,7 @@ Notes:
 init_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime, texture_path: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L66)
 
 Load the chalk reference, initialize its stream, and start playback.
 
@@ -101,7 +101,7 @@ Notes:
 register_compass_tip1_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L127)
 
 Record whether the first compass tip is touching the drawing plane.
 
@@ -116,7 +116,7 @@ Notes:
 register_compass_tip2_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L138)
 
 Record whether the second compass tip is touching the drawing plane.
 
@@ -131,7 +131,7 @@ Notes:
 register_pen_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L116)
 
 Record whether the pen tip is touching the drawing plane.
 
@@ -146,7 +146,7 @@ Notes:
 register_tip_contact :: proc(runtime: ^Chalk_Audio_Runtime, is_floor_contact: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L162)
 
 Mark drawing contact for the current frame.
 
@@ -161,7 +161,7 @@ Notes:
 shutdown_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L99)
 
 Tear down the chalk stream and clear its initialized state.
 
@@ -179,7 +179,7 @@ Notes:
 trigger_hit_sound :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L149)
 
 Start the reference recording's chalk-contact transient.
 
@@ -194,7 +194,7 @@ Notes:
 update_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/audio/chalk.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L226)
 
 Drain processed audio buffers and write the next chalk synth frame.
 

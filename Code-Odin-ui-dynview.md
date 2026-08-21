@@ -2,13 +2,13 @@
 
 # Odin Package `ui_dynview`
 
-Source: [`src/view/ui/dynview`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview)
+Source: [`src/view/ui/dynview`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview)
 
 ## Source Files
 
-- [`src/view/ui/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin)
-- [`src/view/ui/dynview/flow.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin)
-- [`src/view/ui/dynview/layout_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin)
+- [`src/view/ui/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin)
+- [`src/view/ui/dynview/flow.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin)
+- [`src/view/ui/dynview/layout_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin)
 
 ## Constants
 
@@ -20,7 +20,7 @@ Source: [`src/view/ui/dynview`](https://github.com/derekshoneycutt/Euclid/blob/c
 DELIMITER_LINE_HANDLERS :: [dynview.Dynview_Delimiter_Family]Delimiter_Line_Handler{.None = nil, .Paren = nil, .Bracket = draw_delimiter_bracket, .Brace = nil, .Vert = draw_delimiter_vert, .Double_Vert = draw_delimiter_double_vert, .Ceil = draw_delimiter_bracket, .Floor = draw_delimiter_bracket, .Angle = draw_delimiter_angle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L197)
 
 Line-renderers indexed by delimiter family; nil means the family needs a
 curved renderer or the text fallback instead of a line fast path.
@@ -33,7 +33,7 @@ curved renderer or the text fallback instead of a line fast path.
 Delimiter_Line_Handler :: #type proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, family: dynview.Dynview_Delimiter_Family)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L190)
 
 Uniform handler shape for line-only delimiter family renderers.
 
@@ -45,7 +45,7 @@ Uniform handler shape for line-only delimiter family renderers.
 FLOW_COMMAND_HANDLERS :: [core.Dynview_Command_Kind]Flow_Command_Handler{.Begin_Block = nil, .End_Block = nil, .Copyable_Text_Run = nil, .Line_Break = nil, .Divider = nil, .Text_Run = consume_text_based_command, .Math_Glyph_Run = consume_text_based_command, .Math_Block = consume_text_based_command, .Script_Attach = consume_text_based_command, .Frac = consume_text_based_command, .Stretch_Delimiter = consume_text_based_command, .Matrix = consume_text_based_command, .Large_Op = consume_large_op_command, .Accent_Bar = consume_text_based_command, .Radical_Bar = consume_text_based_command, .Inline_Line = flow_handle_inline_line, .Inline_Box = flow_handle_inline_box, .Inline_Circle = flow_handle_inline_circle, .Inline_Filled_Box = flow_handle_inline_filled_box, .Inline_Filled_Circle = flow_handle_inline_filled_circle, .Inline_Pie_Section = flow_handle_inline_pie_section, .Inline_Perpendicular = flow_handle_inline_perpendicular, .Inline_Triangle = flow_handle_inline_triangle, .Inline_Pentagon = flow_handle_inline_pentagon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L22)
 
 Dispatch table mapping each dynview command kind to its flow handler.
 Kinds with no flow behavior (blocks, copyable text, line-break) map to nil.
@@ -58,7 +58,7 @@ Kinds with no flow behavior (blocks, copyable text, line-break) map to nil.
 Flow_Command_Handler :: #type proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L13)
 
 Uniform handler shape for one flow command; the style is resolved by the caller.
 Handlers that do not need the command buffer receive nil for it.
@@ -73,7 +73,7 @@ Handlers that do not need the command buffer receive nil for it.
 build_stretch_delimiter_geometry :: proc(params: Stretch_Delimiter_Glyph_Params, width: f32) -> Stretch_Delimiter_Glyph_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L676)
 
 Build the common geometry frame consumed by every delimiter family renderer.
 Converts baseline/ascent/descent metrics into top/bottom extents, derives a
@@ -87,7 +87,7 @@ stable stroke thickness, and records side orientation for mirroring logic.
 cached_item_resolve_text :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x: f32) -> (: Cached_Item_Text, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1323)
 
 Resolve the text payload, font, and centered draw-x for one cached text item.
 
@@ -103,7 +103,7 @@ Returns:
 command_draw_color :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L153)
 
 Resolve draw color using command brush override with style fallback.
 
@@ -115,7 +115,7 @@ Resolve draw color using command brush override with style fallback.
 consume_large_op_command :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L916)
 
  Consume a large op command for the given flow
 
@@ -127,7 +127,7 @@ consume_large_op_command :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynvie
 consume_text_based_command :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L900)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L900)
 
  Consume a text based command for the given flow
 
@@ -139,7 +139,7 @@ consume_text_based_command :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynv
 draw_brace_curves :: proc(geom: Stretch_Delimiter_Glyph_Geometry, cg: Brace_Control_Geometry, seg: Cubic_Segment_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L839)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L839)
 
 Draw the four quarter-turn cubic segments (two hooks, two cusps) of a brace.
 
@@ -157,7 +157,7 @@ stems absorb any extra height, matching how TeX stretches braces.
 draw_brace_stem :: proc(geom: Stretch_Delimiter_Glyph_Geometry, stem_x, stem_len: f32, stem: Brace_Stem) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L813)
 
 Draw one vertical stem run of a stretched brace when the stem is long enough.
 
@@ -169,7 +169,7 @@ Draw one vertical stem run of a stretched brace when the stem is long enough.
 draw_cached_inline_advanced_item :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1607)
 
 Draw one cached advanced inline shape item.
 
@@ -181,7 +181,7 @@ Draw one cached advanced inline shape item.
 draw_cached_inline_basic_item :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1482)
 
 Draw one cached inline shape item.
 
@@ -193,7 +193,7 @@ Draw one cached inline shape item.
 draw_cached_inline_filled_item :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1508)
 
 Draw one cached filled inline shape item.
 
@@ -205,7 +205,7 @@ Draw one cached filled inline shape item.
 draw_cached_inline_item :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1634)
 
 Draw one cached inline shape item.
 
@@ -217,7 +217,7 @@ Draw one cached inline shape item.
 draw_cached_layout :: proc(ctx: Layout_Draw_Context, scroll_y, text_padding: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1684)
 
 Draw the canonical layout cache using explicit per-line baselines and offsets.
 
@@ -229,7 +229,7 @@ Draw the canonical layout cache using explicit per-line baselines and offsets.
 draw_cached_line :: proc(ctx: Layout_Draw_Context, line: core.Dynview_Layout_Line, line_top, text_padding: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1654)
 
 Draw one cached layout line and all its items.
 
@@ -241,7 +241,7 @@ Draw one cached layout line and all its items.
 draw_cached_text_item :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1400)
 
 Draw one cached text item.
 
@@ -253,7 +253,7 @@ Draw one cached text item.
 draw_cached_text_item_dispatch :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, resolved: Cached_Item_Text, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1368)
 
 Dispatch one resolved cached text item to its kind-specific renderer.
 
@@ -265,7 +265,7 @@ Dispatch one resolved cached text item to its kind-specific renderer.
 draw_delimiter_angle :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, family: dynview.Dynview_Delimiter_Family) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L749)
 
 Render an angle bracket as two rails meeting at an apex on the glyph midline.
 
@@ -277,7 +277,7 @@ Render an angle bracket as two rails meeting at an apex on the glyph midline.
 draw_delimiter_bracket :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, family: dynview.Dynview_Delimiter_Family) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L725)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L725)
 
 Render a bracket/ceil/floor as a vertical stem plus optional top/bottom hooks.
 Ceil omits the bottom hook; Floor omits the top hook.
@@ -290,7 +290,7 @@ Ceil omits the bottom hook; Floor omits the top hook.
 draw_delimiter_double_vert :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, family: dynview.Dynview_Delimiter_Family) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L708)
 
 Render a double vertical bar as two lanes centered in the glyph frame.
 
@@ -302,7 +302,7 @@ Render a double vertical bar as two lanes centered in the glyph frame.
 draw_delimiter_vert :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, family: dynview.Dynview_Delimiter_Family) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L696)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L696)
 
 Render a single vertical bar centered in the glyph frame.
 
@@ -314,7 +314,7 @@ Render a single vertical bar centered in the glyph frame.
 draw_filled_pie_section :: proc(center: rl.Vector2, radius: f32, start_degrees, end_degrees: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L252)
 
 Draw a filled pie section using a deterministic triangle fan.
 
@@ -326,7 +326,7 @@ Draw a filled pie section using a deterministic triangle fan.
 draw_flow_inline_circle :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context, frame: Flow_Atom_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L652)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L652)
 
 Draw one inline circle outline within an atom frame.
 
@@ -338,7 +338,7 @@ Draw one inline circle outline within an atom frame.
 draw_flow_inline_filled_circle :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context, frame: Flow_Atom_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L729)
 
 Draw one filled inline circle within an atom frame, with optional outline.
 
@@ -350,7 +350,7 @@ Draw one filled inline circle within an atom frame, with optional outline.
 draw_flow_inline_pie_section :: proc(cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context, frame: Flow_Atom_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L771)
 
 Draw one inline pie-section wedge within an atom frame.
 
@@ -362,7 +362,7 @@ Draw one inline pie-section wedge within an atom frame.
 draw_inline_box_outline :: proc(item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1443)
 
 Draw one inline box outline with per-edge colors.
 
@@ -374,7 +374,7 @@ Draw one inline box outline with per-edge colors.
 draw_inline_circle_outline :: proc(item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1464)
 
 Draw one inline circle outline with optional inner stroke.
 
@@ -386,7 +386,7 @@ Draw one inline circle outline with optional inner stroke.
 draw_inline_pentagon_item :: proc(item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1587)
 
 Draw one inline pentagon atom with optional fill and per-edge colors.
 
@@ -398,7 +398,7 @@ Draw one inline pentagon atom with optional fill and per-edge colors.
 draw_inline_pie_section_item :: proc(style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1544)
 
 Draw one inline pie-section atom, filled or outline-only.
 
@@ -410,7 +410,7 @@ Draw one inline pie-section atom, filled or outline-only.
 draw_inline_triangle_item :: proc(item: core.Dynview_Layout_Item, item_x, item_y: f32, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1569)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1569)
 
 Draw one inline triangle atom with optional fill and per-edge colors.
 
@@ -422,7 +422,7 @@ Draw one inline triangle atom with optional fill and per-edge colors.
 draw_large_op_recursive_item :: proc(d: Math_Item_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1297)
 
 Draw one display-style large operator with stacked limits above and below.
 
@@ -434,7 +434,7 @@ Draw one display-style large operator with stacked limits above and below.
 draw_math_block_item :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, item_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L257)
 
 Draw one cached math-block item from its precomputed program slot.
 
@@ -446,7 +446,7 @@ Draw one cached math-block item from its precomputed program slot.
 draw_math_program_at :: proc(ctx: Layout_Draw_Context, program: core.Dynview_Math_Program, position: Program_Draw_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L99)
 
 Draw one measured child math program with a shared baseline.
 
@@ -458,7 +458,7 @@ Draw one measured child math program with a shared baseline.
 draw_matrix_cell :: proc(ctx: Layout_Draw_Context, cell_program: ^core.Dynview_Math_Program, cell_index: int, cell_item: core.Dynview_Layout_Item, position: Program_Draw_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1122)
 
 Draw one matrix cell at its aligned position within the grid.
 
@@ -470,7 +470,7 @@ Draw one matrix cell at its aligned position within the grid.
 draw_matrix_cells :: proc(d: Matrix_Cell_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1145)
 
 Draw every measured matrix cell at its aligned position.
 
@@ -482,7 +482,7 @@ Draw every measured matrix cell at its aligned position.
 draw_normalized_cubic_segment :: proc(geom: Stretch_Delimiter_Glyph_Geometry, seg: Cubic_Segment_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L640)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L640)
 
 Draw one normalized cubic Bezier segment as line samples in pixel space.
 Control points are in [0,1] glyph coordinates; right delimiters mirror x
@@ -496,7 +496,7 @@ so family geometry is authored once for the left-hand form.
 draw_pentagon_shape :: proc(rect: rl.Rectangle, filled: bool, colors: Pentagon_Colors, stroke: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L342)
 
 Draw one pentagon shape with optional fill and per-edge colors.
 
@@ -508,7 +508,7 @@ Draw one pentagon shape with optional fill and per-edge colors.
 draw_perpendicular_shape :: proc(rect: rl.Rectangle, stroke: f32, colors: Perpendicular_Colors) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L306)
 
 Draw one perpendicular shape with the primary line on the bottom edge.
 
@@ -520,7 +520,7 @@ Draw one perpendicular shape with the primary line on the bottom edge.
 draw_pie_section_outline :: proc(center: rl.Vector2, radius: f32, start_degrees, end_degrees: f32, style: Pie_Section_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L276)
 
 Draw one pie-section outline with arc and radial edges.
 
@@ -532,7 +532,7 @@ Draw one pie-section outline with arc and radial edges.
 draw_radical_hook :: proc(g: Radical_Bar_Geometry, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L336)
 
 Draw the radical hook stroke (flag, low, rise, high, into the bar).
 
@@ -544,7 +544,7 @@ Draw the radical hook stroke (flag, low, rise, high, into the bar).
 draw_radical_index_text :: proc(layout: Radical_Layout, index_text: string, script_style: Dynview_Text_Style, script_font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L350)
 
 Draw the optional radical index text left of the hook.
 
@@ -556,7 +556,7 @@ Draw the optional radical index text left of the hook.
 draw_recursive_accent_item :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L280)
 
 Draw one recursive accent wrapper by drawing the child math program first, then the line.
 
@@ -568,7 +568,7 @@ Draw one recursive accent wrapper by drawing the child math program first, then 
 draw_recursive_fraction_item :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L598)
 
 Draw one recursive fraction with centered numerator/denominator and center divider.
 
@@ -580,7 +580,7 @@ Draw one recursive fraction with centered numerator/denominator and center divid
 draw_recursive_matrix_item :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1091)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1091)
 
 Draw one recursive matrix wrapper by centering cells per column and baselining per row.
 
@@ -592,7 +592,7 @@ Draw one recursive matrix wrapper by centering cells per column and baselining p
 draw_recursive_radical_item :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L420)
 
 Draw one recursive radical wrapper by drawing the child math program first, then index and radical stroke.
 
@@ -604,7 +604,7 @@ Draw one recursive radical wrapper by drawing the child math program first, then
 draw_recursive_script_attach_item :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L541)
 
 Draw one recursive ScriptAttach wrapper by drawing a child program and script text.
 
@@ -616,7 +616,7 @@ Draw one recursive ScriptAttach wrapper by drawing a child program and script te
 draw_recursive_stretch_delimiter_item :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, draw_x, item_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1008)
 
 Draw one recursive stretch-delimiter wrapper around optional child content.
 Left delimiter, child program, and right delimiter are laid out in-order
@@ -630,7 +630,7 @@ using runtime stretch metrics so both delimiters share the same baseline.
 draw_recursive_structured_item :: proc(d: Math_Item_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1211)
 
 Draw one recursive structured math item variant routed by layout item kind.
 
@@ -642,7 +642,7 @@ Draw one recursive structured math item variant routed by layout item kind.
 draw_scratchpad_fallback_text :: proc(fallback: Fallback_Text_Content, params: Scratchpad_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L51)
 
 Draw the fallback plain-text content for one scratchpad pass.
 
@@ -654,7 +654,7 @@ Draw the fallback plain-text content for one scratchpad pass.
 draw_scratchpad_styled_or_fallback :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, fallback: Fallback_Text_Content, params: Scratchpad_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L68)
 
 Draw style-aware dynview content, falling back to plain wrapped text when unavailable.
 
@@ -666,7 +666,7 @@ Draw style-aware dynview content, falling back to plain wrapped text when unavai
 draw_script_attach_scripts :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, script: Script_Attach_Style, child_width: f32, position: Program_Draw_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L504)
 
 Draw the superscript and subscript text for one script-attach item.
 
@@ -678,7 +678,7 @@ Draw the superscript and subscript text for one script-attach item.
 draw_stretch_delimiter_brace :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry, font_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L886)
 
 Render stretched braces from four cubic turns plus two optional stem runs.
 Corner radius is kept stable while extra height stretches only the stems,
@@ -692,7 +692,7 @@ which prevents braces from becoming pointy or overly flat at large sizes.
 draw_stretch_delimiter_glyph :: proc(params: Stretch_Delimiter_Glyph_Params) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L945)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L945)
 
 Draw one stretched delimiter and return its advance width.
 Dispatch order is deliberate: line-family fast path, curved family renderer,
@@ -706,7 +706,7 @@ then baseline-aligned text fallback when no procedural path applies.
 draw_stretch_delimiter_line_family :: proc(style: Dynview_Text_Style, family: dynview.Dynview_Delimiter_Family, geom: Stretch_Delimiter_Glyph_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L770)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L770)
 
 Render line-only delimiter families (no sampled curves or cubic segments).
 Returns true when this proc handled the family so callers can short-circuit
@@ -720,7 +720,7 @@ curved renderers and fallback glyph paths.
 draw_stretch_delimiter_paren :: proc(style: Dynview_Text_Style, geom: Stretch_Delimiter_Glyph_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L788)
 
 Render stretched parentheses from a sinusoidal side profile.
 The right side mirrors the same profile so both sides remain symmetric and
@@ -734,7 +734,7 @@ visually consistent across changing content heights.
 draw_stretch_delimiter_text_fallback :: proc(params: Stretch_Delimiter_Glyph_Params, width: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L922)
 
 Draw a font glyph fallback when no procedural family renderer is used.
 The fallback scales with content height while preserving baseline alignment
@@ -748,7 +748,7 @@ so mixed text/math lines remain vertically coherent.
 draw_text_run_item :: proc(params: Text_Run_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1414)
 
 Draw one cached text-run item with optional underline.
 
@@ -760,7 +760,7 @@ Draw one cached text-run item with optional underline.
 draw_triangle_shape :: proc(rect: rl.Rectangle, filled: bool, colors: Triangle_Colors, stroke: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L321)
 
 Draw one triangle shape with optional fill and per-edge colors.
 
@@ -772,7 +772,7 @@ Draw one triangle shape with optional fill and per-edge colors.
 flow_consume_inline_box :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L587)
 
 Consume one inline-box atom in flow layout, optionally drawing it.
 
@@ -784,7 +784,7 @@ Consume one inline-box atom in flow layout, optionally drawing it.
 flow_consume_inline_circle :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L682)
 
 Consume one inline-circle atom in flow layout, optionally drawing it.
 
@@ -796,7 +796,7 @@ Consume one inline-circle atom in flow layout, optionally drawing it.
 flow_consume_inline_filled_box :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L703)
 
 Consume one filled inline-box atom in flow layout, optionally drawing it.
 
@@ -808,7 +808,7 @@ Consume one filled inline-box atom in flow layout, optionally drawing it.
 flow_consume_inline_filled_circle :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L750)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L750)
 
 Consume one filled inline-circle atom in flow layout, optionally drawing it.
 
@@ -820,7 +820,7 @@ Consume one filled inline-circle atom in flow layout, optionally drawing it.
 flow_consume_inline_line :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L558)
 
 Consume one inline-line atom in flow layout, optionally drawing it.
 
@@ -832,7 +832,7 @@ Consume one inline-line atom in flow layout, optionally drawing it.
 flow_consume_inline_pentagon :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L874)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L874)
 
 Consume one inline-pentagon atom in flow layout, optionally drawing it.
 
@@ -844,7 +844,7 @@ Consume one inline-pentagon atom in flow layout, optionally drawing it.
 flow_consume_inline_perpendicular :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L831)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L831)
 
 Consume one inline-perpendicular atom in flow layout, optionally drawing it.
 
@@ -856,7 +856,7 @@ Consume one inline-perpendicular atom in flow layout, optionally drawing it.
 flow_consume_inline_pie_section :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L810)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L810)
 
 Consume one inline pie-section atom in flow layout, optionally drawing it.
 
@@ -868,7 +868,7 @@ Consume one inline pie-section atom in flow layout, optionally drawing it.
 flow_consume_inline_triangle :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L850)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L850)
 
 Consume one inline-triangle atom in flow layout, optionally drawing it.
 
@@ -880,7 +880,7 @@ Consume one inline-triangle atom in flow layout, optionally drawing it.
 flow_consume_text_run :: proc(flow: ^Dynview_Flow_State, text: string, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L423)
 
 Consume one text run in flow layout, optionally drawing each wrapped segment.
 
@@ -892,7 +892,7 @@ Consume one text run in flow layout, optionally drawing each wrapped segment.
 flow_consume_text_span :: proc(flow: ^Dynview_Flow_State, text: string, span: dynview.Wrapped_Text_Span, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L450)
 
 Draw one wrapped text span and advance the flow cursor; false stops iteration.
 
@@ -904,7 +904,7 @@ Draw one wrapped text span and advance the flow cursor; false stops iteration.
 flow_draw_text_line :: proc(flow: ^Dynview_Flow_State, line_text: string, line_len: int, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L476)
 
 Draw one wrapped text line at the current flow position when it is visible.
 
@@ -916,7 +916,7 @@ Draw one wrapped text line at the current flow position when it is visible.
 flow_handle_inline_box :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L938)
 
 Adapt flow_consume_inline_box to the uniform table handler shape.
 
@@ -928,7 +928,7 @@ Adapt flow_consume_inline_box to the uniform table handler shape.
 flow_handle_inline_circle :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L948)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L948)
 
 Adapt flow_consume_inline_circle to the uniform table handler shape.
 
@@ -940,7 +940,7 @@ Adapt flow_consume_inline_circle to the uniform table handler shape.
 flow_handle_inline_filled_box :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L958)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L958)
 
 Adapt flow_consume_inline_filled_box to the uniform table handler shape.
 
@@ -952,7 +952,7 @@ Adapt flow_consume_inline_filled_box to the uniform table handler shape.
 flow_handle_inline_filled_circle :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L968)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L968)
 
 Adapt flow_consume_inline_filled_circle to the uniform table handler shape.
 
@@ -964,7 +964,7 @@ Adapt flow_consume_inline_filled_circle to the uniform table handler shape.
 flow_handle_inline_line :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L928)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L928)
 
 Adapt flow_consume_inline_line to the uniform table handler shape.
 
@@ -976,7 +976,7 @@ Adapt flow_consume_inline_line to the uniform table handler shape.
 flow_handle_inline_pentagon :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L1008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L1008)
 
 Adapt flow_consume_inline_pentagon to the uniform table handler shape.
 
@@ -988,7 +988,7 @@ Adapt flow_consume_inline_pentagon to the uniform table handler shape.
 flow_handle_inline_perpendicular :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L988)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L988)
 
 Adapt flow_consume_inline_perpendicular to the uniform table handler shape.
 
@@ -1000,7 +1000,7 @@ Adapt flow_consume_inline_perpendicular to the uniform table handler shape.
 flow_handle_inline_pie_section :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L978)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L978)
 
 Adapt flow_consume_inline_pie_section to the uniform table handler shape.
 
@@ -1012,7 +1012,7 @@ Adapt flow_consume_inline_pie_section to the uniform table handler shape.
 flow_handle_inline_triangle :: proc(cmd: core.Dynview_Command, buffer: ^core.Dynview_Command_Buffer, flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L998)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L998)
 
 Adapt flow_consume_inline_triangle to the uniform table handler shape.
 
@@ -1024,7 +1024,7 @@ Adapt flow_consume_inline_triangle to the uniform table handler shape.
 flow_inline_atom_frame :: proc(flow: ^Dynview_Flow_State, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context, cols: int) -> Flow_Atom_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L631)
 
 Compute the current inline atom's geometry, advancing the cursor on wrap.
 
@@ -1039,7 +1039,7 @@ Returns:
 flow_inline_box_rect :: proc(cmd: core.Dynview_Command, draw_ctx: ^Dynview_Draw_Context, frame: Flow_Atom_Frame) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L670)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L670)
 
 Compute the inline box rect within an atom frame.
 
@@ -1051,7 +1051,7 @@ Compute the inline box rect within an atom frame.
 flow_inline_shape_frame :: proc(flow: ^Dynview_Flow_State, cmd: core.Dynview_Command, style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context, span: Flow_Shape_Span) -> Inline_Shape_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L381)
 
 Prepare one inline-shape frame using the current flow cursor and row height.
 
@@ -1063,7 +1063,7 @@ Prepare one inline-shape frame using the current flow cursor and row height.
 flow_max_cols :: proc(style: Dynview_Text_Style, draw_ctx: ^Dynview_Draw_Context) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L516)
 
 Resolve the clamped max columns for one style in the current panel.
 
@@ -1075,7 +1075,7 @@ Resolve the clamped max columns for one style in the current panel.
 flow_row_position :: proc(flow: ^Dynview_Flow_State, draw_ctx: ^Dynview_Draw_Context) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L545)
 
 Compute the current row's top y and whether it is visible in the panel.
 
@@ -1091,7 +1091,7 @@ Returns:
 flow_wrap_for_cols :: proc(flow: ^Dynview_Flow_State, cols, max_cols: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L531)
 
 Advance the flow cursor to a fresh row when the atom does not fit.
 
@@ -1103,7 +1103,7 @@ Advance the flow cursor to a fresh row when the atom does not fit.
 fraction_divider_color :: proc(item: core.Dynview_Layout_Item, style: Dynview_Text_Style) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L587)
 
 Resolve the fraction divider color, honoring an accent-style override.
 
@@ -1115,7 +1115,7 @@ Resolve the fraction divider color, honoring an accent-style override.
 fraction_resolve_programs :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item) -> (: Fraction_Programs, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L566)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L566)
 
 Resolve the numerator and denominator math programs for one fraction item.
 
@@ -1131,7 +1131,7 @@ Returns:
 large_op_draw_limit :: proc(d: Math_Item_Draw, m: Large_Op_Metrics, text: string, cols: int, top: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1283)
 
 Draw the stacked superscript or subscript limit for one large operator.
 
@@ -1143,7 +1143,7 @@ Draw the stacked superscript or subscript limit for one large operator.
 large_op_metrics :: proc(d: Math_Item_Draw) -> Large_Op_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1241)
 
 Compute glyph and limit metrics for one large operator item.
 
@@ -1155,7 +1155,7 @@ Compute glyph and limit metrics for one large operator item.
 layout_line_outside_panel :: proc(line_top, line_bottom, panel_top, panel_bottom: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L226)
 
 Fast vertical cull check for one layout line against panel bounds.
 Returns true only when the full line is strictly outside the visible span.
@@ -1168,7 +1168,7 @@ Returns true only when the full line is strictly outside the visible span.
 line_visual_padding :: proc(cache: ^core.Dynview_Compile_Cache, line: core.Dynview_Layout_Line, font_size: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L233)
 
 Return extra top/bottom culling margin for lines with script or accent items.
 
@@ -1180,7 +1180,7 @@ Return extra top/bottom culling margin for lines with script or accent items.
 matrix_draw_geometry :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, rows, cols: int) -> Matrix_Draw_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1066)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1066)
 
 Build the matrix grid geometry (alignments, gaps) for one matrix item.
 
@@ -1192,7 +1192,7 @@ Build the matrix grid geometry (alignments, gaps) for one matrix item.
 matrix_resolve_cells :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, rows, cols: int, cells: ^Matrix_Draw_Cells) -> (: ^core.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1047)
 
 Resolve the matrix cell program and measured cells for one matrix item.
 
@@ -1208,7 +1208,7 @@ Returns:
 measure_matrix_draw_cells :: proc(ctx: Layout_Draw_Context, cell_program: ^core.Dynview_Math_Program, rows, cols: int, cells: ^Matrix_Draw_Cells) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1178)
 
 Measure every matrix cell, accumulating items, column widths, row extents.
 
@@ -1220,7 +1220,7 @@ Measure every matrix cell, accumulating items, column widths, row extents.
 normalize_angle_degrees :: proc(angle: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L172)
 
 Normalize one degree angle into the [0, 360) range.
 
@@ -1232,7 +1232,7 @@ Normalize one degree angle into the [0, 360) range.
 pie_angle_in_sweep :: proc(angle_degrees, start_degrees, sweep_degrees: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L205)
 
 Return true when angle lies inside the inclusive start->end positive sweep.
 
@@ -1244,7 +1244,7 @@ Return true when angle lies inside the inclusive start->end positive sweep.
 pie_point :: proc(center: rl.Vector2, radius, angle_degrees: f32) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L195)
 
 Compute one point on a circle from center/radius and degree angle.
 
@@ -1256,7 +1256,7 @@ Compute one point on a circle from center/radius and degree angle.
 pie_section_bounds :: proc(radius, start_degrees, end_degrees: f32) -> Pie_Section_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L215)
 
 Compute tight wedge bounds including center and cardinal sweep crossings.
 
@@ -1268,7 +1268,7 @@ Compute tight wedge bounds including center and cardinal sweep crossings.
 positive_sweep_degrees :: proc(start_degrees, end_degrees: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L184)
 
 Compute positive sweep degrees from start to end with wraparound.
 
@@ -1280,7 +1280,7 @@ Compute positive sweep degrees from start to end with wraparound.
 radical_bar_geometry :: proc(layout: Radical_Layout) -> Radical_Bar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L312)
 
 Derive the bar/hook geometry for one radical item.
 
@@ -1292,7 +1292,7 @@ Derive the bar/hook geometry for one radical item.
 radical_make_layout :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, draw_x, item_y: f32, out_layout: ^Radical_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L382)
 
 Resolve a radical item's child program and layout paddings, drawing the child.
 
@@ -1308,7 +1308,7 @@ Returns:
 resolve_font_for_style :: proc(state: ^core.Euclid_General_State, style: Dynview_Text_Style, fallback_font: rl.Font) -> rl.Font {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L449)
 
 Resolve a style-specific font handle, falling back to provided font when state is nil.
 
@@ -1320,7 +1320,7 @@ Resolve a style-specific font handle, falling back to provided font when state i
 script_attach_style :: proc(ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item) -> Script_Attach_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L485)
 
 Resolve the script style, font, and vertical offsets for one script-attach item.
 
@@ -1332,7 +1332,7 @@ Resolve the script style, font, and vertical offsets for one script-attach item.
 shape_edge_color_or :: proc(edge_color, fallback: rl.Color) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L164)
 
 Return edge_color unless it is fully transparent zero, else the fallback.
 
@@ -1344,7 +1344,7 @@ Return edge_color unless it is fully transparent zero, else the fallback.
 stretch_delimiter_glyph_params :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, baseline_y: f32, side: Stretch_Glyph_Side) -> Stretch_Delimiter_Glyph_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L983)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L983)
 
 Build the glyph params for one stretch delimiter, shared by left and right.
 
@@ -1356,7 +1356,7 @@ Build the glyph params for one stretch delimiter, shared by left and right.
 style_font :: proc(draw_ctx: ^Dynview_Draw_Context, style: Dynview_Text_Style) -> rl.Font {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L124)
 
 Resolve the style-specific font for a draw context, falling back when state is nil.
 
@@ -1368,7 +1368,7 @@ Resolve the style-specific font for a draw context, falling back when state is n
 text_item_draw_x :: proc(panel: rl.Rectangle, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, item_x: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L472)
 
 Resolve final draw-x for one text item, honoring centered first-column alignment.
 
@@ -1380,7 +1380,7 @@ Resolve final draw-x for one text item, honoring centered first-column alignment
 text_run_draw_params :: proc(ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, resolved: Cached_Item_Text, item_y: f32) -> Text_Run_Draw_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L1346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L1346)
 
 Build the text-run draw params for one resolved cached text item.
 
@@ -1392,7 +1392,7 @@ Build the text-run draw params for one resolved cached text item.
 wrap_if_full :: proc(flow: ^Dynview_Flow_State, max_cols: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L141)
 
 Advance flow cursor to the next row when no columns remain in current row.
 
@@ -1406,7 +1406,7 @@ Advance flow cursor to the next row when no columns remain in current row.
 Brace_Control_Geometry :: struct {r_norm: f32, tip_x: f32, stem_x: f32, cusp_x: f32, bend: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L87)
 
 Normalized control-point geometry for one stretched brace glyph.
 
@@ -1418,7 +1418,7 @@ Normalized control-point geometry for one stretched brace glyph.
 Brace_Stem :: struct {y0: f32, y1: f32, thickness: f32, color: rl.Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L37)
 
 Vertical stem run endpoints and stroke for one stretched brace.
 
@@ -1430,7 +1430,7 @@ Vertical stem run endpoints and stroke for one stretched brace.
 Cached_Item_Text :: struct {text: string, resolved_font: rl.Font, draw_x: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L96)
 
 Resolved text payload and font for one cached text item.
 
@@ -1442,7 +1442,7 @@ Resolved text payload and font for one cached text item.
 Cubic_Segment_Params :: struct {p0, p1, p2, p3: rl.Vector2, color: rl.Color, thickness: f32, segment_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L29)
 
 Control points and style for one normalized cubic Bezier segment.
 
@@ -1454,7 +1454,7 @@ Control points and style for one normalized cubic Bezier segment.
 Fallback_Text_Content :: struct {text: string, color: rl.Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L30)
 
 Fallback plain-text payload for the styled-or-fallback draw path.
 
@@ -1466,7 +1466,7 @@ Fallback plain-text payload for the styled-or-fallback draw path.
 Flow_Atom_Frame :: struct {atom_x: f32, atom_w: f32, row_y: f32, advance: f32, visible: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L115)
 
 Geometry of one inline atom in the current flow row, when visible.
 
@@ -1478,7 +1478,7 @@ Geometry of one inline atom in the current flow row, when visible.
 Flow_Shape_Span :: struct {y_start_scale: f32, y_end_scale: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L109)
 
 Vertical span scales for one inline-shape frame within its row.
 
@@ -1490,7 +1490,7 @@ Vertical span scales for one inline-shape frame within its row.
 Fraction_Programs :: struct {numerator: ^core.Dynview_Math_Program, denominator: ^core.Dynview_Math_Program}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L121)
 
 Resolved numerator and denominator programs for one fraction item.
 
@@ -1502,7 +1502,7 @@ Resolved numerator and denominator programs for one fraction item.
 Large_Op_Metrics :: struct {script_style: Dynview_Text_Style, script_font: rl.Font, glyph_font_size: f32, glyph_ascent: f32, glyph_descent: f32, glyph_width: f32, limit_font_size: f32, limit_height: f32, limit_advance: f32, limit_gap: f32, sup_text: string, sub_text: string, sup_cols: int, sub_cols: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L69)
 
 Measured limit/glyph metrics for one large operator item.
 
@@ -1514,7 +1514,7 @@ Measured limit/glyph metrics for one large operator item.
 Layout_Draw_Context :: struct {state: ^core.Euclid_General_State, runtime: ^core.Dynview_System, panel: rl.Rectangle, font: rl.Font, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L151)
 
 Shared draw environment passed to cached layout item renderers so the
 state/runtime/panel/font tuple travels as one coherent value.
@@ -1527,7 +1527,7 @@ state/runtime/panel/font tuple travels as one coherent value.
 Math_Item_Draw :: struct {ctx: Layout_Draw_Context, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, resolved_font: rl.Font, text: string, draw_x: f32, item_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L139)
 
 Grouped inputs for one structured math item draw variant.
 
@@ -1539,7 +1539,7 @@ Grouped inputs for one structured math item draw variant.
 Matrix_Cell_Draw :: struct {ctx: Layout_Draw_Context, cell_program: ^core.Dynview_Math_Program, cells: ^Matrix_Draw_Cells, geometry: Matrix_Draw_Geometry, draw_x: f32, item_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L103)
 
 Grouped inputs for one matrix cell grid draw pass.
 
@@ -1551,7 +1551,7 @@ Grouped inputs for one matrix cell grid draw pass.
 Matrix_Draw_Cells :: struct {items: [256]core.Dynview_Layout_Item, col_widths: [16]f32, row_ascents: [16]f32, row_descents: [16]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L12)
 
 Measured per-cell items plus per-column widths and per-row extents.
 
@@ -1563,7 +1563,7 @@ Measured per-cell items plus per-column widths and per-row extents.
 Matrix_Draw_Geometry :: struct {alignments: [16]dynview.Dynview_Matrix_Column_Alignment, rows: int, cols: int, column_gap: f32, row_gap: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L20)
 
 Matrix grid geometry: column alignments, grid extents, and inter-cell gaps.
 
@@ -1575,7 +1575,7 @@ Matrix grid geometry: column alignments, grid extents, and inter-cell gaps.
 Pie_Section_Style :: struct {stroke: f32, color: rl.Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/flow.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/flow.odin#L103)
 
 Style inputs for one pie-section draw (stroke and color).
 
@@ -1587,7 +1587,7 @@ Style inputs for one pie-section draw (stroke and color).
 Program_Draw_Position :: struct {draw_x: f32, baseline_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L44)
 
 Baseline draw position for one child math program.
 
@@ -1599,7 +1599,7 @@ Baseline draw position for one child math program.
 Radical_Bar_Geometry :: struct {bar_y: f32, bar_start_x: f32, bar_end_x: f32, hook_start_x: f32, hook_start_y: f32, hook_flag_x: f32, root_low_x: f32, root_low_y: f32, root_rise_x: f32, root_rise_y: f32, root_high_x: f32, root_high_y: f32, bar_thickness: f32, hook_stroke: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L45)
 
 Radical bar/hook geometry derived from one radical layout item.
 
@@ -1611,7 +1611,7 @@ Radical bar/hook geometry derived from one radical layout item.
 Radical_Layout :: struct {ctx: Layout_Draw_Context, item: core.Dynview_Layout_Item, draw_x: f32, baseline_y: f32, child_program: ^core.Dynview_Math_Program, front_padding: f32, back_padding: f32, lead_width: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L127)
 
 Shared inputs describing one radical item's placement and child content.
 
@@ -1623,7 +1623,7 @@ Shared inputs describing one radical item's placement and child content.
 Scratchpad_Draw_Params :: struct {panel: rl.Rectangle, scroll_y: f32, font: rl.Font, metrics: Wrapped_Text_Metrics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L36)
 
 Panel, font, and metrics for one scratchpad draw pass.
 
@@ -1635,7 +1635,7 @@ Panel, font, and metrics for one scratchpad draw pass.
 Script_Attach_Style :: struct {font: rl.Font, style: Dynview_Text_Style, ascent: f32, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L113)
 
 Resolved script font and offsets for one script-attach item.
 
@@ -1647,7 +1647,7 @@ Resolved script font and offsets for one script-attach item.
 Stretch_Delimiter_Glyph_Geometry :: struct {draw_x: f32, baseline_y: f32, top_y: f32, bottom_y: f32, center_y: f32, width: f32, height: f32, thickness: f32, right_side: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L177)
 
 Pixel-space geometry derived from baseline/ascent/descent for one delimiter glyph.
 The geometry is normalized so family renderers can share the same frame of reference.
@@ -1660,7 +1660,7 @@ The geometry is normalized so family renderers can share the same frame of refer
 Stretch_Delimiter_Glyph_Params :: struct {state: ^core.Euclid_General_State, style: Dynview_Text_Style, fallback_font: rl.Font, wrap_advance: f32, font_size: f32, content_height: f32, content_ascent: f32, content_descent: f32, delimiter_kind: i32, draw_x: f32, baseline_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L161)
 
 Complete draw context for one stretched delimiter glyph invocation.
 Groups layout metrics, style/font state, and delimiter identity into one argument.
@@ -1673,7 +1673,7 @@ Groups layout metrics, style/font state, and delimiter identity into one argumen
 Stretch_Glyph_Side :: struct {delimiter_kind: i32, draw_x: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L63)
 
 Per-side variant for one stretch delimiter glyph (which delimiter, where).
 
@@ -1685,7 +1685,7 @@ Per-side variant for one stretch delimiter glyph (which delimiter, where).
 Text_Run_Draw_Params :: struct {runtime: ^core.Dynview_System, font_size: f32, style: Dynview_Text_Style, item: core.Dynview_Layout_Item, text: string, resolved_font: rl.Font, text_color: rl.Color, draw_x: f32, item_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/layout_draw.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/layout_draw.odin#L212)
 
 Draw inputs for one text-run item: the runtime, style, resolved font,
 colors, and draw position, grouped so the renderer passes one coherent value.
@@ -1698,7 +1698,7 @@ colors, and draw position, grouped so the renderer passes one coherent value.
 Wrapped_Text_Metrics :: struct {padding: f32, row_height: f32, wrap_advance: f32, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/dynview/dynview.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/dynview/dynview.odin#L22)
 
 Fallback wrapped-text layout metrics, grouped so the styled-or-fallback
 entry point passes typography settings as one coherent value.

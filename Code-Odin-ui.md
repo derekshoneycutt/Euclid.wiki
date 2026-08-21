@@ -2,31 +2,31 @@
 
 # Odin Package `ui`
 
-Source: [`src/view/ui`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui)
+Source: [`src/view/ui`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui)
 
 Shared UI constants and basic drawing helpers for panel modules.
 
 ## Source Files
 
-- [`src/view/ui/checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin)
-- [`src/view/ui/container.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/container.odin)
-- [`src/view/ui/gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin)
-- [`src/view/ui/icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin)
-- [`src/view/ui/input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin)
-- [`src/view/ui/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/layout.odin)
-- [`src/view/ui/list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/list_item.odin)
-- [`src/view/ui/scratchpad_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin)
-- [`src/view/ui/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin)
-- [`src/view/ui/settings_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin)
-- [`src/view/ui/sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin)
-- [`src/view/ui/stack_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin)
-- [`src/view/ui/text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin)
-- [`src/view/ui/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin)
-- [`src/view/ui/tree_expander.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_expander.odin)
-- [`src/view/ui/tree_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin)
-- [`src/view/ui/tree_toolbar.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin)
-- [`src/view/ui/ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui.odin)
-- [`src/view/ui/ui_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin)
+- [`src/view/ui/checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin)
+- [`src/view/ui/container.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/container.odin)
+- [`src/view/ui/gif_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin)
+- [`src/view/ui/icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin)
+- [`src/view/ui/input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin)
+- [`src/view/ui/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/layout.odin)
+- [`src/view/ui/list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/list_item.odin)
+- [`src/view/ui/scratchpad_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin)
+- [`src/view/ui/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin)
+- [`src/view/ui/settings_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin)
+- [`src/view/ui/sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin)
+- [`src/view/ui/stack_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin)
+- [`src/view/ui/text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin)
+- [`src/view/ui/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin)
+- [`src/view/ui/tree_expander.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_expander.odin)
+- [`src/view/ui/tree_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin)
+- [`src/view/ui/tree_toolbar.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin)
+- [`src/view/ui/ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui.odin)
+- [`src/view/ui/ui_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin)
 
 ## Procedures
 
@@ -38,7 +38,7 @@ Shared UI constants and basic drawing helpers for panel modules.
 accumulate_offscreen_child_rows :: proc(ji: ^core.Euclid_Julia_Interface, first_child: ^core.Euclid_Julia_Animation_Interface, content_y: ^f32, remaining: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L242)
 
 Advance content cursor for skipped offscreen child branches.
 
@@ -50,7 +50,7 @@ Advance content cursor for skipped offscreen child branches.
 apply_scratchpad_async_result :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, slot: ^julia.Scratchpad_Async_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L331)
 
 Apply one current-generation reply and ignore stale UI mutations.
 
@@ -62,7 +62,7 @@ Apply one current-generation reply and ignore stale UI mutations.
 apply_scratchpad_async_results :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L300)
 
 Apply all completed Scratchpad replies at a display-frame boundary.
 
@@ -74,7 +74,7 @@ Apply all completed Scratchpad replies at a display-frame boundary.
 apply_scratchpad_completion_result :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, slot: ^julia.Scratchpad_Async_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L388)
 
 Apply only the newest completion request for the current input generation.
 
@@ -86,7 +86,7 @@ Apply only the newest completion request for the current input generation.
 apply_scratchpad_history_navigation :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, history_previous: bool, history_next: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L247)
 
 Apply scratchpad history up/down navigation to the current input buffer.
 This should only run when input-box vertical caret movement was not handled.
@@ -99,7 +99,7 @@ This should only run when input-box vertical caret movement was not handled.
 apply_scratchpad_input_result :: proc(ctx: Scratchpad_Panel_Context, input_result: Input_Box_Result, previous_input_len, previous_input_cursor: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L563)
 
 Apply the side effects of one handled input frame (state commit + actions).
 
@@ -111,7 +111,7 @@ Apply the side effects of one handled input frame (state commit + actions).
 apply_scratchpad_mode_transition :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, input_result: Input_Box_Result, previous_len, previous_cursor: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L416)
 
 Apply Julia/Help prompt transitions after one input frame.
 
@@ -123,7 +123,7 @@ Apply Julia/Help prompt transitions after one input frame.
 apply_scratchpad_submit_result :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, slot: ^julia.Scratchpad_Async_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L365)
 
 Preserve incomplete/error input and clear only an accepted complete submit.
 
@@ -135,7 +135,7 @@ Preserve incomplete/error input and clear only an accepted complete submit.
 apply_tree_hit :: proc(ji: ^core.Euclid_Julia_Interface, ui_runtime: ^core.Euclid_Ui_Runtime_State, hit: Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L221)
 
 Apply selection/expand hits and sync related UI state.
 
@@ -147,7 +147,7 @@ Apply selection/expand hits and sync related UI state.
 apply_tree_toolbar_hit :: proc(state: ^core.Euclid_General_State, ji: ^core.Euclid_Julia_Interface, ui_runtime: ^core.Euclid_Ui_Runtime_State, toolbar_hit: Tree_Toolbar_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L105)
 
 Apply one toolbar interaction to tree panel state.
 
@@ -159,7 +159,7 @@ Apply one toolbar interaction to tree panel state.
 build_slider_knob :: proc(slider_track: rl.Rectangle, ratio: f32) -> (: f32, : rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L38)
 
 Build knob geometry from track bounds and normalized ratio.
 
@@ -171,7 +171,7 @@ Build knob geometry from track bounds and normalized ratio.
 build_tree_view_panels :: proc(panel: rl.Rectangle) -> (: rl.Rectangle, : rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L439)
 
 Build toolbar and list panel rectangles inside tree container.
 
@@ -183,7 +183,7 @@ Build toolbar and list panel rectangles inside tree container.
 build_tree_view_panels_clamps_small_panels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L110)
 
 Verify build_tree_view_panels clamps small panels to non-negative rects.
 
@@ -195,7 +195,7 @@ Verify build_tree_view_panels clamps small panels to non-negative rects.
 build_vertical_scrollbar :: proc(input: Vertical_Scrollbar_Input, scrollbar_width: f32, thumb_min_height: f32) -> Vertical_Scrollbar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L520)
 
 Build scrollbar track/thumb geometry for current scroll state.
 
@@ -207,7 +207,7 @@ Build scrollbar track/thumb geometry for current scroll state.
 cancel_gif_capture_if_paused_mid_capture :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L90)
 
 Cancel an in-flight GIF capture when the user refreshes while paused.
 
@@ -219,7 +219,7 @@ Cancel an in-flight GIF capture when the user refreshes while paused.
 capture_input_box_events :: proc() -> Input_Box_Events {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L759)
 
 Capture one frame of keyboard text/edit events for Input_Box processing.
 
@@ -231,7 +231,7 @@ Capture one frame of keyboard text/edit events for Input_Box processing.
 checkbox_box_drawn_rect :: proc(rect: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L148)
 
 Build square checkbox box centered inside caller-provided rect.
 
@@ -243,7 +243,7 @@ Build square checkbox box centered inside caller-provided rect.
 checkbox_draw_box_marks :: proc(box_rect: rl.Rectangle, checked_out, pressed: bool, border, mark: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L163)
 
 Draw the check mark and pressed-state outline for the box.
 
@@ -255,7 +255,7 @@ Draw the check mark and pressed-state outline for the box.
 checkbox_label_color :: proc(enabled: bool) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L35)
 
 Resolve checkbox label color from enabled state.
 
@@ -267,7 +267,7 @@ Resolve checkbox label color from enabled state.
 checkbox_label_layout :: proc(params: Checkbox_Params, box_rect: rl.Rectangle, hit_rect: rl.Rectangle) -> (: rl.Rectangle, : rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L43)
 
 Measure and place the optional checkbox label, returning its rect and merged hit rect.
 
@@ -279,7 +279,7 @@ Measure and place the optional checkbox label, returning its rect and merged hit
 checkbox_local_mouse :: proc(mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L137)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -291,7 +291,7 @@ Convert screen-space mouse position into local interaction space.
 checkbox_mark_colors :: proc(enabled: bool) -> (: rl.Color, : rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L115)
 
 Resolve checkbox border and checkmark colors from enabled state.
 
@@ -303,7 +303,7 @@ Resolve checkbox border and checkmark colors from enabled state.
 checkbox_owns_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L62)
 
 Resolve whether this checkbox currently owns the shared press state.
 
@@ -315,7 +315,7 @@ Resolve whether this checkbox currently owns the shared press state.
 checkbox_release_press :: proc(press_owner: ^core.Ui_Press_Owner_State, params: Checkbox_Params, can_interact: bool, hovered_item: bool, owns_press: ^bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L90)
 
 Release shared press ownership and resolve checkbox toggle output.
 
@@ -327,7 +327,7 @@ Release shared press ownership and resolve checkbox toggle output.
 checkbox_resolve_interaction :: proc(params: Checkbox_Params, press_owner: ^core.Ui_Press_Owner_State, local_mouse: rl.Vector2, hit_rect: rl.Rectangle, out: ^Checkbox_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L181)
 
 Resolve hover capture and release for one checkbox, writing toggle state.
 
@@ -339,7 +339,7 @@ Resolve hover capture and release for one checkbox, writing toggle state.
 checkbox_try_capture_press :: proc(press_owner: ^core.Ui_Press_Owner_State, params: Checkbox_Params, hovered: bool, can_interact: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L72)
 
 Capture shared press ownership for a checkbox when it is newly pressed.
 
@@ -351,7 +351,7 @@ Capture shared press ownership for a checkbox when it is newly pressed.
 checkbox_union_rect :: proc(a, b: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L123)
 
 Return the smallest rectangle that contains both a and b.
 
@@ -363,7 +363,7 @@ Return the smallest rectangle that contains both a and b.
 clamp_non_negative_rect :: proc(rect: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui.odin#L109)
 
 Clamp a rectangle so width and height are never negative.
 
@@ -375,7 +375,7 @@ Clamp a rectangle so width and height are never negative.
 clamp_scroll_position :: proc(scroll_y: ^f32, max_scroll: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L482)
 
 Clamp scroll offset to [0, max_scroll] range.
 
@@ -387,7 +387,7 @@ Clamp scroll offset to [0, max_scroll] range.
 compute_ui_regions :: proc(mode: core.Ui_Layout_Mode) -> core.Ui_Regions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/layout.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/layout.odin#L8)
 
 Compute baseline UI region mapping for the current layout mode.
 
@@ -399,7 +399,7 @@ Compute baseline UI region mapping for the current layout mode.
 container_fill_color :: proc(fill_variant: Container_Fill_Variant) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/container.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/container.odin#L16)
 
 Resolve container fill color from the selected visual family variant.
 
@@ -411,7 +411,7 @@ Resolve container fill color from the selected visual family variant.
 container_geometry :: proc(rect: rl.Rectangle, border_thickness: f32) -> Container_Draw_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/container.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/container.odin#L29)
 
 Return clamped outer and inner geometry without drawing the container.
 
@@ -423,7 +423,7 @@ Return clamped outer and inner geometry without drawing the container.
 count_visible_tree_rows_all_roots :: proc(ji: ^core.Euclid_Julia_Interface) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L195)
 
 Count visible rows for all root trees with expansion state.
 
@@ -435,7 +435,7 @@ Count visible rows for all root trees with expansion state.
 count_visible_tree_rows_limited :: proc(ji: ^core.Euclid_Julia_Interface, node: ^core.Euclid_Julia_Animation_Interface, remaining: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L169)
 
 Count visible rows recursively with recursion guard limit.
 
@@ -447,7 +447,7 @@ Count visible rows recursively with recursion guard limit.
 draw_checkbox :: proc(params: Checkbox_Params, press_owner: ^core.Ui_Press_Owner_State) -> Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/checkbox.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/checkbox.odin#L210)
 
 Draw one checkbox and resolve release-confirmed toggle interaction.
 
@@ -459,7 +459,7 @@ Draw one checkbox and resolve release-confirmed toggle interaction.
 draw_container :: proc(rect: rl.Rectangle, fill_variant: Container_Fill_Variant) -> Container_Draw_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/container.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/container.odin#L66)
 
 Draw a container using the standard 1px border thickness.
 
@@ -471,7 +471,7 @@ Draw a container using the standard 1px border thickness.
 draw_container_with_border :: proc(rect: rl.Rectangle, fill_variant: Container_Fill_Variant, border_thickness: f32) -> Container_Draw_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/container.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/container.odin#L48)
 
 Draw a container fill+border and return clamped outer/inner geometry.
 
@@ -483,7 +483,7 @@ Draw a container fill+border and return clamped outer/inner geometry.
 draw_gif_sliders :: proc(panel: rl.Rectangle, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font, rows: Gif_Slider_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L176)
 
 Draw the downsample and frame-step integer sliders for the GIF panel.
 
@@ -495,7 +495,7 @@ Draw the downsample and frame-step integer sliders for the GIF panel.
 draw_gif_view :: proc(state: ^core.Euclid_General_State, panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L129)
 
 Render dedicated GIF panel and wire GIF controls.
 
@@ -507,7 +507,7 @@ Render dedicated GIF panel and wire GIF controls.
 draw_icon_button :: proc(params: Icon_Button_Params, press_owner: ^core.Ui_Press_Owner_State) -> Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L155)
 
 Draw and resolve one icon button interaction result.
 
@@ -519,7 +519,7 @@ Draw and resolve one icon button interaction result.
 draw_icon_button_glyph :: proc(icon_id: Icon_Button_Id, rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L132)
 
 Draw icon glyph for a known icon-button id.
 
@@ -531,7 +531,7 @@ Draw icon glyph for a known icon-button id.
 draw_icon_button_with_visual_state :: proc(params: Icon_Button_Params, hover_t: f32, press_t: f32, draw_slot_fill: bool) -> Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L186)
 
 Draw icon button using externally supplied visual hover/press intensities.
 
@@ -543,7 +543,7 @@ Draw icon button using externally supplied visual hover/press intensities.
 draw_input_box :: proc(params: Input_Box_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1345)
 
 Draw input text and caret from caller-provided post-policy state.
 
@@ -555,7 +555,7 @@ Draw input text and caret from caller-provided post-policy state.
 draw_list_item :: proc(params: List_Item_Params, press_owner: ^core.Ui_Press_Owner_State) -> List_Item_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/list_item.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/list_item.odin#L39)
 
 Resolve one list-row interaction and draw visual state.
 
@@ -567,7 +567,7 @@ Resolve one list-row interaction and draw visual state.
 draw_scratchpad_input_box :: proc(ctx: Scratchpad_Panel_Context, layout: Scratchpad_Terminal_Layout, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L610)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L610)
 
 Draw the live input box with the resolved prompt styling.
 
@@ -579,7 +579,7 @@ Draw the live input box with the resolved prompt styling.
 draw_scratchpad_output_and_prompt :: proc(state: ^core.Euclid_General_State, text_panel: rl.Rectangle, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L692)
 
 Draw Scratchpad transcript and live input as one terminal-style scroll surface.
 
@@ -591,7 +591,7 @@ Draw Scratchpad transcript and live input as one terminal-style scroll surface.
 draw_scratchpad_transcript :: proc(ctx: Scratchpad_Panel_Context, output_text_legacy: string, terminal_panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L497)
 
 Draw the transcript text and copy affordances for one scratchpad frame.
 
@@ -603,7 +603,7 @@ Draw the transcript text and copy affordances for one scratchpad frame.
 draw_settings_controls :: proc(state: ^core.Euclid_General_State, panel: rl.Rectangle, mouse_input: Mouse_Input_State, rows: Settings_View_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L294)
 
 Draw all settings controls against the laid-out rows.
 
@@ -615,7 +615,7 @@ Draw all settings controls against the laid-out rows.
 draw_settings_fps_checkbox :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L55)
 
 Render and handle the Display FPS toggle control.
 
@@ -627,7 +627,7 @@ Render and handle the Display FPS toggle control.
 draw_settings_gif_status :: proc(panel: rl.Rectangle, row_y: f32, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L81)
 
 Render GIF capture status and last output path when available.
 
@@ -639,7 +639,7 @@ Render GIF capture status and last output path when available.
 draw_settings_gpu_dust_checkbox :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L192)
 
 Render and handle the GPU dust instancing toggle control.
 
@@ -651,7 +651,7 @@ Render and handle the GPU dust instancing toggle control.
 draw_settings_integer_slider :: proc(params: Integer_Slider_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L239)
 
 Render and update a reusable integer slider control.
 
@@ -663,7 +663,7 @@ Render and update a reusable integer slider control.
 draw_settings_limit_fps_checkbox :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L92)
 
 Render and handle the Limit FPS toggle control.
 
@@ -675,7 +675,7 @@ Render and handle the Limit FPS toggle control.
 draw_settings_particle_stats :: proc(panel: rl.Rectangle, stats_y: f32, ps: ^core.Particle_System, animation_entries_added: int, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L32)
 
 Render particle render-count statistics and Julia animation-entry counts in settings view.
 
@@ -687,7 +687,7 @@ Render particle render-count statistics and Julia animation-entry counts in sett
 draw_settings_save_gif_button :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L17)
 
 Render and process the Save/Cancel GIF action button.
 
@@ -699,7 +699,7 @@ Render and process the Save/Cancel GIF action button.
 draw_settings_simd_projection_checkbox :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L174)
 
 Render and handle the SIMD batch projection toggle control.
 
@@ -711,7 +711,7 @@ Render and handle the SIMD batch projection toggle control.
 draw_settings_sound_checkbox :: proc(panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, state: ^core.Euclid_General_State, font: rl.Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L210)
 
 Render and handle the drawing sound toggle control.
 
@@ -723,7 +723,7 @@ Render and handle the drawing sound toggle control.
 draw_settings_toggle_checkbox :: proc(ctx: Settings_Toggle_Context, id: int, label: string, is_available: bool, value: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L134)
 
 Draw one settings toggle checkbox, honoring availability and writing the flag.
 
@@ -735,7 +735,7 @@ Draw one settings toggle checkbox, honoring availability and writing the flag.
 draw_settings_view :: proc(state: ^core.Euclid_General_State, panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L335)
 
 Render full settings panel and wire all settings controls.
 
@@ -747,7 +747,7 @@ Render full settings panel and wire all settings controls.
 draw_terminal_input_box :: proc(params: Input_Box_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1230)
 
 Draw all wrapped terminal input rows, prompt, and full-cell cursor.
 
@@ -759,7 +759,7 @@ Draw all wrapped terminal input rows, prompt, and full-cell cursor.
 draw_terminal_input_cursor :: proc(params: Input_Box_Draw_Params, content_x: f32, columns: int, display_color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1198)
 
 Draw a blinking terminal block cursor and invert the covered glyph.
 
@@ -771,7 +771,7 @@ Draw a blinking terminal block cursor and invert the covered glyph.
 draw_terminal_input_rows :: proc(params: Input_Box_Draw_Params, content_x: f32, columns: int, display_color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1163)
 
 Draw wrapped terminal input text aligned after the first-row prompt.
 
@@ -783,7 +783,7 @@ Draw wrapped terminal input text aligned after the first-row prompt.
 draw_text_button :: proc(params: Text_Button_Params, press_owner: ^core.Ui_Press_Owner_State) -> Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L126)
 
 Draw one text button and resolve release-confirmed click interaction.
 
@@ -795,7 +795,7 @@ Draw one text button and resolve release-confirmed click interaction.
 draw_tree_expander :: proc(params: Tree_Expander_Params) -> Tree_Expander_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_expander.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_expander.odin#L68)
 
 Draw one tree expander chevron and report hover/click hit state.
 Click is gated by caller-provided toggle_triggered to preserve row click semantics.
@@ -808,7 +808,7 @@ Click is gated by caller-provided toggle_triggered to preserve row click semanti
 draw_tree_list_panel :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L548)
 
 Render tree list body, scrollbars, and visible node rows.
 
@@ -820,7 +820,7 @@ Render tree list body, scrollbars, and visible node rows.
 draw_tree_node_expander :: proc(ctx: Tree_Walk_Context, node: ^core.Euclid_Julia_Animation_Interface, icon_rect: rl.Rectangle, toggle_triggered: bool, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L294)
 
 Draw the expander for a node with children and report a toggle click.
 
@@ -832,7 +832,7 @@ Draw the expander for a node with children and report a toggle click.
 draw_tree_node_row :: proc(ctx: Tree_Walk_Context, node: ^core.Euclid_Julia_Animation_Interface, depth: int, row_rect: rl.Rectangle, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L322)
 
 Render one tree row and capture selection/toggle interactions.
 
@@ -844,7 +844,7 @@ Render one tree row and capture selection/toggle interactions.
 draw_tree_toolbar :: proc(ctx: Tree_Toolbar_Context) -> Tree_Toolbar_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L113)
 
 Render toolbar row and report refresh/tree/gif/settings toggle hits.
 
@@ -856,7 +856,7 @@ Render toolbar row and report refresh/tree/gif/settings toggle hits.
 draw_tree_view :: proc(state: ^core.Euclid_General_State, panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L44)
 
 Render the right-side tree panel and route toolbar interactions.
 
@@ -868,7 +868,7 @@ Render the right-side tree panel and route toolbar interactions.
 draw_ui_panels :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui.odin#L137)
 
 Render all UI panels in baseline layout.
 
@@ -880,7 +880,7 @@ Render all UI panels in baseline layout.
 draw_view_text_panel :: proc(state: ^core.Euclid_General_State, panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L114)
 
 Render wrapped animation view text with scroll handling.
 
@@ -892,7 +892,7 @@ Render wrapped animation view text with scroll handling.
 expanded_first_child :: proc(node: ^core.Euclid_Julia_Animation_Interface) -> ^core.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L282)
 
 Return first child pointer only when node is expanded.
 
@@ -904,7 +904,7 @@ Return first child pointer only when node is expanded.
 flush_scratchpad_history_reset :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L315)
 
 Retry a required history reset until bounded worker storage accepts it.
 
@@ -916,7 +916,7 @@ Retry a required history reset until bounded worker storage accepts it.
 gif_capture_status_label :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L60)
 
 Return human-readable status text for GIF capture phase.
 
@@ -928,7 +928,7 @@ Return human-readable status text for GIF capture phase.
 gif_stack_row :: proc(rect: rl.Rectangle, segment_size: f32, cursor: Stack_Panel_Cursor) -> Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L111)
 
 Place one fixed-size GIF settings row and return it with the advanced cursor.
 
@@ -940,7 +940,7 @@ Place one fixed-size GIF settings row and return it with the advanced cursor.
 handle_input_box :: proc(params: Input_Box_Params, press_owner: ^core.Ui_Press_Owner_State) -> Input_Box_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1125)
 
 Resolve one input frame (mouse/key handling + state updates) without drawing.
 Parent may inspect result and apply policy (history/submit) before drawing.
@@ -953,7 +953,7 @@ Parent may inspect result and apply policy (history/submit) before drawing.
 handle_scratchpad_input :: proc(ctx: Scratchpad_Panel_Context, layout: Scratchpad_Terminal_Layout, terminal_panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L592)
 
 Handle the live input box for one scratchpad frame, applying edit side effects.
 
@@ -965,7 +965,7 @@ Handle the live input box for one scratchpad frame, applying edit side effects.
 icon_button_darken :: proc(color: rl.Color, amount: f32) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L88)
 
 Darken one color toward the background by a normalized press amount.
 
@@ -977,7 +977,7 @@ Darken one color toward the background by a normalized press amount.
 icon_button_icon_draw_rect :: proc(rect: rl.Rectangle, inset_scale: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L109)
 
 Resolve icon draw rectangle centered in slot using min-dimension sizing.
 
@@ -989,7 +989,7 @@ Resolve icon draw rectangle centered in slot using min-dimension sizing.
 icon_button_local_mouse :: proc(mouse: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L100)
 
 Resolve local mouse position from screen-space plus scroll offset.
 
@@ -1001,7 +1001,7 @@ Resolve local mouse position from screen-space plus scroll offset.
 icon_button_owns_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L44)
 
 Return whether this icon button owns the shared press state.
 
@@ -1013,7 +1013,7 @@ Return whether this icon button owns the shared press state.
 icon_button_release_press :: proc(press_owner: ^core.Ui_Press_Owner_State, owns_press: ^bool, mouse: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L72)
 
 Release shared press ownership for an icon button when the mouse hold ends.
 
@@ -1025,7 +1025,7 @@ Release shared press ownership for an icon button when the mouse hold ends.
 icon_button_try_capture_press :: proc(press_owner: ^core.Ui_Press_Owner_State, params: Icon_Button_Params, hovered: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/icon_button.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/icon_button.odin#L54)
 
 Capture shared press ownership for an icon button on initial click.
 
@@ -1037,7 +1037,7 @@ Capture shared press ownership for an icon button on initial click.
 input_box_apply_caret_movement :: proc(params: Input_Box_Params, events: Input_Box_Events, text_len: int, caret: ^int, moved: Input_Box_Movement_Flags) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L886)
 
 Apply directional caret-movement events (up/down/left/right/home/end).
 
@@ -1049,7 +1049,7 @@ Apply directional caret-movement events (up/down/left/right/home/end).
 input_box_apply_edit_events :: proc(params: Input_Box_Params, events: Input_Box_Events, key_state: Input_Box_Key_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L823)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L823)
 
 Apply one frame of keyboard events to text and caret state.
 Side effects: mutates text_len, caret, and viewport.
@@ -1063,7 +1063,7 @@ Apply deletion, text-event insertion, and paste for one input frame.
 input_box_apply_keyboard_events :: proc(params: Input_Box_Params, events: Input_Box_Events, visible_cols: int, key_state: Input_Box_Key_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L855)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L855)
 
 Apply caret movement, edits, and paste for one keyboard-input frame.
 
@@ -1075,7 +1075,7 @@ Apply caret movement, edits, and paste for one keyboard-input frame.
 input_box_apply_mouse_caret_click :: proc(params: Input_Box_Params, click: Input_Box_Click_Geometry, caret: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L514)
 
 Move the caret to the clicked codepoint position on the current line.
 
@@ -1087,7 +1087,7 @@ Move the caret to the clicked codepoint position on the current line.
 input_box_apply_mouse_click :: proc(params: Input_Box_Params, click: Input_Box_Click_Geometry, click_ctx: Input_Box_Click_Context, caret: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1073)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1073)
 
 Apply a mouse click to caret placement, dispatching on terminal mode.
 
@@ -1099,7 +1099,7 @@ Apply a mouse click to caret placement, dispatching on terminal mode.
 input_box_apply_terminal_mouse_caret_click :: proc(params: Input_Box_Params, click: Input_Box_Click_Geometry, columns: int, caret: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L536)
 
 Move the caret to a clicked terminal cell across wrapped input rows.
 
@@ -1111,7 +1111,7 @@ Move the caret to a clicked terminal cell across wrapped input rows.
 input_box_backspace_codepoint :: proc(buffer: []u8, text_len, caret: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L614)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L614)
 
 Remove one UTF-8 codepoint to the left of caret.
 Side effects: mutates text_len and caret.
@@ -1124,7 +1124,7 @@ Side effects: mutates text_len and caret.
 input_box_backspace_codepoint_removes_multibyte_cursor :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L356)
 
 Verify backspace removes a multibyte codepoint at the cursor.
 
@@ -1136,7 +1136,7 @@ Verify backspace removes a multibyte codepoint at the cursor.
 input_box_build_result :: proc(drawn_rect: rl.Rectangle, events: Input_Box_Events, outcome: Input_Box_Edit_Outcome, frame: Input_Box_Frame_State, interaction: Input_Box_Interaction_Flags) -> Input_Box_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1097)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1097)
 
 Build the result for one handled input box frame.
 
@@ -1148,7 +1148,7 @@ Build the result for one handled input box frame.
 input_box_byte_offset_for_codepoint_col :: proc(buffer: []u8, line_start, line_end, codepoint_col: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L343)
 
 Convert a line-local codepoint column into a byte offset within that line.
 
@@ -1160,7 +1160,7 @@ Convert a line-local codepoint column into a byte offset within that line.
 input_box_clamp_cursor :: proc(cursor, text_len: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L200)
 
 Clamp caret column into the inclusive range [0, text_len].
 
@@ -1172,7 +1172,7 @@ Clamp caret column into the inclusive range [0, text_len].
 input_box_clamp_text_len :: proc(text_len, capacity: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L192)
 
 Clamp requested text length to available buffer capacity.
 
@@ -1184,7 +1184,7 @@ Clamp requested text length to available buffer capacity.
 input_box_clicked_col :: proc(rect: rl.Rectangle, local_mouse: rl.Vector2, char_advance: f32, viewport_col_start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L915)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L915)
 
 Map local mouse x-position to nearest caret column in visible text space.
 
@@ -1196,7 +1196,7 @@ Map local mouse x-position to nearest caret column in visible text space.
 input_box_content_layout :: proc(params: Input_Box_Params, drawn_rect: rl.Rectangle) -> (: rl.Rectangle, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L495)
 
 Measure prompt width and derive the editable content rect and visible columns.
 
@@ -1208,7 +1208,7 @@ Measure prompt width and derive the editable content rect and visible columns.
 input_box_count_codepoints :: proc(buffer: []u8, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L242)
 
 Count UTF-8 codepoints in the byte range [start, end).
 
@@ -1220,7 +1220,7 @@ Count UTF-8 codepoints in the byte range [start, end).
 input_box_current_line_bounds :: proc(buffer: []u8, text_len, caret: int) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L927)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L927)
 
 Return byte bounds [line_start, line_end) for the line containing caret.
 
@@ -1232,7 +1232,7 @@ Return byte bounds [line_start, line_end) for the line containing caret.
 input_box_delete_codepoint :: proc(buffer: []u8, text_len, caret: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L631)
 
 Remove one UTF-8 codepoint at caret position.
 Side effects: mutates text_len.
@@ -1245,7 +1245,7 @@ Side effects: mutates text_len.
 input_box_draw_caret :: proc(params: Input_Box_Draw_Params, placement: Input_Box_Caret_Placement, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1285)
 
 Draw the blinking caret for one focused non-terminal input box.
 
@@ -1257,7 +1257,7 @@ Draw the blinking caret for one focused non-terminal input box.
 input_box_draw_content :: proc(params: Input_Box_Draw_Params, drawn_rect: rl.Rectangle, visible_text: string, content_x: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1316)
 
 Draw the visible text and prompt for one non-terminal input box.
 
@@ -1269,7 +1269,7 @@ Draw the visible text and prompt for one non-terminal input box.
 input_box_encode_rune_utf8 :: proc(codepoint: rune, out: ^[4]u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L362)
 
 Encode one rune into UTF-8 bytes and return the encoded length.
 
@@ -1281,7 +1281,7 @@ Encode one rune into UTF-8 bytes and return the encoded length.
 input_box_final_viewport :: proc(params: Input_Box_Params, caret_col_in_line, visible_cols, line_len, viewport: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1014)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1014)
 
 Compute the final viewport column after keyboard edits.
 
@@ -1293,7 +1293,7 @@ Compute the final viewport column after keyboard edits.
 input_box_insert_at_caret :: proc(buffer: []u8, text_len, caret: ^int, b: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L601)
 
 Insert one byte at caller-provided caret after clamping text and caret bounds.
 Side effects: mutates text_len and caret.
@@ -1306,7 +1306,7 @@ Side effects: mutates text_len and caret.
 input_box_insert_byte :: proc(buffer: []u8, text_len, caret: ^int, b: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L558)
 
 Insert one byte at caret position when buffer capacity allows.
 Side effects: mutates text_len and caret.
@@ -1319,7 +1319,7 @@ Side effects: mutates text_len and caret.
 input_box_insert_rune :: proc(buffer: []u8, text_len, caret: ^int, codepoint: rune) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L577)
 
 Insert one UTF-8 codepoint at caret position when buffer capacity allows.
 Side effects: mutates text_len and caret.
@@ -1332,7 +1332,7 @@ Side effects: mutates text_len and caret.
 input_box_insert_text_at_caret :: proc(buffer: []u8, text_len, caret: ^int, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L721)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L721)
 
 Insert text at caret using UTF-8-safe truncation when capacity is limited.
 Side effects: mutates text_len and caret.
@@ -1345,7 +1345,7 @@ Side effects: mutates text_len and caret.
 input_box_insert_text_at_caret_inserts_in_middle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L390)
 
 Verify insert_text_at_caret inserts in the middle of existing text.
 
@@ -1357,7 +1357,7 @@ Verify insert_text_at_caret inserts in the middle of existing text.
 input_box_insert_text_at_caret_noop_when_no_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L434)
 
 Verify insert_text_at_caret is a no-op when there is no capacity.
 
@@ -1369,7 +1369,7 @@ Verify insert_text_at_caret is a no-op when there is no capacity.
 input_box_insert_text_at_caret_truncates_on_utf8_boundary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L412)
 
 Verify insert_text_at_caret truncates on a UTF-8 boundary at capacity.
 
@@ -1381,7 +1381,7 @@ Verify insert_text_at_caret truncates on a UTF-8 boundary at capacity.
 input_box_is_utf8_trailing_byte :: proc(b: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L205)
 
 Return whether the byte is a UTF-8 continuation byte.
 
@@ -1393,7 +1393,7 @@ Return whether the byte is a UTF-8 continuation byte.
 input_box_local_mouse :: proc(mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L181)
 
 Convert screen-space mouse coordinates into input-local coordinates.
 
@@ -1405,7 +1405,7 @@ Convert screen-space mouse coordinates into input-local coordinates.
 input_box_move_caret_down :: proc(buffer: []u8, text_len: int, caret: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L985)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L985)
 
 Move caret to next line while preserving visual column when possible.
 Returns true only when caret moved inside current multiline text.
@@ -1418,7 +1418,7 @@ Returns true only when caret moved inside current multiline text.
 input_box_move_caret_up :: proc(buffer: []u8, text_len: int, caret: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L955)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L955)
 
 Move caret to previous line while preserving visual column when possible.
 Returns true only when caret moved inside current multiline text.
@@ -1431,7 +1431,7 @@ Returns true only when caret moved inside current multiline text.
 input_box_next_codepoint_start :: proc(buffer: []u8, upper_bound, cursor: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L226)
 
 Step forward to the next UTF-8 codepoint boundary.
 
@@ -1443,7 +1443,7 @@ Step forward to the next UTF-8 codepoint boundary.
 input_box_owns_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L451)
 
 Return whether this input box currently owns the shared press state.
 
@@ -1455,7 +1455,7 @@ Return whether this input box currently owns the shared press state.
 input_box_prefix_width :: proc(params: Input_Box_Draw_Params) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1306)
 
 Measure the prompt prefix width in pixels for one input box.
 
@@ -1467,7 +1467,7 @@ Measure the prompt prefix width in pixels for one input box.
 input_box_prev_codepoint_start :: proc(buffer: []u8, lower_bound, cursor: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L210)
 
 Step backward to the previous UTF-8 codepoint boundary.
 
@@ -1479,7 +1479,7 @@ Step backward to the previous UTF-8 codepoint boundary.
 input_box_release_press :: proc(params: Input_Box_Params, press_owner: ^core.Ui_Press_Owner_State, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L479)
 
 Release shared press ownership for the input box when the click ends.
 
@@ -1491,7 +1491,7 @@ Release shared press ownership for the input box when the click ends.
 input_box_replace_byte_range :: proc(buffer: []u8, edit: Input_Box_Edit_State, start, end: int, replacement: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L685)
 
 Replace the byte range [start, end) with replacement text and move caret to replacement end.
 Side effects: mutates text_len and caret.
@@ -1504,7 +1504,7 @@ Side effects: mutates text_len and caret.
 input_box_replace_byte_range_supports_utf8_safe_replacement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L456)
 
 Verify byte-range replacement swaps UTF-8 content and moves the caret.
 
@@ -1516,7 +1516,7 @@ Verify byte-range replacement swaps UTF-8 content and moves the caret.
 input_box_replace_text :: proc(buffer: []u8, text_len, caret: ^int, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L646)
 
 Replace text buffer contents and move caret to end of copied text.
 Side effects: mutates text_len and caret.
@@ -1529,7 +1529,7 @@ Side effects: mutates text_len and caret.
 input_box_resolve_press :: proc(params: Input_Box_Params, press_owner: ^core.Ui_Press_Owner_State, local_mouse: rl.Vector2, drawn_rect: rl.Rectangle) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1055)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1055)
 
 Resolve hover state and press ownership for one input box frame.
 
@@ -1541,7 +1541,7 @@ Resolve hover state and press ownership for one input box frame.
 input_box_run_keyboard_events :: proc(params: Input_Box_Params, events: Input_Box_Events, visible_cols: int, frame: Input_Box_Frame_State) -> Input_Box_Edit_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1030)
 
 Apply keyboard events for one frame, updating text/caret/viewport in place.
 
@@ -1556,7 +1556,7 @@ Returns:
 input_box_shift_tail :: proc(buffer: []u8, tail_start, tail_len, replace_start, shift: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L666)
 
 Shift the tail bytes to make room for (or remove) the length delta.
 
@@ -1568,7 +1568,7 @@ Shift the tail bytes to make room for (or remove) the length delta.
 input_box_should_draw_caret :: proc(timestamp_seconds, half_period_seconds: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L169)
 
 Resolve whether caret should be visible for the current blink phase.
 
@@ -1580,7 +1580,7 @@ Resolve whether caret should be visible for the current blink phase.
 input_box_try_capture_press :: proc(params: Input_Box_Params, press_owner: ^core.Ui_Press_Owner_State, hovered: bool, can_interact: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L461)
 
 Capture shared press ownership for the input box on initial click.
 
@@ -1592,7 +1592,7 @@ Capture shared press ownership for the input box on initial click.
 input_box_update_viewport_for_caret :: proc(caret, visible_cols: int, viewport: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L804)
 
 Shift viewport start so caret remains visible in the current window.
 Side effects: mutates viewport.
@@ -1605,7 +1605,7 @@ Side effects: mutates viewport.
 input_box_utf8_helpers_preserve_codepoint_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L122)
 
 Verify the input-box UTF-8 helpers preserve codepoint boundaries.
 
@@ -1617,7 +1617,7 @@ Verify the input-box UTF-8 helpers preserve codepoint boundaries.
 input_box_utf8_lead_width :: proc(first: u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L414)
 
 Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 
@@ -1629,7 +1629,7 @@ Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 input_box_utf8_prefix_fit :: proc(text: string, max_bytes: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L423)
 
 Return byte count from text that fits in max_bytes without splitting UTF-8 codepoints.
 
@@ -1641,7 +1641,7 @@ Return byte count from text that fits in max_bytes without splitting UTF-8 codep
 input_box_utf8_sequence_len :: proc(text: string, at: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L392)
 
 Decode one UTF-8 sequence length from text at byte offset.
 
@@ -1653,7 +1653,7 @@ Decode one UTF-8 sequence length from text at byte offset.
 input_box_visible_cols :: proc(width, advance: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L441)
 
 Compute visible column count for current draw width and character advance.
 
@@ -1665,7 +1665,7 @@ Compute visible column count for current draw width and character advance.
 input_box_visible_text :: proc(params: Input_Box_Draw_Params, line_start, line_end, caret_col_in_line, visible_cols: int) -> (: string, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L1257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L1257)
 
 Compute the visible text slice and clamped viewport for one non-terminal input box.
 
@@ -1681,7 +1681,7 @@ Returns:
 is_scratchpad_selected :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L51)
 
 Return whether the currently selected tree item is the scratchpad node.
 
@@ -1693,7 +1693,7 @@ Return whether the currently selected tree item is the scratchpad node.
 list_item_local_mouse :: proc(mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/list_item.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/list_item.odin#L28)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -1705,7 +1705,7 @@ Convert screen-space mouse position into local interaction space.
 list_item_run_press :: proc(params: List_Item_Params, press_owner: ^core.Ui_Press_Owner_State, drawn_rect: rl.Rectangle, hovered, hovered_item: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/list_item.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/list_item.odin#L75)
 
 Run the press acquire/release lifecycle for one list item; returns clicked.
 
@@ -1717,7 +1717,7 @@ Run the press acquire/release lifecycle for one list item; returns clicked.
 merge_tree_hit :: proc(dst: ^Tree_Hit, src: Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L211)
 
 Merge child tree hit results into a single accumulator.
 
@@ -1729,7 +1729,7 @@ Merge child tree hit results into a single accumulator.
 prepare_ui_frame :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui.odin#L121)
 
 Prepare frame geometry and report whether Dynview cache construction is required.
 
@@ -1741,7 +1741,7 @@ Prepare frame geometry and report whether Dynview cache construction is required
 request_scratchpad_completion :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, tab_pressed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L162)
 
 Submit one generic completion request without blocking the display thread.
 
@@ -1753,7 +1753,7 @@ Submit one generic completion request without blocking the display thread.
 scale_rect_about_center :: proc(rect: rl.Rectangle, scale: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L51)
 
 Scale a rectangle around its center for hover/press visual feedback.
 
@@ -1765,7 +1765,7 @@ Scale a rectangle around its center for hover/press visual feedback.
 scratchpad_bottom_detection_uses_terminal_epsilon :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L178)
 
 Verify scratchpad bottom detection uses the terminal epsilon.
 
@@ -1777,7 +1777,7 @@ Verify scratchpad bottom detection uses the terminal epsilon.
 scratchpad_completion_payload_parses_and_applies :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L185)
 
 Verify a scratchpad completion payload parses and applies to the input.
 
@@ -1789,7 +1789,7 @@ Verify a scratchpad completion payload parses and applies to the input.
 scratchpad_completion_payload_rejects_missing_separator :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L477)
 
 Verify a completion payload rejects a missing separator.
 
@@ -1801,7 +1801,7 @@ Verify a completion payload rejects a missing separator.
 scratchpad_completion_requires_latest_request :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L328)
 
 Verify a completion only applies to the latest request generation.
 
@@ -1813,7 +1813,7 @@ Verify a completion only applies to the latest request generation.
 scratchpad_empty_backspace_exits_help_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L260)
 
 Verify an empty backspace exits help mode.
 
@@ -1825,7 +1825,7 @@ Verify an empty backspace exits help mode.
 scratchpad_find_payload_newlines :: proc(payload: string) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L94)
 
 Find the first and second newline offsets in one payload.
 
@@ -1841,7 +1841,7 @@ Returns:
 scratchpad_finish_scroll :: proc(ctx: Scratchpad_Panel_Context, scroll_begin: Scroll_Container_Begin_Result, layout: Scratchpad_Terminal_Layout, terminal_panel: rl.Rectangle, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L647)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L647)
 
 Finalize the scroll container for one scratchpad frame, updating pin state.
 
@@ -1853,7 +1853,7 @@ Finalize the scroll container for one scratchpad frame, updating pin state.
 scratchpad_history_payload_restores_mode_and_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L211)
 
 Verify a history payload restores the mode and text.
 
@@ -1865,7 +1865,7 @@ Verify a history payload restores the mode and text.
 scratchpad_incomplete_submit_appends_newline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L306)
 
 Verify an incomplete submit appends a trailing newline.
 
@@ -1877,7 +1877,7 @@ Verify an incomplete submit appends a trailing newline.
 scratchpad_input_box_params :: proc(ctx: Scratchpad_Panel_Context, layout: Scratchpad_Terminal_Layout, terminal_panel: rl.Rectangle, mouse_input: Mouse_Input_State) -> Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L531)
 
 Build the input-box params for the scratchpad live terminal input.
 
@@ -1889,7 +1889,7 @@ Build the input-box params for the scratchpad live terminal input.
 scratchpad_input_columns :: proc(panel: rl.Rectangle, font: rl.Font, mode: core.Scratchpad_Input_Mode) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L192)
 
 Measure prompt-aligned columns available to terminal input text.
 
@@ -1901,7 +1901,7 @@ Measure prompt-aligned columns available to terminal input text.
 scratchpad_input_text :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L65)
 
 Read the current scratchpad input text from the fixed-size UI buffer.
 
@@ -1913,7 +1913,7 @@ Read the current scratchpad input text from the fixed-size UI buffer.
 scratchpad_parse_completion_payload :: proc(payload: string) -> Scratchpad_Completion_Payload {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L112)
 
 Decode a generic completion payload encoded as `start\nend\nreplacement`.
 
@@ -1925,7 +1925,7 @@ Decode a generic completion payload encoded as `start\nend\nreplacement`.
 scratchpad_parse_history_payload :: proc(payload: string) -> Scratchpad_History_Payload {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L146)
 
 Decode a mode-tagged history payload encoded as `mode\ntext`.
 
@@ -1937,7 +1937,7 @@ Decode a mode-tagged history payload encoded as `mode\ntext`.
 scratchpad_parse_non_negative_int :: proc(text: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L73)
 
 Parse a non-negative integer from ASCII digits.
 
@@ -1949,7 +1949,7 @@ Parse a non-negative integer from ASCII digits.
 scratchpad_parse_non_negative_int_rejects_non_digits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L196)
 
 Verify scratchpad_parse_non_negative_int rejects non-digit input.
 
@@ -1961,7 +1961,7 @@ Verify scratchpad_parse_non_negative_int rejects non-digit input.
 scratchpad_pasted_question_mark_stays_in_julia_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L243)
 
 Verify a pasted question mark stays in Julia mode.
 
@@ -1973,7 +1973,7 @@ Verify a pasted question mark stays in Julia mode.
 scratchpad_pin_layout_to_bottom :: proc(ctx: Scratchpad_Panel_Context, output_text_legacy: string, layout: Scratchpad_Terminal_Layout) -> Scratchpad_Terminal_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L483)
 
 Recompute the layout pinned to the bottom when bottom-pinning is active.
 
@@ -1985,7 +1985,7 @@ Recompute the layout pinned to the bottom when bottom-pinning is active.
 scratchpad_prompt :: proc(mode: core.Scratchpad_Input_Mode) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L46)
 
 Return the live terminal prompt for the active Scratchpad editor mode.
 
@@ -1997,7 +1997,7 @@ Return the live terminal prompt for the active Scratchpad editor mode.
 scratchpad_prompt_tracks_input_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L204)
 
 Verify the scratchpad prompt tracks the active input mode.
 
@@ -2009,7 +2009,7 @@ Verify the scratchpad prompt tracks the active input mode.
 scratchpad_question_mark_enters_help_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L225)
 
 Verify a typed question mark enters help mode.
 
@@ -2021,7 +2021,7 @@ Verify a typed question mark enters help mode.
 scratchpad_scroll_is_at_bottom :: proc(scroll_y, max_scroll: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L187)
 
 Return whether a scroll position is at the newest terminal content.
 
@@ -2033,7 +2033,7 @@ Return whether a scroll position is at the newest terminal content.
 scratchpad_stale_submit_preserves_newer_input :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L281)
 
 Verify a stale submit preserves the newer input text.
 
@@ -2045,7 +2045,7 @@ Verify a stale submit preserves the newer input text.
 scratchpad_sync_scroll :: proc(ctx: Scratchpad_Panel_Context, mouse_input: Mouse_Input_State, layout: Scratchpad_Terminal_Layout, scroll_step: f32) -> Scroll_Container_Begin_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L446)
 
 Run the scroll container for the scratchpad transcript and return its panel.
 Updates the live scroll offset and re-pins the bottom when the user scrolls.
@@ -2058,7 +2058,7 @@ Updates the live scroll offset and re-pins the bottom when the user scrolls.
 scratchpad_terminal_layout :: proc(ctx: Scratchpad_Panel_Context, fallback_text: string, scroll_y: f32) -> Scratchpad_Terminal_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L205)
 
 Build unified transcript and live-input geometry for one terminal frame.
 
@@ -2070,7 +2070,7 @@ Build unified transcript and live-input geometry for one terminal frame.
 scratchpad_track_output_length :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, output_len: int, max_scroll: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L676)
 
 Track transcript length changes and re-pin the scroll to the bottom.
 
@@ -2082,7 +2082,7 @@ Track transcript length changes and re-pin the scroll to the bottom.
 scroll_container_apply_drag :: proc(params: Scroll_Container_End_Params, local_mouse: rl.Vector2, scrollbar: Vertical_Scrollbar_Geometry, scroll_y_out: ^f32, state_out: ^Scroll_Container_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L342)
 
 Update scroll position from an active thumb drag, or end the drag.
 
@@ -2094,7 +2094,7 @@ Update scroll position from an active thumb drag, or end the drag.
 scroll_container_begin :: proc(params: Scroll_Container_Begin_Params) -> Scroll_Container_Begin_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L237)
 
 Create scroll-container frame state and apply wheel scrolling from hint data.
 
@@ -2106,7 +2106,7 @@ Create scroll-container frame state and apply wheel scrolling from hint data.
 scroll_container_begin_drag :: proc(params: Scroll_Container_Begin_Params, hint: Scroll_Overflow_Hint, local_mouse: rl.Vector2, is_dragging_thumb: ^bool, drag_offset_y: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L188)
 
 Advance the thumb-drag lifecycle for one scroll-container begin frame.
 
@@ -2118,7 +2118,7 @@ Advance the thumb-drag lifecycle for one scroll-container begin frame.
 scroll_container_build_ref :: proc(params: Scroll_Container_Begin_Params, hint: Scroll_Overflow_Hint, view_rect: rl.Rectangle, hovered_view: bool, state: Scroll_Container_State) -> Scroll_Container_Ref {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L215)
 
 Build the scroll-container frame reference from the begin-frame results.
 
@@ -2130,7 +2130,7 @@ Build the scroll-container frame reference from the begin-frame results.
 scroll_container_draw_scrollbar :: proc(scrollbar: Vertical_Scrollbar_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L392)
 
 Draw the scrollbar track and thumb when a scrollbar is present.
 
@@ -2142,7 +2142,7 @@ Draw the scrollbar track and thumb when a scrollbar is present.
 scroll_container_end :: proc(params: Scroll_Container_End_Params) -> Scroll_Container_End_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L444)
 
 Finalize scrollbar state, drag lifecycle, and clamped scroll output.
 
@@ -2154,7 +2154,7 @@ Finalize scrollbar state, drag lifecycle, and clamped scroll output.
 scroll_container_end_apply_drag :: proc(params: Scroll_Container_End_Params, local_mouse: rl.Vector2, scrollbar: Vertical_Scrollbar_Geometry, scroll_y_out: ^f32, state_out: ^Scroll_Container_State) -> Vertical_Scrollbar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L403)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L403)
 
 Apply an active thumb drag and rebuild the scrollbar at the new position.
 
@@ -2166,7 +2166,7 @@ Apply an active thumb drag and rebuild the scrollbar at the new position.
 scroll_container_end_initial_scrollbar :: proc(params: Scroll_Container_End_Params, scroll_y_out: ^f32) -> (: Vertical_Scrollbar_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L428)
 
 Resolve the initial scrollbar for one end frame, or none when content fits.
 
@@ -2182,7 +2182,7 @@ Returns:
 scroll_container_end_no_scrollbar :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int, scroll_y_out: f32, state_out: ^Scroll_Container_State) -> Scroll_Container_End_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L321)
 
 Build the no-scrollbar end result, releasing any owned press.
 
@@ -2194,7 +2194,7 @@ Build the no-scrollbar end result, releasing any owned press.
 scroll_container_end_try_capture :: proc(params: Scroll_Container_End_Params, local_mouse: rl.Vector2, scrollbar: Vertical_Scrollbar_Geometry, state_out: ^Scroll_Container_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L372)
 
 Capture the thumb press when the drag has not started yet.
 
@@ -2206,7 +2206,7 @@ Capture the thumb press when the drag has not started yet.
 scroll_container_in_interaction_space :: proc(local_mouse: rl.Vector2, interaction_space_rect: rl.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L134)
 
 Return whether local pointer input is inside the active interaction space.
 
@@ -2218,7 +2218,7 @@ Return whether local pointer input is inside the active interaction space.
 scroll_container_local_mouse :: proc(mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L123)
 
 Convert screen-space pointer position to local interaction space.
 
@@ -2230,7 +2230,7 @@ Convert screen-space pointer position to local interaction space.
 scroll_container_owns_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L142)
 
 Return whether the shared press owner currently belongs to this scrollbar.
 
@@ -2242,7 +2242,7 @@ Return whether the shared press owner currently belongs to this scrollbar.
 scroll_container_release_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int, is_dragging_thumb: ^bool, drag_offset_y: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L171)
 
 Release shared press ownership when a scrollbar thumb drag ends.
 
@@ -2254,7 +2254,7 @@ Release shared press ownership when a scrollbar thumb drag ends.
 scroll_container_try_capture_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int, input: Scrollbar_Capture_Input, is_dragging_thumb: ^bool, drag_offset_y: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L152)
 
 Capture shared press ownership for a scrollbar thumb when available.
 
@@ -2266,7 +2266,7 @@ Capture shared press ownership for a scrollbar thumb when available.
 scroll_overflow_hint :: proc(geom: Scroll_Overflow_Geometry, mouse_input: Mouse_Input_State, scroll_y_out: ^f32, use_wheel_step: f32) -> Scroll_Overflow_Hint {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L280)
 
 Compute scrollbar geometry and apply wheel scroll when content overflows.
 Compute scrollbar geometry and apply wheel scroll when content overflows.
@@ -2279,7 +2279,7 @@ Compute scrollbar geometry and apply wheel scroll when content overflows.
 scrollbar_thumb_height :: proc(panel_height: f32, content_h: f32, thumb_min_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L492)
 
 Compute scrollbar thumb height from content-to-panel ratio.
 
@@ -2291,7 +2291,7 @@ Compute scrollbar thumb height from content-to-panel ratio.
 scrollbar_thumb_math_clamps_and_positions_correctly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L45)
 
 Verify the scrollbar thumb math clamps and positions correctly.
 
@@ -2303,7 +2303,7 @@ Verify the scrollbar thumb math clamps and positions correctly.
 scrollbar_thumb_y :: proc(panel_y, panel_height, thumb_h, scroll_y, max_scroll: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L506)
 
 Compute scrollbar thumb y-position from scroll offset.
 
@@ -2315,7 +2315,7 @@ Compute scrollbar thumb y-position from scroll offset.
 seed_scratchpad_async_result :: proc(slot: ^app_bridge.Scratchpad_Async_Slot, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L272)
 
 Seed one scratchpad async result slot for testing.
 
@@ -2327,7 +2327,7 @@ Seed one scratchpad async result slot for testing.
 seed_tree_node :: proc(node: ^app_core.Euclid_Julia_Animation_Interface, parent: ^app_core.Euclid_Julia_Animation_Interface, first_child: ^app_core.Euclid_Julia_Animation_Interface, next_sibling: ^app_core.Euclid_Julia_Animation_Interface, expanded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L65)
 
 Seed one tree node with a name and optional children for testing.
 
@@ -2339,7 +2339,7 @@ Seed one tree node with a name and optional children for testing.
 set_selected_animation :: proc(ji: ^core.Euclid_Julia_Interface, selected: ^core.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L154)
 
 Mark one animation selected and clear selection on others.
 
@@ -2351,7 +2351,7 @@ Mark one animation selected and clear selection on others.
 settings_stack_row :: proc(rect: rl.Rectangle, segment_size: f32, cursor: Stack_Panel_Cursor) -> Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L245)
 
 Place one fixed-size settings row and return it with the advanced cursor.
 
@@ -2363,7 +2363,7 @@ Place one fixed-size settings row and return it with the advanced cursor.
 settings_view_layout_rows :: proc(stack_rect: rl.Rectangle) -> Settings_View_Rows {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L263)
 
 Lay out the settings view rows and return their y-positions.
 
@@ -2375,7 +2375,7 @@ Lay out the settings view rows and return their y-positions.
 slider_apply_drag_value :: proc(clamped: ^int, input: Slider_Drag_Input, owns_press: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L158)
 
 Apply drag position to compute slider value while this slider owns press.
 
@@ -2387,7 +2387,7 @@ Apply drag position to compute slider value while this slider owns press.
 slider_apply_wheel_step :: proc(clamped: ^int, min_value, max_value: int, mouse_input: Mouse_Input_State, hit: rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L91)
 
 Apply one wheel-step value change when the pointer is over the slider hit area.
 
@@ -2399,7 +2399,7 @@ Apply one wheel-step value change when the pointer is over the slider hit area.
 slider_hit_rect :: proc(track: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L81)
 
 Build the expanded hit area around a slider track.
 
@@ -2411,7 +2411,7 @@ Build the expanded hit area around a slider track.
 slider_knob_draw_style :: proc(knob: rl.Rectangle, panel: rl.Rectangle, mouse_input: Mouse_Input_State, pressed_knob: bool) -> (: rl.Rectangle, : rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L174)
 
 Build knob draw rect and color with icon-button-style hover/press feedback.
 
@@ -2423,7 +2423,7 @@ Build knob draw rect and color with icon-button-style hover/press feedback.
 slider_owns_press :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, press_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L114)
 
 Return whether this slider currently owns the shared global press state.
 
@@ -2435,7 +2435,7 @@ Return whether this slider currently owns the shared global press state.
 slider_release_if_needed :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, mouse_input: Mouse_Input_State, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L142)
 
 Release shared press ownership when the current mouse hold ends.
 
@@ -2447,7 +2447,7 @@ Release shared press ownership when the current mouse hold ends.
 slider_resolve_value :: proc(params: Integer_Slider_Params, track: rl.Rectangle, hit: rl.Rectangle) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L215)
 
 Compute the clamped slider value after wheel/press/drag interaction.
 
@@ -2463,7 +2463,7 @@ Returns:
 slider_track_rect :: proc(panel: rl.Rectangle, row_y: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L71)
 
 Build the slider track rectangle for one settings row.
 
@@ -2475,7 +2475,7 @@ Build the slider track rectangle for one settings row.
 slider_try_capture_press :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, mouse_input: Mouse_Input_State, press_id: int, hovered_hit: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L124)
 
 Capture shared press ownership for this slider if no control currently owns it.
 
@@ -2487,7 +2487,7 @@ Capture shared press ownership for this slider if no control currently owns it.
 stack_panel_accumulate_used_rect :: proc(cursor_in: Stack_Panel_Cursor, segment_rect: rl.Rectangle) -> (: bool, : rl.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L73)
 
 Expand used geometry to include the latest segment rectangle.
 
@@ -2499,7 +2499,7 @@ Expand used geometry to include the latest segment rectangle.
 stack_panel_clamp_x :: proc(rect, bounds: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L57)
 
 Clamp rectangle on X axis against bounds using intersection semantics.
 
@@ -2511,7 +2511,7 @@ Clamp rectangle on X axis against bounds using intersection semantics.
 stack_panel_clamp_y :: proc(rect, bounds: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L50)
 
 Clamp rectangle on Y axis against bounds using intersection semantics.
 
@@ -2523,7 +2523,7 @@ Clamp rectangle on Y axis against bounds using intersection semantics.
 stack_panel_cursor_zero :: proc() -> Stack_Panel_Cursor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L37)
 
 Create a zeroed stack cursor for the first placement in a stack sequence.
 
@@ -2535,7 +2535,7 @@ Create a zeroed stack cursor for the first placement in a stack sequence.
 stack_panel_direction_sign :: proc(direction_sign: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L42)
 
 Normalize direction to +1 or -1 for deterministic stack placement.
 
@@ -2547,7 +2547,7 @@ Normalize direction to +1 or -1 for deterministic stack placement.
 stack_panel_place_segment :: proc(params: Stack_Panel_Params) -> Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L138)
 
 Resolve one stack segment placement and advance cursor state.
 
@@ -2559,7 +2559,7 @@ Resolve one stack segment placement and advance cursor state.
 stack_panel_segment_rect_x :: proc(params: Stack_Panel_Params, bounds: rl.Rectangle, direction: f32, segment_size: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L114)
 
 Compute the segment rect along the X axis with clamping.
 
@@ -2571,7 +2571,7 @@ Compute the segment rect along the X axis with clamping.
 stack_panel_segment_rect_y :: proc(params: Stack_Panel_Params, bounds: rl.Rectangle, direction: f32, segment_size: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L90)
 
 Compute the segment rect along the Y axis with clamping.
 
@@ -2583,7 +2583,7 @@ Compute the segment rect along the Y axis with clamping.
 stack_panel_segment_size :: proc(params: Stack_Panel_Params) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/stack_panel.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/stack_panel.odin#L64)
 
 Resolve the segment size from optional fixed size or caller-provided extent.
 
@@ -2595,7 +2595,7 @@ Resolve the segment size from optional fixed size or caller-provided extent.
 submit_scratchpad_input_if_ready :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, submit_pressed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L271)
 
 Submit current scratchpad input when parse state is complete.
 
@@ -2607,7 +2607,7 @@ Submit current scratchpad input when parse state is complete.
 terminal_input_byte_offset_at :: proc(buffer: []u8, text_len, columns, target_row, target_col: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L319)
 
 Resolve a terminal row and column to the nearest UTF-8 byte caret.
 
@@ -2619,7 +2619,7 @@ Resolve a terminal row and column to the nearest UTF-8 byte caret.
 terminal_input_cell_maps_to_utf8_byte_caret :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L167)
 
 Verify a terminal input cell maps to the correct UTF-8 byte caret.
 
@@ -2631,7 +2631,7 @@ Verify a terminal input cell maps to the correct UTF-8 byte caret.
 terminal_input_layout_wraps_multiline_utf8_caret :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L152)
 
 Verify the terminal input layout wraps multiline UTF-8 caret correctly.
 
@@ -2643,7 +2643,7 @@ Verify the terminal input layout wraps multiline UTF-8 caret correctly.
 terminal_input_line_end :: proc(buffer: []u8, text_len, line_start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L260)
 
 Return the end byte offset of the logical line beginning at line_start.
 
@@ -2655,7 +2655,7 @@ Return the end byte offset of the logical line beginning at line_start.
 terminal_input_line_row_count :: proc(codepoint_count, columns: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L270)
 
 Return wrapped row count for one logical line, preserving one row when empty.
 
@@ -2667,7 +2667,7 @@ Return wrapped row count for one logical line, preserving one row when empty.
 terminal_input_position :: proc(buffer: []u8, text_len, caret, columns: int) -> Terminal_Input_Position {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L277)
 
 Resolve one byte caret into terminal-style wrapped row and column coordinates.
 
@@ -2679,7 +2679,7 @@ Resolve one byte caret into terminal-style wrapped row and column coordinates.
 terminal_input_row_count :: proc(buffer: []u8, text_len, caret, columns: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L299)
 
 Return terminal-style wrapped rows needed for text and its active caret cell.
 
@@ -2691,7 +2691,7 @@ Return terminal-style wrapped rows needed for text and its active caret cell.
 text_button_colors :: proc(params: Text_Button_Params, hovered: bool, pressed: bool) -> Text_Button_Colors {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L85)
 
 Resolve text button background, foreground, and border colors from state.
 
@@ -2703,7 +2703,7 @@ Resolve text button background, foreground, and border colors from state.
 text_button_local_mouse :: proc(mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L115)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -2715,7 +2715,7 @@ Convert screen-space mouse position into local interaction space.
 text_button_owns_press :: proc(press_owner: ^core.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L37)
 
 Resolve whether this text button currently owns the shared press state.
 
@@ -2727,7 +2727,7 @@ Resolve whether this text button currently owns the shared press state.
 text_button_release_press :: proc(press_owner: ^core.Ui_Press_Owner_State, mouse: Mouse_Input_State, can_interact: bool, hovered_item: bool, owns_press: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L65)
 
 Release shared press ownership and resolve whether the button was clicked.
 
@@ -2739,7 +2739,7 @@ Release shared press ownership and resolve whether the button was clicked.
 text_button_try_capture_press :: proc(press_owner: ^core.Ui_Press_Owner_State, params: Text_Button_Params, hovered: bool, can_interact: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_button.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_button.odin#L47)
 
 Capture shared press ownership for a text button when it is newly pressed.
 
@@ -2751,7 +2751,7 @@ Capture shared press ownership for a text button when it is newly pressed.
 tree_expander_darken :: proc(color: rl.Color, amount: f32) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_expander.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_expander.odin#L39)
 
 Darken icon color for pressed-state feedback.
 
@@ -2763,7 +2763,7 @@ Darken icon color for pressed-state feedback.
 tree_expander_local_mouse :: proc(mouse: Mouse_Input_State, scroll_offset: rl.Vector2) -> rl.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_expander.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_expander.odin#L28)
 
 Convert screen-space mouse position into local expander coordinates.
 
@@ -2775,7 +2775,7 @@ Convert screen-space mouse position into local expander coordinates.
 tree_expander_scaled_rect :: proc(rect: rl.Rectangle, scale: f32) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_expander.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_expander.odin#L51)
 
 Scale around center for hover/press emphasis while preserving anchor behavior.
 
@@ -2787,7 +2787,7 @@ Scale around center for hover/press emphasis while preserving anchor behavior.
 tree_list_scroll_begin :: proc(params: Tree_List_Params, content_h: f32) -> Scroll_Container_Begin_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L467)
 
 Begin the tree list scroll container and return it with the clamped panel.
 
@@ -2799,7 +2799,7 @@ Begin the tree list scroll container and return it with the clamped panel.
 tree_list_scroll_end :: proc(params: Tree_List_Params, content_h: f32, scroll_begin: Scroll_Container_Begin_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L526)
 
 End the tree list scroll container and commit drag state.
 
@@ -2811,7 +2811,7 @@ End the tree list scroll container and commit drag state.
 tree_list_walk_and_release :: proc(params: Tree_List_Params, scroll_begin: Scroll_Container_Begin_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L490)
 
 Walk and draw the visible tree rows, then release any completed press.
 
@@ -2823,7 +2823,7 @@ Walk and draw the visible tree rows, then release any completed press.
 tree_node_press_id :: proc(node: ^core.Euclid_Julia_Animation_Interface) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L143)
 
 Build a stable per-frame widget id for a node based on its pointer value.
 
@@ -2835,7 +2835,7 @@ Build a stable per-frame widget id for a node based on its pointer value.
 tree_row_count_guard_stops_recursive_walks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L372)
 
 Verify the tree row-count guard stops recursive walks.
 
@@ -2847,7 +2847,7 @@ Verify the tree row-count guard stops recursive walks.
 tree_row_count_respects_expansion_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L80)
 
 Verify the tree row count respects each node's expansion state.
 
@@ -2859,7 +2859,7 @@ Verify the tree row count respects each node's expansion state.
 tree_toolbar_button :: proc(ctx: Tree_Toolbar_Context, id: int, rect: rl.Rectangle, icon_id: Icon_Button_Id, toggle: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L91)
 
 Draw one toolbar icon button and report whether it was clicked.
 
@@ -2871,7 +2871,7 @@ Draw one toolbar icon button and report whether it was clicked.
 tree_toolbar_layout_slots :: proc(ctx: Tree_Toolbar_Context) -> Tree_Toolbar_Slots {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L54)
 
 Lay out the toolbar button slots for one frame.
 
@@ -2883,7 +2883,7 @@ Lay out the toolbar button slots for one frame.
 tree_toolbar_place_slot :: proc(lane: rl.Rectangle, size: f32, origin_x: f32, direction: int, cursor: Stack_Panel_Cursor) -> Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L36)
 
 Place one toolbar slot in the lane and advance the cursor.
 
@@ -2895,7 +2895,7 @@ Place one toolbar slot in the lane and advance the cursor.
 ui_rect_valid :: proc(rect: rl.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/layout.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/layout.odin#L53)
 
 Validate region geometry before draw dispatch.
 Report whether one rectangle has non-negative dimensions.
@@ -2908,7 +2908,7 @@ Report whether one rectangle has non-negative dimensions.
 ui_regions_baseline_is_valid_and_consistent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L12)
 
 Verify the baseline UI regions are valid and mutually consistent.
 
@@ -2920,7 +2920,7 @@ Verify the baseline UI regions are valid and mutually consistent.
 validate_ui_regions :: proc(regions: core.Ui_Regions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/layout.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/layout.odin#L58)
 
 Validate that every UI region has non-negative dimensions.
 
@@ -2932,7 +2932,7 @@ Validate that every UI region has non-negative dimensions.
 validate_ui_regions_rejects_negative_dimensions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/ui_tests.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/ui_tests.odin#L31)
 
 Verify UI region validation rejects negative dimensions.
 
@@ -2944,7 +2944,7 @@ Verify UI region validation rejects negative dimensions.
 view_text_content_panel :: proc(panel: rl.Rectangle) -> rl.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L19)
 
 Compute the bordered text viewport used by normal and Scratchpad views.
 
@@ -2956,7 +2956,7 @@ Compute the bordered text viewport used by normal and Scratchpad views.
 view_text_draw_content :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, text_panel: rl.Rectangle, view_text: string, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L60)
 
 Draw the view-text transcript content and copy affordances.
 
@@ -2968,7 +2968,7 @@ Draw the view-text transcript content and copy affordances.
 view_text_scroll_begin :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, text_panel: rl.Rectangle, content_h: f32, mouse_input: Mouse_Input_State) -> Scroll_Container_Begin_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L31)
 
 Begin the view-text scroll container and return it with the clamped panel.
 
@@ -2980,7 +2980,7 @@ Begin the view-text scroll container and return it with the clamped panel.
 view_text_scroll_end :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, input: View_Text_Scroll_End, scroll_begin: Scroll_Container_Begin_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L93)
 
 End the view-text scroll container and commit drag state.
 
@@ -2992,7 +2992,7 @@ End the view-text scroll container and commit drag state.
 walk_draw_child_nodes_limited :: proc(ctx: Tree_Walk_Context, first_child: ^core.Euclid_Julia_Animation_Interface, depth: int, content_y: ^f32, remaining: int) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L259)
 
 Traverse and draw child node branches with depth tracking.
 
@@ -3004,7 +3004,7 @@ Traverse and draw child node branches with depth tracking.
 walk_draw_tree_node_limited :: proc(ctx: Tree_Walk_Context, node: ^core.Euclid_Julia_Animation_Interface, depth: int, content_y: ^f32, remaining: int) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L380)
 
 Traverse one tree node branch with clipping-aware row handling.
 
@@ -3016,7 +3016,7 @@ Traverse one tree node branch with clipping-aware row handling.
 walk_draw_tree_roots :: proc(ctx: Tree_Walk_Context, content_y: ^f32) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L419)
 
 Traverse and draw root nodes, aggregating click hits.
 
@@ -3028,7 +3028,7 @@ Traverse and draw root nodes, aggregating click hits.
 walk_merge_child_hits :: proc(ctx: Tree_Walk_Context, child_first: ^core.Euclid_Julia_Animation_Interface, depth: int, cursor: Tree_Walk_Cursor, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L364)
 
 Walk and merge child-node hits for one expanded parent.
 
@@ -3042,7 +3042,7 @@ Walk and merge child-node hits for one expanded parent.
 Gif_Slider_Rows :: struct {downsample_y: f32, frame_step_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/gif_panel.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/gif_panel.odin#L11)
 
 Row y-positions for the GIF panel's two sliders.
 
@@ -3054,7 +3054,7 @@ Row y-positions for the GIF panel's two sliders.
 Input_Box_Caret_Placement :: struct {caret_col_in_line: int, visible_start: int, visible_cols: int, content_x: f32, row_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L120)
 
 Caret placement inputs for one focused non-terminal input box.
 
@@ -3066,7 +3066,7 @@ Caret placement inputs for one focused non-terminal input box.
 Input_Box_Click_Context :: struct {visible_cols: int, viewport: int, line_start: int, line_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L151)
 
 Line context for one caret click within the visible text.
 
@@ -3078,7 +3078,7 @@ Line context for one caret click within the visible text.
 Input_Box_Click_Geometry :: struct {hovered: bool, local_mouse: rl.Vector2, text_rect: rl.Rectangle, viewport: int, line_start: int, line_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L159)
 
 Mouse-click geometry for one caret placement within the visible text.
 
@@ -3090,7 +3090,7 @@ Mouse-click geometry for one caret placement within the visible text.
 Input_Box_Edit_Outcome :: struct {moved_up: bool, moved_down: bool, paste_applied: bool, changed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L129)
 
 Keyboard edit outcome for one input box frame.
 
@@ -3102,7 +3102,7 @@ Keyboard edit outcome for one input box frame.
 Input_Box_Edit_State :: struct {text_len: ^int, caret: ^int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L108)
 
 Mutable caret/text state shared by input-box edit operations.
 
@@ -3114,7 +3114,7 @@ Mutable caret/text state shared by input-box edit operations.
 Input_Box_Frame_State :: struct {text_len: ^int, caret: ^int, viewport: ^int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L144)
 
 Mutable text/caret/viewport state threaded through one input frame.
 
@@ -3126,7 +3126,7 @@ Mutable text/caret/viewport state threaded through one input frame.
 Input_Box_Interaction_Flags :: struct {owns_press: bool, mouse_left_down: bool, hovered: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L137)
 
 Interaction flags for one handled input box frame.
 
@@ -3138,7 +3138,7 @@ Interaction flags for one handled input box frame.
 Input_Box_Key_State :: struct {text_len: ^int, caret: ^int, viewport: ^int, moved_up: ^bool, moved_down: ^bool, paste_applied: ^bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L98)
 
 Mutable text/caret state threaded through one frame of keyboard input,
 grouped with the per-frame outcome flags so the apply step passes one
@@ -3152,7 +3152,7 @@ coherent value instead of a long out-parameter list.
 Input_Box_Movement_Flags :: struct {moved_up: ^bool, moved_down: ^bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/input_box.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/input_box.odin#L114)
 
 Mutable up/down movement flags produced by caret movement.
 
@@ -3164,7 +3164,7 @@ Mutable up/down movement flags produced by caret movement.
 Integer_Slider_Params :: struct {panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, press_id: int, label: string, value: ^int, min_value: int, max_value: int, font: rl.Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L15)
 
 Inputs for one reusable integer slider control: placement, pointer input,
 shared UI/press state, label, value cell, and the allowed range, grouped so
@@ -3178,7 +3178,7 @@ the draw call passes one coherent value.
 Scratchpad_Panel_Context :: struct {state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, panel: rl.Rectangle, font: rl.Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scratchpad_panel.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scratchpad_panel.odin#L38)
 
 Shared panel/font context for scratchpad layout and scroll operations.
 
@@ -3190,7 +3190,7 @@ Shared panel/font context for scratchpad layout and scroll operations.
 Scroll_Container_Begin_Params :: struct {id: int, rect: rl.Rectangle, scroll_y_in: f32, content_height_hint: f32, mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2, interaction_space_rect: rl.Rectangle, wheel_step: f32, press_owner: ^core.Ui_Press_Owner_State, state_in: Scroll_Container_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L42)
 
 Inputs for starting a scroll-container frame: identity, geometry, current
 scroll position, content extent, pointer input, and shared press/drag
@@ -3204,7 +3204,7 @@ ownership, grouped so the begin call passes one coherent value.
 Scroll_Container_End_Params :: struct {scroll_ref: Scroll_Container_Ref, content_height_final: f32, scroll_y_in: f32, mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2, interaction_space_rect: rl.Rectangle, press_owner: ^core.Ui_Press_Owner_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L112)
 
 Inputs for finalizing one scroll-container frame, grouped so the end call
 passes one coherent value.
@@ -3217,7 +3217,7 @@ passes one coherent value.
 Scroll_Overflow_Geometry :: struct {view_rect: rl.Rectangle, content_height_hint: f32, scroll_offset: rl.Vector2, interaction_space_rect: rl.Rectangle, local_mouse: rl.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L102)
 
 Interaction geometry for one overflow-hint computation.
 
@@ -3229,7 +3229,7 @@ Interaction geometry for one overflow-hint computation.
 Scroll_Overflow_Hint :: struct {had_overflow: bool, track_rect: rl.Rectangle, thumb_rect: rl.Rectangle, hovered_thumb: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L71)
 
 Overflow geometry hint computed before drag lifecycle in scroll begin.
 
@@ -3241,7 +3241,7 @@ Overflow geometry hint computed before drag lifecycle in scroll begin.
 Scrollbar_Capture_Input :: struct {mouse_input: Mouse_Input_State, hovered_thumb: bool, local_mouse: rl.Vector2, thumb_rect: rl.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L86)
 
 Pointer/drag inputs for one scrollbar thumb capture attempt.
 
@@ -3253,7 +3253,7 @@ Pointer/drag inputs for one scrollbar thumb capture attempt.
 Scrollbar_Drag_Context :: struct {mouse_input: Mouse_Input_State, thumb: rl.Rectangle, panel_y: f32, panel_height: f32, thumb_h: f32, max_scroll: f32, scroll_y: ^f32, dragging: ^bool, drag_off: ^f32, drag_epsilon: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L57)
 
 Mutable drag state for one scrollbar thumb interaction, grouped with the
 panel geometry and scroll limits it operates against.
@@ -3266,7 +3266,7 @@ panel geometry and scroll limits it operates against.
 Settings_Toggle_Context :: struct {panel: rl.Rectangle, row_y: f32, mouse_input: Mouse_Input_State, ui_runtime: ^core.Euclid_Ui_Runtime_State, font: rl.Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L12)
 
 Shared context for one settings toggle checkbox row.
 
@@ -3278,7 +3278,7 @@ Shared context for one settings toggle checkbox row.
 Settings_View_Rows :: struct {slider_label_y: f32, stats_y: f32, fps_y: f32, limit_y: f32, sound_y: f32, simd_y: f32, gpu_dust_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/settings_panel.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/settings_panel.odin#L21)
 
 Row y-positions for the settings view's controls.
 
@@ -3290,7 +3290,7 @@ Row y-positions for the settings view's controls.
 Slider_Drag_Input :: struct {min_value: int, max_value: int, denom: int, mouse_input: Mouse_Input_State, track: rl.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/sliders.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/sliders.odin#L29)
 
 Value range and drag inputs for one slider drag update.
 
@@ -3302,7 +3302,7 @@ Value range and drag inputs for one slider drag update.
 Tree_List_Params :: struct {ji: ^core.Euclid_Julia_Interface, ui_runtime: ^core.Euclid_Ui_Runtime_State, list_panel: rl.Rectangle, mouse_input: Mouse_Input_State, scroll_y: ^f32, font: rl.Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L20)
 
 Inputs for one tree list panel frame, grouped so the call passes one value.
 
@@ -3314,7 +3314,7 @@ Inputs for one tree list panel frame, grouped so the call passes one value.
 Tree_Toolbar_Context :: struct {panel: rl.Rectangle, mouse_input: Mouse_Input_State, press_owner: ^core.Ui_Press_Owner_State, show_tree: bool, show_gif: bool, show_settings: bool, simulation_paused: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L16)
 
 Shared context for one toolbar frame's buttons.
 
@@ -3326,7 +3326,7 @@ Shared context for one toolbar frame's buttons.
 Tree_Toolbar_Slots :: struct {refresh: rl.Rectangle, pause: rl.Rectangle, settings: rl.Rectangle, gif: rl.Rectangle, books: rl.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_toolbar.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_toolbar.odin#L27)
 
 Placed button rects for one toolbar frame.
 
@@ -3338,7 +3338,7 @@ Placed button rects for one toolbar frame.
 Tree_Walk_Context :: struct {ji: ^core.Euclid_Julia_Interface, ui_runtime: ^core.Euclid_Ui_Runtime_State, panel: rl.Rectangle, scroll_y: f32, allow_clicks: bool, mouse_input: Mouse_Input_State, scroll_offset: rl.Vector2, interaction_space_rect: rl.Rectangle, font: rl.Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L31)
 
 Immutable per-frame tree walk inputs shared by every recursive row visit,
 grouped so the walk procs do not thread nine loose arguments.
@@ -3351,7 +3351,7 @@ grouped so the walk procs do not thread nine loose arguments.
 Tree_Walk_Cursor :: struct {content_y: ^f32, remaining: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/tree_panel.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/tree_panel.odin#L14)
 
 Mutable walk cursor: running content y plus the remaining row budget.
 
@@ -3363,7 +3363,7 @@ Mutable walk cursor: running content y plus the remaining row budget.
 Vertical_Scrollbar_Input :: struct {panel: rl.Rectangle, content_h: f32, scroll_y: f32, max_scroll: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/scroll.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/scroll.odin#L94)
 
 Panel geometry and scroll range for one vertical scrollbar.
 
@@ -3375,6 +3375,6 @@ Panel geometry and scroll range for one vertical scrollbar.
 View_Text_Scroll_End :: struct {text_panel: rl.Rectangle, content_h: f32, mouse_input: Mouse_Input_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/ui/text_panel.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/ui/text_panel.odin#L12)
 
 Grouped inputs for ending the view-text scroll container.

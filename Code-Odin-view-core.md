@@ -2,19 +2,19 @@
 
 # Odin Package `view_core`
 
-Source: [`src/view/core`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core)
+Source: [`src/view/core`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core)
 
 ## Source Files
 
-- [`src/view/core/copy_interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin)
-- [`src/view/core/font_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/font_tests.odin)
-- [`src/view/core/gif_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin)
-- [`src/view/core/icons.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin)
-- [`src/view/core/isomath.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin)
-- [`src/view/core/isomath_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin)
-- [`src/view/core/mouse.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/mouse.odin)
-- [`src/view/core/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin)
-- [`src/view/core/view_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin)
+- [`src/view/core/copy_interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin)
+- [`src/view/core/font_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/font_tests.odin)
+- [`src/view/core/gif_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin)
+- [`src/view/core/icons.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin)
+- [`src/view/core/isomath.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin)
+- [`src/view/core/isomath_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin)
+- [`src/view/core/mouse.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/mouse.odin)
+- [`src/view/core/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin)
+- [`src/view/core/view_core.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin)
 
 ## Constants
 
@@ -26,7 +26,7 @@ Source: [`src/view/core`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720
 FONT_CODEPOINT_RANGES :: [?]Font_Codepoint_Range{{0x0020, 0x007e}, {0x00a0, 0x00ac}, {0x00ae, 0x0377}, {0x037a, 0x052f}, {0x0531, 0x058f}, {0x0591, 0x05f4}, {0x0600, 0x06ff}, {0x10a0, 0x10ff}, {0x1ab0, 0x1aff}, {0x1c80, 0x1cbf}, {0x1d00, 0x1fff}, {0x2000, 0x24ff}, {0x2500, 0x2500}, {0x25a0, 0x2bff}, {0x2c60, 0x2c7f}, {0x2d00, 0x2d2d}, {0xa640, 0xa69f}, {0xa708, 0xa7ff}, {0xab30, 0xab6f}, {0xfe20, 0xfe2f}, {0xfffd, 0xfffd}, {0x1d400, 0x1d7ff}, {0x1ee00, 0x1ee0b}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L103)
 
 Keep broad language and mathematical coverage while avoiding terminal-only
 box/block glyphs and the unassigned holes in one giant Unicode interval.
@@ -39,7 +39,7 @@ box/block glyphs and the unassigned holes in one giant Unicode interval.
 FONT_VARIANT_FILENAMES :: [core.Font_Weight][2]string{.Light = {"JuliaMono-Light.ttf", "JuliaMono-LightItalic.ttf"}, .Regular = {"JuliaMono-Regular.ttf", "JuliaMono-RegularItalic.ttf"}, .Medium = {"JuliaMono-Medium.ttf", "JuliaMono-MediumItalic.ttf"}, .Semibold = {"JuliaMono-SemiBold.ttf", "JuliaMono-SemiBoldItalic.ttf"}, .Bold = {"JuliaMono-Bold.ttf", "JuliaMono-BoldItalic.ttf"}, .Extrabold = {"JuliaMono-ExtraBold.ttf", "JuliaMono-ExtraBoldItalic.ttf"}, .Black = {"JuliaMono-Black.ttf", "JuliaMono-BlackItalic.ttf"}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L71)
 
 Static JuliaMono filenames indexed by weight and italic style.
 
@@ -53,7 +53,7 @@ Static JuliaMono filenames indexed by weight and italic style.
 cancel_gif_capture_with_note :: proc(state: ^core.Euclid_General_State, note: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L43)
 
 Cancel active/pending GIF capture and publish a human-readable reason.
 
@@ -65,7 +65,7 @@ Cancel active/pending GIF capture and publish a human-readable reason.
 capture_mouse_input_state :: proc() -> Mouse_Input_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/mouse.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/mouse.odin#L18)
 
 Capture one canonical mouse input snapshot for this UI frame.
 
@@ -77,7 +77,7 @@ Capture one canonical mouse input snapshot for this UI frame.
 clear_gif_status_note :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L24)
 
 Clear transient GIF status note displayed in the settings panel.
 
@@ -89,7 +89,7 @@ Clear transient GIF status note displayed in the settings panel.
 clear_last_gif_path :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L245)
 
 Clear stored UI path text for last saved GIF output.
 
@@ -101,7 +101,7 @@ Clear stored UI path text for last saved GIF output.
 copy_icon_approach :: proc(current, target, speed, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L17)
 
 Move one copy-icon transition value toward its target at a bounded rate.
 
@@ -113,7 +113,7 @@ Move one copy-icon transition value toward its target at a bounded rate.
 copy_icon_begin_press_if_hovered :: proc(runtime: ^core.Dynview_System, cache: ^core.Dynview_Compile_Cache, hovered_index: int, mouse_input: Mouse_Input_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L90)
 
 Start press feedback when left-click begins on a copy-icon target.
 
@@ -125,7 +125,7 @@ Start press feedback when left-click begins on a copy-icon target.
 copy_icon_color :: proc(press_t: f32) -> rl.Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L173)
 
 Resolve the foreground color for one copy icon press transition.
 
@@ -137,7 +137,7 @@ Resolve the foreground color for one copy icon press transition.
 copy_icon_draw_target :: proc(runtime: ^core.Dynview_System, target: core.Dynview_Copy_Hit_Target, mouse_input: Mouse_Input_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L222)
 
 Draw one copy icon with hover and click feedback, returning click hit state.
 
@@ -149,7 +149,7 @@ Draw one copy icon with hover and click feedback, returning click hit state.
 copy_icon_find_hovered_index :: proc(cache: ^core.Dynview_Compile_Cache, mouse: rl.Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L60)
 
 Return the first copy-icon target under the cursor, or -1 when none match.
 
@@ -161,7 +161,7 @@ Return the first copy-icon target under the cursor, or -1 when none match.
 copy_icon_linger_t :: proc(runtime: ^core.Dynview_System, is_linger_target: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L162)
 
 Compute normalized linger intensity for a specific copy-icon target.
 
@@ -173,7 +173,7 @@ Compute normalized linger intensity for a specific copy-icon target.
 copy_icon_reset_animation_state :: proc(runtime: ^core.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L50)
 
 Reset all transient copy-icon animation state for frames without targets.
 
@@ -185,7 +185,7 @@ Reset all transient copy-icon animation state for frames without targets.
 copy_icon_update_hover_state :: proc(runtime: ^core.Dynview_System, cache: ^core.Dynview_Compile_Cache, hovered_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L74)
 
 Update runtime hover ownership to the currently hovered copy target.
 
@@ -197,7 +197,7 @@ Update runtime hover ownership to the currently hovered copy target.
 copy_icon_update_press_and_linger :: proc(runtime: ^core.Dynview_System, mouse_input: Mouse_Input_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L108)
 
 Advance press-release lifecycle, including short dark linger after release.
 
@@ -209,7 +209,7 @@ Advance press-release lifecycle, including short dark linger after release.
 copy_icon_update_runtime_state :: proc(runtime: ^core.Dynview_System, cache: ^core.Dynview_Compile_Cache, mouse_input: Mouse_Input_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L259)
 
 Resolve per-frame copy-icon hover/press ownership and animation transitions.
 
@@ -221,7 +221,7 @@ Resolve per-frame copy-icon hover/press ownership and animation transitions.
 copy_icon_update_transition_values :: proc(runtime: ^core.Dynview_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L132)
 
 Move hover and press transition values toward their current targets.
 
@@ -233,7 +233,7 @@ Move hover and press transition values toward their current targets.
 copy_target_payload :: proc(runtime: ^core.Dynview_System, target_index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L275)
 
 Return compiled copy payload string for one hit target index.
 
@@ -245,7 +245,7 @@ Return compiled copy payload string for one hit target index.
 draw_arc_arrowhead :: proc(params: Arc_Arrow_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L91)
 
 Draw an arrowhead tangent to an arc at the provided angle.
 
@@ -257,7 +257,7 @@ Draw an arrowhead tangent to an arc at the provided angle.
 draw_arc_polyline :: proc(params: Arc_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L67)
 
 Draw an approximated arc segment using connected line segments.
 
@@ -269,7 +269,7 @@ Draw an approximated arc segment using connected line segments.
 draw_books_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L201)
 
 Draw a stacked books icon for the treeview toolbar toggle.
 
@@ -281,7 +281,7 @@ Draw a stacked books icon for the treeview toolbar toggle.
 draw_copy_hover_backgrounds :: proc(runtime: ^core.Dynview_System, mouse: rl.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L23)
 
 Draw soft hover backgrounds for copy-enabled dynview blocks.
 
@@ -293,7 +293,7 @@ Draw soft hover backgrounds for copy-enabled dynview blocks.
 draw_copy_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L229)
 
 Draw a simple two-sheet copy glyph used for scratchpad block copy actions.
 
@@ -305,7 +305,7 @@ Draw a simple two-sheet copy glyph used for scratchpad block copy actions.
 draw_copy_icon_button :: proc(rect: rl.Rectangle, hover_t: f32, press_t: f32, hovered_icon: bool, mouse_input: Mouse_Input_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L185)
 
 Draw a copy icon button using shared icon primitives with hover/press feedback.
 
@@ -317,7 +317,7 @@ Draw a copy icon button using shared icon primitives with hover/press feedback.
 draw_copy_icons :: proc(runtime: ^core.Dynview_System, panel: rl.Rectangle, mouse_input: Mouse_Input_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/copy_interaction.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/copy_interaction.odin#L298)
 
 Draw per-block copy icons and return whether one was clicked.
 
@@ -329,7 +329,7 @@ Draw per-block copy icons and return whether one was clicked.
 draw_gear_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L155)
 
 Draw the settings/controls glyph for the toolbar toggle.
 
@@ -341,7 +341,7 @@ Draw the settings/controls glyph for the toolbar toggle.
 draw_gif_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L175)
 
 Draw a simple camera icon for the GIF export toolbar toggle.
 
@@ -353,7 +353,7 @@ Draw a simple camera icon for the GIF export toolbar toggle.
 draw_pause_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L40)
 
 Draw pause glyph with two vertical bars.
 
@@ -365,7 +365,7 @@ Draw pause glyph with two vertical bars.
 draw_play_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L54)
 
 Draw play glyph with a right-pointing triangle.
 
@@ -377,7 +377,7 @@ Draw play glyph with a right-pointing triangle.
 draw_refresh_icon :: proc(rect: rl.Rectangle, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L20)
 
 Draw the circular refresh glyph used in the tree toolbar.
 
@@ -389,7 +389,7 @@ Draw the circular refresh glyph used in the tree toolbar.
 draw_tree_disclosure_icon :: proc(rect: rl.Rectangle, expanded: bool, color: rl.Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/icons.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/icons.odin#L113)
 
 Draw expand/collapse chevron icon for tree nodes.
 
@@ -401,7 +401,7 @@ Draw expand/collapse chevron icon for tree nodes.
 draw_wrapped_text_content :: proc(text: string, params: Wrapped_Text_Content_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L52)
 
 Draw wrapped text rows clipped to the visible panel area.
 
@@ -413,7 +413,7 @@ Draw wrapped text rows clipped to the visible panel area.
 expect_vec2_close :: proc(t: ^testing.T, actual, expected: Vector2, msg: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L10)
 
 Assert that two Vector2 values match component-wise within TEST_EPSILON.
 
@@ -425,7 +425,7 @@ Assert that two Vector2 values match component-wise within TEST_EPSILON.
 font_build_glyph_atlas :: proc(font: ^rl.Font) -> (: rl.Image, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L275)
 
 Build the glyph atlas for one decoded font and extract per-glyph images.
 
@@ -444,7 +444,7 @@ Returns:
 font_codepoint_is_supported :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L146)
 
 Report whether one codepoint belongs to the JuliaMono loading policy.
 
@@ -456,7 +456,7 @@ Report whether one codepoint belongs to the JuliaMono loading policy.
 font_codepoint_policy_covers_core_and_supplemental_math :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/font_tests.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/font_tests.odin#L28)
 
 Verifies current and planned math notation spans both BMP and supplemental Unicode planes.
 
@@ -468,7 +468,7 @@ Verifies current and planned math notation spans both BMP and supplemental Unico
 font_codepoint_policy_covers_languages_and_diacritics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/font_tests.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/font_tests.odin#L8)
 
 Verifies representative bundled language scripts and composed/decomposed accents remain loaded.
 
@@ -480,7 +480,7 @@ Verifies representative bundled language scripts and composed/decomposed accents
 font_codepoint_policy_is_broad_but_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/font_tests.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/font_tests.odin#L47)
 
 Verifies the policy remains comprehensive without returning to a contiguous Unicode sweep.
 
@@ -492,7 +492,7 @@ Verifies the policy remains comprehensive without returning to a contiguous Unic
 font_codepoint_set :: proc() -> Font_Codepoint_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L130)
 
 Build the immutable JuliaMono codepoint policy in raylib's required flat form.
 
@@ -504,7 +504,7 @@ Build the immutable JuliaMono codepoint policy in raylib's required flat form.
 font_discard_prepared_data :: proc(font: rl.Font, atlas: rl.Image) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L315)
 
 Release prepared font RAM that was not transferred to a runtime font slot.
 
@@ -516,7 +516,7 @@ Release prepared font RAM that was not transferred to a runtime font slot.
 font_finalize_variant :: proc(state: ^core.Euclid_General_State, prepared: ^Prepared_Font, slot_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L291)
 
 Upload one prepared atlas and transfer its RAM ownership to the runtime font slot.
 
@@ -528,7 +528,7 @@ Upload one prepared atlas and transfer its RAM ownership to the runtime font slo
 font_flags_from_bold_italic :: proc(bold, italic: bool) -> core.Font_Variant_Flags {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L461)
 
 Build flags for simple bold/italic requests using Regular as default weight.
 
@@ -540,7 +540,7 @@ Build flags for simple bold/italic requests using Regular as default weight.
 font_load_variant :: proc(state: ^core.Euclid_General_State, slot_index: int, weight: core.Font_Weight, italic: bool, font_size: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L343)
 
 Load one variant and return true when raylib reports a valid texture handle.
 
@@ -552,7 +552,7 @@ Load one variant and return true when raylib reports a valid texture handle.
 font_prepare_variant :: proc(prepared: ^Prepared_Font, weight: core.Font_Weight, italic: bool, font_size: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L230)
 
 Decode one JuliaMono variant and retain all RAM needed for later GPU upload.
 
@@ -564,7 +564,7 @@ Decode one JuliaMono variant and retain all RAM needed for later GPU upload.
 font_rasterization_begin :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L156)
 
 Suppress raylib's expected oversized-glyph and sparse-range messages during rasterization.
 
@@ -576,7 +576,7 @@ Suppress raylib's expected oversized-glyph and sparse-range messages during rast
 font_rasterization_end :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L161)
 
 Restore normal raylib diagnostics immediately after font rasterization.
 
@@ -588,7 +588,7 @@ Restore normal raylib diagnostics immediately after font rasterization.
 font_runtime_init_from_preparation :: proc(state: ^core.Euclid_General_State, preparation: ^Baseline_Font_Preparation, font_size: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L216)
 
 Upload prepared baseline atlases and install fonts into runtime slots.
 
@@ -604,7 +604,7 @@ Notes:
 font_runtime_init_with_regular :: proc(state: ^core.Euclid_General_State, font_size: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L418)
 
 Preload baseline JuliaMono variants during startup.
 
@@ -620,7 +620,7 @@ Notes:
 font_runtime_prepare_baseline :: proc(preparation: ^Baseline_Font_Preparation, font_size: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L204)
 
 Decode baseline JuliaMono glyphs and build their CPU-side atlases.
 
@@ -636,7 +636,7 @@ Notes:
 font_runtime_resolve :: proc(state: ^core.Euclid_General_State, flags: core.Font_Variant_Flags, font_size: i32) -> rl.Font {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L383)
 
 Resolve or load a requested variant from flags, with fallback to Regular.
 
@@ -648,7 +648,7 @@ Resolve or load a requested variant from flags, with fallback to Regular.
 font_runtime_unload_all :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L441)
 
 Unload all lazily loaded variants and reset runtime tracking.
 
@@ -660,7 +660,7 @@ Unload all lazily loaded variants and reset runtime tracking.
 font_variant_filename :: proc(weight: core.Font_Weight, italic: bool) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L166)
 
 Resolve one static JuliaMono filename from weight and italic style.
 
@@ -672,7 +672,7 @@ Resolve one static JuliaMono filename from weight and italic style.
 font_variant_slot_index :: proc(weight: core.Font_Weight, italic: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L173)
 
 Return packed slot index for one weight/italic pair.
 
@@ -684,7 +684,7 @@ Return packed slot index for one weight/italic pair.
 font_warn_missing_variant :: proc(slot: ^core.Euclid_Font_Variant_Slot, reason, filename: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/view_core.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/view_core.odin#L333)
 
 Emit a one-time fallback warning for a font variant slot.
 
@@ -701,7 +701,7 @@ Parameters:
 gif_capture_abort_session :: proc(session: ^Gif_Capture_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L210)
 
 Abort active GIF capture and release any accumulated encoder output.
 
@@ -719,7 +719,7 @@ Returns:
 gif_capture_advance_armed :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L179)
 
 Advance the Armed phase: begin a capture session or record the failure.
 
@@ -731,7 +731,7 @@ Advance the Armed phase: begin a capture session or record the failure.
 gif_capture_advance_recording :: proc(state: ^core.Euclid_General_State, ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L191)
 
 Advance the Recording phase: finalize the file or record the failure.
 
@@ -743,7 +743,7 @@ Advance the Recording phase: finalize the file or record the failure.
 gif_capture_begin_session :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L338)
 
 Initialize encoder and counters for a new GIF capture session.
 
@@ -758,7 +758,7 @@ Notes:
 gif_capture_consume_cycle_boundary :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L383)
 
 Consume one pending cycle-boundary generation marker exactly once.
 
@@ -770,7 +770,7 @@ Consume one pending cycle-boundary generation marker exactly once.
 gif_capture_delay_centiseconds :: proc(frame_step: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L292)
 
 Convert frame-step interval into GIF delay centiseconds.
 
@@ -782,7 +782,7 @@ Convert frame-step interval into GIF delay centiseconds.
 gif_capture_destroy_session :: proc(session: ^Gif_Capture_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L229)
 
 Destroy GIF capture session resources, including encoder arena state.
 
@@ -800,7 +800,7 @@ Returns:
 gif_capture_finalize_session :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L360)
 
 Finalize encoder output and persist GIF bytes to a file.
 
@@ -815,7 +815,7 @@ Notes:
 gif_capture_normalized_frame :: proc(state: ^core.Euclid_General_State, downsample: int) -> (: rl.Image, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L65)
 
 Load the screen capture and normalize it to encoder dimensions.
 
@@ -835,7 +835,7 @@ Returns:
 gif_capture_scaled_extent :: proc(logical_extent, screen_extent, render_extent: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L297)
 
 Map one logical axis extent into framebuffer pixels using screen/render sizes.
 
@@ -847,7 +847,7 @@ Map one logical axis extent into framebuffer pixels using screen/render sizes.
 gif_capture_source_dimensions :: proc() -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L310)
 
 Compute capture dimensions in framebuffer pixels for the world view area.
 
@@ -859,7 +859,7 @@ Compute capture dimensions in framebuffer pixels for the world view area.
 gif_capture_submit_frame :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L102)
 
 Capture the current view, optionally downsample, and submit it to GIF encoder.
 
@@ -877,7 +877,7 @@ Returns:
 gif_capture_update_fixed_step :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L141)
 
 Advance GIF capture state machine on fixed-step cycle boundaries.
 
@@ -895,7 +895,7 @@ Returns:
 gif_output_filename :: proc() -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L262)
 
 Generate timestamped filename for GIF export output.
 
@@ -907,7 +907,7 @@ Generate timestamped filename for GIF export output.
 gif_output_path :: proc() -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L275)
 
 Resolve writable output path for the next GIF export file.
 
@@ -919,7 +919,7 @@ Resolve writable output path for the next GIF export file.
 gif_write_bytes_to_file :: proc(path: string, data: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L325)
 
 Write encoded GIF bytes to disk at the provided path.
 
@@ -931,7 +931,7 @@ Write encoded GIF bytes to disk at the provided path.
 iso_to_cartesian :: proc(coord: Vector3, scale: Iso_Scale) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L283)
 
 Project an isometric 3D coordinate into 2D screen space.
 
@@ -950,7 +950,7 @@ Returns:
 iso_to_cartesian_components_batch :: proc(xs, ys, zs: []f32, out: []Vector2, scale: Iso_Scale) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L164)
 
 Batch-project decomposed x/y/z arrays into screen-space points.
 
@@ -972,7 +972,7 @@ Returns:
 iso_to_cartesian_components_batch_respects_shortest_input_length :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L72)
 
 Verify the batch projection stops at the shortest input slice length.
 
@@ -984,7 +984,7 @@ Verify the batch projection stops at the shortest input slice length.
 iso_to_cartesian_components_batch_selected :: proc(batch: Iso_Batch_Projection, use_simd_projection: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L250)
 
 Select the configured scalar or SIMD batch projection strategy.
 
@@ -996,7 +996,7 @@ Select the configured scalar or SIMD batch projection strategy.
 iso_to_cartesian_components_batch_selected_scalar_path_matches_batch :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L93)
 
 Verify the scalar selected projection path matches the batch projection.
 
@@ -1008,7 +1008,7 @@ Verify the scalar selected projection path matches the batch projection.
 iso_to_cartesian_components_batch_simd :: proc(xs, ys, zs: []f32, out: []Vector2, scale: Iso_Scale) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L205)
 
 Batch-project decomposed arrays using core:simd f32x4 operations.
 
@@ -1025,7 +1025,7 @@ Notes:
 iso_to_cartesian_components_inline :: proc(x, y, z: f32, scale: Iso_Scale) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L144)
 
 Fast force-inlined projection helper using precomputed coefficients.
 
@@ -1044,7 +1044,7 @@ Returns:
 iso_to_cartesian_components_inline_matches_projection_formula :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L44)
 
 Verify the inline component projection matches the isometric formula.
 
@@ -1056,7 +1056,7 @@ Verify the inline component projection matches the isometric formula.
 iso_to_cartesian_inline :: proc(coord: Vector3, scale: Iso_Scale) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L269)
 
 Fast force-inlined projection helper using precomputed coefficients.
 
@@ -1075,7 +1075,7 @@ Returns:
 iso_to_cartesian_variants_match_each_other :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L55)
 
 Verify the coordinate, inline, and component projection variants agree.
 
@@ -1087,7 +1087,7 @@ Verify the coordinate, inline, and component projection variants agree.
 make_iso_scale :: proc(scale, x_offset, y_offset: f32) -> Iso_Scale {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L21)
 
 Build an Iso_Scale with the given scale and offsets, precomputing coefficients.
 
@@ -1099,7 +1099,7 @@ Build an Iso_Scale with the given scale and offsets, precomputing coefficients.
 recompute_iso_scale_precompute :: proc(scale: ^Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L131)
 
 Recompute cached scalar coefficients used by isometric projection.
 
@@ -1117,7 +1117,7 @@ Returns:
 recompute_iso_scale_precompute_sets_cached_coefficients :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath_tests.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath_tests.odin#L33)
 
 Verify recompute_iso_scale_precompute sets the cached half/quarter coefficients.
 
@@ -1129,7 +1129,7 @@ Verify recompute_iso_scale_precompute sets the cached half/quarter coefficients.
 screenshake_add_trauma :: proc(scale: ^Iso_Scale, impulse: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L72)
 
 Add trauma, clamp, and restart deterministic shake window.
 
@@ -1141,7 +1141,7 @@ Add trauma, clamp, and restart deterministic shake window.
 screenshake_clear :: proc(scale: ^Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L46)
 
 Reset shake state to a fully at-rest condition.
 
@@ -1153,7 +1153,7 @@ Reset shake state to a fully at-rest condition.
 screenshake_normalize_theta :: proc(theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L32)
 
 Wrap one angle to [0, 2π).
 
@@ -1165,7 +1165,7 @@ Wrap one angle to [0, 2π).
 screenshake_on_dust_kick :: proc(scale: ^Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L55)
 
 Add one single dust-kick trauma impulse.
 
@@ -1177,7 +1177,7 @@ Add one single dust-kick trauma impulse.
 screenshake_on_dust_kick_batch :: proc(scale: ^Iso_Scale, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L60)
 
 Add one aggregated trauma impulse for batched dust-kick events.
 
@@ -1189,7 +1189,7 @@ Add one aggregated trauma impulse for batched dust-kick events.
 screenshake_set_offsets_from_trauma :: proc(scale: ^Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L91)
 
 Rebuild current shake offsets from trauma and phase without advancing time.
 
@@ -1201,7 +1201,7 @@ Rebuild current shake offsets from trauma and phase without advancing time.
 screenshake_update :: proc(scale: ^Iso_Scale, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L101)
 
 Advance trauma envelope and synthesize per-frame x/y shake offsets.
 
@@ -1213,7 +1213,7 @@ Advance trauma envelope and synthesize per-frame x/y shake offsets.
 set_gif_status_note :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, note: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L30)
 
 Store a transient GIF status note displayed in the settings panel.
 
@@ -1225,7 +1225,7 @@ Store a transient GIF status note displayed in the settings panel.
 set_last_gif_path :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, path: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/gif_capture.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/gif_capture.odin#L251)
 
 Store saved GIF output path into fixed UI buffer fields.
 
@@ -1237,7 +1237,7 @@ Store saved GIF output path into fixed UI buffer fields.
 simd_batch_projection_available :: proc() -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L27)
 
 Report whether the configured build can execute hardware SIMD projection.
 
@@ -1249,7 +1249,7 @@ Report whether the configured build can execute hardware SIMD projection.
 store_simd_projection :: proc(out: []Vector2, index: int, screen_x, screen_y: simd.f32x4) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/isomath.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/isomath.odin#L186)
 
 Batch-project decomposed arrays using core:simd f32x4 operations.
 
@@ -1261,7 +1261,7 @@ Batch-project decomposed arrays using core:simd f32x4 operations.
 ui_text :: proc(text: string, x, y: int, color: rl.Color, font: Ui_Text_Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L36)
 
 Draw UTF-8 UI text using temp C-string conversion.
 
@@ -1273,7 +1273,7 @@ Draw UTF-8 UI text using temp C-string conversion.
 ui_text_f32 :: proc(text: string, x, y: f32, color: rl.Color, font: Ui_Text_Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L44)
 
 Draw UTF-8 UI text using float coordinates to avoid pixel snap artifacts.
 
@@ -1285,7 +1285,7 @@ Draw UTF-8 UI text using float coordinates to avoid pixel snap artifacts.
 ui_text_font :: proc(font: rl.Font) -> Ui_Text_Font {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L31)
 
 Wrap a font with the default UI text size.
 
@@ -1299,7 +1299,7 @@ Wrap a font with the default UI text size.
 Ui_Text_Font :: struct {font: rl.Font, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L25)
 
 Font and size pair for UI text draw calls.
 
@@ -1311,7 +1311,7 @@ Font and size pair for UI text draw calls.
 Wrapped_Text_Content_Params :: struct {panel: rl.Rectangle, scroll_y: f32, font: rl.Font, text_padding: f32, text_row_height: f32, text_color: rl.Color, wrap_advance: f32, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/view/core/text.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/core/text.odin#L12)
 
 Draw environment for wrapped text content: the clipping panel, scroll
 offset, font, and typography metrics, grouped so the draw call passes one

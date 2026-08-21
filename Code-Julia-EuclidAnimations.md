@@ -93,7 +93,7 @@ across Euclid content and scratchpad workflows.
 
 ## Source Files
 
-- [`src/julia/animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl)
+- [`src/julia/animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl)
 
 ## Functions
 
@@ -109,7 +109,7 @@ animate_compass_arc_highlight(
     angle_theta::Real, radius::Real, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1924)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1924)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -150,7 +150,7 @@ animate_compass_arcmove(
     strikecolor=:none)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1308)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -188,7 +188,7 @@ animate_compass_descend(
     joint2x::Real, joint2y::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L892)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L892)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -224,7 +224,7 @@ animate_compass_fill_arc_highlight(
     angle_theta::Real, radius::Real, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1880)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -260,7 +260,7 @@ animate_compass_rise(
     joint2x::Real, joint2y::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L974)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -301,7 +301,7 @@ animate_draw_circle(
     marker_end_id::Integer=0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1766)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1766)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -346,7 +346,7 @@ animate_draw_filledcircle(
     marker_end_id::Integer=0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1825)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -390,7 +390,7 @@ animate_draw_line(
     line_joint2_id::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1522)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -428,7 +428,7 @@ animate_draw_point(
     pointid::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1464)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -466,7 +466,7 @@ animate_draw_two_line_segments(
     line2_host_id::Integer, line2_joint1_id::Integer, line2_joint2_id::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1584)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -492,7 +492,7 @@ animate_extend_line(
     line_joint2_id::Integer=0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1704)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -530,7 +530,7 @@ animate_highlight_point(
     penpos::AbstractVector{<:Real}, pencolor)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1417)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -564,7 +564,7 @@ animate_pen_arcmove(
     height::Real, periods::Integer, strikecolor)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1126)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -605,7 +605,7 @@ animate_pen_cone(
     spin_speed::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1045)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1045)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -639,7 +639,7 @@ animate_pen_descend(
     topz::Real, penx::Real, peny::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L859)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L859)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -674,7 +674,7 @@ animate_pen_drag(
     dragθ::Real, drag_azimuth::Real, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1086)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1086)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -713,7 +713,7 @@ animate_pen_rise(
     topz::Real, penx::Real, peny::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L927)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L927)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -748,7 +748,7 @@ animate_pen_tilt(
     startθ::Real, endθ::Real, azimuth::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1012)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1012)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -784,7 +784,7 @@ animate_pen_tilt_and_drag(
     startpos::AbstractVector{<:Real}, endpos::AbstractVector{<:Real}, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1372)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -826,7 +826,7 @@ animate_reflect2d_filled_angle_marker(
     preserve_interior::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L722)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -850,7 +850,7 @@ animate_repl_circle_phases(
     marker_host_id::Integer, full_sweep::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L2033)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L2033)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -875,7 +875,7 @@ animate_repl_draw_circle(
     full_sweep::Bool=false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L2063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L2063)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -899,7 +899,7 @@ animate_repl_draw_filledcircle(
     full_sweep::Bool=false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L2111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L2111)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -921,7 +921,7 @@ animate_repl_draw_line(
     line_joint2_id::Integer=0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1995)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1995)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -939,7 +939,7 @@ animate_repl_draw_point(
     pointid::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1949)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1949)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -955,7 +955,7 @@ animate_two_segment_tilt(
     position::AbstractVector{<:Real}, azimuth::Real, tilt_in::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1561)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -973,7 +973,7 @@ apply_compass_joint_detour!(
     t::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1260)
 
 Apply the detour arc to the compass joint with the larger radius.
 
@@ -993,7 +993,7 @@ apply_xy_detour_arc!(
     t::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1220)
 
 Apply a detour arc that routes a point around an inside segment.
 
@@ -1008,7 +1008,7 @@ Mutates `outside_point` in place as the arc progresses over normalized time `t`.
 as_vec3(value::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L89)
 
 Convert an input vector-like value to a concrete 3D `Float32` vector.
 
@@ -1025,7 +1025,7 @@ avg_radius_to_xy_center(
     center_x::Real, center_y::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1206)
 
 Return the average of the two endpoint distances from an xy center.
 
@@ -1041,7 +1041,7 @@ ccw_sweep_xy(
     end_point::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L687)
 
 Return CCW sweep angle in `[0, 2pi)` from `start_point` to `end_point` around `center`.
 
@@ -1054,7 +1054,7 @@ displacement_from_vector_and_length(
     direction::AbstractVector{<:Real}, displacement_length::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L102)
 
 Build a displacement vector from direction and total displacement length.
 
@@ -1076,7 +1076,7 @@ draw_two_segment_stroke(
     line2_ids::Tuple{<:Integer,<:Integer,<:Integer})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1628)
 
 Draw the active stroke across two connected line segments for the current drag.
 
@@ -1090,7 +1090,7 @@ emit_filledcircle_radius_trail(
     end_point::AbstractVector{<:Real}, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L827)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L827)
 
 Emit a trailing filled-circle radius particle burst for the current frame.
 
@@ -1103,7 +1103,7 @@ Emit a trailing filled-circle radius particle burst for the current frame.
 normalized_progress(current_time::Real, total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L76)
 
 Normalize elapsed time into `[0, 1]` progress.
 
@@ -1123,7 +1123,7 @@ place_pen_at_angles(
     floor_angle::Real, azimuth::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L800)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L800)
 
 Place a pen at the given floor and swing angles, updating its pose each frame.
 
@@ -1138,7 +1138,7 @@ point_on_segment_xy(
     eps::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1154)
 
 Return whether a point lies on a segment within a tolerance in the xy plane.
 
@@ -1153,7 +1153,7 @@ reflect_point_xy_across_line(
     line_b::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L152)
 
 Reflect one 3D point across a 2D line on the XY plane.
 
@@ -1175,7 +1175,7 @@ reflected_angle_marker_pose_xy(
     swap_boundary_points::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L627)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1198,7 +1198,7 @@ reflected_arc_point_xy_progress(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L656)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1214,7 +1214,7 @@ reflected_marker_endpoints(
     reflected_end::AbstractVector{<:Real}, preserve_interior::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L760)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L760)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1232,7 +1232,7 @@ reflection_arc_point_above_surface(
     angle::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L189)
 
 Choose the reflection half-turn branch with greater positive z lift.
 
@@ -1251,7 +1251,7 @@ reflection_arc_point_below_surface(
     angle::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L210)
 
 Choose the reflection half-turn branch with greater negative z lift.
 
@@ -1268,7 +1268,7 @@ rotate_point_about_axis_line(
     axis_b::AbstractVector{<:Real}, angle::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L119)
 
 Rotate one point around a 3D axis line using Rodrigues' rotation formula.
 
@@ -1285,7 +1285,7 @@ segments_intersect_xy(
     b1::AbstractVector{<:Real}, b2::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1183)
 
 Return whether two segments intersect in the xy plane, including collinear overlap.
 
@@ -1302,7 +1302,7 @@ set_line_segment_points(
     show_host::Bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1664)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1664)
 
 Set one line segment host/joint point state, showing or hiding the host.
 
@@ -1321,7 +1321,7 @@ transform_reflect2d_point(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L458)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1361,7 +1361,7 @@ transform_reflect2d_point_diag_neg(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L603)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1383,7 +1383,7 @@ transform_reflect2d_point_diag_pos(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L580)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1407,7 +1407,7 @@ transform_reflect2d_point_negative(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L496)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1429,7 +1429,7 @@ transform_reflect2d_point_x_axis(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L534)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1451,7 +1451,7 @@ transform_reflect2d_point_y_axis(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L557)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1476,7 +1476,7 @@ transform_rotate_point(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L332)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1514,7 +1514,7 @@ transform_rotate_point_x(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L365)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1537,7 +1537,7 @@ transform_rotate_point_y(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L390)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1560,7 +1560,7 @@ transform_rotate_point_z(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L415)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1591,7 +1591,7 @@ transform_translate_point(
     total_duration::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L244)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [CodingStandards](Guides-CodingStandards#julia-rules-required)
 
@@ -1625,7 +1625,7 @@ write_marker_point_positions(
     end_out::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L775)
 
 Write the three reflected marker point positions, returning the first failure.
 
@@ -1640,7 +1640,7 @@ xy_collinear_on_segment(
     point::AbstractVector{<:Real}, eps::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1173)
 
 Return whether a cross product is collinear within `eps` and its point lies on
 the segment between `seg_a` and `seg_b`.
@@ -1654,7 +1654,7 @@ the segment between `seg_a` and `seg_b`.
 xy_cross(ax::Real, ay::Real, bx::Real, by::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1149)
 
 Compute the 2D cross-product z-component of two vectors.
 
@@ -1666,7 +1666,7 @@ Compute the 2D cross-product z-component of two vectors.
 xy_orientations_straddle(p::Real, q::Real, eps::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/cb1c720fdc5e5724cde147c88c371095550ed4b3/src/julia/animations.jl#L1166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/julia/animations.jl#L1166)
 
 Return whether the two cross-product signs straddle zero, meaning the tested
 points lie on opposite sides of the reference line.
