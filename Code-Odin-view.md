@@ -2,36 +2,49 @@
 
 # Odin Package `view`
 
-Source: [`src/view`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view)
-
-Here is where we initialize the application state and load up the window, running
-the loop for the lifetime of this instance.
+Source: [`src/view`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view)
 
 ## Source Files
 
-- [`src/view/dynview_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin)
-- [`src/view/elements.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin)
-- [`src/view/gif_capture_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin)
-- [`src/view/loading.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin)
-- [`src/view/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin)
-- [`src/view/runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin)
-- [`src/view/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin)
-- [`src/view/simulation_executor_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin)
-- [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin)
+- [`src/view/accessibility_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/accessibility_test.odin)
+- [`src/view/context_menu.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/context_menu.odin)
+- [`src/view/dynview_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin)
+- [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin)
+- [`src/view/julia_egress_router.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/julia_egress_router.odin)
+- [`src/view/loading.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin)
+- [`src/view/resources.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin)
+- [`src/view/runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin)
+- [`src/view/scenario_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin)
+- [`src/view/shutdown.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin)
+- [`src/view/simulation_executor_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin)
+- [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/view.odin)
+- [`src/view/window_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin)
 
 ## Procedures
 
-<a id="symbol-odin-odin-src-view-procedure-accumulate-and-update-systems"></a>
+<a id="symbol-odin-odin-src-view-procedure-accessibility-ui-identity-preserves-empty-sentinel"></a>
 
-### `accumulate_and_update_systems`
+### `accessibility_ui_identity_preserves_empty_sentinel`
 
 ```odin
-accumulate_and_update_systems :: proc(state: ^Euclid_General_State) -> f32 {...}
+accessibility_ui_identity_preserves_empty_sentinel :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/accessibility_test.odin#L9)
 
-Run fixed-step simulation updates and return interpolation alpha for rendering.
+Verify absent semantic relations remain absent across native projection.
+
+<a id="symbol-odin-odin-src-view-procedure-admit-optional-draw-pipelines"></a>
+
+### `admit_optional_draw_pipelines`
+
+```odin
+admit_optional_draw_pipelines :: proc(runtime: ^native.Sdl_Draw_Runtime, platform: ^native.Sdl_Platform) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L104)
+
+run_sdl_platform_session owns draw, input, and Euclid state on one platform.
 
 <a id="symbol-odin-odin-src-view-procedure-animation-query-snapshot-is-immutable-during-worker-tick"></a>
 
@@ -41,7 +54,7 @@ Run fixed-step simulation updates and return interpolation alpha for rendering.
 animation_query_snapshot_is_immutable_during_worker_tick :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L492)
 
 Verify the animation query snapshot is immutable while the worker ticks.
 
@@ -53,7 +66,7 @@ Verify the animation query snapshot is immutable while the worker ticks.
 animation_tick_coalescing_caps_backlog_without_queue_growth :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L551)
 
 Verify tick coalescing caps the backlog without growing the queue.
 
@@ -65,7 +78,7 @@ Verify tick coalescing caps the backlog without growing the queue.
 animation_tick_reject_reason_classifies_stale_generation_and_sequence :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L426)
 
 Verify the tick-reject reason classifies stale generation and stale sequence.
 
@@ -77,212 +90,45 @@ Verify the tick-reject reason classifies stale generation and stale sequence.
 animation_tick_rejects_stale_generation_and_sequence :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L519)
 
 Verify an animation tick rejects stale generation and stale sequence.
 
-<a id="symbol-odin-odin-src-view-procedure-average-shadow-height"></a>
+<a id="symbol-odin-odin-src-view-procedure-apply-sdl-cursor"></a>
 
-### `average_shadow_height`
-
-```odin
-average_shadow_height :: proc(points: []Vector3) -> f32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1248)
-
-Compute average height across one point slice for shadow alpha attenuation.
-
-<a id="symbol-odin-odin-src-view-procedure-begin-startup-phase"></a>
-
-### `begin_startup_phase`
+### `apply_sdl_cursor`
 
 ```odin
-begin_startup_phase :: proc(label: string, progress: f32) -> f64 {...}
+apply_sdl_cursor :: proc(state: ^core.Euclid_General_State, platform: ^native.Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L182)
 
-Display and begin timing one blocking startup phase.
+Apply one portable UI cursor request through the active SDL platform owner.
 
-<a id="symbol-odin-odin-src-view-procedure-begin-tool-brush-mode"></a>
+<a id="symbol-odin-odin-src-view-procedure-apply-window-metrics"></a>
 
-### `begin_tool_brush_mode`
+### `apply_window_metrics`
 
 ```odin
-begin_tool_brush_mode :: proc(state: ^Euclid_General_State) {...}
+apply_window_metrics :: proc(state: ^core.Euclid_General_State, metrics: viewmodel.Ui_Window_Metrics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L413)
 
-Bind tool_brush shader and upload per-frame lighting/render uniforms.
+Abort protected GIF work before accepting a changed logical window extent.
 
-Notes:
-- Must be paired with end_tool_brush_mode in the same draw pass.
+<a id="symbol-odin-odin-src-view-procedure-bind-sdl-chalk-audio"></a>
 
-<a id="symbol-odin-odin-src-view-procedure-build-dust-texture-atlas"></a>
-
-### `build_dust_texture_atlas`
+### `bind_sdl_chalk_audio`
 
 ```odin
-build_dust_texture_atlas :: proc() -> rl.Image {...}
+bind_sdl_chalk_audio :: proc(display: Display_Loop_Context, runtime: ^native.Sdl_Chalk_Audio_Runtime) -> Display_Loop_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L82)
 
-Build the dust texture atlas used by the instanced low-particle renderer.
-
-<a id="symbol-odin-odin-src-view-procedure-build-pen-polygon-crossing"></a>
-
-### `build_pen_polygon_crossing`
-
-```odin
-build_pen_polygon_crossing :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, polygon: ^core.Shapes_Polygon_Draw, crossing: ^Pen_Polygon_Crossing) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1126)
-
-Build one pen/polygon crossing event using z=0 clipping as stage one.
-
-<a id="symbol-odin-odin-src-view-procedure-build-shape-cache-task"></a>
-
-### `build_shape_cache_task`
-
-```odin
-build_shape_cache_task :: proc(task: thread.Task) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L58)
-
-Build interpolated shape draw data on a frame-preparation worker.
-
-<a id="symbol-odin-odin-src-view-procedure-capture-checkpoint-animation-fields"></a>
-
-### `capture_checkpoint_animation_fields`
-
-```odin
-capture_checkpoint_animation_fields :: proc(state: ^Euclid_General_State, snapshot: ^core.Trace_Checkpoint_Snapshot) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L444)
-
-Populate animation identity fields for one checkpoint snapshot.
-
-<a id="symbol-odin-odin-src-view-procedure-capture-checkpoint-points"></a>
-
-### `capture_checkpoint_points`
-
-```odin
-capture_checkpoint_points :: proc(state: ^Euclid_General_State, snapshot: ^core.Trace_Checkpoint_Snapshot) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L471)
-
-Populate bounded point records for one checkpoint snapshot.
-
-<a id="symbol-odin-odin-src-view-procedure-capture-checkpoint-tools"></a>
-
-### `capture_checkpoint_tools`
-
-```odin
-capture_checkpoint_tools :: proc(state: ^Euclid_General_State, snapshot: ^core.Trace_Checkpoint_Snapshot) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L506)
-
-Populate tool summary fields for one checkpoint snapshot.
-
-<a id="symbol-odin-odin-src-view-procedure-circle-arc-geometry"></a>
-
-### `circle_arc_geometry`
-
-```odin
-circle_arc_geometry :: proc(start, finish, center: Vector3, offset: f32) -> Circle_Arc_Geometry {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1283)
-
-Derive shared arc geometry (center-relative vectors, radii, sweep).
-
-<a id="symbol-odin-odin-src-view-procedure-circle-arc-sample-world"></a>
-
-### `circle_arc_sample_world`
-
-```odin
-circle_arc_sample_world :: proc(geom: ^Circle_Arc_Geometry, start: Vector3, arc_world: []Vector3) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1304)
-
-Sample the world-space arc points from start through the sweep.
-
-<a id="symbol-odin-odin-src-view-procedure-clear-and-set-gif-status-note-handles-truncation"></a>
-
-### `clear_and_set_gif_status_note_handles_truncation`
-
-```odin
-clear_and_set_gif_status_note_handles_truncation :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L12)
-
-Verify clearing then setting a long GIF status note truncates with a terminator.
-
-<a id="symbol-odin-odin-src-view-procedure-clear-and-set-last-gif-path-handles-truncation"></a>
-
-### `clear_and_set_last_gif_path_handles_truncation`
-
-```odin
-clear_and_set_last_gif_path_handles_truncation :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L31)
-
-Verify clearing then setting a long GIF path truncates with a terminator.
-
-<a id="symbol-odin-odin-src-view-procedure-compass-draw-joint1-leg-last"></a>
-
-### `compass_draw_joint1_leg_last`
-
-```odin
-compass_draw_joint1_leg_last :: proc(comp: ^core.Shapes_Compass_Draw, c0, c1, c2: Vector2) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L606)
-
-Decide if joint1->pivot should be drawn last to preserve hinge-side layering.
-
-Notes:
-- Uses projected hinge winding as primary rule.
-- Falls back to world-depth ordering near collinear poses.
-
-<a id="symbol-odin-odin-src-view-procedure-compass-top-circle-basis"></a>
-
-### `compass_top_circle_basis`
-
-```odin
-compass_top_circle_basis :: proc(p0, p1, p2: Vector3) -> (: Compass_Top_Circle_Basis, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1725)
-
-Compute the orthonormal arc basis, radius, and outside sweep for a compass.
-
-Returns:
-- basis: Populated basis when ok.
-- ok: true when the leg vectors are non-degenerate and radius is positive.
-
-<a id="symbol-odin-odin-src-view-procedure-compile-dynview-task"></a>
-
-### `compile_dynview_task`
-
-```odin
-compile_dynview_task :: proc(task: thread.Task) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L64)
-
-Compile invalidated Dynview text and layout caches on a frame-preparation worker.
+Bind one display-local drawing-audio owner to a copied display context.
 
 <a id="symbol-odin-odin-src-view-procedure-completed-view-snapshot-is-found-without-event-index"></a>
 
@@ -292,57 +138,21 @@ Compile invalidated Dynview text and layout caches on a frame-preparation worker
 completed_view_snapshot_is_found_without_event_index :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L983)
 
 Verify a completed view snapshot is found without needing its event index.
-
-<a id="symbol-odin-odin-src-view-procedure-compute-sweep-delta"></a>
-
-### `compute_sweep_delta`
-
-```odin
-compute_sweep_delta :: proc(start_theta, end_theta: f32) -> f32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L675)
-
-Compute positive angular sweep between start and end angles.
 
 <a id="symbol-odin-odin-src-view-procedure-create-runtime-session"></a>
 
 ### `create_runtime_session`
 
 ```odin
-create_runtime_session :: proc(settings: ^Euclid_Run_Settings) -> (: Euclid_Runtime_Session, : bool) {...}
+create_runtime_session :: proc(settings: ^core.Euclid_Run_Settings, asset_config: ^files.Asset_Root_Config = nil, startup: ^Session_Startup_Inputs = nil) -> (: Euclid_Runtime_Session, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L317)
 
 Prepare runtime-owned subsystems and state without initializing presentation resources.
-
-<a id="symbol-odin-odin-src-view-procedure-create-simulation-executor"></a>
-
-### `create_simulation_executor`
-
-```odin
-create_simulation_executor :: proc(state: ^Euclid_General_State) -> ^Simulation_Executor {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L19)
-
-Create and start the persistent fixed-step worker pool.
-
-<a id="symbol-odin-odin-src-view-procedure-destroy-simulation-executor"></a>
-
-### `destroy_simulation_executor`
-
-```odin
-destroy_simulation_executor :: proc(executor: ^Simulation_Executor) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L35)
-
-Finish queued simulation work and release persistent worker resources.
 
 <a id="symbol-odin-odin-src-view-procedure-deterministic-fixed-step-advances-identity-after-worker-join"></a>
 
@@ -352,7 +162,7 @@ Finish queued simulation work and release persistent worker resources.
 deterministic_fixed_step_advances_identity_after_worker_join :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L120)
 
 Verify a deterministic fixed step advances identity after the worker joins.
 
@@ -364,770 +174,93 @@ Verify a deterministic fixed step advances identity after the worker joins.
 deterministic_fixed_step_emits_post_join_checkpoint_snapshot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L180)
 
 Verify a deterministic fixed step emits a post-join checkpoint snapshot.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-circle"></a>
+<a id="symbol-odin-odin-src-view-procedure-display-loop-context"></a>
 
-### `draw_cached_circle`
-
-```odin
-draw_cached_circle :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1544)
-
-Render one cached circle/arc draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-circle-high"></a>
-
-### `draw_cached_circle_high`
+### `display_loop_context`
 
 ```odin
-draw_cached_circle_high :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
+display_loop_context :: proc(platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, input_runtime: ^input.Input_Runtime, session: Euclid_Runtime_Session, display_profile: ^evidence_profile.State) -> Display_Loop_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L163)
 
-Draw one cached circle only when it belongs to the merged higher layer.
+Build one display-loop context from admitted native and session resources.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-circle-is-elevated"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-cache-arena-failed-rebuild-preserves-fallback"></a>
 
-### `draw_cached_circle_is_elevated`
+### `dynview_cache_arena_failed_rebuild_preserves_fallback`
 
 ```odin
-draw_cached_circle_is_elevated :: proc(c: ^core.Shapes_Circle_Draw) -> bool {...}
+dynview_cache_arena_failed_rebuild_preserves_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L388)
 
-Return true when a cached circle draw item belongs to the elevated layer.
+Verify failed worker rebuilds clear partial views and retain plain fallback.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-circle-low"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-document-scroll-metrics-override-legacy-rows"></a>
 
-### `draw_cached_circle_low`
+### `dynview_document_scroll_metrics_override_legacy_rows`
 
 ```odin
-draw_cached_circle_low :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
+dynview_document_scroll_metrics_override_legacy_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1310)
 
-Draw one cached circle only when it belongs to the lower geometry layer.
+Verify semantic documents use their exact authoritative extent for scrolling.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-circle-shadow"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-inline-line-uses-intrinsic-grid-embedding"></a>
 
-### `draw_cached_circle_shadow`
+### `dynview_inline_line_uses_intrinsic_grid_embedding`
 
 ```odin
-draw_cached_circle_shadow :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Circle_Draw) {...}
+dynview_inline_line_uses_intrinsic_grid_embedding :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1545)
 
-Render one cached circle/arc floor shadow.
+Verify inline lines preserve intrinsic length and stroke inside grid placement.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-compass"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-inline-pie-section-retains-tight-visual-bounds"></a>
 
-### `draw_cached_compass`
+### `dynview_inline_pie_section_retains_tight_visual_bounds`
 
 ```odin
-draw_cached_compass :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
+dynview_inline_pie_section_retains_tight_visual_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1790)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1698)
 
-Render one cached compass tool draw item.
+Verify pie sections retain tight wedge bounds including outline stroke.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-compass-active-dot"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-inline-shape-families-report-intrinsic-bounds"></a>
 
-### `draw_cached_compass_active_dot`
+### `dynview_inline_shape_families_report_intrinsic_bounds`
 
 ```odin
-draw_cached_compass_active_dot :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
+dynview_inline_shape_families_report_intrinsic_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1584)
 
-Render active-end indicator for cached compass tool.
+Verify every inline shape family reports stroke-inclusive intrinsic bounds.
 
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-compass-full"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-inline-shapes-use-centered-grid-placement"></a>
 
-### `draw_cached_compass_full`
+### `dynview_inline_shapes_use_centered_grid_placement`
 
 ```odin
-draw_cached_compass_full :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
+dynview_inline_shapes_use_centered_grid_placement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1684)
 
-Render one full cached compass item for the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-compass-shadow"></a>
-
-### `draw_cached_compass_shadow`
-
-```odin
-draw_cached_compass_shadow :: proc(state: ^Euclid_General_State, comp: ^core.Shapes_Compass_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1875)
-
-Render floor shadow for cached compass tool geometry.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-filledcircle"></a>
-
-### `draw_cached_filledcircle`
-
-```odin
-draw_cached_filledcircle :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1568)
-
-Render one cached filled-circle draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-filledcircle-high"></a>
-
-### `draw_cached_filledcircle_high`
-
-```odin
-draw_cached_filledcircle_high :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L485)
-
-Draw one cached filled circle only when it belongs to the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-filledcircle-is-elevated"></a>
-
-### `draw_cached_filledcircle_is_elevated`
-
-```odin
-draw_cached_filledcircle_is_elevated :: proc(c: ^core.Shapes_Filled_Circle_Draw) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L415)
-
-Return true when a cached filled-circle draw item belongs to the elevated layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-filledcircle-low"></a>
-
-### `draw_cached_filledcircle_low`
-
-```odin
-draw_cached_filledcircle_low :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L477)
-
-Draw one cached filled circle only when it belongs to the lower geometry layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-filledcircle-shadow"></a>
-
-### `draw_cached_filledcircle_shadow`
-
-```odin
-draw_cached_filledcircle_shadow :: proc(state: ^Euclid_General_State, c: ^core.Shapes_Filled_Circle_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1491)
-
-Render one cached filled-circle floor shadow.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-item-high-merged"></a>
-
-### `draw_cached_item_high_merged`
-
-```odin
-draw_cached_item_high_merged :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L361)
-
-Draw one cached item only when it belongs to the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-item-low"></a>
-
-### `draw_cached_item_low`
-
-```odin
-draw_cached_item_low :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L340)
-
-Draw one cached item only when it belongs to the lower geometry layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-item-shadow"></a>
-
-### `draw_cached_item_shadow`
-
-```odin
-draw_cached_item_shadow :: proc(state: ^Euclid_General_State, item: ^core.Shapes_Draw_Cache_Item) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L383)
-
-Draw one cached item's floor shadow when that item can cast one.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-label"></a>
-
-### `draw_cached_label`
-
-```odin
-draw_cached_label :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Label_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1396)
-
-Render one cached label draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-line"></a>
-
-### `draw_cached_line`
-
-```odin
-draw_cached_line :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw, keep_above: bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1523)
-
-Render one cached line draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-line-high"></a>
-
-### `draw_cached_line_high`
-
-```odin
-draw_cached_line_high :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L455)
-
-Draw one cached line only when it belongs to the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-line-low"></a>
-
-### `draw_cached_line_low`
-
-```odin
-draw_cached_line_low :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L449)
-
-Draw one cached line only when it belongs to the lower geometry layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-line-shadow"></a>
-
-### `draw_cached_line_shadow`
-
-```odin
-draw_cached_line_shadow :: proc(state: ^Euclid_General_State, l: ^core.Shapes_Line_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1430)
-
-Render one cached line floor shadow.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-pen"></a>
-
-### `draw_cached_pen`
-
-```odin
-draw_cached_pen :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1691)
-
-Render one cached pen tool draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-pen-active-dot"></a>
-
-### `draw_cached_pen_active_dot`
-
-```odin
-draw_cached_pen_active_dot :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1700)
-
-Render active-end indicator for cached pen tool.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-pen-full"></a>
-
-### `draw_cached_pen_full`
-
-```odin
-draw_cached_pen_full :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L509)
-
-Render one full cached pen item for the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-pen-shadow"></a>
-
-### `draw_cached_pen_shadow`
-
-```odin
-draw_cached_pen_shadow :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1833)
-
-Render floor shadow for cached pen tool geometry.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-point"></a>
-
-### `draw_cached_point`
-
-```odin
-draw_cached_point :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1516)
-
-Render one cached point draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-point-high"></a>
-
-### `draw_cached_point_high`
-
-```odin
-draw_cached_point_high :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L441)
-
-Draw one cached point only when it belongs to the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-point-is-elevated"></a>
-
-### `draw_cached_point_is_elevated`
-
-```odin
-draw_cached_point_is_elevated :: proc(p: ^core.Shapes_Point_Draw) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L403)
-
-Return true when a cached point draw item belongs to the elevated layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-point-low"></a>
-
-### `draw_cached_point_low`
-
-```odin
-draw_cached_point_low :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L433)
-
-Draw one cached point only when it belongs to the lower geometry layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-point-shadow"></a>
-
-### `draw_cached_point_shadow`
-
-```odin
-draw_cached_point_shadow :: proc(state: ^Euclid_General_State, p: ^core.Shapes_Point_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1417)
-
-Render one cached point floor shadow.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon"></a>
-
-### `draw_cached_polygon`
-
-```odin
-draw_cached_polygon :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1674)
-
-Render one cached polygon draw item.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon-high"></a>
-
-### `draw_cached_polygon_high`
-
-```odin
-draw_cached_polygon_high :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L501)
-
-Draw one cached polygon only when it belongs to the merged higher layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon-is-elevated"></a>
-
-### `draw_cached_polygon_is_elevated`
-
-```odin
-draw_cached_polygon_is_elevated :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L422)
-
-Return true when any cached polygon vertex belongs to the elevated layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon-low"></a>
-
-### `draw_cached_polygon_low`
-
-```odin
-draw_cached_polygon_low :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L493)
-
-Draw one cached polygon only when it belongs to the lower geometry layer.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon-shadow"></a>
-
-### `draw_cached_polygon_shadow`
-
-```odin
-draw_cached_polygon_shadow :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1651)
-
-Render one cached polygon floor shadow.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-cached-polygon-triangles"></a>
-
-### `draw_cached_polygon_triangles`
-
-```odin
-draw_cached_polygon_triangles :: proc(cache: ^core.Shapes_Draw_Cache, poly: ^core.Shapes_Polygon_Draw, projected: []Vector2, color: rl.Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1623)
-
-Draw all cached triangles for a polygon using projected vertex positions.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-drawing-surface"></a>
-
-### `draw_drawing_surface`
-
-```odin
-draw_drawing_surface :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L233)
-
-Render the base isometric drawing plane and its border triangles.
-
-Parameters:
-- state: Global app state providing surface geometry and iso projection scale.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-dust-circle-tile"></a>
-
-### `draw_dust_circle_tile`
-
-```odin
-draw_dust_circle_tile :: proc(image: ^rl.Image, tile_x, tile_y: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L493)
-
-Draw the soft circle tile into one atlas cell.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-dust-hypocycloid-tile"></a>
-
-### `draw_dust_hypocycloid_tile`
-
-```odin
-draw_dust_hypocycloid_tile :: proc(image: ^rl.Image, tile_x, tile_y, k: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L522)
-
-Draw one hypocycloid tile into the atlas using polygon coverage.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-frame"></a>
-
-### `draw_frame`
-
-```odin
-draw_frame :: proc(state: ^Euclid_General_State, alpha: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L555)
-
-Render one full frame including world, particles, UI panels, and capture step.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-low-particle-instances"></a>
-
-### `draw_low_particle_instances`
-
-```odin
-draw_low_particle_instances :: proc(state: ^Euclid_General_State, count: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L161)
-
-Draw staged dust instances in one GPU draw call.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-low-particles-immediate"></a>
-
-### `draw_low_particles_immediate`
-
-```odin
-draw_low_particles_immediate :: proc(ps: ^Particle_System, state: ^Euclid_General_State, screens: []Vector2) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L174)
-
-Render staged low particles through the original immediate-mode path.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-outside-arc-compass-cached"></a>
-
-### `draw_outside_arc_compass_cached`
-
-```odin
-draw_outside_arc_compass_cached :: proc(p0, p1, p2: Vector3, draw: Compass_Arc_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1765)
-
-Render compass top arc segment that lies outside the swing angle.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-outside-arc-compass-shadow-cached"></a>
-
-### `draw_outside_arc_compass_shadow_cached`
-
-```odin
-draw_outside_arc_compass_shadow_cached :: proc(p0, p1, p2: Vector3, draw: Compass_Arc_Draw) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1846)
-
-Render floor-shadow arc segment outside the compass swing angle.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-particle-quad"></a>
-
-### `draw_particle_quad`
-
-```odin
-draw_particle_quad :: proc(state: ^Euclid_General_State, screen: Vector2, diameter: f32, col: rl.Color) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L657)
-
-Draw one particle as a textured quad, preserving world-space size.
-
-Parameters:
-- state: Global app state storing particle render resources.
-- screen: Screen-space center for the particle.
-- diameter: Desired on-screen diameter in pixels.
-- col: Final color tint including alpha.
-
-Returns:
-- true when a textured quad was rendered; false when fallback is needed.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-pen-polygon-crossing"></a>
-
-### `draw_pen_polygon_crossing`
-
-```odin
-draw_pen_polygon_crossing :: proc(state: ^Euclid_General_State, crossing: ^Pen_Polygon_Crossing) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1225)
-
-Draw interleaving for one crossing pen/polygon pair.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-pen-segment-fragment"></a>
-
-### `draw_pen_segment_fragment`
-
-```odin
-draw_pen_segment_fragment :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, point0, point1: Vector3) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L948)
-
-Draw one world-space pen segment fragment with standard cached pen styling.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-shapes-points-high-merged-cached"></a>
-
-### `draw_shapes_points_high_merged_cached`
-
-```odin
-draw_shapes_points_high_merged_cached :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L290)
-
-Render cached higher-layer items after shadows and particles.
-
-Parameters:
-- state: Global app state containing the draw cache to render.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-shapes-points-low-cached"></a>
-
-### `draw_shapes_points_low_cached`
-
-```odin
-draw_shapes_points_low_cached :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L277)
-
-Render cached low-layer geometry items (labels, primitives, and polygons).
-
-Parameters:
-- state: Global app state containing the draw cache to render.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-shapes-points-shadows-cached"></a>
-
-### `draw_shapes_points_shadows_cached`
-
-```odin
-draw_shapes_points_shadows_cached :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L319)
-
-Render cached shadow overlays for pen and compass tool geometry.
-
-Parameters:
-- state: Global app state containing tool shadow draw-cache entries.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-shapes-shapes-shadows-cached"></a>
-
-### `draw_shapes_shapes_shadows_cached`
-
-```odin
-draw_shapes_shapes_shadows_cached :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L333)
-
-Render floor shadows for cached low-layer geometry when any defining point is above the surface.
-
-Notes:
-- Flat and below-surface geometry draws no shadow.
-- Labels are intentionally excluded from the shape-shadow pass.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-startup-frame"></a>
-
-### `draw_startup_frame`
-
-```odin
-draw_startup_frame :: proc(progress: f32, show_julia_warning := false) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L30)
-
-Draw one dependency-free startup frame with spinner and progress bar.
-
-<a id="symbol-odin-odin-src-view-procedure-draw-tool-brush-segment"></a>
-
-### `draw_tool_brush_segment`
-
-```odin
-draw_tool_brush_segment :: proc(state: ^Euclid_General_State, p0, p1: Vector2, thickness: f32, color: rl.Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L590)
-
-Draw one segment with tool_brush lighting when available, else standard line draw.
-
-<a id="symbol-odin-odin-src-view-procedure-dust-issue-instanced-draw"></a>
-
-### `dust_issue_instanced_draw`
-
-```odin
-dust_issue_instanced_draw :: proc(dust_render: ^core.Dust_Render_State, count: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L136)
-
-Bind shader, viewport, and texture, then issue the instanced draw call.
-
-<a id="symbol-odin-odin-src-view-procedure-dust-load-instance-buffer"></a>
-
-### `dust_load_instance_buffer`
-
-```odin
-dust_load_instance_buffer :: proc(data: rawptr, byte_size: int, location, components: u32, out_id: ^u32) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L438)
-
-Load one dynamic per-instance buffer with a divisor of 1.
-
-Parameters:
-- data: Source buffer base address.
-- byte_size: Total byte size of the buffer.
-- location: Vertex attribute location.
-- components: Float components per attribute element.
-- out_id: Destination for the created buffer id.
-
-Returns:
-- ok: true when the buffer id is non-zero.
-
-<a id="symbol-odin-odin-src-view-procedure-dust-load-quad-buffers"></a>
-
-### `dust_load_quad_buffers`
-
-```odin
-dust_load_quad_buffers :: proc(dust_render: ^core.Dust_Render_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L394)
-
-Load the two static unit-quad vertex buffers (positions and texcoords).
-
-Returns:
-- ok: true when both buffers loaded and their attributes were enabled.
-
-<a id="symbol-odin-odin-src-view-procedure-dust-upload-instance-buffers"></a>
-
-### `dust_upload_instance_buffers`
-
-```odin
-dust_upload_instance_buffers :: proc(dust_render: ^core.Dust_Render_State, count: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L109)
-
-Upload staged instance geometry, color, and sprite-index buffers to the GPU.
-
-Returns:
-- ok: true when the VAO was enabled for drawing.
-
-<a id="symbol-odin-odin-src-view-procedure-dynview-custom-font-style-flags-decode-correctly"></a>
-
-### `dynview_custom_font_style_flags_decode_correctly`
-
-```odin
-dynview_custom_font_style_flags_decode_correctly :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L902)
-
-Verify custom font style flags decode to the expected weight and italic.
+Verify shape grid placement preserves tall geometry and symmetric overflow.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-large-operator-gap-for-integral-is-tighter-than-sum"></a>
 
@@ -1137,9 +270,21 @@ Verify custom font style flags decode to the expected weight and italic.
 dynview_large_operator_gap_for_integral_is_tighter_than_sum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1872)
 
 Verify the integral large-operator gap is tighter than the sum operator gap.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-layout-columns-use-canonical-cell-width"></a>
+
+### `dynview_layout_columns_use_canonical_cell_width`
+
+```odin
+dynview_layout_columns_use_canonical_cell_width :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1176)
+
+Verify panel capacity and item origins use style-independent canonical columns.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-layout-consume-text-run-wraps-and-places-segments"></a>
 
@@ -1149,9 +294,57 @@ Verify the integral large-operator gap is tighter than the sum operator gap.
 dynview_layout_consume_text_run_wraps_and_places_segments :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1723)
 
 Verify layout text-run consumption wraps and places each segment.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-layout-context-derives-canonical-grid-metrics"></a>
+
+### `dynview_layout_context_derives_canonical_grid_metrics`
+
+```odin
+dynview_layout_context_derives_canonical_grid_metrics :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1154)
+
+Verify layout context derives one canonical cell and centered text baseline.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-layout-metrics-derive-from-rows"></a>
+
+### `dynview_layout_metrics_derive_from_rows`
+
+```odin
+dynview_layout_metrics_derive_from_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1256)
+
+Verify content and scroll-step metrics derive from finalized row spans.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-layout-mixed-line-aggregates-grid-rows"></a>
+
+### `dynview_layout_mixed_line_aggregates_grid_rows`
+
+```odin
+dynview_layout_mixed_line_aggregates_grid_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1201)
+
+Verify mixed baseline and non-baseline items compose one integral row band.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-layout-paragraph-spacing-rounds-to-rows"></a>
+
+### `dynview_layout_paragraph_spacing_rounds_to_rows`
+
+```odin
+dynview_layout_paragraph_spacing_rounds_to_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1234)
+
+Verify paragraph spacing rounds outward without moving off the row lattice.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-layout-prepare-style-placement-forces-line-break-and-indent"></a>
 
@@ -1161,7 +354,7 @@ Verify layout text-run consumption wraps and places each segment.
 dynview_layout_prepare_style_placement_forces_line_break_and_indent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1085)
 
 Verify layout style placement forces a line break and indent when requested.
 
@@ -1173,9 +366,81 @@ Verify layout style placement forces a line break and indent when requested.
 dynview_layout_push_item_records_block_and_column_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1118)
 
 Verify layout push_item records the block and column metadata.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-line-permits-ink-overflow-into-neighbor-leading"></a>
+
+### `dynview_line_permits_ink_overflow_into_neighbor_leading`
+
+```odin
+dynview_line_permits_ink_overflow_into_neighbor_leading :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1468)
+
+Verify inline math within the lineskip allowance keeps its line one row tall.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-line-reserves-row-when-ink-exceeds-allowance"></a>
+
+### `dynview_line_reserves_row_when_ink_exceeds_allowance`
+
+```odin
+dynview_line_reserves_row_when_ink_exceeds_allowance :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1496)
+
+Verify ink beyond the lineskip allowance still reserves an additional row.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-math-block-aligns-with-text-baseline"></a>
+
+### `dynview_math_block_aligns_with_text_baseline`
+
+```odin
+dynview_math_block_aligns_with_text_baseline :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1413)
+
+Verify text and padded outer math resolve to one canonical line baseline.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-math-block-columns-use-intrinsic-width"></a>
+
+### `dynview_math_block_columns_use_intrinsic_width`
+
+```odin
+dynview_math_block_columns_use_intrinsic_width :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1335)
+
+Verify outer math reserves canonical columns and marks constrained overflow.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-math-block-overflow-is-symmetric-and-explicit"></a>
+
+### `dynview_math_block_overflow_is_symmetric_and_explicit`
+
+```odin
+dynview_math_block_overflow_is_symmetric_and_explicit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1383)
+
+Verify oversized outer math keeps intrinsic width and centers into its reservation.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-math-block-placement-includes-visual-padding"></a>
+
+### `dynview_math_block_placement_includes_visual_padding`
+
+```odin
+dynview_math_block_placement_includes_visual_padding :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1350)
+
+Verify outer math placement includes visual padding and preserves its baseline.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-math-helpers-scale-script-geometry"></a>
 
@@ -1185,7 +450,7 @@ Verify layout push_item records the block and column metadata.
 dynview_math_helpers_scale_script_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1764)
 
 Verify the math helpers scale script geometry with the script scale.
 
@@ -1197,7 +462,7 @@ Verify the math helpers scale script geometry with the script scale.
 dynview_math_size_helpers_scale_with_content_and_kind :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L696)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1784)
 
 Verify the math size helpers scale with content and operator kind.
 
@@ -1209,7 +474,7 @@ Verify the math size helpers scale with content and operator kind.
 dynview_math_spacing_helpers_produce_stable_positive_sizes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1851)
 
 Verify the math spacing helpers produce stable positive sizes.
 
@@ -1221,7 +486,7 @@ Verify the math spacing helpers produce stable positive sizes.
 dynview_measure_math_program_aggregates_child_metrics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L725)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1815)
 
 Verify measure_math_program aggregates child metrics into the program.
 
@@ -1233,7 +498,7 @@ Verify measure_math_program aggregates child metrics into the program.
 dynview_measure_math_program_rejects_invalid_shapes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1886)
 
 Verify measure_math_program rejects invalid program shapes.
 
@@ -1245,9 +510,33 @@ Verify measure_math_program rejects invalid program shapes.
 dynview_measure_math_program_sums_multiple_command_widths :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L852)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1942)
 
 Verify measure_math_program sums multiple command widths.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-presentation-scroll-metrics-use-grid-rows"></a>
+
+### `dynview_presentation_scroll_metrics_use_grid_rows`
+
+```odin
+dynview_presentation_scroll_metrics_use_grid_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1285)
+
+Verify presentation scrolling consumes finalized row-derived layout metrics.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-publication-requires-valid-view-snapshot"></a>
+
+### `dynview_publication_requires_valid_view_snapshot`
+
+```odin
+dynview_publication_requires_valid_view_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L801)
+
+Verify invalid current content cannot claim Dynview publication.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-reset-cache-clears-layout-state"></a>
 
@@ -1257,7 +546,7 @@ Verify measure_math_program sums multiple command widths.
 dynview_reset_cache_clears_layout_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1971)
 
 Verify reset_cache clears the dynview layout state.
 
@@ -1266,12 +555,36 @@ Verify reset_cache clears the dynview layout state.
 ### `dynview_seed_two_command_cache`
 
 ```odin
-dynview_seed_two_command_cache :: proc(cache: ^app_core.Dynview_Compile_Cache, buffer: ^app_core.Dynview_Command_Buffer) {...}
+dynview_seed_two_command_cache :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L823)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1913)
 
 Seed a cache with two text-run commands over a 3-byte buffer.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-test-finalize-math-line"></a>
+
+### `dynview_test_finalize_math_line`
+
+```odin
+dynview_test_finalize_math_line :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^app_dynlayout.Dynview_Layout_State, acc: ^app_dynlayout.Dynview_Layout_Line_Accumulator, ascent, descent: f32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1450)
+
+Finalize one line holding a single math block of the requested vertical extent.
+
+<a id="symbol-odin-odin-src-view-procedure-dynview-test-layout-builders-init"></a>
+
+### `dynview_test_layout_builders_init`
+
+```odin
+dynview_test_layout_builders_init :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache, arena: ^storage.Arena_Owner) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L38)
+
+Initialize caller-owned bounded layout storage for direct layout unit tests.
 
 <a id="symbol-odin-odin-src-view-procedure-dynview-text-span-and-script-attach-helpers-respect-bounds"></a>
 
@@ -1281,66 +594,117 @@ Seed a cache with two text-run commands over a 3-byte buffer.
 dynview_text_span_and_script_attach_helpers_respect_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1054)
 
 Verify the text-span and script-attach helpers respect buffer bounds.
 
-<a id="symbol-odin-odin-src-view-procedure-end-startup-phase"></a>
+<a id="symbol-odin-odin-src-view-procedure-dynview-track-font-retains-canonical-cell-metrics"></a>
 
-### `end_startup_phase`
-
-```odin
-end_startup_phase :: proc(label: string, started_at: f64) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L134)
-
-Log elapsed wall time for one completed startup phase.
-
-<a id="symbol-odin-odin-src-view-procedure-end-tool-brush-mode"></a>
-
-### `end_tool_brush_mode`
+### `dynview_track_font_retains_canonical_cell_metrics`
 
 ```odin
-end_tool_brush_mode :: proc(state: ^Euclid_General_State) {...}
+dynview_track_font_retains_canonical_cell_metrics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L203)
 
-Flush pending batch and unbind tool_brush shader mode.
+Verify cell height participates in Dynview font invalidation identity.
 
-Notes:
-- Completes the begin_tool_brush_mode/end_tool_brush_mode pair.
+<a id="symbol-odin-odin-src-view-procedure-dynview-track-prose-fonts-includes-effective-variant"></a>
 
-<a id="symbol-odin-odin-src-view-procedure-ensure-dust-instancing"></a>
-
-### `ensure_dust_instancing`
+### `dynview_track_prose_fonts_includes_effective_variant`
 
 ```odin
-ensure_dust_instancing :: proc(state: ^Euclid_General_State) {...}
+dynview_track_prose_fonts_includes_effective_variant :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L226)
 
-Lazily create shader and buffer resources for screen-space dust instancing.
+Verify an effective variant publication invalidates even at the same generation number.
 
-<a id="symbol-odin-odin-src-view-procedure-ensure-dust-texture"></a>
+<a id="symbol-odin-odin-src-view-procedure-encode-sdl-geometry-frame"></a>
 
-### `ensure_dust_texture`
+### `encode_sdl_geometry_frame`
 
 ```odin
-ensure_dust_texture :: proc(state: ^Euclid_General_State) {...}
+encode_sdl_geometry_frame :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, prepared: Frame_Draw_Preparation) -> native.Sdl_Frame_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L359)
 
-Lazily create a soft circular dust texture for textured-quad rendering.
+encode_sdl_geometry_frame builds and submits one bounded geometry frame.
 
-Parameters:
-- state: Global app state storing particle render resources.
+<a id="symbol-odin-odin-src-view-procedure-encode-sdl-ui-geometry"></a>
 
-Returns:
-- none.
+### `encode_sdl_ui_geometry`
+
+```odin
+encode_sdl_ui_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Frame_Draw_Preparation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L336)
+
+encode_sdl_ui_geometry encodes panel geometry and deferred text.
+
+<a id="symbol-odin-odin-src-view-procedure-encode-sdl-world-geometry"></a>
+
+### `encode_sdl_world_geometry`
+
+```odin
+encode_sdl_world_geometry :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, encoder: ^native.Draw_Encoder) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L317)
+
+encode_sdl_world_geometry encodes the clipped world draw stream.
+
+<a id="symbol-odin-odin-src-view-procedure-execute-context-menu-command"></a>
+
+### `execute_context_menu_command`
+
+```odin
+execute_context_menu_command :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/context_menu.odin#L39)
+
+execute_context_menu_command revalidates the retained target before owner mutation.
+
+<a id="symbol-odin-odin-src-view-procedure-execute-context-menu-paste"></a>
+
+### `execute_context_menu_paste`
+
+```odin
+execute_context_menu_paste :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/context_menu.odin#L12)
+
+execute_context_menu_paste uses the same bounded owner paths as keyboard paste.
+
+<a id="symbol-odin-odin-src-view-procedure-expect-dynview-cache-arena-destroyed"></a>
+
+### `expect_dynview_cache_arena_destroyed`
+
+```odin
+expect_dynview_cache_arena_destroyed :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L293)
+
+Verify terminal Dynview arena diagnostics after executor destruction.
+
+<a id="symbol-odin-odin-src-view-procedure-expect-failed-dynview-rebuild"></a>
+
+### `expect_failed_dynview_rebuild`
+
+```odin
+expect_failed_dynview_rebuild :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L320)
+
+Verify a failed rebuild clears derived views while preserving fallback text.
 
 <a id="symbol-odin-odin-src-view-procedure-expect-headless-session-ready"></a>
 
@@ -1350,73 +714,117 @@ Returns:
 expect_headless_session_ready :: proc(t: ^testing.T, session: Euclid_Runtime_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L57)
 
 Assert the headless session started with a ready service and live state.
 
-<a id="symbol-odin-odin-src-view-procedure-find-cached-pen-item"></a>
+<a id="symbol-odin-odin-src-view-procedure-expect-oversized-inline-line-grid-placement"></a>
 
-### `find_cached_pen_item`
-
-```odin
-find_cached_pen_item :: proc(cache: ^core.Shapes_Draw_Cache) -> (: core.Shapes_Pen_Draw, : int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1152)
-
-Find the first cached pen draw item in the merged cache.
-
-Returns:
-- pen: The pen draw item when found.
-- pen_index: Cache index of the pen item, or -1.
-
-<a id="symbol-odin-odin-src-view-procedure-find-pen-crossing-polygon"></a>
-
-### `find_pen_crossing_polygon`
+### `expect_oversized_inline_line_grid_placement`
 
 ```odin
-find_pen_crossing_polygon :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, pen_index: int, out_crossing: ^Pen_Polygon_Crossing) -> bool {...}
+expect_oversized_inline_line_grid_placement :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache, style: dyncore.Dynview_Text_Style, cells: app_dynlayout.Cell_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1516)
 
-Find one elevated polygon that crosses the given pen segment.
+Verify an oversized inline line preserves geometry and centers its clipping.
 
-<a id="symbol-odin-odin-src-view-procedure-find-pen-polygon-crossing"></a>
+<a id="symbol-odin-odin-src-view-procedure-expect-oversized-inline-triangle-grid-placement"></a>
 
-### `find_pen_polygon_crossing`
+### `expect_oversized_inline_triangle_grid_placement`
 
 ```odin
-find_pen_polygon_crossing :: proc(state: ^Euclid_General_State, out_crossing: ^Pen_Polygon_Crossing) -> bool {...}
+expect_oversized_inline_triangle_grid_placement :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache, bold: dyncore.Dynview_Text_Style, cells: app_dynlayout.Cell_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1654)
 
-Find one pen/polygon crossing pair in current high merged cache items.
+Verify one oversized triangle retains geometry and centers its clipping.
+
+<a id="symbol-odin-odin-src-view-procedure-expect-parallel-frame-cache-ready"></a>
+
+### `expect_parallel_frame_cache_ready`
+
+```odin
+expect_parallel_frame_cache_ready :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State, executor: ^app_core.Simulation_Executor) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L305)
+
+Verify cache state after the first joined frame preparation.
+
+<a id="symbol-odin-odin-src-view-procedure-expect-single-point-checkpoint"></a>
+
+### `expect_single_point_checkpoint`
+
+```odin
+expect_single_point_checkpoint :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State, event: evidence_trace.Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L157)
+
+Verify the canonical one-point checkpoint captured by the fixed-step fixture.
+
+<a id="symbol-odin-odin-src-view-procedure-expect-tall-inline-box-grid-placement"></a>
+
+### `expect_tall_inline_box_grid_placement`
+
+```odin
+expect_tall_inline_box_grid_placement :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache, bold: dyncore.Dynview_Text_Style, cells: app_dynlayout.Cell_Metrics) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1622)
+
+Verify one tall box retains intrinsic geometry inside centered grid rows.
 
 <a id="symbol-odin-odin-src-view-procedure-finish-julia-startup-request"></a>
 
 ### `finish_julia_startup_request`
 
 ```odin
-finish_julia_startup_request :: proc(service: ^julia.Julia_Runtime_Service, request_id: u64, expected_kind: julia.Julia_Event_Kind, progress: f32) -> bool {...}
+finish_julia_startup_request :: proc(service: ^bridgemodel.Julia_Runtime_Service, request_id: u64, expected_kind: bridgemodel.Julia_Event_Kind, display: ^startup.Loading_Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L26)
 
 Draw startup frames until the requested Julia worker event is available.
 
-<a id="symbol-odin-odin-src-view-procedure-finish-startup-worker"></a>
+<a id="symbol-odin-odin-src-view-procedure-finish-runtime-evidence"></a>
 
-### `finish_startup_worker`
+### `finish_runtime_evidence`
 
 ```odin
-finish_startup_worker :: proc(worker: ^thread.Thread, progress: f32) {...}
+finish_runtime_evidence :: proc(session: Euclid_Runtime_Session, scenario_runtime: ^viewscenario.Scenario_Runtime, simulation: observe.Simulation, artifact_output: string) -> (artifact_succeeded, evidence_exit_failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L691)
 
-Keep drawing and pumping window events until one startup worker is ready.
+Shut down one runtime session in reverse ownership order.
+
+<a id="symbol-odin-odin-src-view-procedure-finish-window-frame"></a>
+
+### `finish_window_frame`
+
+```odin
+finish_window_frame :: proc(state: ^core.Euclid_General_State, display_profile: ^evidence_profile.State, presented := true) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L96)
+
+Publish frame evidence, close profiling zones, and release temporary storage.
+
+<a id="symbol-odin-odin-src-view-procedure-finish-window-session"></a>
+
+### `finish_window_session`
+
+```odin
+finish_window_session :: proc(session: Euclid_Runtime_Session, display: Display_Loop_Context, scenario_runtime: ^viewscenario.Scenario_Runtime, artifact_output: string) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L109)
+
+Shut down a completed window session and convert scenario failure to process status.
 
 <a id="symbol-odin-odin-src-view-procedure-font-weight-resolution-prefers-heaviest-requested-flag"></a>
 
@@ -1426,133 +834,36 @@ Keep drawing and pumping window events until one startup worker is ready.
 font_weight_resolution_prefers_heaviest_requested_flag :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L675)
 
 Verify font weight resolution prefers the heaviest requested flag.
 
-<a id="symbol-odin-odin-src-view-procedure-fps-accumulate-seconds"></a>
+<a id="symbol-odin-odin-src-view-procedure-frame-gif-capture-extents"></a>
 
-### `fps_accumulate_seconds`
-
-```odin
-fps_accumulate_seconds :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State, frame_dt: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L308)
-
-Accumulate one frame's elapsed time into the rolling FPS buckets.
-
-<a id="symbol-odin-odin-src-view-procedure-fps-advance-bucket-if-full"></a>
-
-### `fps_advance_bucket_if_full`
+### `frame_gif_capture_extents`
 
 ```odin
-fps_advance_bucket_if_full :: proc(ui_runtime: ^core.Euclid_Ui_Runtime_State) {...}
+frame_gif_capture_extents :: proc(state: ^core.Euclid_General_State, platform: ^native.Sdl_Platform) -> capturemodel.Gif_Capture_Extents {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L231)
 
-Update rolling FPS statistics used for average-FPS overlay display.
-Advance the rolling FPS window by one full bucket when it completes.
+frame_gif_capture_extents resolves logical and render dimensions for capture.
 
 <a id="symbol-odin-odin-src-view-procedure-free-animations-state"></a>
 
 ### `free_animations_state`
 
 ```odin
-free_animations_state :: proc(state: ^Euclid_General_State) {...}
+free_animations_state :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin#L84)
 
 Release runtime state allocations and finalize Julia/GIF runtime resources.
 
 Notes:
 - Must be paired with initiate_animations_state to release owned allocations.
-
-<a id="symbol-odin-odin-src-view-procedure-get-tool-brush-render-scale"></a>
-
-### `get_tool_brush_render_scale`
-
-```odin
-get_tool_brush_render_scale :: proc() -> Vector2 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L554)
-
-Compute render-to-screen scale factors for shader-space thickness correction.
-
-<a id="symbol-odin-odin-src-view-procedure-gif-capture-abort-session-is-safe-when-inactive"></a>
-
-### `gif_capture_abort_session_is_safe_when_inactive`
-
-```odin
-gif_capture_abort_session_is_safe_when_inactive :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L90)
-
-Verify aborting an inactive GIF capture session is a safe no-op.
-
-<a id="symbol-odin-odin-src-view-procedure-gif-capture-consume-cycle-boundary-consumes-once-per-generation"></a>
-
-### `gif_capture_consume_cycle_boundary_consumes_once_per_generation`
-
-```odin
-gif_capture_consume_cycle_boundary_consumes_once_per_generation :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L74)
-
-Verify a cycle boundary is consumed exactly once per generation.
-
-<a id="symbol-odin-odin-src-view-procedure-gif-capture-delay-centiseconds-matches-expected-steps"></a>
-
-### `gif_capture_delay_centiseconds_matches_expected_steps`
-
-```odin
-gif_capture_delay_centiseconds_matches_expected_steps :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L50)
-
-Verify gif_capture_delay_centiseconds maps frame steps to expected delays.
-
-<a id="symbol-odin-odin-src-view-procedure-gif-capture-scaled-extent-matches-screen-to-render-ratio"></a>
-
-### `gif_capture_scaled_extent_matches_screen_to_render_ratio`
-
-```odin
-gif_capture_scaled_extent_matches_screen_to_render_ratio :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L58)
-
-Verify gif_capture_scaled_extent matches the screen-to-render ratio with rounding.
-
-<a id="symbol-odin-odin-src-view-procedure-gif-output-filename-has-expected-shape"></a>
-
-### `gif_output_filename_has_expected_shape`
-
-```odin
-gif_output_filename_has_expected_shape :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L127)
-
-Verify gif_output_filename produces an Euclid-prefixed .gif name.
-
-<a id="symbol-odin-odin-src-view-procedure-has-any-elevated-shadow-point"></a>
-
-### `has_any_elevated_shadow_point`
-
-```odin
-has_any_elevated_shadow_point :: proc(points: []Vector3) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L713)
-
-Return true when any cached point in one slice is above the drawing surface.
 
 <a id="symbol-odin-odin-src-view-procedure-headless-runtime-session-starts-steps-and-shuts-down-without-window"></a>
 
@@ -1562,103 +873,250 @@ Return true when any cached point in one slice is above the drawing surface.
 headless_runtime_session_starts_steps_and_shuts_down_without_window :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L77)
 
 Verify a headless runtime session starts, steps, and shuts down without a window.
+
+<a id="symbol-odin-odin-src-view-procedure-init-animations-state-resources"></a>
+
+### `init_animations_state_resources`
+
+```odin
+init_animations_state_resources :: proc(state: ^core.Euclid_General_State, julia_service: ^bridgemodel.Julia_Runtime_Service, settings: ^core.Euclid_Run_Settings, particle_system: ^particlemodel.Particle_System, shapes_state: Session_Shape_Storage) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L543)
+
+Initialize allocation domains and bind the state-owned runtime resources.
+
+<a id="symbol-odin-odin-src-view-procedure-init-display-profile"></a>
+
+### `init_display_profile`
+
+```odin
+init_display_profile :: proc(profile: ^evidence_profile.State, path: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L81)
+
+Initialize optional display profiling and begin the startup zone.
+
+<a id="symbol-odin-odin-src-view-procedure-init-evidence-session"></a>
+
+### `init_evidence_session`
+
+```odin
+init_evidence_session :: proc(state: ^core.Euclid_General_State, settings: ^core.Euclid_Run_Settings) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L515)
+
+Initialize typed evidence policy, freeing the state and returning false on failure.
+
+<a id="symbol-odin-odin-src-view-procedure-init-gif-capture-fields"></a>
+
+### `init_gif_capture_fields`
+
+```odin
+init_gif_capture_fields :: proc(runtime: ^capturemodel.Gif_Capture_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L430)
+
+Initialize display-owned GIF capture preferences and status.
+
+<a id="symbol-odin-odin-src-view-procedure-init-native-shell-or-release"></a>
+
+### `init_native_shell_or_release`
+
+```odin
+init_native_shell_or_release :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L564)
+
+Allocate runtime state shared by the windowed frontend and the headless harness.
+
+<a id="symbol-odin-odin-src-view-procedure-init-runtime-executors"></a>
+
+### `init_runtime_executors`
+
+```odin
+init_runtime_executors :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L574)
+
+Allocate runtime state shared by the windowed frontend and the headless harness.
 
 <a id="symbol-odin-odin-src-view-procedure-init-runtime-fields"></a>
 
 ### `init_runtime_fields`
 
 ```odin
-init_runtime_fields :: proc(state: ^Euclid_General_State, settings: ^Euclid_Run_Settings) {...}
+init_runtime_fields :: proc(state: ^core.Euclid_General_State, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L496)
 
 Populate the simulation/UI scalar fields on the general state.
 
-<a id="symbol-odin-odin-src-view-procedure-init-state-trace"></a>
+<a id="symbol-odin-odin-src-view-procedure-init-test-evidence"></a>
 
-### `init_state_trace`
-
-```odin
-init_state_trace :: proc(state: ^Euclid_General_State, settings: ^Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L202)
-
-Initialize trace state, freeing the state and returning false on failure.
-
-<a id="symbol-odin-odin-src-view-procedure-init-tool-brush-shader"></a>
-
-### `init_tool_brush_shader`
+### `init_test_evidence`
 
 ```odin
-init_tool_brush_shader :: proc(state: ^Euclid_General_State) {...}
+init_test_evidence :: proc(state: ^app_core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L27)
 
-Initialize tool_brush shader handles and uniform locations from packaged assets.
+Enable all typed evidence lanes on one lightweight test state.
 
-Parameters:
-- state: Global app state that stores shader handles and uniform locations.
+<a id="symbol-odin-odin-src-view-procedure-init-ui-active-section"></a>
 
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-initialize-window-resources"></a>
-
-### `initialize_window_resources`
+### `init_ui_active_section`
 
 ```odin
-initialize_window_resources :: proc(state: ^Euclid_General_State, settings: ^Euclid_Run_Settings, font_preparation: ^view_core.Baseline_Font_Preparation) {...}
+init_ui_active_section :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L439)
 
-Initialize audio, icon, shader, and font resources after application state exists.
+Resolve the initial accordion section and presentation visibility from layout.
+
+<a id="symbol-odin-odin-src-view-procedure-init-ui-layout-pixels"></a>
+
+### `init_ui_layout_pixels`
+
+```odin
+init_ui_layout_pixels :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, width, height: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L417)
+
+Derive initial split pixels and portrait-entry state from the resolved mode.
+
+<a id="symbol-odin-odin-src-view-procedure-init-ui-runtime-fields"></a>
+
+### `init_ui_runtime_fields`
+
+```odin
+init_ui_runtime_fields :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, settings: ^core.Euclid_Run_Settings) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L461)
+
+Initialize display-owned UI policy and layout memory from run settings.
+
+<a id="symbol-odin-odin-src-view-procedure-init-ui-semantic-focus"></a>
+
+### `init_ui_semantic_focus`
+
+```odin
+init_ui_semantic_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L450)
+
+Initialize display-owned UI policy and layout memory from run settings.
+
+<a id="symbol-odin-odin-src-view-procedure-initialize-and-run-sdl-session"></a>
+
+### `initialize_and_run_sdl_session`
+
+```odin
+initialize_and_run_sdl_session :: proc(settings: ^core.Euclid_Run_Settings, session: Euclid_Runtime_Session, display: Display_Loop_Context) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/view.odin#L14)
+
+initialize_and_run_sdl_session admits native fonts and Terminal textures.
+
+<a id="symbol-odin-odin-src-view-procedure-initialize-sdl-font-resources"></a>
+
+### `initialize_sdl_font_resources`
+
+```odin
+initialize_sdl_font_resources :: proc(state: ^core.Euclid_General_State, owner: ^Sdl_Font_Texture_Context) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L189)
+
+initialize_sdl_font_resources admits required atlases and shaping state.
+
+<a id="symbol-odin-odin-src-view-procedure-initialize-sdl-render-resources"></a>
+
+### `initialize_sdl_render_resources`
+
+```odin
+initialize_sdl_render_resources :: proc(settings: ^core.Euclid_Run_Settings, state: ^core.Euclid_General_State, font_owner: ^Sdl_Font_Texture_Context, platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L63)
+
+initialize_sdl_render_resources publishes required font and dust GPU resources.
 
 <a id="symbol-odin-odin-src-view-procedure-initialize-window-runtime-with-loading"></a>
 
 ### `initialize_window_runtime_with_loading`
 
 ```odin
-initialize_window_runtime_with_loading :: proc(settings: ^Euclid_Run_Settings) -> (: Euclid_Runtime_Session, : bool) {...}
+initialize_window_runtime_with_loading :: proc(settings: ^core.Euclid_Run_Settings, timing_profile: ^evidence_profile.State, platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, startup_inputs: ^Session_Startup_Inputs = nil) -> (: Euclid_Runtime_Session, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L224)
 
 Initialize startup phases while the window stays responsive.
-
-Notes:
-- Drives runtime startup through visible progress frames so window event processing never stalls.
-- Shares runtime-state ownership with the headless session path after startup completes.
 
 <a id="symbol-odin-odin-src-view-procedure-initiate-animations-state"></a>
 
 ### `initiate_animations_state`
 
 ```odin
-initiate_animations_state :: proc(julia_service: ^julia.Julia_Runtime_Service, settings: ^Euclid_Run_Settings) -> ^Euclid_General_State {...}
+initiate_animations_state :: proc(julia_service: ^bridgemodel.Julia_Runtime_Service, settings: ^core.Euclid_Run_Settings) -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L611)
 
 Allocate runtime state shared by the windowed frontend and the headless harness.
 
-<a id="symbol-odin-odin-src-view-procedure-join-simulation-tasks"></a>
+<a id="symbol-odin-odin-src-view-procedure-julia-egress-router-attach"></a>
 
-### `join_simulation_tasks`
+### `julia_egress_router_attach`
 
 ```odin
-join_simulation_tasks :: proc(executor: ^Simulation_Executor, task_count: int) {...}
+julia_egress_router_attach :: proc(state: ^core.Euclid_General_State, runtime: ^viewpresentation.Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/julia_egress_router.odin#L25)
 
-Wait for every task in the current batch and drain its completion record.
+Install the normal-frame Julia egress destination and admit retained startup content.
+
+<a id="symbol-odin-odin-src-view-procedure-julia-egress-router-detach"></a>
+
+### `julia_egress_router_detach`
+
+```odin
+julia_egress_router_detach :: proc(state: ^core.Euclid_General_State, runtime: ^viewpresentation.Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/julia_egress_router.odin#L35)
+
+Stop display dispatch before destroying presentation and Terminal destinations.
+
+<a id="symbol-odin-odin-src-view-procedure-julia-egress-router-dispatch"></a>
+
+### `julia_egress_router_dispatch`
+
+```odin
+julia_egress_router_dispatch :: proc(user_data: rawptr, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/julia_egress_router.odin#L11)
+
+Route one non-event Julia envelope to its display-owned subsystem.
+Presentation admission retains the envelope; Terminal dispatch consumes it immediately.
 
 <a id="symbol-odin-odin-src-view-procedure-julia-interface-generation-slots-are-stable-and-alternate"></a>
 
@@ -1668,7 +1126,7 @@ Wait for every task in the current batch and drain its completion record.
 julia_interface_generation_slots_are_stable_and_alternate :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L281)
 
 Verify the Julia interface staging slots alternate between the two slots.
 
@@ -1680,7 +1138,7 @@ Verify the Julia interface staging slots alternate between the two slots.
 julia_reload_failure_records_package_revision :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L656)
 
 Verify a reload failure records the package revision.
 
@@ -1692,7 +1150,7 @@ Verify a reload failure records the package revision.
 julia_runtime_diagnostics_report_failure_and_saturation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L621)
 
 Verify runtime diagnostics report failure and saturation counters.
 
@@ -1704,9 +1162,21 @@ Verify runtime diagnostics report failure and saturation counters.
 julia_runtime_failure_event_records_request_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L566)
 
 Verify a runtime failure event records the request identity.
+
+<a id="symbol-odin-odin-src-view-procedure-julia-runtime-saturation-diagnostics-are-power-of-two-bounded"></a>
+
+### `julia_runtime_saturation_diagnostics_are_power_of_two_bounded`
+
+```odin
+julia_runtime_saturation_diagnostics_are_power_of_two_bounded :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L645)
+
+Verify repeated pressure diagnostics use exponentially sparse occurrence counts.
 
 <a id="symbol-odin-odin-src-view-procedure-julia-runtime-terminal-failure-does-not-report-stopped"></a>
 
@@ -1716,67 +1186,43 @@ Verify a runtime failure event records the request identity.
 julia_runtime_terminal_failure_does_not_report_stopped :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L602)
 
 Verify a terminal runtime failure does not report a clean stopped state.
 
-<a id="symbol-odin-odin-src-view-procedure-label-draw-prime"></a>
+<a id="symbol-odin-odin-src-view-procedure-julia-worker-profile-path"></a>
 
-### `label_draw_prime`
-
-```odin
-label_draw_prime :: proc(state: ^Euclid_General_State, pos: rl.Vector2, size: f32, color: rl.Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1368)
-
-Draw one prime decoration glyph at the resolved position and size.
-
-<a id="symbol-odin-odin-src-view-procedure-label-draw-prime-run"></a>
-
-### `label_draw_prime_run`
+### `julia_worker_profile_path`
 
 ```odin
-label_draw_prime_run :: proc(state: ^Euclid_General_State, c: rl.Vector2, brush_size: f32, color: rl.Color, count: int) {...}
+julia_worker_profile_path :: proc(profile_path: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L150)
 
-Draw a run of prime decoration glyphs spaced across the label.
+Derive the independent Julia-worker stream from the configured display path.
 
-<a id="symbol-odin-odin-src-view-procedure-load-dust-instancing-buffers"></a>
+<a id="symbol-odin-odin-src-view-procedure-loading-content-failed"></a>
 
-### `load_dust_instancing_buffers`
+### `loading_content_failed`
 
 ```odin
-load_dust_instancing_buffers :: proc(dust_render: ^core.Dust_Render_State) -> bool {...}
+loading_content_failed :: proc(state: ^core.Euclid_General_State, julia_service: ^bridgemodel.Julia_Runtime_Service) -> (: ^core.Euclid_General_State, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L95)
 
-Create the static quad and reusable dynamic instance buffers.
-
-<a id="symbol-odin-odin-src-view-procedure-load-dust-instancing-shader"></a>
-
-### `load_dust_instancing_shader`
-
-```odin
-load_dust_instancing_shader :: proc(dust_render: ^core.Dust_Render_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L362)
-
-Load the packaged dust shader and resolve its required uniforms.
+Report content startup failure and release the partially initialized session.
 
 <a id="symbol-odin-odin-src-view-procedure-loading-load-content"></a>
 
 ### `loading_load_content`
 
 ```odin
-loading_load_content :: proc(julia_service: ^julia.Julia_Runtime_Service, settings: ^Euclid_Run_Settings, initialize_id: u64) -> (: ^Euclid_General_State, : bool) {...}
+loading_load_content :: proc(julia_service: ^bridgemodel.Julia_Runtime_Service, content_service: ^viewcontent.Content_Service, settings: ^core.Euclid_Run_Settings, initialize_id: u64, display: ^startup.Loading_Display) -> (: ^core.Euclid_General_State, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L112)
 
 Allocate runtime state and finish the Julia content Invoke phase.
 
@@ -1784,15 +1230,55 @@ Returns:
 - state: Initialized general state when ok.
 - ok: true when state was created and content initialization completed.
 
+<a id="symbol-odin-odin-src-view-procedure-loading-prepare-assets-phase"></a>
+
+### `loading_prepare_assets_phase`
+
+```odin
+loading_prepare_assets_phase :: proc(profile: ^evidence_profile.State, display: ^startup.Loading_Display) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L151)
+
+Prepare packaged assets as one measured startup phase.
+
+<a id="symbol-odin-odin-src-view-procedure-loading-runtime-session"></a>
+
+### `loading_runtime_session`
+
+```odin
+loading_runtime_session :: proc(state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service, content_service: ^viewcontent.Content_Service, startup_inputs: ^Session_Startup_Inputs = nil) -> (: Euclid_Runtime_Session, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L166)
+
+Pair initialized runtime owners for transfer to the window loop.
+
+<a id="symbol-odin-odin-src-view-procedure-loading-set-window-icon"></a>
+
+### `loading_set_window_icon`
+
+```odin
+loading_set_window_icon :: proc(platform: ^native.Sdl_Platform) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L192)
+
+Initialize startup phases while the window stays responsive.
+
+Notes:
+- Drives runtime startup through visible progress frames so window event processing never stalls.
+- Shares runtime-state ownership with the headless session path after startup completes.
+
 <a id="symbol-odin-odin-src-view-procedure-loading-start-julia-service"></a>
 
 ### `loading_start_julia_service`
 
 ```odin
-loading_start_julia_service :: proc(out: ^Loading_Julia_Service) -> bool {...}
+loading_start_julia_service :: proc(out: ^Loading_Julia_Service, display: ^startup.Loading_Display, profile_path: string = "") -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L63)
 
 Create the Julia runtime service and finish its Initialize phase.
 
@@ -1800,15 +1286,39 @@ Returns:
 - result: Created service and initialize id when ok.
 - ok: true when the service was created and initialized.
 
+<a id="symbol-odin-odin-src-view-procedure-loading-start-runtime-services"></a>
+
+### `loading_start_runtime_services`
+
+```odin
+loading_start_runtime_services :: proc(timing_profile: ^evidence_profile.State, display: ^startup.Loading_Display, settings: ^core.Euclid_Run_Settings, started: ^Loading_Julia_Service, content_service: ^^viewcontent.Content_Service) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L202)
+
+Start catalogue and Julia services during the visible startup phase.
+
+<a id="symbol-odin-odin-src-view-procedure-make-animations-state"></a>
+
+### `make_animations_state`
+
+```odin
+make_animations_state :: proc(julia_service: ^bridgemodel.Julia_Runtime_Service, settings: ^core.Euclid_Run_Settings) -> ^core.Euclid_General_State {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L589)
+
+Allocate runtime state shared by the windowed frontend and the headless harness.
+
 <a id="symbol-odin-odin-src-view-procedure-make-drawing-surface"></a>
 
 ### `make_drawing_surface`
 
 ```odin
-make_drawing_surface :: proc() -> ^Euclid_Drawing_Surface {...}
+make_drawing_surface :: proc() -> ^worldmodel.Euclid_Drawing_Surface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L368)
 
 Allocate and initialize the drawing surface quad.
 
@@ -1820,7 +1330,7 @@ Allocate and initialize the drawing surface quad.
 make_headless_trace_settings :: proc() -> app_core.Euclid_Run_Settings {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L38)
 
 Build the run settings for one headless trace-enabled session.
 
@@ -1829,36 +1339,24 @@ Build the run settings for one headless trace-enabled session.
 ### `make_iso_scale`
 
 ```odin
-make_iso_scale :: proc() -> ^Iso_Scale {...}
+make_iso_scale :: proc() -> ^worldmodel.Iso_Scale {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L356)
 
 Allocate and initialize the isometric projection scale.
 
-<a id="symbol-odin-odin-src-view-procedure-make-point-system"></a>
+<a id="symbol-odin-odin-src-view-procedure-make-shape-storage"></a>
 
-### `make_point_system`
-
-```odin
-make_point_system :: proc(out: ^Session_Point_System) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L164)
-
-Allocate the point system, build the default tools, and settle constraints.
-
-<a id="symbol-odin-odin-src-view-procedure-make-shadow-color"></a>
-
-### `make_shadow_color`
+### `make_shape_storage`
 
 ```odin
-make_shadow_color :: proc(source: rl.Color, avg_height: f32) -> rl.Color {...}
+make_shape_storage :: proc(out: ^Session_Shape_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L382)
 
-Build a shadow color using computed alpha attenuation.
+Allocate the canonical shape world and build its baseline tools.
 
 <a id="symbol-odin-odin-src-view-procedure-newest-completed-view-snapshot-supersedes-older-completion"></a>
 
@@ -1868,24 +1366,9 @@ Build a shadow color using computed alpha attenuation.
 newest_completed_view_snapshot_supersedes_older_completion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1003)
 
 Verify the newest completed view snapshot supersedes an older completion.
-
-<a id="symbol-odin-odin-src-view-procedure-open-window"></a>
-
-### `open_window`
-
-```odin
-open_window :: proc(settings: ^Euclid_Run_Settings) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L216)
-
-Open the startup window without requiring packaged assets or application state.
-
-Notes:
-- Should be paired with rl.CloseWindow on shutdown.
 
 <a id="symbol-odin-odin-src-view-procedure-parallel-frame-preparation-joins-shape-and-dynview-cache-updates"></a>
 
@@ -1895,9 +1378,21 @@ Notes:
 parallel_frame_preparation_joins_shape_and_dynview_cache_updates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L342)
 
 Verify frame preparation joins the shape and dynview cache updates.
+
+<a id="symbol-odin-odin-src-view-procedure-parallel-simulation-step-damps-and-disturbs-grounded-dust"></a>
+
+### `parallel_simulation_step_damps_and_disturbs_grounded_dust`
+
+```odin
+parallel_simulation_step_damps_and_disturbs_grounded_dust :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L253)
+
+Verify the joined particle worker emits, damps, observes, and disturbs vector dust.
 
 <a id="symbol-odin-odin-src-view-procedure-parallel-simulation-step-joins-particle-and-constraint-updates"></a>
 
@@ -1907,397 +1402,128 @@ Verify frame preparation joins the shape and dynview cache updates.
 parallel_simulation_step_joins_particle_and_constraint_updates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor_tests.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation_executor_test.odin#L214)
 
 Verify a parallel step joins the particle and constraint updates.
 
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-apply-bottom-bias"></a>
+<a id="symbol-odin-odin-src-view-procedure-prepare-sdl-frame"></a>
 
-### `pen_polygon_apply_bottom_bias`
-
-```odin
-pen_polygon_apply_bottom_bias :: proc(pen: ^core.Shapes_Pen_Draw, ctx: ^Pen_Polygon_Clip_Context) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L995)
-
-Bias the nearer clip endpoint downward to stabilize front/back ordering.
-
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-clip-context"></a>
-
-### `pen_polygon_clip_context`
+### `prepare_sdl_frame`
 
 ```odin
-pen_polygon_clip_context :: proc(state: ^Euclid_General_State, pen: ^core.Shapes_Pen_Draw, polygon: ^core.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context) -> bool {...}
+prepare_sdl_frame :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, clock: ^native.Sdl_Frame_Clock, device_frame: input.Input_Frame) -> Frame_Draw_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L965)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L271)
 
-Build the z=0-clipped segment and oriented polygon plane for one crossing test.
+prepare_sdl_frame advances UI, presentation, simulation, and display caches.
 
-Parameters:
-- ctx: Destination populated when ok.
+<a id="symbol-odin-odin-src-view-procedure-prepare-sdl-simulation-frame"></a>
 
-Returns:
-- ok: true when the segment clips against z=0 and the polygon plane resolves.
-
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-measure-sides"></a>
-
-### `pen_polygon_measure_sides`
+### `prepare_sdl_simulation_frame`
 
 ```odin
-pen_polygon_measure_sides :: proc(ctx: ^Pen_Polygon_Clip_Context) {...}
+prepare_sdl_simulation_frame :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, frame_dt: f32, compile_dynview: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1010)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L303)
 
-Measure signed distances and plane-side classification for both endpoints.
+Step simulation, update drawing audio, and join caches before layout interaction.
 
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-resolve-crossing-point"></a>
+<a id="symbol-odin-odin-src-view-procedure-prepare-sdl-ui-input"></a>
 
-### `pen_polygon_resolve_crossing_point`
+### `prepare_sdl_ui_input`
 
 ```odin
-pen_polygon_resolve_crossing_point :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, out: ^Vector3) -> bool {...}
+prepare_sdl_ui_input :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, device_frame: input.Input_Frame, frame_dt: f32, menu_event_storage: []input.Input_Event) -> (: input.Input_Frame, : ui.Ui_Geometry_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1062)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L246)
 
-Resolve the unbiased plane-crossing point along the original segment.
+Arbitrate topmost popup input before preparing ordinary geometry and pointer focus.
 
-Returns:
-- ok: true when the intersection is computable and inside the polygon.
+<a id="symbol-odin-odin-src-view-procedure-prepare-window-scenario"></a>
 
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-same-side-part"></a>
-
-### `pen_polygon_same_side_part`
+### `prepare_window_scenario`
 
 ```odin
-pen_polygon_same_side_part :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, crossing: ^Pen_Polygon_Crossing) -> bool {...}
+prepare_window_scenario :: proc(settings: ^core.Euclid_Run_Settings, state: ^core.Euclid_General_State, runtime: ^viewscenario.Scenario_Runtime, framebuffer_operations: capturemodel.Framebuffer_Capture_Operations) -> Window_Scenario_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1027)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L43)
 
-Record the whole segment as front or back when both ends share one side.
+Load optional scenario state into caller-owned session storage.
 
-Returns:
-- ok: true when the contact point is inside the polygon.
+<a id="symbol-odin-odin-src-view-procedure-presentation-history-prompt-matches-live-input-indent"></a>
 
-<a id="symbol-odin-odin-src-view-procedure-pen-polygon-split-part"></a>
-
-### `pen_polygon_split_part`
+### `presentation_history_prompt_matches_live_input_indent`
 
 ```odin
-pen_polygon_split_part :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, ctx: ^Pen_Polygon_Clip_Context, crossing: ^Pen_Polygon_Crossing) -> bool {...}
+presentation_history_prompt_matches_live_input_indent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1096)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L253)
 
-Split the segment at its plane intersection into back and front parts.
+Verify the presentation history prompt style matches the live input indent.
 
-Returns:
-- ok: true when the split point lies inside the polygon.
+<a id="symbol-odin-odin-src-view-procedure-presentation-native-error-underline-style-is-stable"></a>
 
-<a id="symbol-odin-odin-src-view-procedure-plane-signed-distance"></a>
-
-### `plane_signed_distance`
+### `presentation_native_error_underline_style_is_stable`
 
 ```odin
-plane_signed_distance :: proc(point, plane_point, plane_normal: Vector3) -> f32 {...}
+presentation_native_error_underline_style_is_stable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L270)
 
-Compute signed distance from one point to one plane.
+Verify the native error underline style id and flags are stable across the bridge.
 
-<a id="symbol-odin-odin-src-view-procedure-point-in-polygon"></a>
+<a id="symbol-odin-odin-src-view-procedure-presentation-semantic-rollback-preserves-published-fallback"></a>
 
-### `point_in_polygon`
+### `presentation_semantic_rollback_preserves_published_fallback`
 
 ```odin
-point_in_polygon :: proc(point: Vector2, polygon: []Vector2) -> bool {...}
+presentation_semantic_rollback_preserves_published_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L827)
 
-Test whether a point lies inside a polygon via ray casting (Jordan Curve Theorem).
+Verify malformed presentation semantics retain the prior published fallback atomically.
 
-<a id="symbol-odin-odin-src-view-procedure-point-in-triangle"></a>
+<a id="symbol-odin-odin-src-view-procedure-record-runtime-lifecycle"></a>
 
-### `point_in_triangle`
+### `record_runtime_lifecycle`
 
 ```odin
-point_in_triangle :: proc(point, a, b, c: Vector3) -> bool {...}
+record_runtime_lifecycle :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind, correlation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L158)
 
-Return true when one 3D point lies inside one triangle using barycentric weights.
+Record one required Julia runtime lifecycle transition.
 
-<a id="symbol-odin-odin-src-view-procedure-point-inside-polygon"></a>
+<a id="symbol-odin-odin-src-view-procedure-route-ui-keyboard-frame"></a>
 
-### `point_inside_polygon`
+### `route_ui_keyboard_frame`
 
 ```odin
-point_inside_polygon :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, point: Vector3) -> bool {...}
+route_ui_keyboard_frame :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, storage: []input.Input_Event) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L917)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L217)
 
-Return true when one point lies inside any cached triangle of one polygon.
-
-<a id="symbol-odin-odin-src-view-procedure-polygon-plane"></a>
-
-### `polygon_plane`
-
-```odin
-polygon_plane :: proc(state: ^Euclid_General_State, polygon: ^core.Shapes_Polygon_Draw, plane_point, plane_normal: ^Vector3) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L875)
-
-Resolve one stable polygon plane from cached polygon triangles.
-
-<a id="symbol-odin-odin-src-view-procedure-polygon-triangle-indices-valid"></a>
-
-### `polygon_triangle_indices_valid`
-
-```odin
-polygon_triangle_indices_valid :: proc(tri: core.Shapes_Polygon_Triangle, vertex_count: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L866)
-
-Validate that one polygon triangle's local indices are in range.
-
-<a id="symbol-odin-odin-src-view-procedure-prepare-assets-with-loading"></a>
-
-### `prepare_assets_with_loading`
-
-```odin
-prepare_assets_with_loading :: proc(progress: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L117)
-
-Prepare packaged assets while keeping the startup window responsive.
-
-<a id="symbol-odin-odin-src-view-procedure-prepare-assets-worker"></a>
-
-### `prepare_assets_worker`
-
-```odin
-prepare_assets_worker :: proc() {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L60)
-
-Prepare packaged assets on the startup worker's independent temp allocator.
-
-<a id="symbol-odin-odin-src-view-procedure-prepare-fonts-worker"></a>
-
-### `prepare_fonts_worker`
-
-```odin
-prepare_fonts_worker :: proc(data: rawptr) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L65)
-
-Prepare baseline font glyphs and atlases without touching GPU resources.
-
-<a id="symbol-odin-odin-src-view-procedure-project-cached-polygon-vertices"></a>
-
-### `project_cached_polygon_vertices`
-
-```odin
-project_cached_polygon_vertices :: proc(state: ^Euclid_General_State, poly: ^core.Shapes_Polygon_Draw, projected: []Vector2) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1599)
-
-Batch-project cached polygon vertices into screen space.
-
-<a id="symbol-odin-odin-src-view-procedure-project-iso-points-batch-with-components"></a>
-
-### `project_iso_points_batch_with_components`
-
-```odin
-project_iso_points_batch_with_components :: proc(state: ^Euclid_General_State, params: Iso_Batch_Project_Params) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1331)
-
-Batch-project world points by first decomposing into x/y/z SoA component slices.
-
-Parameters:
-- state: Global app state providing the iso scale and SIMD flag.
-- params: Grouped world points plus SoA scratch and output slices.
-
-Returns:
-- count: Number of points projected.
-
-<a id="symbol-odin-odin-src-view-procedure-project-to-floor-shadow"></a>
-
-### `project_to_floor_shadow`
-
-```odin
-project_to_floor_shadow :: proc(p: Vector3, scale: Iso_Scale) -> Vector3 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1262)
-
-Project a 3D point onto the floor plane using light direction.
-
-<a id="symbol-odin-odin-src-view-procedure-record-checkpoint-trace-snapshot"></a>
-
-### `record_checkpoint_trace_snapshot`
-
-```odin
-record_checkpoint_trace_snapshot :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L537)
-
-Capture and record one bounded canonical checkpoint after worker join.
-
-<a id="symbol-odin-odin-src-view-procedure-record-constraint-trace-summary"></a>
-
-### `record_constraint_trace_summary`
-
-```odin
-record_constraint_trace_summary :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L425)
-
-Record one post-join constraint summary for semantic trace consumers.
-
-<a id="symbol-odin-odin-src-view-procedure-release-dust-instancing-resources"></a>
-
-### `release_dust_instancing_resources`
-
-```odin
-release_dust_instancing_resources :: proc(dust_render: ^core.Dust_Render_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L304)
-
-Release all complete or partially initialized dust instancing resources.
-
-<a id="symbol-odin-odin-src-view-procedure-render-high-particles"></a>
-
-### `render_high_particles`
-
-```odin
-render_high_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L260)
-
-Render alive high-layer particles and update high-layer render counters.
-
-Parameters:
-- ps: Particle system containing high-layer particles.
-- state: Global app state providing isometric projection scale.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-render-low-particles"></a>
-
-### `render_low_particles`
-
-```odin
-render_low_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L40)
-
-Render alive low-layer particles and update low-layer render counters.
-
-Parameters:
-- ps: Particle system containing low-layer particles.
-- state: Global app state providing isometric projection scale.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-render-particle-ember-mid-index"></a>
-
-### `render_particle_ember_mid_index`
-
-```odin
-render_particle_ember_mid_index :: proc(state: ^Euclid_General_State, ps: ^Particle_System, i: int, screen: Vector2) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L679)
-
-Render one mid-layer ember particle with lifetime-based alpha fade.
-
-<a id="symbol-odin-odin-src-view-procedure-render-particle-flicker-high-index"></a>
-
-### `render_particle_flicker_high_index`
-
-```odin
-render_particle_flicker_high_index :: proc(ps: ^Particle_System, i: int, screen: Vector2) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L701)
-
-Render one high-layer flicker particle only while its lit window is active.
-
-<a id="symbol-odin-odin-src-view-procedure-render-particles"></a>
-
-### `render_particles`
-
-```odin
-render_particles :: proc(ps: ^Particle_System, state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L225)
-
-Render alive mid-layer particles and update mid-layer render counters.
-
-Parameters:
-- ps: Particle system containing mid-layer particles.
-- state: Global app state providing isometric projection scale.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-run-deterministic-fixed-step"></a>
-
-### `run_deterministic_fixed_step`
-
-```odin
-run_deterministic_fixed_step :: proc(state: ^Euclid_General_State, dt: f32) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L391)
-
-Run one deterministic fixed step through animation publication and worker join.
-
-Parameters:
-- state: Runtime state advanced by one fixed step.
-- dt: Deterministic fixed-step duration.
-
-Returns:
-- ok: true when the step completed and post-join identity advanced.
+route_ui_keyboard_frame claims semantic keys and returns ordered remaining input.
 
 <a id="symbol-odin-odin-src-view-procedure-run-gif-capture-frame"></a>
 
 ### `run_gif_capture_frame`
 
 ```odin
-run_gif_capture_frame :: proc(state: ^Euclid_General_State) {...}
+run_gif_capture_frame :: proc(state: ^core.Euclid_General_State, operations: capturemodel.Framebuffer_Capture_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L75)
 
-Run full app lifecycle loop: init state/window, fixed updates, frame draw, cleanup.
-
-Notes:
 - Owns state/window setup and teardown via deferred cleanup calls.
 - Resets temp allocator each frame after drawing.
 
@@ -2308,51 +1534,75 @@ Returns:
 - exit_code: non-zero when strict trace validation failed.
 Submit one GIF frame while recording, aborting and noting the error on failure.
 
-<a id="symbol-odin-odin-src-view-procedure-run-parallel-frame-preparation"></a>
+<a id="symbol-odin-odin-src-view-procedure-run-initialized-window-session"></a>
 
-### `run_parallel_frame_preparation`
-
-```odin
-run_parallel_frame_preparation :: proc(state: ^core.Euclid_General_State, alpha: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L95)
-
-Prepare frame-owned shape and text caches concurrently before rendering.
-
-<a id="symbol-odin-odin-src-view-procedure-run-parallel-simulation-step"></a>
-
-### `run_parallel_simulation_step`
+### `run_initialized_window_session`
 
 ```odin
-run_parallel_simulation_step :: proc(executor: ^Simulation_Executor, dt: f32) {...}
+run_initialized_window_session :: proc(settings: ^core.Euclid_Run_Settings, session: Euclid_Runtime_Session, display: Display_Loop_Context, framebuffer_operations: capturemodel.Framebuffer_Capture_Operations) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L124)
 
-Submit independent fixed-step systems and wait for the complete batch.
+Run frames and orderly shutdown for one initialized window session.
 
-<a id="symbol-odin-odin-src-view-procedure-run-window-frame"></a>
+<a id="symbol-odin-odin-src-view-procedure-run-sdl-capture-session"></a>
 
-### `run_window_frame`
+### `run_sdl_capture_session`
 
 ```odin
-run_window_frame :: proc(state: ^Euclid_General_State) {...}
+run_sdl_capture_session :: proc(settings: ^core.Euclid_Run_Settings, session: Euclid_Runtime_Session, display: Display_Loop_Context, font_owner: ^Sdl_Font_Texture_Context) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/view.odin#L29)
 
-Run one window frame: async results, simulation update, draw, and GIF capture.
+Bind display-lifetime capture and Terminal backends around the initialized window loop.
+
+<a id="symbol-odin-odin-src-view-procedure-run-sdl-geometry-frame"></a>
+
+### `run_sdl_geometry_frame`
+
+```odin
+run_sdl_geometry_frame :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, clock: ^native.Sdl_Frame_Clock) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L381)
+
+Run one SDL geometry frame while later visual capabilities remain dormant.
+
+<a id="symbol-odin-odin-src-view-procedure-run-sdl-platform-session"></a>
+
+### `run_sdl_platform_session`
+
+```odin
+run_sdl_platform_session :: proc(settings: ^core.Euclid_Run_Settings, display_profile: ^evidence_profile.State, platform: ^native.Sdl_Platform, startup: ^Session_Startup_Inputs) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/view.odin#L65)
+
+run_sdl_platform_session owns draw, input, and Euclid state on one platform.
+
+<a id="symbol-odin-odin-src-view-procedure-run-window-frames"></a>
+
+### `run_window_frames`
+
+```odin
+run_window_frames :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L92)
+
+Process display frames until the window or active scenario requests completion.
 
 <a id="symbol-odin-odin-src-view-procedure-run-window-loop"></a>
 
 ### `run_window_loop`
 
 ```odin
-run_window_loop :: proc(settings: ^Euclid_Run_Settings) -> int {...}
+run_window_loop :: proc(settings: ^core.Euclid_Run_Settings, startup: ^Session_Startup_Inputs = nil) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/view.odin#L107)
 
 - Owns state/window setup and teardown via deferred cleanup calls.
 - Resets temp allocator each frame after drawing.
@@ -2363,72 +1613,377 @@ Parameters:
 Returns:
 - exit_code: non-zero when strict trace validation failed.
 
-<a id="symbol-odin-odin-src-view-procedure-run-windowed-fixed-step"></a>
+<a id="symbol-odin-odin-src-view-procedure-runtime-fields-initialize-portrait-view"></a>
 
-### `run_windowed_fixed_step`
-
-```odin
-run_windowed_fixed_step :: proc(state: ^Euclid_General_State, dt: f32) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L415)
-
-Run one fixed step and apply windowed presentation side effects after the worker join.
-
-Parameters:
-- state: Runtime state advanced by one fixed step.
-- dt: Fixed-step duration from the windowed runtime.
-
-Returns:
-- ok: true when the deterministic step completed.
-
-<a id="symbol-odin-odin-src-view-procedure-sample-dust-hypocycloid-points"></a>
-
-### `sample_dust_hypocycloid_points`
+### `runtime_fields_initialize_portrait_view`
 
 ```odin
-sample_dust_hypocycloid_points :: proc(points: []Vector2, k: int) -> int {...}
+runtime_fields_initialize_portrait_view :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L587)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L494)
 
-Sample a normalized hypocycloid curve into a fixed point buffer.
+Verify portrait startup resolves directly to the selected-title View section.
 
-<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-commits-point-positions-in-order"></a>
+<a id="symbol-odin-odin-src-view-procedure-scenario-animation-selection-qualified-name"></a>
 
-### `scene_command_batch_commits_point_positions_in_order`
+### `scenario_animation_selection_qualified_name`
 
 ```odin
-scene_command_batch_commits_point_positions_in_order :: proc(t: ^testing.T) {...}
+scenario_animation_selection_qualified_name :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L702)
 
-Verify a scene command batch commits point positions in submission order.
+Verify a parent-qualified selector disambiguates duplicate leaf names.
 
-<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-defers-general-point-properties-until-commit"></a>
+<a id="symbol-odin-odin-src-view-procedure-scenario-animation-selection-requests-tree-reveal"></a>
 
-### `scene_command_batch_defers_general_point_properties_until_commit`
+### `scenario_animation_selection_requests_tree_reveal`
 
 ```odin
-scene_command_batch_defers_general_point_properties_until_commit :: proc(t: ^testing.T) {...}
+scenario_animation_selection_requests_tree_reveal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L573)
 
-Verify general point properties are deferred until the batch commits.
+Verify scenario selection uses the programmatic tree synchronization path.
 
-<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-rejects-invalid-implicit-compass-handle-atomically"></a>
+<a id="symbol-odin-odin-src-view-procedure-scenario-capture-sink"></a>
 
-### `scene_command_batch_rejects_invalid_implicit_compass_handle_atomically`
+### `scenario_capture_sink`
 
 ```odin
-scene_command_batch_rejects_invalid_implicit_compass_handle_atomically :: proc(t: ^testing.T) {...}
+scenario_capture_sink :: proc(runtime: ^viewscenario.Scenario_Runtime) -> capture.Sink {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L34)
 
-Verify an invalid implicit compass handle rejects the batch atomically.
+Build the screenshot sink routed through one active scenario runtime.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-dust-emission-commits-on-particle-worker"></a>
+
+### `scenario_dust_emission_commits_on_particle_worker`
+
+```odin
+scenario_dust_emission_commits_on_particle_worker :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L391)
+
+Verify the particle worker emits queued dust and records correlated completion.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-dust-kick-commits-on-particle-worker"></a>
+
+### `scenario_dust_kick_commits_on_particle_worker`
+
+```odin
+scenario_dust_kick_commits_on_particle_worker :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L370)
+
+Verify the particle worker consumes one scenario clear-kick request.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-expect-library-search-clear"></a>
+
+### `scenario_expect_library_search_clear`
+
+```odin
+scenario_expect_library_search_clear :: proc(t: ^testing.T, runtime: ^viewscenario.Scenario_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L663)
+
+Verify clear restores ordinary search state and publishes its exact correlation.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-expect-library-search-mutations"></a>
+
+### `scenario_expect_library_search_mutations`
+
+```odin
+scenario_expect_library_search_mutations :: proc(t: ^testing.T, runtime: ^viewscenario.Scenario_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L630)
+
+Verify correlated set and suggestion actions mutate ordinary search state.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-expect-view-content-request"></a>
+
+### `scenario_expect_view_content_request`
+
+```odin
+scenario_expect_view_content_request :: proc(t: ^testing.T, service: ^bridgemodel.Julia_Runtime_Service, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, identity: evidence_trace.Identity) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L729)
+
+Verify one queued view-content request retains exact source and lifecycle identity.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-favorites-hidden-and-disabled-rows-reject-input"></a>
+
+### `scenario_favorites_hidden_and_disabled_rows_reject_input`
+
+```odin
+scenario_favorites_hidden_and_disabled_rows_reject_input :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L83)
+
+Published but hidden or disabled rows cannot receive scenario pointer actions.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-favorites-pointer-edges-are-one-shot"></a>
+
+### `scenario_favorites_pointer_edges_are_one_shot`
+
+```odin
+scenario_favorites_pointer_edges_are_one_shot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L31)
+
+Consume synthetic pointer edges once while preserving held state between display frames.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-favorites-unpublished-actions-are-rejected"></a>
+
+### `scenario_favorites_unpublished_actions_are_rejected`
+
+```odin
+scenario_favorites_unpublished_actions_are_rejected :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L57)
+
+Missing or unpublished placements and ineligible star actions reject without injecting input.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-library-search-actions-are-correlated"></a>
+
+### `scenario_library_search_actions_are_correlated`
+
+```odin
+scenario_library_search_actions_are_correlated :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L687)
+
+Verify scenario search actions retain correlation through submit and clear commit.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-reload-action-targets-next-runtime-generation"></a>
+
+### `scenario_reload_action_targets_next_runtime_generation`
+
+```odin
+scenario_reload_action_targets_next_runtime_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L608)
+
+Verify deferred reload actions identify the runtime generation they will publish.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-actions-use-display-owned-state"></a>
+
+### `scenario_runtime_actions_use_display_owned_state`
+
+```odin
+scenario_runtime_actions_use_display_owned_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L246)
+
+Verify ordinary state requests and orderly shutdown flow through the action sink.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-animation-pause-uses-display-owned-state"></a>
+
+### `scenario_runtime_animation_pause_uses_display_owned_state`
+
+```odin
+scenario_runtime_animation_pause_uses_display_owned_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L287)
+
+Verify animation policy can pause independently from particle simulation.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-defers-viewport-mutations"></a>
+
+### `scenario_runtime_defers_viewport_mutations`
+
+```odin
+scenario_runtime_defers_viewport_mutations :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L427)
+
+Verify viewport actions remain deferred until the next pre-geometry boundary.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-dust-disturbances-queue-owner-requests"></a>
+
+### `scenario_runtime_dust_disturbances_queue_owner_requests`
+
+```odin
+scenario_runtime_dust_disturbances_queue_owner_requests :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L340)
+
+Verify dust disturbances cross bounded owner requests without direct kick mutation.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-dust-emission-queues-particle-request"></a>
+
+### `scenario_runtime_dust_emission_queues_particle_request`
+
+```odin
+scenario_runtime_dust_emission_queues_particle_request :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L308)
+
+Verify emit_dust queues one bounded worker request with scenario correlation.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-expect-outcome-logs"></a>
+
+### `scenario_runtime_expect_outcome_logs`
+
+```odin
+scenario_runtime_expect_outcome_logs :: proc(t: ^testing.T, path: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L168)
+
+Verify the expected passed and failed scenario records in one completed log.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-focus-assertion-uses-committed-snapshot"></a>
+
+### `scenario_runtime_focus_assertion_uses_committed_snapshot`
+
+```odin
+scenario_runtime_focus_assertion_uses_committed_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L199)
+
+Verify focus assertions resolve stable names through committed UI semantics.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-key-injection-is-display-wide"></a>
+
+### `scenario_runtime_key_injection_is_display_wide`
+
+```odin
+scenario_runtime_key_injection_is_display_wide :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L226)
+
+Verify ordinary control activation keys are available without Terminal readiness.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-portrait-splitter-mutates-only-world-ratio"></a>
+
+### `scenario_runtime_portrait_splitter_mutates_only_world_ratio`
+
+```odin
+scenario_runtime_portrait_splitter_mutates_only_world_ratio :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L466)
+
+Verify portrait scenario splitter mutation ignores vertical and landscape intent.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-records-post-present-capture-failure"></a>
+
+### `scenario_runtime_records_post_present_capture_failure`
+
+```odin
+scenario_runtime_records_post_present_capture_failure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L541)
+
+Verify failed screenshot materialization terminates with required failure evidence.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-settings-use-control-owner"></a>
+
+### `scenario_runtime_settings_use_control_owner`
+
+```odin
+scenario_runtime_settings_use_control_owner :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L118)
+
+Verify scenario edits share control policy and assertions observe intent, not hardware fallback.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-terminal-input-tracks-foreground-owner"></a>
+
+### `scenario_runtime_terminal_input_tracks_foreground_owner`
+
+```odin
+scenario_runtime_terminal_input_tracks_foreground_owner :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L183)
+
+Verify a running native session remains eligible for scenario-driven input.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-test-capture"></a>
+
+### `scenario_runtime_test_capture`
+
+```odin
+scenario_runtime_test_capture :: proc(user_data: rawptr, checkpoint: capture.Checkpoint) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L154)
+
+Accept one injected post-presentation capture.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-test-capture-failure"></a>
+
+### `scenario_runtime_test_capture_failure`
+
+```odin
+scenario_runtime_test_capture_failure :: proc(user_data: rawptr, checkpoint: capture.Checkpoint) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L162)
+
+Reject one injected post-presentation capture.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-runtime-waits-for-post-present-capture"></a>
+
+### `scenario_runtime_waits_for_post_present_capture`
+
+```odin
+scenario_runtime_waits_for_post_present_capture :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L512)
+
+Verify a required screenshot keeps the run active until post-presentation completion.
+
+<a id="symbol-odin-odin-src-view-procedure-scenario-view-content-submits-typed-owner-request"></a>
+
+### `scenario_view_content_submits_typed_owner_request`
+
+```odin
+scenario_view_content_submits_typed_owner_request :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario_runtime_test.odin#L749)
+
+Verify view-content actions copy exact source and lifecycle identity into ingress.
+
+<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-commits-shape-positions-in-order"></a>
+
+### `scene_command_batch_commits_shape_positions_in_order`
+
+```odin
+scene_command_batch_commits_shape_positions_in_order :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L338)
+
+Verify a scene command batch commits shape positions in submission order.
 
 <a id="symbol-odin-odin-src-view-procedure-scene-command-batch-rejects-invalid-tail-atomically"></a>
 
@@ -2438,9 +1993,21 @@ Verify an invalid implicit compass handle rejects the batch atomically.
 scene_command_batch_rejects_invalid_tail_atomically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L376)
 
 Verify an invalid tail command rejects the whole batch atomically.
+
+<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-rejects-invalid-tool-lock-atomically"></a>
+
+### `scene_command_batch_rejects_invalid_tool_lock_atomically`
+
+```odin
+scene_command_batch_rejects_invalid_tool_lock_atomically :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L463)
+
+Verify an invalid packed tool lock rejects the batch atomically.
 
 <a id="symbol-odin-odin-src-view-procedure-scene-command-batch-rejects-overflow-and-stale-animation"></a>
 
@@ -2450,273 +2017,330 @@ Verify an invalid tail command rejects the whole batch atomically.
 scene_command_batch_rejects_overflow_and_stale_animation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L406)
 
 Verify overflow and stale-animation commands reject the batch atomically.
 
-<a id="symbol-odin-odin-src-view-procedure-scene-command-batch-splits-large-hide-point-batches"></a>
+<a id="symbol-odin-odin-src-view-procedure-scene-command-test-entity"></a>
 
-### `scene_command_batch_splits_large_hide_point_batches`
-
-```odin
-scene_command_batch_splits_large_hide_point_batches :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/gif_capture_tests.odin#L98)
-
-Verify a large hide-point batch splits into multiple commands.
-
-<a id="symbol-odin-odin-src-view-procedure-scratchpad-history-prompt-matches-live-input-indent"></a>
-
-### `scratchpad_history_prompt_matches_live_input_indent`
+### `scene_command_test_entity`
 
 ```odin
-scratchpad_history_prompt_matches_live_input_indent :: proc(t: ^testing.T) {...}
+scene_command_test_entity :: proc(world: ^shapemodel.Shape_World, position: geometry.Vector3) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L324)
 
-Verify the scratchpad history prompt style matches the live input indent.
+Create one transform-and-style entity for scene command tests.
 
-<a id="symbol-odin-odin-src-view-procedure-scratchpad-native-error-underline-style-is-stable"></a>
+<a id="symbol-odin-odin-src-view-procedure-sdl-draw-shader-paths"></a>
 
-### `scratchpad_native_error_underline_style_is_stable`
+### `sdl_draw_shader_paths`
 
 ```odin
-scratchpad_native_error_underline_style_is_stable :: proc(t: ^testing.T) {...}
+sdl_draw_shader_paths :: proc() -> native.Sdl_Draw_Shader_Paths {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L21)
 
-Verify the native error underline style id and flags are stable across the bridge.
+Run full app lifecycle loop: init state/window, fixed updates, frame draw, cleanup.
 
-<a id="symbol-odin-odin-src-view-procedure-segment-has-length"></a>
+Notes:
+Resolve packaged native shader artifacts for the display-owned 2D renderer.
 
-### `segment_has_length`
+<a id="symbol-odin-odin-src-view-procedure-sdl-dust-shader-paths"></a>
+
+### `sdl_dust_shader_paths`
 
 ```odin
-segment_has_length :: proc(point0, point1: Vector3) -> bool {...}
+sdl_dust_shader_paths :: proc() -> native.Sdl_Dust_Shader_Paths {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L794)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L51)
 
-Return true when one segment has enough length to render reliably.
+Resolve packaged native shaders for the optional instanced dust pipeline.
 
-<a id="symbol-odin-odin-src-view-procedure-segment-plane-intersection"></a>
+<a id="symbol-odin-odin-src-view-procedure-sdl-font-texture-context"></a>
 
-### `segment_plane_intersection`
+### `sdl_font_texture_context`
 
 ```odin
-segment_plane_intersection :: proc(point0, point1: Vector3, plane_point, plane_normal: Vector3, out: ^Vector3) -> bool {...}
+sdl_font_texture_context :: proc(display: Display_Loop_Context) -> Sdl_Font_Texture_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L94)
 
-Compute one segment/plane intersection point if the denominator is stable.
+Build the texture owner used while native render resources are admitted.
+
+<a id="symbol-odin-odin-src-view-procedure-sdl-font-texture-create"></a>
+
+### `sdl_font_texture_create`
+
+```odin
+sdl_font_texture_create :: proc(user_data: rawptr, width, height: u32) -> font.Font_Texture {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L119)
+
+sdl_font_texture_create creates one display-owned atlas candidate.
+
+<a id="symbol-odin-odin-src-view-procedure-sdl-font-texture-operations"></a>
+
+### `sdl_font_texture_operations`
+
+```odin
+sdl_font_texture_operations :: proc(owner: ^Sdl_Font_Texture_Context) -> font.Font_Texture_Operations {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L178)
+
+sdl_font_texture_operations exposes the native atlas lifecycle to font policy.
+
+<a id="symbol-odin-odin-src-view-procedure-sdl-font-texture-release"></a>
+
+### `sdl_font_texture_release`
+
+```odin
+sdl_font_texture_release :: proc(user_data: rawptr, texture: font.Font_Texture) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L163)
+
+sdl_font_texture_release releases one resident display-owned atlas.
+
+<a id="symbol-odin-odin-src-view-procedure-sdl-font-texture-upload"></a>
+
+### `sdl_font_texture_upload`
+
+```odin
+sdl_font_texture_upload :: proc(user_data: rawptr, request: font.Font_Texture_Upload_Request) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L134)
+
+sdl_font_texture_upload queues one gray-alpha atlas upload.
+
+<a id="symbol-odin-odin-src-view-procedure-sdl-stroke-shader-paths"></a>
+
+### `sdl_stroke_shader_paths`
+
+```odin
+sdl_stroke_shader_paths :: proc() -> native.Sdl_Stroke_Shader_Paths {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L39)
+
+Resolve packaged native shaders for the optional geometry-tool pipeline.
+
+<a id="symbol-odin-odin-src-view-procedure-service-scenario-after-present"></a>
+
+### `service_scenario_after_present`
+
+```odin
+service_scenario_after_present :: proc(ctx: Window_Frame_Context) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L172)
+
+Capture one active scenario after the frame is presented.
+
+<a id="symbol-odin-odin-src-view-procedure-service-scenario-before-present"></a>
+
+### `service_scenario_before_present`
+
+```odin
+service_scenario_before_present :: proc(ctx: Window_Frame_Context) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L162)
+
+Advance one active scenario before the frame is presented.
+
+<a id="symbol-odin-odin-src-view-procedure-service-scenario-before-ui"></a>
+
+### `service_scenario_before_ui`
+
+```odin
+service_scenario_before_ui :: proc(ctx: Window_Frame_Context) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L153)
+
+Apply accepted scenario UI state before panel geometry and Dynview layout are prepared.
+
+<a id="symbol-odin-odin-src-view-procedure-service-sdl-frame-runtime"></a>
+
+### `service_sdl_frame_runtime`
+
+```odin
+service_sdl_frame_runtime :: proc(state: ^core.Euclid_General_State, ctx: Window_Frame_Context, frame_dt: f32, sample_seconds: f64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L198)
+
+service_sdl_frame_runtime advances non-UI display services for one frame.
+
+<a id="symbol-odin-odin-src-view-procedure-session-apply-startup-preferences"></a>
+
+### `session_apply_startup_preferences`
+
+```odin
+session_apply_startup_preferences :: proc(state: ^core.Euclid_General_State, preferences: setting_model.Preferences, collection_state: collections.Set, store: ^user_data.Store) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L294)
+
+Initialize editable preference intent without applying hardware fallbacks.
+
+<a id="symbol-odin-odin-src-view-procedure-session-create-content-service"></a>
+
+### `session_create_content_service`
+
+```odin
+session_create_content_service :: proc(asset_config: ^files.Asset_Root_Config = nil) -> ^viewcontent.Content_Service {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L244)
+
+Resolve and start the immutable complete content store for one runtime session.
+
+<a id="symbol-odin-odin-src-view-procedure-session-finalize-presentation"></a>
+
+### `session_finalize_presentation`
+
+```odin
+session_finalize_presentation :: proc(state: ^core.Euclid_General_State, julia_service: ^bridgemodel.Julia_Runtime_Service, content_service: ^viewcontent.Content_Service, out_session: ^Euclid_Runtime_Session, startup: ^Session_Startup_Inputs = nil) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L270)
+
+Attach presentation resources and return the fully initialized session value.
+
+<a id="symbol-odin-odin-src-view-procedure-session-initialize-content"></a>
+
+### `session_initialize_content`
+
+```odin
+session_initialize_content :: proc(julia_service: ^bridgemodel.Julia_Runtime_Service, state: ^core.Euclid_General_State, content_id_out: ^u64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L173)
+
+Allocate runtime state and complete the Julia content Invoke phase.
 
 <a id="symbol-odin-odin-src-view-procedure-session-load-content"></a>
 
 ### `session_load_content`
 
 ```odin
-session_load_content :: proc(julia_service: ^julia.Julia_Runtime_Service, settings: ^Euclid_Run_Settings, initialize_id: u64, out_state: ^^Euclid_General_State) -> bool {...}
+session_load_content :: proc(julia_service: ^bridgemodel.Julia_Runtime_Service, content_service: ^viewcontent.Content_Service, settings: ^core.Euclid_Run_Settings, initialize_id: u64, out_state: ^^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L204)
 
 Allocate runtime state and complete the Julia content Invoke phase.
 
 Returns:
 - ok: true when state was created and content initialization completed.
 
+<a id="symbol-odin-odin-src-view-procedure-session-materialize-content"></a>
+
+### `session_materialize_content`
+
+```odin
+session_materialize_content :: proc(state: ^core.Euclid_General_State, content_service: ^viewcontent.Content_Service) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L188)
+
+Copy the admitted content's catalogue into interface-owned deferred-draw storage.
+
+<a id="symbol-odin-odin-src-view-procedure-session-retire-content"></a>
+
+### `session_retire_content`
+
+```odin
+session_retire_content :: proc(session: Euclid_Runtime_Session) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L753)
+
+Retire content only after Julia lifecycle readers have acknowledged shutdown.
+
 <a id="symbol-odin-odin-src-view-procedure-session-start-julia-service"></a>
 
 ### `session_start_julia_service`
 
 ```odin
-session_start_julia_service :: proc(out: ^Session_Julia_Service) -> bool {...}
+session_start_julia_service :: proc(out: ^Session_Julia_Service, profile_path: string = "", asset_config: ^files.Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L120)
 
 Create the Julia runtime service and wait for its Initialize phase.
 
 Returns:
 - ok: true when the service was created and initialized.
 
-<a id="symbol-odin-odin-src-view-procedure-set-tool-brush-segment"></a>
+<a id="symbol-odin-odin-src-view-procedure-session-start-presentation"></a>
 
-### `set_tool_brush_segment`
-
-```odin
-set_tool_brush_segment :: proc(state: ^Euclid_General_State, p0, p1: Vector2, thickness: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L575)
-
-Update tool_brush segment uniforms for endpoints and stroke radius.
-
-<a id="symbol-odin-odin-src-view-procedure-set-tool-brush-uniform-float"></a>
-
-### `set_tool_brush_uniform_float`
+### `session_start_presentation`
 
 ```odin
-set_tool_brush_uniform_float :: proc(state: ^Euclid_General_State, location: i32, value: f32) {...}
+session_start_presentation :: proc(session: ^Euclid_Runtime_Session) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L532)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L260)
 
-Set a float uniform on the tool_brush shader when location is valid.
+Create and attach presentation resources to one initialized runtime session.
 
-<a id="symbol-odin-odin-src-view-procedure-set-tool-brush-uniform-vec2"></a>
+<a id="symbol-odin-odin-src-view-procedure-session-startup-inputs"></a>
 
-### `set_tool_brush_uniform_vec2`
+### `session_startup_inputs`
 
 ```odin
-set_tool_brush_uniform_vec2 :: proc(state: ^Euclid_General_State, location: i32, value: Vector2) {...}
+session_startup_inputs :: proc(startup: ^Session_Startup_Inputs) -> Session_Startup_Inputs {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L78)
 
-Set a vec2 uniform on the tool_brush shader when location is valid.
-
-<a id="symbol-odin-odin-src-view-procedure-shadow-alpha-from-height"></a>
-
-### `shadow_alpha_from_height`
-
-```odin
-shadow_alpha_from_height :: proc(avg_height: f32) -> u8 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L694)
-
-Compute shadow alpha attenuation from average object height.
-
-<a id="symbol-odin-odin-src-view-procedure-shadow-point-is-elevated"></a>
-
-### `shadow_point_is_elevated`
-
-```odin
-shadow_point_is_elevated :: proc(point: Vector3) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L708)
-
-Return true when one point should cast a floor shadow.
-
-<a id="symbol-odin-odin-src-view-procedure-shadow-to-screen"></a>
-
-### `shadow_to_screen`
-
-```odin
-shadow_to_screen :: proc(p: Vector3, state: ^Euclid_General_State) -> Vector2 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L1277)
-
-Project a floor-shadow point into 2D screen coordinates.
+Supply no-database defaults for existing direct runtime-session callers.
 
 <a id="symbol-odin-odin-src-view-procedure-shutdown-julia-runtime"></a>
 
 ### `shutdown_julia_runtime`
 
 ```odin
-shutdown_julia_runtime :: proc(state: ^Euclid_General_State, service: ^julia.Julia_Runtime_Service) {...}
+shutdown_julia_runtime :: proc(state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin#L62)
 
-Allocate and initialize persistent runtime state for simulation and rendering.
-
-Notes:
-- Runtime state construction lives in runtime_session.odin and is shared with headless execution.
-
-<a id="symbol-odin-odin-src-view-procedure-shutdown-particle-render-resources"></a>
-
-### `shutdown_particle_render_resources`
-
-```odin
-shutdown_particle_render_resources :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L292)
-
-Release particle renderer resources created at runtime.
-
-Parameters:
-- state: Global app state storing particle render resources.
-
-Returns:
-- none.
+Join the host shutdown request before accepting the final display lifecycle evidence.
 
 <a id="symbol-odin-odin-src-view-procedure-shutdown-runtime-session"></a>
 
 ### `shutdown_runtime_session`
 
 ```odin
-shutdown_runtime_session :: proc(session: Euclid_Runtime_Session) {...}
+shutdown_runtime_session :: proc(session: Euclid_Runtime_Session, scenario_runtime: ^viewscenario.Scenario_Runtime = nil, artifact_output: string = "") -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L719)
 
 Shut down one runtime session in reverse ownership order.
 
-<a id="symbol-odin-odin-src-view-procedure-shutdown-tool-brush-shader"></a>
+<a id="symbol-odin-odin-src-view-procedure-shutdown-window-runtime"></a>
 
-### `shutdown_tool_brush_shader`
-
-```odin
-shutdown_tool_brush_shader :: proc(state: ^Euclid_General_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L215)
-
-Unload tool_brush shader resources and mark shader state as unavailable.
-
-Parameters:
-- state: Global app state containing tool_brush shader state.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-view-procedure-shutdown-window-resources"></a>
-
-### `shutdown_window_resources`
+### `shutdown_window_runtime`
 
 ```odin
-shutdown_window_resources :: proc(state: ^Euclid_General_State) {...}
+shutdown_window_runtime :: proc(session: Euclid_Runtime_Session, scenario_runtime: ^viewscenario.Scenario_Runtime = nil, artifact_output: string = "") -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin#L21)
 
-Shutdown state-dependent render and audio resources before closing the window.
-
-Notes:
-- Intended as the shutdown pair for initialize_window_resources.
-
-<a id="symbol-odin-odin-src-view-procedure-solve-constraints-task"></a>
-
-### `solve_constraints_task`
-
-```odin
-solve_constraints_task :: proc(task: thread.Task) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L51)
-
-Solve point-system constraints on a simulation worker.
-
-<a id="symbol-odin-odin-src-view-procedure-stage-low-particle-instances"></a>
-
-### `stage_low_particle_instances`
-
-```odin
-stage_low_particle_instances :: proc(ps: ^Particle_System, state: ^Euclid_General_State, screens: []Vector2) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/particles.odin#L73)
-
-Compact live low particles into fixed GPU instance staging arrays.
+Release graphics-owned resources before destroying their backing runtime state.
 
 <a id="symbol-odin-odin-src-view-procedure-stale-view-snapshot-clears-previous-animation-commands"></a>
 
@@ -2726,99 +2350,45 @@ Compact live low particles into fixed GPU instance staging arrays.
 stale_view_snapshot_clears_previous_animation_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L1023)
 
 Verify a stale view snapshot clears the previous animation commands.
 
-<a id="symbol-odin-odin-src-view-procedure-text-wrapping-helpers-handle-empty-and-long-tokens"></a>
+<a id="symbol-odin-odin-src-view-procedure-submit-julia-shutdown"></a>
 
-### `text_wrapping_helpers_handle_empty_and_long_tokens`
-
-```odin
-text_wrapping_helpers_handle_empty_and_long_tokens :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L405)
-
-Verify text-wrapping helpers handle empty input and over-long tokens.
-
-<a id="symbol-odin-odin-src-view-procedure-tool-brush-cache-uniform-locations"></a>
-
-### `tool_brush_cache_uniform_locations`
+### `submit_julia_shutdown`
 
 ```odin
-tool_brush_cache_uniform_locations :: proc(s: ^core.Tool_Render_State) {...}
+submit_julia_shutdown :: proc(service: ^bridgemodel.Julia_Runtime_Service, started_at: time.Tick) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin#L38)
 
-Cache tool_brush uniform locations onto the stroke_3d render state.
+Submit orderly host shutdown within the shared deadline; saturation terminates the process.
 
-<a id="symbol-odin-odin-src-view-procedure-tool-brush-shader-paths"></a>
+<a id="symbol-odin-odin-src-view-procedure-sync-window-math-shaping"></a>
 
-### `tool_brush_shader_paths`
+### `sync_window_math_shaping`
 
 ```odin
-tool_brush_shader_paths :: proc(paths: ^Tool_Brush_Shader_Paths) -> bool {...}
+sync_window_math_shaping :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L117)
 
-Resolve and validate the tool_brush shader asset paths.
+Synchronize Dynview shaping when the resident math-font generation changes.
 
-Parameters:
-- paths: Destination for the resolved vertex/fragment C-strings when true.
+<a id="symbol-odin-odin-src-view-procedure-sync-window-prose-shaping"></a>
 
-Returns:
-- ok: true when both paths resolve to existing files.
-
-<a id="symbol-odin-odin-src-view-procedure-tool-brush-uniforms-valid"></a>
-
-### `tool_brush_uniforms_valid`
+### `sync_window_prose_shaping`
 
 ```odin
-tool_brush_uniforms_valid :: proc(s: ^core.Tool_Render_State) -> bool {...}
+sync_window_prose_shaping :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L135)
 
-Return true when the required tool_brush uniforms were all located.
-
-<a id="symbol-odin-odin-src-view-procedure-tool-plane-side"></a>
-
-### `tool_plane_side`
-
-```odin
-tool_plane_side :: proc(distance: f32) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L801)
-
-Classify one plane distance with tool-front priority in near-equal cases.
-
-<a id="symbol-odin-odin-src-view-procedure-update-average-fps"></a>
-
-### `update_average_fps`
-
-```odin
-update_average_fps :: proc(state: ^Euclid_General_State, frame_dt: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/view.odin#L327)
-
-Update the rolling-average FPS from one frame's delta time.
-
-<a id="symbol-odin-odin-src-view-procedure-update-particles-task"></a>
-
-### `update_particles_task`
-
-```odin
-update_particles_task :: proc(task: thread.Task) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/simulation_executor.odin#L45)
-
-Run one particle-system fixed step on a simulation worker.
+Track effective JuliaMono face generations after display-thread publication.
 
 <a id="symbol-odin-odin-src-view-procedure-view-snapshot-copy-preserves-recursive-math-spans"></a>
 
@@ -2828,9 +2398,141 @@ Run one particle-system fixed step on a simulation worker.
 view_snapshot_copy_preserves_recursive_math_spans :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L716)
 
 Verify a view snapshot copy preserves recursive math spans.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-content-aliases"></a>
+
+### `view_snapshot_expect_content_aliases`
+
+```odin
+view_snapshot_expect_content_aliases :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot, runtime: ^dynviewmodel.Dynview_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L159)
+
+Require every display content slice to alias its published snapshot payload.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-math-working-isolation"></a>
+
+### `view_snapshot_expect_math_working_isolation`
+
+```odin
+view_snapshot_expect_math_working_isolation :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L176)
+
+Require derived math mutations to remain isolated from immutable content.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-publication-evidence"></a>
+
+### `view_snapshot_expect_publication_evidence`
+
+```odin
+view_snapshot_expect_publication_evidence :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L755)
+
+Verify the publication evidence identity for one snapshot.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-published-generation"></a>
+
+### `view_snapshot_expect_published_generation`
+
+```odin
+view_snapshot_expect_published_generation :: proc(t: ^testing.T, state: ^app_core.Euclid_General_State, expected: View_Snapshot_Published_Expected) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L187)
+
+Require one published generation's fallback and command aliases to remain active.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-recursive-math-content"></a>
+
+### `view_snapshot_expect_recursive_math_content`
+
+```odin
+view_snapshot_expect_recursive_math_content :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L694)
+
+Verify installed recursive math records and cache invalidation state.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-released-without-reset"></a>
+
+### `view_snapshot_expect_released_without_reset`
+
+```odin
+view_snapshot_expect_released_without_reset :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L137)
+
+Require a retired slot to be free without resetting its arena early.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-replacement-published"></a>
+
+### `view_snapshot_expect_replacement_published`
+
+```odin
+view_snapshot_expect_replacement_published :: proc(t: ^testing.T, fixture: View_Snapshot_Publication_Fixture, first: ^app_bridge.View_Snapshot) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L927)
+
+Reuse the stale slot for a valid replacement and verify both arena lifetimes.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-expect-stale-candidate-rejected"></a>
+
+### `view_snapshot_expect_stale_candidate_rejected`
+
+```odin
+view_snapshot_expect_stale_candidate_rejected :: proc(t: ^testing.T, fixture: View_Snapshot_Publication_Fixture, expected: View_Snapshot_Published_Expected) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L914)
+
+Build and reject one stale candidate without disturbing published content.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-fallback-lifetime-survives-stale-and-repeated-publication"></a>
+
+### `view_snapshot_fallback_lifetime_survives_stale_and_repeated_publication`
+
+```odin
+view_snapshot_fallback_lifetime_survives_stale_and_repeated_publication :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L947)
+
+Verify stale candidates preserve published fallback until valid replacement and reuse.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-publication-fixture-init"></a>
+
+### `view_snapshot_publication_fixture_init`
+
+```odin
+view_snapshot_publication_fixture_init :: proc(fixture: ^View_Snapshot_Publication_Fixture) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L746)
+
+Connect one publication fixture with isolated evidence storage.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-publication-records-animation-generation"></a>
+
+### `view_snapshot_publication_records_animation_generation`
+
+```odin
+view_snapshot_publication_records_animation_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L770)
+
+Verify valid snapshot publication records the immutable animation identity.
 
 <a id="symbol-odin-odin-src-view-procedure-view-snapshot-rejects-recycled-interface-pointer-from-old-generation"></a>
 
@@ -2840,9 +2542,81 @@ Verify a view snapshot copy preserves recursive math spans.
 view_snapshot_rejects_recycled_interface_pointer_from_old_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L300)
 
 Verify a recycled interface pointer from an old generation is rejected.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-test-complete"></a>
+
+### `view_snapshot_test_complete`
+
+```odin
+view_snapshot_test_complete :: proc(snapshot: ^app_bridge.View_Snapshot, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, generation, runtime_generation, animation_generation: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L146)
+
+Set one complete snapshot's publication identity for direct display tests.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-test-payloads-build"></a>
+
+### `view_snapshot_test_payloads_build`
+
+```odin
+view_snapshot_test_payloads_build :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot, fallback_text: string, block_id: i32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L126)
+
+Rebuild text and one command payload after a prepared slot reset.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-test-payloads-init"></a>
+
+### `view_snapshot_test_payloads_init`
+
+```odin
+view_snapshot_test_payloads_init :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot, fallback_text: string, block_id: i32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L116)
+
+Initialize one direct snapshot fixture with text and a single command record.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-test-record-builders-init"></a>
+
+### `view_snapshot_test_record_builders_init`
+
+```odin
+view_snapshot_test_record_builders_init :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L48)
+
+Initialize all semantic record builders for one direct snapshot fixture.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-test-text-builders-init"></a>
+
+### `view_snapshot_test_text_builders_init`
+
+```odin
+view_snapshot_test_text_builders_init :: proc(t: ^testing.T, snapshot: ^app_bridge.View_Snapshot, fallback_text, command_text: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L86)
+
+Initialize and seal both slot-owned text builders for direct snapshot tests.
+
+<a id="symbol-odin-odin-src-view-procedure-view-snapshot-validation-rejects-all-malformed-text-spans"></a>
+
+### `view_snapshot_validation_rejects_all_malformed_text_spans`
+
+```odin
+view_snapshot_validation_rejects_all_malformed_text_spans :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L882)
+
+Verify every semantic command text span and sealed-builder alias is validated.
 
 <a id="symbol-odin-odin-src-view-procedure-view-snapshot-validation-rejects-incomplete-streams"></a>
 
@@ -2852,7 +2626,7 @@ Verify a recycled interface pointer from an old generation is rejected.
 view_snapshot_validation_rejects_incomplete_streams :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/dynview_tests.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/dynview_test.odin#L864)
 
 Verify view snapshot validation rejects incomplete command streams.
 
@@ -2861,179 +2635,155 @@ Verify view snapshot validation rejects incomplete command streams.
 ### `wait_for_julia_request`
 
 ```odin
-wait_for_julia_request :: proc(service: ^julia.Julia_Runtime_Service, request_id: u64, expected_kind: julia.Julia_Event_Kind, timeout_seconds: f64) -> bool {...}
+wait_for_julia_request :: proc(service: ^bridgemodel.Julia_Runtime_Service, request_id: u64, expected_kind: bridgemodel.Julia_Event_Kind, timeout_seconds: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L94)
 
 Wait for one Julia startup request without driving a window event loop.
 
-<a id="symbol-odin-odin-src-view-procedure-z-split-clip-segment-halfspace"></a>
+<a id="symbol-odin-odin-src-view-procedure-wait-for-julia-shutdown"></a>
 
-### `z_split_clip_segment_halfspace`
-
-```odin
-z_split_clip_segment_halfspace :: proc(point0, point1: Vector3, keep_above: bool, out0, out1: ^Vector3) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L757)
-
-Clip one segment against either z<=0 or z>0 halfspace.
-
-<a id="symbol-odin-odin-src-view-procedure-z-split-intersection-with-plane"></a>
-
-### `z_split_intersection_with_plane`
+### `wait_for_julia_shutdown`
 
 ```odin
-z_split_intersection_with_plane :: proc(point0, point1: Vector3) -> Vector3 {...}
+wait_for_julia_shutdown :: proc(service: ^bridgemodel.Julia_Runtime_Service, shutdown_id: u64, started_at: time.Tick) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L744)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin#L51)
 
-Compute one segment intersection point against the z=0 plane.
+Wait for the matching shutdown completion within the shared timeout window.
 
-<a id="symbol-odin-odin-src-view-procedure-z-split-lower-fragment-color"></a>
+<a id="symbol-odin-odin-src-view-procedure-window-frame-context"></a>
 
-### `z_split_lower_fragment_color`
+### `window_frame_context`
 
 ```odin
-z_split_lower_fragment_color :: proc(color: rl.Color) -> rl.Color {...}
+window_frame_context :: proc(display: Display_Loop_Context, framebuffer_operations: capturemodel.Framebuffer_Capture_Operations, scenario: Window_Scenario_Preparation = {}) -> Window_Frame_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L62)
 
-Apply 0.25x alpha attenuation for lower z-split fragments.
+Bind display-lifetime services for one frame loop.
 
-<a id="symbol-odin-odin-src-view-procedure-z-split-point-in-halfspace"></a>
+<a id="symbol-odin-odin-src-view-procedure-write-session-evidence"></a>
 
-### `z_split_point_in_halfspace`
+### `write_session_evidence`
 
 ```odin
-z_split_point_in_halfspace :: proc(point: Vector3, keep_above: bool) -> bool {...}
+write_session_evidence :: proc(session: ^evidence_session.Session) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L681)
 
-Return true when one point belongs to the selected z-halfspace.
-
-<a id="symbol-odin-odin-src-view-procedure-z-split-sign"></a>
-
-### `z_split_sign`
-
-```odin
-z_split_sign :: proc(z: f32) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L723)
-
-Classify one z value against the split plane using a symmetric epsilon dead-zone.
+Export the completed evidence session through its selected encoding owner.
 
 ## Structs
 
-<a id="symbol-odin-odin-src-view-struct-Circle-Arc-Geometry"></a>
+<a id="symbol-odin-odin-src-view-struct-Display-Loop-Context"></a>
 
-### `Circle_Arc_Geometry`
-
-```odin
-Circle_Arc_Geometry :: struct {center: Vector3, sweep_delta: f32, start_radius: f32, end_radius: f32, start_theta: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L90)
-
-Circle/arc geometry shared by draw and shadow passes.
-
-<a id="symbol-odin-odin-src-view-struct-Compass-Arc-Draw"></a>
-
-### `Compass_Arc_Draw`
+### `Display_Loop_Context`
 
 ```odin
-Compass_Arc_Draw :: struct {state: ^Euclid_General_State, brush_size: f32, color: rl.Color}
+Display_Loop_Context :: struct {platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, chalk_audio: ^native.Sdl_Chalk_Audio_Runtime, input_runtime: ^input.Input_Runtime, presentation: ^viewpresentation.Presentation_Runtime, content_service: ^viewcontent.Content_Service, display_profile: ^evidence_profile.State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L16)
 
-Draw inputs for one compass outside-arc segment.
+Display_Loop_Context groups display-lifetime native and service owners.
 
-<a id="symbol-odin-odin-src-view-struct-Compass-Top-Circle-Basis"></a>
+<a id="symbol-odin-odin-src-view-struct-Frame-Draw-Preparation"></a>
 
-### `Compass_Top_Circle_Basis`
+### `Frame_Draw_Preparation`
 
 ```odin
-Compass_Top_Circle_Basis :: struct {u: Vector3, v: Vector3, radius: f32, theta_out: f32}
+Frame_Draw_Preparation :: struct {input_frame: input.Input_Frame, terminal_frame: uiterminal.Terminal_Prepared_Frame, controls: ui.Ui_Control_Preparation, splitters: uisplitter.Splitter_Preparation, layout_interaction: ui.Ui_Layout_Interaction_Preparation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L58)
 
-Shared basis for the compass top-circle arc that lies outside the swing angle.
-
-<a id="symbol-odin-odin-src-view-struct-Iso-Batch-Project-Params"></a>
-
-### `Iso_Batch_Project_Params`
-
-```odin
-Iso_Batch_Project_Params :: struct {world_points: []Vector3, xs, ys, zs: []f32, out: []Vector2}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L99)
-
-Batch world points plus their SoA scratch and output slices.
+Frame-local values consumed only by observational drawing.
 
 <a id="symbol-odin-odin-src-view-struct-Loading-Julia-Service"></a>
 
 ### `Loading_Julia_Service`
 
 ```odin
-Loading_Julia_Service :: struct {service: ^julia.Julia_Runtime_Service, initialize_id: u64}
+Loading_Julia_Service :: struct {service: ^bridgemodel.Julia_Runtime_Service, initialize_id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/loading.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/loading.odin#L19)
 
 Created Julia runtime service plus its completed initialize request id.
 
-<a id="symbol-odin-odin-src-view-struct-Pen-Polygon-Clip-Context"></a>
+<a id="symbol-odin-odin-src-view-struct-Sdl-Font-Texture-Context"></a>
 
-### `Pen_Polygon_Clip_Context`
+### `Sdl_Font_Texture_Context`
 
 ```odin
-Pen_Polygon_Clip_Context :: struct {stage0_start: Vector3, stage0_end: Vector3, clip_start: Vector3, clip_end: Vector3, plane_point: Vector3, plane_normal: Vector3, raw_distance0: f32, raw_distance1: f32, side0: int, side1: int, on_plane0: bool, on_plane1: bool}
+Sdl_Font_Texture_Context :: struct {platform: ^native.Sdl_Platform, runtime: ^native.Sdl_Draw_Runtime, submit_immediately: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/resources.odin#L11)
 
-Plane-clipping context for one pen segment against one polygon plane.
+Sdl_Font_Texture_Context binds font policy to display-owned native resources.
 
 <a id="symbol-odin-odin-src-view-struct-Session-Julia-Service"></a>
 
 ### `Session_Julia_Service`
 
 ```odin
-Session_Julia_Service :: struct {service: ^julia.Julia_Runtime_Service, initialize_id: u64}
+Session_Julia_Service :: struct {service: ^bridgemodel.Julia_Runtime_Service, initialize_id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L63)
 
 Created Julia runtime service plus its completed initialize request id.
 
-<a id="symbol-odin-odin-src-view-struct-Session-Point-System"></a>
+<a id="symbol-odin-odin-src-view-struct-Session-Shape-Storage"></a>
 
-### `Session_Point_System`
-
-```odin
-Session_Point_System :: struct {point_system: ^Shapes_Point_System, compass: core.Shapes_Compass, pen: core.Shapes_Pen}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/runtime_session.odin#L28)
-
-Allocated point system plus its default compass and pen tools.
-
-<a id="symbol-odin-odin-src-view-struct-Tool-Brush-Shader-Paths"></a>
-
-### `Tool_Brush_Shader_Paths`
+### `Session_Shape_Storage`
 
 ```odin
-Tool_Brush_Shader_Paths :: struct {vertex: cstring, fragment: cstring}
+Session_Shape_Storage :: struct {world: ^shapemodel.Shape_World, world_trochoid_tool: shapemodel.Shape_Trochoid_Tool_Handle, world_cycloid_tool: shapemodel.Shape_Cycloid_Tool_Handle, world_compass: shapemodel.Shape_Compass_Handle, world_pen: shapemodel.Shape_Pen_Handle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/view/elements.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L69)
 
-Resolved tool_brush shader program paths.
+Allocated canonical shape world plus its baseline tools.
+
+<a id="symbol-odin-odin-src-view-struct-Session-Startup-Inputs"></a>
+
+### `Session_Startup_Inputs`
+
+```odin
+Session_Startup_Inputs :: struct {preferences: setting_model.Preferences, collections: collections.Set, user_store: ^user_data.Store}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/runtime_session.odin#L48)
+
+Carry app-resolved settings and borrowed store ownership into the view session.
+
+<a id="symbol-odin-odin-src-view-struct-Window-Frame-Context"></a>
+
+### `Window_Frame_Context`
+
+```odin
+Window_Frame_Context :: struct {platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, chalk_audio: ^native.Sdl_Chalk_Audio_Runtime, input_runtime: ^input.Input_Runtime, presentation: ^viewpresentation.Presentation_Runtime, content_service: ^viewcontent.Content_Service, scenario_runtime: ^viewscenario.Scenario_Runtime, capture_sink: capture.Sink, framebuffer_operations: capturemodel.Framebuffer_Capture_Operations, display_profile: ^evidence_profile.State}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/frame.odin#L44)
+
+Display-lifetime services and optional scenario sinks used by each window frame.
+
+<a id="symbol-odin-odin-src-view-struct-Window-Scenario-Preparation"></a>
+
+### `Window_Scenario_Preparation`
+
+```odin
+Window_Scenario_Preparation :: struct {runtime: ^viewscenario.Scenario_Runtime, capture_sink: capture.Sink, loaded: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/window_session.odin#L27)
+
+Optional scenario bindings and admission status for one window session.

@@ -2,32 +2,230 @@
 
 # Odin Code
 
+- [`accessibility`](Code-Odin-accessibility) - No package summary.
+
+- [`allocation`](Code-Odin-allocation) - Package allocation records selected Odin allocator-domain evidence.
+
+- [`animation`](Code-Odin-animation) - No package summary.
+
+- [`app`](Code-Odin-app) - No package summary.
+
+- [`artifact`](Code-Odin-artifact) - Package artifact writes completed scenario evidence without runtime authority.
+
 - [`audio`](Code-Odin-audio) - No package summary.
+
+- [`audiomodel`](Code-Odin-audiomodel) - Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
 
 - [`bridge`](Code-Odin-bridge) - No package summary.
 
-- [`core`](Code-Odin-core) - Defines the core structures used in the Euclid Application.
+- [`bridgemodel`](Code-Odin-bridgemodel) - No package summary.
+
+- [`capture`](Code-Odin-capture) - Package capture binds expensive evidence to post-presentation semantic checkpoints.
+
+- [`capturebackend`](Code-Odin-capturebackend) - No package summary.
+
+- [`capturemodel`](Code-Odin-capturemodel) - No package summary.
+
+- [`collections`](Code-Odin-collections) - No package summary.
+
+- [`color`](Code-Odin-color) - Color_RGBA8 stores sRGB-encoded channels with straight alpha coverage.
+
+- [`content`](Code-Odin-content) - No package summary.
+
+- [`content_model`](Code-Odin-content-model) - No package summary.
+
+- [`core`](Code-Odin-core) - No package summary.
+
+- [`curve`](Code-Odin-curve) - No package summary.
+
+- [`diagnostics`](Code-Odin-diagnostics) - No package summary.
 
 - [`dynview`](Code-Odin-dynview) - No package summary.
 
+- [`dynview_compile`](Code-Odin-dynview-compile) - No package summary.
+
+- [`dynview_core`](Code-Odin-dynview-core) - No package summary.
+
+- [`dynview_layout`](Code-Odin-dynview-layout) - No package summary.
+
+- [`dynview_math`](Code-Odin-dynview-math) - No package summary.
+
+- [`dynview_parse`](Code-Odin-dynview-parse) - Reset bounded semantic output and reserve its root program.
+
+- [`dynviewmodel`](Code-Odin-dynviewmodel) - No package summary.
+
+- [`evidence_checkpoint`](Code-Odin-evidence-checkpoint) - Package evidence_checkpoint owns fixed-capacity Euclid state snapshots.
+
+- [`evidence_export`](Code-Odin-evidence-export) - Package evidence_export presents completed typed evidence as versioned JSON Lines.
+
+- [`evidence_text`](Code-Odin-evidence-text) - Package evidence_text owns bounded text referenced by semantic events.
+
+- [`evidence_trace`](Code-Odin-evidence-trace) - Package evidence_trace defines allocation-free semantic evidence shared by runtime owners.
+
 - [`files`](Code-Odin-files) - The main point here is to unpack assets.pkg from next to the executable into a
+
+- [`font`](Code-Odin-font) - No package summary.
+
+- [`fontmodel`](Code-Odin-fontmodel) - No package summary.
+
+- [`geometry`](Code-Odin-geometry) - Vector2 stores one Euclid-owned two-component floating-point value.
+
+- [`input`](Code-Odin-input) - Report whether a frame contains a key event of one kind.
+
+- [`inputbackend`](Code-Odin-inputbackend) - No package summary.
+
+- [`libraryservice`](Code-Odin-libraryservice) - No package summary.
 
 - [`main`](Code-Odin-main-odin-src) - No package summary.
 
 - [`main`](Code-Odin-main-odin-src-harness) - No package summary.
 
-- [`particles`](Code-Odin-particles) - Simple particle system kinda took off away from me a bit here, but it has a few important
+- [`messagesmodel`](Code-Odin-messagesmodel) - Label_Cache owns bounded display-lifetime copies of one content generation's labels.
 
-- [`shapes`](Code-Odin-shapes) - We only create the shapes and their constraints here. It is pretty simple at that.
+- [`native`](Code-Odin-native) - No package summary.
+
+- [`native_accessibility`](Code-Odin-native-accessibility) - No package summary.
+
+- [`observe`](Code-Odin-observe) - No package summary.
+
+- [`particlemodel`](Code-Odin-particlemodel) - No package summary.
+
+- [`particles`](Code-Odin-particles) - No package summary.
+
+- [`preferencesmodel`](Code-Odin-preferencesmodel) - No package summary.
+
+- [`presentation_model`](Code-Odin-presentation-model) - Maximum canonical presentation source admitted by native transport.
+
+- [`profile`](Code-Odin-profile) - Package profile provides optional timing evidence that never defines correctness.
+
+- [`projection`](Code-Odin-projection) - No package summary.
+
+- [`protocol`](Code-Odin-protocol) - Package protocol defines the typed messages exchanged between the display and
+
+- [`scenario`](Code-Odin-scenario) - Package scenario validates and executes bounded semantic workflows.
+
+- [`session`](Code-Odin-session) - Package session owns semantic evidence policy, retained events, and run health.
+
+- [`settings`](Code-Odin-settings) - No package summary.
+
+- [`shapemodel`](Code-Odin-shapemodel) - No package summary.
+
+- [`shapes`](Code-Odin-shapes) - No package summary.
+
+- [`shell`](Code-Odin-shell) - No package summary.
+
+- [`simulationmodel`](Code-Odin-simulationmodel) - No package summary.
+
+- [`sqlite`](Code-Odin-sqlite) - No package summary.
+
+- [`startup`](Code-Odin-startup) - No package summary.
+
+- [`storage`](Code-Odin-storage) - No package summary.
+
+- [`taskpool`](Code-Odin-taskpool) - No package summary.
+
+- [`telemetrymodel`](Code-Odin-telemetrymodel) - Runtime retains display-owned renderer observations and rolling FPS buckets.
+
+- [`termattachment`](Code-Odin-termattachment) - No package summary.
+
+- [`termclipboard`](Code-Odin-termclipboard) - No package summary.
+
+- [`termemulator`](Code-Odin-termemulator) - No package summary.
+
+- [`termgraphicsnative`](Code-Odin-termgraphicsnative) - No package summary.
+
+- [`termgraphicsprepare`](Code-Odin-termgraphicsprepare) - No package summary.
+
+- [`termgraphicsprotocol`](Code-Odin-termgraphicsprotocol) - No package summary.
+
+- [`termgraphicssemantics`](Code-Odin-termgraphicssemantics) - No package summary.
+
+- [`termgrid`](Code-Odin-termgrid) - No package summary.
+
+- [`termhist`](Code-Odin-termhist) - No package summary.
+
+- [`termhyperlink`](Code-Odin-termhyperlink) - No package summary.
+
+- [`terminalservice`](Code-Odin-terminalservice) - No package summary.
+
+- [`terminalview`](Code-Odin-terminalview) - No package summary.
+
+- [`termmodel`](Code-Odin-termmodel) - Compact identity of one terminal-lifetime hyperlink registry entry.
+
+- [`termpalette`](Code-Odin-termpalette) - No package summary.
+
+- [`termsession`](Code-Odin-termsession) - No package summary.
+
+- [`termshellintegration`](Code-Odin-termshellintegration) - No package summary.
 
 - [`test_helpers`](Code-Odin-test-helpers) - No package summary.
 
-- [`trace`](Code-Odin-trace) - Semantic trace foundation for bounded JSONL diagnostics.
+- [`theme`](Code-Odin-theme) - No package summary.
 
-- [`ui`](Code-Odin-ui) - Shared UI constants and basic drawing helpers for panel modules.
+- [`treeview`](Code-Odin-treeview) - No package summary.
+
+- [`treeviewmodel`](Code-Odin-treeviewmodel) - No package summary.
+
+- [`ui`](Code-Odin-ui) - No package summary.
 
 - [`ui_dynview`](Code-Odin-ui-dynview) - No package summary.
 
-- [`view`](Code-Odin-view) - Here is where we initialize the application state and load up the window, running
+- [`uiaccessibility`](Code-Odin-uiaccessibility) - No package summary.
 
-- [`view_core`](Code-Odin-view-core) - No package summary.
+- [`uiaccordion`](Code-Odin-uiaccordion) - No package summary.
+
+- [`uianimation`](Code-Odin-uianimation) - No package summary.
+
+- [`uigif`](Code-Odin-uigif) - No package summary.
+
+- [`uilayout`](Code-Odin-uilayout) - No package summary.
+
+- [`uilibrary`](Code-Odin-uilibrary) - No package summary.
+
+- [`uioverlay`](Code-Odin-uioverlay) - No package summary.
+
+- [`uipresentation`](Code-Odin-uipresentation) - No package summary.
+
+- [`uiregions`](Code-Odin-uiregions) - No package summary.
+
+- [`uisemantics`](Code-Odin-uisemantics) - No package summary.
+
+- [`uisettings`](Code-Odin-uisettings) - No package summary.
+
+- [`uisplitter`](Code-Odin-uisplitter) - No package summary.
+
+- [`uiterminal`](Code-Odin-uiterminal) - No package summary.
+
+- [`uiwidgets`](Code-Odin-uiwidgets) - No package summary.
+
+- [`userdata`](Code-Odin-userdata) - No package summary.
+
+- [`view`](Code-Odin-view) - No package summary.
+
+- [`viewcapture`](Code-Odin-viewcapture) - No package summary.
+
+- [`viewevidence`](Code-Odin-viewevidence) - No package summary.
+
+- [`viewgraphics`](Code-Odin-viewgraphics) - No package summary.
+
+- [`viewmessages`](Code-Odin-viewmessages) - No package summary.
+
+- [`viewmodel`](Code-Odin-viewmodel) - Return one target with its focus owner and optional stable interaction identity.
+
+- [`viewpreferences`](Code-Odin-viewpreferences) - No package summary.
+
+- [`viewpresentation`](Code-Odin-viewpresentation) - No package summary.
+
+- [`viewscenario`](Code-Odin-viewscenario) - No package summary.
+
+- [`viewsimulation`](Code-Odin-viewsimulation) - No package summary.
+
+- [`viewtelemetry`](Code-Odin-viewtelemetry) - No package summary.
+
+- [`viewterminalmodel`](Code-Odin-viewterminalmodel) - No package summary.
+
+- [`viewtext`](Code-Odin-viewtext) - No package summary.
+
+- [`world`](Code-Odin-world) - No package summary.
+
+- [`worldmodel`](Code-Odin-worldmodel) - No package summary.

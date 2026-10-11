@@ -8,14 +8,38 @@
 - [Architecture Summary](Guides-ArchitectureSummary)
   System boundaries, ownership, and subsystem architecture.
 
+- [Font Rasterization](Guides-FontRasterization)
+  FreeType raster policy, memory bounds, and platform integration.
+
 - [Coding Standards](Guides-CodingStandards)
   Mandatory Odin, Julia, testing, and maintainability conventions.
 
 - [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
   Embedded Julia ownership, command flow, and thread lifecycle.
 
-- [Scratchpad Architecture](Guides-ScratchpadArchitecture)
-  Interactive Julia terminal, evaluation pipeline, session model, and frame hook lifecycle.
+- [Shape System](Guides-ShapeSystem)
+  Bounded shape storage, bridge ABI, draw-cache derivation, and animation lifetime.
+
+- [SQLite Architecture](Guides-Sqlite3)
+  Immutable catalogue database, FTS5 and spellfix schema, ownership, and query flow.
+
+- [Localization And Editions](Guides-Localization)
+  Authoring localized messages, names, and editions; native consumers, callback queries, and extension workflows.
+
+- [Tool Rendering](Guides-ToolRendering)
+  Pen and compass geometry, shading, and rendering contracts.
+
+- [Accessibility](Guides-Accessibility)
+  Cross-platform sidebar support, native probes, qualification evidence, exclusions, and AccessKit limits.
+
+- [UI System](Guides-UiSystem)
+  Display-owned layout, panels, input, widgets, scrolling, and rendering.
+
+- [Particle System](Guides-ParticleSystem)
+  Grounded PIC field physics, airborne dust, contacts, rendering, and evidence.
+
+- [Terminal Architecture](Guides-TerminalArchitecture)
+  Interactive Terminal ownership, session actors, native process integration, and EuclidRepl lifecycle.
 
 - [Testing Strategy](Guides-TestingStrategy)
   Semantic trace, deterministic harness execution, scenario testing, and E2E direction.

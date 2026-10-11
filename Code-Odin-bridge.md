@@ -2,47 +2,45 @@
 
 # Odin Package `bridge`
 
-Source: [`src/bridge`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge)
+Source: [`src/bridge`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge)
 
 ## Source Files
 
-- [`src/bridge/abi-animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin)
-- [`src/bridge/abi-constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin)
-- [`src/bridge/abi-dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin)
-- [`src/bridge/abi-points.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin)
-- [`src/bridge/abi-tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin)
-- [`src/bridge/abi.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi.odin)
-- [`src/bridge/animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin)
-- [`src/bridge/bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin)
-- [`src/bridge/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin)
-- [`src/bridge/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin)
-- [`src/bridge/scene.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin)
-- [`src/bridge/scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin)
-- [`src/bridge/scratchpad.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin)
+- [`src/bridge/abi-animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin)
+- [`src/bridge/abi-constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin)
+- [`src/bridge/abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-presentation.odin)
+- [`src/bridge/abi-shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin)
+- [`src/bridge/abi-tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin)
+- [`src/bridge/abi.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin)
+- [`src/bridge/abi_shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin)
+- [`src/bridge/animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage.odin)
+- [`src/bridge/animation_storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage_test.odin)
+- [`src/bridge/animation_values_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin)
+- [`src/bridge/animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin)
+- [`src/bridge/animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin)
+- [`src/bridge/bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin)
+- [`src/bridge/communication_link.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin)
+- [`src/bridge/communication_link_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin)
+- [`src/bridge/content_specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/content_specification.odin)
+- [`src/bridge/dynview_native_tex.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin)
+- [`src/bridge/dynview_native_tex_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin)
+- [`src/bridge/dynview_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_runtime.odin)
+- [`src/bridge/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin)
+- [`src/bridge/scene.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin)
+- [`src/bridge/scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin)
+- [`src/bridge/view_snapshot_arena_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin)
 
 ## Constants
-
-<a id="symbol-odin-odin-src-bridge-constant-BRIDGE-DYNVIEW-OP-KIND-TO-COMMAND"></a>
-
-### `BRIDGE_DYNVIEW_OP_KIND_TO_COMMAND`
-
-```odin
-BRIDGE_DYNVIEW_OP_KIND_TO_COMMAND :: [BRIDGE_DYNVIEW_MATH_OP_MAX + 1]core.Dynview_Command_Kind{BRIDGE_DYNVIEW_MATH_OP_TEXT_RUN = .Text_Run, BRIDGE_DYNVIEW_MATH_OP_MATH_GLYPH_RUN = .Math_Glyph_Run, BRIDGE_DYNVIEW_MATH_OP_ACCENT_BAR_RECURSIVE = .Accent_Bar, BRIDGE_DYNVIEW_MATH_OP_RADICAL_BAR_RECURSIVE = .Radical_Bar, BRIDGE_DYNVIEW_MATH_OP_SCRIPT_ATTACH_RECURSIVE = .Script_Attach, BRIDGE_DYNVIEW_MATH_OP_LARGE_OP_RECURSIVE = .Large_Op, BRIDGE_DYNVIEW_MATH_OP_FRACTION_RECURSIVE = .Frac, BRIDGE_DYNVIEW_MATH_OP_STRETCH_DELIMITER_RECURSIVE = .Stretch_Delimiter, BRIDGE_DYNVIEW_MATH_OP_MATRIX_RECURSIVE = .Matrix}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L33)
-
-Dynview command kind for each bridge math-op kind, indexed by op kind.
 
 <a id="symbol-odin-odin-src-bridge-constant-JULIA-EVENT-HANDLERS"></a>
 
 ### `JULIA_EVENT_HANDLERS`
 
 ```odin
-JULIA_EVENT_HANDLERS :: [Julia_Event_Kind]proc(service: ^Julia_Runtime_Service, event: Julia_Event){.Initialized = nil, .Invoke_Complete = nil, .Scratchpad_Complete = julia_event_on_scratchpad, .View_Snapshot_Complete = julia_event_on_view_snapshot, .Animation_Tick_Complete = julia_event_on_animation_tick, .Shutdown_Complete = julia_event_on_shutdown}
+JULIA_EVENT_HANDLERS :: [Julia_Event_Kind]proc(service: ^Julia_Runtime_Service, event: Julia_Event){.Initialized = nil, .Invoke_Complete = nil, .Animation_Tick_Complete = julia_event_on_animation_tick, .Shutdown_Complete = julia_event_on_shutdown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L183)
 
 Dispatch table mapping each Julia event kind to its completion handler.
 Initialized and Invoke_Complete need no handler and map to nil.
@@ -52,10 +50,10 @@ Initialized and Invoke_Complete need no handler and map to nil.
 ### `Julia_Request_Kind`
 
 ```odin
-Julia_Request_Kind :: core.Julia_Request_Kind
+Julia_Request_Kind :: bridgemodel.Julia_Request_Kind
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L193)
 
 Core owns service storage because Euclid_General_State holds a concrete service pointer.
 This package owns queue policy, worker behavior, publication, and lifecycle transitions.
@@ -65,10 +63,10 @@ This package owns queue policy, worker behavior, publication, and lifecycle tran
 ### `SCENE_COMMAND_APPLIERS`
 
 ```odin
-SCENE_COMMAND_APPLIERS :: [Scene_Command_Kind]Scene_Command_Applier{.Set_Point_Position = apply_set_point_position, .Set_Point_Color = apply_set_point_color, .Set_Point_Brush = apply_set_point_brush, .Set_Point_Offset = apply_set_point_offset, .Show_Point = apply_show_point, .Hide_Point = apply_hide_point, .Hide_Point_Batch = apply_hide_point_batch, .Lock_Pen_Joint1 = apply_lock_pen_joint1, .Move_Pen_Joint2 = apply_move_pen_joint2, .Set_Pen_Active = apply_set_pen_active, .Show_Pen = apply_show_pen, .Hide_Pen = apply_hide_pen, .Hide_Compass = apply_hide_compass, .Show_Compass = apply_show_compass, .Set_Compass_Active = apply_set_compass_active, .Lock_Compass_Joint1 = apply_lock_compass_joint1, .Lock_Compass_Joint2 = apply_lock_compass_joint2, .Set_Animation_Meta = apply_set_animation_meta, .Set_Drawing_Sound_Enabled = apply_set_drawing_sound_enabled, .Simulate_Drawing_Sound = apply_simulate_drawing_sound, .Emit_Trailing_Particle = apply_emit_trailing_particle, .Emit_Flicker_Particle = apply_emit_flicker_particle, .Notify_Animation_Cycle_Boundary = apply_notify_animation_cycle_boundary}
+SCENE_COMMAND_APPLIERS :: [Scene_Command_Kind]Scene_Command_Applier{.Set_Shape_Position = apply_set_shape_position, .Set_Shape_Color = apply_set_shape_color, .Set_Shape_Active_Color = apply_set_shape_active_color, .Set_Shape_Brush = apply_set_shape_brush, .Set_Shape_Arc = apply_set_shape_arc, .Set_Shape_Trochoid = apply_set_shape_trochoid, .Set_Shape_Trochoid_Frontier = apply_set_shape_trochoid_frontier, .Set_Trochoid_Tool = apply_set_trochoid_tool, .Set_Trochoid_Tool_Parameter = apply_set_trochoid_tool_parameter, .Set_Shape_Cycloid = apply_set_shape_cycloid, .Set_Shape_Cycloid_Frontier = apply_set_shape_cycloid_frontier, .Set_Cycloid_Tool_Line = apply_set_cycloid_tool_line, .Set_Cycloid_Tool = apply_set_cycloid_tool, .Set_Cycloid_Tool_Parameter = apply_set_cycloid_tool_parameter, .Set_Shape_Visible = apply_set_shape_visible, .Set_Shape_Active_Feature = apply_set_shape_active_feature, .Set_Tool_Position = apply_set_tool_position, .Set_Tool_Lock = apply_set_tool_lock, .Emit_Trailing_Particle = apply_emit_trailing_particle, .Emit_Flicker_Particle = apply_emit_flicker_particle, .Notify_Animation_Cycle_Boundary = apply_notify_animation_cycle_boundary}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L64)
 
 Dispatch table mapping each scene command kind to its applier. The enum key
 makes the table exhaustive at compile time.
@@ -78,10 +76,10 @@ makes the table exhaustive at compile time.
 ### `SCENE_COMMAND_VALIDATORS`
 
 ```odin
-SCENE_COMMAND_VALIDATORS :: [Scene_Command_Kind]Scene_Command_Validator{.Set_Point_Position = validate_command_point_index, .Set_Point_Color = validate_command_point_index, .Set_Point_Brush = validate_command_point_index, .Set_Point_Offset = validate_command_point_index, .Show_Point = validate_command_point_index, .Hide_Point = validate_command_point_index, .Hide_Point_Batch = validate_command_hide_point_batch, .Lock_Pen_Joint1 = validate_command_lock_pen_joint1, .Move_Pen_Joint2 = validate_command_move_pen_joint2, .Set_Pen_Active = validate_command_pen_host, .Show_Pen = validate_command_pen_host, .Hide_Pen = validate_command_pen_host, .Hide_Compass = validate_command_compass_host, .Show_Compass = validate_command_compass_host, .Set_Compass_Active = validate_command_compass_host, .Lock_Compass_Joint1 = validate_command_lock_compass_joint1, .Lock_Compass_Joint2 = validate_command_lock_compass_joint2, .Set_Animation_Meta = validate_command_animation_meta, .Set_Drawing_Sound_Enabled = validate_command_noop, .Simulate_Drawing_Sound = validate_command_noop, .Emit_Trailing_Particle = validate_command_noop, .Emit_Flicker_Particle = validate_command_noop, .Notify_Animation_Cycle_Boundary = validate_command_noop}
+SCENE_COMMAND_VALIDATORS :: [Scene_Command_Kind]Scene_Command_Validator{.Set_Shape_Position = validate_command_shape_transform, .Set_Shape_Color = validate_command_shape_style, .Set_Shape_Active_Color = validate_command_shape_style, .Set_Shape_Brush = validate_command_shape_style, .Set_Shape_Arc = validate_command_shape_arc, .Set_Shape_Trochoid = validate_command_shape_trochoid, .Set_Shape_Trochoid_Frontier = validate_command_shape_trochoid_frontier, .Set_Trochoid_Tool = validate_command_trochoid_tool, .Set_Trochoid_Tool_Parameter = validate_command_trochoid_tool_parameter, .Set_Shape_Cycloid = validate_command_shape_cycloid, .Set_Shape_Cycloid_Frontier = validate_command_shape_cycloid_frontier, .Set_Cycloid_Tool_Line = validate_command_cycloid_tool_line, .Set_Cycloid_Tool = validate_command_cycloid_tool, .Set_Cycloid_Tool_Parameter = validate_command_cycloid_tool_parameter, .Set_Shape_Visible = validate_command_shape_style, .Set_Shape_Active_Feature = validate_command_shape_active_feature, .Set_Tool_Position = validate_command_shape_transform, .Set_Tool_Lock = validate_command_tool_lock, .Emit_Trailing_Particle = validate_command_noop, .Emit_Flicker_Particle = validate_command_noop, .Notify_Animation_Cycle_Boundary = validate_command_noop}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L34)
 
 Dispatch table mapping each scene command kind to its validator. The enum key
 makes the table exhaustive at compile time.
@@ -94,7 +92,7 @@ makes the table exhaustive at compile time.
 Scene_Command_Applier :: #type proc(state: ^core.Euclid_General_State, command: ^Scene_Command)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L59)
 
 Per-kind applier shape: apply one validated command against canonical state.
 
@@ -103,10 +101,10 @@ Per-kind applier shape: apply one validated command against canonical state.
 ### `Scene_Command_Kind`
 
 ```odin
-Scene_Command_Kind :: core.Scene_Command_Kind
+Scene_Command_Kind :: bridgemodel.Scene_Command_Kind
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L114)
 
 Core owns these data shapes because they are referenced by Euclid_General_State.
 Bridge owns their capture, validation, and commit behavior.
@@ -119,56 +117,25 @@ Bridge owns their capture, validation, and commit behavior.
 Scene_Command_Validator :: #type proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L29)
 
 Per-kind validator shape: report whether one command is valid against state.
 
+## Enums
+
+<a id="symbol-odin-odin-src-bridge-enum-Presentation-Source-Mode"></a>
+
+### `Presentation_Source_Mode`
+
+```odin
+Presentation_Source_Mode :: enum u8 {Plain, Math, Document, Rejected}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L25)
+
+Presentation_Source_Mode selects literal, standalone-math, or document handling.
+
 ## C ABI Procedures
-
-<a id="symbol-odin-odin-src-bridge-procedure-add-child-animation-interface"></a>
-
-### `add_child_animation_interface`
-
-```odin
-add_child_animation_interface :: proc(state: ^core.Euclid_General_State, callbacks: ^Animation_Callbacks, name, stable_id: cstring, parent_stable_id: cstring) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L82)
-
-Register a child animation interface and link it under an existing parent animation.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- callbacks: Bundled Julia function pointers that define animation callback behavior.
-- name: Null-terminated animation label string from Julia.
-- stable_id: Null-terminated UUID identity string for restore/persistence.
-- parent_stable_id: Parent animation UUID string that receives the new child entry.
-
-Returns:
-- 1 when inserted successfully.
-- -1 when parent_stable_id does not reference a registered animation.
-
-<a id="symbol-odin-odin-src-bridge-procedure-add-root-animation-interface"></a>
-
-### `add_root_animation_interface`
-
-```odin
-add_root_animation_interface :: proc(state: ^core.Euclid_General_State, callbacks: ^Animation_Callbacks, name, stable_id: cstring) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L37)
-
-Register a top-level animation interface entry in the Julia animation registry.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- callbacks: Bundled Julia function pointers that define animation callback behavior.
-- name: Null-terminated animation label string from Julia.
-- stable_id: Null-terminated UUID identity string for restore/persistence.
-
-Returns:
-- 1 when inserted successfully.
-- -1 when validation or insertion fails.
 
 <a id="symbol-odin-odin-src-bridge-procedure-apply-all-constraints-bridge"></a>
 
@@ -178,63 +145,9 @@ Returns:
 apply_all_constraints_bridge :: proc(state: ^core.Euclid_General_State, reverse: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L158)
 
-Run constraint solver work through the bridge and report convergence/status outcomes.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- reverse: Non-zero to apply constraints in reverse traversal order.
-
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-constraint-bridge"></a>
-
-### `apply_constraint_bridge`
-
-```odin
-apply_constraint_bridge :: proc(state: ^core.Euclid_General_State, constraint_index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L271)
-
-Run constraint solver work through the bridge and report convergence/status outcomes.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- constraint_index: Target point or constraint index for this bridge operation.
-
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
-
-<a id="symbol-odin-odin-src-bridge-procedure-attach-child-point"></a>
-
-### `attach_child_point`
-
-```odin
-attach_child_point :: proc(state: ^core.Euclid_General_State, parent_index, child_index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L780)
-
-Attach a child point to the end of a parent's child chain.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- parent_index: Parent point index.
-- child_index: Child point index to append.
-
-Returns:
-- BRIDGE_STATUS_OK on success.
-- BRIDGE_STATUS_INVALID_INDEX when either index is out of bounds.
-- BRIDGE_STATUS_INVALID_GRAPH for self-links, duplicate links, invalid chains, or pre-linked child nodes.
+Apply every canonical direct-target constraint once in the requested order.
 
 <a id="symbol-odin-odin-src-bridge-procedure-clear-compass-active"></a>
 
@@ -244,34 +157,12 @@ Returns:
 clear_compass_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L599)
 
 Clear compass active marker state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-
-<a id="symbol-odin-odin-src-bridge-procedure-clear-constraint"></a>
-
-### `clear_constraint`
-
-```odin
-clear_constraint :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L205)
-
-Clear one existing constraint slot and mark it disabled.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
 
 <a id="symbol-odin-odin-src-bridge-procedure-clear-pen-active"></a>
 
@@ -281,835 +172,130 @@ Notes:
 clear_pen_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L448)
 
 Clear pen active marker state.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 
-<a id="symbol-odin-odin-src-bridge-procedure-clear-point-active-color"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-copy-animation-content-specification"></a>
 
-### `clear_point_active_color`
-
-```odin
-clear_point_active_color :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L705)
-
-Clear the optional active-highlight color on a point.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-clear-point-color"></a>
-
-### `clear_point_color`
+### `copy_animation_content_specification`
 
 ```odin
-clear_point_color :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
+copy_animation_content_specification :: proc(state: ^core.Euclid_General_State, invocation: Animation_Content_Invocation, output: ^contentdata.Animation_Content_Specification) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/content_specification.odin#L76)
 
-Clear the optional base color on a point.
+Copy one validated callback value to Julia-owned storage; failed queries leave it unchanged.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
+<a id="symbol-odin-odin-src-bridge-procedure-copy-animation-implementation-path"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-clear-point-position"></a>
-
-### `clear_point_position`
+### `copy_animation_implementation_path`
 
 ```odin
-clear_point_position :: proc(state: ^core.Euclid_General_State, index: i32) -> i32 {...}
+copy_animation_implementation_path :: proc(state: ^core.Euclid_General_State, stable_id: cstring, destination: ^u8, destination_capacity: i32, metadata: ^Animation_Implementation_Path_Metadata) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L615)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L172)
 
-Clear the optional position field on a point.
+Copy a generation-local implementation path and report its required byte count.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
+<a id="symbol-odin-odin-src-bridge-procedure-create-center-pivot-constraint"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-clear-shapes-animation-data"></a>
-
-### `clear_shapes_animation_data`
+### `create_center_pivot_constraint`
 
 ```odin
-clear_shapes_animation_data :: proc(state: ^core.Euclid_General_State) -> i32 {...}
+create_center_pivot_constraint :: proc(state: ^core.Euclid_General_State, first, pivot, second: u64, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L132)
 
-Clear all animation-owned points and constraints.
+Append one center-pivot constraint naming all three transforms directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
+<a id="symbol-odin-odin-src-bridge-procedure-create-distance-constraint"></a>
 
-Returns:
-- BRIDGE_STATUS_OK after animation data is cleared.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-constraint"></a>
-
-### `create_constraint`
+### `create_distance_constraint`
 
 ```odin
-create_constraint :: proc(state: ^core.Euclid_General_State, spec: Bridge_Constraint_Spec, out_index: ^i32) -> i32 {...}
+create_distance_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Distance_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L73)
 
-Create or mutate constraint records through validated bridge operations.
+Append one distance constraint naming both endpoint transforms directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- spec: Constraint specification payload used for create/update operations.
-- out_index: Optional output pointer that receives the created constraint index.
+<a id="symbol-odin-odin-src-bridge-procedure-create-floor-constraint"></a>
 
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-circle"></a>
-
-### `create_new_circle`
+### `create_floor_constraint`
 
 ```odin
-create_new_circle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, arc: core.Bridge_Arc_Geometry, color: Bridge_Color, brush_size: f32) -> core.Shapes_Circle {...}
+create_floor_constraint :: proc(state: ^core.Euclid_General_State, point: u64, height, bounce: f32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L27)
 
-Create a new circle shape in the shapes system for Julia-driven animation state.
+Append one floor constraint naming its transform directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- center: 3D position used for shape/tool placement in world space.
-- arc: Radius and arc angle bounds in radians.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
+<a id="symbol-odin-odin-src-bridge-procedure-create-max-angle-constraint"></a>
 
-Returns:
-- Handle ids for the newly created circle host, center, and perimeter points.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-filledcircle"></a>
-
-### `create_new_filledcircle`
+### `create_max_angle_constraint`
 
 ```odin
-create_new_filledcircle :: proc(state: ^core.Euclid_General_State, center: core.Vector3, arc: core.Bridge_Arc_Geometry, color: Bridge_Color, brush_size: f32) -> core.Shapes_Filled_Circle {...}
+create_max_angle_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Angle_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L94)
 
-Create a new filledcircle shape in the shapes system for Julia-driven animation state.
+Append one maximum-angle constraint naming all three transforms directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- center: 3D position used for shape/tool placement in world space.
-- arc: Radius and arc angle bounds in radians.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
+<a id="symbol-odin-odin-src-bridge-procedure-create-min-angle-constraint"></a>
 
-Returns:
-- Handle ids for the newly created filled circle host, center, and perimeter points.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-label"></a>
-
-### `create_new_label`
+### `create_min_angle_constraint`
 
 ```odin
-create_new_label :: proc(state: ^core.Euclid_General_State, label: rune, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
+create_min_angle_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Angle_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L103)
 
-Create a new label shape in the shapes system for Julia-driven animation state.
+Append one minimum-angle constraint naming all three transforms directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- label: Rune glyph used by label point shapes.
-- pos: 3D position used for shape/tool placement in world space.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
+<a id="symbol-odin-odin-src-bridge-procedure-create-snap-point-constraint"></a>
 
-Returns:
-- Snapshot struct for the newly created label host with resolved draw/style/child fields.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-label-decorated"></a>
-
-### `create_new_label_decorated`
+### `create_snap_point_constraint`
 
 ```odin
-create_new_label_decorated :: proc(state: ^core.Euclid_General_State, glyph: core.Bridge_Label_Glyph, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
+create_snap_point_constraint :: proc(state: ^core.Euclid_General_State, point: u64, position: Vector3, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L58)
 
-Create a new label shape in the shapes system for Julia-driven animation state.
+Append one snap-point constraint naming its transform directly.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- glyph: Label rune and decoration kind.
-- pos: 3D position used for shape/tool placement in world space.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
+<a id="symbol-odin-odin-src-bridge-procedure-create-snap-to-floor-constraint"></a>
 
-Returns:
-- Snapshot struct for the newly created label host with resolved draw/style/child fields.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-line"></a>
-
-### `create_new_line`
+### `create_snap_to_floor_constraint`
 
 ```odin
-create_new_line :: proc(state: ^core.Euclid_General_State, point1, point2: core.Vector3, color: Bridge_Color, brush_size: f32) -> core.Shapes_Line {...}
+create_snap_to_floor_constraint :: proc(state: ^core.Euclid_General_State, point: u64, height, allowance: f32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L42)
 
-Create a new line shape in the shapes system for Julia-driven animation state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- point1: 3D position used for shape/tool placement in world space.
-- point2: 3D position used for shape/tool placement in world space.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
-
-Returns:
-- Handle ids for the newly created line host and endpoint points.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-pentagon"></a>
-
-### `create_new_pentagon`
-
-```odin
-create_new_pentagon :: proc(state: ^core.Euclid_General_State, vertices: core.Bridge_Pentagon_Vertices, color: Bridge_Color) -> core.Shapes_Pentagon {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L260)
-
-Create a new pentagon shape in the shapes system for Julia-driven animation state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- vertices: Five 3D vertex positions for the pentagon corners.
-- color: RGBA color payload in bridge format.
-
-Returns:
-- Handle ids for the newly created pentagon host and its five vertices.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-point"></a>
-
-### `create_new_point`
-
-```odin
-create_new_point :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color, brush_size: f32) -> Bridge_Point_View {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L84)
-
-Create a new point shape in the shapes system for Julia-driven animation state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- pos: 3D position used for shape/tool placement in world space.
-- color: RGBA color payload in bridge format.
-- brush_size: Stroke thickness for rendered point/shape geometry.
-
-Returns:
-- Snapshot struct for the newly created point host with resolved draw/style/child fields.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-square"></a>
-
-### `create_new_square`
-
-```odin
-create_new_square :: proc(state: ^core.Euclid_General_State, vertices: core.Bridge_Square_Vertices, color: Bridge_Color) -> core.Shapes_Square {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L237)
-
-Create a new square shape in the shapes system for Julia-driven animation state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- vertices: Four 3D vertex positions for the square corners.
-- color: RGBA color payload in bridge format.
-
-Returns:
-- Handle ids for the newly created square host and its four vertices.
-
-<a id="symbol-odin-odin-src-bridge-procedure-create-new-triangle"></a>
-
-### `create_new_triangle`
-
-```odin
-create_new_triangle :: proc(state: ^core.Euclid_General_State, point1, point2, point3: core.Vector3, color: Bridge_Color) -> core.Shapes_Triangle {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L215)
-
-Create a new triangle shape in the shapes system for Julia-driven animation state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- point1: 3D position used for shape/tool placement in world space.
-- point2: 3D position used for shape/tool placement in world space.
-- point3: 3D position used for shape/tool placement in world space.
-- color: RGBA color payload in bridge format.
-
-Returns:
-- Handle ids for the newly created triangle host and its three vertices.
-
-<a id="symbol-odin-odin-src-bridge-procedure-detach-child-point"></a>
-
-### `detach_child_point`
-
-```odin
-detach_child_point :: proc(state: ^core.Euclid_General_State, parent_index, child_index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L863)
-
-Detach a child point from a parent's child chain.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- parent_index: Parent point index.
-- child_index: Child point index to remove.
-
-Returns:
-- BRIDGE_STATUS_OK on success.
-- BRIDGE_STATUS_INVALID_INDEX when either index is out of bounds.
-- BRIDGE_STATUS_INVALID_GRAPH when the chain is invalid or the child is not present.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-begin-block"></a>
-
-### `dynview_begin_block`
-
-```odin
-dynview_begin_block :: proc(state: ^core.Euclid_General_State, block_kind, block_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L73)
-
-Start a new dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- block_kind: Style id assigned to the new block.
-- block_id: Block identifier used for pairing with the matching end command.
-
-Returns:
-- BRIDGE_STATUS_OK when the block starts successfully.
-- BRIDGE_STATUS_ILLEGAL_STATE when a block is already open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-copyable-text-run"></a>
-
-### `dynview_copyable_text_run`
-
-```odin
-dynview_copyable_text_run :: proc(state: ^core.Euclid_General_State, copy_text: cstring) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L522)
-
-Append one non-rendering copyable payload segment to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- copy_text: Plain-text payload to copy into the dynview stream.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-end-block"></a>
-
-### `dynview_end_block`
-
-```odin
-dynview_end_block :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1249)
-
-End the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- BRIDGE_STATUS_OK when the block closes successfully.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-box"></a>
-
-### `dynview_inline_box`
-
-```odin
-dynview_inline_box :: proc(state: ^core.Euclid_General_State, width, height, stroke: f32, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L621)
-
-Append one inline box atom to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- width: Box width in world units.
-- height: Box height in world units.
-- stroke: Box outline stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-box-brush"></a>
-
-### `dynview_inline_box_brush`
-
-```odin
-dynview_inline_box_brush :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L765)
-
-Append one inline box atom with an explicit brush color override.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- dims: Box width, height, and outline stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- brush_color: Brush color override for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-box-edges"></a>
-
-### `dynview_inline_box_edges`
-
-```odin
-dynview_inline_box_edges :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, colors: Bridge_Box_Edge_Colors) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1072)
-
-Append one inline box atom with independently colored edges.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- dims: Box width, height, and stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- colors: Independent edge colors for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-circle"></a>
-
-### `dynview_inline_circle`
-
-```odin
-dynview_inline_circle :: proc(state: ^core.Euclid_General_State, radius, stroke: f32, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L668)
-
-Append one inline circle atom to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- radius: Circle radius in world units.
-- stroke: Circle outline stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-circle-brush"></a>
-
-### `dynview_inline_circle_brush`
-
-```odin
-dynview_inline_circle_brush :: proc(state: ^core.Euclid_General_State, radius, stroke: f32, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L817)
-
-Append one inline circle atom with an explicit brush color override.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- radius: Circle radius in world units.
-- stroke: Circle outline stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- brush_color: Brush color override for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-filled-box"></a>
-
-### `dynview_inline_filled_box`
-
-```odin
-dynview_inline_filled_box :: proc(state: ^core.Euclid_General_State, size: core.Bridge_Inline_Size, style_id: i32, fill_color: Bridge_Color, outline_stroke: f32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L868)
-
-Append one filled inline box atom with an optional outline stroke.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- size: Box width and height in world units.
-- style_id: Style id assigned to the emitted atom.
-- fill_color: Fill color for the atom.
-- outline_stroke: Optional outline stroke thickness.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-filled-circle"></a>
-
-### `dynview_inline_filled_circle`
-
-```odin
-dynview_inline_filled_circle :: proc(state: ^core.Euclid_General_State, radius: f32, style_id: i32, fill_color: Bridge_Color, outline_stroke: f32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L920)
-
-Append one filled inline circle atom with an optional outline stroke.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- radius: Circle radius in world units.
-- style_id: Style id assigned to the emitted atom.
-- fill_color: Fill color for the atom.
-- outline_stroke: Optional outline stroke thickness.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-line"></a>
-
-### `dynview_inline_line`
-
-```odin
-dynview_inline_line :: proc(state: ^core.Euclid_General_State, length, thickness: f32, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L574)
-
-Append one inline line atom to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- length: Line length in world units.
-- thickness: Line stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-line-brush"></a>
-
-### `dynview_inline_line_brush`
-
-```odin
-dynview_inline_line_brush :: proc(state: ^core.Euclid_General_State, length, thickness: f32, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L715)
-
-Append one inline line atom with an explicit brush color override.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- length: Line length in world units.
-- thickness: Line stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- brush_color: Brush color override for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-pentagon"></a>
-
-### `dynview_inline_pentagon`
-
-```odin
-dynview_inline_pentagon :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, filled: bool, colors: Bridge_Pentagon_Colors) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1119)
-
-Append one inline pentagon atom with optional fill and five edge colors.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- dims: Pentagon width, height, and stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- filled: Whether the pentagon is filled.
-- colors: Fill and edge colors for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-perpendicular"></a>
-
-### `dynview_inline_perpendicular`
-
-```odin
-dynview_inline_perpendicular :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Perpendicular_Dims, style_id: i32, colors: core.Bridge_Perpendicular_Colors) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L970)
-
-Append one inline perpendicular atom with two independently colored legs.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- dims: Top-bar length, stem height, and stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- colors: Top and stem colors for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-pie-section"></a>
-
-### `dynview_inline_pie_section`
-
-```odin
-dynview_inline_pie_section :: proc(state: ^core.Euclid_General_State, geometry: core.Bridge_Pie_Section_Geometry, style_id: i32, filled: bool, colors: Bridge_Pie_Colors) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1173)
-
-Append one filled inline pie-section atom with an optional outline stroke.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- geometry: Radius, sweep angles, and outline stroke for the section.
-- style_id: Style id assigned to the emitted atom.
-- filled: Whether the section is filled.
-- colors: Fill and arc colors for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-triangle"></a>
-
-### `dynview_inline_triangle`
-
-```odin
-dynview_inline_triangle :: proc(state: ^core.Euclid_General_State, dims: core.Bridge_Inline_Box_Dims, style_id: i32, filled: bool, colors: Bridge_Triangle_Colors) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1023)
-
-Append one inline triangle atom with optional fill and three edge colors.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- dims: Triangle width, height, and stroke thickness.
-- style_id: Style id assigned to the emitted atom.
-- filled: Whether the triangle is filled.
-- colors: Fill and edge colors for the atom.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_INVALID_ARGUMENT for non-positive dimensions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-line-break"></a>
-
-### `dynview_line_break`
-
-```odin
-dynview_line_break :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L1217)
-
-Insert an explicit line break in the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-block"></a>
-
-### `dynview_math_block`
-
-```odin
-dynview_math_block :: proc(state: ^core.Euclid_General_State, latex_source: cstring, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L264)
-
-Append one whole inline math block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- latex_source: Placeholder LaTeX source payload.
-- style_id: Style id assigned to the emitted block command.
-
-Returns:
-- BRIDGE_STATUS_INVALID_ARGUMENT until recursive program storage is wired.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-block-from-ops"></a>
-
-### `dynview_math_block_from_ops`
-
-```odin
-dynview_math_block_from_ops :: proc(state: ^core.Euclid_General_State, plain_text: cstring, style_id: i32, program: Bridge_Dynview_Math_Program, text_blob: cstring) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L391)
-
-Append one whole inline math block from a flat child-command payload.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- plain_text: Plain-text copy payload for the math block.
-- style_id: Style id assigned to the emitted block command.
-- program: Flat op payload with op counts consumed by the importer.
-- text_blob: Shared text blob backing the math op spans.
-
-Returns:
-- BRIDGE_STATUS_OK when the block is imported successfully.
-- BRIDGE_STATUS_INVALID_ARGUMENT when the payload is malformed.
-- BRIDGE_STATUS_OUT_OF_CAPACITY when the compile cache is full.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-glyph-run"></a>
-
-### `dynview_math_glyph_run`
-
-```odin
-dynview_math_glyph_run :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L219)
-
-Append one visible math-glyph run to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- text: Glyph payload to append to the current block.
-- style_id: Style id assigned to the emitted math-glyph run.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-reset-stream"></a>
-
-### `dynview_reset_stream`
-
-```odin
-dynview_reset_stream :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L37)
-
-Reset the dynview command stream for the current frame.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- BRIDGE_STATUS_OK when the stream is reset.
-- BRIDGE_STATUS_INVALID_ARGUMENT when state is nil.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-text-run"></a>
-
-### `dynview_text_run`
-
-```odin
-dynview_text_run :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L120)
-
-Append one visible text run to the current dynview block.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- text: UTF-8 text payload to append to the current block.
-- style_id: Style id assigned to the emitted text run.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-text-run-brush"></a>
-
-### `dynview_text_run_brush`
-
-```odin
-dynview_text_run_brush :: proc(state: ^core.Euclid_General_State, text: cstring, style_id: i32, brush_color: Bridge_Color) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L167)
-
-Append one visible text run with an explicit brush color override.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- text: UTF-8 text payload to append to the current block.
-- style_id: Style id assigned to the emitted text run.
-- brush_color: Brush color override for the text run.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-- BRIDGE_STATUS_ILLEGAL_STATE when no block is open.
+Append one snap-to-floor constraint naming its transform directly.
 
 <a id="symbol-odin-odin-src-bridge-procedure-emit-flicker-particle"></a>
 
 ### `emit_flicker_particle`
 
 ```odin
-emit_flicker_particle :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color) {...}
+emit_flicker_particle :: proc(state: ^core.Euclid_General_State, pos: Vector3, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L719)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L739)
 
 Emit flicker particles at a position using bridge color data.
 
@@ -1123,10 +309,10 @@ Parameters:
 ### `emit_trailing_particle`
 
 ```odin
-emit_trailing_particle :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, color: Bridge_Color) {...}
+emit_trailing_particle :: proc(state: ^core.Euclid_General_State, pos: Vector3, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L700)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L721)
 
 Emit trailing particles at a position using bridge color data.
 
@@ -1135,42 +321,17 @@ Parameters:
 - pos: Particle emission position.
 - color: RGBA color payload in bridge format.
 
-<a id="symbol-odin-odin-src-bridge-procedure-freeze-shapes-animation-boundary"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-get-animation-value"></a>
 
-### `freeze_shapes_animation_boundary`
-
-```odin
-freeze_shapes_animation_boundary :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L65)
-
-Freeze current point and constraint next indices as the animation boundary.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- BRIDGE_STATUS_OK after boundary indices are captured.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-animation-meta"></a>
-
-### `get_animation_meta`
+### `get_animation_value`
 
 ```odin
-get_animation_meta :: proc(state: ^core.Euclid_General_State, pos_abi: i32) -> f32 {...}
+get_animation_value :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity, destination: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L131)
 
-Read animation metadata from a slot index.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- pos: Metadata slot index.
-
-Returns:
-- Metadata value when pos is in range, otherwise 0.
+Copy one opaque value from the active query snapshot and staged writes.
 
 <a id="symbol-odin-odin-src-bridge-procedure-get-bridge-feature-flags"></a>
 
@@ -1180,7 +341,7 @@ Returns:
 get_bridge_feature_flags :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L239)
 
 Return bridge feature flags that advertise optional ABI capabilities.
 
@@ -1195,7 +356,7 @@ Returns:
 get_bridge_version :: proc() -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L230)
 
 Return the bridge ABI version expected by Julia-side integration code.
 
@@ -1207,10 +368,10 @@ Returns:
 ### `get_compass_joint1_position`
 
 ```odin
-get_compass_joint1_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
+get_compass_joint1_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L650)
 
 Read compass joint1 position.
 
@@ -1225,10 +386,10 @@ Returns:
 ### `get_compass_joint2_position`
 
 ```odin
-get_compass_joint2_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
+get_compass_joint2_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L704)
 
 Read compass joint2 position.
 
@@ -1238,135 +399,15 @@ Parameters:
 Returns:
 - Current joint2 position, or {0, 0, 0} when joint2 is unavailable.
 
-<a id="symbol-odin-odin-src-bridge-procedure-get-compass-view"></a>
-
-### `get_compass_view`
-
-```odin
-get_compass_view :: proc(state: ^core.Euclid_General_State) -> core.Shapes_Compass {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L29)
-
-Read the current compass shape handle from runtime state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Current compass handle, including host, pivot, and joint indices.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-constraint-capacity"></a>
-
-### `get_constraint_capacity`
-
-```odin
-get_constraint_capacity :: proc() -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L11)
-
-Return compile-time capacity limits exposed by the bridge ABI.
-
-Returns:
-- Bridge integer value for the requested capability, index, or status code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-constraint-error-bridge"></a>
-
-### `get_constraint_error_bridge`
-
-```odin
-get_constraint_error_bridge :: proc(state: ^core.Euclid_General_State, constraint_index: i32, out_error: ^f32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L241)
-
-Expose constraint error measurements from the solver for Julia-side control logic.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- constraint_index: Target point or constraint index for this bridge operation.
-- out_error: Output pointer that receives computed error for one constraint.
-
-Returns:
-- Bridge integer value for the requested capability, index, or status code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-constraint-next-index"></a>
-
-### `get_constraint_next_index`
-
-```odin
-get_constraint_next_index :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L23)
-
-Return the next allocation index in the active runtime system for incremental creation.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Bridge integer value for the requested capability, index, or status code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-constraint-view"></a>
-
-### `get_constraint_view`
-
-```odin
-get_constraint_view :: proc(state: ^core.Euclid_General_State, index: i32) -> Bridge_Constraint_View {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L54)
-
-Build a bridge-safe snapshot of a constraint entry and its optional child offset field.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-Returns:
-- Snapshot struct with valid=0 and sentinel fields when index lookup fails.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-max-shapes-constraints"></a>
-
-### `get_max_shapes_constraints`
-
-```odin
-get_max_shapes_constraints :: proc() -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L100)
-
-Read compile-time constraint capacity exposed by the bridge ABI.
-
-Returns:
-- Maximum number of shapes constraints.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-max-shapes-points"></a>
-
-### `get_max_shapes_points`
-
-```odin
-get_max_shapes_points :: proc() -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L91)
-
-Read compile-time point capacity exposed by the bridge ABI.
-
-Returns:
-- Maximum number of shapes points.
-
 <a id="symbol-odin-odin-src-bridge-procedure-get-pen-joint1-position"></a>
 
 ### `get_pen_joint1_position`
 
 ```odin
-get_pen_joint1_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
+get_pen_joint1_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L495)
 
 Read pen joint1 position.
 
@@ -1381,10 +422,10 @@ Returns:
 ### `get_pen_joint2_position`
 
 ```odin
-get_pen_joint2_position :: proc(state: ^core.Euclid_General_State) -> core.Vector3 {...}
+get_pen_joint2_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L544)
 
 Read pen joint2 position.
 
@@ -1394,226 +435,6 @@ Parameters:
 Returns:
 - Current joint2 position, or {0, 0, 0} when joint2 is unavailable.
 
-<a id="symbol-odin-odin-src-bridge-procedure-get-pen-view"></a>
-
-### `get_pen_view`
-
-```odin
-get_pen_view :: proc(state: ^core.Euclid_General_State) -> core.Shapes_Pen {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L17)
-
-Read the current pen shape handle from runtime state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Current pen handle, including host and joint indices.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-point-capacity"></a>
-
-### `get_point_capacity`
-
-```odin
-get_point_capacity :: proc() -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L519)
-
-Return maximum point capacity exposed by the bridge ABI.
-
-Returns:
-- Bridge integer value for the requested capability, index, or status code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-point-next-index"></a>
-
-### `get_point_next_index`
-
-```odin
-get_point_next_index :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L531)
-
-Return the next point allocation index from runtime state.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Bridge integer value for the requested capability, index, or status code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-point-view"></a>
-
-### `get_point_view`
-
-```odin
-get_point_view :: proc(state: ^core.Euclid_General_State, index_abi: i32) -> Bridge_Point_View {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L322)
-
-Build a bridge-safe snapshot of a point entry and its optional fields.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-Returns:
-- Snapshot struct with valid=false and sentinel fields when index lookup fails.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-circle-view"></a>
-
-### `get_shape_circle_view`
-
-```odin
-get_shape_circle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Circle {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1069)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-filledcircle-view"></a>
-
-### `get_shape_filledcircle_view`
-
-```odin
-get_shape_filledcircle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Filled_Circle {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1104)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-line-view"></a>
-
-### `get_shape_line_view`
-
-```odin
-get_shape_line_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Line {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1034)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-pentagon-view"></a>
-
-### `get_shape_pentagon_view`
-
-```odin
-get_shape_pentagon_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Pentagon {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1221)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-square-view"></a>
-
-### `get_shape_square_view`
-
-```odin
-get_shape_square_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Square {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1178)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shape-triangle-view"></a>
-
-### `get_shape_triangle_view`
-
-```odin
-get_shape_triangle_view :: proc(state: ^core.Euclid_General_State, host_id: i32) -> core.Shapes_Triangle {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L1139)
-
-Resolve a typed shape view from a host point and validate expected child linkage indices.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- host_id: Host point index expected to own the requested shape kind.
-
-Returns:
-- Typed shape handle with -1 sentinel indices when host id is invalid or does not match expected shape kind.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shapes-anim-constraints-start"></a>
-
-### `get_shapes_anim_constraints_start`
-
-```odin
-get_shapes_anim_constraints_start :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L53)
-
-Read the first constraint index owned by animation data.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Animation constraint-start index.
-
-<a id="symbol-odin-odin-src-bridge-procedure-get-shapes-anim-points-start"></a>
-
-### `get_shapes_anim_points_start`
-
-```odin
-get_shapes_anim_points_start :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L41)
-
-Read the first point index owned by animation data.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Animation point-start index.
-
 <a id="symbol-odin-odin-src-bridge-procedure-get-total-constraint-error-bridge"></a>
 
 ### `get_total_constraint_error_bridge`
@@ -1622,15 +443,9 @@ Returns:
 get_total_constraint_error_bridge :: proc(state: ^core.Euclid_General_State) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L150)
 
-Expose constraint error measurements from the solver for Julia-side control logic.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- Single-precision value reported by the host constraint or metadata subsystem.
+Return aggregate error across the canonical direct-target constraint store.
 
 <a id="symbol-odin-odin-src-bridge-procedure-hide-compass"></a>
 
@@ -1640,12 +455,24 @@ Returns:
 hide_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L569)
 
 Disable drawing for the compass host point.
 
 Parameters:
 - state: Global runtime state passed from the host application.
+
+<a id="symbol-odin-odin-src-bridge-procedure-hide-cycloid-tool"></a>
+
+### `hide_cycloid_tool`
+
+```odin
+hide_cycloid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L86)
+
+Disable drawing for the process-global literal-line Cycloid guide.
 
 <a id="symbol-odin-odin-src-bridge-procedure-hide-pen"></a>
 
@@ -1655,93 +482,34 @@ Parameters:
 hide_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L419)
 
 Disable drawing for the pen host point.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 
-<a id="symbol-odin-odin-src-bridge-procedure-hide-point"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-hide-trochoid-tool"></a>
 
-### `hide_point`
-
-```odin
-hide_point :: proc(state: ^core.Euclid_General_State, index_abi: i32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L394)
-
-Update point draw visibility and emit related visual effects where applicable.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-<a id="symbol-odin-odin-src-bridge-procedure-hide-point-batch"></a>
-
-### `hide_point_batch`
+### `hide_trochoid_tool`
 
 ```odin
-hide_point_batch :: proc(state: ^core.Euclid_General_State, indices: [^]i32, count: i32) {...}
+hide_trochoid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L215)
 
-Update point draw visibility and emit related visual effects where applicable.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- indices: Pointer to index array consumed by this batch operation.
-- count: Number of entries available in the provided array.
-
-<a id="symbol-odin-odin-src-bridge-procedure-is-constraint-index-in-range"></a>
-
-### `is_constraint_index_in_range`
-
-```odin
-is_constraint_index_in_range :: proc(state: ^core.Euclid_General_State, index: i32) -> u8 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L36)
-
-Report whether an index is currently within the valid bridge addressable range.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-Returns:
-- 1 when true, 0 when false for C ABI compatibility.
-
-<a id="symbol-odin-odin-src-bridge-procedure-is-point-index-in-range"></a>
-
-### `is_point_index_in_range`
-
-```odin
-is_point_index_in_range :: proc(state: ^core.Euclid_General_State, index: i32) -> u8 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L544)
-
-Return whether a point index is within valid runtime bounds.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-Returns:
-- 1 when true, 0 when false for C ABI compatibility.
+Disable drawing for the process-global two-ring trochoid guide.
 
 <a id="symbol-odin-odin-src-bridge-procedure-lock-compass-joint1"></a>
 
 ### `lock_compass_joint1`
 
 ```odin
-lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
+lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L613)
 
 Move compass joint1, optionally emit sweep dust, and enable its lock constraint.
 
@@ -1755,10 +523,10 @@ Parameters:
 ### `lock_compass_joint2`
 
 ```odin
-lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
+lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L667)
 
 Move compass joint2, optionally emit sweep dust, and enable its lock constraint.
 
@@ -1772,10 +540,10 @@ Parameters:
 ### `lock_pen_joint1`
 
 ```odin
-lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
+lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L461)
 
 Move pen joint1 and enable its lock constraint at the same position.
 
@@ -1788,10 +556,10 @@ Parameters:
 ### `lock_pen_joint2`
 
 ```odin
-lock_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
+lock_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L510)
 
 Move pen joint2 and enable its lock constraint at the same position.
 
@@ -1804,10 +572,10 @@ Parameters:
 ### `move_compass_joint1`
 
 ```odin
-move_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
+move_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L636)
 
 Move compass joint1 and optionally emit sweep dust.
 
@@ -1821,10 +589,10 @@ Parameters:
 ### `move_compass_joint2`
 
 ```odin
-move_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3, sweep: bool) {...}
+move_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L690)
 
 Move compass joint2 and optionally emit sweep dust.
 
@@ -1838,10 +606,10 @@ Parameters:
 ### `move_pen_joint1`
 
 ```odin
-move_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
+move_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L482)
 
 Move pen joint1 without changing lock constraint state.
 
@@ -1854,10 +622,10 @@ Parameters:
 ### `move_pen_joint2`
 
 ```odin
-move_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
+move_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L531)
 
 Move pen joint2 without changing lock constraint state.
 
@@ -1873,50 +641,45 @@ Parameters:
 notify_animation_cycle_boundary :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L216)
 
 Mark that an animation cycle boundary occurred so host-side systems can consume it once.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 
-<a id="symbol-odin-odin-src-bridge-procedure-rebuild-child-count"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-publish-presented-text"></a>
 
-### `rebuild_child_count`
+### `publish_presented_text`
 
 ```odin
-rebuild_child_count :: proc(state: ^core.Euclid_General_State, parent_index: i32) -> i32 {...}
+publish_presented_text :: proc(state: ^core.Euclid_General_State, mime_value: i32, source: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-presentation.odin#L36)
 
-Recompute and store a parent's child_count by walking its child chain.
+Publish exact MIME-bearing bytes through the Julia-owned egress link.
+
+<a id="symbol-odin-odin-src-bridge-procedure-set-animation-value"></a>
+
+### `set_animation_value`
+
+```odin
+set_animation_value :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity, source: ^u8, byte_count: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L65)
+
+Copy one Julia-owned opaque value into canonical animation storage.
 
 Parameters:
-- state: Global runtime state passed from the host application.
-- parent_index: Parent point index.
+- state: Live host state in a synchronous animation lifecycle callback.
+- identity: Nonzero key and deterministic 128-bit Julia schema identity.
+- source: Julia-owned bytes valid only for this call.
+- byte_count: Exact positive payload size.
 
 Returns:
-- BRIDGE_STATUS_OK on success.
-- BRIDGE_STATUS_INVALID_INDEX when parent_index is out of bounds.
-- BRIDGE_STATUS_INVALID_GRAPH when the child chain contains invalid indices or cycles.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-animation-meta"></a>
-
-### `set_animation_meta`
-
-```odin
-set_animation_meta :: proc(state: ^core.Euclid_General_State, pos_abi: i32, metadata: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L659)
-
-Store animation metadata at a slot index.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- pos: Metadata slot index.
-- metadata: Value to store when pos is in range.
+- Stable `BRIDGE_STATUS_*`; the source pointer is never retained.
 
 <a id="symbol-odin-odin-src-bridge-procedure-set-compass-active"></a>
 
@@ -1926,7 +689,7 @@ Parameters:
 set_compass_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L582)
 
 Set compass active marker index and active highlight color.
 
@@ -1935,63 +698,57 @@ Parameters:
 - active: Active child marker index.
 - color: RGBA highlight color payload in bridge format.
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-constraint-enabled"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-set-cycloid-tool-geometry"></a>
 
-### `set_constraint_enabled`
-
-```odin
-set_constraint_enabled :: proc(state: ^core.Euclid_General_State, index: i32, enabled: u8) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L179)
-
-Enable or disable one existing constraint.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- enabled: Non-zero to enable behavior; zero to disable.
-
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-drawing-sound-enabled"></a>
-
-### `set_drawing_sound_enabled`
+### `set_cycloid_tool_geometry`
 
 ```odin
-set_drawing_sound_enabled :: proc(state: ^core.Euclid_General_State, enabled: bool) {...}
+set_cycloid_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Cycloid_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L133)
 
-Enable or disable drawing-sound accumulation.
+Atomically configure the process-global Cycloid guide's scalar state.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- enabled: When true, drawing-sound updates are accepted.
+<a id="symbol-odin-odin-src-bridge-procedure-set-cycloid-tool-line"></a>
+
+### `set_cycloid_tool_line`
+
+```odin
+set_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, first, second: Vector3) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L94)
+
+Atomically move both literal endpoints of the process-global Cycloid guide.
+
+<a id="symbol-odin-odin-src-bridge-procedure-set-cycloid-tool-parameter"></a>
+
+### `set_cycloid_tool_parameter`
+
+```odin
+set_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L173)
+
+Change only the process-global Cycloid guide's rolling parameter.
 
 <a id="symbol-odin-odin-src-bridge-procedure-set-null-animations"></a>
 
 ### `set_null_animations`
 
 ```odin
-set_null_animations :: proc(state: ^core.Euclid_General_State, get_view_text, init, loop, clean: ^julialib.jl_value_t) {...}
+set_null_animations :: proc(state: ^core.Euclid_General_State, entry: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-animations.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L163)
 
-Register Julia callbacks that define the null/default animation behavior.
+Register the Julia entry that defines null/default animation behavior.
 
 Parameters:
 - state: Global runtime state passed from the host application.
-- get_view_text: Julia function pointer used to bind animation callback behavior.
-- init: Julia function pointer used to bind animation callback behavior.
-- loop: Julia function pointer used to bind animation callback behavior.
-- clean: Julia function pointer used to bind animation callback behavior.
+- entry: Julia callable implementing Enter, Tick, and Exit operations.
 
 <a id="symbol-odin-odin-src-bridge-procedure-set-pen-active"></a>
 
@@ -2001,7 +758,7 @@ Parameters:
 set_pen_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L431)
 
 Set pen active marker index and active highlight color.
 
@@ -2010,193 +767,341 @@ Parameters:
 - active: Active child marker index.
 - color: RGBA highlight color payload in bridge format.
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-active-color"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-set-trochoid-tool-geometry"></a>
 
-### `set_point_active_color`
-
-```odin
-set_point_active_color :: proc(state: ^core.Euclid_General_State, index_abi: i32, color: Bridge_Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L505)
-
-Set one point active-highlight color when index is in bounds.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- color: RGBA color payload in bridge format.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-active-color-status"></a>
-
-### `set_point_active_color_status`
+### `set_trochoid_tool_geometry`
 
 ```odin
-set_point_active_color_status :: proc(state: ^core.Euclid_General_State, index: i32, color: Bridge_Color) -> i32 {...}
+set_trochoid_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Trochoid_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L243)
 
-Set the optional active-highlight color on a point.
+Atomically configure the process-global guide's complete analytic state.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- color: RGBA color payload in bridge format.
+<a id="symbol-odin-odin-src-bridge-procedure-set-trochoid-tool-parameter"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-brush"></a>
-
-### `set_point_brush`
+### `set_trochoid_tool_parameter`
 
 ```odin
-set_point_brush :: proc(state: ^core.Euclid_General_State, index_abi: i32, brush_size: f32) {...}
+set_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L282)
 
-Set one point brush size when index is in bounds.
+Change only the process-global guide's rolling parameter.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- brush_size: Stroke thickness for rendered point/shape geometry.
+<a id="symbol-odin-odin-src-bridge-procedure-set-trochoid-tool-position"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-brush-size"></a>
-
-### `set_point_brush_size`
+### `set_trochoid_tool_position`
 
 ```odin
-set_point_brush_size :: proc(state: ^core.Euclid_General_State, index: i32, brush: f32) -> i32 {...}
+set_trochoid_tool_position :: proc(state: ^core.Euclid_General_State, position: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L223)
 
-Set point brush size.
+Move the process-global guide's fixed center and constant elevation.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- brush: New brush size.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-arc"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-color"></a>
-
-### `set_point_color`
+### `shape_create_arc`
 
 ```odin
-set_point_color :: proc(state: ^core.Euclid_General_State, index_abi: i32, color: Bridge_Color) {...}
+shape_create_arc :: proc(state: ^core.Euclid_General_State, center: Vector3, arc: shapemodel.Bridge_Arc_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Arc_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L147)
 
-Set one point base color when index is in bounds.
+Create one outlined arc and return its packed host identity.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- color: RGBA color payload in bridge format.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-circle-region"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-color-status"></a>
-
-### `set_point_color_status`
+### `shape_create_circle_region`
 
 ```odin
-set_point_color_status :: proc(state: ^core.Euclid_General_State, index: i32, color: Bridge_Color) -> i32 {...}
+shape_create_circle_region :: proc(state: ^core.Euclid_General_State, first_center, second_center: Vector3, geometry: shapemodel.Bridge_Circle_Region_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Circle_Region_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L181)
 
-Set the optional base color on a point.
+Create one two-circle filled region and return its direct packed identities.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- color: RGBA color payload in bridge format.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-cycloid"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-draw-enabled"></a>
-
-### `set_point_draw_enabled`
+### `shape_create_cycloid`
 
 ```odin
-set_point_draw_enabled :: proc(state: ^core.Euclid_General_State, index: i32, enabled: u8) -> i32 {...}
+shape_create_cycloid :: proc(state: ^core.Euclid_General_State, first, second: Vector3, geometry: shapemodel.Bridge_Cycloid_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Cycloid_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L267)
 
-Set point do_draw from a C ABI flag and emit label dust when enabling draw.
+Create one literal-line cycloid and return its host and endpoint identities.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- enabled: Non-zero to enable drawing; zero to disable drawing.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-filled-arc"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-offset"></a>
-
-### `set_point_offset`
+### `shape_create_filled_arc`
 
 ```odin
-set_point_offset :: proc(state: ^core.Euclid_General_State, index: i32, offset: f32) -> i32 {...}
+shape_create_filled_arc :: proc(state: ^core.Euclid_General_State, center: Vector3, arc: shapemodel.Bridge_Arc_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Arc_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L751)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L164)
 
-Set point render offset.
+Create one filled arc and return its packed host identity.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- offset: New point offset value.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-label"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-position"></a>
-
-### `set_point_position`
+### `shape_create_label`
 
 ```odin
-set_point_position :: proc(state: ^core.Euclid_General_State, index_abi: i32, pos: core.Vector3) {...}
+shape_create_label :: proc(state: ^core.Euclid_General_State, source: cstring, mime: i32, input: Bridge_Positioned_Shape_Input) -> Bridge_Shape_Entity_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L111)
 
-Set one point position when index is in bounds.
+Create one null-terminated UTF-8 plain-text label with transactional source copying.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- pos: 3D position used for shape/tool placement in world space.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-line"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-position-status"></a>
-
-### `set_point_position_status`
+### `shape_create_line`
 
 ```odin
-set_point_position_status :: proc(state: ^core.Euclid_General_State, index: i32, pos: core.Vector3) -> i32 {...}
+shape_create_line :: proc(state: ^core.Euclid_General_State, first, second: Vector3, style: Bridge_Shape_Style) -> Bridge_Shape_Line_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L130)
 
-Set a point position with floor-crossing dust effects.
+Create one line with direct packed endpoint handles.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Point index to update.
-- pos: New world-space position.
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-pentagon"></a>
 
-Returns:
-- BRIDGE_STATUS_OK on success or BRIDGE_STATUS_INVALID_INDEX when index is out of bounds.
+### `shape_create_pentagon`
+
+```odin
+shape_create_pentagon :: proc(state: ^core.Euclid_General_State, vertices: shapemodel.Bridge_Pentagon_Vertices, style: Bridge_Shape_Style) -> Bridge_Shape_Pentagon_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L326)
+
+Create one pentagon with direct packed ordered vertex handles.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-point"></a>
+
+### `shape_create_point`
+
+```odin
+shape_create_point :: proc(state: ^core.Euclid_General_State, input: Bridge_Positioned_Shape_Input) -> Bridge_Shape_Entity_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L100)
+
+Create one standalone transform-backed point in the canonical world.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-square"></a>
+
+### `shape_create_square`
+
+```odin
+shape_create_square :: proc(state: ^core.Euclid_General_State, vertices: shapemodel.Bridge_Square_Vertices, style: Bridge_Shape_Style) -> Bridge_Shape_Square_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L306)
+
+Create one square with direct packed ordered vertex handles.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-triangle"></a>
+
+### `shape_create_triangle`
+
+```odin
+shape_create_triangle :: proc(state: ^core.Euclid_General_State, vertices: [3]Vector3, style: Bridge_Shape_Style) -> Bridge_Shape_Triangle_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L288)
+
+Create one triangle with direct packed ordered vertex handles.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-create-trochoid"></a>
+
+### `shape_create_trochoid`
+
+```odin
+shape_create_trochoid :: proc(state: ^core.Euclid_General_State, center: Vector3, geometry: shapemodel.Bridge_Trochoid_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Trochoid_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L248)
+
+Create one outlined trochoid and return its packed host identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-get-arc"></a>
+
+### `shape_get_arc`
+
+```odin
+shape_get_arc :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Arc_Query_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L406)
+
+Return one resolved arc host's complete mutable geometry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-get-cycloid"></a>
+
+### `shape_get_cycloid`
+
+```odin
+shape_get_cycloid :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Cycloid_Query_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L446)
+
+Return one resolved cycloid host's endpoint positions and scalar geometry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-get-trochoid"></a>
+
+### `shape_get_trochoid`
+
+```odin
+shape_get_trochoid :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Trochoid_Query_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L425)
+
+Return one resolved trochoid host's complete mutable geometry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-get-view"></a>
+
+### `shape_get_view`
+
+```odin
+shape_get_view :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_View {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L389)
+
+Resolve one packed entity into pointer-free component projections.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-active-color"></a>
+
+### `shape_set_active_color`
+
+```odin
+shape_set_active_color :: proc(state: ^core.Euclid_General_State, packed: u64, color: Bridge_Color) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L769)
+
+Set one live render style's optional active color by packed entity identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-arc"></a>
+
+### `shape_set_arc`
+
+```odin
+shape_set_arc :: proc(state: ^core.Euclid_General_State, packed: u64, arc: shapemodel.Bridge_Arc_Geometry) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L496)
+
+Set one live arc's complete mutable geometry by packed host identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-brush-size"></a>
+
+### `shape_set_brush_size`
+
+```odin
+shape_set_brush_size :: proc(state: ^core.Euclid_General_State, packed: u64, brush_size: f32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L797)
+
+Set one live render style's brush size by packed entity identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-color"></a>
+
+### `shape_set_color`
+
+```odin
+shape_set_color :: proc(state: ^core.Euclid_General_State, packed: u64, color: Bridge_Color) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L742)
+
+Set one live render style's color by packed entity identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-cycloid"></a>
+
+### `shape_set_cycloid`
+
+```odin
+shape_set_cycloid :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Cycloid_Geometry) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L624)
+
+Set one live cycloid's complete scalar description against its immutable rail.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-cycloid-frontier"></a>
+
+### `shape_set_cycloid_frontier`
+
+```odin
+shape_set_cycloid_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, frontier: f32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L661)
+
+Set one live cycloid's reveal frontier without changing its complete domain.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-position"></a>
+
+### `shape_set_position`
+
+```odin
+shape_set_position :: proc(state: ^core.Euclid_General_State, packed: u64, position: Vector3) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L469)
+
+Set one live transform position by packed entity identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-trochoid"></a>
+
+### `shape_set_trochoid`
+
+```odin
+shape_set_trochoid :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Trochoid_Geometry) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L543)
+
+Set one live trochoid's complete mutable description.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-trochoid-frontier"></a>
+
+### `shape_set_trochoid_frontier`
+
+```odin
+shape_set_trochoid_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, frontier: f32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L581)
+
+Set one live trochoid's reveal frontier without changing its complete domain.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-visible"></a>
+
+### `shape_set_visible`
+
+```odin
+shape_set_visible :: proc(state: ^core.Euclid_General_State, packed: u64, visible: u8) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L724)
+
+Set one live render style's visibility by packed entity identity.
 
 <a id="symbol-odin-odin-src-bridge-procedure-show-compass"></a>
 
@@ -2206,12 +1111,24 @@ Returns:
 show_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L558)
 
 Enable drawing for the compass host point.
 
 Parameters:
 - state: Global runtime state passed from the host application.
+
+<a id="symbol-odin-odin-src-bridge-procedure-show-cycloid-tool"></a>
+
+### `show_cycloid_tool`
+
+```odin
+show_cycloid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L78)
+
+Enable drawing for the process-global literal-line Cycloid guide.
 
 <a id="symbol-odin-odin-src-bridge-procedure-show-pen"></a>
 
@@ -2221,44 +1138,24 @@ Parameters:
 show_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L409)
 
 Enable drawing for the pen host point.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 
-<a id="symbol-odin-odin-src-bridge-procedure-show-point"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-show-trochoid-tool"></a>
 
-### `show_point`
-
-```odin
-show_point :: proc(state: ^core.Euclid_General_State, index_abi: i32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L375)
-
-Enable drawing for a point host index when the index is in range.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-
-<a id="symbol-odin-odin-src-bridge-procedure-simulate-drawing-sound"></a>
-
-### `simulate_drawing_sound`
+### `show_trochoid_tool`
 
 ```odin
-simulate_drawing_sound :: proc(state: ^core.Euclid_General_State, speed: f32) {...}
+show_trochoid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L207)
 
-Activate the steady drawing-sound texture for the current frame.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- speed: Retained for ABI compatibility; texture level is contact-based.
+Enable drawing for the process-global two-ring trochoid guide.
 
 <a id="symbol-odin-odin-src-bridge-procedure-solve-constraints-to-error"></a>
 
@@ -2268,20 +1165,9 @@ Parameters:
 solve_constraints_to_error :: proc(state: ^core.Euclid_General_State, allowable_error: f32, max_iterations: i32) -> Bridge_Solve_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L174)
 
-Run constraint solver work through the bridge and report convergence/status outcomes.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- allowable_error: Target maximum total constraint error for iterative solving.
-- max_iterations: Maximum solve iterations to attempt before reporting non-convergence.
-
-Returns:
-- Structured solver outcome including status, iteration count, error bounds, and converged flag.
-
-Notes:
-- If status is BRIDGE_STATUS_NON_CONVERGED, inspect final_error to decide next solver action.
+Solve canonical direct-target constraints within one bounded iteration budget.
 
 <a id="symbol-odin-odin-src-bridge-procedure-unlock-compass-joint1"></a>
 
@@ -2291,7 +1177,7 @@ Notes:
 unlock_compass_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L624)
 
 Disable the lock constraint for compass joint1.
 
@@ -2306,7 +1192,7 @@ Parameters:
 unlock_compass_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L678)
 
 Disable the lock constraint for compass joint2.
 
@@ -2321,7 +1207,7 @@ Parameters:
 unlock_pen_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L471)
 
 Disable the lock constraint for pen joint1.
 
@@ -2336,79 +1222,50 @@ Parameters:
 unlock_pen_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L520)
 
 Disable the lock constraint for pen joint2.
 
 Parameters:
 - state: Global runtime state passed from the host application.
 
-<a id="symbol-odin-odin-src-bridge-procedure-update-constraint"></a>
-
-### `update_constraint`
-
-```odin
-update_constraint :: proc(state: ^core.Euclid_General_State, index: i32, spec_mask: i32, spec: Bridge_Constraint_Spec) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L143)
-
-Create or mutate constraint records through validated bridge operations.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- index: Target point or constraint index for this bridge operation.
-- spec_mask: Bitmask selecting which fields from spec are applied during update.
-- spec: Constraint specification payload used for create/update operations.
-
-Returns:
-- Bridge status code where 0 is success and non-zero values map to BRIDGE_STATUS_* constants.
-
-Notes:
-- Use BRIDGE_STATUS_* constants to branch on invalid indices, arguments, or graph state failures.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-parent-child-chain"></a>
-
-### `validate_parent_child_chain`
-
-```odin
-validate_parent_child_chain :: proc(state: ^core.Euclid_General_State, parent_index: i32) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L981)
-
-Validate a parent's child chain structure and metadata consistency.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-- parent_index: Parent point index.
-
-Returns:
-- BRIDGE_STATUS_OK when chain indices, cycle checks, child_count, and active_child are consistent.
-- BRIDGE_STATUS_INVALID_INDEX when parent_index is out of bounds.
-- BRIDGE_STATUS_INVALID_GRAPH when chain or metadata invariants are broken.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-shapes-graph"></a>
-
-### `validate_shapes_graph`
-
-```odin
-validate_shapes_graph :: proc(state: ^core.Euclid_General_State) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-tools.odin#L114)
-
-Validate point child chains and enabled constraint references.
-
-Parameters:
-- state: Global runtime state passed from the host application.
-
-Returns:
-- BRIDGE_STATUS_OK when graph invariants hold.
-- BRIDGE_STATUS_INVALID_GRAPH when a child chain fails validation.
-- BRIDGE_STATUS_INVALID_CONSTRAINT when enabled constraints reference invalid indices.
-
 ## Procedures
+
+<a id="symbol-odin-odin-src-bridge-procedure-accept-animation-lifecycle-completion"></a>
+
+### `accept_animation_lifecycle_completion`
+
+```odin
+accept_animation_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Lifecycle_Completed) -> (: Julia_Event, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1910)
+
+Accept one exact lifecycle completion and release its bounded transaction slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-accept-animation-lifecycle-event"></a>
+
+### `accept_animation_lifecycle_event`
+
+```odin
+accept_animation_lifecycle_event :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1896)
+
+Apply lifecycle completion metadata without classifying rollback as transport failure.
+
+<a id="symbol-odin-odin-src-bridge-procedure-accept-animation-tick-completion"></a>
+
+### `accept_animation_tick_completion`
+
+```odin
+accept_animation_tick_completion :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> (: Julia_Event, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1856)
+
+Validate and normalize one checked tick completion.
 
 <a id="symbol-odin-odin-src-bridge-procedure-accept-julia-event"></a>
 
@@ -2418,23 +1275,35 @@ Returns:
 accept_julia_event :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2675)
 
 Apply one worker event to display-owned lifecycle and completion metadata.
-Scratchpad completions enter a bounded FIFO; view and animation events release their
-single-pending submission guards while payload slots retain the completed data.
+View and animation events release their single-pending submission guards while
+payload slots retain the completed data.
 
-<a id="symbol-odin-odin-src-bridge-procedure-activate-packaged-julia-project"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-acknowledge-actor-animation-reset"></a>
 
-### `activate_packaged_julia_project`
+### `acknowledge_actor_animation_reset`
 
 ```odin
-activate_packaged_julia_project :: proc(project_path: string, exit_on_failure: bool) -> bool {...}
+acknowledge_actor_animation_reset :: proc(host: ^Julia_Runtime_Host, request_id: u64, accepted: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L404)
 
-Activate the packaged Julia project before loading script.jl through Main.include.
+Return native reset completion to the supervisor and await its exact result.
+
+<a id="symbol-odin-odin-src-bridge-procedure-activate-julia-interface-reload-candidate"></a>
+
+### `activate_julia_interface_reload_candidate`
+
+```odin
+activate_julia_interface_reload_candidate :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1243)
+
+Activate and commit one prepared candidate generation through the supervisor.
 
 <a id="symbol-odin-odin-src-bridge-procedure-active-animation-query-snapshot"></a>
 
@@ -2444,35 +1313,11 @@ Activate the packaged Julia project before loading script.jl through Main.includ
 active_animation_query_snapshot :: proc(state: ^core.Euclid_General_State) -> ^Animation_Query_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L154)
 
 Return the worker-owned immutable query snapshot active for the current callback.
 Returns nil outside scene capture; callers must preserve that distinction rather than
 falling back to canonical display state.
-
-<a id="symbol-odin-odin-src-bridge-procedure-active-animation-stable-id"></a>
-
-### `active_animation_stable_id`
-
-```odin
-active_animation_stable_id :: proc(state: ^core.Euclid_General_State) -> (: uuid.Identifier, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L671)
-
-Return stable identity for the current non-null animation generation.
-
-<a id="symbol-odin-odin-src-bridge-procedure-add-animation-to-registry"></a>
-
-### `add_animation_to_registry`
-
-```odin
-add_animation_to_registry :: proc(state: ^core.Euclid_General_State, callbacks: Animation_Callbacks, name: cstring, stable_id: uuid.Identifier, parent: ^core.Euclid_Julia_Animation_Interface) -> (: ^core.Euclid_Julia_Animation_Interface, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1116)
-
-Construct and register one animation node using arena storage and UUID lookup.
 
 <a id="symbol-odin-odin-src-bridge-procedure-advance-animation-reset-cooldown"></a>
 
@@ -2482,21 +1327,57 @@ Construct and register one animation node using arena storage and UUID lookup.
 advance_animation_reset_cooldown :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L517)
 
 Decrement display-owned reset cooldown independently of Julia work.
+
+<a id="symbol-odin-odin-src-bridge-procedure-allocate-scenario-view-content-message"></a>
+
+### `allocate_scenario_view_content_message`
+
+```odin
+allocate_scenario_view_content_message :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> (: ^bridgemodel.Julia_Host_Egress, : runtime.Allocator_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2104)
+
+Clone requested scenario content into the Julia-owned egress pool.
+
+<a id="symbol-odin-odin-src-bridge-procedure-allocate-view-content-message"></a>
+
+### `allocate_view_content_message`
+
+```odin
+allocate_view_content_message :: proc(state: ^core.Euclid_General_State, mime: presentation_model.Presentation_Mime, source: []u8) -> (: ^bridgemodel.Julia_Host_Egress, : runtime.Allocator_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2067)
+
+Clone canonical presentation bytes into the Julia-owned egress pool.
 
 <a id="symbol-odin-odin-src-bridge-procedure-animation-append-to-registry"></a>
 
 ### `animation_append_to_registry`
 
 ```odin
-animation_append_to_registry :: proc(ji: ^core.Euclid_Julia_Interface, node: ^core.Euclid_Julia_Animation_Interface) {...}
+animation_append_to_registry :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, node: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1684)
 
 Append a new node to the registry's arena-backed insertion order list.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-content-invocation-value"></a>
+
+### `animation_content_invocation_value`
+
+```odin
+animation_content_invocation_value :: proc(state: ^core.Euclid_General_State, operation: bridgemodel.Animation_Operation) -> (: ^contentdata.Animation_Content_Specification, : u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/content_specification.odin#L46)
+
+Select an invocation-owned value, never resolving from mutable selection during Exit.
 
 <a id="symbol-odin-odin-src-bridge-procedure-animation-hash-stable-id"></a>
 
@@ -2506,7 +1387,7 @@ Append a new node to the registry's arena-backed insertion order list.
 animation_hash_stable_id :: proc(stable_id: uuid.Identifier) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L915)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1705)
 
  Generate the hash for a stable UUID value
 
@@ -2515,10 +1396,10 @@ animation_hash_stable_id :: proc(stable_id: uuid.Identifier) -> u64 {...}
 ### `animation_iterator_begin`
 
 ```odin
-animation_iterator_begin :: proc(ji: ^core.Euclid_Julia_Interface) -> core.Euclid_Julia_Animation_Iterator {...}
+animation_iterator_begin :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bridgemodel.Euclid_Julia_Animation_Iterator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L849)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1400)
 
 Create a forward-only iterator over the animation registry list.
 
@@ -2527,12 +1408,120 @@ Create a forward-only iterator over the animation registry list.
 ### `animation_iterator_next`
 
 ```odin
-animation_iterator_next :: proc(it: ^core.Euclid_Julia_Animation_Iterator) -> ^core.Euclid_Julia_Animation_Interface {...}
+animation_iterator_next :: proc(it: ^bridgemodel.Euclid_Julia_Animation_Iterator) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1414)
 
 Return the current iterator node and advance to the next registry entry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-completion-accepts-once"></a>
+
+### `animation_lifecycle_completion_accepts_once`
+
+```odin
+animation_lifecycle_completion_accepts_once :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L606)
+
+Verify a successful exact lifecycle completion is accepted and recycled once.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-completion-accepts-rollback"></a>
+
+### `animation_lifecycle_completion_accepts_rollback`
+
+```odin
+animation_lifecycle_completion_accepts_rollback :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L622)
+
+Verify rollback is a valid scalar outcome that still closes the transaction.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-completion-matches"></a>
+
+### `animation_lifecycle_completion_matches`
+
+```odin
+animation_lifecycle_completion_matches :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Lifecycle_Completed) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1880)
+
+Match one lifecycle completion to the exact completed transaction and active request.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-completion-rejects-stale-identity"></a>
+
+### `animation_lifecycle_completion_rejects_stale_identity`
+
+```odin
+animation_lifecycle_completion_rejects_stale_identity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L637)
+
+Verify stale lifecycle handles and echoed generations cannot recycle the slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-intent-matches"></a>
+
+### `animation_lifecycle_intent_matches`
+
+```odin
+animation_lifecycle_intent_matches :: proc(service: ^Julia_Runtime_Service, slot: ^bridgemodel.Animation_Lifecycle_Slot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L194)
+
+Verify frozen lifecycle intent still matches display-prepared authoritative state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-invocation-allowed"></a>
+
+### `animation_lifecycle_invocation_allowed`
+
+```odin
+animation_lifecycle_invocation_allowed :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, operation: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L323)
+
+Validate one lifecycle call and consume candidate-load failure injection.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-request-owns-slot"></a>
+
+### `animation_lifecycle_request_owns_slot`
+
+```odin
+animation_lifecycle_request_owns_slot :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Lifecycle_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L182)
+
+Verify one typed request owns the pending lifecycle transaction incarnation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-slot-reuse-advances-reservation-generation"></a>
+
+### `animation_lifecycle_slot_reuse_advances_reservation_generation`
+
+```odin
+animation_lifecycle_slot_reuse_advances_reservation_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L657)
+
+Verify exact completion recycling advances the next lifecycle slot incarnation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-slot-saturates-at-one"></a>
+
+### `animation_lifecycle_slot_saturates_at_one`
+
+```odin
+animation_lifecycle_slot_saturates_at_one :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L594)
+
+Verify the bounded lifecycle transaction rejects a second reservation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-animation-lifecycle-update-needed"></a>
 
@@ -2542,7 +1531,7 @@ Return the current iterator node and advance to the next registry entry.
 animation_lifecycle_update_needed :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L525)
 
 Return whether rare lifecycle work must quiesce asynchronous ticks.
 
@@ -2551,22 +1540,34 @@ Return whether rare lifecycle work must quiesce asynchronous ticks.
 ### `animation_link_child`
 
 ```odin
-animation_link_child :: proc(parent, child: ^core.Euclid_Julia_Animation_Interface) {...}
+animation_link_child :: proc(parent, child: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L873)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1428)
 
 Attach a child animation to its parent while preserving sibling order.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-link-child-ordered"></a>
+
+### `animation_link_child_ordered`
+
+```odin
+animation_link_child_ordered :: proc(parent, child: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1449)
+
+Insert one child by its validated sibling order without disturbing tree links.
 
 <a id="symbol-odin-odin-src-bridge-procedure-animation-lookup-allocate"></a>
 
 ### `animation_lookup_allocate`
 
 ```odin
-animation_lookup_allocate :: proc(ji: ^core.Euclid_Julia_Interface, new_capacity: int) -> []core.Euclid_Julia_Animation_Lookup_Entry {...}
+animation_lookup_allocate :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, new_capacity: int) -> []bridgemodel.Euclid_Julia_Animation_Lookup_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L962)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1752)
 
 Allocate a lookup table buffer from the registry arena.
 
@@ -2575,10 +1576,10 @@ Allocate a lookup table buffer from the registry arena.
 ### `animation_lookup_ensure_capacity`
 
 ```odin
-animation_lookup_ensure_capacity :: proc(ji: ^core.Euclid_Julia_Interface) -> bool {...}
+animation_lookup_ensure_capacity :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1044)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1834)
 
 Ensure the lookup table has enough free space for another inserted animation.
 
@@ -2587,10 +1588,10 @@ Ensure the lookup table has enough free space for another inserted animation.
 ### `animation_lookup_find`
 
 ```odin
-animation_lookup_find :: proc(ji: ^core.Euclid_Julia_Interface, stable_id: uuid.Identifier) -> ^core.Euclid_Julia_Animation_Interface {...}
+animation_lookup_find :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1887)
 
 Resolve a stable UUID to a registry node pointer.
 
@@ -2599,10 +1600,10 @@ Resolve a stable UUID to a registry node pointer.
 ### `animation_lookup_grow`
 
 ```odin
-animation_lookup_grow :: proc(ji: ^core.Euclid_Julia_Interface, new_capacity: int) -> bool {...}
+animation_lookup_grow :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, new_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L980)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1770)
 
 Grow and rehash the UUID lookup table into a larger arena allocation.
 
@@ -2611,10 +1612,10 @@ Grow and rehash the UUID lookup table into a larger arena allocation.
 ### `animation_lookup_insert`
 
 ```odin
-animation_lookup_insert :: proc(ji: ^core.Euclid_Julia_Interface, stable_id: uuid.Identifier, node: ^core.Euclid_Julia_Animation_Interface) -> bool {...}
+animation_lookup_insert :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1854)
 
 Insert a stable UUID to animation pointer mapping into the lookup table.
 
@@ -2623,12 +1624,132 @@ Insert a stable UUID to animation pointer mapping into the lookup table.
 ### `animation_lookup_probe`
 
 ```odin
-animation_lookup_probe :: proc(entries: []core.Euclid_Julia_Animation_Lookup_Entry, capacity: int, stable_id: uuid.Identifier, for_insert: bool) -> (: int, : bool) {...}
+animation_lookup_probe :: proc(entries: []bridgemodel.Euclid_Julia_Animation_Lookup_Entry, capacity: int, stable_id: uuid.Identifier, for_insert: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L930)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1720)
 
 Probe the UUID lookup table for an occupied match or an insertion slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-reload-update-needed"></a>
+
+### `animation_reload_update_needed`
+
+```odin
+animation_reload_update_needed :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L283)
+
+Report whether explicit or archive-driven reload work owns this lifecycle turn.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-retirement-emits-before-world-rewind"></a>
+
+### `animation_retirement_emits_before_world_rewind`
+
+```odin
+animation_retirement_emits_before_world_rewind :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L272)
+
+Verify retirement emits clear effects while animation geometry is still valid.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-storage-begin-generation"></a>
+
+### `animation_storage_begin_generation`
+
+```odin
+animation_storage_begin_generation :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store, generation: u64) -> animation_model.Animation_Memory_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage.odin#L27)
+
+Clear borrowers, reset shared memory once, then publish one generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-storage-destroy"></a>
+
+### `animation_storage_destroy`
+
+```odin
+animation_storage_destroy :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage.odin#L52)
+
+Detach all borrowers before destroying their shared animation memory.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-storage-init"></a>
+
+### `animation_storage_init`
+
+```odin
+animation_storage_init :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage.odin#L7)
+
+Initialize the shared owner and every generation-scoped borrower.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-commits-without-view-candidate"></a>
+
+### `animation_tick_commits_without_view_candidate`
+
+```odin
+animation_tick_commits_without_view_candidate :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L309)
+
+Verify a current scene batch commits without reserving presentation storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-completion-accepts-once"></a>
+
+### `animation_tick_completion_accepts_once`
+
+```odin
+animation_tick_completion_accepts_once :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L511)
+
+Verify exact completion identity clears the guard and a duplicate is rejected.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-completion-matches"></a>
+
+### `animation_tick_completion_matches`
+
+```odin
+animation_tick_completion_matches :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1837)
+
+Match one exact slot completion against the active request and current animation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-completion-owns-slot"></a>
+
+### `animation_tick_completion_owns_slot`
+
+```odin
+animation_tick_completion_owns_slot :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1821)
+
+Resolve whether one completion owns the exact worker-completed slot incarnation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-completion-rejects-stale-handles"></a>
+
+### `animation_tick_completion_rejects_stale_handles`
+
+```odin
+animation_tick_completion_rejects_stale_handles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L527)
+
+Verify invalid indices and stale slot or animation generations cannot complete a tick.
 
 <a id="symbol-odin-odin-src-bridge-procedure-animation-tick-matches-current"></a>
 
@@ -2638,7 +1759,7 @@ Probe the UUID lookup table for an occupied match or an insertion slot.
 animation_tick_matches_current :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L466)
 
 Match one result against current lifecycle generation and selection identity.
 This prevents callbacks started before reset, reload, or selection changes from mutating
@@ -2652,7 +1773,7 @@ the newly active canonical scene.
 animation_tick_reject_reason :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L439)
 
 Classify why one completed tick was not committed against canonical state.
 
@@ -2664,6 +1785,198 @@ Parameters:
 Returns:
 - reason: Stable rejection reason token for trace payload.
 
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-request-evidence"></a>
+
+### `animation_tick_request_evidence`
+
+```odin
+animation_tick_request_evidence :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: ^Julia_Event) -> evidence_trace.Event {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3966)
+
+Build one animation-tick completion event for the Julia channel handoff.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-tick-slot-reuse-advances-reservation-generation"></a>
+
+### `animation_tick_slot_reuse_advances_reservation_generation`
+
+```odin
+animation_tick_slot_reuse_advances_reservation_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L556)
+
+Verify recycling one fixed slot advances its reservation incarnation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-abi-preserves-destination-on-rejection"></a>
+
+### `animation_value_abi_preserves_destination_on_rejection`
+
+```odin
+animation_value_abi_preserves_destination_on_rejection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L101)
+
+Verify missing and mismatched reads never alter caller-owned destination bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-abi-reads-snapshot-and-newest-pending-write"></a>
+
+### `animation_value_abi_reads_snapshot_and_newest_pending_write`
+
+```odin
+animation_value_abi_reads_snapshot_and_newest_pending_write :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L135)
+
+Verify tick reads fall back to their snapshot and newest staged write.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-abi-rejects-malformed-calls"></a>
+
+### `animation_value_abi_rejects_malformed_calls`
+
+```odin
+animation_value_abi_rejects_malformed_calls :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L80)
+
+Verify malformed pointers, keys, schemas, and sizes return stable statuses.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-abi-round-trips-copied-bytes"></a>
+
+### `animation_value_abi_round_trips_copied_bytes`
+
+```odin
+animation_value_abi_round_trips_copied_bytes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L62)
+
+Verify copied ABI storage round-trips without retaining caller pointers.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-batch-commits-scene-and-typed-state"></a>
+
+### `animation_value_batch_commits_scene_and_typed_state`
+
+```odin
+animation_value_batch_commits_scene_and_typed_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L173)
+
+Verify one valid mixed batch publishes its scene command and typed write.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-batch-rejects-scene-with-invalid-typed-write"></a>
+
+### `animation_value_batch_rejects_scene_with_invalid_typed_write`
+
+```odin
+animation_value_batch_rejects_scene_with_invalid_typed_write :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L242)
+
+Verify malformed typed state preserves canonical scene state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-batch-rejects-typed-write-with-invalid-scene"></a>
+
+### `animation_value_batch_rejects_typed_write_with_invalid_scene`
+
+```odin
+animation_value_batch_rejects_typed_write_with_invalid_scene :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L210)
+
+Verify an invalid scene tail preserves canonical typed state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-bridge-status"></a>
+
+### `animation_value_bridge_status`
+
+```odin
+animation_value_bridge_status :: proc(status: animation_model.Animation_Value_Status) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L22)
+
+Convert a canonical animation-value result to its stable bridge status.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-identity"></a>
+
+### `animation_value_identity`
+
+```odin
+animation_value_identity :: proc(state: ^core.Euclid_General_State, identity_abi: Animation_Value_Abi_Identity) -> animation_model.Animation_Value_Identity {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L42)
+
+Build the canonical identity for the host's active animation generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-stale-tick-does-not-commit-typed-write"></a>
+
+### `animation_value_stale_tick_does_not_commit_typed_write`
+
+```odin
+animation_value_stale_tick_does_not_commit_typed_write :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L273)
+
+Verify runtime generation rejection prevents stale typed publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-test-entity"></a>
+
+### `animation_value_test_entity`
+
+```odin
+animation_value_test_entity :: proc(world: ^shapemodel.Shape_World, position: geometry.Vector3) -> shapemodel.Shape_Entity {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L50)
+
+Create one canonical transform entity for mixed transaction tests.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-test-stage-pending-writes"></a>
+
+### `animation_value_test_stage_pending_writes`
+
+```odin
+animation_value_test_stage_pending_writes :: proc(t: ^testing.T, state: ^core.Euclid_General_State, identity: Animation_Value_Abi_Identity) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L121)
+
+Verify tick reads fall back to their snapshot and newest staged write.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-test-state-create"></a>
+
+### `animation_value_test_state_create`
+
+```odin
+animation_value_test_state_create :: proc(generation: u64 = 1) -> ^core.Euclid_General_State {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L17)
+
+Allocate one generation-ready host state for copied value ABI tests.
+
+<a id="symbol-odin-odin-src-bridge-procedure-animation-value-test-state-destroy"></a>
+
+### `animation_value_test_state_destroy`
+
+```odin
+animation_value_test_state_destroy :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_values_test.odin#L41)
+
+Destroy one host state allocated for copied value ABI tests.
+
 <a id="symbol-odin-odin-src-bridge-procedure-append-scene-command"></a>
 
 ### `append_scene_command`
@@ -2672,47 +1985,23 @@ Returns:
 append_scene_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind) -> (: ^Scene_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L177)
 
 Reserve and initialize one command in the active bounded batch.
 Returns captured=true when capture mode handled the operation, including overflow.
 Overflow marks the whole batch invalid and deliberately suppresses direct mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-constraint-spec-identity"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-append-view-snapshot-record-payloads"></a>
 
-### `apply_constraint_spec_identity`
-
-```odin
-apply_constraint_spec_identity :: proc(constraint: ^core.Shapes_Constraint, spec_mask: i32, spec: Bridge_Constraint_Spec) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L55)
-
-Apply the selected constraint kind and host point, rejecting invalid selections.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-constraint-spec-links"></a>
-
-### `apply_constraint_spec_links`
+### `append_view_snapshot_record_payloads`
 
 ```odin
-apply_constraint_spec_links :: proc(constraint: ^core.Shapes_Constraint, spec_mask: i32, spec: Bridge_Constraint_Spec) -> i32 {...}
+append_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1461)
 
-Apply the selected dependency graph links and enablement flag.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-constraint-spec-response"></a>
-
-### `apply_constraint_spec_response`
-
-```odin
-apply_constraint_spec_response :: proc(constraint: ^core.Shapes_Constraint, spec_mask: i32, spec: Bridge_Constraint_Spec) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L76)
-
-Apply the selected unvalidated solver response scalars.
+Append every semantic payload family before any builder is sealed.
 
 <a id="symbol-odin-odin-src-bridge-procedure-apply-emit-flicker-particle"></a>
 
@@ -2722,7 +2011,7 @@ Apply the selected unvalidated solver response scalars.
 apply_emit_flicker_particle :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L621)
 
 Apply one emit-flicker-particle command and record its emission.
 
@@ -2734,105 +2023,9 @@ Apply one emit-flicker-particle command and record its emission.
 apply_emit_trailing_particle :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L621)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L615)
 
 Apply one emit-trailing-particle command and record its emission.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-hide-compass"></a>
-
-### `apply_hide_compass`
-
-```odin
-apply_hide_compass :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L558)
-
-Apply one hide-compass command and record its visibility-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-hide-pen"></a>
-
-### `apply_hide_pen`
-
-```odin
-apply_hide_pen :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L549)
-
-Apply one hide-pen command and record its visibility-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-hide-point"></a>
-
-### `apply_hide_point`
-
-```odin
-apply_hide_point :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L498)
-
-Apply one hide-point command and record its visibility-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-hide-point-batch"></a>
-
-### `apply_hide_point_batch`
-
-```odin
-apply_hide_point_batch :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L507)
-
-Apply one hide-point-batch command.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-lock-compass-joint1"></a>
-
-### `apply_lock_compass_joint1`
-
-```odin
-apply_lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L585)
-
-Apply one compass-joint1 lock command and record its joint-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-lock-compass-joint2"></a>
-
-### `apply_lock_compass_joint2`
-
-```odin
-apply_lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L594)
-
-Apply one compass-joint2 lock command and record its joint-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-lock-pen-joint1"></a>
-
-### `apply_lock_pen_joint1`
-
-```odin
-apply_lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L513)
-
-Apply one pen-joint1 lock command and record its joint-change event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-move-pen-joint2"></a>
-
-### `apply_move_pen_joint2`
-
-```odin
-apply_move_pen_joint2 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L522)
-
-Apply one pen-joint2 move command and record its joint-change event.
 
 <a id="symbol-odin-odin-src-bridge-procedure-apply-notify-animation-cycle-boundary"></a>
 
@@ -2842,153 +2035,225 @@ Apply one pen-joint2 move command and record its joint-change event.
 apply_notify_animation_cycle_boundary :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L637)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L627)
 
 Apply one animation-cycle-boundary notification command.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-animation-meta"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-cycloid-tool"></a>
 
-### `apply_set_animation_meta`
-
-```odin
-apply_set_animation_meta :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L603)
-
-Apply one set-animation-meta command.
-
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-compass-active"></a>
-
-### `apply_set_compass_active`
+### `apply_set_cycloid_tool`
 
 ```odin
-apply_set_compass_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_cycloid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L559)
 
-Apply one set-compass-active command and record its active-change event.
+Apply one validated complete permanent Cycloid-guide scalar mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-drawing-sound-enabled"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-cycloid-tool-line"></a>
 
-### `apply_set_drawing_sound_enabled`
+### `apply_set_cycloid_tool_line`
 
 ```odin
-apply_set_drawing_sound_enabled :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L553)
 
-Apply one set-drawing-sound-enabled command.
+Apply one validated atomic permanent-guide endpoint update.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-pen-active"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-cycloid-tool-parameter"></a>
 
-### `apply_set_pen_active`
+### `apply_set_cycloid_tool_parameter`
 
 ```odin
-apply_set_pen_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L568)
 
-Apply one set-pen-active command and record its active-change event.
+Apply one validated permanent Cycloid-guide rolling parameter update.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-point-brush"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-active-color"></a>
 
-### `apply_set_point_brush`
+### `apply_set_shape_active_color`
 
 ```odin
-apply_set_point_brush :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_active_color :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L485)
 
-Apply one set-point-brush command and record its style-change event.
+Apply one validated packed-entity active-color mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-point-color"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-active-feature"></a>
 
-### `apply_set_point_color`
+### `apply_set_shape_active_feature`
 
 ```odin
-apply_set_point_color :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_active_feature :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L580)
 
-Apply one set-point-color command and record its style-change event.
+Apply one validated packed-entity active-feature mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-point-offset"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-arc"></a>
 
-### `apply_set_point_offset`
+### `apply_set_shape_arc`
 
 ```odin
-apply_set_point_offset :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_arc :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L497)
 
-Apply one set-point-offset command and record its style-change event.
+Apply one validated complete arc mutation atomically.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-set-point-position"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-brush"></a>
 
-### `apply_set_point_position`
+### `apply_set_shape_brush`
 
 ```odin
-apply_set_point_position :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_brush :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L491)
 
-Apply one set-point-position command and record its position-change event.
+Apply one validated packed-entity brush mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-show-compass"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-color"></a>
 
-### `apply_show_compass`
+### `apply_set_shape_color`
 
 ```odin
-apply_show_compass :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_color :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L479)
 
-Apply one show-compass command and record its visibility-change event.
+Apply one validated packed-entity color mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-show-pen"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-cycloid"></a>
 
-### `apply_show_pen`
+### `apply_set_shape_cycloid`
 
 ```odin
-apply_show_pen :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_cycloid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L538)
 
-Apply one show-pen command and record its visibility-change event.
+Apply one validated complete Cycloid scalar mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-show-point"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-cycloid-frontier"></a>
 
-### `apply_show_point`
+### `apply_set_shape_cycloid_frontier`
 
 ```odin
-apply_show_point :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_cycloid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L489)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L547)
 
-Apply one show-point command and record its visibility-change event.
+Apply one validated Cycloid reveal-frontier mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-apply-simulate-drawing-sound"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-position"></a>
 
-### `apply_simulate_drawing_sound`
+### `apply_set_shape_position`
 
 ```odin
-apply_simulate_drawing_sound :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+apply_set_shape_position :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L615)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L459)
 
-Apply one simulate-drawing-sound command.
+Apply one validated packed-entity transform mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-trochoid"></a>
+
+### `apply_set_shape_trochoid`
+
+```odin
+apply_set_shape_trochoid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L507)
+
+Apply one validated complete trochoid mutation atomically.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-trochoid-frontier"></a>
+
+### `apply_set_shape_trochoid_frontier`
+
+```odin
+apply_set_shape_trochoid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L517)
+
+Apply one validated trochoid reveal-frontier mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-shape-visible"></a>
+
+### `apply_set_shape_visible`
+
+```odin
+apply_set_shape_visible :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L574)
+
+Apply one validated packed-entity visibility mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-tool-lock"></a>
+
+### `apply_set_tool_lock`
+
+```odin
+apply_set_tool_lock :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L472)
+
+Apply one packed tool snap-lock mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-tool-position"></a>
+
+### `apply_set_tool_position`
+
+```odin
+apply_set_tool_position :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L465)
+
+Apply one packed tool transform mutation with its owner-side effects.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-trochoid-tool"></a>
+
+### `apply_set_trochoid_tool`
+
+```odin
+apply_set_trochoid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L523)
+
+Apply one validated complete singleton-guide configuration.
+
+<a id="symbol-odin-odin-src-bridge-procedure-apply-set-trochoid-tool-parameter"></a>
+
+### `apply_set_trochoid_tool_parameter`
+
+```odin
+apply_set_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L532)
+
+Apply one validated singleton-guide rolling parameter.
 
 <a id="symbol-odin-odin-src-bridge-procedure-assert-julia-runtime-owner"></a>
 
@@ -2998,25 +2263,61 @@ Apply one simulate-drawing-sound command.
 assert_julia_runtime_owner :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2743)
 
 Assert that Julia work is executing on the persistent owner thread.
 Call this at externally reachable task boundaries before invoking Julia or Julia-backed helpers.
 
-<a id="symbol-odin-odin-src-bridge-procedure-asset-archive-mtime-current"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-asset-package-identity-current"></a>
 
-### `asset_archive_mtime_current`
+### `asset_package_identity_current`
 
 ```odin
-asset_archive_mtime_current :: proc(state: ^core.Euclid_General_State, archive_mtime: i64) -> bool {...}
+asset_package_identity_current :: proc(state: ^core.Euclid_General_State, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L637)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L929)
 
-Track the archive mtime and report whether it already matches the active state.
+Track package identity and report whether it already matches active state.
 
 Returns:
-- true when the archive mtime is unchanged (or just seeded), so no reload is needed.
+- true when package identity is unchanged (or just seeded).
+
+<a id="symbol-odin-odin-src-bridge-procedure-asset-reload-can-skip"></a>
+
+### `asset_reload_can_skip`
+
+```odin
+asset_reload_can_skip :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, force_reload: bool, package_identity: [32]byte) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L873)
+
+Report whether automatic reload work is already current or known to have failed.
+
+<a id="symbol-odin-odin-src-bridge-procedure-attach-julia-control-evidence"></a>
+
+### `attach_julia_control_evidence`
+
+```odin
+attach_julia_control_evidence :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: ^Julia_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3984)
+
+Attach one owner-recorded Julia completion event to its channel handoff.
+
+<a id="symbol-odin-odin-src-bridge-procedure-begin-julia-interface-reload"></a>
+
+### `begin_julia_interface_reload`
+
+```odin
+begin_julia_interface_reload :: proc(state: ^core.Euclid_General_State) -> (: ^Julia_Runtime_Service, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1068)
+
+Admit one reload transaction and publish its registering state.
 
 <a id="symbol-odin-odin-src-bridge-procedure-begin-scene-command-batch"></a>
 
@@ -3026,42 +2327,492 @@ Returns:
 begin_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L162)
 
 Reset and attach one worker-owned command batch for the current animation callback.
 The target remains active until end_scene_command_batch and must not outlive its slot.
 
-<a id="symbol-odin-odin-src-bridge-procedure-call-current-animation-get-view-text-direct"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-bind-julia-terminal-callbacks"></a>
 
-### `call_current_animation_get_view_text_direct`
-
-```odin
-call_current_animation_get_view_text_direct :: proc(state: ^core.Euclid_General_State) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L167)
-
-Call the active Julia view-text function from the Julia owner thread.
-
-<a id="symbol-odin-odin-src-bridge-procedure-call-current-animation-loop"></a>
-
-### `call_current_animation_loop`
+### `bind_julia_terminal_callbacks`
 
 ```odin
-call_current_animation_loop :: proc(state: ^core.Euclid_General_State, dt: f32) -> bool {...}
+bind_julia_terminal_callbacks :: proc(host: ^Julia_Runtime_Host) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3037)
 
-Execute the currently selected Julia animation loop callback for one simulation step.
+Construct and validate the rooted runtime host after native state exists.
 
-Parameters:
-- state: Global runtime state forwarded to the current animation loop.
-- dt: Step delta forwarded to the current animation loop.
+<a id="symbol-odin-odin-src-bridge-procedure-bind-julia-terminal-egress-callbacks"></a>
 
-Notes:
-- No-op when the current animation has no loop callback.
-- Julia exceptions are logged and ignored for this step.
+### `bind_julia_terminal_egress_callbacks`
+
+```odin
+bind_julia_terminal_egress_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3002)
+
+Bind Julia functions that expose Terminal results to the native host.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bind-julia-terminal-ingress-callbacks"></a>
+
+### `bind_julia_terminal_ingress_callbacks`
+
+```odin
+bind_julia_terminal_ingress_callbacks :: proc(host: ^Julia_Runtime_Host, main_module: ^julialib.jl_module_t) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2967)
+
+Bind Julia functions that accept native Terminal requests.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-constraint-abi-creates-direct-distance-target"></a>
+
+### `bridge_constraint_abi_creates_direct_distance_target`
+
+```odin
+bridge_constraint_abi_creates_direct_distance_target :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L328)
+
+Verify the constraint ABI stores direct packed endpoint targets.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-cycloid-endpoints"></a>
+
+### `bridge_cycloid_endpoints`
+
+```odin
+bridge_cycloid_endpoints :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity) -> (: Bridge_Cycloid_Line, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L229)
+
+Resolve one cycloid host's immutable endpoint references and current positions.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-cycloid-preserve-previous"></a>
+
+### `bridge_cycloid_preserve_previous`
+
+```odin
+bridge_cycloid_preserve_previous :: proc(current: ^shapemodel.Shape_Cycloid, previous: shapemodel.Shape_Cycloid) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L612)
+
+Restore the previous interpolation sample after replacing cycloid values.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-cycloid-tool-line"></a>
+
+### `bridge_cycloid_tool_line`
+
+```odin
+bridge_cycloid_tool_line :: proc(source: ^Bridge_Shape_Query_Source, state: ^core.Euclid_General_State) -> (: Bridge_Cycloid_Tool_Line, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L64)
+
+Resolve the permanent Cycloid tool's endpoint positions from one query source.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-cycloid-tool-value"></a>
+
+### `bridge_cycloid_tool_value`
+
+```odin
+bridge_cycloid_tool_value :: proc(geometry: shapemodel.Bridge_Cycloid_Tool_Geometry) -> shapemodel.Shape_Cycloid_Tool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L53)
+
+Convert one bridge description into canonical literal-line guide state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-cycloid-value"></a>
+
+### `bridge_cycloid_value`
+
+```odin
+bridge_cycloid_value :: proc(geometry: shapemodel.Bridge_Cycloid_Geometry) -> shapemodel.Shape_Cycloid {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L218)
+
+Convert one bridge cycloid description into canonical scalar state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-scene-batch-publishes-transactional-drawing-activity"></a>
+
+### `bridge_scene_batch_publishes_transactional_drawing_activity`
+
+```odin
+bridge_scene_batch_publishes_transactional_drawing_activity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L470)
+
+Verify accepted batches replace drawing activity and rejected batches clear it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-copies-cstring-unicode-labels"></a>
+
+### `bridge_shape_abi_copies_cstring_unicode_labels`
+
+```odin
+bridge_shape_abi_copies_cstring_unicode_labels :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L154)
+
+Verify null-terminated UTF-8 source is copied exactly and malformed bytes fail atomically.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-creates-circle-region"></a>
+
+### `bridge_shape_abi_creates_circle_region`
+
+```odin
+bridge_shape_abi_creates_circle_region :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L81)
+
+Verify the generic ABI preserves semantic operation and direct center identities.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-queries-arc-geometry-snapshot"></a>
+
+### `bridge_shape_abi_queries_arc_geometry_snapshot`
+
+```odin
+bridge_shape_abi_queries_arc_geometry_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L54)
+
+Verify arc queries return complete geometry and remain isolated by snapshots.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-reads-query-snapshot"></a>
+
+### `bridge_shape_abi_reads_query_snapshot`
+
+```odin
+bridge_shape_abi_reads_query_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L308)
+
+Verify worker queries remain isolated from later canonical component mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-rejects-stale-arc-generation"></a>
+
+### `bridge_shape_abi_rejects_stale_arc_generation`
+
+```odin
+bridge_shape_abi_rejects_stale_arc_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L106)
+
+Verify stale packed arc identities cannot query a reused animation slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-rejects-stale-generation"></a>
+
+### `bridge_shape_abi_rejects_stale_generation`
+
+```odin
+bridge_shape_abi_rejects_stale_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L179)
+
+Verify stale packed handles cannot resolve or mutate a reused animation slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-abi-round-trips-packed-line-handles"></a>
+
+### `bridge_shape_abi_round_trips_packed_line_handles`
+
+```odin
+bridge_shape_abi_round_trips_packed_line_handles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L32)
+
+Verify constructors return packed identities that resolve to direct world components.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-arc-mutation-is-atomic-at-scene-commit"></a>
+
+### `bridge_shape_arc_mutation_is_atomic_at_scene_commit`
+
+```odin
+bridge_shape_arc_mutation_is_atomic_at_scene_commit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L127)
+
+Verify a captured complete arc mutation becomes visible only at batch commit.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-batch-coalesces-hide-dust-kick"></a>
+
+### `bridge_shape_batch_coalesces_hide_dust_kick`
+
+```odin
+bridge_shape_batch_coalesces_hide_dust_kick :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L272)
+
+Verify one batch kick does not immediately age dust emitted by an earlier hide.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-entity-result"></a>
+
+### `bridge_shape_entity_result`
+
+```odin
+bridge_shape_entity_result :: proc(entity: shapemodel.Shape_Entity, status: shapemodel.Shape_World_Status) -> Bridge_Shape_Entity_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L92)
+
+Pack one standalone entity constructor result for ABI return.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-hide-emits-world-geometry-dust"></a>
+
+### `bridge_shape_hide_emits_world_geometry_dust`
+
+```odin
+bridge_shape_hide_emits_world_geometry_dust :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L202)
+
+Verify a deferred hide emits dust on display-thread commit before visibility clears.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-query-source"></a>
+
+### `bridge_shape_query_source`
+
+```odin
+bridge_shape_query_source :: proc(state: ^core.Euclid_General_State) -> (: Bridge_Shape_Query_Source, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L64)
+
+Select worker-owned projections during capture and canonical state otherwise.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-resolve"></a>
+
+### `bridge_shape_resolve`
+
+```odin
+bridge_shape_resolve :: proc(state: ^core.Euclid_General_State, packed: u64) -> (: shapemodel.Shape_Entity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L54)
+
+Decode and validate one packed entity against the authoritative registry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-reveal-queues-label-dust-contact"></a>
+
+### `bridge_shape_reveal_queues_label_dust_contact`
+
+```odin
+bridge_shape_reveal_queues_label_dust_contact :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L236)
+
+Verify a newly visible floor label queues one text-spanning dust contact.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-status"></a>
+
+### `bridge_shape_status`
+
+```odin
+bridge_shape_status :: proc(status: shapemodel.Shape_World_Status) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L31)
+
+Map canonical world outcomes to stable bridge status values.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-style"></a>
+
+### `bridge_shape_style`
+
+```odin
+bridge_shape_style :: proc(style: Bridge_Shape_Style) -> shapes.Shape_Style {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L87)
+
+Convert ABI presentation values into canonical world construction style.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-test-input"></a>
+
+### `bridge_shape_test_input`
+
+```odin
+bridge_shape_test_input :: proc(position: geometry.Vector3) -> Bridge_Positioned_Shape_Input {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L24)
+
+Return standard visible-test construction values.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-test-state"></a>
+
+### `bridge_shape_test_state`
+
+```odin
+bridge_shape_test_state :: proc(world: ^shapemodel.Shape_World) -> ^core.Euclid_General_State {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L15)
+
+Build one bridge state around caller-owned canonical world storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-shape-world"></a>
+
+### `bridge_shape_world`
+
+```odin
+bridge_shape_world :: proc(state: ^core.Euclid_General_State) -> ^shapemodel.Shape_World {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L45)
+
+Resolve the authoritative canonical world owned by one runtime state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-test-animation-storage-advances-all-borrowers"></a>
+
+### `bridge_test_animation_storage_advances_all_borrowers`
+
+```odin
+bridge_test_animation_storage_advances_all_borrowers :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage_test.odin#L10)
+
+Verify one owner transition resets all borrowers and the arena exactly once.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-tool-batch-rejects-full-contact-queue-transactionally"></a>
+
+### `bridge_tool_batch_rejects_full_contact_queue_transactionally`
+
+```odin
+bridge_tool_batch_rejects_full_contact_queue_transactionally :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L431)
+
+Verify queue-capacity preflight rejects a complete scene batch before mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-tool-moves-queue-ordered-compound-contacts"></a>
+
+### `bridge_tool_moves_queue_ordered_compound_contacts`
+
+```odin
+bridge_tool_moves_queue_ordered_compound_contacts :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L392)
+
+Verify committed compass moves retain ordered previous and current leg geometry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-tool-unlock-is-deferred-until-scene-commit"></a>
+
+### `bridge_tool_unlock_is_deferred_until_scene_commit`
+
+```odin
+bridge_tool_unlock_is_deferred_until_scene_commit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L352)
+
+Verify a captured tool unlock mutates its direct constraint only at commit.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-trochoid-preserve-previous"></a>
+
+### `bridge_trochoid_preserve_previous`
+
+```odin
+bridge_trochoid_preserve_previous :: proc(current: ^shapemodel.Shape_Trochoid, previous: shapemodel.Shape_Trochoid) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L529)
+
+Restore the previous interpolation sample after replacing trochoid values.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-trochoid-tool-preserve-previous"></a>
+
+### `bridge_trochoid_tool_preserve_previous`
+
+```odin
+bridge_trochoid_tool_preserve_previous :: proc(current: ^shapemodel.Shape_Trochoid_Tool, previous: shapemodel.Shape_Trochoid_Tool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L231)
+
+Restore the previous interpolation sample after replacing tool values.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-trochoid-tool-value"></a>
+
+### `bridge_trochoid_tool_value`
+
+```odin
+bridge_trochoid_tool_value :: proc(geometry: shapemodel.Bridge_Trochoid_Tool_Geometry) -> shapemodel.Shape_Trochoid_Tool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L39)
+
+Convert one bridge guide description into canonical tool state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-bridge-trochoid-value"></a>
+
+### `bridge_trochoid_value`
+
+```odin
+bridge_trochoid_value :: proc(geometry: shapemodel.Bridge_Trochoid_Geometry) -> shapemodel.Shape_Trochoid {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L204)
+
+Convert one bridge trochoid value into validated canonical state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-build-generated-view-snapshot-payloads"></a>
+
+### `build_generated_view_snapshot_payloads`
+
+```odin
+build_generated_view_snapshot_payloads :: proc(slot: ^View_Snapshot, staging: ^dynviewmodel.Dynview_System, presentation: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1380)
+
+Generate canonical presentation and semantic data into snapshot-owned storage.
+The completed slot contains self-owned copies of all populated spans and can be
+published without consulting Julia.
+
+<a id="symbol-odin-odin-src-bridge-procedure-build-view-snapshot-record-payloads"></a>
+
+### `build_view_snapshot_record_payloads`
+
+```odin
+build_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1436)
+
+Copy and seal all semantic record families as one complete snapshot candidate.
+
+<a id="symbol-odin-odin-src-bridge-procedure-build-view-snapshot-text-payloads"></a>
+
+### `build_view_snapshot_text_payloads`
+
+```odin
+build_view_snapshot_text_payloads :: proc(slot: ^View_Snapshot, presentation: string, command_text: []u8) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1411)
+
+Copy and seal canonical presentation and semantic text as one snapshot candidate.
 
 <a id="symbol-odin-odin-src-bridge-procedure-call-global-euclid-loop"></a>
 
@@ -3071,7 +2822,7 @@ Notes:
 call_global_euclid_loop :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L571)
 
 Execute the Julia global loop callback for one simulation step.
 
@@ -3090,33 +2841,33 @@ Notes:
 call_include_packaged_script :: proc(include_fn: ^julialib.jl_value_t, script_path: string, exit_on_failure: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L324)
 
 Call Main.include on the packaged Julia entry script path.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-active-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-call-julia-callback1"></a>
 
-### `capture_active_command`
-
-```odin
-capture_active_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, active: int, color: Bridge_Color) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L268)
-
-Capture tool activation state and its associated display color.
-
-<a id="symbol-odin-odin-src-bridge-procedure-capture-animation-meta-command"></a>
-
-### `capture_animation_meta_command`
+### `call_julia_callback1`
 
 ```odin
-capture_animation_meta_command :: proc(state: ^core.Euclid_General_State, position: int, metadata: f32) -> bool {...}
+call_julia_callback1 :: proc(state: ^core.Euclid_General_State, callback, argument: ^julialib.jl_value_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L51)
 
-Capture one indexed animation metadata write for ordered commit with scene changes.
+Invoke one Julia callback through the stack-preserving diagnostic boundary.
+
+<a id="symbol-odin-odin-src-bridge-procedure-call-julia-callback2"></a>
+
+### `call_julia_callback2`
+
+```odin
+call_julia_callback2 :: proc(state: ^core.Euclid_General_State, callback, first, second: ^julialib.jl_value_t) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L60)
+
+Invoke one two-argument Julia callback through the diagnostic boundary.
 
 <a id="symbol-odin-odin-src-bridge-procedure-capture-animation-query-snapshot"></a>
 
@@ -3126,206 +2877,167 @@ Capture one indexed animation metadata write for ordered commit with scene chang
 capture_animation_query_snapshot :: proc(state: ^core.Euclid_General_State, snapshot: ^Animation_Query_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L122)
 
 Copy the canonical values a Julia animation may query during one asynchronous tick.
 The snapshot remains worker-owned until that tick completes; callbacks must not read
-concurrently mutating point-system or animation metadata through another path.
-
-<a id="symbol-odin-odin-src-bridge-procedure-capture-flag-command"></a>
-
-### `capture_flag_command`
-
-```odin
-capture_flag_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, flag: bool) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L304)
-
-Capture a boolean-only scene command such as drawing-sound enablement.
-
-<a id="symbol-odin-odin-src-bridge-procedure-capture-hide-point-batch-command"></a>
-
-### `capture_hide_point_batch_command`
-
-```odin
-capture_hide_point_batch_command :: proc(state: ^core.Euclid_General_State, indices: [^]i32, count: i32) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L205)
-
-Copy a bounded point-index list into hide commands.
-Large batches are split into multiple commands so reset and tear-down paths do
-not invalidate the whole scene batch when they hide more points than the per-command
-point-index array can hold.
+concurrently mutating point-system or tool state through another path.
 
 <a id="symbol-odin-odin-src-bridge-procedure-capture-particle-command"></a>
 
 ### `capture_particle_command`
 
 ```odin
-capture_particle_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, position: core.Vector3, color: Bridge_Color) -> bool {...}
+capture_particle_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, position: Vector3, color: Bridge_Color) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L208)
 
 Capture one particle emission with the position and color observed by Julia.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-point-brush-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-capture-shape-command"></a>
 
-### `capture_point_brush_command`
-
-```odin
-capture_point_brush_command :: proc(state: ^core.Euclid_General_State, index: int, brush_size: f32) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L166)
-
-Capture a point brush-size mutation for later display-thread validation and commit.
-
-<a id="symbol-odin-odin-src-bridge-procedure-capture-point-color-command"></a>
-
-### `capture_point_color_command`
+### `capture_shape_command`
 
 ```odin
-capture_point_color_command :: proc(state: ^core.Euclid_General_State, index: int, color: Bridge_Color) -> bool {...}
+capture_shape_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, entity: u64) -> (: ^Scene_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L196)
 
-Capture a point-color mutation while preserving the bridge color payload exactly.
+Capture one packed-entity mutation for display-thread validation and commit.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-point-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-materializer-test-append"></a>
 
-### `capture_point_command`
+### `catalog_materializer_test_append`
 
 ```odin
-capture_point_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, index: int) -> bool {...}
+catalog_materializer_test_append :: proc(generation: ^content.Content_Generation, record: ^content.Catalog_Record, name, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L57)
 
-Capture a point-indexed command that carries no payload beyond its target index.
+Append one record's strings before storing its generation-local references.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-point-position-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-materializer-test-id"></a>
 
-### `capture_point_position_command`
+### `catalog_materializer_test_id`
 
 ```odin
-capture_point_position_command :: proc(state: ^core.Euclid_General_State, index: int, position: core.Vector3) -> bool {...}
+catalog_materializer_test_id :: proc(value: u8) -> uuid.Identifier {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L72)
 
-Capture a point-position mutation when an asynchronous scene batch is active.
+Return a distinct nonzero stable identity for one fixture record.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-point-scalar-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-materializer-test-snapshot"></a>
 
-### `capture_point_scalar_command`
+### `catalog_materializer_test_snapshot`
 
 ```odin
-capture_point_scalar_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, index: int, scalar: f32) -> bool {...}
+catalog_materializer_test_snapshot :: proc() -> ^content.Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L18)
 
-Capture a point-indexed scalar command such as a child offset mutation.
+Build a compact generation fixture with intentionally nonsequential child order.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-position-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-path-bytes-are-safe"></a>
 
-### `capture_position_command`
+### `catalog_path_bytes_are_safe`
 
 ```odin
-capture_position_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, position: core.Vector3) -> bool {...}
+catalog_path_bytes_are_safe :: proc(path: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1608)
 
-Capture a position payload for a tool movement or lock command.
+Reject paths that are absolute, noncanonical, or escape package content.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-position-flag-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-path-copy-test-call"></a>
 
-### `capture_position_flag_command`
+### `catalog_path_copy_test_call`
 
 ```odin
-capture_position_flag_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, position: core.Vector3, flag: bool) -> bool {...}
+catalog_path_copy_test_call :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier, destination: []u8, capacity: i32) -> (: i32, : Animation_Implementation_Path_Metadata) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L171)
 
-Capture a position and boolean option used by compass lock commands.
+Route a stable UUID through the C ABI with caller-owned bounded destination bytes.
 
-<a id="symbol-odin-odin-src-bridge-procedure-capture-scalar-command"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-path-copy-uses-materialized-registry"></a>
 
-### `capture_scalar_command`
+### `catalog_path_copy_uses_materialized_registry`
 
 ```odin
-capture_scalar_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, scalar: f32) -> bool {...}
+catalog_path_copy_uses_materialized_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L129)
 
-Capture a scalar-only scene command such as simulated drawing-sound intensity.
+Verify UUID lookup copies only bounded path bytes and reports Terminal explicitly.
 
-<a id="symbol-odin-odin-src-bridge-procedure-change-current-animation-loop"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-snapshot-materializer-rejects-invalid-topology"></a>
 
-### `change_current_animation_loop`
+### `catalog_snapshot_materializer_rejects_invalid_topology`
 
 ```odin
-change_current_animation_loop :: proc(state: ^core.Euclid_General_State, new_animation: ^core.Euclid_Julia_Animation_Interface) -> bool {...}
+catalog_snapshot_materializer_rejects_invalid_topology :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L186)
 
-Switch to a selected animation, cleaning previous state and initializing the new loop.
+Verify malformed snapshots fail closed and leave no partially published registry.
 
-Notes:
-- Clears animation-owned shapes data and tool visibility before initializing the target animation.
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-snapshot-materializes-native-registry"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-child-chain-tail"></a>
-
-### `child_chain_tail`
+### `catalog_snapshot_materializes_native_registry`
 
 ```odin
-child_chain_tail :: proc(state: ^core.Euclid_General_State, head: int, child: int) -> Child_Chain_Walk {...}
+catalog_snapshot_materializes_native_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L827)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L80)
 
-Walk a child chain to its tail, rejecting cycles, bad indices, and the child.
+Verify snapshot materialization preserves identity, paths, and both orderings.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- head: Index of the first child in the chain.
-- child: Child index that must not already appear in the chain.
+<a id="symbol-odin-odin-src-bridge-procedure-catalog-snapshot-preserves-materialized-registry"></a>
 
-Returns:
-- Walk result with the tail index, current child count, and a status that is
-  BRIDGE_STATUS_OK on a clean walk, otherwise BRIDGE_STATUS_INVALID_GRAPH.
-
-<a id="symbol-odin-odin-src-bridge-procedure-clean-current-animation"></a>
-
-### `clean_current_animation`
+### `catalog_snapshot_preserves_materialized_registry`
 
 ```odin
-clean_current_animation :: proc(state: ^core.Euclid_General_State) -> bool {...}
+catalog_snapshot_preserves_materialized_registry :: proc(t: ^testing.T, iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation, root: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L103)
 
-Run the clean callback on the current animation, reporting any Julia exception.
+Verify reset isolation, default selection, and registry cleanup.
 
 <a id="symbol-odin-odin-src-bridge-procedure-clean-julia-interface-instance"></a>
 
 ### `clean_julia_interface_instance`
 
 ```odin
-clean_julia_interface_instance :: proc(iface: ^core.Euclid_Julia_Interface) {...}
+clean_julia_interface_instance :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L183)
 
 Clear one interface registry while retaining its arena for reuse.
+
+<a id="symbol-odin-odin-src-bridge-procedure-clear-julia-egress-dispatch"></a>
+
+### `clear_julia_egress_dispatch`
+
+```odin
+clear_julia_egress_dispatch :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2022)
+
+Remove the normal-runtime destination and return any unclaimed startup content.
 
 <a id="symbol-odin-odin-src-bridge-procedure-clear-stale-published-view"></a>
 
@@ -3335,10 +3047,10 @@ Clear one interface registry while retaining its arena for reuse.
 clear_stale_published_view :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L721)
 
 Keep previous semantic commands from appearing under a new selection.
-The old slot and display staging are released together so fallback and semantic content
+The old slot and display staging are released together so presentation and semantic content
 cannot refer to different animations.
 
 <a id="symbol-odin-odin-src-bridge-procedure-coalesce-animation-tick"></a>
@@ -3349,24 +3061,59 @@ cannot refer to different animations.
 coalesce_animation_tick :: proc(service: ^Julia_Runtime_Service, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L273)
 
 Preserve bounded elapsed time while one replaceable tick is in flight.
 The cap prevents a delayed worker from replaying an unbounded simulation interval when
 it next accepts a tick.
 
-<a id="symbol-odin-odin-src-bridge-procedure-commit-pending-animation-reset"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-command-cycloid-line"></a>
 
-### `commit_pending_animation_reset`
+### `command_cycloid_line`
 
 ```odin
-commit_pending_animation_reset :: proc(state: ^core.Euclid_General_State) -> bool {...}
+command_cycloid_line :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, kind: shapemodel.Shape_Geometry_Kind) -> (: Command_Cycloid_Line, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L311)
 
-Commit a pending animation reset when the cooldown has elapsed.
-Returns false when the underlying reset fails.
+Resolve one canonical Cycloid host's current literal endpoint positions.
+
+<a id="symbol-odin-odin-src-bridge-procedure-commit-animation-reset-bookkeeping"></a>
+
+### `commit_animation_reset_bookkeeping`
+
+```odin
+commit_animation_reset_bookkeeping :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L549)
+
+Publish cooldown and evidence after one actor-owned native reset commits.
+
+<a id="symbol-odin-odin-src-bridge-procedure-commit-animation-selection"></a>
+
+### `commit_animation_selection`
+
+```odin
+commit_animation_selection :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L584)
+
+Publish the selected animation pointer and its next host-owned generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-commit-julia-runtime-generation"></a>
+
+### `commit_julia_runtime_generation`
+
+```odin
+commit_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service, generation: ^julialib.jl_value_t) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1013)
+
+Commit one validated candidate as the runtime host's active generation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-commit-scene-command-batch"></a>
 
@@ -3376,62 +3123,539 @@ Returns false when the underlying reset fails.
 commit_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L645)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L648)
 
 Validate and apply one completed batch in original callback order.
 This procedure runs on the display thread at the fixed-step boundary; commands may
 invoke canonical helpers that emit particles or update audio and tool state.
 
-<a id="symbol-odin-odin-src-bridge-procedure-connected-line-endpoints"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-alloc"></a>
 
-### `connected_line_endpoints`
+### `communication_link_alloc`
 
 ```odin
-connected_line_endpoints :: proc(state: ^core.Euclid_General_State, host_index: int) -> (point: Two_Points, ok: bool) {...}
+communication_link_alloc :: proc(link: ^bridgemodel.Communication_Link($T)) -> (: ^T, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L50)
 
-Resolve the two endpoint indices for a line host, validating both are in bounds.
+Allocate one zeroed envelope from the caller-owned link pool with explicit failure.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-alloc-bytes"></a>
+
+### `communication_link_alloc_bytes`
+
+```odin
+communication_link_alloc_bytes :: proc(link: ^bridgemodel.Communication_Link($T), count: int) -> (: []u8, : runtime.Allocator_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L57)
+
+Allocate exact nested bytes from the same producer-owned pool as an envelope.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-destroy"></a>
+
+### `communication_link_destroy`
+
+```odin
+communication_link_destroy :: proc(link: ^bridgemodel.Communication_Link($T)) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L42)
+
+Destroy one stopped link after every borrowed envelope has returned to its producer.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-drain-event-queue"></a>
+
+### `communication_link_drain_event_queue`
+
+```odin
+communication_link_drain_event_queue :: proc(t: ^testing.T, service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L829)
+
+Drain every queued event and return each borrowed envelope to its producer.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-drain-returns"></a>
+
+### `communication_link_drain_returns`
+
+```odin
+communication_link_drain_returns :: proc(link: ^bridgemodel.Communication_Link($T)) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L112)
+
+Reclaim every returned envelope on the producer thread and report the drained count.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-fill-event-queue"></a>
+
+### `communication_link_fill_event_queue`
+
+```odin
+communication_link_fill_event_queue :: proc(t: ^testing.T, service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L820)
+
+Fill the worker-owned outbound lane with fixed completion events.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-flush-pending-view-content"></a>
+
+### `communication_link_flush_pending_view_content`
+
+```odin
+communication_link_flush_pending_view_content :: proc(t: ^testing.T, service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L840)
+
+Flush one retained presentation after creating outbound capacity, then reclaim it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-free"></a>
+
+### `communication_link_free`
+
+```odin
+communication_link_free :: proc(link: ^bridgemodel.Communication_Link($T), message: ^T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L71)
+
+Reclaim one envelope that the producer has not transferred or has received back.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-free-bytes"></a>
+
+### `communication_link_free_bytes`
+
+```odin
+communication_link_free_bytes :: proc(link: ^bridgemodel.Communication_Link($T), bytes: []u8) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L65)
+
+Reclaim nested bytes allocated from one producer-owned link pool.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-init"></a>
+
+### `communication_link_init`
+
+```odin
+communication_link_init :: proc(link: ^bridgemodel.Communication_Link($T), channel_capacity: int, pool_size: int, allocator := context.allocator) -> runtime.Allocator_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L10)
+
+Initialize fixed TLSF backing and equally bounded outbound and return channels.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-recv"></a>
+
+### `communication_link_recv`
+
+```odin
+communication_link_recv :: proc(link: ^bridgemodel.Communication_Link($T)) -> (: ^T, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L88)
+
+Wait for one outbound envelope, returning false only when the channel is closed.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-reports-allocation-failure"></a>
+
+### `communication_link_reports_allocation_failure`
+
+```odin
+communication_link_reports_allocation_failure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L321)
+
+Verify pool exhaustion is observable without an ambient allocator fallback.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-return"></a>
+
+### `communication_link_return`
+
+```odin
+communication_link_return :: proc(link: ^bridgemodel.Communication_Link($T), message: ^T) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L100)
+
+Return one consumed envelope to its producer, waiting for bounded return capacity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-round-trip-and-saturation"></a>
+
+### `communication_link_round_trip_and_saturation`
+
+```odin
+communication_link_round_trip_and_saturation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L288)
+
+Verify bounded transfer preserves pointer identity and producer-side reclamation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-send"></a>
+
+### `communication_link_send`
+
+```odin
+communication_link_send :: proc(link: ^bridgemodel.Communication_Link($T), message: ^T) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L82)
+
+Transfer one producer-owned envelope, waiting for bounded outbound capacity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-collect-egress"></a>
+
+### `communication_link_test_collect_egress`
+
+```odin
+communication_link_test_collect_egress :: proc(user_data: rawptr, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L30)
+
+Retain routed test envelopes in arrival order for ownership assertions.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-expect-control-families"></a>
+
+### `communication_link_test_expect_control_families`
+
+```odin
+communication_link_test_expect_control_families :: proc(t: ^testing.T, service: ^Julia_Runtime_Service, expected_state: ^core.Euclid_General_State, tick_handle: bridgemodel.Animation_Tick_Slot_Handle, lifecycle_handle: bridgemodel.Animation_Lifecycle_Slot_Handle) {...}
+```
+
+Receive and validate the five non-shutdown typed control families.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-prepare-lifecycle-completion"></a>
+
+### `communication_link_test_prepare_lifecycle_completion`
+
+```odin
+communication_link_test_prepare_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, succeeded: bool) -> bridgemodel.Animation_Lifecycle_Completed {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L572)
+
+Initialize one completed lifecycle slot and its active transport correlation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-prepare-tick-completion"></a>
+
+### `communication_link_test_prepare_tick_completion`
+
+```odin
+communication_link_test_prepare_tick_completion :: proc(service: ^Julia_Runtime_Service) -> bridgemodel.Animation_Tick_Completed {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L489)
+
+Initialize one complete tick slot and its active transport correlation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-send-invoke-completion"></a>
+
+### `communication_link_test_send_invoke_completion`
+
+```odin
+communication_link_test_send_invoke_completion :: proc(service: ^Julia_Runtime_Service, request_id: u64) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L40)
+
+Publish one typed content completion through the worker-owned transport helper.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-service"></a>
+
+### `communication_link_test_service`
+
+```odin
+communication_link_test_service :: proc(t: ^testing.T) -> ^Julia_Runtime_Service {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L91)
+
+Allocate a service with initialized links and no worker-owned runtime state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-test-service-destroy"></a>
+
+### `communication_link_test_service_destroy`
+
+```odin
+communication_link_test_service_destroy :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L101)
+
+Destroy one link-only service after its producer-side return queues are drained.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-try-recv"></a>
+
+### `communication_link_try_recv`
+
+```odin
+communication_link_try_recv :: proc(link: ^bridgemodel.Communication_Link($T)) -> (: ^T, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L94)
+
+Try to borrow one outbound envelope without blocking the receiver.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-try-send"></a>
+
+### `communication_link_try_send`
+
+```odin
+communication_link_try_send :: proc(link: ^bridgemodel.Communication_Link($T), message: ^T) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L76)
+
+Try to transfer one producer-owned envelope without blocking on outbound capacity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-communication-link-try-take-return"></a>
+
+### `communication_link_try_take_return`
+
+```odin
+communication_link_try_take_return :: proc(link: ^bridgemodel.Communication_Link($T)) -> (: ^T, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link.odin#L106)
+
+Borrow one returned envelope for producer-specific nested destruction.
+
+<a id="symbol-odin-odin-src-bridge-procedure-complete-actor-animation-lifecycle"></a>
+
+### `complete_actor_animation_lifecycle`
+
+```odin
+complete_actor_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: u64, operation, status: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L307)
+
+Complete one supervisor lifecycle status, including the native reset barrier.
+
+<a id="symbol-odin-odin-src-bridge-procedure-complete-animation-lifecycle-slot"></a>
+
+### `complete_animation_lifecycle_slot`
+
+```odin
+complete_animation_lifecycle_slot :: proc(slot: ^bridgemodel.Animation_Lifecycle_Slot, succeeded: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L213)
+
+Publish one lifecycle outcome and release the worker-owned slot for handoff.
+
+<a id="symbol-odin-odin-src-bridge-procedure-configure-julia-egress-dispatch"></a>
+
+### `configure_julia_egress_dispatch`
+
+```odin
+configure_julia_egress_dispatch :: proc(service: ^Julia_Runtime_Service, dispatch: bridgemodel.Julia_Egress_Dispatch_Proc, user_data: rawptr) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2006)
+
+Install the sole normal-runtime non-event destination and route startup content.
+
+<a id="symbol-odin-odin-src-bridge-procedure-constraint-movement"></a>
+
+### `constraint_movement`
+
+```odin
+constraint_movement :: proc(movement: i32) -> (: shapemodel.Shape_Constraint_Movement_Policy, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L16)
+
+Decode one bridge movement policy after validating its enum range.
+
+<a id="symbol-odin-odin-src-bridge-procedure-constraint-target"></a>
+
+### `constraint_target`
+
+```odin
+constraint_target :: proc(state: ^core.Euclid_General_State, packed: u64) -> (: shapemodel.Shape_Entity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L9)
+
+Resolve one packed direct constraint target against the canonical world.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-allocate-nodes"></a>
+
+### `content_generation_allocate_nodes`
+
+```odin
+content_generation_allocate_nodes :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1631)
+
+Allocate registry-owned names and paths; prepared UI draws retain these beyond
+the SQLite read and content borrow. Interface retirement releases the copies.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-ancestor-chain-is-valid"></a>
+
+### `content_generation_ancestor_chain_is_valid`
+
+```odin
+content_generation_ancestor_chain_is_valid :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1572)
+
+Verify every parent exists and the row's ancestor chain is acyclic.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-link-parents"></a>
+
+### `content_generation_link_parents`
+
+```odin
+content_generation_link_parents :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1666)
+
+Resolve parent UUIDs only after all nodes and lookup entries exist.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-materialize"></a>
+
+### `content_generation_materialize`
+
+```odin
+content_generation_materialize :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1476)
+
+Materialize a validated catalogue generation into an empty native registry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-record-index"></a>
+
+### `content_generation_record_index`
+
+```odin
+content_generation_record_index :: proc(snapshot: ^content.Content_Generation, stable_id: uuid.Identifier) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1597)
+
+Find one stable identity in fixed generation storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-record-is-unique"></a>
+
+### `content_generation_record_is_unique`
+
+```odin
+content_generation_record_is_unique :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1556)
+
+Reject duplicate identities or sibling positions under the same parent.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-record-is-valid"></a>
+
+### `content_generation_record_is_valid`
+
+```odin
+content_generation_record_is_valid :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1514)
+
+Validate one bounded row and its ancestor chain before registry allocation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-record-text-is-valid"></a>
+
+### `content_generation_record_text_is_valid`
+
+```odin
+content_generation_record_text_is_valid :: proc(snapshot: ^content.Content_Generation, record: ^content.Catalog_Record) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1527)
+
+Validate bounded generation strings and their node-kind-specific path contract.
+
+<a id="symbol-odin-odin-src-bridge-procedure-content-generation-shape-is-valid"></a>
+
+### `content_generation_shape_is_valid`
+
+```odin
+content_generation_shape_is_valid :: proc(snapshot: ^content.Content_Generation) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1494)
+
+Validate generation bounds, identity uniqueness, paths, and parent topology.
+
+<a id="symbol-odin-odin-src-bridge-procedure-create-angle-constraint"></a>
+
+### `create_angle_constraint`
+
+```odin
+create_angle_constraint :: proc(state: ^core.Euclid_General_State, kind: shapemodel.Shape_Constraint_Kind, input: Bridge_Angle_Constraint_Input) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L111)
+
+Validate and append one direct-target angle constraint.
+
+<a id="symbol-odin-odin-src-bridge-procedure-create-julia-interface-reload-candidate"></a>
+
+### `create_julia_interface_reload_candidate`
+
+```odin
+create_julia_interface_reload_candidate :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) -> ^julialib.jl_value_t {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1082)
+
+Construct one rooted reload candidate and publish construction failure.
+
+<a id="symbol-odin-odin-src-bridge-procedure-create-julia-runtime-generation"></a>
+
+### `create_julia_runtime_generation`
+
+```odin
+create_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service) -> ^julialib.jl_value_t {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L984)
+
+Construct one generation into a caller-rooted Julia value slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-create-julia-runtime-host"></a>
+
+### `create_julia_runtime_host`
+
+```odin
+create_julia_runtime_host :: proc(state: ^core.Euclid_General_State, asset_config: ^files.Asset_Root_Config = nil) -> ^julialib.jl_value_t {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2915)
+
+Construct the Julia-defined runtime host after the stable script is loaded.
 
 Returns:
-- p1, p2: Endpoint point indices (only valid when ok is true).
-- ok: true when the host is a line with two in-bounds endpoint children.
-
-<a id="symbol-odin-odin-src-bridge-procedure-constraint-view-invalid"></a>
-
-### `constraint_view_invalid`
-
-```odin
-constraint_view_invalid :: proc() -> Bridge_Constraint_View {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L38)
-
-Build an invalid/sentinel constraint view result for failed lookups.
-
-<a id="symbol-odin-odin-src-bridge-procedure-copy-view-snapshot-to-runtime"></a>
-
-### `copy_view_snapshot_to_runtime`
-
-```odin
-copy_view_snapshot_to_runtime :: proc(slot: ^View_Snapshot, runtime: ^core.Dynview_System) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L535)
-
-Install populated semantic spans and invalidate display compilation caches.
-The display thread recompiles and lays out the imported revision before drawing it.
+- The unrooted host value, which the caller must root before another Julia allocation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-create-julia-runtime-service"></a>
 
 ### `create_julia_runtime_service`
 
 ```odin
-create_julia_runtime_service :: proc() -> (: ^Julia_Runtime_Service, : runtime.Allocator_Error) {...}
+create_julia_runtime_service :: proc(profile_path: string = "", asset_config: ^files.Asset_Root_Config = nil) -> (: ^Julia_Runtime_Service, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1683)
 
 Create the bounded channels, staging storage, and persistent Julia owner worker.
 On partial failure, resources are released in reverse construction order. The caller owns
@@ -3445,7 +3669,7 @@ the returned service and must stop Julia before destroy_julia_runtime_service.
 current_animation_generation :: proc(state: ^core.Euclid_General_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L541)
 
 Read the current animation generation from the runtime service (0 when absent).
 
@@ -3457,20 +3681,80 @@ Read the current animation generation from the runtime service (0 when absent).
 current_view_snapshot_text :: proc(state: ^core.Euclid_General_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1159)
 
-Return fallback text only when it belongs to the active animation.
+Return canonical presentation text only when it belongs to the active animation.
 The returned string aliases service-owned published slot storage until replacement.
+
+<a id="symbol-odin-odin-src-bridge-procedure-decode-julia-animation-control"></a>
+
+### `decode_julia_animation_control`
+
+```odin
+decode_julia_animation_control :: proc(message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Decoded_Control, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3293)
+
+Decode one animation control into a bridge-private compatibility request.
+
+<a id="symbol-odin-odin-src-bridge-procedure-decode-julia-completion"></a>
+
+### `decode_julia_completion`
+
+```odin
+decode_julia_completion :: proc(message: ^bridgemodel.Julia_Host_Egress) -> (: Julia_Event, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1799)
+
+Normalize one typed completion envelope for display-owned metadata handling.
+
+<a id="symbol-odin-odin-src-bridge-procedure-decode-julia-control"></a>
+
+### `decode_julia_control`
+
+```odin
+decode_julia_control :: proc(message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Decoded_Control, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3313)
+
+Decode one runtime or harness control into a bridge-private execution record.
+
+<a id="symbol-odin-odin-src-bridge-procedure-destroy-julia-egress-message"></a>
+
+### `destroy_julia_egress_message`
+
+```odin
+destroy_julia_egress_message :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2035)
+
+Destroy one Julia-owned egress envelope and any nested pool allocation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-destroy-julia-ingress-message"></a>
+
+### `destroy_julia_ingress_message`
+
+```odin
+destroy_julia_ingress_message :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Ingress) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1745)
+
+Release nested display-owned storage from one ingress envelope.
 
 <a id="symbol-odin-odin-src-bridge-procedure-destroy-julia-interface-instance"></a>
 
 ### `destroy_julia_interface_instance`
 
 ```odin
-destroy_julia_interface_instance :: proc(iface: ^core.Euclid_Julia_Interface) {...}
+destroy_julia_interface_instance :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L219)
 
 Destroy registry allocations owned by one retired interface generation.
 
@@ -3482,7 +3766,7 @@ Destroy registry allocations owned by one retired interface generation.
 destroy_julia_interface_resources :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L207)
 
 Destroy Julia interface arena resources prior to freeing the interface struct.
 
@@ -3497,369 +3781,864 @@ Parameters:
 destroy_julia_runtime_service :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2869)
 
 Join the stopped worker and release service-owned channels and staging storage.
 The shutdown request must already have completed; destroying a live worker would violate
 Julia ownership and may leave queued payloads unprocessed.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dispatch-julia-request"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-diagnostic-occurrence-should-log"></a>
 
-### `dispatch_julia_request`
-
-```odin
-dispatch_julia_request :: proc(service: ^Julia_Runtime_Service, request: Julia_Request, event: ^Julia_Event) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L845)
-
-Execute one worker request, filling its completion event.
-
-Returns:
-- true when the request is Shutdown and the worker must exit after sending the event.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-append-math-text-payloads"></a>
-
-### `dynview_append_math_text_payloads`
+### `diagnostic_occurrence_should_log`
 
 ```odin
-dynview_append_math_text_payloads :: proc(runtime: ^core.Dynview_System, plain_text, text_blob: cstring) -> Dynview_Math_Text_Payloads {...}
+diagnostic_occurrence_should_log :: proc(count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1721)
 
-Append the plain-text and shared blob payloads, returning both spans.
+Report whether one cumulative occurrence count is a power of two.
+This bounds repeated diagnostics while retaining increasing pressure visibility.
+
+<a id="symbol-odin-odin-src-bridge-procedure-discard-julia-runtime-generation"></a>
+
+### `discard_julia_runtime_generation`
+
+```odin
+discard_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1055)
+
+Retire the runtime host's uncommitted candidate after rollback.
+
+<a id="symbol-odin-odin-src-bridge-procedure-drain-julia-egress"></a>
+
+### `drain_julia_egress`
+
+```odin
+drain_julia_egress :: proc(service: ^Julia_Runtime_Service) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1993)
+
+Drain every currently available egress envelope through the registered router.
+
+<a id="symbol-odin-odin-src-bridge-procedure-drain-julia-egress-returns"></a>
+
+### `drain_julia_egress_returns`
+
+```odin
+drain_julia_egress_returns :: proc(service: ^Julia_Runtime_Service) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2054)
+
+Reclaim returned Julia egress envelopes on their producer thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-drain-julia-ingress-returns"></a>
+
+### `drain_julia_ingress_returns`
+
+```odin
+drain_julia_ingress_returns :: proc(service: ^Julia_Runtime_Service) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1767)
+
+Reclaim returned display ingress envelopes on the display producer thread.
 
 <a id="symbol-odin-odin-src-bridge-procedure-dynview-append-text-payload"></a>
 
 ### `dynview_append_text_payload`
 
 ```odin
-dynview_append_text_payload :: proc(runtime: ^core.Dynview_System, text: string, offset_out, count_out: ^int) -> i32 {...}
+dynview_append_text_payload :: proc(runtime: ^dynviewmodel.Dynview_System, text: string, offset_out, count_out: ^int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_runtime.odin#L32)
 
-Append text bytes into dynview payload storage and return payload span.
-
-Parameters:
-- text: Text payload to append to the shared dynview byte buffer.
-- offset_out: Receives start offset of appended bytes.
-- count_out: Receives appended byte count.
-
-Returns:
-- BRIDGE_STATUS_OK when payload is appended.
-- BRIDGE_STATUS_OUT_OF_CAPACITY when byte buffer has insufficient space.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-commit-math-block"></a>
-
-### `dynview_commit_math_block`
-
-```odin
-dynview_commit_math_block :: proc(runtime: ^core.Dynview_System, buffer: ^core.Dynview_Command_Buffer, program_ids: [2]int, input: Dynview_Math_Block_Input, payloads: Dynview_Math_Text_Payloads) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L489)
-
-Mark an imported math program valid and emit its math block command.
-
-Parameters:
-- runtime: Active dynview runtime owning the compile cache.
-- buffer: Command buffer receiving the emitted math block command.
-- program_ids: Imported program id and the next child program id.
-- input: Op payload descriptor carrying the block style id.
-- payloads: Resolved plain-text and blob spans backing the program.
-
-Returns:
-- BRIDGE_STATUS_OK when the command is emitted.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-count-recursive-math-capacity"></a>
-
-### `dynview_count_recursive_math_capacity`
-
-```odin
-dynview_count_recursive_math_capacity :: proc(ops: [^]Bridge_Dynview_Math_Op, op_count: int) -> (extra_programs: int, extra_commands: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L448)
-
-Count the extra math programs and commands needed by recursive ops.
-
-Notes:
-- Recursive math nodes reserve additional program and command slots based on
-  their child structure so the compile cache can be sized up front.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-emit-math-block"></a>
-
-### `dynview_emit_math_block`
-
-```odin
-dynview_emit_math_block :: proc(runtime: ^core.Dynview_System, buffer: ^core.Dynview_Command_Buffer, input: Dynview_Math_Block_Input, payloads: Dynview_Math_Text_Payloads) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L443)
-
-Import a math op program into the compile cache and emit the math block command.
-
-Parameters:
-- runtime: Active dynview runtime owning the compile cache.
-- buffer: Command buffer receiving the emitted math block command.
-- input: Flat op payload, op counts, and style id for the block.
-- payloads: Resolved plain-text and blob spans backing the program.
-
-Returns:
-- BRIDGE_STATUS_OK when the program is imported and the command is emitted.
+Append text to bounded Dynview staging and return its span.
 
 <a id="symbol-odin-odin-src-bridge-procedure-dynview-fail"></a>
 
 ### `dynview_fail`
 
 ```odin
-dynview_fail :: proc(runtime: ^core.Dynview_System, code: i32) -> i32 {...}
+dynview_fail :: proc(runtime: ^dynviewmodel.Dynview_System, code: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_runtime.odin#L6)
 
-Mark dynview stream state as failed and lock compile cache into invalid state.
+Mark the current Dynview stream and compile cache invalid.
 
-Notes:
-- Preserves the first encountered error code for diagnostic stability.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-import-checkpoint"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-import-child-program"></a>
-
-### `dynview_import_child_program`
+### `dynview_math_import_checkpoint`
 
 ```odin
-dynview_import_child_program :: proc(ctx: Dynview_Import_Context, direct_count: int) -> (program_id: i32, status: i32) {...}
+dynview_math_import_checkpoint :: proc(runtime: ^dynviewmodel.Dynview_System) -> Dynview_Math_Import_Checkpoint {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L495)
 
-Import one recursive child program into the dynview compile cache.
+Capture mutable counters touched by one native math import transaction.
 
-Notes:
-- The helper reserves the next available program id and reuses the shared
-  recursive importer to pull the requested subtree into the cache.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-import-rollback"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-import-fraction-children"></a>
-
-### `dynview_import_fraction_children`
+### `dynview_math_import_rollback`
 
 ```odin
-dynview_import_fraction_children :: proc(ctx: Dynview_Import_Context, op: Bridge_Dynview_Math_Op) -> Dynview_Imported_Children {...}
+dynview_math_import_rollback :: proc(runtime: ^dynviewmodel.Dynview_System, checkpoint: Dynview_Math_Import_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L512)
 
-Import the numerator and denominator subprograms for a fraction op.
+Restore mutable counters after a rejected math import.
 
-Notes:
-- The fraction branches are imported from the same flat bridge stream.
-- The helper advances the shared cursor and program allocation state for both
-  children before returning the assigned program ids.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-accent-mode-code"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-import-math-program-from-ops"></a>
-
-### `dynview_import_math_program_from_ops`
+### `dynview_native_accent_mode_code`
 
 ```odin
-dynview_import_math_program_from_ops :: proc(ctx: Dynview_Import_Context, direct_count: int, program_id: int) -> i32 {...}
+dynview_native_accent_mode_code :: proc(op: ^dynparse.Tex_Math_Op) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L752)
 
-Import one math program from the flat bridge op stream.
+Convert an accent or left-delimiter mode without conflating their enums.
 
-Notes:
-- The helper reserves command slots for the requested subtree size and then
-  walks the bridge ops into the dynview compile cache.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-apply-program-ids"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-import-one-op"></a>
-
-### `dynview_import_one_op`
+### `dynview_native_apply_program_ids`
 
 ```odin
-dynview_import_one_op :: proc(ctx: Dynview_Import_Context, validated: Dynview_Validated_Op, command_slot: int) -> i32 {...}
+dynview_native_apply_program_ids :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op, command: ^dynviewmodel.Dynview_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L733)
 
-Import a single math op into one reserved command slot.
+Translate semantic child roles into the renderer's command program slots.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-import-op-children"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-apply-spans"></a>
 
-### `dynview_import_op_children`
+### `dynview_native_apply_spans`
 
 ```odin
-dynview_import_op_children :: proc(ctx: Dynview_Import_Context, command_kind: core.Dynview_Command_Kind, op: Bridge_Dynview_Math_Op) -> Dynview_Imported_Children {...}
+dynview_native_apply_spans :: proc(command: ^dynviewmodel.Dynview_Command, op: ^dynparse.Tex_Math_Op, blob_offset: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L885)
 
-Resolve the child program ids for one recursive math op.
+Rewrite all semantic text spans against the copied staging text base.
 
-Notes:
-- Child-bearing kinds import their subprograms from the shared flat stream;
-  leaf kinds keep their incoming child id and a zero secondary id.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-circle-document-compiles"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-inline-atom-target"></a>
-
-### `dynview_inline_atom_target`
+### `dynview_native_circle_document_compiles`
 
 ```odin
-dynview_inline_atom_target :: proc(state: ^core.Euclid_General_State) -> Dynview_Inline_Target {...}
+dynview_native_circle_document_compiles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L558)
 
-Resolve the runtime and command buffer for an inline atom emission.
+Verify authored inline shapes survive native document import and compilation.
 
-Returns:
-- Target with status set on failure; a nil buffer means the runtime is
-  disabled and the caller should return BRIDGE_STATUS_OK.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-command"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-block-args-valid"></a>
-
-### `dynview_math_block_args_valid`
+### `dynview_native_command`
 
 ```odin
-dynview_math_block_args_valid :: proc(plain_text: cstring, ops: [^]Bridge_Dynview_Math_Op, op_count: i32, top_level_op_count: i32, text_blob: cstring) -> bool {...}
+dynview_native_command :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op) -> (: dynviewmodel.Dynview_Command, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L699)
 
-Report whether the math-block arguments are non-nil and non-empty.
+Convert one parser operation and rewrite all references to staging indices.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-capacity-available"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-command-kind"></a>
 
-### `dynview_math_capacity_available`
+### `dynview_native_command_kind`
 
 ```odin
-dynview_math_capacity_available :: proc(cache: ^core.Dynview_Compile_Cache, ops: [^]Bridge_Dynview_Math_Op, op_count: int) -> bool {...}
+dynview_native_command_kind :: proc(kind: dynparse.Tex_Math_Op_Kind) -> (: dynviewmodel.Dynview_Command_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-dynview.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L773)
 
-Report whether the compile cache can hold the whole recursive math payload.
+Map parser operation kinds to established compile-cache command kinds.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-command-from-op"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-copy-document-text"></a>
 
-### `dynview_math_command_from_op`
+### `dynview_native_copy_document_text`
 
 ```odin
-dynview_math_command_from_op :: proc(op: Bridge_Dynview_Math_Op, command_kind: core.Dynview_Command_Kind, block_id: i32, children: Dynview_Imported_Children, blob_offset: int) -> core.Dynview_Command {...}
+dynview_native_copy_document_text :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L303)
 
-Build the compiled dynview command record for one imported math op.
+Copy exact source and semantic text into staging-owned document bytes.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-command-kind-from-bridge"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-default-table"></a>
 
-### `dynview_math_command_kind_from_bridge`
+### `dynview_native_default_table`
 
 ```odin
-dynview_math_command_kind_from_bridge :: proc(kind: i32) -> (: core.Dynview_Command_Kind, : bool) {...}
+dynview_native_default_table :: proc(document: ^dyncore.Dynview_Document, op: ^dynparse.Tex_Math_Op) -> dynviewmodel.Dynview_Math_Table_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L854)
 
-Convert a bridge math-op kind into the matching dynview command kind.
+Build default centered matrix metadata from retained decimal dimensions.
 
-Notes:
-- Unsupported bridge kinds fall back to a text run so the importer can keep
-  making progress instead of failing the whole program.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-block"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-math-op-spans-valid"></a>
-
-### `dynview_math_op_spans_valid`
+### `dynview_native_document_block`
 
 ```odin
-dynview_math_op_spans_valid :: proc(op: Bridge_Dynview_Math_Op, blob_count: int) -> bool {...}
+dynview_native_document_block :: proc(block: dynparse.Tex_Document_Block, document: ^dyncore.Dynview_Document, source_base, inline_base, display_row_base: int) -> (: dynviewmodel.Dynview_Document_Block, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L338)
 
-Return whether an op's text spans fit inside the shared text blob.
+Rewrite one parser block into the staging document and source ranges.
 
-Notes:
-- Each span is checked against the shared blob bounds before the importer
-  emits any dynview command using the payload offsets.
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-capacity-available"></a>
+
+### `dynview_native_document_capacity_available`
+
+```odin
+dynview_native_document_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L194)
+
+Check exact document byte, descriptor, block, and inline capacities before mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-classifies-whole-inline-math"></a>
+
+### `dynview_native_document_classifies_whole_inline_math`
+
+```odin
+dynview_native_document_classifies_whole_inline_math :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L332)
+
+Verify the document facade classifies and strips complete inline math natively.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-color"></a>
+
+### `dynview_native_document_color`
+
+```odin
+dynview_native_document_color :: proc(color: dynparse.Tex_Document_Color) -> dynviewmodel.Dynview_Document_Color {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L480)
+
+Copy one parser color into a render-package-independent semantic wrapper.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-display-row"></a>
+
+### `dynview_native_document_display_row`
+
+```odin
+dynview_native_document_display_row :: proc(row: dynparse.Tex_Document_Display_Row, document: ^dyncore.Dynview_Document, source_base, program_base: int) -> (: dynviewmodel.Dynview_Document_Display_Row, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L377)
+
+Rewrite one parser display row into staging source and math-program offsets.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-inline"></a>
+
+### `dynview_native_document_inline`
+
+```odin
+dynview_native_document_inline :: proc(item: dynparse.Tex_Document_Inline, document: ^dyncore.Dynview_Document, source_base, text_base, program_base: int) -> (: dynviewmodel.Dynview_Document_Inline, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L422)
+
+Rewrite one parser inline into staging byte and math-program offsets.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-numbers-technical-display-rows"></a>
+
+### `dynview_native_document_numbers_technical_display_rows`
+
+```odin
+dynview_native_document_numbers_technical_display_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L245)
+
+Verify technical display rows receive stable document-local equation numbers.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-publishes-authoritative-semantics"></a>
+
+### `dynview_native_document_publishes_authoritative_semantics`
+
+```odin
+dynview_native_document_publishes_authoritative_semantics :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L157)
+
+Verify document import publishes semantics without legacy render commands.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-publishes-mixed-containers"></a>
+
+### `dynview_native_document_publishes_mixed_containers`
+
+```odin
+dynview_native_document_publishes_mixed_containers :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L189)
+
+Verify nested quotations retain enclosing list identity through publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-replays-mixed-runs"></a>
+
+### `dynview_native_document_replays_mixed_runs`
+
+```odin
+dynview_native_document_replays_mixed_runs :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L132)
+
+Verify mixed native document runs preserve ordering, styles, and display breaks.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-reuses-interned-source"></a>
+
+### `dynview_native_document_reuses_interned_source`
+
+```odin
+dynview_native_document_reuses_interned_source :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L503)
+
+Verify repeated facade submissions reuse native semantics without store growth.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-shape"></a>
+
+### `dynview_native_document_shape`
+
+```odin
+dynview_native_document_shape :: proc(shape: dynparse.Tex_Document_Shape) -> dynviewmodel.Dynview_Document_Shape {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L457)
+
+Copy one parser shape payload without retaining parser-owned storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-snapshot-survives-animation-reset"></a>
+
+### `dynview_native_document_snapshot_survives_animation_reset`
+
+```odin
+dynview_native_document_snapshot_survives_animation_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L294)
+
+Verify a sealed native document snapshot remains valid after animation reset.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-document-styles"></a>
+
+### `dynview_native_document_styles`
+
+```odin
+dynview_native_document_styles :: proc(text_style: i32) -> Dynview_Native_Math_Styles {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L144)
+
+Build the stable math style profile used by native document imports.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-expect-snapshot-semantics"></a>
+
+### `dynview_native_expect_snapshot_semantics`
+
+```odin
+dynview_native_expect_snapshot_semantics :: proc(t: ^testing.T, slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System, document: dynviewmodel.Dynview_Document, copied_source: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L270)
+
+Verify copied semantic aliases remain valid and install directly after reset.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-group-documents-publish-semantics"></a>
+
+### `dynview_native_group_documents_publish_semantics`
+
+```odin
+dynview_native_group_documents_publish_semantics :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L213)
+
+Verify group animation documents survive bridge import without fallback staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-document"></a>
+
+### `dynview_native_import_document`
+
+```odin
+dynview_native_import_document :: proc(state: ^core.Euclid_General_State, runtime: ^dynviewmodel.Dynview_System, source: string, text_style: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L93)
+
+Intern one document and replay its immutable native semantics into staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-document-blocks"></a>
+
+### `dynview_native_import_document_blocks`
+
+```odin
+dynview_native_import_document_blocks :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, offsets: Dynview_Native_Document_Offsets) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L264)
+
+Copy and rewrite all document blocks into snapshot staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-document-inlines"></a>
+
+### `dynview_native_import_document_inlines`
+
+```odin
+dynview_native_import_document_inlines :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, source_offset, text_offset, program_base: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L285)
+
+Copy and rewrite all document inlines into snapshot staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-document-rows"></a>
+
+### `dynview_native_import_document_rows`
+
+```odin
+dynview_native_import_document_rows :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, source_offset, program_base: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L246)
+
+Copy and rewrite all technical display rows into snapshot staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-document-semantics"></a>
+
+### `dynview_native_import_document_semantics`
+
+```odin
+dynview_native_import_document_semantics :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, program_base: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L211)
+
+Copy one complete semantic document and rewrite all ranges to staging offsets.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-math"></a>
+
+### `dynview_native_import_math`
+
+```odin
+dynview_native_import_math :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L529)
+
+Copy one resolved native math document into mutable snapshot staging atomically.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-math-records"></a>
+
+### `dynview_native_import_math_records`
+
+```odin
+dynview_native_import_math_records :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles, blob_offset: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L587)
+
+Import native descriptors and linked programs using staging-relative indices.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-math-source"></a>
+
+### `dynview_native_import_math_source`
+
+```odin
+dynview_native_import_math_source :: proc(state: ^core.Euclid_General_State, runtime: ^dynviewmodel.Dynview_System, source: string, root_style: dynparse.Tex_Math_Root_Style, text_style: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L123)
+
+Intern and replay one normalized whole-math source inside an open block.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-program"></a>
+
+### `dynview_native_import_program`
+
+```odin
+dynview_native_import_program :: proc(ctx: ^Dynview_Native_Math_Import, source: dynparse.Tex_Math_Program, program_id: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L667)
+
+Import one linked native program into one contiguous cache command range.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-import-table-descriptors"></a>
+
+### `dynview_native_import_table_descriptors`
+
+```odin
+dynview_native_import_table_descriptors :: proc(ctx: ^Dynview_Native_Math_Import) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L615)
+
+Copy native table descriptors into the existing pointer-free cache format.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-capacity-available"></a>
+
+### `dynview_native_math_capacity_available`
+
+```odin
+dynview_native_math_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L559)
+
+Check exact program, command, descriptor, and text capacities before mutation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-maps-large-operator-script-programs"></a>
+
+### `dynview_native_math_maps_large_operator_script_programs`
+
+```odin
+dynview_native_math_maps_large_operator_script_programs :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L408)
+
+Verify native large-operator scripts occupy the renderer's sup/sub program slots.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-maps-stretch-delimiter-modes"></a>
+
+### `dynview_native_math_maps_stretch_delimiter_modes`
+
+```odin
+dynview_native_math_maps_stretch_delimiter_modes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L474)
+
+Verify semantic stretch delimiters reach the renderer's established codes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-preserves-mathbb-style"></a>
+
+### `dynview_native_math_preserves_mathbb_style`
+
+```odin
+dynview_native_math_preserves_mathbb_style :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L384)
+
+Verify blackboard-bold operations retain the request's dedicated style.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-repeats-reported-formula"></a>
+
+### `dynview_native_math_repeats_reported_formula`
+
+```odin
+dynview_native_math_repeats_reported_formula :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L439)
+
+Verify complex Terminal math can be imported twice into one staging stream.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-request-preserves-styles"></a>
+
+### `dynview_native_math_request_preserves_styles`
+
+```odin
+dynview_native_math_request_preserves_styles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L356)
+
+Verify explicit raw-math root style and presentation metadata reach native import.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-math-source-survives-animation-reset"></a>
+
+### `dynview_native_math_source_survives_animation_reset`
+
+```odin
+dynview_native_math_source_survives_animation_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L96)
+
+Verify raw math is interned once and copied independently into snapshot staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-matrix-snapshot-is-valid"></a>
+
+### `dynview_native_matrix_snapshot_is_valid`
+
+```odin
+dynview_native_matrix_snapshot_is_valid :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L525)
+
+Verify default matrix descriptors remain canonical through snapshot sealing.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-mode-code"></a>
+
+### `dynview_native_mode_code`
+
+```odin
+dynview_native_mode_code :: proc(op: ^dynparse.Tex_Math_Op) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L761)
+
+Convert kind-specific parser modes to the established math-layout codes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-number-display-rows"></a>
+
+### `dynview_native_number_display_rows`
+
+```odin
+dynview_native_number_display_rows :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, block: dynviewmodel.Dynview_Document_Block, next_number: ^int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L400)
+
+Assign stable document-local numbers to eligible rows in one display block.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-op-references-valid"></a>
+
+### `dynview_native_op_references_valid`
+
+```odin
+dynview_native_op_references_valid :: proc(document: ^dyncore.Dynview_Document, op: ^dynparse.Tex_Math_Op) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L784)
+
+Validate every program, descriptor, and semantic text reference before copy.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-program-id"></a>
+
+### `dynview_native_program_id`
+
+```odin
+dynview_native_program_id :: proc(ctx: ^Dynview_Native_Math_Import, program_id: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L829)
+
+Rewrite one parser program id into the staging cache's program range.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-publish-document"></a>
+
+### `dynview_native_publish_document`
+
+```odin
+dynview_native_publish_document :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, offsets: Dynview_Native_Document_Offsets) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L317)
+
+Publish one semantic document descriptor after all child records are copied.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-push-math-block"></a>
+
+### `dynview_native_push_math_block`
+
+```odin
+dynview_native_push_math_block :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, style_id: i32, plain_offset, plain_count: int) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L902)
+
+Publish one top-level math command after every semantic record is valid.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-record-capacity-available"></a>
+
+### `dynview_native_record_capacity_available`
+
+```odin
+dynview_native_record_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L568)
+
+Check exact native semantic-record capacities before importing any records.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-replay-document"></a>
+
+### `dynview_native_replay_document`
+
+```odin
+dynview_native_replay_document :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, text_style: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L169)
+
+Copy one authoritative semantic document into snapshot staging.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-small-integer"></a>
+
+### `dynview_native_small_integer`
+
+```odin
+dynview_native_small_integer :: proc(document: ^dyncore.Dynview_Document, span: dynparse.Tex_Text_Span) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L870)
+
+Decode one parser-owned one- or two-digit table dimension span.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-span-valid"></a>
+
+### `dynview_native_span_valid`
+
+```odin
+dynview_native_span_valid :: proc(offset, count, total: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L489)
+
+Validate one nonnegative offset and count against a bounded source.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-store-status"></a>
+
+### `dynview_native_store_status`
+
+```odin
+dynview_native_store_status :: proc(status: dyncore.Dynview_Document_Status) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L157)
+
+Translate a document-store status without poisoning an authored fallback stream.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-style-id"></a>
+
+### `dynview_native_style_id`
+
+```odin
+dynview_native_style_id :: proc(op: ^dynparse.Tex_Math_Op, styles: Dynview_Native_Math_Styles) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L807)
+
+Select the legacy-compatible presentation style for one semantic role.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-table-descriptor"></a>
+
+### `dynview_native_table_descriptor`
+
+```odin
+dynview_native_table_descriptor :: proc(source: dynparse.Tex_Table_Descriptor) -> dynviewmodel.Dynview_Math_Table_Descriptor {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L630)
+
+Convert one parser table descriptor to native layout-independent metadata.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-table-id"></a>
+
+### `dynview_native_table_id`
+
+```odin
+dynview_native_table_id :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L836)
+
+Resolve or append one matrix descriptor in staging-owned storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-table-length"></a>
+
+### `dynview_native_table_length`
+
+```odin
+dynview_native_table_length :: proc(source: dynparse.Tex_Table_Length) -> dynviewmodel.Dynview_Math_Length {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L654)
+
+Convert one parser table length to the existing native unit enum.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-test-document"></a>
+
+### `dynview_native_test_document`
+
+```odin
+dynview_native_test_document :: proc(state: ^core.Euclid_General_State, source: string, block_id: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L21)
+
+Stage one document through the native semantic importer for focused tests.
+
+<a id="symbol-odin-odin-src-bridge-procedure-dynview-native-test-math"></a>
+
+### `dynview_native_test_math`
+
+```odin
+dynview_native_test_math :: proc(state: ^core.Euclid_General_State, source: string, root_style: dynparse.Tex_Math_Root_Style, styles: Dynview_Native_Math_Styles) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L49)
+
+Intern and import one math source through the native semantic boundary.
 
 <a id="symbol-odin-odin-src-bridge-procedure-dynview-push-command"></a>
 
 ### `dynview_push_command`
 
 ```odin
-dynview_push_command :: proc(runtime: ^core.Dynview_System, command: core.Dynview_Command) -> i32 {...}
+dynview_push_command :: proc(runtime: ^dynviewmodel.Dynview_System, command: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_runtime.odin#L17)
 
-Append one dynview command to the command buffer.
+Append one command to bounded Dynview staging.
 
-Returns:
-- BRIDGE_STATUS_OK when command is enqueued.
-- BRIDGE_STATUS_OUT_OF_CAPACITY when command buffer is full.
+<a id="symbol-odin-odin-src-bridge-procedure-encode-animation-lifecycle-completion"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-read-validated-op"></a>
-
-### `dynview_read_validated_op`
+### `encode_animation_lifecycle_completion`
 
 ```odin
-dynview_read_validated_op :: proc(ops: [^]Bridge_Dynview_Math_Op, op_count: int, cursor: ^int, blob_count: int) -> Dynview_Validated_Op {...}
+encode_animation_lifecycle_completion :: proc(message: ^bridgemodel.Julia_Host_Egress, decoded: Julia_Decoded_Control, completion: bridgemodel.Julia_Completion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3223)
 
-Read and validate the next math op from the flat stream, advancing the cursor.
+Encode one animation lifecycle completion with its repeated generation identity.
 
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-require-buffer"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-encode-typed-julia-completion"></a>
 
-### `dynview_require_buffer`
+### `encode_typed_julia_completion`
 
 ```odin
-dynview_require_buffer :: proc(runtime: ^core.Dynview_System, buffer_out: ^^core.Dynview_Command_Buffer, require_open_block: bool) -> i32 {...}
+encode_typed_julia_completion :: proc(message: ^bridgemodel.Julia_Host_Egress, decoded: Julia_Decoded_Control, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3237)
 
-Return a pointer to the active dynview command buffer.
-
-Notes:
-- The helper exposes the current command buffer while optionally enforcing
-  that a dynview block is already open before commands are appended.
-
-<a id="symbol-odin-odin-src-bridge-procedure-dynview-require-runtime"></a>
-
-### `dynview_require_runtime`
-
-```odin
-dynview_require_runtime :: proc(state: ^core.Euclid_General_State, runtime_out: ^^core.Dynview_System) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L402)
-
-Return a pointer to the dynview runtime for the current bridge state.
-
-Notes:
-- The helper reuses the bridge state's saved context so the caller can access
-  the active dynview runtime without reaching into the state internals.
-
-<a id="symbol-odin-odin-src-bridge-procedure-emit-label-show-dust-push"></a>
-
-### `emit_label_show_dust_push`
-
-```odin
-emit_label_show_dust_push :: proc(state: ^core.Euclid_General_State, point: ^core.Shapes_Point) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L315)
-
-Emit a dust push when a label point becomes visible.
-
-Notes:
-- Applies a single large push for consistent label-show behavior.
+Encode one typed completion with repeated request and slot identity.
 
 <a id="symbol-odin-odin-src-bridge-procedure-end-julia"></a>
 
@@ -3869,7 +4648,7 @@ Notes:
 end_julia :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L60)
 
 Shut down the Julia runtime and flush Julia-side teardown hooks.
 
@@ -3884,39 +4663,93 @@ Notes:
 end_scene_command_batch :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L170)
 
 Detach the worker batch after callback capture without mutating canonical scene state.
 
-<a id="symbol-odin-odin-src-bridge-procedure-ensure-julia-interface-registry-arena"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-ensure-julia-interface-instance-registry-arena"></a>
 
-### `ensure_julia_interface_registry_arena`
-
-```odin
-ensure_julia_interface_registry_arena :: proc(state: ^core.Euclid_General_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L166)
-
-Ensure the animation registry arena allocator exists for bridge storage.
-
-Parameters:
-- state: Global runtime state containing the Julia interface.
-
-Returns:
-- ok: true when name arena allocator is ready for use.
-
-<a id="symbol-odin-odin-src-bridge-procedure-execute-scratchpad-submit"></a>
-
-### `execute_scratchpad_submit`
+### `ensure_julia_interface_instance_registry_arena`
 
 ```odin
-execute_scratchpad_submit :: proc(slot: ^Scratchpad_Async_Slot, input: string) {...}
+ensure_julia_interface_instance_registry_arena :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L160)
 
-Classify and optionally queue one committed input snapshot.
+Ensure one interface generation owns a ready registry arena allocator.
+
+<a id="symbol-odin-odin-src-bridge-procedure-execute-animation-lifecycle-transition"></a>
+
+### `execute_animation_lifecycle_transition`
+
+```odin
+execute_animation_lifecycle_transition :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L220)
+
+Execute one validated reload, selection, or reset against the supervisor.
+
+<a id="symbol-odin-odin-src-bridge-procedure-execute-julia-control"></a>
+
+### `execute_julia_control`
+
+```odin
+execute_julia_control :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, decoded: Julia_Decoded_Control) -> (: Julia_Event, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3183)
+
+Execute one typed control while borrowing its producer-owned ingress envelope.
+
+<a id="symbol-odin-odin-src-bridge-procedure-execute-julia-control-handler"></a>
+
+### `execute_julia_control_handler`
+
+```odin
+execute_julia_control_handler :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, event: ^Julia_Event) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3145)
+
+Dispatch one typed control to its concrete owner-thread handler.
+
+<a id="symbol-odin-odin-src-bridge-procedure-execute-julia-runtime-initialize"></a>
+
+### `execute_julia_runtime_initialize`
+
+```odin
+execute_julia_runtime_initialize :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, event: ^Julia_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3135)
+
+Initialize the Julia worker host and publish its resulting state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-expect-compass-filled-sweep"></a>
+
+### `expect_compass_filled_sweep`
+
+```odin
+expect_compass_filled_sweep :: proc(t: ^testing.T, contact: ^particlemodel.Dust_Tool_Contact) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi_shapes_test.odin#L377)
+
+Assert one compound contact carries the expected previous and current legs.
+
+<a id="symbol-odin-odin-src-bridge-procedure-explicit-reload-requests-animation-lifecycle-update"></a>
+
+### `explicit_reload_requests_animation_lifecycle_update`
+
+```odin
+explicit_reload_requests_animation_lifecycle_update :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L254)
+
+Verify an explicit reload request schedules owner-thread lifecycle work.
 
 <a id="symbol-odin-odin-src-bridge-procedure-fill-animation-tick-slot"></a>
 
@@ -3926,45 +4759,81 @@ Classify and optionally queue one committed input snapshot.
 fill_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, state: ^core.Euclid_General_State, total_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L333)
 
 Populate one animation tick slot and snapshot its query state for the request.
+
+<a id="symbol-odin-odin-src-bridge-procedure-finalize-julia-worker-host"></a>
+
+### `finalize_julia_worker_host`
+
+```odin
+finalize_julia_worker_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3105)
+
+Remove the worker host root before shutting down Julia.
 
 <a id="symbol-odin-odin-src-bridge-procedure-find-animation-by-stable-id"></a>
 
 ### `find_animation_by_stable_id`
 
 ```odin
-find_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> ^core.Euclid_Julia_Animation_Interface {...}
+find_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L825)
 
 Find an animation pointer by its registered stable UUID identity.
 
-<a id="symbol-odin-odin-src-bridge-procedure-find-registered-animation-by-stable-id"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-finish-animation-lifecycle-invocation"></a>
 
-### `find_registered_animation_by_stable_id`
-
-```odin
-find_registered_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> ^core.Euclid_Julia_Animation_Interface {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L817)
-
-Find an already registered animation by stable UUID identity.
-
-<a id="symbol-odin-odin-src-bridge-procedure-floor-contact-sign"></a>
-
-### `floor_contact_sign`
+### `finish_animation_lifecycle_invocation`
 
 ```odin
-floor_contact_sign :: proc(z: f32) -> int {...}
+finish_animation_lifecycle_invocation :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: u64, operation: i32, result: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L354)
 
-Classify one z value relative to floor contact dead-zone.
+Validate one lifecycle callback result and complete its native barrier.
+
+<a id="symbol-odin-odin-src-bridge-procedure-finish-euclid-generation"></a>
+
+### `finish_euclid_generation`
+
+```odin
+finish_euclid_generation :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L99)
+
+Complete native initialization after one generation registers its callbacks.
+
+<a id="symbol-odin-odin-src-bridge-procedure-finish-julia-request-submission"></a>
+
+### `finish_julia_request_submission`
+
+```odin
+finish_julia_request_submission :: proc(service: ^Julia_Runtime_Service, request_id: u64, kind: Julia_Request_Kind, outcome: bridgemodel.Communication_Send_Outcome) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2380)
+
+Apply common request identity, saturation, and lifecycle bookkeeping.
+
+<a id="symbol-odin-odin-src-bridge-procedure-flush-pending-view-content"></a>
+
+### `flush_pending_view_content`
+
+```odin
+flush_pending_view_content :: proc(service: ^Julia_Runtime_Service) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2178)
+
+Reliably transfer one retained presentation before its request completion event.
 
 <a id="symbol-odin-odin-src-bridge-procedure-format-julia-exception-message"></a>
 
@@ -3974,60 +4843,55 @@ Classify one z value relative to floor contact dead-zone.
 format_julia_exception_message :: proc(sprint_fn: ^julialib.jl_value_t, showerror_fn: ^julialib.jl_value_t, ex: ^julialib.jl_value_t, bt_val: ^julialib.jl_value_t) -> ^julialib.jl_value_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L448)
 
 Format a Julia exception through Base.sprint(showerror, ...), with optional backtrace.
 
 Returns:
 - Formatted message value, or nil when formatting fails or raises.
 
-<a id="symbol-odin-odin-src-bridge-procedure-generate-animation-tick-task"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-generate-animation-tick"></a>
 
-### `generate_animation_tick_task`
-
-```odin
-generate_animation_tick_task :: proc(data: rawptr) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L121)
-
-Produce one immutable scene batch without touching canonical query state.
-
-<a id="symbol-odin-odin-src-bridge-procedure-generate-view-snapshot-task"></a>
-
-### `generate_view_snapshot_task`
+### `generate_animation_tick`
 
 ```odin
-generate_view_snapshot_task :: proc(data: rawptr) -> bool {...}
+generate_animation_tick :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Tick_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L429)
 
-Generate fallback and semantic dynview data into worker staging.
-Runs only on the Julia owner thread. The completed slot contains self-owned copies of all
-populated spans and can be published without consulting Julia.
+Resolve one checked tick handle and produce its immutable scene batch.
 
-<a id="symbol-odin-odin-src-bridge-procedure-get-scratchpad-submission"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-get-animation-query-value"></a>
 
-### `get_scratchpad_submission`
+### `get_animation_query_value`
 
 ```odin
-get_scratchpad_submission :: proc(text: string = "", caret_byte: int = 0, input_mode: Scratchpad_Input_Mode = .Julia, input_generation: u64 = 0) -> Scratchpad_Sumbission_Config {...}
+get_animation_query_value :: proc(state: ^core.Euclid_General_State, identity: animation_model.Animation_Value_Identity, payload: []u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L108)
 
-Get a new scratchpad submission configuration object
+Copy one canonical opaque value into Julia-owned destination storage.
+
+Parameters:
+- state: Live host state in a synchronous animation lifecycle callback.
+- identity: Existing key and exact bound 128-bit schema identity.
+- destination: Julia-owned bytes valid only for this call.
+- byte_count: Exact positive destination size.
+
+Returns:
+- Stable `BRIDGE_STATUS_*`; destination changes only on success.
 
 <a id="symbol-odin-odin-src-bridge-procedure-include-packaged-script"></a>
 
 ### `include_packaged_script`
 
 ```odin
-include_packaged_script :: proc(exit_on_failure: bool) -> bool {...}
+include_packaged_script :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L347)
 
 Include the packaged Julia entry script through Main.include and report failures.
 
@@ -4042,9 +4906,21 @@ Notes:
 include_packaged_script_failure :: proc(exit_on_failure: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L252)
 
 Return false for include failure and exit the process when configured.
+
+<a id="symbol-odin-odin-src-bridge-procedure-init-euclid-generation"></a>
+
+### `init_euclid_generation`
+
+```odin
+init_euclid_generation :: proc(state: ^core.Euclid_General_State, generation: ^julialib.jl_value_t) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L108)
+
+Initialize one explicitly rooted candidate without executing animation policy.
 
 <a id="symbol-odin-odin-src-bridge-procedure-init-euclid-scripts"></a>
 
@@ -4054,9 +4930,9 @@ Return false for include failure and exit the process when configured.
 init_euclid_scripts :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L76)
 
-Invoke Julia-side script initialization and optional null-animation init hook.
+Invoke Julia-side script initialization after native catalogue materialization.
 
 Parameters:
 - state: Global runtime state passed through to Julia callback entry points.
@@ -4064,34 +4940,191 @@ Parameters:
 Notes:
 - Julia exceptions are reported and the call returns early without panicking.
 
-<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-state-task"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-init-julia-runtime-channels"></a>
 
-### `initialize_julia_state_task`
+### `init_julia_runtime_channels`
 
 ```odin
-initialize_julia_state_task :: proc(data: rawptr) -> bool {...}
+init_julia_runtime_channels :: proc(service: ^Julia_Runtime_Service) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1643)
+
+Create both directional links, rolling back request ownership on event-link failure.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-and-restore-julia-candidate"></a>
+
+### `initialize_and_restore_julia_candidate`
+
+```odin
+initialize_and_restore_julia_candidate :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier, candidate: ^julialib.jl_value_t) -> (: bool, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1156)
+
+Register one candidate and select its requested target without entering it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-content-control"></a>
+
+### `initialize_julia_content_control`
+
+```odin
+initialize_julia_content_control :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Runtime_Content_Initialize_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3118)
+
+Initialize content and install the sole lifetime-stable native host binding.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-runtime-host"></a>
+
+### `initialize_julia_runtime_host`
+
+```odin
+initialize_julia_runtime_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3069)
+
+Construct and validate the rooted runtime host after native state exists.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-runtime-state"></a>
+
+### `initialize_julia_runtime_state`
+
+```odin
+initialize_julia_runtime_state :: proc(service: ^Julia_Runtime_Service, profile_path: string, asset_config: ^files.Asset_Root_Config) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1662)
+
+Initialize display-independent state before starting the Julia owner worker.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-state"></a>
+
+### `initialize_julia_state`
+
+```odin
+initialize_julia_state :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2895)
 
 Resolve Julia callbacks and register content into unpublished host state.
 This owner-thread task publishes no Ready lifecycle state; startup priming controls that step.
+
+<a id="symbol-odin-odin-src-bridge-procedure-initialize-julia-worker-host"></a>
+
+### `initialize_julia_worker_host`
+
+```odin
+initialize_julia_worker_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2945)
+
+Initialize Julia and install an empty worker-lifetime runtime-host root.
 
 <a id="symbol-odin-odin-src-bridge-procedure-initiate-julia"></a>
 
 ### `initiate_julia`
 
 ```odin
-initiate_julia :: proc() -> bool {...}
+initiate_julia :: proc(asset_config: ^files.Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L34)
 
 Initialize the Julia runtime and load the packaged bridge script into Main.
 
 Notes:
 - Intended to be called once during application startup before Julia bridge calls.
 - Exits immediately if packaged script include fails.
+
+<a id="symbol-odin-odin-src-bridge-procedure-install-view-snapshot-aliases"></a>
+
+### `install_view_snapshot_aliases`
+
+```odin
+install_view_snapshot_aliases :: proc(slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1567)
+
+Install immutable semantic aliases from one published snapshot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-install-view-snapshot-buffer"></a>
+
+### `install_view_snapshot_buffer`
+
+```odin
+install_view_snapshot_buffer :: proc(slot: ^View_Snapshot, buffer: ^dynviewmodel.Dynview_Command_Buffer) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1592)
+
+Install immutable command aliases from one published snapshot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-install-view-snapshot-cache-counts"></a>
+
+### `install_view_snapshot_cache_counts`
+
+```odin
+install_view_snapshot_cache_counts :: proc(slot: ^View_Snapshot, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1606)
+
+Install semantic family counts and invalidate derived cache state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-install-view-snapshot-content"></a>
+
+### `install_view_snapshot_content`
+
+```odin
+install_view_snapshot_content :: proc(slot: ^View_Snapshot, runtime: ^dynviewmodel.Dynview_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1557)
+
+Install immutable snapshot aliases before invalidating display compilation caches.
+The display thread retains the published slot until replacement or invalidation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-invoke-actor-animation-lifecycle"></a>
+
+### `invoke_actor_animation_lifecycle`
+
+```odin
+invoke_actor_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, operation: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L368)
+
+Invoke one lifecycle transaction and service its typed native reset barrier.
+
+<a id="symbol-odin-odin-src-bridge-procedure-invoke-actor-animation-tick"></a>
+
+### `invoke_actor_animation_tick`
+
+```odin
+invoke_actor_animation_tick :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Tick_Requested, slot: ^bridgemodel.Animation_Tick_Slot, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L479)
+
+Transfer one checked primitive tick payload through the actor host adapter.
+
+<a id="symbol-odin-odin-src-bridge-procedure-invoke-animation-lifecycle-transaction"></a>
+
+### `invoke_animation_lifecycle_transaction`
+
+```odin
+invoke_animation_lifecycle_transaction :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2813)
+
+Submit one prepared lifecycle transaction and synchronously route its completion.
 
 <a id="symbol-odin-odin-src-bridge-procedure-invoke-harness-scenario"></a>
 
@@ -4100,8 +5133,6 @@ Notes:
 ```odin
 invoke_harness_scenario :: proc(state: ^core.Euclid_General_State, scenario_name: string, step_count: int) -> bool {...}
 ```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L482)
 
 Invoke one harness scenario callback on the Julia owner thread.
 
@@ -4113,55 +5144,97 @@ Parameters:
 Returns:
 - ok: true when the scenario callback completed successfully.
 
-<a id="symbol-odin-odin-src-bridge-procedure-invoke-julia-compatibility-task"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-invoke-harness-transaction"></a>
 
-### `invoke_julia_compatibility_task`
-
-```odin
-invoke_julia_compatibility_task :: proc(state: ^core.Euclid_General_State, task: Julia_Task_Proc, data: rawptr) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L752)
-
-Run one temporary serialized bridge operation on the Julia owner thread.
-Calls made by the owner execute directly; all others block while consuming events until the
-correlated completion arrives. Unrelated events are still accepted during that wait.
-
-<a id="symbol-odin-odin-src-bridge-procedure-is-constraint-index-in-bounds"></a>
-
-### `is_constraint_index_in_bounds`
+### `invoke_harness_transaction`
 
 ```odin
-is_constraint_index_in_bounds :: proc(index: int) -> bool {...}
+invoke_harness_transaction :: proc(state: ^core.Euclid_General_State, scenario_name: string, step_count: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L20)
+Run one typed harness request synchronously while routing unrelated egress.
 
-Return whether a constraint index is within runtime constraint capacity bounds.
+<a id="symbol-odin-odin-src-bridge-procedure-julia-completion-from-event"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-is-point-index-in-bounds"></a>
-
-### `is_point_index_in_bounds`
+### `julia_completion_from_event`
 
 ```odin
-is_point_index_in_bounds :: proc(index: int) -> bool {...}
+julia_completion_from_event :: proc(event: Julia_Event) -> bridgemodel.Julia_Completion {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3197)
 
-Return whether a point index is within runtime point capacity bounds.
+Convert shared worker completion storage into its typed transport fields.
 
-<a id="symbol-odin-odin-src-bridge-procedure-is-valid-constraint-kind-value"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-julia-control-completion-rejects-mismatched-request-identity"></a>
 
-### `is_valid_constraint_kind_value`
+### `julia_control_completion_rejects_mismatched_request_identity`
 
 ```odin
-is_valid_constraint_kind_value :: proc(kind: i32) -> bool {...}
+julia_control_completion_rejects_mismatched_request_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L458)
 
-Validate that a constraint kind integer maps to a supported single kind value.
+Verify a completion with foreign identity cannot clear the active request.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-control-transport-round-trips-all-request-families"></a>
+
+### `julia_control_transport_round_trips_all_request_families`
+
+```odin
+julia_control_transport_round_trips_all_request_families :: proc(t: ^testing.T) {...}
+```
+
+Verify every typed control API publishes its operation-specific ingress variant.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-egress-router-preserves-terminal-event-order"></a>
+
+### `julia_egress_router_preserves_terminal_event_order`
+
+```odin
+julia_egress_router_preserves_terminal_event_order :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L709)
+
+Verify centralized routing dispatches ordered terminal egress before the following event.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-egress-router-transfers-startup-view-content"></a>
+
+### `julia_egress_router_transfers_startup_view_content`
+
+```odin
+julia_egress_router_transfers_startup_view_content :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L671)
+
+Verify startup routing retains presentation and transfers it when display dispatch attaches.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-event-from-completion"></a>
+
+### `julia_event_from_completion`
+
+```odin
+julia_event_from_completion :: proc(completion: bridgemodel.Julia_Completion, request_kind: Julia_Request_Kind, event_kind: Julia_Event_Kind) -> Julia_Event {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3207)
+
+Normalize one typed completion for existing lifecycle and evidence handlers.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-event-link-covers-maximum-presentation-budget"></a>
+
+### `julia_event_link_covers_maximum_presentation_budget`
+
+```odin
+julia_event_link_covers_maximum_presentation_budget :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L925)
+
+Verify the egress pool covers sixteen maximum payloads plus one retained replacement.
 
 <a id="symbol-odin-odin-src-bridge-procedure-julia-event-on-animation-tick"></a>
 
@@ -4171,21 +5244,9 @@ Validate that a constraint kind integer maps to a supported single kind value.
 julia_event_on_animation_tick :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2713)
 
 Clear the animation-tick pending flag.
-
-<a id="symbol-odin-odin-src-bridge-procedure-julia-event-on-scratchpad"></a>
-
-### `julia_event_on_scratchpad`
-
-```odin
-julia_event_on_scratchpad :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L695)
-
-Record a completed scratchpad slot for the polling consumer.
 
 <a id="symbol-odin-odin-src-bridge-procedure-julia-event-on-shutdown"></a>
 
@@ -4195,31 +5256,29 @@ Record a completed scratchpad slot for the polling consumer.
 julia_event_on_shutdown :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2703)
 
 Mark the service stopped when a shutdown completes successfully.
 
-<a id="symbol-odin-odin-src-bridge-procedure-julia-event-on-view-snapshot"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-julia-harness-payload-is-bounded-and-reclaimed"></a>
 
-### `julia_event_on_view_snapshot`
+### `julia_harness_payload_is_bounded_and_reclaimed`
 
 ```odin
-julia_event_on_view_snapshot :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
+julia_harness_payload_is_bounded_and_reclaimed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L701)
-
-Clear the view-snapshot pending flag.
+Verify harness names are copied into pooled storage, bounded, and reclaimed on return.
 
 <a id="symbol-odin-odin-src-bridge-procedure-julia-interface-handles-valid"></a>
 
 ### `julia_interface_handles_valid`
 
 ```odin
-julia_interface_handles_valid :: proc(iface: ^core.Euclid_Julia_Interface) -> bool {...}
+julia_interface_handles_valid :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L140)
 
 Report whether the required Julia callbacks were resolved for an interface generation.
 Report whether every required Julia interface handle is present.
@@ -4229,12 +5288,36 @@ Report whether every required Julia interface handle is present.
 ### `julia_interface_staging_slot`
 
 ```odin
-julia_interface_staging_slot :: proc(state: ^core.Euclid_General_State) -> (: ^core.Euclid_Julia_Interface, : int) {...}
+julia_interface_staging_slot :: proc(state: ^core.Euclid_General_State) -> (: ^bridgemodel.Euclid_Julia_Interface, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L126)
 
 Return the inactive state-owned interface generation slot for staged registration.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-request-link-rejects-work-after-shutdown-begins"></a>
+
+### `julia_request_link_rejects_work_after_shutdown_begins`
+
+```odin
+julia_request_link_rejects_work_after_shutdown_begins :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L762)
+
+Verify shutdown admission closes request transport without consuming another ID.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-request-link-saturation-is-nonblocking"></a>
+
+### `julia_request_link_saturation_is_nonblocking`
+
+```odin
+julia_request_link_saturation_is_nonblocking :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L738)
+
+Verify full request queues preserve IDs and recover after producer reclamation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-julia-runtime-diagnostics"></a>
 
@@ -4244,10 +5327,34 @@ Return the inactive state-owned interface generation slot for staged registratio
 julia_runtime_diagnostics :: proc(service: ^Julia_Runtime_Service) -> Julia_Runtime_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1624)
 
 Return display-owned lifecycle, failure, and backpressure diagnostics.
 This is a scalar snapshot and does not synchronize with or invoke the Julia owner thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-runtime-link-pools-cover-envelope-budget"></a>
+
+### `julia_runtime_link_pools_cover_envelope_budget`
+
+```odin
+julia_runtime_link_pools_cover_envelope_budget :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L334)
+
+Verify provisional request and event pools cover all queued, returned, and held envelopes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-runtime-links-round-trip-requests-and-events"></a>
+
+### `julia_runtime_links_round_trip_requests_and_events`
+
+```odin
+julia_runtime_links_round_trip_requests_and_events :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L356)
+
+Verify service transport copies fixed records before returning producer envelopes.
 
 <a id="symbol-odin-odin-src-bridge-procedure-julia-runtime-worker"></a>
 
@@ -4257,61 +5364,308 @@ This is a scalar snapshot and does not synchronize with or invoke the Julia owne
 julia_runtime_worker :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L816)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3947)
 
-Own Julia lifecycle and serialized task execution until shutdown.
-Every request produces one correlated event. After each non-shutdown request, the worker
-restores its saved Odin context and clears temporary allocations before receiving more work.
+Own Julia lifecycle and publish termination only after the rooted host frame is gone.
 
-<a id="symbol-odin-odin-src-bridge-procedure-label-decoration-kind-from-i32"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-julia-runtime-worker-run-host"></a>
 
-### `label_decoration_kind_from_i32`
+### `julia_runtime_worker_run_host`
 
 ```odin
-label_decoration_kind_from_i32 :: proc(kind: i32) -> core.Shapes_Label_Decoration_Kind {...}
+julia_runtime_worker_run_host :: proc(service: ^Julia_Runtime_Service) -> Julia_Worker_Run_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3915)
 
-Convert bridge decoration integer values to label decoration enum values.
+Own the rooted Julia host stack frame and serialized requests until shutdown.
+The returned shutdown event is published only after this stack frame is gone.
 
-Parameters:
-- kind: Bridge decoration constant encoded as i32.
+<a id="symbol-odin-odin-src-bridge-procedure-julia-service-asset-config"></a>
 
-Returns:
-- Matching label decoration enum value, or .None for unsupported values.
+### `julia_service_asset_config`
+
+```odin
+julia_service_asset_config :: proc(service: ^Julia_Runtime_Service) -> files.Asset_Root_Config {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L262)
+
+Borrow the asset-root selection retained for the Julia service lifetime.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-shutdown-recovers-from-ingress-saturation"></a>
+
+### `julia_shutdown_recovers_from_ingress_saturation`
+
+```odin
+julia_shutdown_recovers_from_ingress_saturation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L782)
+
+Verify shutdown admission recovers after full ingress and completes through the router.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-callbacks-complete"></a>
+
+### `julia_terminal_callbacks_complete`
+
+```odin
+julia_terminal_callbacks_complete :: proc(host: ^Julia_Runtime_Host) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3016)
+
+Report whether every required Terminal callback was bound.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-dispatch-ingress"></a>
+
+### `julia_terminal_dispatch_ingress`
+
+```odin
+julia_terminal_dispatch_ingress :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, message: ^bridgemodel.Julia_Host_Ingress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3802)
+
+Dispatch one typed Terminal ingress envelope on the sole Julia owner thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-completion"></a>
+
+### `julia_terminal_emit_completion`
+
+```odin
+julia_terminal_emit_completion :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request_id: protocol.Request_Id, complete: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3523)
+
+Emit one completed or incomplete Julia Terminal evaluation command.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-completions"></a>
+
+### `julia_terminal_emit_completions`
+
+```odin
+julia_terminal_emit_completions :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3730)
+
+Publish every ready completion result through producer-owned pooled bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-evaluation"></a>
+
+### `julia_terminal_emit_evaluation`
+
+```odin
+julia_terminal_emit_evaluation :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t) -> (: bool, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3541)
+
+Convert one Julia evaluation command into a producer-owned terminal envelope.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-output"></a>
+
+### `julia_terminal_emit_output`
+
+```odin
+julia_terminal_emit_output :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t, request_id: protocol.Request_Id) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3507)
+
+Emit one Julia Terminal output command through producer-owned pooled bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-session-lifecycle"></a>
+
+### `julia_terminal_emit_session_lifecycle`
+
+```odin
+julia_terminal_emit_session_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3630)
+
+Publish every ready Terminal session lifecycle observation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-session-ready"></a>
+
+### `julia_terminal_emit_session_ready`
+
+```odin
+julia_terminal_emit_session_ready :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, generation: u64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3573)
+
+Fetch and publish Julia's startup banner for one installed Terminal session.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-emit-tick-stream"></a>
+
+### `julia_terminal_emit_tick_stream`
+
+```odin
+julia_terminal_emit_tick_stream :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3655)
+
+Publish every ready tick-stream configure or stop request.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-ingest-completion"></a>
+
+### `julia_terminal_ingest_completion`
+
+```odin
+julia_terminal_ingest_completion :: proc(host: ^Julia_Runtime_Host, request: protocol.Completion_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3386)
+
+Register one borrowed completion source with the rooted Julia Terminal host.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-ingest-evaluation"></a>
+
+### `julia_terminal_ingest_evaluation`
+
+```odin
+julia_terminal_ingest_evaluation :: proc(host: ^Julia_Runtime_Host, request: protocol.Evaluation_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3356)
+
+Submit one borrowed evaluation source to the rooted Julia Terminal host.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-ingest-tick-configuration"></a>
+
+### `julia_terminal_ingest_tick_configuration`
+
+```odin
+julia_terminal_ingest_tick_configuration :: proc(host: ^Julia_Runtime_Host, acknowledgement: protocol.Tick_Stream_Configuration_Acknowledged) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3420)
+
+Deliver one native tick-stream configuration result on the Julia owner thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-ingest-tick-pulse"></a>
+
+### `julia_terminal_ingest_tick_pulse`
+
+```odin
+julia_terminal_ingest_tick_pulse :: proc(host: ^Julia_Runtime_Host, pulse: protocol.Tick_Pulse) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3448)
+
+Deliver one coalesced native fixed-step pulse on the Julia owner thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-lifecycle-command-read"></a>
+
+### `julia_terminal_lifecycle_command_read`
+
+```odin
+julia_terminal_lifecycle_command_read :: proc(host: ^Julia_Runtime_Host) -> Julia_Terminal_Lifecycle_Command {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3600)
+
+Read primitive lifecycle fields while the Julia command is rooted.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-send-completion"></a>
+
+### `julia_terminal_send_completion`
+
+```odin
+julia_terminal_send_completion :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, command: ^julialib.jl_value_t, kind: i32, request_id: protocol.Request_Id) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3691)
+
+Publish one rooted Julia completion command through the native protocol.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-service"></a>
+
+### `julia_terminal_service`
+
+```odin
+julia_terminal_service :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3765)
+
+Pump bounded Julia Terminal work and publish every ready evaluation command.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-terminal-session-call"></a>
+
+### `julia_terminal_session_call`
+
+```odin
+julia_terminal_session_call :: proc(host: ^Julia_Runtime_Host, callback: ^julialib.jl_value_t, generation: u64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3340)
+
+Invoke one Terminal session lifecycle callback on the Julia owner thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-julia-view-content-retry-replaces-and-reclaims-nested-bytes"></a>
+
+### `julia_view_content_retry_replaces_and_reclaims_nested_bytes`
+
+```odin
+julia_view_content_retry_replaces_and_reclaims_nested_bytes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L852)
+
+Verify saturated presentation delivery retains only the newest exact pooled bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-make-animation-lifecycle-payload"></a>
+
+### `make_animation_lifecycle_payload`
+
+```odin
+make_animation_lifecycle_payload :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Lifecycle_Requested, operation: i32) -> Native_Animation_Lifecycle_Payload {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L341)
+
+Build one primitive lifecycle payload for the current runtime generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-make-animation-tick-payload"></a>
+
+### `make_animation_tick_payload`
+
+```odin
+make_animation_tick_payload :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Animation_Tick_Requested, slot: ^bridgemodel.Animation_Tick_Slot) -> Native_Animation_Tick_Payload {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L463)
+
+Build one primitive tick payload for the reserved immutable slot.
 
 <a id="symbol-odin-odin-src-bridge-procedure-make-solve-result"></a>
 
 ### `make_solve_result`
 
 ```odin
-make_solve_result :: proc(status: i32, iterations: i32, initial_error: f32, final_error: f32, converged: u8) -> Bridge_Solve_Result {...}
+make_solve_result :: proc(status, iterations: i32, initial_error, final_error: f32, converged: u8) -> Bridge_Solve_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-constraints.odin#L206)
 
-Build a solver outcome payload from its status, iteration, and error fields.
-
-Parameters:
-- status: Bridge status code for the solve outcome.
-- iterations: Number of solver iterations applied.
-- initial_error: Total constraint error before solving.
-- final_error: Total constraint error after solving.
-- converged: Non-zero when the solver met the allowable error target.
-
-Returns:
-- Populated bridge solve result payload.
+Build one bridge-safe solver outcome.
 
 <a id="symbol-odin-odin-src-bridge-procedure-mark-julia-reload-failed"></a>
 
 ### `mark_julia_reload_failed`
 
 ```odin
-mark_julia_reload_failed :: proc(service: ^Julia_Runtime_Service, archive_mtime: i64) {...}
+mark_julia_reload_failed :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1332)
 
 Preserve the active generation and suppress retries for one broken package revision.
 
@@ -4323,7 +5677,7 @@ Preserve the active generation and suppress retries for one broken package revis
 mark_julia_runtime_ready :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L735)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2735)
 
 Publish readiness after startup registration and priming have completed.
 Initialization alone is insufficient: the display may submit normal work only after this.
@@ -4336,9 +5690,9 @@ Initialization alone is insufficient: the display may submit normal work only af
 newest_completed_animation_tick_index :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L496)
 
-Find the newest worker completion without relying on event payload retention.
+Find the newest accepted completion without relying on event payload retention.
 Older completed sequences may be superseded because only the latest canonical intent is
 useful at the next fixed-step publication boundary.
 
@@ -4350,7 +5704,7 @@ useful at the next fixed-step publication boundary.
 newest_completed_view_snapshot_index :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L691)
 
 Find the newest completed slot without relying on event ordering or retention.
 Slot generation is authoritative because completion events only trigger display metadata.
@@ -4363,7 +5717,7 @@ Slot generation is authoritative because completion events only trigger display 
 notify_animation_cycle_boundary_local :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1343)
 
 Increment cycle-boundary generation counter for one-time consumer notification.
 
@@ -4375,55 +5729,67 @@ Increment cycle-boundary generation counter for one-time consumer notification.
 parse_animation_stable_id :: proc(stable_id, name: cstring) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1379)
 
 Parse a bridge-provided animation stable UUID string into typed identity.
 
-<a id="symbol-odin-odin-src-bridge-procedure-point-kind-to-type"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-animation-content-specification"></a>
 
-### `point_kind_to_type`
-
-```odin
-point_kind_to_type :: proc(kind: core.Shapes_Point_Type) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L274)
-
-Map a point kind to its bridge point-type code.
-
-<a id="symbol-odin-odin-src-bridge-procedure-point-view-from-point"></a>
-
-### `point_view_from_point`
+### `prepare_animation_content_specification`
 
 ```odin
-point_view_from_point :: proc(point: core.Shapes_Point, index: int) -> Bridge_Point_View {...}
+prepare_animation_content_specification :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, reloading: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/content_specification.odin#L25)
 
-Build a bridge point view payload from a resolved point and index.
+Prepare the entering value while retaining the active value for Exit and rollback Enter.
 
-<a id="symbol-odin-odin-src-bridge-procedure-poll-scratchpad-async-result"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-animation-lifecycle-slot"></a>
 
-### `poll_scratchpad_async_result`
+### `prepare_animation_lifecycle_slot`
 
 ```odin
-poll_scratchpad_async_result :: proc(state: ^core.Euclid_General_State) -> (: ^Scratchpad_Async_Slot, : bool) {...}
+prepare_animation_lifecycle_slot :: proc(state: ^core.Euclid_General_State, handle: bridgemodel.Animation_Lifecycle_Slot_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2770)
 
-Pop one completed Scratchpad result in worker completion order.
+Snapshot display-owned lifecycle intent into one reserved transaction slot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-julia-exception-format"></a>
+
+### `prepare_julia_exception_format`
+
+```odin
+prepare_julia_exception_format :: proc(exception_type: cstring, exception: ^julialib.jl_value_t) -> (: Julia_Exception_Format, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L380)
+
+Resolve Base formatters and capture the pending exception backtrace.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-julia-interface-content"></a>
+
+### `prepare_julia_interface_content`
+
+```odin
+prepare_julia_interface_content :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L106)
+
+Prepare Julia callback state without discarding the admitted catalogue registry.
 
 <a id="symbol-odin-odin-src-bridge-procedure-prepare-julia-interface-generation"></a>
 
 ### `prepare_julia_interface_generation`
 
 ```odin
-prepare_julia_interface_generation :: proc(iface: ^core.Euclid_Julia_Interface) {...}
+prepare_julia_interface_generation :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L70)
 
 Reset and resolve one state-owned Julia interface generation slot.
 The slot address remains stable for the host-state lifetime. Its registry arena is
@@ -4431,6 +5797,138 @@ retained across reuse and cleared before resolving callbacks for a new generatio
 
 Parameters:
 - iface: Inactive state-owned generation slot to prepare.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-julia-interface-reload-candidate"></a>
+
+### `prepare_julia_interface_reload_candidate`
+
+```odin
+prepare_julia_interface_reload_candidate :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1210)
+
+Register and resolve the requested animation in one inactive interface.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-view-snapshot-builders"></a>
+
+### `prepare_view_snapshot_builders`
+
+```odin
+prepare_view_snapshot_builders :: proc(slot: ^View_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1290)
+
+Initialize every future arena-backed payload builder for one free slot generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-view-snapshot-byte-builders"></a>
+
+### `prepare_view_snapshot_byte_builders`
+
+```odin
+prepare_view_snapshot_byte_builders :: proc(slot: ^View_Snapshot) -> [3]storage.Bounded_Builder_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1275)
+
+Initialize the byte-backed builders for one view snapshot generation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-prepare-view-snapshot-slot"></a>
+
+### `prepare_view_snapshot_slot`
+
+```odin
+prepare_view_snapshot_slot :: proc(slot: ^View_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1324)
+
+Reset and prepare arena storage only after the slot has returned to Free.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-bridge-status"></a>
+
+### `presentation_bridge_status`
+
+```odin
+presentation_bridge_status :: proc(outcome: bridgemodel.Communication_Send_Outcome) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-presentation.odin#L21)
+
+Map presentation transport outcomes onto the stable bridge status contract.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-literal-source"></a>
+
+### `presentation_literal_source`
+
+```odin
+presentation_literal_source :: proc(content: presentation_model.Presented_Text) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L87)
+
+Borrow exact canonical bytes for copy text and literal parse-failure rendering.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-literal-source-preserves-exact-bytes"></a>
+
+### `presentation_literal_source_preserves_exact_bytes`
+
+```odin
+presentation_literal_source_preserves_exact_bytes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L85)
+
+Verify literal failure and copy policy borrow the exact canonical bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-mime-from-abi"></a>
+
+### `presentation_mime_from_abi`
+
+```odin
+presentation_mime_from_abi :: proc(value: i32) -> (: presentation_model.Presentation_Mime, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-presentation.odin#L9)
+
+Decode the stable ABI MIME value into its native representation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-source-mode"></a>
+
+### `presentation_source_mode`
+
+```odin
+presentation_source_mode :: proc(mime: presentation_model.Presentation_Mime, source: string) -> Presentation_Source_Mode {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L73)
+
+Classify canonical presentation bytes without changing their source representation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-presentation-source-mode-uses-mime-and-outer-delimiters"></a>
+
+### `presentation_source_mode_uses_mime_and_outer_delimiters`
+
+```odin
+presentation_source_mode_uses_mime_and_outer_delimiters :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex_test.odin#L70)
+
+Verify MIME and complete outer delimiters jointly determine presentation mode.
+
+<a id="symbol-odin-odin-src-bridge-procedure-print-formatted-julia-exception"></a>
+
+### `print_formatted_julia_exception`
+
+```odin
+print_formatted_julia_exception :: proc(context_of_error: string, format: Julia_Exception_Format) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L365)
+
+Format and print one retained Julia exception, reporting formatter success.
 
 <a id="symbol-odin-odin-src-bridge-procedure-print-julia-exception"></a>
 
@@ -4440,12 +5938,85 @@ Parameters:
 print_julia_exception :: proc(context_of_error: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L414)
 
-Print Julia exception type/message details for a named bridge context.
+Print Julia exception type, message, and backtrace for a named bridge context.
 
 Notes:
-- Falls back to type-only output when Base sprint/showerror cannot be resolved.
+- Suspends Julia GC while retaining the original exception across formatter calls.
+- Falls back to context and type when Base formatting fails.
+
+<a id="symbol-odin-odin-src-bridge-procedure-print-julia-exception-static"></a>
+
+### `print_julia_exception_static`
+
+```odin
+print_julia_exception_static :: proc(context_of_error: string, ex_type: cstring, ex: ^julialib.jl_value_t) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L436)
+
+Print the original Julia exception identity when Julia formatting is unavailable.
+
+<a id="symbol-odin-odin-src-bridge-procedure-process-julia-terminal-ingress"></a>
+
+### `process_julia_terminal_ingress`
+
+```odin
+process_julia_terminal_ingress :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, message: ^bridgemodel.Julia_Host_Ingress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3864)
+
+Dispatch and return one Terminal ingress envelope to its producer.
+
+<a id="symbol-odin-odin-src-bridge-procedure-process-julia-worker-control"></a>
+
+### `process_julia_worker_control`
+
+```odin
+process_julia_worker_control :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress, decoded: Julia_Decoded_Control) -> Julia_Worker_Request_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3848)
+
+Execute one typed control and attach its bounded completion evidence.
+
+<a id="symbol-odin-odin-src-bridge-procedure-process-julia-worker-ingress"></a>
+
+### `process_julia_worker_ingress`
+
+```odin
+process_julia_worker_ingress :: proc(service: ^Julia_Runtime_Service, state: ^Julia_Worker_State, message: ^bridgemodel.Julia_Host_Ingress) -> (: Julia_Worker_Run_Result, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3877)
+
+Process one borrowed worker ingress envelope and report whether the loop may continue.
+
+<a id="symbol-odin-odin-src-bridge-procedure-programmatic-selection-rejects-unregistered-target"></a>
+
+### `programmatic_selection_rejects_unregistered_target`
+
+```odin
+programmatic_selection_rejects_unregistered_target :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L235)
+
+Verify a target outside the registry cannot disturb current selection.
+
+<a id="symbol-odin-odin-src-bridge-procedure-programmatic-selection-synchronizes-tree-state"></a>
+
+### `programmatic_selection_synchronizes_tree_state`
+
+```odin
+programmatic_selection_synchronizes_tree_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations_test.odin#L205)
+
+Verify programmatic selection synchronizes flags, ancestry, and reveal intent.
 
 <a id="symbol-odin-odin-src-bridge-procedure-publish-available-animation-tick"></a>
 
@@ -4455,7 +6026,7 @@ Notes:
 publish_available_animation_tick :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L364)
 
 Commit one completed generation-matched animation batch at a frame boundary.
 Event draining updates service metadata, while completed slot storage remains authoritative.
@@ -4466,113 +6037,124 @@ Every completed slot is recycled after selecting and attempting the newest valid
 ### `publish_available_view_snapshot`
 
 ```odin
-publish_available_view_snapshot :: proc(state: ^core.Euclid_General_State) -> bool {...}
+publish_available_view_snapshot :: proc(state: ^core.Euclid_General_State, drain_events: bool = true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L555)
 
-Publish the latest complete semantic snapshot into display-owned dynview.
-Publication copies validated semantic spans, then recycles the previous published slot.
-Invalid or stale generations clear selection-incompatible display content.
+Publish the newest valid complete snapshot and recycle superseded storage.
 
 <a id="symbol-odin-odin-src-bridge-procedure-publish-julia-interface-reload"></a>
 
 ### `publish_julia_interface_reload`
 
 ```odin
-publish_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface: ^core.Euclid_Julia_Interface, staged_slot: int, service: ^Julia_Runtime_Service) {...}
+publish_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface: ^bridgemodel.Euclid_Julia_Interface, staged_slot: int, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1310)
 
 Publish one validated interface generation and retire its predecessor.
 
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-along-floor-segment"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-publish-presentation-snapshot"></a>
 
-### `push_dust_along_floor_segment`
-
-```odin
-push_dust_along_floor_segment :: proc(state: ^core.Euclid_General_State, point1, point2: core.Vector3) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L150)
-
-Emit sampled dust pushes along a floor-level segment between two positions.
-
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-for-compass-segment-if-floor-contact"></a>
-
-### `push_dust_for_compass_segment_if_floor_contact`
+### `publish_presentation_snapshot`
 
 ```odin
-push_dust_for_compass_segment_if_floor_contact :: proc(state: ^core.Euclid_General_State) {...}
+publish_presentation_snapshot :: proc(state: ^core.Euclid_General_State, staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L590)
 
-Emit sampled floor-contact dust along the active compass segment.
+Materialize one canonical presentation through the existing snapshot publisher.
+The caller owns staging and guarantees that any semantic document remains borrowed
+until this procedure returns.
 
-Notes:
-- No-op unless both compass joints are valid and near floor height.
+<a id="symbol-odin-odin-src-bridge-procedure-publish-presented-text-clones-exact-counted-bytes"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-for-connected-line"></a>
-
-### `push_dust_for_connected_line`
+### `publish_presented_text_clones_exact_counted_bytes`
 
 ```odin
-push_dust_for_connected_line :: proc(state: ^core.Euclid_General_State, point_index: int, host_index: int) {...}
+publish_presented_text_clones_exact_counted_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L891)
 
-Emit floor-contact dust for one line when it is connected to the event point.
+Verify the raw-pointer ABI clones exact counted bytes and rejects invalid input.
 
-Notes:
-- A connected line on z=0 emits sampled pushes along the segment.
-- A connected line straddling z=0 emits one push at the segment crossing point.
+<a id="symbol-odin-odin-src-bridge-procedure-publish-view-snapshot-slot"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-for-connected-lines-on-floor-event"></a>
-
-### `push_dust_for_connected_lines_on_floor_event`
+### `publish_view_snapshot_slot`
 
 ```odin
-push_dust_for_connected_lines_on_floor_event :: proc(state: ^core.Euclid_General_State, point_index: int) {...}
+publish_view_snapshot_slot :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L522)
 
-Emit dust for line segments connected to a point when a crossing/touch event occurs.
+Publish the latest complete semantic snapshot into display-owned dynview.
+Publication copies validated semantic spans, then recycles the previous published slot.
+Invalid or stale generations clear selection-incompatible display content.
 
-Notes:
-- If a connected line lies on z=0, emit sampled pushes along the segment.
-- If a connected line straddles z=0, emit one push at the segment crossing point.
+<a id="symbol-odin-odin-src-bridge-procedure-published-view-snapshot-equals"></a>
 
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-if-floor-contact"></a>
-
-### `push_dust_if_floor_contact`
+### `published_view_snapshot_equals`
 
 ```odin
-push_dust_if_floor_contact :: proc(state: ^core.Euclid_General_State, pos: core.Vector3) {...}
+published_view_snapshot_equals :: proc(service: ^Julia_Runtime_Service, candidate: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1203)
 
-Emit floor-contact dust when a point is close to the drawing plane.
+Compare complete semantic payloads without relying on hashes or generations.
 
-<a id="symbol-odin-odin-src-bridge-procedure-push-dust-if-floor-crossing"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-queue-compass-filled-dust-contact"></a>
 
-### `push_dust_if_floor_crossing`
+### `queue_compass_filled_dust_contact`
 
 ```odin
-push_dust_if_floor_crossing :: proc(state: ^core.Euclid_General_State, previous_pos, current_pos: core.Vector3, has_previous: bool) -> bool {...}
+queue_compass_filled_dust_contact :: proc(state: ^core.Euclid_General_State, previous_first, previous_second, current_first, current_second: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin#L61)
 
-Emit one dust push only when a point newly reaches or crosses z=0.
+Queue one compound filled-compass sweep when both legs lie on the floor.
 
-Notes:
-- Remaining on the floor plane emits no repeated pushes.
-- Leaving the floor plane emits no push.
+<a id="symbol-odin-odin-src-bridge-procedure-queue-revealed-label-dust-contact"></a>
+
+### `queue_revealed_label_dust_contact`
+
+```odin
+queue_revealed_label_dust_contact :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, font_size: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin#L35)
+
+Queue one text-width contact when a floor label becomes visible.
+
+<a id="symbol-odin-odin-src-bridge-procedure-queue-tool-dust-contact"></a>
+
+### `queue_tool_dust_contact`
+
+```odin
+queue_tool_dust_contact :: proc(state: ^core.Euclid_General_State, endpoint: Vector3) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin#L23)
+
+Queue one tool endpoint at the floor boundary.
+
+<a id="symbol-odin-odin-src-bridge-procedure-record-animation-loaded"></a>
+
+### `record_animation_loaded`
+
+```odin
+record_animation_loaded :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, generation: ^julialib.jl_value_t) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L606)
+
+Record one successful UUID binding against its owning runtime generation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-record-animation-tick-outcome"></a>
 
@@ -4582,21 +6164,9 @@ Notes:
 record_animation_tick_outcome :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, committed: bool, reject_reason: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L394)
 
 Record the commit/reject bookkeeping and trace event for one completed tick.
-
-<a id="symbol-odin-odin-src-bridge-procedure-record-completed-scratchpad-slot"></a>
-
-### `record_completed_scratchpad_slot`
-
-```odin
-record_completed_scratchpad_slot :: proc(service: ^Julia_Runtime_Service, slot_index: i32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L724)
-
-Enqueue one completed scratchpad slot for the polling consumer.
 
 <a id="symbol-odin-odin-src-bridge-procedure-record-julia-event-failure"></a>
 
@@ -4606,9 +6176,21 @@ Enqueue one completed scratchpad slot for the polling consumer.
 record_julia_event_failure :: proc(service: ^Julia_Runtime_Service, event: Julia_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L713)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2719)
 
 Record a failed Julia event and fail the lifecycle on terminal events.
+
+<a id="symbol-odin-odin-src-bridge-procedure-record-julia-evidence"></a>
+
+### `record_julia_evidence`
+
+```odin
+record_julia_evidence :: proc(state: ^core.Euclid_General_State, event: evidence_trace.Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1368)
+
+Record one semantic event from the Julia owner without formatting or allocation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-record-runtime-reload-event"></a>
 
@@ -4618,7 +6200,7 @@ Record a failed Julia event and fail the lifecycle on terminal events.
 record_runtime_reload_event :: proc(state: ^core.Euclid_General_State, event_name: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L844)
 
 Record one reload lifecycle event using current runtime service state.
 
@@ -4629,47 +6211,83 @@ Parameters:
 Returns:
 - none.
 
+<a id="symbol-odin-odin-src-bridge-procedure-record-scene-batch-evidence"></a>
+
+### `record_scene_batch_evidence`
+
+```odin
+record_scene_batch_evidence :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind, failed: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L688)
+
+Record one scene-batch outcome using the current animation tick identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-record-scene-command-evidence"></a>
+
+### `record_scene_command_evidence`
+
+```odin
+record_scene_command_evidence :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L723)
+
+Record one committed scene command using compact kind-specific payload fields.
+
+<a id="symbol-odin-odin-src-bridge-procedure-recycle-rejected-animation-tick"></a>
+
+### `recycle_rejected_animation_tick`
+
+```odin
+recycle_rejected_animation_tick :: proc(service: ^Julia_Runtime_Service, completed: bridgemodel.Animation_Tick_Completed) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1847)
+
+Recycle a rejected completion only when its handle owns the exact completed slot.
+
 <a id="symbol-odin-odin-src-bridge-procedure-refresh-packaged-assets"></a>
 
 ### `refresh_packaged_assets`
 
 ```odin
-refresh_packaged_assets :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, archive_mtime: i64) -> bool {...}
+refresh_packaged_assets :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, package_identity: [32]byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L944)
 
-Re-extract and re-include packaged assets, rolling back and reporting on failure.
+Re-extract packaged assets, rolling back and reporting on failure.
 
 Returns:
-- true when both the re-extract and the script re-include succeed.
+- true when the candidate source tree was refreshed successfully.
 
 <a id="symbol-odin-odin-src-bridge-procedure-rehash-animation-lookup"></a>
 
 ### `rehash_animation_lookup`
 
 ```odin
-rehash_animation_lookup :: proc(ji: ^core.Euclid_Julia_Interface, old_entries: []core.Euclid_Julia_Animation_Lookup_Entry, old_capacity: int) -> bool {...}
+rehash_animation_lookup :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, old_entries: []bridgemodel.Euclid_Julia_Animation_Lookup_Entry, old_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1011)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1801)
 
 Reinsert every occupied entry from the old lookup table into the grown one.
 
 Returns:
 - true when all occupied entries rehash without collision or overflow.
 
-<a id="symbol-odin-odin-src-bridge-procedure-reject-duplicate-stable-id"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-reject-julia-interface-reload"></a>
 
-### `reject_duplicate_stable_id`
+### `reject_julia_interface_reload`
 
 ```odin
-reject_duplicate_stable_id :: proc(state: ^core.Euclid_General_State, name, stable_id_text: cstring, stable_id: uuid.Identifier, parent_stable_id_text: cstring) -> bool {...}
+reject_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction, message: string, discard_candidate: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1174)
 
-Reject duplicate stable UUID registration before insertion.
+Roll back one candidate transaction after an explicit diagnostic.
 
 <a id="symbol-odin-odin-src-bridge-procedure-release-completed-animation-ticks"></a>
 
@@ -4679,22 +6297,22 @@ Reject duplicate stable UUID registration before insertion.
 release_completed_animation_ticks :: proc(service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L511)
 
-Release all consumed or superseded animation completion slots.
+Release all consumed or superseded accepted animation slots.
 Pending slots remain worker-owned and must not be recycled by the display thread.
 
-<a id="symbol-odin-odin-src-bridge-procedure-release-scratchpad-async-result"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-release-published-view-snapshot"></a>
 
-### `release_scratchpad_async_result`
+### `release_published_view_snapshot`
 
 ```odin
-release_scratchpad_async_result :: proc(slot: ^Scratchpad_Async_Slot) {...}
+release_published_view_snapshot :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L736)
 
-Return one consumed Scratchpad result slot to bounded service storage.
+Clear display aliases before releasing the slot that owns their storage.
 
 <a id="symbol-odin-odin-src-bridge-procedure-release-superseded-completed-view-snapshots"></a>
 
@@ -4704,42 +6322,58 @@ Return one consumed Scratchpad result slot to bounded service storage.
 release_superseded_completed_view_snapshots :: proc(service: ^Julia_Runtime_Service, newest_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L708)
 
 Release older complete generations after selecting the newest publication.
 Pending and currently published slots retain their ownership states unchanged.
+
+<a id="symbol-odin-odin-src-bridge-procedure-reload-candidate-gc-stack"></a>
+
+### `reload_candidate_gc_stack`
+
+```odin
+reload_candidate_gc_stack :: proc(service: ^Julia_Runtime_Service, package_identity: [32]byte) -> ^^julialib.jl_gcframe_t {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1105)
+
+Require the Julia owner thread's GC stack before rooting a reload candidate.
 
 <a id="symbol-odin-odin-src-bridge-procedure-reload-packaged-assets-if-updated"></a>
 
 ### `reload_packaged_assets_if_updated`
 
 ```odin
-reload_packaged_assets_if_updated :: proc(state: ^core.Euclid_General_State) -> bool {...}
+reload_packaged_assets_if_updated :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, target: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L887)
 
 Detect packaged asset updates and hot-reload Julia script/interface state when changed.
 
-<a id="symbol-odin-odin-src-bridge-procedure-remove-from-child-chain"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-report-missing-julia-terminal-callbacks"></a>
 
-### `remove_from_child_chain`
+### `report_missing_julia_terminal_callbacks`
 
 ```odin
-remove_from_child_chain :: proc(state: ^core.Euclid_General_State, parent_point: ^core.Shapes_Point, child: int) -> bool {...}
+report_missing_julia_terminal_callbacks :: proc(host: ^Julia_Runtime_Host) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-points.odin#L896)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3045)
 
-Unlink a child from a parent's child chain, reporting whether it was removed.
+Report which required Terminal callbacks were absent during host construction.
 
-Parameters:
-- state: Global runtime state passed from the host application.
-- parent_point: Parent point owning the child chain.
-- child: Child index to remove from the chain.
+<a id="symbol-odin-odin-src-bridge-procedure-reserve-animation-lifecycle-slot"></a>
 
-Returns:
-- true when the child was found and unlinked from a clean, acyclic chain.
+### `reserve_animation_lifecycle_slot`
+
+```odin
+reserve_animation_lifecycle_slot :: proc(service: ^Julia_Runtime_Service) -> (: bridgemodel.Animation_Lifecycle_Slot_Handle, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2751)
+
+Reserve the single bounded lifecycle slot and advance its incarnation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-reserve-animation-tick-slot"></a>
 
@@ -4749,22 +6383,22 @@ Returns:
 reserve_animation_tick_slot :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L480)
 
 Reserve free fixed storage for one worker-produced animation result.
 Slots are service-owned and recycled in place; no animation-tick allocation is permitted.
 
-<a id="symbol-odin-odin-src-bridge-procedure-reserve-scratchpad-async-slot"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-reserve-view-candidate"></a>
 
-### `reserve_scratchpad_async_slot`
+### `reserve_view_candidate`
 
 ```odin
-reserve_scratchpad_async_slot :: proc(service: ^Julia_Runtime_Service) -> int {...}
+reserve_view_candidate :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1189)
 
-Reserve one free display-owned slot for a copied request payload.
+Reserve one snapshot slot for lazy preparation by request-owned Julia work.
 
 <a id="symbol-odin-odin-src-bridge-procedure-reserve-view-snapshot"></a>
 
@@ -4774,45 +6408,45 @@ Reserve one free display-owned slot for a copied request payload.
 reserve_view_snapshot :: proc(service: ^Julia_Runtime_Service) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1179)
 
 Return a free snapshot slot that is neither pending nor displayed.
 Published slots are intentionally unavailable even after their semantic data is copied,
-because fallback text still aliases the slot.
+because presentation bytes still alias the slot.
 
 <a id="symbol-odin-odin-src-bridge-procedure-reset-animation-switch-state"></a>
 
 ### `reset_animation_switch_state`
 
 ```odin
-reset_animation_switch_state :: proc(state: ^core.Euclid_General_State) {...}
+reset_animation_switch_state :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L625)
 
-Clear animation-owned shapes, tools, and metadata ahead of an animation switch.
+Retire animation-owned native state into the generation about to initiate.
 
-<a id="symbol-odin-odin-src-bridge-procedure-reset-current-animation-loop"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-reset-view-snapshot-slot-payload"></a>
 
-### `reset_current_animation_loop`
+### `reset_view_snapshot_slot_payload`
 
 ```odin
-reset_current_animation_loop :: proc(state: ^core.Euclid_General_State) -> bool {...}
+reset_view_snapshot_slot_payload :: proc(slot: ^View_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1248)
 
-Restart the currently selected animation by running clean then initiate callbacks.
+Clear generation payload metadata without copying the slot-owned arena owner.
 
 <a id="symbol-odin-odin-src-bridge-procedure-reset-view-snapshot-staging"></a>
 
 ### `reset_view_snapshot_staging`
 
 ```odin
-reset_view_snapshot_staging :: proc(staging: ^core.Dynview_System) {...}
+reset_view_snapshot_staging :: proc(staging: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1532)
 
 Reset worker-only semantic emission storage for one generation.
 Capacity remains allocated; only populated lengths, errors, and cache validity are reset.
@@ -4825,7 +6459,7 @@ Capacity remains allocated; only populated lengths, errors, and cache validity a
 resolve_base_module :: proc() -> ^julialib.jl_module_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L243)
 
 Resolve Julia Base module handle used for exception formatting.
 
@@ -4834,10 +6468,10 @@ Resolve Julia Base module handle used for exception formatting.
 ### `resolve_julia_interface_callbacks`
 
 ```odin
-resolve_julia_interface_callbacks :: proc(iface: ^core.Euclid_Julia_Interface, main_module: ^julialib.jl_module_t) {...}
+resolve_julia_interface_callbacks :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, main_module: ^julialib.jl_module_t) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L96)
 
 Resolve the Julia callback function handles for one interface generation slot.
 
@@ -4846,12 +6480,12 @@ Resolve the Julia callback function handles for one interface generation slot.
 ### `resolve_julia_sysimage_path`
 
 ```odin
-resolve_julia_sysimage_path :: proc() -> (: string, : bool) {...}
+resolve_julia_sysimage_path :: proc(asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L23)
 
-Resolve the optional custom Julia sysimage beside the Euclid executable.
+Resolve the mandatory verified Julia sysimage from packaged assets.
 
 <a id="symbol-odin-odin-src-bridge-procedure-resolve-main-include-function"></a>
 
@@ -4861,7 +6495,7 @@ Resolve the optional custom Julia sysimage beside the Euclid executable.
 resolve_main_include_function :: proc(exit_on_failure: bool) -> (: ^julialib.jl_value_t, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L306)
 
 Resolve the Main.include function used to load packaged Julia scripts.
 
@@ -4873,19 +6507,31 @@ Resolve the Main.include function used to load packaged Julia scripts.
 resolve_main_module :: proc() -> ^julialib.jl_module_t {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L234)
 
 Resolve Julia Main module handle used for bridge function lookup.
+
+<a id="symbol-odin-odin-src-bridge-procedure-resolve-packaged-julia-content-path"></a>
+
+### `resolve_packaged_julia_content_path`
+
+```odin
+resolve_packaged_julia_content_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L276)
+
+Resolve the packaged Julia content directory used by generation loading.
 
 <a id="symbol-odin-odin-src-bridge-procedure-resolve-packaged-julia-project-path"></a>
 
 ### `resolve_packaged_julia_project_path`
 
 ```odin
-resolve_packaged_julia_project_path :: proc(exit_on_failure: bool) -> (: string, : bool) {...}
+resolve_packaged_julia_project_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L261)
 
 Resolve the packaged Julia project directory that owns Project.toml.
 
@@ -4894,48 +6540,36 @@ Resolve the packaged Julia project directory that owns Project.toml.
 ### `resolve_packaged_script_include_path`
 
 ```odin
-resolve_packaged_script_include_path :: proc(exit_on_failure: bool) -> (: string, : bool) {...}
+resolve_packaged_script_include_path :: proc(exit_on_failure: bool, asset_config: ^files.Asset_Root_Config = nil) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/bootstrap.odin#L291)
 
 Resolve the packaged Julia script path needed for Main.include.
 
-<a id="symbol-odin-odin-src-bridge-procedure-resolve-parent-animation-by-stable-id"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-retain-display-view-content"></a>
 
-### `resolve_parent_animation_by_stable_id`
-
-```odin
-resolve_parent_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, parent_stable_id_text: cstring) -> (: ^core.Euclid_Julia_Animation_Interface, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L1156)
-
-Resolve a parent animation from the stable UUID text supplied by Julia.
-
-<a id="symbol-odin-odin-src-bridge-procedure-resolve-pkg-activate-function"></a>
-
-### `resolve_pkg_activate_function`
+### `retain_display_view_content`
 
 ```odin
-resolve_pkg_activate_function :: proc(exit_on_failure: bool) -> (: ^julialib.jl_value_t, : bool) {...}
+retain_display_view_content :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/bootstrap.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1780)
 
-Resolve the Julia `Pkg.activate` function used to activate the packaged project.
+Retain only the newest presentation until the display can validate its generation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-restore-current-animation-after-reload"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-return-julia-egress"></a>
 
-### `restore_current_animation_after_reload`
+### `return_julia_egress`
 
 ```odin
-restore_current_animation_after_reload :: proc(state: ^core.Euclid_General_State, animation_stable_id: uuid.Identifier) -> bool {...}
+return_julia_egress :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1737)
 
-Restore the current animation selection after a successful script reload.
+Return one consumed Julia-owned egress envelope to its producer for reclamation.
 
 <a id="symbol-odin-odin-src-bridge-procedure-rollback-animation-tick-slot"></a>
 
@@ -4945,7 +6579,7 @@ Restore the current animation selection after a successful script reload.
 rollback_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, total_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L353)
 
 Recycle a tick slot and retain its elapsed time after a failed submission.
 
@@ -4954,57 +6588,82 @@ Recycle a tick slot and retain its elapsed time after a failed submission.
 ### `rollback_julia_interface_reload`
 
 ```odin
-rollback_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface, staged_interface: ^core.Euclid_Julia_Interface, service: ^Julia_Runtime_Service, archive_mtime: i64) {...}
+rollback_julia_interface_reload :: proc(state: ^core.Euclid_General_State, previous_interface, staged_interface: ^bridgemodel.Euclid_Julia_Interface, service: ^Julia_Runtime_Service, package_identity: [32]byte) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1293)
 
 Restore the active generation after staged registration or activation fails.
 
-<a id="symbol-odin-odin-src-bridge-procedure-run-constraint-iterations"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-route-animation-egress-completion"></a>
 
-### `run_constraint_iterations`
-
-```odin
-run_constraint_iterations :: proc(point_system: ^core.Shapes_Point_System, allowable_error: f32, iteration_limit: i32) -> (: i32, : f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L421)
-
-Run alternating forward/reverse solver passes until convergence or the limit.
-
-Parameters:
-- point_system: Point system whose constraints are applied.
-- allowable_error: Target maximum total constraint error.
-- iteration_limit: Maximum solve iterations to attempt.
-
-Returns:
-- iterations: Number of iterations applied.
-- error: Total constraint error after the final iteration.
-
-<a id="symbol-odin-odin-src-bridge-procedure-run-harness-scenario-task"></a>
-
-### `run_harness_scenario_task`
+### `route_animation_egress_completion`
 
 ```odin
-run_harness_scenario_task :: proc(data: rawptr) -> bool {...}
+route_animation_egress_completion :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> Animation_Egress_Route_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1931)
+
+Route checked animation tick and lifecycle completions to their slot owners.
+
+<a id="symbol-odin-odin-src-bridge-procedure-route-julia-egress-message"></a>
+
+### `route_julia_egress_message`
+
+```odin
+route_julia_egress_message :: proc(service: ^Julia_Runtime_Service, message: ^bridgemodel.Julia_Host_Egress) -> (: Julia_Event, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1949)
+
+Route one borrowed egress envelope and return any accepted Julia event.
+
+<a id="symbol-odin-odin-src-bridge-procedure-route-retained-display-view-content"></a>
+
+### `route_retained_display_view_content`
+
+```odin
+route_retained_display_view_content :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1790)
+
+Route one retained presentation after its owning lifecycle boundary commits.
+
+<a id="symbol-odin-odin-src-bridge-procedure-run-harness-scenario"></a>
+
+### `run_harness_scenario`
+
+```odin
+run_harness_scenario :: proc(host: ^Julia_Runtime_Host, request: bridgemodel.Harness_Scenario_Requested) -> bool {...}
+```
 
 Execute one harness scenario callback after deterministic stepping.
 
-<a id="symbol-odin-odin-src-bridge-procedure-run-julia-request-task"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-scene-command-batch-has-drawing-activity"></a>
 
-### `run_julia_request_task`
+### `scene_command_batch_has_drawing_activity`
 
 ```odin
-run_julia_request_task :: proc(request: Julia_Request) -> bool {...}
+scene_command_batch_has_drawing_activity :: proc(batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L877)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L633)
 
-Run a request's task callback when present, preserving the prior success state.
+Report whether one accepted batch represents grounded drawing activity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-scene-command-batch-tool-contact-count"></a>
+
+### `scene_command_batch_tool_contact_count`
+
+```odin
+scene_command_batch_tool_contact_count :: proc(batch: ^Scene_Command_Batch) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L445)
+
+Count commands that can enqueue one compound tool-contact intent.
 
 <a id="symbol-odin-odin-src-bridge-procedure-scene-command-batch-wellformed"></a>
 
@@ -5014,10 +6673,22 @@ Run a request's task callback when present, preserving the prior success state.
 scene_command_batch_wellformed :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L431)
 
 Report whether a batch is structurally usable before per-command validation.
 Rejects nil inputs, stale animation identity, truncated lists, and overflow.
+
+<a id="symbol-odin-odin-src-bridge-procedure-scene-command-evidence"></a>
+
+### `scene_command_evidence`
+
+```odin
+scene_command_evidence :: proc(command: ^Scene_Command) -> (: evidence_trace.Kind, : evidence_trace.Event_Payload) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L709)
+
+Select compact typed evidence for one committed scene command.
 
 <a id="symbol-odin-odin-src-bridge-procedure-schedule-animation-tick"></a>
 
@@ -5027,7 +6698,7 @@ Rejects nil inputs, stale animation identity, truncated lists, and overflow.
 schedule_animation_tick :: proc(state: ^core.Euclid_General_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L143)
 
  Perform a single animation frame update for the julia system, including
  updating the state, hot-reloading julia code and assets, etc. as required.
@@ -5039,142 +6710,17 @@ Parameters:
 Notes:
 - Julia exceptions are logged and ignored for this step.
 
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-async-result-text"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-seal-view-snapshot-record-payloads"></a>
 
-### `scratchpad_async_result_text`
-
-```odin
-scratchpad_async_result_text :: proc(slot: ^Scratchpad_Async_Slot) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L109)
-
-Return the completed result text stored inline in one async slot.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-async-task"></a>
-
-### `scratchpad_async_task`
+### `seal_view_snapshot_record_payloads`
 
 ```odin
-scratchpad_async_task :: proc(data: rawptr) -> bool {...}
+seal_view_snapshot_record_payloads :: proc(slot: ^View_Snapshot) -> (: View_Snapshot_Sealed_Records, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1496)
 
-Execute one copied Scratchpad request on the Julia owner thread.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-classify-input-direct"></a>
-
-### `scratchpad_classify_input_direct`
-
-```odin
-scratchpad_classify_input_direct :: proc(state: ^core.Euclid_General_State, text: string, input_mode: Scratchpad_Input_Mode) -> i32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L184)
-
-Classify scratchpad text as parse-error/incomplete/complete.
-
-Returns:
-- SCRATCHPAD_PARSE_ERROR when input has syntax errors.
-- SCRATCHPAD_PARSE_INCOMPLETE when input is a valid prefix.
-- SCRATCHPAD_PARSE_COMPLETE when input is complete.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-complete-input-direct"></a>
-
-### `scratchpad_complete_input_direct`
-
-```odin
-scratchpad_complete_input_direct :: proc(state: ^core.Euclid_General_State, text: string, caret_byte: int, input_mode: Scratchpad_Input_Mode) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L216)
-
-Resolve one generic scratchpad completion request from full input text and caret byte offset.
-
-Returns:
-- Encoded completion payload when Julia resolves an applicable replacement.
-- Empty string when no completion should be applied.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-history-next-direct"></a>
-
-### `scratchpad_history_next_direct`
-
-```odin
-scratchpad_history_next_direct :: proc(state: ^core.Euclid_General_State) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L340)
-
-Move scratchpad history cursor one step forward and return suggested input.
-
-Notes:
-- The helper forwards the request through the registered Julia callback and
-  returns the next suggested input text when the history cursor advances.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-history-previous-direct"></a>
-
-### `scratchpad_history_previous_direct`
-
-```odin
-scratchpad_history_previous_direct :: proc(state: ^core.Euclid_General_State, input_mode: Scratchpad_Input_Mode) -> string {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L312)
-
-Move scratchpad history cursor one step backward and return suggested input.
-
-Notes:
-- The helper forwards the request through the registered Julia callback and
-  returns the resolved suggestion text for the UI to display.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-history-reset-cursor-direct"></a>
-
-### `scratchpad_history_reset_cursor_direct`
-
-```odin
-scratchpad_history_reset_cursor_direct :: proc(state: ^core.Euclid_General_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L365)
-
-Reset scratchpad history cursor to the position after the most recent entry.
-
-Notes:
-- The helper forwards the reset request to Julia and reports whether the
-  callback completed successfully.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-queue-input-direct"></a>
-
-### `scratchpad_queue_input_direct`
-
-```odin
-scratchpad_queue_input_direct :: proc(state: ^core.Euclid_General_State, text: string, input_mode: Scratchpad_Input_Mode) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L251)
-
-Queue a complete scratchpad input for one-per-frame execution.
-
-Returns:
-- true when queued successfully.
-- false when queueing fails.
-
-<a id="symbol-odin-odin-src-bridge-procedure-scratchpad-save-history-to-file-direct"></a>
-
-### `scratchpad_save_history_to_file_direct`
-
-```odin
-scratchpad_save_history_to_file_direct :: proc(state: ^core.Euclid_General_State, path: string) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L283)
-
-Save scratchpad history entries to a file path through Julia runtime.
-
-Returns:
-- true when history is written successfully.
-- false when bridge callback is unavailable or writing fails.
+Seal every appended semantic record family as one immutable payload set.
 
 <a id="symbol-odin-odin-src-bridge-procedure-select-animation-by-stable-id"></a>
 
@@ -5184,7 +6730,7 @@ Returns:
 select_animation_by_stable_id :: proc(state: ^core.Euclid_General_State, stable_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L734)
 
 Select one animation by stable UUID without involving UI input handling.
 
@@ -5195,6 +6741,18 @@ Parameters:
 Returns:
 - ok: true when the animation exists and selection state was updated.
 
+<a id="symbol-odin-odin-src-bridge-procedure-select-animation-programmatically"></a>
+
+### `select_animation_programmatically`
+
+```odin
+select_animation_programmatically :: proc(state: ^core.Euclid_General_State, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L664)
+
+Synchronize one programmatic animation selection and request its tree reveal.
+
 <a id="symbol-odin-odin-src-bridge-procedure-select-default-animation"></a>
 
 ### `select_default_animation`
@@ -5203,57 +6761,381 @@ Returns:
 select_default_animation :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L697)
 
-Select the first non-scratchpad animation as default selection.
+Select the first non-Terminal animation as default selection.
 
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-position-with-floor-crossing-dust"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-send-julia-ingress-control"></a>
 
-### `set_point_position_with_floor_crossing_dust`
-
-```odin
-set_point_position_with_floor_crossing_dust :: proc(state: ^core.Euclid_General_State, index: int, pos: core.Vector3) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L327)
-
-Update one point position and emit floor-crossing dust only.
-
-<a id="symbol-odin-odin-src-bridge-procedure-set-point-position-with-floor-dust-effects"></a>
-
-### `set_point_position_with_floor_dust_effects`
+### `send_julia_ingress_control`
 
 ```odin
-set_point_position_with_floor_dust_effects :: proc(state: ^core.Euclid_General_State, index: int, pos: core.Vector3) {...}
+send_julia_ingress_control :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Ingress) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2360)
 
-Update one point position and emit floor-contact plus crossing dust effects.
+Enqueue one already-owned typed control value without blocking the display thread.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-presented-text"></a>
+
+### `send_presented_text`
+
+```odin
+send_presented_text :: proc(state: ^core.Euclid_General_State, mime: presentation_model.Presentation_Mime, source: []u8) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2155)
+
+Enqueue canonical view content without blocking, retaining only the newest retry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-scenario-presented-text"></a>
+
+### `send_scenario_presented_text`
+
+```odin
+send_scenario_presented_text :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2134)
+
+Publish scenario content from the Julia owner, retaining the newest retry.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-scenario-view-content"></a>
+
+### `send_scenario_view_content`
+
+```odin
+send_scenario_view_content :: proc(service: ^Julia_Runtime_Service, request: bridgemodel.Scenario_View_Content_Requested) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2473)
+
+Clone scenario presentation source into the display-owned ingress pool.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-completion-request"></a>
+
+### `send_terminal_completion_request`
+
+```odin
+send_terminal_completion_request :: proc(service: ^Julia_Runtime_Service, request: protocol.Completion_Requested) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2503)
+
+Clone completion source into the display-owned ingress pool and enqueue it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-completion-result"></a>
+
+### `send_terminal_completion_result`
+
+```odin
+send_terminal_completion_result :: proc(service: ^Julia_Runtime_Service, result: protocol.Completion_Result) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2607)
+
+Clone completion insertion into the Julia-owned egress pool and enqueue it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-egress"></a>
+
+### `send_terminal_egress`
+
+```odin
+send_terminal_egress :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Egress) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2550)
+
+Enqueue one typed worker-owned Terminal result without blocking.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-evaluation"></a>
+
+### `send_terminal_evaluation`
+
+```odin
+send_terminal_evaluation :: proc(service: ^Julia_Runtime_Service, request: protocol.Evaluation_Requested) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2440)
+
+Clone evaluation source into the display-owned ingress pool and enqueue it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-ingress"></a>
+
+### `send_terminal_ingress`
+
+```odin
+send_terminal_ingress :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Ingress) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2416)
+
+Clone and enqueue one typed Terminal ingress message without blocking.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-output"></a>
+
+### `send_terminal_output`
+
+```odin
+send_terminal_output :: proc(service: ^Julia_Runtime_Service, output: protocol.Terminal_Output_Batch) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2574)
+
+Clone ordered terminal bytes into the Julia-owned egress pool and enqueue them.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-output-until-sent"></a>
+
+### `send_terminal_output_until_sent`
+
+```odin
+send_terminal_output_until_sent :: proc(service: ^Julia_Runtime_Service, output: protocol.Terminal_Output_Batch) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3492)
+
+Retry one dynamic Terminal output batch until sent or runtime shutdown.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-session-ready"></a>
+
+### `send_terminal_session_ready`
+
+```odin
+send_terminal_session_ready :: proc(service: ^Julia_Runtime_Service, ready: protocol.Terminal_Session_Ready) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2640)
+
+Clone Julia's startup banner into the Julia-owned egress pool and enqueue it.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-terminal-value-until-sent"></a>
+
+### `send_terminal_value_until_sent`
+
+```odin
+send_terminal_value_until_sent :: proc(service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Egress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3477)
+
+Convert one Julia evaluation command into a producer-owned terminal envelope.
+
+<a id="symbol-odin-odin-src-bridge-procedure-send-typed-julia-completion"></a>
+
+### `send_typed_julia_completion`
+
+```odin
+send_typed_julia_completion :: proc(service: ^Julia_Runtime_Service, decoded: Julia_Decoded_Control, event: Julia_Event) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3271)
+
+Publish one matching typed completion through the producer-owned egress pool.
+
+<a id="symbol-odin-odin-src-bridge-procedure-set-tool-lock"></a>
+
+### `set_tool_lock`
+
+```odin
+set_tool_lock :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, position: Vector3, enabled, sweep: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L380)
+
+Enable or disable one canonical tool joint's direct snap constraint.
+
+<a id="symbol-odin-odin-src-bridge-procedure-set-tool-position"></a>
+
+### `set_tool_position`
+
+```odin
+set_tool_position :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, position: Vector3, sweep: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L342)
+
+Move one canonical tool joint and emit owner-side floor contact effects.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-active-feature"></a>
+
+### `shape_set_active_feature`
+
+```odin
+shape_set_active_feature :: proc(state: ^core.Euclid_General_State, packed: u64, active_feature: u16) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L826)
+
+Set one live optional active feature by packed entity identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-set-visible-local"></a>
+
+### `shape_set_visible_local`
+
+```odin
+shape_set_visible_local :: proc(state: ^core.Euclid_General_State, packed: u64, visible: u8, kick_dust: bool) -> (: i32, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L692)
+
+Apply one visibility transition and report whether it emitted hide dust.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-view-project-presentation"></a>
+
+### `shape_view_project_presentation`
+
+```odin
+shape_view_project_presentation :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity, view: ^Bridge_Shape_View) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L345)
+
+Project one entity's transform and render style into a bridge view.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shape-view-project-semantics"></a>
+
+### `shape_view_project_semantics`
+
+```odin
+shape_view_project_semantics :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity, view: ^Bridge_Shape_View) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L370)
+
+Project one entity's semantic components into a bridge view.
+
+<a id="symbol-odin-odin-src-bridge-procedure-shutdown-julia-runtime-host"></a>
+
+### `shutdown_julia_runtime_host`
+
+```odin
+shutdown_julia_runtime_host :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, frame: ^Julia_Runtime_Gc_Frame, decoded: Julia_Decoded_Control, event: ^Julia_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L3829)
+
+Own the rooted Julia host stack frame and serialized requests until shutdown.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-and-validate-julia-interface-reload"></a>
+
+### `stage_and_validate_julia_interface_reload`
+
+```odin
+stage_and_validate_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1094)
+
+Stage catalogue state and validate one fully described reload transaction.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-julia-interface-content"></a>
+
+### `stage_julia_interface_content`
+
+```odin
+stage_julia_interface_content :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1189)
+
+Materialize the admitted candidate catalogue into the inactive native registry.
 
 <a id="symbol-odin-odin-src-bridge-procedure-stage-julia-interface-reload"></a>
 
 ### `stage_julia_interface_reload`
 
 ```odin
-stage_julia_interface_reload :: proc(state: ^core.Euclid_General_State, archive_mtime: i64, stable_id: uuid.Identifier, has_stable_id: bool) -> bool {...}
+stage_julia_interface_reload :: proc(state: ^core.Euclid_General_State, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested, package_identity: [32]byte, stable_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L683)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1117)
 
 Register and validate one fresh interface before retiring the active generation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-store-scratchpad-async-result"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-stage-julia-runtime-generation"></a>
 
-### `store_scratchpad_async_result`
+### `stage_julia_runtime_generation`
 
 ```odin
-store_scratchpad_async_result :: proc(slot: ^Scratchpad_Async_Slot, result: string) {...}
+stage_julia_runtime_generation :: proc(service: ^Julia_Runtime_Service, generation: ^julialib.jl_value_t) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1036)
 
-Copy a worker result into fixed slot storage before worker temp reset.
+Root one candidate generation in the runtime host before actor validation.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-packaged-content-reload"></a>
+
+### `stage_packaged_content_reload`
+
+```odin
+stage_packaged_content_reload :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, package_identity: [32]byte) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L963)
+
+Admit the refreshed package database without replacing the active catalogue.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-presentation-content"></a>
+
+### `stage_presentation_content`
+
+```odin
+stage_presentation_content :: proc(staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request, block_id: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L653)
+
+Stage semantic content when available, otherwise preserve exact literal bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-presentation-snapshot"></a>
+
+### `stage_presentation_snapshot`
+
+```odin
+stage_presentation_snapshot :: proc(staging: ^dynviewmodel.Dynview_System, request: Presentation_Snapshot_Request) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L627)
+
+Stage one output block whose canonical source is owned separately by the snapshot.
+
+<a id="symbol-odin-odin-src-bridge-procedure-stage-presentation-text-command"></a>
+
+### `stage_presentation_text_command`
+
+```odin
+stage_presentation_text_command :: proc(staging: ^dynviewmodel.Dynview_System, source: string, block_id: i32) -> i32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L670)
+
+Append exact bytes and one text-bearing command without a C-string conversion.
+
+<a id="symbol-odin-odin-src-bridge-procedure-submit-animation-tick-slot"></a>
+
+### `submit_animation_tick_slot`
+
+```odin
+submit_animation_tick_slot :: proc(service: ^Julia_Runtime_Service, slot: ^Animation_Tick_Slot, slot_index: int, total_dt: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L280)
+
+Submit one fully prepared animation tick slot and finalize request bookkeeping.
+
+<a id="symbol-odin-odin-src-bridge-procedure-submit-runtime-shutdown-until"></a>
+
+### `submit_runtime_shutdown_until`
+
+```odin
+submit_runtime_shutdown_until :: proc(service: ^Julia_Runtime_Service, started_at: time.Tick, timeout_seconds: f64) -> (: u64, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2321)
+
+Retry typed shutdown admission while routing egress to relieve bounded pressure.
 
 <a id="symbol-odin-odin-src-bridge-procedure-synchronize-animation-lifecycle"></a>
 
@@ -5263,34 +7145,191 @@ Copy a worker result into fixed slot storage before worker temp reset.
 synchronize_animation_lifecycle :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L158)
 
 Run selection, reset, or reload only after asynchronous work is quiescent.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-egress-has-dynamic-payload"></a>
+
+### `terminal_egress_has_dynamic_payload`
+
+```odin
+terminal_egress_has_dynamic_payload :: proc(value: bridgemodel.Julia_Host_Egress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2536)
+
+Return whether one egress variant owns dynamic pooled bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-ingress-allocation-failure-preserves-caller-source"></a>
+
+### `terminal_ingress_allocation_failure_preserves_caller_source`
+
+```odin
+terminal_ingress_allocation_failure_preserves_caller_source :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L145)
+
+Verify oversized terminal source fails without taking caller ownership.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-ingress-has-dynamic-payload"></a>
+
+### `terminal_ingress_has_dynamic_payload`
+
+```odin
+terminal_ingress_has_dynamic_payload :: proc(value: bridgemodel.Julia_Host_Ingress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2404)
+
+Return whether one ingress variant owns dynamic pooled bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-ingress-pressure-preserves-caller-source"></a>
+
+### `terminal_ingress_pressure_preserves_caller_source`
+
+```odin
+terminal_ingress_pressure_preserves_caller_source :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L118)
+
+Verify evaluation source ownership survives saturation and pooled storage recovers.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-clones-session-ready-banner"></a>
+
+### `terminal_transport_clones_session_ready_banner`
+
+```odin
+terminal_transport_clones_session_ready_banner :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L248)
+
+Verify session-ready transport clones borrowed banner text into producer storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-expect-fixed-egress"></a>
+
+### `terminal_transport_expect_fixed_egress`
+
+```odin
+terminal_transport_expect_fixed_egress :: proc(t: ^testing.T, service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Egress) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L168)
+
+Round-trip one fixed egress variant through worker-owned allocation and return.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-expect-fixed-ingress"></a>
+
+### `terminal_transport_expect_fixed_ingress`
+
+```odin
+terminal_transport_expect_fixed_ingress :: proc(t: ^testing.T, service: ^Julia_Runtime_Service, value: bridgemodel.Julia_Host_Ingress) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L157)
+
+Round-trip one fixed ingress variant through display-owned allocation and return.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-rejects-all-messages-during-shutdown"></a>
+
+### `terminal_transport_rejects_all_messages_during_shutdown`
+
+```odin
+terminal_transport_rejects_all_messages_during_shutdown :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L268)
+
+Verify shutdown rejects fixed and dynamic terminal messages before ownership transfer.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-round-trips-completion-payloads"></a>
+
+### `terminal_transport_round_trips_completion_payloads`
+
+```odin
+terminal_transport_round_trips_completion_payloads :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L210)
+
+Verify dynamic completion payloads are cloned and reclaimed by their producers.
+
+<a id="symbol-odin-odin-src-bridge-procedure-terminal-transport-round-trips-fixed-message-families"></a>
+
+### `terminal_transport_round_trips_fixed_message_families`
+
+```odin
+terminal_transport_round_trips_fixed_message_families :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/communication_link_test.odin#L180)
+
+Verify every fixed terminal family transfers through Euclid's existing links.
 
 <a id="symbol-odin-odin-src-bridge-procedure-to-u8"></a>
 
 ### `to_u8`
 
 ```odin
-to_u8 :: proc(v: bool) -> u8 {...}
+to_u8 :: proc(value: bool) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin#L15)
 
-Convert a boolean value to C-ABI friendly u8 representation.
+Convert a boolean value to its C ABI u8 representation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-try-receive-julia-event"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-tool-dust-contact-on-floor"></a>
 
-### `try_receive_julia_event`
+### `tool_dust_contact_on_floor`
 
 ```odin
-try_receive_julia_event :: proc(service: ^Julia_Runtime_Service) -> (: Julia_Event, : bool) {...}
+tool_dust_contact_on_floor :: proc(position: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene.odin#L10)
 
-Receive one available worker event without blocking the display thread.
-Successful receives also apply lifecycle and slot-completion metadata exactly once.
+Report whether one tool endpoint participates in floor dust contact.
+
+<a id="symbol-odin-odin-src-bridge-procedure-tool-lock-constraint"></a>
+
+### `tool_lock_constraint`
+
+```odin
+tool_lock_constraint :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity) -> (: ^shapemodel.Shape_Constraint, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L311)
+
+Resolve the direct snap constraint owned by one canonical tool joint.
+
+<a id="symbol-odin-odin-src-bridge-procedure-tool-position"></a>
+
+### `tool_position`
+
+```odin
+tool_position :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity) -> (: Vector3, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L15)
+
+Resolve one tool transform from the active immutable snapshot or canonical world.
+
+<a id="symbol-odin-odin-src-bridge-procedure-try-receive-julia-egress"></a>
+
+### `try_receive_julia_egress`
+
+```odin
+try_receive_julia_egress :: proc(service: ^Julia_Runtime_Service) -> (: ^bridgemodel.Julia_Host_Egress, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1728)
+
+Borrow one available Julia-owned egress envelope without blocking.
+The display owner must return every successful receive exactly once after all aliases
+into the envelope, including nested presentation bytes, are no longer in use.
 
 <a id="symbol-odin-odin-src-bridge-procedure-try-request-animation-tick"></a>
 
@@ -5300,178 +7339,141 @@ Successful receives also apply lifecycle and slot-completion metadata exactly on
 try_request_animation_tick :: proc(state: ^core.Euclid_General_State, dt: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L307)
 
 Submit one bounded animation tick without blocking the display thread.
 The display thread snapshots query state before submission. On saturation, the slot is
 recycled and elapsed time is retained for the next request instead of partially lost.
 
-<a id="symbol-odin-odin-src-bridge-procedure-try-request-view-snapshot"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-try-route-julia-egress"></a>
 
-### `try_request_view_snapshot`
-
-```odin
-try_request_view_snapshot :: proc(state: ^core.Euclid_General_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L295)
-
-Submit one replaceable view generation request without blocking display.
-A published slot remains reserved until a newer valid generation replaces it, while a
-pending request suppresses duplicate work.
-
-<a id="symbol-odin-odin-src-bridge-procedure-try-submit-julia-request"></a>
-
-### `try_submit_julia_request`
+### `try_route_julia_egress`
 
 ```odin
-try_submit_julia_request :: proc(service: ^Julia_Runtime_Service, kind: Julia_Request_Kind, task: Julia_Task_Proc = nil, data: rawptr = nil, slot_index: i32 = -1) -> (: u64, : bool) {...}
+try_route_julia_egress :: proc(service: ^Julia_Runtime_Service) -> (: Julia_Event, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1983)
 
-Submit one lifecycle or compatibility request without blocking the caller.
-Request IDs advance only after successful queue insertion. Saturation is observable through
-diagnostics and leaves caller-owned task payloads untouched for retry or cleanup.
+Route one available egress envelope without blocking the display thread.
 
-<a id="symbol-odin-odin-src-bridge-procedure-try-submit-scratchpad-async"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-animation-lifecycle"></a>
 
-### `try_submit_scratchpad_async`
+### `try_submit_animation_lifecycle`
 
 ```odin
-try_submit_scratchpad_async :: proc(state: ^core.Euclid_General_State, kind: Scratchpad_Async_Kind, config: Scratchpad_Sumbission_Config) -> (: u64, : bool) {...}
+try_submit_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, handle: bridgemodel.Animation_Lifecycle_Slot_Handle, runtime_generation, animation_generation: u64) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scratchpad.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2250)
 
-Submit one copied Scratchpad operation without blocking the display thread.
+Submit one typed animation lifecycle transaction through its compatibility handler.
 
-<a id="symbol-odin-odin-src-bridge-procedure-update-animation-lifecycle-task"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-animation-tick"></a>
 
-### `update_animation_lifecycle_task`
+### `try_submit_animation_tick`
 
 ```odin
-update_animation_lifecycle_task :: proc(data: rawptr) -> bool {...}
+try_submit_animation_tick :: proc(service: ^Julia_Runtime_Service, submission: Julia_Animation_Tick_Submission) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2229)
+
+Submit one typed animation tick carrying checked slot identity.
+
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-harness-scenario"></a>
+
+### `try_submit_harness_scenario`
+
+```odin
+try_submit_harness_scenario :: proc(service: ^Julia_Runtime_Service, scenario_name: string, step_count: i64) -> (: u64, : bool) {...}
+```
+
+Submit one typed harness request with producer-pooled scenario-name bytes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-runtime-content-initialize"></a>
+
+### `try_submit_runtime_content_initialize`
+
+```odin
+try_submit_runtime_content_initialize :: proc(service: ^Julia_Runtime_Service, native_state: ^core.Euclid_General_State) -> (: u64, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2210)
+
+Submit typed content initialization with one lifetime-stable native binding.
+
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-runtime-initialize"></a>
+
+### `try_submit_runtime_initialize`
+
+```odin
+try_submit_runtime_initialize :: proc(service: ^Julia_Runtime_Service) -> (: u64, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2194)
+
+Submit typed runtime initialization while retaining shared admission bookkeeping.
+
+<a id="symbol-odin-odin-src-bridge-procedure-try-submit-runtime-shutdown"></a>
+
+### `try_submit_runtime_shutdown`
+
+```odin
+try_submit_runtime_shutdown :: proc(service: ^Julia_Runtime_Service) -> (: u64, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2306)
+
+Submit typed runtime shutdown and close admission to later control work.
+
+<a id="symbol-odin-odin-src-bridge-procedure-update-animation-lifecycle"></a>
+
+### `update_animation_lifecycle`
+
+```odin
+update_animation_lifecycle :: proc(service: ^Julia_Runtime_Service, host: ^Julia_Runtime_Host, request: bridgemodel.Animation_Lifecycle_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L245)
 
 Apply one lifecycle transition on the Julia owner thread.
 
-<a id="symbol-odin-odin-src-bridge-procedure-update-running-animations"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-cycloid-tool"></a>
 
-### `update_running_animations`
-
-```odin
-update_running_animations :: proc(state: ^core.Euclid_General_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/animations.odin#L199)
-
-Update animation lifecycle state, hot-reload assets if changed, and process animation switches/resets.
-
-Parameters:
-- state: Global runtime state containing Julia interface selection and cooldown state.
-- dt: Fixed-step delta used for reset cooldown countdown.
-
-Notes:
-- Applies animation reset cooldown gating to prevent immediate repeated resets.
-
-<a id="symbol-odin-odin-src-bridge-procedure-valid-scene-point-index"></a>
-
-### `valid_scene_point_index`
+### `validate_command_cycloid_tool`
 
 ```odin
-valid_scene_point_index :: proc(state: ^core.Euclid_General_State, index: int) -> bool {...}
+validate_command_cycloid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L377)
 
-Check a command point index against the initialized canonical point span.
+Validate one complete permanent Cycloid-guide scalar mutation.
 
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-animation-meta"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-cycloid-tool-line"></a>
 
-### `validate_command_animation_meta`
+### `validate_command_cycloid_tool_line`
 
 ```odin
-validate_command_animation_meta :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+validate_command_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L364)
 
-Validate an animation-metadata write: the metadata index must be in range.
+Validate one atomic permanent-guide endpoint update against current scalar state.
 
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-compass-host"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-cycloid-tool-parameter"></a>
 
-### `validate_command_compass_host`
+### `validate_command_cycloid_tool_parameter`
 
 ```odin
-validate_command_compass_host :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+validate_command_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L393)
 
-Validate a compass host-dependent command (show/hide/active).
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-hide-point-batch"></a>
-
-### `validate_command_hide_point_batch`
-
-```odin
-validate_command_hide_point_batch :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L341)
-
-Validate one hide-point-batch command: bounds plus every listed index.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-lock-compass-joint1"></a>
-
-### `validate_command_lock_compass_joint1`
-
-```odin
-validate_command_lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L382)
-
-Validate a compass-joint1 lock: joint, pivot, and constraint slot.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-lock-compass-joint2"></a>
-
-### `validate_command_lock_compass_joint2`
-
-```odin
-validate_command_lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L391)
-
-Validate a compass-joint2 lock: joint, pivot, and constraint slot.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-lock-pen-joint1"></a>
-
-### `validate_command_lock_pen_joint1`
-
-```odin
-validate_command_lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L356)
-
-Validate a pen-joint1 lock: the joint host and the constraint slot.
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-move-pen-joint2"></a>
-
-### `validate_command_move_pen_joint2`
-
-```odin
-validate_command_move_pen_joint2 :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L364)
-
-Validate a pen-joint2 move: the joint host index.
+Validate one permanent Cycloid-guide rolling parameter update.
 
 <a id="symbol-odin-odin-src-bridge-procedure-validate-command-noop"></a>
 
@@ -5481,52 +7483,166 @@ Validate a pen-joint2 move: the joint host index.
 validate_command_noop :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L424)
 
 Validate a command with no state dependency (always valid).
 
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-pen-host"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-active-feature"></a>
 
-### `validate_command_pen_host`
-
-```odin
-validate_command_pen_host :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L370)
-
-Validate a pen host-dependent command (active/show/hide).
-
-<a id="symbol-odin-odin-src-bridge-procedure-validate-command-point-index"></a>
-
-### `validate_command_point_index`
+### `validate_command_shape_active_feature`
 
 ```odin
-validate_command_point_index :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+validate_command_shape_active_feature :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L405)
 
-Validate one point-indexed command against the canonical point span.
+Validate one packed command target that requires an active-feature component.
 
-<a id="symbol-odin-odin-src-bridge-procedure-validate-constraint-create"></a>
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-arc"></a>
 
-### `validate_constraint_create`
+### `validate_command_shape_arc`
 
 ```odin
-validate_constraint_create :: proc(spec: Bridge_Constraint_Spec, next_index: int) -> i32 {...}
+validate_command_shape_arc :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi-constraints.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L245)
 
-Validate a constraint create spec and the next available constraint index.
+Validate one complete arc mutation against host membership and value rules.
 
-Parameters:
-- spec: Constraint specification payload used for the create operation.
-- next_index: Next free constraint index in the point system.
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-cycloid"></a>
 
-Returns:
-- BRIDGE_STATUS_OK when the spec and index are valid, otherwise the matching error status.
+### `validate_command_shape_cycloid`
+
+```odin
+validate_command_shape_cycloid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L336)
+
+Validate one complete Cycloid mutation against its immutable literal rail.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-cycloid-frontier"></a>
+
+### `validate_command_shape_cycloid_frontier`
+
+```odin
+validate_command_shape_cycloid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L351)
+
+Validate one Cycloid reveal frontier against its directed domain.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-entity"></a>
+
+### `validate_command_shape_entity`
+
+```odin
+validate_command_shape_entity :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> (: shapemodel.Shape_Entity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L222)
+
+Check a command point index against the initialized canonical point span.
+Resolve one packed command identity against the current canonical world.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-style"></a>
+
+### `validate_command_shape_style`
+
+```odin
+validate_command_shape_style :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L237)
+
+Validate one packed command target that requires a render-style component.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-transform"></a>
+
+### `validate_command_shape_transform`
+
+```odin
+validate_command_shape_transform :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L229)
+
+Validate one packed command target that requires a transform component.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-trochoid"></a>
+
+### `validate_command_shape_trochoid`
+
+```odin
+validate_command_shape_trochoid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L254)
+
+Validate one complete trochoid mutation against host membership and value rules.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-shape-trochoid-frontier"></a>
+
+### `validate_command_shape_trochoid_frontier`
+
+```odin
+validate_command_shape_trochoid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L269)
+
+Validate one reveal frontier against the target's complete directed domain.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-tool-lock"></a>
+
+### `validate_command_tool_lock`
+
+```odin
+validate_command_tool_lock :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L413)
+
+Validate one packed tool target whose direct snap constraint must exist.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-trochoid-tool"></a>
+
+### `validate_command_trochoid_tool`
+
+```odin
+validate_command_trochoid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L283)
+
+Validate complete guide configuration against singleton identity and visibility.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-command-trochoid-tool-parameter"></a>
+
+### `validate_command_trochoid_tool_parameter`
+
+```odin
+validate_command_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L301)
+
+Validate one finite rolling-parameter update for the singleton guide.
+
+<a id="symbol-odin-odin-src-bridge-procedure-validate-julia-interface-reload"></a>
+
+### `validate_julia_interface_reload`
+
+```odin
+validate_julia_interface_reload :: proc(transaction: ^Julia_Interface_Reload_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animations.odin#L1261)
+
+Validate one rooted candidate against the inactive interface and publish on success.
 
 <a id="symbol-odin-odin-src-bridge-procedure-validate-scene-command-batch"></a>
 
@@ -5536,11 +7652,227 @@ Returns:
 validate_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/scene_commands.odin#L429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L588)
 
 Validate a complete batch against current canonical state without mutation.
 Validation also rejects stale animation identity, truncated point lists, invalid tool
 dependencies, and any prior capture overflow. Commit must remain all-or-nothing.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-arena-test-service"></a>
+
+### `view_snapshot_arena_test_service`
+
+```odin
+view_snapshot_arena_test_service :: proc(t: ^testing.T) -> ^Julia_Runtime_Service {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L19)
+
+Allocate a service with initialized snapshot arenas but no worker or channels.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-arena-test-service-destroy"></a>
+
+### `view_snapshot_arena_test_service_destroy`
+
+```odin
+view_snapshot_arena_test_service_destroy :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L27)
+
+Destroy test-owned snapshot arenas and service storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-builder-saturation-preserves-payload"></a>
+
+### `view_snapshot_builder_saturation_preserves_payload`
+
+```odin
+view_snapshot_builder_saturation_preserves_payload :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L60)
+
+Verify slot-owned builders reject overflow transactionally at their hard limit.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-command-text-spans-valid"></a>
+
+### `view_snapshot_command_text_spans_valid`
+
+```odin
+view_snapshot_command_text_spans_valid :: proc(command: dynviewmodel.Dynview_Command, text_count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L875)
+
+Validate every text-bearing span in one semantic command against the sealed blob.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-block-is-valid"></a>
+
+### `view_snapshot_document_block_is_valid`
+
+```odin
+view_snapshot_document_block_is_valid :: proc(document: dynviewmodel.Dynview_Document, block: dynviewmodel.Dynview_Document_Block) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1056)
+
+Validate one block's kind, source, and child range within its document.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-display-row-is-valid"></a>
+
+### `view_snapshot_document_display_row_is_valid`
+
+```odin
+view_snapshot_document_display_row_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document, row: dynviewmodel.Dynview_Document_Display_Row) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1095)
+
+Validate one display row's source range, programs, alignment, and number.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-inline-is-valid"></a>
+
+### `view_snapshot_document_inline_is_valid`
+
+```odin
+view_snapshot_document_inline_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document, item: dynviewmodel.Dynview_Document_Inline) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1113)
+
+Validate one inline's semantic kind, byte spans, and optional math program.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-is-valid"></a>
+
+### `view_snapshot_document_is_valid`
+
+```odin
+view_snapshot_document_is_valid :: proc(slot: ^View_Snapshot, document: dynviewmodel.Dynview_Document) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1040)
+
+Validate one document descriptor before slicing any child records.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-list-sequence-is-valid"></a>
+
+### `view_snapshot_document_list_sequence_is_valid`
+
+```odin
+view_snapshot_document_list_sequence_is_valid :: proc(blocks: []dynviewmodel.Dynview_Document_Block) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1020)
+
+Validate flattened list labels, body ownership, and item-start adjacency.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-overflow-rejected"></a>
+
+### `view_snapshot_document_overflow_rejected`
+
+```odin
+view_snapshot_document_overflow_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Payloads) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L191)
+
+Require an overflowing document transaction to reject before publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-transfer-rejects-overflow"></a>
+
+### `view_snapshot_document_transfer_rejects_overflow`
+
+```odin
+view_snapshot_document_transfer_rejects_overflow :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L229)
+
+Verify semantic document bytes and records reject one element beyond each limit.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-validation-rejects-malformed-display-rows"></a>
+
+### `view_snapshot_document_validation_rejects_malformed_display_rows`
+
+```odin
+view_snapshot_document_validation_rejects_malformed_display_rows :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L262)
+
+Verify display row ownership and math references cannot escape sealed records.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-validation-rejects-malformed-lists"></a>
+
+### `view_snapshot_document_validation_rejects_malformed_lists`
+
+```odin
+view_snapshot_document_validation_rejects_malformed_lists :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L331)
+
+Verify malformed list identity and label/body sequences reject publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-document-validation-rejects-malformed-ranges"></a>
+
+### `view_snapshot_document_validation_rejects_malformed_ranges`
+
+```odin
+view_snapshot_document_validation_rejects_malformed_ranges :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L296)
+
+Verify malformed semantic ownership ranges fail before publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-documents-are-valid"></a>
+
+### `view_snapshot_documents_are_valid`
+
+```odin
+view_snapshot_documents_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L986)
+
+Validate all semantic document ownership ranges and inline references.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-expect-malformed-math-rejected"></a>
+
+### `view_snapshot_expect_malformed_math_rejected`
+
+```odin
+view_snapshot_expect_malformed_math_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L405)
+
+Verify program and node corruption cannot reach display-owned storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-expect-record-limits"></a>
+
+### `view_snapshot_expect_record_limits`
+
+```odin
+view_snapshot_expect_record_limits :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Test_Payloads) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L113)
+
+Verify all record families admit their exact limits, preserve order, and seal.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-free-slot-prepares-all-builders"></a>
+
+### `view_snapshot_free_slot_prepares_all_builders`
+
+```odin
+view_snapshot_free_slot_prepares_all_builders :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L34)
+
+Verify one free slot prepares every future payload builder at fixed limits.
 
 <a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-is-valid"></a>
 
@@ -5550,10 +7882,10 @@ dependencies, and any prior capture overflow. Commit must remain all-or-nothing.
 view_snapshot_is_valid :: proc(slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L766)
 
 Validate all semantic bounds and require a closed, error-free command stream.
-Counts are checked before any slice construction or copy into display-owned storage.
+Sealed aliases are checked before any copy into display-owned storage.
 
 <a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-matches-current"></a>
 
@@ -5563,40 +7895,768 @@ Counts are checked before any slice construction or copy into display-owned stor
 view_snapshot_matches_current :: proc(state: ^core.Euclid_General_State, service: ^Julia_Runtime_Service, slot: ^View_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L752)
 
 Match one view snapshot against the active interface generation and animation.
 Runtime generation prevents recycled double-buffer addresses from validating stale work.
 
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-command-semantics-are-valid"></a>
+
+### `view_snapshot_math_command_semantics_are_valid`
+
+```odin
+view_snapshot_math_command_semantics_are_valid :: proc(command: dynviewmodel.Dynview_Command) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L811)
+
+Validate atom and explicit-glue metadata before snapshot publication.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-node-is-valid"></a>
+
+### `view_snapshot_math_node_is_valid`
+
+```odin
+view_snapshot_math_node_is_valid :: proc(node: dynviewmodel.Dynview_Math_Node, program: dynviewmodel.Dynview_Math_Program) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L934)
+
+Validate one node's contiguous and kind-specific child references.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-program-is-valid"></a>
+
+### `view_snapshot_math_program_is_valid`
+
+```odin
+view_snapshot_math_program_is_valid :: proc(slot: ^View_Snapshot, program: dynviewmodel.Dynview_Math_Program) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L917)
+
+Validate one math program and its root against populated snapshot records.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-record-validation-rejects-malformed-structure"></a>
+
+### `view_snapshot_math_record_validation_rejects_malformed_structure`
+
+```odin
+view_snapshot_math_record_validation_rejects_malformed_structure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L432)
+
+Verify program and node corruption cannot reach display-owned storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-records-are-valid"></a>
+
+### `view_snapshot_math_records_are_valid`
+
+```odin
+view_snapshot_math_records_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L895)
+
+Validate math program ranges and node-local text and child spans.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-semantics-validate-atom-and-glue-enums"></a>
+
+### `view_snapshot_math_semantics_validate_atom_and_glue_enums`
+
+```odin
+view_snapshot_math_semantics_validate_atom_and_glue_enums :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L459)
+
+Verify snapshot math semantics accept every class and reject malformed metadata.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-math-table-descriptor-is-valid"></a>
+
+### `view_snapshot_math_table_descriptor_is_valid`
+
+```odin
+view_snapshot_math_table_descriptor_is_valid :: proc(descriptor: dynviewmodel.Dynview_Math_Table_Descriptor) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L805)
+
+Validate one sealed native table descriptor at the publication boundary.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-node-index-is-valid"></a>
+
+### `view_snapshot_node_index_is_valid`
+
+```odin
+view_snapshot_node_index_is_valid :: proc(index: int, program: dynviewmodel.Dynview_Math_Program, optional: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L965)
+
+Validate a required or optional node index within one program-owned range.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-range-is-valid"></a>
+
+### `view_snapshot_range_is_valid`
+
+```odin
+view_snapshot_range_is_valid :: proc(start, count, total: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L981)
+
+Validate one record range; empty ranges permit the canonical zero start.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-overflow-rejected"></a>
+
+### `view_snapshot_record_overflow_rejected`
+
+```odin
+view_snapshot_record_overflow_rejected :: proc(t: ^testing.T, slot: ^View_Snapshot, payloads: View_Snapshot_Record_Test_Payloads) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L172)
+
+Require an overflowing record transaction to publish no slice or seal.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-payload-is-valid"></a>
+
+### `view_snapshot_record_payload_is_valid`
+
+```odin
+view_snapshot_record_payload_is_valid :: proc(builder: ^$Builder/storage.Bounded_Element_Builder($Element), payload: []Element, max_count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L852)
+
+Require one record slice to alias its sealed builder's populated prefix.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-payloads-are-valid"></a>
+
+### `view_snapshot_record_payloads_are_valid`
+
+```odin
+view_snapshot_record_payloads_are_valid :: proc(slot: ^View_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L829)
+
+Require every record slice to be the populated prefix of its sealed builder.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-transfer-accepts-exact-limits"></a>
+
+### `view_snapshot_record_transfer_accepts_exact_limits`
+
+```odin
+view_snapshot_record_transfer_accepts_exact_limits :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L138)
+
+Verify all record families admit their exact limits, preserve order, and seal.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-transfer-rejects-each-overflow"></a>
+
+### `view_snapshot_record_transfer_rejects_each_overflow`
+
+```odin
+view_snapshot_record_transfer_rejects_each_overflow :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L203)
+
+Verify every record family rejects one element beyond its hard limit.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-record-validation-rejects-forged-aliases"></a>
+
+### `view_snapshot_record_validation_rejects_forged_aliases`
+
+```odin
+view_snapshot_record_validation_rejects_forged_aliases :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L371)
+
+Verify record validation rejects same-length slices outside sealed storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-reload-stale-completion-defers-arena-reset"></a>
+
+### `view_snapshot_reload_stale_completion_defers_arena_reset`
+
+```odin
+view_snapshot_reload_stale_completion_defers_arena_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L561)
+
+Verify a reload makes completion stale without reclaiming worker-owned storage early.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-reservation-respects-slot-saturation"></a>
+
+### `view_snapshot_reservation_respects_slot_saturation`
+
+```odin
+view_snapshot_reservation_respects_slot_saturation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L522)
+
+Verify saturation never selects pending or published snapshot storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-reset-requires-free-state"></a>
+
+### `view_snapshot_reset_requires_free_state`
+
+```odin
+view_snapshot_reset_requires_free_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L490)
+
+Verify pending, complete, and published slots cannot reset arena storage.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-shutdown-release-clears-published-views"></a>
+
+### `view_snapshot_shutdown_release_clears_published_views`
+
+```odin
+view_snapshot_shutdown_release_clears_published_views :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L620)
+
+Verify shutdown release detaches every display alias before slot destruction.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-slice-equal"></a>
+
+### `view_snapshot_slice_equal`
+
+```odin
+view_snapshot_slice_equal :: proc(left, right: []$Element) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1235)
+
+Return true when two payload slices have identical values in identical order.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-slot-teardown-covers-all-states"></a>
+
+### `view_snapshot_slot_teardown_covers_all_states`
+
+```odin
+view_snapshot_slot_teardown_covers_all_states :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L647)
+
+Verify teardown destroys every slot arena regardless of retained slot state.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-slots-destroy"></a>
+
+### `view_snapshot_slots_destroy`
+
+```odin
+view_snapshot_slots_destroy :: proc(service: ^Julia_Runtime_Service) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1368)
+
+Destroy every snapshot-slot arena after Julia worker ownership has ended.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-slots-init"></a>
+
+### `view_snapshot_slots_init`
+
+```odin
+view_snapshot_slots_init :: proc(service: ^Julia_Runtime_Service) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1350)
+
+Initialize all fixed snapshot-slot arena owners in place.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-span-is-valid"></a>
+
+### `view_snapshot_span_is_valid`
+
+```odin
+view_snapshot_span_is_valid :: proc(offset, count, total: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L976)
+
+Validate one nonnegative offset/count pair without overflowing its upper bound.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-stale-publication-defers-arena-reset"></a>
+
+### `view_snapshot_stale_publication_defers_arena_reset`
+
+```odin
+view_snapshot_stale_publication_defers_arena_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L587)
+
+Verify stale published storage becomes reusable without resetting while displayed.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-subspan-is-valid"></a>
+
+### `view_snapshot_subspan_is_valid`
+
+```odin
+view_snapshot_subspan_is_valid :: proc(owner_start, owner_count, child_start, child_count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L1146)
+
+Require one child range to be fully contained by its owner range.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-supersession-defers-arena-reset"></a>
+
+### `view_snapshot_supersession_defers_arena_reset`
+
+```odin
+view_snapshot_supersession_defers_arena_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L535)
+
+Verify superseded completion storage remains intact until its next free reuse.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-text-payload-is-valid"></a>
+
+### `view_snapshot_text_payload_is_valid`
+
+```odin
+view_snapshot_text_payload_is_valid :: proc(builder: ^storage.Bounded_Byte_Builder, payload: []u8, max_count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L864)
+
+Require one published byte slice to be the populated prefix of its sealed builder.
+
+<a id="symbol-odin-odin-src-bridge-procedure-view-snapshot-text-transfer-enforces-capacity-and-sealing"></a>
+
+### `view_snapshot_text_transfer_enforces_capacity_and_sealing`
+
+```odin
+view_snapshot_text_transfer_enforces_capacity_and_sealing :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/view_snapshot_arena_test.odin#L80)
+
+Verify text transfer truncates fallback, admits exact semantic capacity, and seals.
+
+<a id="symbol-odin-odin-src-bridge-procedure-wait-animation-lifecycle-completion"></a>
+
+### `wait_animation_lifecycle_completion`
+
+```odin
+wait_animation_lifecycle_completion :: proc(service: ^Julia_Runtime_Service, request_id: u64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2792)
+
+Route egress until the correlated lifecycle transaction completes.
+
+<a id="symbol-odin-odin-src-bridge-procedure-wait-runtime-shutdown-completion"></a>
+
+### `wait_runtime_shutdown_completion`
+
+```odin
+wait_runtime_shutdown_completion :: proc(service: ^Julia_Runtime_Service, request_id: u64, started_at: time.Tick, timeout_seconds: f64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L2340)
+
+Route egress until the exact typed shutdown completion arrives or time expires.
+
 ## Structs
 
-<a id="symbol-odin-odin-src-bridge-struct-Bridge-Dynview-Math-Program"></a>
+<a id="symbol-odin-odin-src-bridge-struct-Animation-Content-Invocation"></a>
 
-### `Bridge_Dynview_Math_Program`
-
-```odin
-Bridge_Dynview_Math_Program :: struct {ops: [^]Bridge_Dynview_Math_Op, op_count: i32, top_level_op_count: i32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/abi.odin#L162)
-
-Flat op payload for one inline math block, grouped so the C export
-signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-bridge-struct-Dynview-Import-Context"></a>
-
-### `Dynview_Import_Context`
+### `Animation_Content_Invocation`
 
 ```odin
-Dynview_Import_Context :: struct {cache: ^core.Dynview_Compile_Cache, block_id: i32, ops: [^]Bridge_Dynview_Math_Op, op_count: int, cursor: ^int, blob_offset: int, blob_count: int, next_program_id: ^int}
+Animation_Content_Invocation :: struct {animation_identity: uuid.Identifier, runtime_generation: u64, animation_generation: u64, operation: bridgemodel.Animation_Operation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/dynview.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/content_specification.odin#L12)
 
-Shared import environment for walking the flat bridge math-op stream into
-the dynview compile cache. Groups the cache target, source stream, cursor,
-blob window, and program-id allocator so the recursive import helpers pass
-one coherent value instead of a long positional parameter list.
+Exact callback identity supplied by the host; padding matches the Julia isbits ABI.
+
+<a id="symbol-odin-odin-src-bridge-struct-Animation-Egress-Route-Result"></a>
+
+### `Animation_Egress_Route_Result`
+
+```odin
+Animation_Egress_Route_Result :: struct {event: Julia_Event, accepted: bool, handled: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L175)
+
+Result of attempting to route one checked animation completion envelope.
+
+<a id="symbol-odin-odin-src-bridge-struct-Animation-Implementation-Path-Metadata"></a>
+
+### `Animation_Implementation_Path_Metadata`
+
+```odin
+Animation_Implementation_Path_Metadata :: struct {byte_count: i32, node_kind: i32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L16)
+
+Return the copied path length and native catalogue node kind.
+
+<a id="symbol-odin-odin-src-bridge-struct-Animation-Value-Abi-Identity"></a>
+
+### `Animation_Value_Abi_Identity`
+
+```odin
+Animation_Value_Abi_Identity :: struct {key: u64, schema_low: u64, schema_high: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-animations.odin#L9)
+
+Carry one animation key and deterministic schema identity across the C ABI.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Angle-Constraint-Input"></a>
+
+### `Bridge_Angle_Constraint_Input`
+
+```odin
+Bridge_Angle_Constraint_Input :: struct {first: u64, pivot: u64, second: u64, limit: f32, movement: i32, enabled: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L89)
+
+Carry direct angle-constraint targets and policy as one ABI value.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Cycloid-Line"></a>
+
+### `Bridge_Cycloid_Line`
+
+```odin
+Bridge_Cycloid_Line :: struct {first: Vector3, second: Vector3}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L25)
+
+Hold one resolved literal Cycloid line.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Cycloid-Tool-Line"></a>
+
+### `Bridge_Cycloid_Tool_Line`
+
+```odin
+Bridge_Cycloid_Tool_Line :: struct {first: Vector3, second: Vector3}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-tools.odin#L9)
+
+Hold one resolved permanent Cycloid tool line.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Distance-Constraint-Input"></a>
+
+### `Bridge_Distance_Constraint_Input`
+
+```odin
+Bridge_Distance_Constraint_Input :: struct {first: u64, second: u64, length: f32, movement: i32, enabled: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L80)
+
+Carry direct distance-constraint targets and policy as one ABI value.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Positioned-Shape-Input"></a>
+
+### `Bridge_Positioned_Shape_Input`
+
+```odin
+Bridge_Positioned_Shape_Input :: struct {position: geometry.Vector3, style: Bridge_Shape_Style}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L74)
+
+Carry one positioned shape's construction values within the ABI parameter budget.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Arc-Query-Result"></a>
+
+### `Bridge_Shape_Arc_Query_Result`
+
+```odin
+Bridge_Shape_Arc_Query_Result :: struct {status: i32, shape: u64, arc: shapemodel.Bridge_Arc_Geometry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L127)
+
+Return one arc host and its complete mutable geometry.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Arc-Result"></a>
+
+### `Bridge_Shape_Arc_Result`
+
+```odin
+Bridge_Shape_Arc_Result :: struct {status: i32, shape: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L113)
+
+Return one arc host identity.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Circle-Region-Result"></a>
+
+### `Bridge_Shape_Circle_Region_Result`
+
+```odin
+Bridge_Shape_Circle_Region_Result :: struct {status: i32, shape: u64, first_center: u64, second_center: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L119)
+
+Return one circle-region host and both direct center identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Cycloid-Query-Result"></a>
+
+### `Bridge_Shape_Cycloid_Query_Result`
+
+```odin
+Bridge_Shape_Cycloid_Query_Result :: struct {status: i32, shape: u64, first: geometry.Vector3, second: geometry.Vector3, geometry: shapemodel.Bridge_Cycloid_Geometry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L155)
+
+Return one cycloid's endpoint positions and complete mutable geometry.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Cycloid-Result"></a>
+
+### `Bridge_Shape_Cycloid_Result`
+
+```odin
+Bridge_Shape_Cycloid_Result :: struct {status: i32, shape: u64, first: u64, second: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L147)
+
+Return one cycloid host and both direct endpoint identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Entity-Result"></a>
+
+### `Bridge_Shape_Entity_Result`
+
+```odin
+Bridge_Shape_Entity_Result :: struct {status: i32, entity: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L99)
+
+Return one packed entity identity with an explicit operation status.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Line-Result"></a>
+
+### `Bridge_Shape_Line_Result`
+
+```odin
+Bridge_Shape_Line_Result :: struct {status: i32, shape: u64, first: u64, second: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L105)
+
+Return one line host and both direct endpoint identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Pentagon-Result"></a>
+
+### `Bridge_Shape_Pentagon_Result`
+
+```odin
+Bridge_Shape_Pentagon_Result :: struct {status: i32, shape: u64, vertices: [5]u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L180)
+
+Return one pentagon host and its direct ordered vertex identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Query-Source"></a>
+
+### `Bridge_Shape_Query_Source`
+
+```odin
+Bridge_Shape_Query_Source :: struct {registry: ^shapemodel.Shape_Registry, transforms: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Transform), arcs: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Arc), trochoids: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Trochoid), cycloids: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Cycloid), cycloid_tools: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Cycloid_Tool), render_styles: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Render_Style), active_features: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Active_Feature), geometries: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Geometry), labels: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Label), label_store: ^shapemodel.Shape_Label_Store}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi-shapes.odin#L10)
+
+Group immutable component sources selected for one bridge query.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Square-Result"></a>
+
+### `Bridge_Shape_Square_Result`
+
+```odin
+Bridge_Shape_Square_Result :: struct {status: i32, shape: u64, vertices: [4]u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L173)
+
+Return one square host and its direct ordered vertex identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Style"></a>
+
+### `Bridge_Shape_Style`
+
+```odin
+Bridge_Shape_Style :: struct {color: Bridge_Color, brush_size: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L68)
+
+Carry presentation values shared by shape construction exports.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Triangle-Result"></a>
+
+### `Bridge_Shape_Triangle_Result`
+
+```odin
+Bridge_Shape_Triangle_Result :: struct {status: i32, shape: u64, first: u64, second: u64, third: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L164)
+
+Return one triangle host and its direct ordered vertex identities.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Trochoid-Query-Result"></a>
+
+### `Bridge_Shape_Trochoid_Query_Result`
+
+```odin
+Bridge_Shape_Trochoid_Query_Result :: struct {status: i32, shape: u64, geometry: shapemodel.Bridge_Trochoid_Geometry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L140)
+
+Return one trochoid host and its complete mutable geometry.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-Trochoid-Result"></a>
+
+### `Bridge_Shape_Trochoid_Result`
+
+```odin
+Bridge_Shape_Trochoid_Result :: struct {status: i32, shape: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L134)
+
+Return one trochoid host identity.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Shape-View"></a>
+
+### `Bridge_Shape_View`
+
+```odin
+Bridge_Shape_View :: struct {status: i32, entity: u64, kind: i32, visible: u8, has_transform: u8, has_style: u8, has_active_feature: u8, position: geometry.Vector3, color: Bridge_Color, active_color: Bridge_Color, has_active_color: u8, brush_size: f32, active_feature: u16}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L187)
+
+Return component projections for one resolved packed entity.
+
+<a id="symbol-odin-odin-src-bridge-struct-Bridge-Solve-Result"></a>
+
+### `Bridge_Solve_Result`
+
+```odin
+Bridge_Solve_Result :: struct {status: i32, iterations: i32, initial_error: f32, final_error: f32, converged: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/abi.odin#L204)
+
+Return metadata from copying one immutable label source.
+
+<a id="symbol-odin-odin-src-bridge-struct-Command-Cycloid-Line"></a>
+
+### `Command_Cycloid_Line`
+
+```odin
+Command_Cycloid_Line :: struct {first: Vector3, second: Vector3}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/scene_commands.odin#L15)
+
+Hold one resolved canonical Cycloid line.
+
+<a id="symbol-odin-odin-src-bridge-struct-Dynview-Math-Import-Checkpoint"></a>
+
+### `Dynview_Math_Import_Checkpoint`
+
+```odin
+Dynview_Math_Import_Checkpoint :: struct {text_bytes_len: int, command_count: int, math_program_count: int, math_command_count: int, math_table_descriptor_count: int, document_text_count: int, document_count: int, document_block_count: int, document_inline_count: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L51)
+
+Mutable counters restored when one native math import is rejected.
+
+<a id="symbol-odin-odin-src-bridge-struct-Dynview-Native-Document-Offsets"></a>
+
+### `Dynview_Native_Document_Offsets`
+
+```odin
+Dynview_Native_Document_Offsets :: struct {source: int, text: int, block: int, inline_start: int, display_row: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L64)
+
+Group staging-relative ranges needed to publish one semantic document descriptor.
+
+<a id="symbol-odin-odin-src-bridge-struct-Dynview-Native-Math-Import"></a>
+
+### `Dynview_Native_Math_Import`
+
+```odin
+Dynview_Native_Math_Import :: struct {runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles, program_base: int, descriptor_base: int, blob_offset: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L41)
+
+Group mutable staging state used by one native math import transaction.
+
+<a id="symbol-odin-odin-src-bridge-struct-Dynview-Native-Math-Styles"></a>
+
+### `Dynview_Native_Math_Styles`
+
+```odin
+Dynview_Native_Math_Styles :: struct {text: i32, math: i32, regular: i32, mathbb: i32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/dynview_native_tex.odin#L33)
+
+Group presentation choices applied while importing parser-owned math semantics.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Animation-Lifecycle-Gc-Frame"></a>
+
+### `Julia_Animation_Lifecycle_Gc_Frame`
+
+```odin
+Julia_Animation_Lifecycle_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [3]^julialib.jl_value_t}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L99)
+
+Three-root Julia GC frame used for one actor-owned animation lifecycle call.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Animation-Tick-Gc-Frame"></a>
+
+### `Julia_Animation_Tick_Gc_Frame`
+
+```odin
+Julia_Animation_Tick_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [3]^julialib.jl_value_t}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L92)
+
+Three-root Julia GC frame used for one actor-owned animation tick.
 
 <a id="symbol-odin-odin-src-bridge-struct-Julia-Runtime-Diagnostics"></a>
 
@@ -5606,7 +8666,115 @@ one coherent value instead of a long positional parameter list.
 Julia_Runtime_Diagnostics :: struct {lifecycle: Julia_Lifecycle_State, active_request_id: u64, active_request_kind: Julia_Request_Kind, failed_request_count: u64, last_failed_request_id: u64, last_failed_request_kind: Julia_Request_Kind, request_saturation_count: u64, reload_state: Julia_Reload_State, runtime_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/bridge/runtime_service.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L242)
 
 Display-safe service diagnostics contain copied scalar state only. They never expose
 worker-owned Julia handles or require a Julia call to inspect service health.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Runtime-Gc-Frame"></a>
+
+### `Julia_Runtime_Gc_Frame`
+
+```odin
+Julia_Runtime_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, root: rawptr}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L71)
+
+One-root Julia GC frame installed for the complete initialized worker lifetime.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Runtime-Host"></a>
+
+### `Julia_Runtime_Host`
+
+```odin
+Julia_Runtime_Host :: struct {runtime: ^julialib.jl_value_t, native_state: ^core.Euclid_General_State, terminal_startup_banner: ^julialib.jl_value_t, terminal_start_session: ^julialib.jl_value_t, terminal_close_session: ^julialib.jl_value_t, terminal_ingest_evaluation: ^julialib.jl_value_t, terminal_ingest_completion_preview: ^julialib.jl_value_t, terminal_ingest_completion_candidates: ^julialib.jl_value_t, terminal_pump: ^julialib.jl_value_t, terminal_shutdown: ^julialib.jl_value_t, terminal_take_evaluation: ^julialib.jl_value_t, terminal_take_completion: ^julialib.jl_value_t, terminal_take_session_lifecycle: ^julialib.jl_value_t, terminal_ingest_tick_configuration: ^julialib.jl_value_t, terminal_ingest_tick_pulse: ^julialib.jl_value_t, terminal_take_tick_stream: ^julialib.jl_value_t, animation_tick: ^julialib.jl_value_t, animation_tick_payload_type: ^julialib.jl_value_t, animation_lifecycle: ^julialib.jl_value_t, animation_lifecycle_acknowledge_reset: ^julialib.jl_value_t, animation_lifecycle_payload_type: ^julialib.jl_value_t, terminal_request_id: protocol.Request_Id, terminal_generation: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L44)
+
+Stack-local Julia host handle retained by the worker's persistent GC frame.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Terminal-Command-Gc-Frame"></a>
+
+### `Julia_Terminal_Command_Gc_Frame`
+
+```odin
+Julia_Terminal_Command_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, command: ^julialib.jl_value_t}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L85)
+
+One-root Julia GC frame retaining a primitive host command during field boxing.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Terminal-Lifecycle-Command"></a>
+
+### `Julia_Terminal_Lifecycle_Command`
+
+```odin
+Julia_Terminal_Lifecycle_Command :: struct {kind: i32, generation: u64, valid: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L255)
+
+Decoded scalar fields from one Julia-owned Terminal lifecycle command.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Terminal-Request-Gc-Frame"></a>
+
+### `Julia_Terminal_Request_Gc_Frame`
+
+```odin
+Julia_Terminal_Request_Gc_Frame :: struct {encoded_root_count: uintptr, previous: ^julialib.jl_gcframe_t, roots: [7]^julialib.jl_value_t}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L78)
+
+Seven-root Julia GC frame used while constructing one Terminal ingress call.
+
+<a id="symbol-odin-odin-src-bridge-struct-Julia-Worker-Request-Result"></a>
+
+### `Julia_Worker_Request_Result`
+
+```odin
+Julia_Worker_Request_Result :: struct {event: Julia_Event, shutting_down: bool, accepted: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L129)
+
+Result of processing one serialized Julia worker request.
+
+<a id="symbol-odin-odin-src-bridge-struct-Native-Animation-Lifecycle-Payload"></a>
+
+### `Native_Animation_Lifecycle_Payload`
+
+```odin
+Native_Animation_Lifecycle_Payload :: struct {request_id: u64, runtime_generation: u64, animation_generation: u64, operation: i32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L119)
+
+Mirror Julia's primitive-only NativeAnimationLifecyclePayload isbits layout.
+
+<a id="symbol-odin-odin-src-bridge-struct-Native-Animation-Tick-Payload"></a>
+
+### `Native_Animation_Tick_Payload`
+
+```odin
+Native_Animation_Tick_Payload :: struct {request_id: u64, runtime_generation: u64, animation_generation: u64, sequence: u64, slot_index: i32, reservation_generation: u64, dt: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L106)
+
+Mirror Julia's primitive-only NativeAnimationTickPayload isbits layout.
+
+<a id="symbol-odin-odin-src-bridge-struct-Presentation-Snapshot-Request"></a>
+
+### `Presentation_Snapshot_Request`
+
+```odin
+Presentation_Snapshot_Request :: struct {content: bridgemodel.View_Content_Ready, source: string, mode: Presentation_Source_Mode, document: ^dyncore.Dynview_Document}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/runtime_service.odin#L228)
+
+Presentation_Snapshot_Request groups one current canonical materialization request.

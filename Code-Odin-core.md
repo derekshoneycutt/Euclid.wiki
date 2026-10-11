@@ -2,12 +2,7 @@
 
 # Odin Package `core`
 
-Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core)
-
-Defines the core structures used in the Euclid Application.
-The general bias is to just allocate memory upfront inside Euclid_General_State and
-stick to that memory, except for a few UI helpers using temp_allocator, Julia's GC, and GIFs.
-This creates some hard caps on e.g. the particle system, but it also prevents wildness.
+Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core)
 
 ## Related Guides
 
@@ -16,252 +11,30 @@ This creates some hard caps on e.g. the particle system, but it also prevents wi
 
 ## Source Files
 
-- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin)
-- [`src/core/font_styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin)
+- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin)
 
 ## Constants
 
-<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-FLAG-ORDER"></a>
+<a id="symbol-odin-odin-src-core-constant-HARNESS-ENABLED"></a>
 
-### `FONT_WEIGHT_FLAG_ORDER`
-
-```odin
-FONT_WEIGHT_FLAG_ORDER :: []Font_Variant_Flags{.Light, .Regular, .Medium, .Semibold, .Bold, .Extrabold, .Black}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L10)
-
-Weight bits in canonical order; used to pick the heaviest requested weight.
-
-<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-ORDER"></a>
-
-### `FONT_WEIGHT_ORDER`
+### `HARNESS_ENABLED`
 
 ```odin
-FONT_WEIGHT_ORDER :: []Font_Weight{.Light, .Regular, .Medium, .Semibold, .Bold, .Extrabold, .Black}
+HARNESS_ENABLED :: #config(EUCLID_ENABLE_HARNESS, false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin#L37)
 
-Weight value matched one-to-one with FONT_WEIGHT_FLAG_ORDER entries.
+Compile headless harness execution only for the harness executable and tests.
 
-<a id="symbol-odin-odin-src-core-constant-FONT-WEIGHT-RANKS"></a>
+<a id="symbol-odin-odin-src-core-constant-SCENARIOS-ENABLED"></a>
 
-### `FONT_WEIGHT_RANKS`
+### `SCENARIOS_ENABLED`
 
 ```odin
-FONT_WEIGHT_RANKS :: [Font_Weight]int{.Light = 1, .Regular = 2, .Medium = 3, .Semibold = 4, .Bold = 5, .Extrabold = 6, .Black = 7}
+SCENARIOS_ENABLED :: #config(EUCLID_ENABLE_SCENARIOS, false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin#L34)
 
-Canonical weight ordering ranks for heaviest-flag resolution.
-
-## Procedures
-
-<a id="symbol-odin-odin-src-core-procedure-font-has-flag"></a>
-
-### `font_has_flag`
-
-```odin
-font_has_flag :: proc(flags, flag: Font_Variant_Flags) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L26)
-
-Return true when one requested variant-flag bit is present.
-
-<a id="symbol-odin-odin-src-core-procedure-font-resolve-weight-from-flags"></a>
-
-### `font_resolve_weight_from_flags`
-
-```odin
-font_resolve_weight_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Weight {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L31)
-
-Resolve one weight from possibly multiple weight bits by choosing the heaviest bit set.
-
-<a id="symbol-odin-odin-src-core-procedure-font-weight-rank"></a>
-
-### `font_weight_rank`
-
-```odin
-font_weight_rank :: proc(weight: Font_Weight) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/font_styles.odin#L20)
-
-Return canonical weight ordering rank for heaviest-flag resolution.
-
-## Structs
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Arc-Geometry"></a>
-
-### `Bridge_Arc_Geometry`
-
-```odin
-Bridge_Arc_Geometry :: struct {radius: f32, start_theta: f32, end_theta: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L161)
-
-Radius and arc angle bounds for one circle shape, grouped so the C export
-signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Box-Edge-Colors"></a>
-
-### `Bridge_Box_Edge_Colors`
-
-```odin
-Bridge_Box_Edge_Colors :: struct {edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color, edge4: Bridge_Color}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L106)
-
-Four independent edge colors for one inline box atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Inline-Box-Dims"></a>
-
-### `Bridge_Inline_Box_Dims`
-
-```odin
-Bridge_Inline_Box_Dims :: struct {width: f32, height: f32, stroke: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L122)
-
-Width, height, and stroke for one rectangular inline atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Inline-Perpendicular-Dims"></a>
-
-### `Bridge_Inline_Perpendicular_Dims`
-
-```odin
-Bridge_Inline_Perpendicular_Dims :: struct {length: f32, stem_height: f32, stroke: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L137)
-
-Top-bar length, stem height, and stroke for one inline perpendicular atom,
-grouped so the C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Inline-Size"></a>
-
-### `Bridge_Inline_Size`
-
-```odin
-Bridge_Inline_Size :: struct {width: f32, height: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L130)
-
-Width and height for one sized inline atom, grouped so the C export
-signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Label-Glyph"></a>
-
-### `Bridge_Label_Glyph`
-
-```odin
-Bridge_Label_Glyph :: struct {label: rune, decoration_kind: i32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L169)
-
-Glyph and decoration for one label point, grouped so the C export
-signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Pentagon-Colors"></a>
-
-### `Bridge_Pentagon_Colors`
-
-```odin
-Bridge_Pentagon_Colors :: struct {fill: Bridge_Color, edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color, edge4: Bridge_Color, edge5: Bridge_Color}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L86)
-
-Fill plus five edge colors for one inline pentagon atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Pentagon-Vertices"></a>
-
-### `Bridge_Pentagon_Vertices`
-
-```odin
-Bridge_Pentagon_Vertices :: struct {vertices: [5]Vector3}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L182)
-
-Five vertices for one pentagon shape, grouped so the C export signature
-stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Perpendicular-Colors"></a>
-
-### `Bridge_Perpendicular_Colors`
-
-```odin
-Bridge_Perpendicular_Colors :: struct {top: Bridge_Color, stem: Bridge_Color}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L145)
-
-Top and stem colors for one inline perpendicular atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Pie-Colors"></a>
-
-### `Bridge_Pie_Colors`
-
-```odin
-Bridge_Pie_Colors :: struct {fill: Bridge_Color, arc: Bridge_Color}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L115)
-
-Fill and arc colors for one inline pie-section atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Pie-Section-Geometry"></a>
-
-### `Bridge_Pie_Section_Geometry`
-
-```odin
-Bridge_Pie_Section_Geometry :: struct {radius: f32, start_angle_degrees: f32, end_angle_degrees: f32, outline_stroke: f32}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L152)
-
-Radius and sweep angles for one inline pie-section atom, grouped so the
-C export signature stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Square-Vertices"></a>
-
-### `Bridge_Square_Vertices`
-
-```odin
-Bridge_Square_Vertices :: struct {vertices: [4]Vector3}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L176)
-
-Four vertices for one square shape, grouped so the C export signature
-stays within the bridge parameter budget.
-
-<a id="symbol-odin-odin-src-core-struct-Bridge-Triangle-Colors"></a>
-
-### `Bridge_Triangle_Colors`
-
-```odin
-Bridge_Triangle_Colors :: struct {fill: Bridge_Color, edge1: Bridge_Color, edge2: Bridge_Color, edge3: Bridge_Color}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/core/core.odin#L97)
-
-Fill plus three edge colors for one inline triangle atom, grouped so the
-C export signature stays within the bridge parameter budget.
+Compile application scenario automation only for repository debug and test builds.

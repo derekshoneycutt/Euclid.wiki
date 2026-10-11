@@ -2,11 +2,11 @@
 
 # Odin Package `test_helpers`
 
-Source: [`src/test_helpers`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/test_helpers)
+Source: [`src/test_helpers`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/test_helpers)
 
 ## Source Files
 
-- [`src/test_helpers/test_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/test_helpers/test_helpers.odin)
+- [`src/test_helpers/test_helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/test_helpers/test_helpers.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/test_helpers`](https://github.com/derekshoneycutt/Euclid/blob/00bd
 expect_close :: proc(t: ^testing.T, actual, expected: f32, msg: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/test_helpers/test_helpers.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/test_helpers/test_helpers.odin#L28)
 
 Assert that two f32 values match within EPS.
 
@@ -27,9 +27,9 @@ Assert that two f32 values match within EPS.
 ### `expect_vec3_close`
 
 ```odin
-expect_vec3_close :: proc(t: ^testing.T, actual, expected: core.Vector3, msg: string) {...}
+expect_vec3_close :: proc(t: ^testing.T, actual, expected: geometry.Vector3, msg: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/test_helpers/test_helpers.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/test_helpers/test_helpers.odin#L11)
 
 Assert that two Vector3 values match component-wise within EPS.

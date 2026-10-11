@@ -2,11 +2,11 @@
 
 # Odin Package `main`
 
-Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src)
+Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src)
 
 ## Source Files
 
-- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin)
+- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/main.odin)
 
 ## Procedures
 
@@ -18,126 +18,18 @@ Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec
 main :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/main.odin#L30)
 
-The main entry point for the Euclid application
+Run the process allocation envelope and return its result to the OS.
 
-<a id="symbol-odin-odin-src-procedure-parse-command-line"></a>
+<a id="symbol-odin-odin-src-procedure-run-debug-application"></a>
 
-### `parse_command_line`
-
-```odin
-parse_command_line :: proc() -> core.Euclid_Run_Settings {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L218)
-
- Parse command-line parameters into complete application startup settings.
-
-<a id="symbol-odin-odin-src-procedure-parse-command-line-param"></a>
-
-### `parse_command_line_param`
+### `run_debug_application`
 
 ```odin
-parse_command_line_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) {...}
+run_debug_application :: proc() -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/main.odin#L11)
 
- Parse a single command line argument, updating settings accordingly.
-
-<a id="symbol-odin-odin-src-procedure-parse-dust-particle-max-param"></a>
-
-### `parse_dust_particle_max_param`
-
-```odin
-parse_dust_particle_max_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L37)
-
- Parse one bounded dust-capacity option and report whether it matched.
-
-<a id="symbol-odin-odin-src-procedure-parse-runtime-flag"></a>
-
-### `parse_runtime_flag`
-
-```odin
-parse_runtime_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L76)
-
- Apply one runtime-performance flag and report whether it matched.
-
-<a id="symbol-odin-odin-src-procedure-parse-short-disable-flag"></a>
-
-### `parse_short_disable_flag`
-
-```odin
-parse_short_disable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L117)
-
- Apply one uppercase short flag that disables an application setting.
-
-<a id="symbol-odin-odin-src-procedure-parse-short-enable-flag"></a>
-
-### `parse_short_enable_flag`
-
-```odin
-parse_short_enable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L97)
-
- Apply one lowercase short flag that enables an application setting.
-
-<a id="symbol-odin-odin-src-procedure-parse-short-flag"></a>
-
-### `parse_short_flag`
-
-```odin
-parse_short_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L137)
-
- Apply one short flag, including the non-setting help flag.
-
-<a id="symbol-odin-odin-src-procedure-parse-short-flags-param"></a>
-
-### `parse_short_flags_param`
-
-```odin
-parse_short_flags_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L151)
-
- Parse one combined short-option argument such as -vasg.
-
-<a id="symbol-odin-odin-src-procedure-parse-window-flag"></a>
-
-### `parse_window_flag`
-
-```odin
-parse_window_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L59)
-
- Apply one window-configuration flag and report whether it matched.
-
-<a id="symbol-odin-odin-src-procedure-print-command-line-help"></a>
-
-### `print_command_line_help`
-
-```odin
-print_command_line_help :: proc() {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/main.odin#L166)
-
- Print supported application options and their defaults.
+Run with allocation evidence enabled for debug process builds.

@@ -2,203 +2,95 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin)
-
-## Constants
-
-<a id="symbol-odin-odin-src-audio-constant-CHALK-LOWER-TURN-MIN-PERCENT"></a>
-
-### `CHALK_LOWER_TURN_MIN_PERCENT`
-
-```odin
-CHALK_LOWER_TURN_MIN_PERCENT :: 24
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L21)
-
-Keep lower and upper turnarounds in separate portions of the steady scrape.
-Choosing a new point after each pass varies the traversal length without
-jumping between unrelated samples in the middle of a pass.
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin)
+- [`src/audio/chalk_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin)
 
 ## Procedures
 
-<a id="symbol-odin-odin-src-audio-procedure-advance-chalk-hit"></a>
+<a id="symbol-odin-odin-src-audio-procedure-advance-chalk-gain"></a>
 
-### `advance_chalk_hit`
-
-```odin
-advance_chalk_hit :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L206)
-
-Read the next sample from the recording's contact transient.
-
-Notes:
-- Hit playback is independent of the sustained drag head and stops before
-  reaching the portion used for the continuous scrape.
-
-<a id="symbol-odin-odin-src-audio-procedure-advance-chalk-texture"></a>
-
-### `advance_chalk_texture`
+### `advance_chalk_gain`
 
 ```odin
-advance_chalk_texture :: proc(runtime: ^Chalk_Audio_Runtime) -> f32 {...}
+advance_chalk_gain :: proc(current, target, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L17)
 
-Read the next adjacent drag sample and advance the wandering playback head.
+Advance a bounded linear gain envelope without overshooting its target.
 
-Notes:
-- The head reverses at each boundary instead of wrapping, avoiding an
-  end-to-start waveform splice.
-- Each completed pass chooses the opposite boundary again, making the next
-  traversal a different length without introducing a mid-stream jump.
+<a id="symbol-odin-odin-src-audio-procedure-chalk-drawing-activity-is-binary"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-choose-chalk-turnaround"></a>
-
-### `choose_chalk_turnaround`
+### `chalk_drawing_activity_is_binary`
 
 ```odin
-choose_chalk_turnaround :: proc(runtime: ^Chalk_Audio_Runtime, minimum_percent, maximum_percent: int) -> int {...}
+chalk_drawing_activity_is_binary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L29)
 
-Choose a quiet sample near a random point in one turnaround band.
+Verify semantic drawing activity is idempotent and explicitly replaceable.
 
-Notes:
-- Reversing close to a zero crossing reduces the click at the direction
-  change while preserving continuous, adjacent playback within each pass.
+<a id="symbol-odin-odin-src-audio-procedure-chalk-gain-envelope-is-bounded"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-init-chalk-runtime"></a>
-
-### `init_chalk_runtime`
+### `chalk_gain_envelope_is_bounded`
 
 ```odin
-init_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime, texture_path: string) {...}
+chalk_gain_envelope_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L7)
 
-Load the chalk reference, initialize its stream, and start playback.
+Verify the gain envelope reaches each target without overshoot.
 
-Notes:
-- Raylib converts the source to mono 44.1 kHz samples owned by the runtime.
-- Dragging traverses the steady center in alternating directions, while the
-  beginning of the recording remains available as a one-shot contact hit.
+<a id="symbol-odin-odin-src-audio-procedure-chalk-loop-segment"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-register-compass-tip1-motion"></a>
-
-### `register_compass_tip1_motion`
+### `chalk_loop_segment`
 
 ```odin
-register_compass_tip1_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
+chalk_loop_segment :: proc(cursor, total, requested: u32) -> Chalk_Loop_Segment {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L30)
 
-Record whether the first compass tip is touching the drawing plane.
+Select the next contiguous source span, wrapping only at the authored boundary.
 
-Notes:
-- Either compass tip can sustain the shared chalk texture.
+<a id="symbol-odin-odin-src-audio-procedure-chalk-loop-segments-wrap-at-source-boundary"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-register-compass-tip2-motion"></a>
-
-### `register_compass_tip2_motion`
+### `chalk_loop_segments_wrap_at_source_boundary`
 
 ```odin
-register_compass_tip2_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
+chalk_loop_segments_wrap_at_source_boundary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L15)
 
-Record whether the second compass tip is touching the drawing plane.
+Verify queue slices wrap only at the authored end-to-start boundary.
 
-Notes:
-- Either compass tip can sustain the shared chalk texture.
+<a id="symbol-odin-odin-src-audio-procedure-set-drawing-activity"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-register-pen-tip-motion"></a>
-
-### `register_pen_tip_motion`
+### `set_drawing_activity`
 
 ```odin
-register_pen_tip_motion :: proc(runtime: ^Chalk_Audio_Runtime, pos: Vector3, is_floor_contact: bool, dt: f32) {...}
+set_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime, active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L40)
 
-Record whether the pen tip is touching the drawing plane.
+Replace activity with the semantic state of the latest accepted animation tick.
 
-Notes:
-- Contact gates a steady chalk texture; movement speed does not affect it.
+<a id="symbol-odin-odin-src-audio-procedure-update-chalk-policy"></a>
 
-<a id="symbol-odin-odin-src-audio-procedure-register-tip-contact"></a>
-
-### `register_tip_contact`
+### `update_chalk_policy`
 
 ```odin
-register_tip_contact :: proc(runtime: ^Chalk_Audio_Runtime, is_floor_contact: bool) {...}
+update_chalk_policy :: proc(runtime: ^Chalk_Audio_Runtime, enabled, paused: bool, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L48)
 
-Mark drawing contact for the current frame.
-
-Notes:
-- Any active tool tip sustains the same reference-calibrated texture.
-
-<a id="symbol-odin-odin-src-audio-procedure-shutdown-chalk-runtime"></a>
-
-### `shutdown_chalk_runtime`
-
-```odin
-shutdown_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L99)
-
-Tear down the chalk stream and clear its initialized state.
-
-Notes:
-- Unloading the stream makes the runtime safe to restart later without
-  leaving an active audio handle behind.
-- Wave samples returned by Raylib have independent ownership and must be
-  released separately from the audio stream.
-
-<a id="symbol-odin-odin-src-audio-procedure-trigger-hit-sound"></a>
-
-### `trigger_hit_sound`
-
-```odin
-trigger_hit_sound :: proc(runtime: ^Chalk_Audio_Runtime) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L149)
-
-Start the reference recording's chalk-contact transient.
-
-Notes:
-- Re-triggering restarts the transient from the beginning of the clip.
-
-<a id="symbol-odin-odin-src-audio-procedure-update-chalk-runtime"></a>
-
-### `update_chalk_runtime`
-
-```odin
-update_chalk_runtime :: proc(runtime: ^Chalk_Audio_Runtime) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/audio/chalk.odin#L226)
-
-Drain processed audio buffers and write the next chalk synth frame.
-
-Notes:
-- Contact gates continuous playback of the reference's stable center.
-- Separate attack and release smoothing suppress clicks when contact starts
-  or ends; hit samples are mixed independently so a tap remains audible.
+Advance the display-independent envelope for the current audible policy.

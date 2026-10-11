@@ -2,34 +2,102 @@
 
 # Odin Package `files`
 
-Source: [`src/files`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files)
+Source: [`src/files`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files)
 
 The main point here is to unpack assets.pkg from next to the executable into a
 user-writable location and provide the unpacked file paths to other modules.
 
 ## Source Files
 
-- [`src/files/files.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin)
-- [`src/files/files_tar_extract.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin)
-- [`src/files/files_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin)
-- [`src/files/gif_encode.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin)
-- [`src/files/gif_encode_tests.odin`](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin)
-
-## Constants
-
-<a id="symbol-odin-odin-src-files-constant-GIF-DITHER-KERNEL"></a>
-
-### `GIF_DITHER_KERNEL`
-
-```odin
-GIF_DITHER_KERNEL :: [GIF_DITHER_TILE_SIZE * GIF_DITHER_TILE_SIZE]int{0 << GIF_DITHER_SHIFT, 8 << GIF_DITHER_SHIFT, 2 << GIF_DITHER_SHIFT, 10 << GIF_DITHER_SHIFT, 12 << GIF_DITHER_SHIFT, 4 << GIF_DITHER_SHIFT, 14 << GIF_DITHER_SHIFT, 6 << GIF_DITHER_SHIFT, 3 << GIF_DITHER_SHIFT, 11 << GIF_DITHER_SHIFT, 1 << GIF_DITHER_SHIFT, 9 << GIF_DITHER_SHIFT, 15 << GIF_DITHER_SHIFT, 7 << GIF_DITHER_SHIFT, 13 << GIF_DITHER_SHIFT, 5 << GIF_DITHER_SHIFT}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L20)
-
-4x4 Bayer ordered-dither kernel, pre-shifted by GIF_DITHER_SHIFT.
+- [`src/files/files.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin)
+- [`src/files/files_tar_extract.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin)
+- [`src/files/files_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin)
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-files-procedure-asset-package-cache-path-is-identity-addressed"></a>
+
+### `asset_package_cache_path_is_identity_addressed`
+
+```odin
+asset_package_cache_path_is_identity_addressed :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L61)
+
+Verify distinct package identities map to distinct immutable cache generations.
+
+<a id="symbol-odin-odin-src-files-procedure-asset-package-sidecar-requires-canonical-identity"></a>
+
+### `asset_package_sidecar_requires_canonical_identity`
+
+```odin
+asset_package_sidecar_requires_canonical_identity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L10)
+
+Verify package identity sidecars require complete canonical digest fields.
+
+<a id="symbol-odin-odin-src-files-procedure-assign-asset-sidecar-field"></a>
+
+### `assign_asset_sidecar_field`
+
+```odin
+assign_asset_sidecar_field :: proc(state: ^Asset_Sidecar_Parse_State, key, value: string, allocator: mem.Allocator) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L279)
+
+Assign one recognized sidecar field while rejecting duplicates.
+
+<a id="symbol-odin-odin-src-files-procedure-assign-content-manifest-field"></a>
+
+### `assign_content_manifest_field`
+
+```odin
+assign_content_manifest_field :: proc(state: ^Manifest_Parse_State, key, value: string, allocator: mem.Allocator) -> (: bool, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L167)
+
+Capture one recognized content manifest field and report whether it matched.
+
+<a id="symbol-odin-odin-src-files-procedure-assign-sysimage-manifest-field"></a>
+
+### `assign_sysimage_manifest_field`
+
+```odin
+assign_sysimage_manifest_field :: proc(state: ^Manifest_Parse_State, key, value: string, allocator: mem.Allocator) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L194)
+
+Capture one recognized manifest field while rejecting duplicates.
+
+<a id="symbol-odin-odin-src-files-procedure-assign-unique-manifest-string"></a>
+
+### `assign_unique_manifest_string`
+
+```odin
+assign_unique_manifest_string :: proc(target: ^string, seen: ^bool, value: string, allocator: mem.Allocator) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L155)
+
+Clone one manifest value exactly once.
+
+<a id="symbol-odin-odin-src-files-procedure-baseline-asset-entries-exist"></a>
+
+### `baseline_asset_entries_exist`
+
+```odin
+baseline_asset_entries_exist :: proc(unpack_dir: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L966)
+
+Return whether all fixed baseline files exist in one extracted tree.
 
 <a id="symbol-odin-odin-src-files-procedure-build-ready-unpack-tree"></a>
 
@@ -39,7 +107,7 @@ GIF_DITHER_KERNEL :: [GIF_DITHER_TILE_SIZE * GIF_DITHER_TILE_SIZE]int{0 << GIF_D
 build_ready_unpack_tree :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L216)
 
 Build the full required unpack tree (scripts, icon, fonts, manifest).
 
@@ -51,42 +119,9 @@ Build the full required unpack tree (scripts, icon, fonts, manifest).
 bytes_are_zero :: proc(data: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L28)
 
 Return true when every byte in the slice is zero.
-
-<a id="symbol-odin-odin-src-files-procedure-cleanup-packaged-assets-dir"></a>
-
-### `cleanup_packaged_assets_dir`
-
-```odin
-cleanup_packaged_assets_dir :: proc() {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L238)
-
-Remove the unpacked packaged-assets directory from writable storage.
-
-Parameters:
-- none.
-
-Returns:
-- none.
-
-Notes:
-- Intended for process shutdown cleanup.
-
-<a id="symbol-odin-odin-src-files-procedure-collect-gce-packed-bytes"></a>
-
-### `collect_gce_packed_bytes`
-
-```odin
-collect_gce_packed_bytes :: proc(data: []u8) -> []u8 {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L56)
-
-Collect packed-field bytes for each Graphics Control Extension in a GIF payload.
 
 <a id="symbol-odin-odin-src-files-procedure-decode-and-extract-archive-payload"></a>
 
@@ -96,9 +131,21 @@ Collect packed-field bytes for each Graphics Control Extension in a GIF payload.
 decode_and_extract_archive_payload :: proc(archive_path, unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1089)
 
 Decode archive gzip payload and extract tar entries into unpack directory.
+
+<a id="symbol-odin-odin-src-files-procedure-destroy-asset-package-sidecar"></a>
+
+### `destroy_asset_package_sidecar`
+
+```odin
+destroy_asset_package_sidecar :: proc(sidecar: ^Asset_Package_Sidecar, allocator: mem.Allocator) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L114)
+
+Release strings retained from one package identity sidecar.
 
 <a id="symbol-odin-odin-src-files-procedure-destroy-asset-root-config"></a>
 
@@ -108,7 +155,7 @@ Decode archive gzip payload and extract tar entries into unpack directory.
 destroy_asset_root_config :: proc(config: ^Asset_Root_Config, allocator := context.allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L563)
 
 Release any override path captured in a packaged-asset-root config.
 
@@ -119,6 +166,30 @@ Parameters:
 Returns:
 - none.
 
+<a id="symbol-odin-odin-src-files-procedure-destroy-gif-output-transaction"></a>
+
+### `destroy_gif_output_transaction`
+
+```odin
+destroy_gif_output_transaction :: proc(transaction: ^Gif_Output_Transaction, allocator: mem.Allocator) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L689)
+
+Remove an unpublished temporary GIF and release transaction path storage.
+
+<a id="symbol-odin-odin-src-files-procedure-destroy-packaged-sysimage-metadata"></a>
+
+### `destroy_packaged_sysimage_metadata`
+
+```odin
+destroy_packaged_sysimage_metadata :: proc(metadata: ^Packaged_Sysimage_Metadata, allocator: mem.Allocator) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L98)
+
+Release strings retained by packaged sysimage metadata.
+
 <a id="symbol-odin-odin-src-files-procedure-ensure-directory-exists"></a>
 
 ### `ensure_directory_exists`
@@ -127,7 +198,7 @@ Returns:
 ensure_directory_exists :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L904)
 
 Ensure a directory path exists, creating parent directories as needed.
 
@@ -139,10 +210,10 @@ Notes:
 ### `ensure_packaged_assets_unpacked_root`
 
 ```odin
-ensure_packaged_assets_unpacked_root :: proc(config: ^Asset_Root_Config = nil) {...}
+ensure_packaged_assets_unpacked_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L712)
 
 Ensure assets.pkg is unpacked for the current executable directory.
 
@@ -150,10 +221,10 @@ Parameters:
 - none.
 
 Returns:
-- none.
+- ok: true when packaged assets are available for path resolution.
 
 Notes:
-- Safe for startup use; failures are handled internally.
+- Lower-level path resolution may reuse a previously validated unpack tree.
 
 <a id="symbol-odin-odin-src-files-procedure-ensure-packaged-assets-unpacked-with-force"></a>
 
@@ -163,7 +234,7 @@ Notes:
 ensure_packaged_assets_unpacked_with_force :: proc(exe_dir: string, force: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1194)
 
 Unpack assets.pkg for an executable directory with optional forced refresh.
 
@@ -178,7 +249,7 @@ Notes:
 extract_packaged_asset_dir_entry :: proc(unpack_dir, entry_path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L151)
 
 Ensure one directory tar entry exists in the unpack directory.
 
@@ -190,7 +261,7 @@ Ensure one directory tar entry exists in the unpack directory.
 extract_packaged_asset_file_entry :: proc(unpack_dir, entry_path: string, file_data: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L119)
 
 Write one regular-file tar entry into the unpack directory.
 
@@ -202,653 +273,60 @@ Write one regular-file tar entry into the unpack directory.
 extract_packaged_assets_blob :: proc(unpack_dir: string, payload: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L264)
 
 Extract a gzip-decoded tar payload blob into the unpack directory.
 
 Notes:
 - Supports regular files, directories, and skips pax metadata entries.
 
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-allocate-buffers"></a>
+<a id="symbol-odin-odin-src-files-procedure-file-matches-sha256"></a>
 
-### `gif_encode_allocate_buffers`
-
-```odin
-gif_encode_allocate_buffers :: proc(state: ^Gif_Encode_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L147)
-
-Allocate all per-frame encoder buffers on the arena; frees state on failure.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-begin"></a>
-
-### `gif_encode_begin`
+### `file_matches_sha256`
 
 ```odin
-gif_encode_begin :: proc(state: ^Gif_Encode_State, width, height: int) -> bool {...}
+file_matches_sha256 :: proc(path, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L386)
 
-Initialize GIF encoder state for a new output stream.
+Verify one regular file against its expected SHA-256 without loading it whole.
 
-Parameters:
-- state: Encoder state to initialize/reset.
-- width: Frame width in pixels; must be within GIF limits.
-- height: Frame height in pixels; must be within GIF limits.
+<a id="symbol-odin-odin-src-files-procedure-gif-output-filename"></a>
 
-Returns:
-- ok: true when state and header allocation succeed, otherwise false.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-begin-and-end-produces-trailer-without-frames"></a>
-
-### `gif_encode_begin_and_end_produces_trailer_without_frames`
+### `gif_output_filename`
 
 ```odin
-gif_encode_begin_and_end_produces_trailer_without_frames :: proc(t: ^testing.T) {...}
+gif_output_filename :: proc() -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L628)
 
-Verify begin+end with no frames still emits a GIF trailer byte.
+Generate the timestamped filename used for one GIF export.
 
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-begin-lzw-bitstream"></a>
+<a id="symbol-odin-odin-src-files-procedure-gif-output-transaction-abort-removes-partial-file"></a>
 
-### `gif_encode_begin_lzw_bitstream`
+### `gif_output_transaction_abort_removes_partial_file`
 
 ```odin
-gif_encode_begin_lzw_bitstream :: proc(state: ^Gif_Encode_State, table_size: int, bs: ^Gif_Encode_Bitstream_State) -> bool {...}
+gif_output_transaction_abort_removes_partial_file :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L119)
 
-Initialize LZW output bitstream state and emit initial clear code.
+Verify abort cleanup removes a reserved partial GIF without publishing it.
 
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-begin-rejects-invalid-dimensions"></a>
+<a id="symbol-odin-odin-src-files-procedure-gif-output-transaction-publishes-only-complete-file"></a>
 
-### `gif_encode_begin_rejects_invalid_dimensions`
+### `gif_output_transaction_publishes_only_complete_file`
 
 ```odin
-gif_encode_begin_rejects_invalid_dimensions :: proc(t: ^testing.T) {...}
+gif_output_transaction_publishes_only_complete_file :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L98)
 
-Verify gif_encode_begin rejects zero and oversized dimensions.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-bit-log"></a>
-
-### `gif_encode_bit_log`
-
-```odin
-gif_encode_bit_log :: proc(i: int) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L378)
-
-Compute the number of bits required to represent a positive integer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-build-frame-chunk"></a>
-
-### `gif_encode_build_frame_chunk`
-
-```odin
-gif_encode_build_frame_chunk :: proc(state: ^Gif_Encode_State, input: Gif_Encode_Frame_Chunk_Input) -> (: ^Gif_Encode_Buffer, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1088)
-
-Assemble one encoded frame chunk from palette and compressed bitstream data.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-build-palette-table"></a>
-
-### `gif_encode_build_palette_table`
-
-```odin
-gif_encode_build_palette_table :: proc(state: ^Gif_Encode_State, frame: Gif_Encode_Frame, table: ^[256]Gif_Rgb, out: ^Gif_Encode_Palette_Build) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L948)
-
-Build local color table and lookup mapping for a cooked frame.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-clear-used-entries"></a>
-
-### `gif_encode_clear_used_entries`
-
-```odin
-gif_encode_clear_used_entries :: proc(used: []u8, palette_size: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L577)
-
-Clear palette-used flags for the active palette size.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-commit-frame"></a>
-
-### `gif_encode_commit_frame`
-
-```odin
-gif_encode_commit_frame :: proc(state: ^Gif_Encode_State, node: ^Gif_Encode_Buffer) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L242)
-
-Append an encoded node and rotate current and previous frame storage.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-compress-frame"></a>
-
-### `gif_encode_compress_frame`
-
-```odin
-gif_encode_compress_frame :: proc(state: ^Gif_Encode_State, frame: Gif_Encode_Frame, centiseconds: int) -> (: ^Gif_Encode_Buffer, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1131)
-
-Compress one cooked frame into a linked-list output buffer node.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-cook-frame"></a>
-
-### `gif_encode_cook_frame`
-
-```odin
-gif_encode_cook_frame :: proc(frame: ^Gif_Encode_Frame, input: Gif_Encode_Frame_Input, use_bgra: bool, alpha_threshold, depth: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L744)
-
-Cook one frame by reducing depth until palette usage fits GIF limits.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-count-used-palette-entries"></a>
-
-### `gif_encode_count_used_palette_entries`
-
-```odin
-gif_encode_count_used_palette_entries :: proc(used: []u8, palette_size: int) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L634)
-
-Count non-transparent palette entries marked as used.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-depth-bits"></a>
-
-### `gif_encode_depth_bits`
-
-```odin
-gif_encode_depth_bits :: proc(depth: int, use_bgra: bool) -> Gif_Encode_Depth_Bits {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L555)
-
-Resolve per-channel quantization bit depths for a chosen GIF palette depth.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-destroy-state"></a>
-
-### `gif_encode_destroy_state`
-
-```odin
-gif_encode_destroy_state :: proc(state: ^Gif_Encode_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L362)
-
-Release arena resources owned by Gif_Encode_State.
-
-Parameters:
-- state: Encoder state whose dedicated arena should be destroyed.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-dither-and-quantize-pixels"></a>
-
-### `gif_encode_dither_and_quantize_pixels`
-
-```odin
-gif_encode_dither_and_quantize_pixels :: proc(frame: ^Gif_Encode_Frame, input: Gif_Encode_Frame_Input, quantize: Gif_Encode_Quantize_Config) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L587)
-
-Dither and quantize raw RGBA/BGRA pixels into palette indices.
-
-Notes:
-- Transparent pixels are mapped to the final palette slot.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-dither-kernel-value"></a>
-
-### `gif_encode_dither_kernel_value`
-
-```odin
-gif_encode_dither_kernel_value :: proc(dx, dy: int) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L571)
-
-Return ordered-dither kernel value for a tile-relative pixel position.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-end"></a>
-
-### `gif_encode_end`
-
-```odin
-gif_encode_end :: proc(state: ^Gif_Encode_State) -> Gif_Encode_Result {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L305)
-
-Finalize the GIF stream and return a contiguous encoded byte buffer.
-
-Parameters:
-- state: Encoder state holding accumulated header and frame chunks.
-
-Returns:
-- result: Encoded GIF bytes and length; empty result on failure or no data.
-
-Notes:
-- This call clears encoder state regardless of success.
-- data value in returned structure is allocated on the context's main allocator and must be freed manually.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-ensure-arena"></a>
-
-### `gif_encode_ensure_arena`
-
-```odin
-gif_encode_ensure_arena :: proc(state: ^Gif_Encode_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L393)
-
-Ensure state has an initialized virtual arena and allocator handle.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-flush-code-bits"></a>
-
-### `gif_encode_flush_code_bits`
-
-```odin
-gif_encode_flush_code_bits :: proc(stream: ^Gif_Encode_Bitstream_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L525)
-
-Flush remaining buffered bits into the output stream.
-
-Notes:
-- Returns false when the destination stream buffer is full.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-frame"></a>
-
-### `gif_encode_frame`
-
-```odin
-gif_encode_frame :: proc(state: ^Gif_Encode_State, pixel_data: rawptr, centiseconds_per_frame: int, quality: int, pitch_in_bytes: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L264)
-
-Encode and append one frame to an initialized GIF stream.
-
-Parameters:
-- state: Active encoder state created by gif_encode_begin.
-- pixel_data: Pointer to source RGBA/BGRA pixel bytes.
-- centiseconds_per_frame: GIF frame delay in centiseconds.
-- quality: Quantization quality in range [1, 16] (clamped internally).
-- pitch_in_bytes: Row stride in bytes; 0 uses width * 4.
-
-Returns:
-- ok: true when the frame is encoded and appended, otherwise false.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-frame-input"></a>
-
-### `gif_encode_frame_input`
-
-```odin
-gif_encode_frame_input :: proc(state: ^Gif_Encode_State, pixel_data: rawptr, pitch_in_bytes: int) -> Gif_Encode_Frame_Input {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L222)
-
-Normalize raw frame memory and dimensions for the GIF cook pass.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-frame-round-trip-with-small-rgba-input"></a>
-
-### `gif_encode_frame_round_trip_with_small_rgba_input`
-
-```odin
-gif_encode_frame_round_trip_with_small_rgba_input :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L33)
-
-Verify a small RGBA frame encodes and the stream still ends with a trailer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-free"></a>
-
-### `gif_encode_free`
-
-```odin
-gif_encode_free :: proc(result: ^Gif_Encode_Result) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L345)
-
-Release heap memory owned by a GifEncodeResult.
-
-Parameters:
-- result: Output result previously returned from gif_encode_end.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-free-buffer"></a>
-
-### `gif_encode_free_buffer`
-
-```odin
-gif_encode_free_buffer :: proc(node: ^Gif_Encode_Buffer) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L436)
-
-Free a linked-list buffer node and its byte slice.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-free-state"></a>
-
-### `gif_encode_free_state`
-
-```odin
-gif_encode_free_state :: proc(state: ^Gif_Encode_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L461)
-
-Release all encoder-owned allocations and reset state fields.
-
-Notes:
-- After this call, state is zeroed and no previous buffers remain valid.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-emit-new-code"></a>
-
-### `gif_encode_lzw_emit_new_code`
-
-```odin
-gif_encode_lzw_emit_new_code :: proc(lzw_ctx: Gif_Encode_Lzw_Context, lzw: ^Gif_Lzw_State, entry_idx: int, last_code: int, color: int) -> (: int, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L805)
-
-Emit one new LZW code, extending or evicting the string table as needed.
-Returns the running code to continue from (the current color), or false on
-stream overflow.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-finish-stream"></a>
-
-### `gif_encode_lzw_finish_stream`
-
-```odin
-gif_encode_lzw_finish_stream :: proc(lzw: ^Gif_Lzw_State, last_code: int, bs: ^Gif_Encode_Bitstream_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L863)
-
-Emit the final running code and the end code, then flush buffered bits.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-reset"></a>
-
-### `gif_encode_lzw_reset`
-
-```odin
-gif_encode_lzw_reset :: proc(lzw_mem: []i16, lzw: ^Gif_Lzw_State, table_size: int, stride: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L488)
-
-Reset LZW table memory and initialize active table metadata.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-step-pixel"></a>
-
-### `gif_encode_lzw_step_pixel`
-
-```odin
-gif_encode_lzw_step_pixel :: proc(lzw_ctx: Gif_Encode_Lzw_Context, lzw: ^Gif_Lzw_State, color: int, last_code: int) -> (: int, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L835)
-
-Process one cooked pixel against the LZW string table, emitting codes and
-advancing the running code. Returns the updated running code and false on a
-bounds or stream-overflow failure.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-to-bitstream"></a>
-
-### `gif_encode_lzw_to_bitstream`
-
-```odin
-gif_encode_lzw_to_bitstream :: proc(request: Gif_Encode_Lzw_Request, out: ^Gif_Encode_Lzw_Output) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L985)
-
-Encode cooked frame pixels into a raw LZW bitstream buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-lzw-walk-pixels"></a>
-
-### `gif_encode_lzw_walk_pixels`
-
-```odin
-gif_encode_lzw_walk_pixels :: proc(state: ^Gif_Encode_State, frame: Gif_Encode_Frame, table_size: int, frames_compatible: bool, bs: ^Gif_Encode_Bitstream_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L885)
-
-Walk cooked frame pixels and emit LZW codes into the bitstream.
-
-Notes:
-- Can reuse previous-frame matches when frames are marked compatible.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-mark-used-palette-entries"></a>
-
-### `gif_encode_mark_used_palette_entries`
-
-```odin
-gif_encode_mark_used_palette_entries :: proc(cooked: []u32, used: []u8, total_pixels: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L624)
-
-Mark palette indices observed in the cooked frame pixel buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-marks-current-frame-transparency-in-gce"></a>
-
-### `gif_encode_marks_current_frame_transparency_in_gce`
-
-```odin
-gif_encode_marks_current_frame_transparency_in_gce :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L86)
-
-Verify frames above the alpha threshold set the GCE transparency flag.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-new-buffer"></a>
-
-### `gif_encode_new_buffer`
-
-```odin
-gif_encode_new_buffer :: proc(state: ^Gif_Encode_State, size: int) -> (: ^Gif_Encode_Buffer, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L414)
-
-Allocate a new linked-list buffer node for encoded GIF data.
-
-Notes:
-- Caller owns the returned node and must free it with gif_encode_free_buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-next-frame-depth"></a>
-
-### `gif_encode_next_frame_depth`
-
-```odin
-gif_encode_next_frame_depth :: proc(quality_clamped: int, frames_submitted: int, prev_depth: int, prev_count: int) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L645)
-
-Choose the next frame quantization depth from quality and prior frame stats.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-opaque-frames-do-not-set-gce-transparency"></a>
-
-### `gif_encode_opaque_frames_do_not_set_gce_transparency`
-
-```odin
-gif_encode_opaque_frames_do_not_set_gce_transparency :: proc(t: ^testing.T) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode_tests.odin#L117)
-
-Verify fully opaque frames leave the GCE transparency flag unset.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-palette-entry"></a>
-
-### `gif_encode_palette_entry`
-
-```odin
-gif_encode_palette_entry :: proc(packed: int, frame: Gif_Encode_Frame, use_bgra: bool) -> Gif_Rgb {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L927)
-
-Expand one packed palette index into a GIF RGB table entry.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-push-buffer"></a>
-
-### `gif_encode_push_buffer`
-
-```odin
-gif_encode_push_buffer :: proc(state: ^Gif_Encode_State, node: ^Gif_Encode_Buffer) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L446)
-
-Append a buffer node to the encoder output list.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-push-header"></a>
-
-### `gif_encode_push_header`
-
-```odin
-gif_encode_push_header :: proc(state: ^Gif_Encode_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L167)
-
-Write the logical-screen and Netscape header into a fresh output buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-try-cook-depth"></a>
-
-### `gif_encode_try_cook_depth`
-
-```odin
-gif_encode_try_cook_depth :: proc(frame: ^Gif_Encode_Frame, input: Gif_Encode_Frame_Input, current_depth, alpha_threshold: int, use_bgra: bool) -> Gif_Encode_Cook_Attempt {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L699)
-
-Attempt to cook one frame at a specific quantization depth.
-
-Notes:
-- Produces palette usage counts used by depth backoff logic.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-code-bits"></a>
-
-### `gif_encode_write_code_bits`
-
-```odin
-gif_encode_write_code_bits :: proc(stream: ^Gif_Encode_Bitstream_State, code, width: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L502)
-
-Write one variable-width code into the LZW bitstream accumulator.
-
-Notes:
-- Returns false when the destination stream buffer is full.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-graphics-control-extension"></a>
-
-### `gif_encode_write_graphics_control_extension`
-
-```odin
-gif_encode_write_graphics_control_extension :: proc(state: ^Gif_Encode_State, out: []u8, w: ^int, has_transparent_pixels: bool, centiseconds: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1005)
-
-Write GIF graphics control extension for one frame chunk.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-image-data-blocks"></a>
-
-### `gif_encode_write_image_data_blocks`
-
-```odin
-gif_encode_write_image_data_blocks :: proc(out: []u8, w: ^int, bitstream: []u8, stream_len: int, table_bits: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1063)
-
-Write LZW image data as GIF sub-blocks into the frame output buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-image-descriptor"></a>
-
-### `gif_encode_write_image_descriptor`
-
-```odin
-gif_encode_write_image_descriptor :: proc(state: ^Gif_Encode_State, out: []u8, w: ^int, table_bits: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1029)
-
-Write GIF image descriptor for one frame chunk.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-local-color-table"></a>
-
-### `gif_encode_write_local_color_table`
-
-```odin
-gif_encode_write_local_color_table :: proc(out: []u8, w: ^int, table: [256]Gif_Rgb, table_size: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L1048)
-
-Write local color table bytes into the frame output buffer.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-logical-screen-and-netscape-ext"></a>
-
-### `gif_encode_write_logical_screen_and_netscape_ext`
-
-```odin
-gif_encode_write_logical_screen_and_netscape_ext :: proc(out: []u8, width: int, height: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L659)
-
-Write GIF logical screen descriptor and Netscape looping extension.
-
-<a id="symbol-odin-odin-src-files-procedure-gif-encode-write-u16le"></a>
-
-### `gif_encode_write_u16le`
-
-```odin
-gif_encode_write_u16le :: proc(dst: []u8, offset: int, value: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L545)
-
-Write a 16-bit little-endian integer into a byte slice.
+Verify GIF transactions hide partial output until atomic publication.
 
 <a id="symbol-odin-odin-src-files-procedure-handle-packaged-asset-tar-entry"></a>
 
@@ -858,7 +336,7 @@ Write a 16-bit little-endian integer into a byte slice.
 handle_packaged_asset_tar_entry :: proc(unpack_dir, entry_path: string, file_data: []u8, typeflag: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L173)
 
 Dispatch one tar entry based on type flag.
 
@@ -867,15 +345,12 @@ Dispatch one tar entry based on type flag.
 ### `is_assets_unpack_ready`
 
 ```odin
-is_assets_unpack_ready :: proc(unpack_dir: string) -> bool {...}
+is_assets_unpack_ready :: proc(unpack_dir, expected_package_identity: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1002)
 
-Check whether the unpack directory contains required baseline asset entries.
-
-Notes:
-- This is a lightweight readiness check, not a full archive integrity check.
+Check whether an unpack directory has baseline assets and a declared image.
 
 <a id="symbol-odin-odin-src-files-procedure-is-assets-unpack-ready-requires-all-entries"></a>
 
@@ -885,9 +360,21 @@ Notes:
 is_assets_unpack_ready_requires_all_entries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L249)
 
 Verify is_assets_unpack_ready reports false until every required entry exists.
+
+<a id="symbol-odin-odin-src-files-procedure-is-lower-sha256"></a>
+
+### `is_lower_sha256`
+
+```odin
+is_lower_sha256 :: proc(value: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L125)
+
+Return whether text is one full lowercase SHA-256 digest.
 
 <a id="symbol-odin-odin-src-files-procedure-is-safe-asset-relative-path"></a>
 
@@ -897,7 +384,7 @@ Verify is_assets_unpack_ready reports false until every required entry exists.
 is_safe_asset_relative_path :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L79)
 
 Validate that an archive entry path is a safe relative path.
 
@@ -912,7 +399,7 @@ Notes:
 join_archive_path :: proc(exe_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L887)
 
 Build an assets archive path from a known executable directory.
 
@@ -921,10 +408,10 @@ Build an assets archive path from a known executable directory.
 ### `make_asset_root_config`
 
 ```odin
-make_asset_root_config :: proc(root_dir: string, allocator := context.allocator) -> Asset_Root_Config {...}
+make_asset_root_config :: proc(root_dir: string, allocator: mem.Allocator) -> Asset_Root_Config {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L546)
 
 Construct a packaged-asset-root config that can override the executable-root lookup.
 
@@ -935,34 +422,75 @@ Parameters:
 Returns:
 - config: Config containing the override root when provided.
 
-<a id="symbol-odin-odin-src-files-procedure-packaged-asset-archive-modification-unix-nano"></a>
+<a id="symbol-odin-odin-src-files-procedure-materialize-current-packaged-sysimage"></a>
 
-### `packaged_asset_archive_modification_unix_nano`
+### `materialize_current_packaged_sysimage`
 
 ```odin
-packaged_asset_archive_modification_unix_nano :: proc() -> (: i64, : bool) {...}
+materialize_current_packaged_sysimage :: proc(exe_dir: string, allocator: mem.Allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L482)
 
-Read the packaged archive modification time as unix nanoseconds.
+Materialize the image declared by the currently extracted asset tree.
 
-Parameters:
-- none.
+<a id="symbol-odin-odin-src-files-procedure-materialize-packaged-sysimage"></a>
 
-Returns:
-- mtime_unix_nano: Archive modification timestamp when available, otherwise 0.
-- ok: true when the timestamp was retrieved, otherwise false.
+### `materialize_packaged_sysimage`
+
+```odin
+materialize_packaged_sysimage :: proc(unpack_dir: string, metadata: ^Packaged_Sysimage_Metadata, allocator: mem.Allocator) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L446)
+
+Materialize and verify one image at its immutable digest-addressed path.
+
+<a id="symbol-odin-odin-src-files-procedure-materialize-packaged-sysimage-repairs-corrupt-cache"></a>
+
+### `materialize_packaged_sysimage_repairs_corrupt_cache`
+
+```odin
+materialize_packaged_sysimage_repairs_corrupt_cache :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L390)
+
+Verify digest-addressed image materialization reuses and repairs its cache.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-asset-archive-exists-root"></a>
+
+### `packaged_asset_archive_exists_root`
+
+```odin
+packaged_asset_archive_exists_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L724)
+
+Return whether assets.pkg exists beside the selected application executable.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-asset-package-identity-with-config"></a>
+
+### `packaged_asset_package_identity_with_config`
+
+```odin
+packaged_asset_package_identity_with_config :: proc(config: ^Asset_Root_Config) -> (: [32]byte, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L786)
+
+Read the committed semantic identity under an optional asset root.
 
 <a id="symbol-odin-odin-src-files-procedure-packaged-asset-path"></a>
 
 ### `packaged_asset_path`
 
 ```odin
-packaged_asset_path :: proc(relative_path: string, allocator := context.allocator) -> string {...}
+packaged_asset_path :: proc(relative_path: string, allocator: mem.Allocator) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L809)
 
 Resolve an absolute path for a packaged asset relative path.
 
@@ -978,12 +506,96 @@ Returns:
 ### `packaged_asset_path_with_config`
 
 ```odin
-packaged_asset_path_with_config :: proc(config: ^Asset_Root_Config, relative_path: string, allocator := context.allocator) -> string {...}
+packaged_asset_path_with_config :: proc(config: ^Asset_Root_Config, relative_path: string, allocator: mem.Allocator) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L843)
 
 Resolve an absolute path for a packaged asset relative path under an optional root config.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-content-asset-with-config"></a>
+
+### `packaged_content_asset_with_config`
+
+```odin
+packaged_content_asset_with_config :: proc(config: ^Asset_Root_Config, allocator: mem.Allocator) -> (: Packaged_Content_Asset, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L815)
+
+Resolve the validated immutable content database under an optional asset root.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-manifest-rejects-legacy-catalog-contract"></a>
+
+### `packaged_manifest_rejects_legacy_catalog_contract`
+
+```odin
+packaged_manifest_rejects_legacy_catalog_contract :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L27)
+
+Require schema-four manifests to identify the normalized content database.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-sysimage-input-fingerprint-with-config"></a>
+
+### `packaged_sysimage_input_fingerprint_with_config`
+
+```odin
+packaged_sysimage_input_fingerprint_with_config :: proc(config: ^Asset_Root_Config, allocator: mem.Allocator) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L517)
+
+Return the selected package's validated sysimage input fingerprint.
+
+<a id="symbol-odin-odin-src-files-procedure-packaged-sysimage-manifest-is-valid"></a>
+
+### `packaged_sysimage_manifest_is_valid`
+
+```odin
+packaged_sysimage_manifest_is_valid :: proc(state: ^Manifest_Parse_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L230)
+
+Return whether all required manifest fields and values are canonical.
+
+<a id="symbol-odin-odin-src-files-procedure-parse-asset-package-sidecar"></a>
+
+### `parse_asset_package_sidecar`
+
+```odin
+parse_asset_package_sidecar :: proc(source: string, allocator: mem.Allocator) -> (: Asset_Package_Sidecar, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L307)
+
+Parse one bounded package identity sidecar.
+
+<a id="symbol-odin-odin-src-files-procedure-parse-lower-sha256"></a>
+
+### `parse_lower_sha256`
+
+```odin
+parse_lower_sha256 :: proc(value: string) -> (: [32]byte, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L139)
+
+Decode one canonical lowercase SHA-256 identity into fixed storage.
+
+<a id="symbol-odin-odin-src-files-procedure-parse-packaged-sysimage-manifest"></a>
+
+### `parse_packaged_sysimage_manifest`
+
+```odin
+parse_packaged_sysimage_manifest :: proc(source: string, allocator: mem.Allocator) -> (: Packaged_Sysimage_Metadata, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L248)
+
+Parse and validate bounded packaged sysimage metadata.
 
 <a id="symbol-odin-odin-src-files-procedure-parse-tar-entry-metadata"></a>
 
@@ -993,7 +605,7 @@ Resolve an absolute path for a packaged asset relative path under an optional ro
 parse_tar_entry_metadata :: proc(header: []u8) -> Tar_Entry_Metadata {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L221)
 
 Parse and validate tar entry path and size from one tar header block.
 
@@ -1010,7 +622,7 @@ Returns:
 parse_tar_entry_path :: proc(header: []u8) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L102)
 
 Parse a tar entry path from a 512-byte tar header block.
 
@@ -1025,12 +637,24 @@ Notes:
 parse_tar_octal_i64 :: proc(field: []u8, out: ^i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L56)
 
 Parse an octal tar header field into an i64 value.
 
 Notes:
 - Empty trimmed fields are treated as zero.
+
+<a id="symbol-odin-odin-src-files-procedure-platform-terminfo-exists"></a>
+
+### `platform_terminfo_exists`
+
+```odin
+platform_terminfo_exists :: proc(unpack_dir: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L987)
+
+Return whether this platform's compiled terminfo entry exists when required.
 
 <a id="symbol-odin-odin-src-files-procedure-prepare-sandbox-dir"></a>
 
@@ -1040,7 +664,7 @@ Notes:
 prepare_sandbox_dir :: proc(dir_name: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L77)
 
 Create a clean per-test sandbox directory under the OS temp directory.
 
@@ -1052,7 +676,7 @@ Create a clean per-test sandbox directory under the OS temp directory.
 prepare_unpack_directory :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1078)
 
 Reset and recreate unpack directory before writing extracted assets.
 
@@ -1064,9 +688,93 @@ Reset and recreate unpack directory before writing extracted assets.
 prepare_unpack_directory_clears_and_recreates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L326)
 
 Verify prepare_unpack_directory clears stale contents and recreates the directory.
+
+<a id="symbol-odin-odin-src-files-procedure-publish-candidate-unpack-directory"></a>
+
+### `publish_candidate_unpack_directory`
+
+```odin
+publish_candidate_unpack_directory :: proc(candidate_dir, unpack_dir, backup_dir: string, report_failure := true) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1109)
+
+Publish a validated candidate tree while preserving the previous tree on failure.
+
+<a id="symbol-odin-odin-src-files-procedure-publish-candidate-unpack-directory-is-transactional"></a>
+
+### `publish_candidate_unpack_directory_is_transactional`
+
+```odin
+publish_candidate_unpack_directory_is_transactional :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L348)
+
+Verify candidate publication replaces valid trees and preserves them on failure.
+
+<a id="symbol-odin-odin-src-files-procedure-publish-gif-output-transaction"></a>
+
+### `publish_gif_output_transaction`
+
+```odin
+publish_gif_output_transaction :: proc(transaction: ^Gif_Output_Transaction) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L680)
+
+Atomically publish a completed temporary GIF at its reserved final path.
+
+<a id="symbol-odin-odin-src-files-procedure-publish-validated-asset-candidate"></a>
+
+### `publish_validated_asset_candidate`
+
+```odin
+publish_validated_asset_candidate :: proc(candidate_dir, unpack_dir, backup_dir, package_identity: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1134)
+
+Publish one validated candidate or accept a concurrent validated winner.
+
+<a id="symbol-odin-odin-src-files-procedure-publish-verified-sysimage-copy"></a>
+
+### `publish_verified_sysimage_copy`
+
+```odin
+publish_verified_sysimage_copy :: proc(source, destination, expected_digest: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L431)
+
+Copy and atomically publish one verified image at an empty destination path.
+
+<a id="symbol-odin-odin-src-files-procedure-read-asset-package-sidecar"></a>
+
+### `read_asset_package_sidecar`
+
+```odin
+read_asset_package_sidecar :: proc(exe_dir: string, allocator: mem.Allocator) -> (: Asset_Package_Sidecar, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L340)
+
+Read the committed identity paired with one adjacent assets package.
+
+<a id="symbol-odin-odin-src-files-procedure-read-packaged-sysimage-metadata"></a>
+
+### `read_packaged_sysimage_metadata`
+
+```odin
+read_packaged_sysimage_metadata :: proc(unpack_dir: string, allocator: mem.Allocator) -> (: Packaged_Sysimage_Metadata, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L355)
+
+Read validated sysimage metadata from one extracted asset tree.
 
 <a id="symbol-odin-odin-src-files-procedure-read-tar-header"></a>
 
@@ -1076,7 +784,7 @@ Verify prepare_unpack_directory clears stale contents and recreates the director
 read_tar_header :: proc(payload: []u8, idx: int) -> Tar_Header_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L200)
 
 Read one 512-byte tar header at idx and advance to entry-data start.
 
@@ -1086,6 +794,18 @@ Returns:
 - done: True when end-of-archive marker is reached.
 - ok: False when payload is malformed.
 
+<a id="symbol-odin-odin-src-files-procedure-reload-compatible-packaged-assets-root"></a>
+
+### `reload_compatible_packaged_assets_root`
+
+```odin
+reload_compatible_packaged_assets_root :: proc(expected_fingerprint: string, config: ^Asset_Root_Config = nil) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L763)
+
+Reload assets only when their image fingerprint matches the active runtime.
+
 <a id="symbol-odin-odin-src-files-procedure-reload-packaged-assets-root"></a>
 
 ### `reload_packaged_assets_root`
@@ -1094,7 +814,7 @@ Returns:
 reload_packaged_assets_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L753)
 
 Force a fresh unpack of assets.pkg from the executable directory.
 
@@ -1112,36 +832,84 @@ Returns:
 reload_packaged_assets_root_with_config :: proc(config: ^Asset_Root_Config) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L780)
 
 Force a fresh unpack of assets.pkg from an explicit root config.
+
+<a id="symbol-odin-odin-src-files-procedure-replace-packaged-asset-tree"></a>
+
+### `replace_packaged_asset_tree`
+
+```odin
+replace_packaged_asset_tree :: proc(archive_path, unpack_dir, package_identity, archive_sha256: string, expected_fingerprint: string = "") -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1152)
+
+Extract and validate an archive into a sibling candidate directory.
+
+<a id="symbol-odin-odin-src-files-procedure-replace-packaged-asset-tree-preserves-active-on-rejection"></a>
+
+### `replace_packaged_asset_tree_preserves_active_on_rejection`
+
+```odin
+replace_packaged_asset_tree_preserves_active_on_rejection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L372)
+
+Verify a rejected candidate archive leaves the active asset tree untouched.
+
+<a id="symbol-odin-odin-src-files-procedure-reserve-gif-output-transaction"></a>
+
+### `reserve_gif_output_transaction`
+
+```odin
+reserve_gif_output_transaction :: proc(allocator: mem.Allocator) -> (: Gif_Output_Transaction, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L669)
+
+Reserve one generated GIF destination and its sibling temporary file.
+
+<a id="symbol-odin-odin-src-files-procedure-reserve-gif-output-transaction-in-directory"></a>
+
+### `reserve_gif_output_transaction_in_directory`
+
+```odin
+reserve_gif_output_transaction_in_directory :: proc(output_dir, filename: string, allocator: mem.Allocator) -> (: Gif_Output_Transaction, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L640)
+
+Reserve an empty sibling temporary file for one exact GIF output filename.
 
 <a id="symbol-odin-odin-src-files-procedure-resolve-asset-unpack-dir"></a>
 
 ### `resolve_asset_unpack_dir`
 
 ```odin
-resolve_asset_unpack_dir :: proc(allocator := context.temp_allocator) -> (: string, : bool) {...}
+resolve_asset_unpack_dir :: proc(package_identity: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L920)
 
-Resolve the writable root directory where assets.pkg contents are unpacked.
+Resolve the writable cache generation for one semantic package identity.
 
 Notes:
 - Prefers user cache directory and falls back to temp directory.
 
-<a id="symbol-odin-odin-src-files-procedure-resolve-executable-dir"></a>
+<a id="symbol-odin-odin-src-files-procedure-resolve-current-asset-unpack-dir"></a>
 
-### `resolve_executable_dir`
+### `resolve_current_asset_unpack_dir`
 
 ```odin
-resolve_executable_dir :: proc(allocator := context.temp_allocator) -> (: string, : bool) {...}
+resolve_current_asset_unpack_dir :: proc(exe_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L954)
 
-Resolve executable directory once with standard validity checks.
+Resolve the cache generation committed beside one executable directory.
 
 <a id="symbol-odin-odin-src-files-procedure-resolve-executable-dir-with-config"></a>
 
@@ -1151,9 +919,33 @@ Resolve executable directory once with standard validity checks.
 resolve_executable_dir_with_config :: proc(config: ^Asset_Root_Config, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L871)
 
 Resolve the executable directory while honoring an explicit asset-root config.
+
+<a id="symbol-odin-odin-src-files-procedure-resolve-packaged-sysimage-path"></a>
+
+### `resolve_packaged_sysimage_path`
+
+```odin
+resolve_packaged_sysimage_path :: proc(config: ^Asset_Root_Config = nil, allocator := context.temp_allocator) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L498)
+
+Resolve the mandatory verified image, retrying one archive extraction on damage.
+
+<a id="symbol-odin-odin-src-files-procedure-resolve-sysimage-cache-root"></a>
+
+### `resolve_sysimage_cache_root`
+
+```odin
+resolve_sysimage_cache_root :: proc(unpack_dir: string, allocator: mem.Allocator) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L416)
+
+Return the immutable cache root beside the mutable unpack directory.
 
 <a id="symbol-odin-odin-src-files-procedure-resolve-unpack-targets"></a>
 
@@ -1163,7 +955,7 @@ Resolve the executable directory while honoring an explicit asset-root config.
 resolve_unpack_targets :: proc(exe_dir: string) -> Unpack_Targets {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1035)
 
 Resolve archive/unpack paths and validate baseline unpack prerequisites.
 
@@ -1180,7 +972,7 @@ Returns:
 resolve_writable_gif_output_dir :: proc(base_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L584)
 
 Join a base directory with GIF_OUTPUT_DIR_NAME and ensure it exists.
 
@@ -1200,7 +992,7 @@ Returns:
 resolve_writable_gif_output_dir_behaviour :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L422)
 
 Verify resolve_writable_gif_output_dir rejects empty input and creates the dir.
 
@@ -1212,7 +1004,7 @@ Verify resolve_writable_gif_output_dir rejects empty input and creates the dir.
 resolve_writable_pictures_dir :: proc(allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L609)
 
 Resolve a writable directory for GIF output and create it if needed.
 
@@ -1223,15 +1015,27 @@ Returns:
 - output_dir: Writable path ending in GIF_OUTPUT_DIR_NAME when successful, otherwise "".
 - ok: true when a writable directory was resolved/created, otherwise false.
 
+<a id="symbol-odin-odin-src-files-procedure-sha256-digest-matches"></a>
+
+### `sha256_digest_matches`
+
+```odin
+sha256_digest_matches :: proc(digest: [32]byte, expected: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L370)
+
+Compare a SHA-256 digest with its canonical lowercase hexadecimal form.
+
 <a id="symbol-odin-odin-src-files-procedure-should-continue-unpack"></a>
 
 ### `should_continue_unpack`
 
 ```odin
-should_continue_unpack :: proc(archive_path, unpack_dir: string, force: bool) -> (: bool, : bool) {...}
+should_continue_unpack :: proc(archive_path, unpack_dir, package_identity: string, force: bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1062)
 
 Decide whether unpack work is needed based on archive presence and force flag.
 
@@ -1247,7 +1051,7 @@ Returns:
 should_continue_unpack_matrix :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L283)
 
 Verify should_continue_unpack across the missing/partial/complete/forced matrix.
 
@@ -1259,7 +1063,7 @@ Verify should_continue_unpack across the missing/partial/complete/forced matrix.
 slice_tar_entry_data :: proc(payload: []u8, data_idx, file_size: int) -> Tar_Entry_Data_Slice {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L242)
 
 Slice entry file bytes and compute the next tar-header index.
 
@@ -1276,7 +1080,7 @@ Returns:
 trim_tar_field :: proc(data: []u8) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tar_extract.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L38)
 
 Trim leading and trailing spaces/nulls from a tar header field byte slice.
 
@@ -1288,35 +1092,56 @@ Trim leading and trailing spaces/nulls from a tar header field byte slice.
 write_required_entry :: proc(root_dir, rel_path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/files_tests.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L141)
 
 Write one required file entry (with parent dirs) under a test root.
 
+<a id="symbol-odin-odin-src-files-procedure-write-test-content-database"></a>
+
+### `write_test_content_database`
+
+```odin
+write_test_content_database :: proc(unpack_dir: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L172)
+
+Write the fixed content database fixture required by manifest readiness tests.
+
+<a id="symbol-odin-odin-src-files-procedure-write-test-sysimage-manifest"></a>
+
+### `write_test_sysimage_manifest`
+
+```odin
+write_test_sysimage_manifest :: proc(unpack_dir: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L188)
+
+Write the required image and its matching package manifest.
+
 ## Structs
 
-<a id="symbol-odin-odin-src-files-struct-Gif-Encode-Frame-Input"></a>
+<a id="symbol-odin-odin-src-files-struct-Gif-Output-Transaction"></a>
 
-### `Gif_Encode_Frame_Input`
-
-```odin
-Gif_Encode_Frame_Input :: struct {raw_pixels: [^]u8, used: []u8, width: int, height: int, pitch: int}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L112)
-
-Raw frame input shared by the depth-probing cook steps: the source pixels,
-the scratch palette-usage buffer, and the frame geometry, grouped so the
-cook helpers pass one coherent value.
-
-<a id="symbol-odin-odin-src-files-struct-Gif-Encode-Quantize-Config"></a>
-
-### `Gif_Encode_Quantize_Config`
+### `Gif_Output_Transaction`
 
 ```odin
-Gif_Encode_Quantize_Config :: struct {rbits: int, gbits: int, bbits: int, rmul: int, gmul: int, bmul: int, gmask: int, bmask: int, palette_size: int, alpha_threshold: int}
+Gif_Output_Transaction :: struct {final_path: string, temporary_path: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/00bd7390e08b932ec7dc717618348c8f7f5c7cdd/src/files/gif_encode.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L41)
 
-Derived per-depth quantization settings for one dither/quantize pass:
-channel bit depths, dither multipliers, packed-index masks, and palette size.
+Gif_Output_Transaction owns one reserved sibling temporary path until publication.
+
+<a id="symbol-odin-odin-src-files-struct-Packaged-Content-Asset"></a>
+
+### `Packaged_Content_Asset`
+
+```odin
+Packaged_Content_Asset :: struct {database_path: string, corpus_fingerprint: string}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L66)
+
+Resolved immutable whole-content asset and the corpus identity it must contain.

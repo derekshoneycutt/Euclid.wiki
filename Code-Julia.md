@@ -6,7 +6,7 @@
 
 - [`EuclidGeometry`](Code-Julia-EuclidGeometry) - Shared geometric intersection helpers used by Euclid animation scripts.
 
-- [`EuclidLatex`](Code-Julia-EuclidLatex) - Parse supported LaTeX into deterministic dynview programs and plain-text fallbacks.
+- [`EuclidLatex`](Code-Julia-EuclidLatex) - Provide stable Julia authoring facades for Dynview's native TeX implementation.
 
 - [`EuclidRepl`](Code-Julia-EuclidRepl) - EuclidRepl
 
