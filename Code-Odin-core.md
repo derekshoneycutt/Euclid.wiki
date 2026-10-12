@@ -2,7 +2,7 @@
 
 # Odin Package `core`
 
-Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core)
+Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core)
 
 ## Related Guides
 
@@ -11,7 +11,7 @@ Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8
 
 ## Source Files
 
-- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin)
+- [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/core.odin)
 
 ## Constants
 
@@ -23,7 +23,7 @@ Source: [`src/core`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8
 HARNESS_ENABLED :: #config(EUCLID_ENABLE_HARNESS, false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/core.odin#L37)
 
 Compile headless harness execution only for the harness executable and tests.
 
@@ -35,6 +35,6 @@ Compile headless harness execution only for the harness executable and tests.
 SCENARIOS_ENABLED :: #config(EUCLID_ENABLE_SCENARIOS, false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/core.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/core.odin#L34)
 
 Compile application scenario automation only for repository debug and test builds.

@@ -2,7 +2,7 @@
 
 # Odin Package `content`
 
-Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content)
+Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content)
 
 ## Related Guides
 
@@ -11,17 +11,17 @@ Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/8d5c
 
 ## Source Files
 
-- [`src/view/content/admission.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin)
-- [`src/view/content/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin)
-- [`src/view/content/generation.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin)
-- [`src/view/content/materialization.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin)
-- [`src/view/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/model.odin)
-- [`src/view/content/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin)
-- [`src/view/content/query_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query_test.odin)
-- [`src/view/content/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin)
-- [`src/view/content/statements.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/statements.odin)
-- [`src/view/content/validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin)
-- [`src/view/content/worker.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin)
+- [`src/view/content/admission.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin)
+- [`src/view/content/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin)
+- [`src/view/content/generation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin)
+- [`src/view/content/materialization.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin)
+- [`src/view/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/model.odin)
+- [`src/view/content/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin)
+- [`src/view/content/query_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query_test.odin)
+- [`src/view/content/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin)
+- [`src/view/content/statements.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/statements.odin)
+- [`src/view/content/validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin)
+- [`src/view/content/worker.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin)
 
 ## Constants
 
@@ -33,7 +33,7 @@ Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/8d5c
 CONTENT_METADATA_KEYS :: [CONTENT_METADATA_ROW_COUNT]Content_Metadata_Key{{"schema_version", "3", .Fixed}, {"tool_compatibility", "euclid-content-builder-v1", .Fixed}, {"sqlite_version", "3.53.4", .Fixed}, {"tokenizer_version", "porter-unicode61-v1", .Fixed}, {"query_contract_version", "1", .Fixed}, {"default_locale", "en-US", .Fixed}, {"content_fingerprint", "", .Fingerprint}, {"generation_identity", "", .Fingerprint}, {"record_count", "", .Record_Count}, {"table_counts", "", .Table_Counts}, {"catalog_projection_schema_version", "2", .Fixed}, {"projection_count", "", .Projection_Count}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L46)
 
 Frozen schema-3 metadata vocabulary; each index is one coverage bit.
 
@@ -45,7 +45,7 @@ Frozen schema-3 metadata vocabulary; each index is one coverage bit.
 CONTENT_REQUIRED_MESSAGES :: contentdata.CONTENT_REQUIRED_MESSAGES
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L65)
 
 Exact native ID/key contract for the shipped localized UI catalogue.
 
@@ -57,7 +57,7 @@ Exact native ID/key contract for the shipped localized UI catalogue.
 Content_Required_Message :: contentdata.Content_Required_Message
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L62)
 
 One stable native UI message identity required in every admitted database.
 
@@ -69,7 +69,7 @@ One stable native UI message identity required in every admitted database.
 Content_Service :: model.Content_Service
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/model.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/model.odin#L34)
 
 View-owned coordinator state for one worker and its two stable generations.
 
@@ -83,7 +83,7 @@ View-owned coordinator state for one worker and its two stable generations.
 Content_Metadata_Rule :: enum u8 {Fixed, Fingerprint, Table_Counts, Record_Count, Projection_Count}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L37)
 
 Validation responsibility for one schema-3 metadata value.
 
@@ -95,7 +95,7 @@ Validation responsibility for one schema-3 metadata value.
 Search_Query_Item_Kind :: enum u8 {Positive_Term, Positive_Phrase, Negative_Term, Negative_Phrase}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L6)
 
 Semantic form of one allowlisted friendly-query item.
 
@@ -107,7 +107,7 @@ Semantic form of one allowlisted friendly-query item.
 Search_Query_Parse_Status :: enum u8 {Success, Empty, Source_Too_Long, Invalid_Utf8, Unsupported_Control, Too_Many_Items, Item_Too_Long, Empty_Item, Bare_Negation, Unmatched_Quote, No_Positive_Item, Match_Too_Long}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L14)
 
 Stable admission and syntax outcomes independent of SQLite diagnostics.
 
@@ -121,7 +121,7 @@ Stable admission and syntax outcomes independent of SQLite diagnostics.
 content_admission_aliases_are_valid :: proc(aliases: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L544)
 
 Require at most 16 distinct, nonempty, 128-byte-bounded newline-joined aliases.
 
@@ -133,7 +133,7 @@ Require at most 16 distinct, nonempty, 128-byte-bounded newline-joined aliases.
 content_admission_append_aliases :: proc(statement: ^sqlite.Statement, column: int, generation: ^Content_Generation, reference: ^contentdata.Content_Text_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L530)
 
 Append newline-joined aliases after enforcing per-alias size, count, and uniqueness.
 
@@ -145,7 +145,7 @@ Append newline-joined aliases after enforcing per-alias size, count, and uniquen
 content_admission_append_column :: proc(statement: ^sqlite.Statement, column: int, capacity: int, generation: ^Content_Generation, reference: ^contentdata.Content_Text_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L10)
 
 Append one required text column into the generation's stable packed owner.
 
@@ -157,7 +157,7 @@ Append one required text column into the generation's stable packed owner.
 content_admission_append_optional_text :: proc(statement: ^sqlite.Statement, column: int, capacity: int, generation: ^Content_Generation, reference: ^contentdata.Content_Text_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L22)
 
 Append a possibly empty schema text column into packed generation storage.
 
@@ -169,7 +169,7 @@ Append a possibly empty schema text column into packed generation storage.
 content_admission_argument_index :: proc(generation: ^Content_Generation, message: ^contentdata.Content_Message, name: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L213)
 
 Return the signature position matching one exact placeholder name.
 
@@ -181,7 +181,7 @@ Return the signature position matching one exact placeholder name.
 content_admission_argument_kind :: proc(statement: ^sqlite.Statement, column: int) -> (: contentdata.Content_Argument_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L180)
 
 Parse one wire argument kind without SQLite text coercion.
 
@@ -193,7 +193,7 @@ Parse one wire argument kind without SQLite text coercion.
 content_admission_argument_name_is_valid :: proc(name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L127)
 
 Accept lowercase ASCII identifier names matching the placeholder grammar.
 
@@ -205,7 +205,7 @@ Accept lowercase ASCII identifier names matching the placeholder grammar.
 content_admission_availability_counts :: proc(generation: ^Content_Generation, subject_index, locale_index: int) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L390)
 
 Count available editions and default selections for one subject/locale.
 
@@ -217,7 +217,7 @@ Count available editions and default selections for one subject/locale.
 content_admission_availability_is_unique :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L406)
 
 Reject duplicate subject/locale/edition tuples.
 
@@ -229,7 +229,7 @@ Reject duplicate subject/locale/edition tuples.
 content_admission_builder_text :: proc(generation: ^Content_Generation, reference: contentdata.Content_Text_Ref) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L607)
 
 Resolve one packed reference into the current unsealed text builder.
 
@@ -241,7 +241,7 @@ Resolve one packed reference into the current unsealed text builder.
 content_admission_copy_text :: proc(statement: ^sqlite.Statement, column: int, destination: []u8, capacity: int, allow_empty: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L79)
 
 Copy an exact SQLite TEXT value and validate its bounded UTF-8 contract.
 
@@ -253,7 +253,7 @@ Copy an exact SQLite TEXT value and validate its bounded UTF-8 contract.
 content_admission_default_locale_index :: proc(generation: ^Content_Generation) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L504)
 
 Return the authored default locale index or reject ambiguous metadata.
 
@@ -265,7 +265,7 @@ Return the authored default locale index or reject ambiguous metadata.
 content_admission_expect_byte :: proc(value: string, cursor: ^int, expected: byte) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L185)
 
 Consume one exact byte at the cursor.
 
@@ -277,7 +277,7 @@ Consume one exact byte at the cursor.
 content_admission_expect_table_label :: proc(value: string, cursor: ^int, table_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L174)
 
 Consume one exact decimal table label followed by '='.
 
@@ -289,7 +289,7 @@ Consume one exact decimal table label followed by '='.
 content_admission_find_catalog :: proc(generation: ^Content_Generation, identifier: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L573)
 
 Find one catalogue row by its source-local identity.
 
@@ -301,7 +301,7 @@ Find one catalogue row by its source-local identity.
 content_admission_find_edition :: proc(generation: ^Content_Generation, id: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L595)
 
 Find an edition using its packed stable ID.
 
@@ -313,7 +313,7 @@ Find an edition using its packed stable ID.
 content_admission_find_locale :: proc(generation: ^Content_Generation, tag: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L244)
 
 Find one locale by comparing its packed tag before the candidate is sealed.
 
@@ -325,7 +325,7 @@ Find one locale by comparing its packed tag before the candidate is sealed.
 content_admission_find_message :: proc(generation: ^Content_Generation, key: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L256)
 
 Find one UI message by its stable key in the candidate text owner.
 
@@ -337,7 +337,7 @@ Find one UI message by its stable key in the candidate text owner.
 content_admission_find_name :: proc(generation: ^Content_Generation, record_index, locale_index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L491)
 
 Locate one localized label by its compact topology and locale indexes.
 
@@ -349,7 +349,7 @@ Locate one localized label by its compact topology and locale indexes.
 content_admission_find_subject :: proc(generation: ^Content_Generation, identifier: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L584)
 
 Find one subject identity, including the reserved all-zero adapter.
 
@@ -361,7 +361,7 @@ Find one subject identity, including the reserved all-zero adapter.
 content_admission_find_subject_before :: proc(generation: ^Content_Generation, identifier: uuid.Identifier, end_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L342)
 
 Detect a subject UUID repeated earlier in the bounded declaration table.
 
@@ -373,7 +373,7 @@ Detect a subject UUID repeated earlier in the bounded declaration table.
 content_admission_fingerprint_is_valid :: proc(fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L327)
 
 Require a lowercase SHA-256 hex fingerprint for the schema-3 identity.
 
@@ -385,7 +385,7 @@ Require a lowercase SHA-256 hex fingerprint for the schema-3 identity.
 content_admission_finish_rows :: proc(statement: ^sqlite.Statement, actual, expected: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L34)
 
 Finish a bounded row scan only when its exact metadata count agrees.
 
@@ -397,7 +397,7 @@ Finish a bounded row scan only when its exact metadata count agrees.
 content_admission_has_default_availability :: proc(generation: ^Content_Generation, subject_index, locale_index, edition_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L464)
 
 Match one projection edition to the single default availability row.
 
@@ -409,7 +409,7 @@ Match one projection edition to the single default availability row.
 content_admission_install_default_names :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L295)
 
 Bind each catalog record's runtime display name to the default locale row.
 
@@ -421,7 +421,7 @@ Bind each catalog record's runtime display name to the default locale row.
 content_admission_loaded_counts_match :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L34)
 
 Compare materialized rows against every declared normalized table cardinality.
 
@@ -433,7 +433,7 @@ Compare materialized rows against every declared normalized table cardinality.
 content_admission_locale_tag_is_valid :: proc(tag: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L105)
 
 Validate a BCP-47-shaped locale tag using its bounded ASCII grammar.
 
@@ -445,7 +445,7 @@ Validate a BCP-47-shaped locale tag using its bounded ASCII grammar.
 content_admission_message_arguments_are_unique :: proc(generation: ^Content_Generation, message: ^contentdata.Content_Message) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L132)
 
 Reject duplicate names in one bounded message signature.
 
@@ -457,7 +457,7 @@ Reject duplicate names in one bounded message signature.
 content_admission_message_identity_is_shipped :: proc(id: u16, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L68)
 
 Admit only the exact shipped key/native-ID pairs from ui_messages.jl.
 
@@ -469,7 +469,7 @@ Admit only the exact shipped key/native-ID pairs from ui_messages.jl.
 content_admission_message_matches_native_signature :: proc(generation: ^Content_Generation, message: ^contentdata.Content_Message) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L85)
 
 Native consumers require their frozen signatures, while translated prose remains authored.
 
@@ -481,7 +481,7 @@ Native consumers require their frozen signatures, while translated prose remains
 content_admission_message_signature_is_valid :: proc(generation: ^Content_Generation, message: ^contentdata.Content_Message) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L111)
 
 Require a bounded, self-consistent declared signature with identifier names.
 
@@ -493,7 +493,7 @@ Require a bounded, self-consistent declared signature with identifier names.
 content_admission_metadata_counts_are_valid :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L304)
 
 Validate frozen shipped cardinalities and total-record metadata.
 
@@ -505,7 +505,7 @@ Validate frozen shipped cardinalities and total-record metadata.
 content_admission_metadata_key_bit :: proc(key: string) -> (: u16, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L259)
 
 Map the frozen schema-3 metadata vocabulary to one coverage bit.
 
@@ -517,7 +517,7 @@ Map the frozen schema-3 metadata vocabulary to one coverage bit.
 content_admission_metadata_rule_accepts :: proc(database: ^Content_Database, entry: Content_Metadata_Key, value, fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L283)
 
 Apply one metadata rule, retaining decoded builder counts on the database.
 
@@ -529,7 +529,7 @@ Apply one metadata rule, retaining decoded builder counts on the database.
 content_admission_metadata_value_is_valid :: proc(database: ^Content_Database, key, value, fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L270)
 
 Check fixed schema metadata and decode builder counts into the database owner.
 
@@ -541,7 +541,7 @@ Check fixed schema metadata and decode builder counts into the database owner.
 content_admission_parse_table_counts :: proc(value: string, counts: ^[12]u16) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L154)
 
 Parse the builder's exact semicolon-delimited normalized table count value.
 
@@ -553,7 +553,7 @@ Parse the builder's exact semicolon-delimited normalized table count value.
 content_admission_parse_u32 :: proc(value: string) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L135)
 
 Parse a canonical bounded unsigned decimal metadata value.
 
@@ -565,7 +565,7 @@ Parse a canonical bounded unsigned decimal metadata value.
 content_admission_projection_is_unique :: proc(generation: ^Content_Generation, projection: ^contentdata.Content_Search_Projection, end_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L479)
 
 Prevent two default-locale search documents for the same catalogue node.
 
@@ -577,7 +577,7 @@ Prevent two default-locale search documents for the same catalogue node.
 content_admission_projection_matches_default :: proc(generation: ^Content_Generation, projection: ^contentdata.Content_Search_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L445)
 
 Validate projection's localized label and default availability correspondence.
 
@@ -589,7 +589,7 @@ Validate projection's localized label and default availability correspondence.
 content_admission_read_argument_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L150)
 
 Append one argument in its declared ordinal and admit only known wire kinds.
 
@@ -601,7 +601,7 @@ Append one argument in its declared ordinal and admit only known wire kinds.
 content_admission_read_arguments :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L129)
 
 Decode bounded, ordinal-preserving message argument signatures.
 
@@ -613,7 +613,7 @@ Decode bounded, ordinal-preserving message argument signatures.
 content_admission_read_availability :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L421)
 
 Decode subject/locale edition availability with exact boolean storage.
 
@@ -625,7 +625,7 @@ Decode subject/locale edition availability with exact boolean storage.
 content_admission_read_availability_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L442)
 
 Resolve one edition availability tuple into compact indexes.
 
@@ -637,7 +637,7 @@ Resolve one edition availability tuple into compact indexes.
 content_admission_read_edition_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L402)
 
 Copy the identity, display name, language tag, and description of an edition.
 
@@ -649,7 +649,7 @@ Copy the identity, display name, language tag, and description of an edition.
 content_admission_read_editions :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L381)
 
 Decode each bounded edition and its independent text-language provenance.
 
@@ -661,7 +661,7 @@ Decode each bounded edition and its independent text-language provenance.
 content_admission_read_locale_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L60)
 
 Copy one locale and its default flag into the candidate generation.
 
@@ -673,7 +673,7 @@ Copy one locale and its default flag into the candidate generation.
 content_admission_read_locales :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L40)
 
 Decode locale declarations, requiring exact SQLite integer booleans.
 
@@ -685,7 +685,7 @@ Decode locale declarations, requiring exact SQLite integer booleans.
 content_admission_read_message_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L104)
 
 Copy one localized message declaration and enforce exact stable identity.
 
@@ -697,7 +697,7 @@ Copy one localized message declaration and enforce exact stable identity.
 content_admission_read_messages :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L84)
 
 Decode stable shipped UI declarations with exact native-ID/key identities.
 
@@ -709,7 +709,7 @@ Decode stable shipped UI declarations with exact native-ID/key identities.
 content_admission_read_metadata_row :: proc(database: ^Content_Database, statement: ^sqlite.Statement, fingerprint: string, seen: ^u16) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L236)
 
 Validate one raw metadata key/value pair and retain declared table counts.
 
@@ -721,7 +721,7 @@ Validate one raw metadata key/value pair and retain declared table counts.
 content_admission_read_name_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L361)
 
 Resolve one localized name against a catalogue node and admitted locale.
 
@@ -733,7 +733,7 @@ Resolve one localized name against a catalogue node and admitted locale.
 content_admission_read_names :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L340)
 
 Decode locale-scoped catalogue labels into stable record/locale indexes.
 
@@ -745,7 +745,7 @@ Decode locale-scoped catalogue labels into stable record/locale indexes.
 content_admission_read_projection_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L493)
 
 Copy one search projection's indexed fields after resolving all references.
 
@@ -757,7 +757,7 @@ Copy one search projection's indexed fields after resolving all references.
 content_admission_read_projections :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L472)
 
 Decode every normalized search projection and its exact foreign identities.
 
@@ -769,7 +769,7 @@ Decode every normalized search projection and its exact foreign identities.
 content_admission_read_source_uuid :: proc(statement: ^sqlite.Statement, namespace_column, id_column: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L301)
 
 Require the builtin namespace and parse its source-local UUID.
 
@@ -781,7 +781,7 @@ Require the builtin namespace and parse its source-local UUID.
 content_admission_read_subjects :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L315)
 
 Decode exact content subjects, retaining the legitimate all-zero adapter UUID.
 
@@ -793,7 +793,7 @@ Decode exact content subjects, retaining the legitimate all-zero adapter UUID.
 content_admission_read_translation_row :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L220)
 
 Resolve and pack one translation's locale, message, and template references.
 
@@ -805,7 +805,7 @@ Resolve and pack one translation's locale, message, and template references.
 content_admission_read_translations :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L199)
 
 Decode one complete locale/message translation row.
 
@@ -817,7 +817,7 @@ Decode one complete locale/message translation row.
 content_admission_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L278)
 
 Parse a lowercase canonical UUID string while SQLite row storage is live.
 
@@ -829,7 +829,7 @@ Parse a lowercase canonical UUID string while SQLite row storage is live.
 content_admission_records_share_parent :: proc(left, right: ^Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L288)
 
 Compare nullable parent identities without conflating root nodes.
 
@@ -841,7 +841,7 @@ Compare nullable parent identities without conflating root nodes.
 content_admission_ref_equals :: proc(generation: ^Content_Generation, reference: contentdata.Content_Text_Ref, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/materialization.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/materialization.odin#L268)
 
 Compare a packed reference against one temporary SQLite value.
 
@@ -853,7 +853,7 @@ Compare a packed reference against one temporary SQLite value.
 content_admission_take_count :: proc(value: string, cursor: ^int) -> (: u16, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L195)
 
 Consume one canonical decimal count that fits a u16 table cardinality.
 
@@ -865,7 +865,7 @@ Consume one canonical decimal count that fits a u16 table cardinality.
 content_admission_template_matches_signature :: proc(generation: ^Content_Generation, template: string, message: ^contentdata.Content_Message) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L176)
 
 Match simple named placeholders exactly to one admitted message signature.
 
@@ -877,7 +877,7 @@ Match simple named placeholders exactly to one admitted message signature.
 content_admission_template_placeholder :: proc(template: string, opening: int) -> Content_Template_Placeholder {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L206)
 
 Return one brace-delimited placeholder name and the index after its closing brace.
 
@@ -889,7 +889,7 @@ Return one brace-delimited placeholder name and the index after its closing brac
 content_admission_text_has_content :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L95)
 
 Reject required strings that contain only ASCII whitespace.
 
@@ -901,7 +901,7 @@ Reject required strings that contain only ASCII whitespace.
 content_admission_validate_availability :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L375)
 
 Require available editions and exactly one default for each subject/locale.
 
@@ -913,7 +913,7 @@ Require available editions and exactly one default for each subject/locale.
 content_admission_validate_catalogue :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L229)
 
 Validate exact subject topology and install each locale's default tree label.
 
@@ -925,7 +925,7 @@ Validate exact subject topology and install each locale's default tree label.
 content_admission_validate_complete :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L16)
 
 Admit a generation only after every normalized table and relation is complete.
 
@@ -937,7 +937,7 @@ Admit a generation only after every normalized table and relation is complete.
 content_admission_validate_editions :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L354)
 
 Validate unique edition IDs and unique display names.
 
@@ -949,7 +949,7 @@ Validate unique edition IDs and unique display names.
 content_admission_validate_locales :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L51)
 
 Require the only shipped locale to be the default en-US locale.
 
@@ -961,7 +961,7 @@ Require the only shipped locale to be the default en-US locale.
 content_admission_validate_messages :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L61)
 
 Validate exact required ID/key coverage, uniqueness, and signature consistency.
 
@@ -973,7 +973,7 @@ Validate exact required ID/key coverage, uniqueness, and signature consistency.
 content_admission_validate_metadata :: proc(database: ^Content_Database, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L208)
 
 Verify all schema-3 and builder-derived metadata before reading table rows.
 
@@ -985,7 +985,7 @@ Verify all schema-3 and builder-derived metadata before reading table rows.
 content_admission_validate_name_coverage :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L242)
 
 Require one and only one localized label for every node and locale.
 
@@ -997,7 +997,7 @@ Require one and only one localized label for every node and locale.
 content_admission_validate_projections :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L423)
 
 Require each search row to project the default name and available edition.
 
@@ -1009,7 +1009,7 @@ Require each search row to project the default name and available edition.
 content_admission_validate_sibling_names :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L266)
 
 Reject duplicate display labels among siblings for each locale.
 
@@ -1021,7 +1021,7 @@ Reject duplicate display labels among siblings for each locale.
 content_admission_validate_subjects :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L314)
 
 Validate exact catalogue-node coverage plus the reserved null adapter.
 
@@ -1033,7 +1033,7 @@ Validate exact catalogue-node coverage plus the reserved null adapter.
 content_admission_validate_translations :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L148)
 
 Require one signature-exact translation for every shipped message and locale.
 
@@ -1045,7 +1045,7 @@ Require one signature-exact translation for every shipped message and locale.
 content_database_close :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L140)
 
 Close every worker-owned SQLite resource in reverse preparation order.
 
@@ -1057,7 +1057,7 @@ Close every worker-owned SQLite resource in reverse preparation order.
 content_database_count :: proc(database: ^Content_Database, match: string) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L276)
 
 Execute the fixed count statement for one compiler-generated MATCH value.
 
@@ -1069,7 +1069,7 @@ Execute the fixed count statement for one compiler-generated MATCH value.
 content_database_execute :: proc(database: ^Content_Database, request: Search_Query_Request) -> Search_Execution {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L461)
 
 Execute one admitted query and optionally verify a zero-result correction.
 
@@ -1081,7 +1081,7 @@ Execute one admitted query and optionally verify a zero-result correction.
 content_database_open :: proc(database: ^Content_Database, path, expected_fingerprint: string, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L249)
 
 Open, configure, and admit one immutable packaged database.
 
@@ -1093,7 +1093,7 @@ Open, configure, and admit one immutable packaged database.
 content_database_prepare :: proc(database: ^Content_Database, statement: ^sqlite.Statement, sql: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L177)
 
 Prepare one named statement against the owned connection.
 
@@ -1105,7 +1105,7 @@ Prepare one named statement against the owned connection.
 content_database_prepare_catalogue_statements :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L213)
 
 Prepare subject, catalogue, edition, availability, and projection statements.
 
@@ -1117,7 +1117,7 @@ Prepare subject, catalogue, edition, availability, and projection statements.
 content_database_prepare_declaration_statements :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L199)
 
 Prepare locale and localized UI message declaration statements.
 
@@ -1129,7 +1129,7 @@ Prepare locale and localized UI message declaration statements.
 content_database_prepare_search_statements :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L183)
 
 Prepare the preserved schema-2 search and raw metadata statements.
 
@@ -1141,7 +1141,7 @@ Prepare the preserved schema-2 search and raw metadata statements.
 content_database_prepare_statements :: proc(database: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L170)
 
 Prepare the complete fixed runtime statement set transactionally.
 
@@ -1153,7 +1153,7 @@ Prepare the complete fixed runtime statement set transactionally.
 content_database_rows :: proc(database: ^Content_Database, match: string, result: ^Search_Query_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L307)
 
 Fill one bounded deterministic result window through the fixed ranked query.
 
@@ -1165,7 +1165,7 @@ Fill one bounded deterministic result window through the fixed ranked query.
 content_database_suggestion :: proc(database: ^Content_Database, compiled: ^Search_Compiled_Query, result: ^Search_Query_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L431)
 
 Find the best spellfix replacement that executes to at least one real result.
 
@@ -1177,7 +1177,7 @@ Find the best spellfix replacement that executes to at least one real result.
 content_database_validate_metadata :: proc(database: ^Content_Database, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L231)
 
 Validate the immutable database contract before worker readiness publication.
 
@@ -1189,7 +1189,7 @@ Validate the immutable database contract before worker readiness publication.
 content_generation_clear_fields :: proc(generation: ^Content_Generation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L158)
 
 Clear every generation field without touching packed storage ownership.
 
@@ -1201,7 +1201,7 @@ Clear every generation field without touching packed storage ownership.
 content_generation_implementation_path_is_safe :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L19)
 
 Admit only package-local slash-separated relative implementation paths.
 
@@ -1213,7 +1213,7 @@ Admit only package-local slash-separated relative implementation paths.
 content_generation_materialize :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L143)
 
 Read every normalized table into the open candidate in dependency order.
 
@@ -1225,7 +1225,7 @@ Read every normalized table into the open candidate in dependency order.
 content_generation_read_catalogue :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L168)
 
 Read exactly the bounded normalized catalogue node table.
 
@@ -1237,7 +1237,7 @@ Read exactly the bounded normalized catalogue node table.
 content_generation_read_database :: proc(database: ^Content_Database, generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L119)
 
 Materialize all normalized declarations, validate coverage, and seal once.
 
@@ -1249,7 +1249,7 @@ Materialize all normalized declarations, validate coverage, and seal once.
 content_generation_read_record :: proc(statement: ^sqlite.Statement, expected_order: int, generation: ^Content_Generation, record: ^Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L110)
 
 Decode one normalized catalogue row into immutable topology storage.
 
@@ -1261,7 +1261,7 @@ Decode one normalized catalogue row into immutable topology storage.
 content_generation_read_record_identity :: proc(statement: ^sqlite.Statement, record: ^Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L39)
 
 Read one normalized catalogue node and preserve nullable parent identity.
 
@@ -1273,7 +1273,7 @@ Read one normalized catalogue node and preserve nullable parent identity.
 content_generation_read_uuid_column :: proc(statement: ^sqlite.Statement, column: int) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L13)
 
 Parse one required canonical UUID while SQLite column memory is current.
 
@@ -1285,7 +1285,7 @@ Parse one required canonical UUID while SQLite column memory is current.
 content_generation_record_metadata_read :: proc(statement: ^sqlite.Statement, expected_order: int, record: ^Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L64)
 
 Read node kind and exact normalized sibling/catalogue ordering columns.
 
@@ -1297,7 +1297,7 @@ Read node kind and exact normalized sibling/catalogue ordering columns.
 content_generation_record_path_read :: proc(statement: ^sqlite.Statement, generation: ^Content_Generation, record: ^Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L86)
 
 Validate and copy one node's nullable implementation path.
 
@@ -1309,7 +1309,7 @@ Validate and copy one node's nullable implementation path.
 content_generation_reset_failed_read :: proc(database: ^Content_Database, generation: ^Content_Generation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/generation.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/generation.odin#L187)
 
 Reset every admission statement and discard all text and normalized fields.
 
@@ -1321,7 +1321,7 @@ Reset every admission statement and discard all text and normalized fields.
 content_service_commit :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L243)
 
 Promote one admitted candidate and advance index and generation identities together.
 
@@ -1333,7 +1333,7 @@ Promote one admitted candidate and advance index and generation identities toget
 content_service_create :: proc(database_path, expected_fingerprint: string) -> ^Content_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L162)
 
 Allocate and start one service at an address stable for its worker lifetime.
 
@@ -1345,7 +1345,7 @@ Allocate and start one service at an address stable for its worker lifetime.
 content_service_destroy :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L322)
 
 Stop, join, and release one worker before its owning allocator is destroyed.
 
@@ -1357,7 +1357,7 @@ Stop, join, and release one worker before its owning allocator is destroyed.
 content_service_destroy_owned :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L349)
 
 Stop and release one service created with content_service_create.
 
@@ -1369,7 +1369,7 @@ Stop and release one service created with content_service_create.
 content_service_discard :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L263)
 
 Discard or reverse one candidate while preserving the prior active generation.
 
@@ -1381,7 +1381,7 @@ Discard or reverse one candidate while preserving the prior active generation.
 content_service_finalize :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L286)
 
 Retire the previous connection after all outer reload publications succeed.
 
@@ -1393,7 +1393,7 @@ Retire the previous connection after all outer reload publications succeed.
 content_service_generation :: proc(service: ^Content_Service) -> ^Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L311)
 
 Return the active sealed generation only while its identity matches the index.
 
@@ -1405,7 +1405,7 @@ Return the active sealed generation only while its identity matches the index.
 content_service_index_generation :: proc(service: ^Content_Service) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L303)
 
 Return the immutable index generation validated during worker startup.
 
@@ -1417,7 +1417,7 @@ Return the immutable index generation validated during worker startup.
 content_service_init :: proc(service: ^Content_Service, database_path, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L129)
 
 Start one worker and synchronously require validated database readiness.
 
@@ -1429,7 +1429,7 @@ Start one worker and synchronously require validated database readiness.
 content_service_init_channels :: proc(service: ^Content_Service, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L58)
 
 Allocate bounded request, query-result, and control-result channels.
 
@@ -1441,7 +1441,7 @@ Allocate bounded request, query-result, and control-result channels.
 content_service_init_generations :: proc(service: ^Content_Service, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L41)
 
 Allocate and initialize the active and staged generation slots in service storage.
 
@@ -1453,7 +1453,7 @@ Allocate and initialize the active and staged generation slots in service storag
 content_service_init_storage :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L85)
 
 Initialize fixed service storage, both generations, and bounded channels.
 
@@ -1465,7 +1465,7 @@ Initialize fixed service storage, both generations, and bounded channels.
 content_service_release_allocator :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L20)
 
 Release dedicated service storage after every channel and generation borrower stops.
 
@@ -1477,7 +1477,7 @@ Release dedicated service storage after every channel and generation borrower st
 content_service_rollback_start :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L117)
 
 Join a failed startup and release all service-owned storage.
 
@@ -1489,7 +1489,7 @@ Join a failed startup and release all service-owned storage.
 content_service_stage :: proc(service: ^Content_Service, database_path, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L210)
 
 Stage and validate one candidate without replacing the active catalogue.
 
@@ -1501,7 +1501,7 @@ Stage and validate one candidate without replacing the active catalogue.
 content_service_staged_generation :: proc(service: ^Content_Service) -> ^Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L231)
 
 Return the sealed candidate generation only after staged admission succeeds.
 
@@ -1513,7 +1513,7 @@ Return the sealed candidate generation only after staged admission succeeds.
 content_service_start_worker :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L107)
 
 Start the owner thread with the service allocator inherited in its context.
 
@@ -1525,7 +1525,7 @@ Start the owner thread with the service allocator inherited in its context.
 content_service_try_receive :: proc(service: ^Content_Service) -> (: Search_Query_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L185)
 
 Try to receive one worker result without blocking the display owner.
 
@@ -1537,7 +1537,7 @@ Try to receive one worker result without blocking the display owner.
 content_service_try_submit :: proc(service: ^Content_Service, request: Search_Query_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L178)
 
 Try to submit one query without blocking the display owner.
 
@@ -1549,7 +1549,7 @@ Try to submit one query without blocking the display owner.
 content_stage_request_make :: proc(database_path, expected_fingerprint: string) -> (: Content_Worker_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L194)
 
 Build one bounded worker request for a candidate immutable database.
 
@@ -1561,7 +1561,7 @@ Build one bounded worker request for a candidate immutable database.
 content_worker_commit :: proc(service: ^Content_Service, active, staged: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L68)
 
 Promote one admitted candidate and retire the previous active connection.
 
@@ -1573,7 +1573,7 @@ Promote one admitted candidate and retire the previous active connection.
 content_worker_control_result :: proc(service: ^Content_Service, status: Search_Query_Status, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L37)
 
 Publish one worker control result after a staged-catalogue operation.
 
@@ -1585,7 +1585,7 @@ Publish one worker control result after a staged-catalogue operation.
 content_worker_discard :: proc(service: ^Content_Service, active, staged: ^Content_Database, committed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L87)
 
 Retire or roll back one candidate and preserve the prior active connection.
 
@@ -1597,7 +1597,7 @@ Retire or roll back one candidate and preserve the prior active connection.
 content_worker_dispatch_control :: proc(service: ^Content_Service, active, staged: ^Content_Database, request: ^Content_Worker_Request, candidate_committed: ^bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L114)
 
 Dispatch one non-query command and report whether the owner loop should stop.
 
@@ -1609,7 +1609,7 @@ Dispatch one non-query command and report whether the owner loop should stop.
 content_worker_entry :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L192)
 
 Own SQLite from open through finalization on the dedicated worker thread.
 
@@ -1621,7 +1621,7 @@ Own SQLite from open through finalization on the dedicated worker thread.
 content_worker_execute_query :: proc(service: ^Content_Service, database: ^Content_Database, query: Search_Query_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L180)
 
 Execute and publish a bounded result before retiring query-local temporary storage.
 
@@ -1633,7 +1633,7 @@ Execute and publish a bounded result before retiring query-local temporary stora
 content_worker_finalize :: proc(service: ^Content_Service, staged: ^Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L102)
 
 Retire the previous active connection after the outer transaction publishes.
 
@@ -1645,7 +1645,7 @@ Retire the previous active connection after the outer transaction publishes.
 content_worker_run :: proc(service: ^Content_Service, database: ^Content_Database) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L142)
 
 Run the SQLite owner loop, coalescing adjacent queries without crossing controls.
 
@@ -1657,7 +1657,7 @@ Run the SQLite owner loop, coalescing adjacent queries without crossing controls
 content_worker_stage :: proc(service: ^Content_Service, staged: ^Content_Database, request: ^Content_Worker_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L47)
 
 Stage one immutable candidate while preserving the active query connection.
 
@@ -1669,7 +1669,7 @@ Stage one immutable candidate while preserving the active query connection.
 search_append_suggestion_item :: proc(result: ^Search_Query_Result, count: ^int, item: ^Search_Query_Item, text: []u8, separated: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L334)
 
 Append one normalized suggestion item while preserving exclusion and phrase shape.
 
@@ -1681,7 +1681,7 @@ Append one normalized suggestion item while preserving exclusion and phrase shap
 search_ascii_is_token_byte :: proc(value: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L51)
 
 Report whether an ASCII byte contributes searchable token text.
 
@@ -1693,7 +1693,7 @@ Report whether an ASCII byte contributes searchable token text.
 search_bind_i32 :: proc(statement: ^sqlite.Statement, index: int, value: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L55)
 
 Bind one checked integer value to a fixed catalogue query parameter.
 
@@ -1705,7 +1705,7 @@ Bind one checked integer value to a fixed catalogue query parameter.
 search_bind_text :: proc(statement: ^sqlite.Statement, index: int, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L48)
 
 Bind copied text so request-local bytes may be reused immediately.
 
@@ -1717,7 +1717,7 @@ Bind copied text so request-local bytes may be reused immediately.
 search_build_suggestion :: proc(parsed: ^Search_Parsed_Query, replacement: ^Search_Correction_Candidate, result: ^Search_Query_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L361)
 
 Reconstruct normalized friendly syntax after replacing one positive term.
 
@@ -1729,7 +1729,7 @@ Reconstruct normalized friendly syntax after replacing one positive term.
 search_candidate_is_better :: proc(candidate, best: ^Search_Correction_Candidate, has_best: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L417)
 
 Return whether a candidate improves deterministic distance/frequency ordering.
 
@@ -1741,7 +1741,7 @@ Return whether a candidate improves deterministic distance/frequency ordering.
 search_column_i32 :: proc(statement: ^sqlite.Statement, column: int) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L87)
 
 Read an exact integer column as a checked signed 32-bit value.
 
@@ -1753,7 +1753,7 @@ Read an exact integer column as a checked signed 32-bit value.
 search_column_i64 :: proc(statement: ^sqlite.Statement, column: int) -> (: i64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L81)
 
 Read an exact integer column as a checked signed 64-bit value.
 
@@ -1765,7 +1765,7 @@ Read an exact integer column as a checked signed 64-bit value.
 search_column_type :: proc(statement: ^sqlite.Statement, column: int) -> sqlite.Column_Type {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L75)
 
 Read the exact SQLite storage class for one catalogue column.
 
@@ -1777,7 +1777,7 @@ Read the exact SQLite storage class for one catalogue column.
 search_compile_item :: proc(output: ^Search_Compiled_Query, item: ^Search_Query_Item, prefix: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L248)
 
 Serialize one normalized item as an FTS5 quoted string and optional prefix.
 
@@ -1789,7 +1789,7 @@ Serialize one normalized item as an FTS5 quoted string and optional prefix.
 search_compiled_text :: proc(compiled: ^Search_Compiled_Query) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L306)
 
 Return the initialized prefix of one successful compiled expression.
 
@@ -1801,7 +1801,7 @@ Return the initialized prefix of one successful compiled expression.
 search_copy_column :: proc(statement: ^sqlite.Statement, column: int, destination: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L61)
 
 Copy one exact SQLite text column into caller-owned bounded bytes.
 
@@ -1813,7 +1813,7 @@ Copy one exact SQLite text column into caller-owned bounded bytes.
 search_finalize :: proc(statement: ^sqlite.Statement, ok: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L129)
 
 Finalize one optional statement while retaining aggregate cleanup success.
 
@@ -1825,7 +1825,7 @@ Finalize one optional statement while retaining aggregate cleanup success.
 search_generation_from_fingerprint :: proc(value: string) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L93)
 
 Parse the first 64 bits of one canonical lowercase SHA-256 identity.
 
@@ -1837,7 +1837,7 @@ Parse the first 64 bits of one canonical lowercase SHA-256 identity.
 search_item_append_byte :: proc(item: ^Search_Query_Item, value: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L57)
 
 Append one byte to a bounded item, reporting saturation without partial overflow.
 
@@ -1849,7 +1849,7 @@ Append one byte to a bounded item, reporting saturation without partial overflow
 search_item_append_separator :: proc(item: ^Search_Query_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L68)
 
 Add one canonical separator between tokenizer-visible runs.
 
@@ -1861,7 +1861,7 @@ Add one canonical separator between tokenizer-visible runs.
 search_match_append :: proc(output: ^Search_Compiled_Query, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L237)
 
 Append fixed compiler-owned syntax to the MATCH output.
 
@@ -1873,7 +1873,7 @@ Append fixed compiler-owned syntax to the MATCH output.
 search_metadata_equals :: proc(database: ^Content_Database, key, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L113)
 
 Read one required metadata value through the fixed bound lookup statement.
 
@@ -1885,7 +1885,7 @@ Read one required metadata value through the fixed bound lookup statement.
 search_normalize_item :: proc(source: string, item: ^Search_Query_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L77)
 
 Normalize one source span so punctuation cannot acquire FTS5 authority.
 
@@ -1897,7 +1897,7 @@ Normalize one source span so punctuation cannot acquire FTS5 authority.
 search_parsed_query_compile :: proc(parsed: Search_Parsed_Query) -> Search_Compiled_Query {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L262)
 
 Compile admitted typed items into the only FTS5 expression shape used at runtime.
 
@@ -1909,7 +1909,7 @@ Compile admitted typed items into the only FTS5 expression shape used at runtime
 search_prepare :: proc(connection: ^sqlite.Connection, statement: ^sqlite.Statement, sql: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L34)
 
 Prepare one persistent repository-owned statement for worker-lifetime reuse.
 
@@ -1921,7 +1921,7 @@ Prepare one persistent repository-owned statement for worker-lifetime reuse.
 search_query_add_item :: proc(parsed: ^Search_Parsed_Query, kind: Search_Query_Item_Kind, source: string) -> Search_Query_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L130)
 
 Append one parsed item after normalizing its bounded source payload.
 
@@ -1933,7 +1933,7 @@ Append one parsed item after normalizing its bounded source payload.
 search_query_compile :: proc(source: string) -> Search_Compiled_Query {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L296)
 
 Parse and compile one friendly query without exposing raw FTS5 syntax.
 
@@ -1945,7 +1945,7 @@ Parse and compile one friendly query without exposing raw FTS5 syntax.
 search_query_compiles_friendly_grammar :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query_test.odin#L7)
 
 Verify terms, phrases, exclusions, and final-term typeahead compile deterministically.
 
@@ -1957,7 +1957,7 @@ Verify terms, phrases, exclusions, and final-term typeahead compile deterministi
 search_query_has_unsupported_control :: proc(source: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L108)
 
 Reject control bytes that are neither supported whitespace nor valid UTF-8 text.
 
@@ -1969,7 +1969,7 @@ Reject control bytes that are neither supported whitespace nor valid UTF-8 text.
 search_query_is_space :: proc(value: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L103)
 
 Return whether one byte is accepted as friendly-query whitespace.
 
@@ -1981,7 +1981,7 @@ Return whether one byte is accepted as friendly-query whitespace.
 search_query_item_is_positive :: proc(kind: Search_Query_Item_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L125)
 
 Report whether one parsed item contributes the required positive expression.
 
@@ -1993,7 +1993,7 @@ Report whether one parsed item contributes the required positive expression.
 search_query_neutralizes_fts_and_sql_syntax :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query_test.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query_test.odin#L19)
 
 Verify punctuation and operator words remain inert quoted token content.
 
@@ -2005,7 +2005,7 @@ Verify punctuation and operator words remain inert quoted token content.
 search_query_parse :: proc(source: string, parsed: ^Search_Parsed_Query) -> Search_Query_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L199)
 
 Parse bounded UTF-8 friendly syntax into typed positive and negative items.
 
@@ -2017,7 +2017,7 @@ Parse bounded UTF-8 friendly syntax into typed positive and negative items.
 search_query_parse_item :: proc(source: string, cursor: ^int, parsed: ^Search_Parsed_Query) -> Search_Query_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L167)
 
 Parse one quoted or bare item and advance the caller-owned cursor.
 
@@ -2029,7 +2029,7 @@ Parse one quoted or bare item and advance the caller-owned cursor.
 search_query_prefix_requires_final_positive_bare_term :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query_test.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query_test.odin#L63)
 
 Verify only a final positive bare item receives compiler-owned prefix syntax.
 
@@ -2041,7 +2041,7 @@ Verify only a final positive bare item receives compiler-owned prefix syntax.
 search_query_rejects_invalid_and_saturated_input :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query_test.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query_test.odin#L39)
 
 Verify malformed encoding, controls, incomplete syntax, and capacity fail explicitly.
 
@@ -2053,7 +2053,7 @@ Verify malformed encoding, controls, incomplete syntax, and capacity fail explic
 search_query_request_make :: proc(generation: u64, offset: u32, source: string) -> (: Search_Query_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/service.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/service.odin#L358)
 
 Copy one bounded query into a pointer-free request value.
 
@@ -2065,7 +2065,7 @@ Copy one bounded query into a pointer-free request value.
 search_query_scan_item :: proc(source: string, cursor: ^int, quoted: bool) -> Search_Query_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L149)
 
 Scan one quoted or bare query item and report unmatched quotes.
 
@@ -2077,7 +2077,7 @@ Scan one quoted or bare query item and report unmatched quotes.
 search_query_skip_space :: proc(source: string, cursor: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L118)
 
 Advance past friendly-query whitespace without interpreting token content.
 
@@ -2089,7 +2089,7 @@ Advance past friendly-query whitespace without interpreting token content.
 search_read_document_key :: proc(statement: ^sqlite.Statement, key: ^Search_Document_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L290)
 
 Decode one built-in source-aware document key from the current result row.
 
@@ -2101,7 +2101,7 @@ Decode one built-in source-aware document key from the current result row.
 search_result_acceptance :: proc(result: ^Search_Query_Result, query_generation, index_generation: u64) -> Search_Result_Acceptance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/model.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/model.odin#L37)
 
 Validate both asynchronous generations before display-owned state replacement.
 
@@ -2113,7 +2113,7 @@ Validate both asynchronous generations before display-owned state replacement.
 search_spellfix_candidates :: proc(database: ^Content_Database, parsed: ^Search_Parsed_Query, item_index: int, candidates: ^[SEARCH_SPELLFIX_CANDIDATE_CAPACITY]Search_Correction_Candidate, candidate_count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L380)
 
 Query bounded spellfix candidates for one positive bare item.
 
@@ -2125,7 +2125,7 @@ Query bounded spellfix candidates for one positive bare item.
 search_statement_reset :: proc(statement: ^sqlite.Statement) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L42)
 
 Reset one reusable statement and clear every prior binding.
 
@@ -2137,7 +2137,7 @@ Reset one reusable statement and clear every prior binding.
 search_step :: proc(statement: ^sqlite.Statement) -> sqlite.Step_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L69)
 
 Step one statement and preserve row, done, and failure as distinct outcomes.
 
@@ -2149,7 +2149,7 @@ Step one statement and preserve row, done, and failure as distinct outcomes.
 search_worker_coalesce :: proc(service: ^Content_Service, first: Content_Worker_Request) -> Search_Coalesced_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L16)
 
 Drain queued requests and retain shutdown or the newest query generation.
 
@@ -2163,7 +2163,7 @@ Drain queued requests and retain shutdown or the newest query generation.
 Content_Database :: struct {connection: sqlite.Connection, statements: Content_Statements, index_generation: u64, expected_table_counts: [12]u16, expected_record_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L25)
 
 Fixed statement set and connection exclusively owned by the catalogue worker.
 
@@ -2175,7 +2175,7 @@ Fixed statement set and connection exclusively owned by the catalogue worker.
 Content_Metadata_Key :: struct {key: string, fixed_value: string, rule: Content_Metadata_Rule}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/admission.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/admission.odin#L30)
 
 Fixed-value or derived metadata rule for one schema-3 metadata key.
 
@@ -2187,7 +2187,7 @@ Fixed-value or derived metadata rule for one schema-3 metadata key.
 Content_Statements :: struct {count: sqlite.Statement, search_rows: sqlite.Statement, search_metadata: sqlite.Statement, spellfix: sqlite.Statement, raw_metadata_rows: sqlite.Statement, locale_rows: sqlite.Statement, message_rows: sqlite.Statement, argument_rows: sqlite.Statement, translation_rows: sqlite.Statement, subject_rows: sqlite.Statement, catalog_rows: sqlite.Statement, name_rows: sqlite.Statement, edition_rows: sqlite.Statement, availability_rows: sqlite.Statement, projection_rows: sqlite.Statement}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/statements.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/statements.odin#L22)
 
 Persistent named statement set for schema admission and compatibility search.
 
@@ -2199,7 +2199,7 @@ Persistent named statement set for schema admission and compatibility search.
 Content_Template_Placeholder :: struct {name: string, next: int, closed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/validation.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/validation.odin#L9)
 
 One parsed template placeholder and the scan position after it.
 
@@ -2211,7 +2211,7 @@ One parsed template placeholder and the scan position after it.
 Search_Coalesced_Request :: struct {query: Content_Worker_Request, pending: Content_Worker_Request, has_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/worker.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/worker.odin#L9)
 
 Coalesced query plus an optional first control request that followed it.
 
@@ -2223,7 +2223,7 @@ Coalesced query plus an optional first control request that followed it.
 Search_Compiled_Query :: struct {status: Search_Query_Parse_Status, byte_count: u16, bytes: [SEARCH_MATCH_BYTE_CAPACITY]u8, parsed: Search_Parsed_Query}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L43)
 
 Allocation-free compiler result; `bytes` contains only allowlisted FTS5 syntax.
 
@@ -2235,7 +2235,7 @@ Allocation-free compiler result; `bytes` contains only allowlisted FTS5 syntax.
 Search_Correction_Candidate :: struct {item_index: u8, byte_count: u16, bytes: [SEARCH_QUERY_ITEM_BYTE_CAPACITY]u8, distance: i32, rank: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L10)
 
 One bounded correction candidate copied out of SQLite-owned column storage.
 
@@ -2247,7 +2247,7 @@ One bounded correction candidate copied out of SQLite-owned column storage.
 Search_Execution :: struct {result: Search_Query_Result, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/database.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/database.odin#L19)
 
 Internal execution outcome paired with a fully initialized result message.
 
@@ -2259,7 +2259,7 @@ Internal execution outcome paired with a fully initialized result message.
 Search_Parsed_Query :: struct {item_count: u8, items: [SEARCH_QUERY_ITEM_CAPACITY]Search_Query_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L37)
 
 Allocation-free typed representation of one admitted user query.
 
@@ -2271,6 +2271,6 @@ Allocation-free typed representation of one admitted user query.
 Search_Query_Item :: struct {kind: Search_Query_Item_Kind, text_length: u16, text: [SEARCH_QUERY_ITEM_BYTE_CAPACITY]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin#L30)
 
 One normalized item whose text owns no FTS5 grammar punctuation.

@@ -2,11 +2,11 @@
 
 # Odin Package `collections`
 
-Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections)
+Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections)
 
 ## Source Files
 
-- [`src/collections/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin)
+- [`src/collections/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4
 apply_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L308)
 
 Replay one accepted structural operation against a validated snapshot.
 
@@ -30,7 +30,7 @@ Replay one accepted structural operation against a validated snapshot.
 entry_has_unique_position :: proc(set: ^Set, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L383)
 
 Reject sibling positions duplicated within one collection parent scope.
 
@@ -42,7 +42,7 @@ Reject sibling positions duplicated within one collection parent scope.
 entry_kind_is_valid :: proc(entry: Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L372)
 
 Enforce the storage shape associated with a placement kind.
 
@@ -54,7 +54,7 @@ Enforce the storage shape associated with a placement kind.
 favorites_add :: proc(set: ^Set, entry_id, animation_id: uuid.Identifier) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L231)
 
 Add one unique animation placement at the end of flat Favorites.
 
@@ -66,7 +66,7 @@ Add one unique animation placement at the end of flat Favorites.
 favorites_animation_exists :: proc(set: ^Set, animation_id: uuid.Identifier, except_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L416)
 
 Check Favorites uniqueness by animation identity, not placement identity.
 
@@ -78,7 +78,7 @@ Check Favorites uniqueness by animation identity, not placement identity.
 favorites_remove :: proc(set: ^Set, entry_id: uuid.Identifier) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L282)
 
 Remove one Favorites placement by entry identity without changing playback identity.
 
@@ -90,7 +90,7 @@ Remove one Favorites placement by entry identity without changing playback ident
 find_collection :: proc(set: ^Set, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L352)
 
 Find a collection by its persisted UUID, or return -1.
 
@@ -102,7 +102,7 @@ Find a collection by its persisted UUID, or return -1.
 find_entry :: proc(set: ^Set, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L362)
 
 Find an entry by its placement UUID, or return -1.
 
@@ -114,7 +114,7 @@ Find an entry by its placement UUID, or return -1.
 find_favorites :: proc(set: ^Set) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L342)
 
 Find the collection carrying the stable Favorites system role.
 
@@ -126,7 +126,7 @@ Find the collection carrying the stable Favorites system role.
 has_parent_cycle :: proc(set: ^Set, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L397)
 
 Follow ancestors with a bounded walk and reject any cycle.
 
@@ -138,7 +138,7 @@ Follow ancestors with a bounded walk and reject any cycle.
 initialize :: proc(set: ^Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L332)
 
 Initialize a valid empty snapshot containing the system Favorites collection.
 
@@ -150,7 +150,7 @@ Initialize a valid empty snapshot containing the system Favorites collection.
 maximum_favorites_order :: proc(set: ^Set) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L269)
 
 Find the highest extant Favorites root position for append semantics.
 
@@ -162,7 +162,7 @@ Find the highest extant Favorites root position for append semantics.
 validate :: proc(set: ^Set) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L100)
 
 Validate identifiers, hierarchy, sibling order, and Favorites-specific invariants.
 
@@ -174,7 +174,7 @@ Validate identifiers, hierarchy, sibling order, and Favorites-specific invariant
 validate_collection :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L126)
 
 Validate one collection record and its stable identity.
 
@@ -186,7 +186,7 @@ Validate one collection record and its stable identity.
 validate_collection_fields :: proc(collection: ^Collection) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L148)
 
 Enforce role-specific names and keep Favorites permanently editable.
 
@@ -198,7 +198,7 @@ Enforce role-specific names and keep Favorites permanently editable.
 validate_entry :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L171)
 
 Validate one placement, its parent chain, and collection-specific policy.
 
@@ -210,7 +210,7 @@ Validate one placement, its parent chain, and collection-specific policy.
 validate_favorite_entry :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L218)
 
 Enforce Favorites leaf placement and unique animation membership.
 
@@ -222,7 +222,7 @@ Enforce Favorites leaf placement and unique animation membership.
 validate_parent_link :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L202)
 
 Validate one parent relationship and detect cycles through its ancestors.
 
@@ -236,7 +236,7 @@ Validate one parent relationship and detect cycles through its ancestors.
 Mutation :: struct {kind: Mutation_Kind, entry_id: uuid.Identifier, animation_id: uuid.Identifier}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L85)
 
 One ordered Favorites operation retaining entry identity across retry.
 
@@ -248,6 +248,6 @@ One ordered Favorites operation retaining entry identity across retry.
 Set :: struct {collections: [COLLECTION_CAPACITY]Collection, collection_count: int, entries: [ENTRY_CAPACITY]Entry, entry_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/collections/model.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/model.odin#L43)
 
 Bounded, pointer-free snapshot of user collection placements.

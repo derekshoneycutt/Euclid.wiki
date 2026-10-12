@@ -2,13 +2,13 @@
 
 # Odin Package `termmodel`
 
-Source: [`src/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model)
+Source: [`src/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model)
 
 Compact identity of one terminal-lifetime hyperlink registry entry.
 
 ## Source Files
 
-- [`src/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin)
+- [`src/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin)
 
 ## Constants
 
@@ -20,7 +20,7 @@ Compact identity of one terminal-lifetime hyperlink registry entry.
 Hyperlink_Handle :: distinct u32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L5)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L5)
 
 Compact identity of one terminal-lifetime hyperlink registry entry.
 
@@ -32,7 +32,7 @@ Compact identity of one terminal-lifetime hyperlink registry entry.
 Terminal_Color_Reference :: distinct u32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L26)
 
 Packed color identity resolved against display-owned palette state at draw time.
 
@@ -44,7 +44,7 @@ Packed color identity resolved against display-owned palette state at draw time.
 Terminal_Logical_Line_Id :: distinct i64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L59)
 
 Stable identity of one hard-bounded line across physical row replacement.
 
@@ -58,7 +58,7 @@ Stable identity of one hard-bounded line across physical row replacement.
 Font_Weight :: enum {Regular, Light, Medium, Semi_Bold, Bold, Extra_Bold, Black}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L8)
 
 Renderer-facing font-weight selection stored with each leading cell.
 
@@ -70,7 +70,7 @@ Renderer-facing font-weight selection stored with each leading cell.
 Shell_Marker_Kind :: enum u8 {Prompt, Command, Execution, Finished}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L43)
 
 Semantic OSC 133 marker classes retained in row metadata.
 
@@ -82,7 +82,7 @@ Semantic OSC 133 marker classes retained in row metadata.
 Terminal_Color_Kind :: enum u8 {Default, Indexed, Direct}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L19)
 
 Semantic source retained for one terminal rendition color.
 
@@ -94,7 +94,7 @@ Semantic source retained for one terminal rendition color.
 Terminal_Mouse_Tracking_Mode :: enum u8 {None, Button, Button_Motion, Any_Motion}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L83)
 
 Mouse event classes negotiated through DEC private modes.
 
@@ -106,7 +106,7 @@ Mouse event classes negotiated through DEC private modes.
 Terminal_Producer_Kind :: enum u8 {None, Terminal_Session, Julia_Evaluation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L29)
 
 Output-stream categories that may negotiate terminal replies.
 
@@ -118,7 +118,7 @@ Output-stream categories that may negotiate terminal replies.
 Terminal_Response_Kind :: enum u8 {Modify_Other_Keys, Kitty_Keyboard, Primary_Device_Attributes, Secondary_Device_Attributes, Device_Status, Cursor_Position, Private_Mode_Status, Window_Pixels, Cell_Pixels, Text_Area_Size, Osc_Color, Mode_Status, Decrqss_Sgr, Decrqss_Cursor_Style, Decrqss_Margins, Decrqss_Unsupported, Xtgetcap}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L102)
 
 Bounded semantic reply kinds retained without arbitrary child bytes.
 
@@ -132,7 +132,7 @@ Bounded semantic reply kinds retained without arbitrary child bytes.
 Command_Block :: struct {generation: u32, prompt: Terminal_Semantic_Position, command: Terminal_Semantic_Position, execution: Terminal_Semantic_Position, finished: Terminal_Semantic_Position, status: i32, present: bit_set[Shell_Marker_Kind], status_present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L71)
 
 One retained OSC 133 lifecycle assembled from validated marker admissions.
 
@@ -144,7 +144,7 @@ One retained OSC 133 lifecycle assembled from validated marker admissions.
 Shell_Row_Markers :: struct {columns: [Shell_Marker_Kind]u16, present: [Shell_Marker_Kind]bool, finished_status: i32, finished_status_present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L51)
 
 Compact shell positions and optional completion status for one physical row.
 
@@ -156,7 +156,7 @@ Compact shell positions and optional completion status for one physical row.
 Terminal_Input_Mode :: struct {cursor_keys_application: bool, keypad_application: bool, bracketed_paste: bool, focus_reporting: bool, mouse_tracking: Terminal_Mouse_Tracking_Mode, mouse_sgr_encoding: bool, mouse_pixel_coordinates: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L91)
 
 Terminal input-encoding modes derived exclusively from child output.
 
@@ -168,7 +168,7 @@ Terminal input-encoding modes derived exclusively from child output.
 Terminal_Producer :: struct {kind: Terminal_Producer_Kind, id: u64, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L36)
 
 Neutral identity of the output stream that produced one semantic reply.
 
@@ -180,7 +180,7 @@ Neutral identity of the output stream that produced one semantic reply.
 Terminal_Query_Geometry :: struct {window_width: u32, window_height: u32, cell_width: u32, cell_height: u32, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L132)
 
 Last display-owned pixel geometry available to window-report queries.
 
@@ -192,7 +192,7 @@ Last display-owned pixel geometry available to window-report queries.
 Terminal_Response :: struct {kind: Terminal_Response_Kind, first: u32, second: u32, third: u32, producer: Terminal_Producer}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L123)
 
 One producer-correlated semantic reply awaiting byte-ring admission.
 
@@ -204,6 +204,6 @@ One producer-correlated semantic reply awaiting byte-ring admission.
 Terminal_Semantic_Position :: struct {logical_line_id: Terminal_Logical_Line_Id, grapheme_offset: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/model/model.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/model/model.odin#L62)
 
 Stable terminal-content position used by command-block consumers.

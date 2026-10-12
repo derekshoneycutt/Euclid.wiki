@@ -84,7 +84,7 @@ Use `?point!`, `?line!`, and `?circle!` in the Terminal for API details.
 
 ## Source Files
 
-- [`src/julia/euclidrepl.jl`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl)
+- [`src/julia/euclidrepl.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl)
 
 ## Constants
 
@@ -96,7 +96,7 @@ Use `?point!`, `?line!`, and `?circle!` in the Terminal for API details.
 const DEFAULT_BRUSH = 5f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L36)
 
 
 
@@ -108,7 +108,7 @@ const DEFAULT_BRUSH = 5f0
 const DEFAULT_CIRCLE_DURATION = 8.0f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L31)
 
 
 
@@ -120,7 +120,7 @@ const DEFAULT_CIRCLE_DURATION = 8.0f0
 const DEFAULT_COLOR = :steelblue
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L34)
 
 
 
@@ -132,7 +132,7 @@ const DEFAULT_COLOR = :steelblue
 const DEFAULT_HIGHLIGHT_COLOR = :lightgreen
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L35)
 
 
 
@@ -144,7 +144,7 @@ const DEFAULT_HIGHLIGHT_COLOR = :lightgreen
 const DEFAULT_HIGHLIGHT_DURATION = 3.2f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L33)
 
 
 
@@ -156,7 +156,7 @@ const DEFAULT_HIGHLIGHT_DURATION = 3.2f0
 const DEFAULT_LINE_DURATION = 7.5f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L30)
 
 
 
@@ -168,7 +168,7 @@ const DEFAULT_LINE_DURATION = 7.5f0
 const DEFAULT_POINT_DURATION = 5.5f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L29)
 
 
 
@@ -180,7 +180,7 @@ const DEFAULT_POINT_DURATION = 5.5f0
 const DEFAULT_TRANSFORM_DURATION = 2.5f0
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L32)
 
 
 
@@ -194,7 +194,7 @@ const DEFAULT_TRANSFORM_DURATION = 2.5f0
 _hide_bridge_point(state_ptr::Ptr{Cvoid}, id::UInt64)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L771)
 
 Hide one packed bridge entity, tolerating hosts that lack the hide symbol.
 
@@ -211,7 +211,7 @@ circle!(
     duration::Real=DEFAULT_CIRCLE_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L953)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -238,7 +238,7 @@ clear!(
     host_runtime::EuclidReplRuntime, state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L761)
 
 Clear EuclidRepl-managed geometry and reset active draw state.
 
@@ -256,7 +256,7 @@ clear_active_job!(
     session::ReplDrawSession)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L660)
 
 Clear the generation-local job without changing managed geometry.
 
@@ -268,7 +268,7 @@ Clear the generation-local job without changing managed geometry.
 clear_managed_geometry!(state_ptr::Ptr{Cvoid}, session::ReplDrawSession)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L681)
 
 Hide all EuclidRepl-managed geometry and clear the host-id registry.
 
@@ -280,7 +280,7 @@ Hide all EuclidRepl-managed geometry and clear the host-id registry.
 create_runtime()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L143)
 
 Create empty EuclidRepl state for one Terminal session generation.
 
@@ -292,7 +292,7 @@ Create empty EuclidRepl state for one Terminal session generation.
 ensure_session!(runtime::EuclidReplRuntime)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L260)
 
 Return the Terminal-generation-owned EuclidRepl session.
 
@@ -304,7 +304,7 @@ Return the Terminal-generation-owned EuclidRepl session.
 euclidcolors()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L52)
 
 Return the curated Euclid color palette as Julia Colors objects.
 
@@ -316,7 +316,7 @@ Return the curated Euclid color palette as Julia Colors objects.
 finalize_job!(state_ptr::Ptr{Cvoid}, job::ReplDrawJob)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L646)
 
 Finalize active job visibility and hide the tool used for that job.
 
@@ -331,7 +331,7 @@ finalize_payload!(state_ptr::Ptr{Cvoid}, payload::PointPayload)
 finalize_payload!(state_ptr::Ptr{Cvoid}, payload::TransformPayload)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L391)
 
 Apply final visible state for a point payload.
 
@@ -366,7 +366,7 @@ hide!(
     view::OdinJuliaBridge.BridgePointView)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L785)
 
 Hide a REPL-managed geometry target by integer index or bridge entity/view handle.
 
@@ -387,7 +387,7 @@ highlight_compass!(
     duration::Real=DEFAULT_HIGHLIGHT_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1031)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1031)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -419,7 +419,7 @@ highlight_pen!(
     duration::Real=DEFAULT_HIGHLIGHT_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L999)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L999)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -446,7 +446,7 @@ install_drawing_helpers!(
     state_ptr::Ptr{Cvoid})::Nothing
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L146)
 
 Install user-facing drawing helpers bound to one Terminal generation.
 
@@ -458,7 +458,7 @@ Install user-facing drawing helpers bound to one Terminal generation.
 install_reflection_helpers!(context_module::Module)::Nothing
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L208)
 
 Install user-facing reflection helpers bound to one Terminal generation.
 
@@ -470,7 +470,7 @@ Install user-facing reflection helpers bound to one Terminal generation.
 install_rotation_helpers!(context_module::Module)::Nothing
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L186)
 
 Install user-facing rotation helpers bound to one Terminal generation.
 
@@ -484,7 +484,7 @@ install_session_helpers!(
     state_ptr::Ptr{Cvoid})::Nothing
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L241)
 
 Install user-facing geometry helpers bound to one Terminal generation.
 
@@ -496,7 +496,7 @@ Install user-facing geometry helpers bound to one Terminal generation.
 install_transform_helpers!(context_module::Module)::Nothing
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L234)
 
 Install user-facing transform helpers bound to one Terminal generation.
 
@@ -513,7 +513,7 @@ line!(
     duration::Real=DEFAULT_LINE_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L907)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -538,7 +538,7 @@ point!(
     duration::Real=DEFAULT_POINT_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L880)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -560,7 +560,7 @@ Keywords:
 point_on_circle(center::AbstractVector{<:Real}, radius::Real, theta::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L372)
 
 Compute a point on the XY circle at `theta`, keeping center z.
 
@@ -579,7 +579,7 @@ reflect2d_points!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1189)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -602,7 +602,7 @@ reflect2d_points_diag_neg!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1266)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -621,7 +621,7 @@ reflect2d_points_diag_pos!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1248)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -640,7 +640,7 @@ reflect2d_points_x_axis!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1212)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -659,7 +659,7 @@ reflect2d_points_y_axis!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1230)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -679,7 +679,7 @@ render_compass_highlight_pass!(
     angle_theta::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L555)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L555)
 
 Render one compass highlight pass using filled or unfilled trail styling.
 
@@ -703,7 +703,7 @@ render_payload!(
     state_ptr::Ptr{Cvoid}, elapsed::Real, duration::Real, payload::TransformPayload)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L427)
 
 Render one frame of the active payload animation at elapsed draw time.
 
@@ -735,7 +735,7 @@ render_transform_spec!(
     spec::TranslateSpec)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L574)
 
 Render one frame of batch point translation.
 
@@ -747,7 +747,7 @@ Render one frame of batch point translation.
 reset_session!(runtime::EuclidReplRuntime, state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L730)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L730)
 
 Stop animation and clear managed state before a Terminal session closes.
 
@@ -767,7 +767,7 @@ rotate_points!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1097)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1097)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -791,7 +791,7 @@ rotate_points_x!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1124)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -811,7 +811,7 @@ rotate_points_y!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1144)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -831,7 +831,7 @@ rotate_points_z!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1164)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -848,7 +848,7 @@ run_active_job_frame!(
     dt::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L692)
 
 Advance one draw job inside the native animation tick's scene-command capture.
 
@@ -863,7 +863,7 @@ start_job!(
     job::ReplDrawJob)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L714)
 
 Preempt an active draw and stage its replacement for captured Terminal animation ticks.
 
@@ -876,7 +876,7 @@ status(
     host_runtime::EuclidReplRuntime, state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L844)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L844)
 
 Return compact EuclidRepl runtime status for REPL inspection.
 
@@ -889,7 +889,7 @@ stop!(
     host_runtime::EuclidReplRuntime, state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L742)
 
 Stop the active draw animation hook without deleting geometry.
 
@@ -904,7 +904,7 @@ Returns `true` when an active draw was stopped, otherwise `false`.
 theta_from_center(center::AbstractVector{<:Real}, point::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L384)
 
 Return XY polar angle from center to point as Float32.
 
@@ -916,7 +916,7 @@ Return XY polar angle from center to point as Float32.
 track_managed_host!(session::ReplDrawSession, host_id::UInt64)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L674)
 
 Track a host point id as managed EuclidRepl geometry.
 
@@ -934,7 +934,7 @@ translate_points!(
     duration::Real=DEFAULT_TRANSFORM_DURATION)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L1071)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L1071)
 
 **Related guides:** [AnimationsStyle](Guides-AnimationsStyle#motion-conventions), [ArchitectureSummary](Guides-ArchitectureSummary#terminal-architecture-interactive-runtime-surface)
 
@@ -953,7 +953,7 @@ validate_transform_batch_lengths(
     point_ids::Vector{UInt64}, start_positions::Vector{Vector{Float32}})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L363)
 
 Validate matching lengths for point ids and start positions.
 
@@ -965,7 +965,7 @@ Validate matching lengths for point ids and start positions.
 validated_angle_theta(value::Real)::Float32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L293)
 
 Validate highlight angle theta as a finite Float32 value.
 
@@ -977,7 +977,7 @@ Validate highlight angle theta as a finite Float32 value.
 validated_brush(value::Real)::Float32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L273)
 
 Return `value` as `Float32` and fail when brush is non-positive or non-finite.
 
@@ -989,7 +989,7 @@ Return `value` as `Float32` and fail when brush is non-positive or non-finite.
 validated_duration(value::Real)::Float32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L263)
 
 Return `value` as `Float32` and fail when duration is non-positive or non-finite.
 
@@ -1001,7 +1001,7 @@ Return `value` as `Float32` and fail when duration is non-positive or non-finite
 validated_point_ids(point_ids)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L329)
 
 Return validated non-empty point ids as packed `UInt64` entities.
 
@@ -1013,7 +1013,7 @@ Return validated non-empty point ids as packed `UInt64` entities.
 validated_radius(value::Real)::Float32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L303)
 
 Validate highlight radius as finite and positive Float32.
 
@@ -1025,7 +1025,7 @@ Validate highlight radius as finite and positive Float32.
 validated_start_positions(start_positions)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L338)
 
 Return validated start positions, one 3D position per point id.
 
@@ -1037,7 +1037,7 @@ Return validated start positions, one 3D position per point id.
 validated_start_theta(value::Real)::Float32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L283)
 
 Validate that start theta is finite and return it as `Float32`.
 
@@ -1049,7 +1049,7 @@ Validate that start theta is finite and return it as `Float32`.
 vec3(name::AbstractString, value::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L313)
 
 Return a copied 3D Float32 vector, failing when length is below 3.
 
@@ -1063,6 +1063,6 @@ Return a copied 3D Float32 vector, failing when length is below 3.
 mutable struct EuclidReplRuntime
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/euclidrepl.jl#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/euclidrepl.jl#L138)
 
 Generation-local EuclidRepl state owned by one Terminal session.

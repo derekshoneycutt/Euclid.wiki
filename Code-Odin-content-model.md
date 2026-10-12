@@ -2,14 +2,14 @@
 
 # Odin Package `content_model`
 
-Source: [`src/core/content`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content)
+Source: [`src/core/content`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content)
 
 ## Source Files
 
-- [`src/core/content/messages.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin)
-- [`src/core/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin)
-- [`src/core/content/records.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin)
-- [`src/core/content/specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin)
+- [`src/core/content/messages.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin)
+- [`src/core/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin)
+- [`src/core/content/records.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin)
+- [`src/core/content/specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin)
 
 ## Enums
 
@@ -21,7 +21,7 @@ Source: [`src/core/content`](https://github.com/derekshoneycutt/Euclid/blob/8d5c
 Animation_Content_Status :: enum u32 {Ok = 0, Missing_Invocation_Context = 1, Identity_Mismatch = 2, Missing_Default = 3, Stale_Generation = 4, Invalid_Output = 5}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L28)
 
 Stable query outcomes, independent of the general bridge status namespace.
 
@@ -33,7 +33,7 @@ Stable query outcomes, independent of the general bridge status namespace.
 Catalog_Node_Kind :: enum u8 {Animation = 1, Terminal = 2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L34)
 
 Persisted catalogue node classification, independent of runtime ownership.
 
@@ -45,7 +45,7 @@ Persisted catalogue node classification, independent of runtime ownership.
 Content_Argument_Kind :: enum u8 {Text = 1, Uint32 = 2, Int64 = 3, Float32_One_Decimal = 4}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L15)
 
 Wire-compatible argument kinds; formatting is a later display-owned concern.
 
@@ -57,7 +57,7 @@ Wire-compatible argument kinds; formatting is a later display-owned concern.
 Content_Candidate_State :: enum u8 {None, Staged, Committed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L173)
 
 Display-visible phase of the worker-owned candidate transaction.
 
@@ -69,7 +69,7 @@ Display-visible phase of the worker-owned candidate transaction.
 Content_Generation_Status :: enum {Ok, Invalid_State, Invalid_Text, Invalid_Record, Invalid_Topology, Invalid_Reference, Capacity, Allocation_Failed, Sealed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L60)
 
 Result of a bounded generation operation or lifecycle transition.
 
@@ -81,7 +81,7 @@ Result of a bounded generation operation or lifecycle transition.
 Content_Message_Id :: enum u16 {Invalid = 0, Navigation_Library = 1001, Gif_Save = 1002, Navigation_Settings = 1003, Animation_Default_Title = 1004, Presentation_Accessible_Label = 1005, Library_Tree_Accessible_Label = 1006, Context_Menu_Label = 1007, Context_Copy = 1008, Context_Select_All = 1009, Context_Paste = 1010, Terminal_Accessible_Label = 1011, Library_Search_Input = 1101, Library_Clear_Search = 1102, Library_Search_Status_Label = 1103, Library_Suggestion_Prompt = 1104, Library_Suggestion_Action_Fallback = 1105, Library_Suggestion_Action = 1106, Library_Status_Invalid = 1107, Library_Status_Searching = 1108, Library_Status_No_Matches = 1109, Library_Status_Match_Count = 1110, Library_Status_Match_Count_More = 1111, Settings_Display_Fps = 1201, Settings_Limit_Fps = 1202, Settings_Drawing_Sound = 1203, Settings_Simd_Available = 1204, Settings_Simd_Unavailable = 1205, Settings_Gpu_Dust_Available = 1206, Settings_Gpu_Dust_Unavailable = 1207, Settings_Maximum_Dust = 1208, Settings_Stats_Dust = 1209, Settings_Stats_Trail = 1210, Settings_Stats_Flicker = 1211, Settings_Stats_Animation_Entries = 1212, Fps_Overlay = 1213, Settings_Save_Saved = 1214, Settings_Save_Pending = 1215, Settings_Save_Saving = 1216, Settings_Save_Unavailable = 1217, Settings_Save_Failed = 1218, Settings_Reduce_Motion = 1219, Settings_System_Reduce_Motion = 1220, Gif_Output_Scale = 1301, Gif_Capture_Every = 1302, Gif_Playback_Timing = 1303, Gif_Timing_Animation = 1304, Gif_Timing_Recorded = 1305, Gif_Timing_Animation_Description = 1306, Gif_Timing_Recorded_Description = 1307, Gif_Downsample_Accessible = 1308, Gif_Saved_Path_Label = 1309, Gif_Saved_Path_Accessible = 1310, Gif_Output_Scale_Hundred = 1311, Gif_Output_Scale_Fifty = 1312, Gif_Output_Scale_Thirty_Three = 1313, Gif_Output_Scale_Twenty_Five = 1314, Gif_Cadence_Single = 1315, Gif_Cadence_Multiple = 1316, Gif_Action_Cancel = 1317, Gif_Action_Recording = 1318, Gif_Action_Saving = 1319, Gif_Status_Idle = 1320, Gif_Status_Armed = 1321, Gif_Status_Recording = 1322, Gif_Status_Saving = 1323, Gif_Status_Saved = 1324, Gif_Status_Error = 1325, Gif_Accessibility_Idle = 1326, Gif_Accessibility_Armed = 1327, Gif_Accessibility_Recording = 1328, Gif_Accessibility_Saving = 1329, Gif_Accessibility_Saved = 1330, Gif_Accessibility_Error = 1331, Gif_Error_Begin = 1332, Gif_Error_Finalize = 1333, Gif_Cancelled_During_Pause = 1334, Gif_Error_Submit_Frame = 1335, Gif_Cancelled_Window_Resize = 1336, Animation_Restart = 1401, Animation_Pause = 1402, Animation_Resume = 1403, Animation_Add_Favorite = 1404, Animation_Remove_Favorite = 1405}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L11)
 
 Stable authored message IDs, deliberately independent of widgets and row order.
 
@@ -93,7 +93,7 @@ Stable authored message IDs, deliberately independent of widgets and row order.
 Content_Message_Status :: enum {Ok, Missing_Key, Missing_Locale, Missing_Translation, Signature_Mismatch, Invalid_Template, Invalid_Argument, Output_Capacity, Invalid_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L192)
 
 Explicit formatting failure; no error is a successful English fallback.
 
@@ -105,7 +105,7 @@ Explicit formatting failure; no error is a successful English fallback.
 Content_Worker_Request_Kind :: enum u8 {Query, Stage, Commit, Discard, Finalize, Shutdown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L146)
 
 Control discriminator for the bounded display-to-worker channel.
 
@@ -117,7 +117,7 @@ Control discriminator for the bounded display-to-worker channel.
 Search_Query_Status :: enum u8 {Unavailable, Ready, Invalid_Query, Query_Failed, Candidate_Ready, Candidate_Committed, Candidate_Discarded, Candidate_Finalized, Stopped}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L112)
 
 Worker outcome suitable for stale-generation rejection at display commit.
 
@@ -129,7 +129,7 @@ Worker outcome suitable for stale-generation rejection at display commit.
 Search_Result_Acceptance :: enum u8 {Accepted, Not_Ready, Stale_Query_Generation, Stale_Index_Generation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L165)
 
 Reason a display-side commit accepted or rejected one worker result.
 
@@ -141,7 +141,7 @@ Reason a display-side commit accepted or rejected one worker result.
 Search_Source_Namespace :: enum u8 {Invalid, Builtin}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L87)
 
 Logical source identity carried through search without selecting storage or SQL.
 
@@ -155,7 +155,7 @@ Logical source identity carried through search without selecting storage or SQL.
 animation_content_copy_binding :: proc(generation: ^Content_Generation, binding: Content_Availability, result: ^Animation_Content_Specification) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L65)
 
 Fill the four owned text fields from one validated availability row.
 
@@ -167,7 +167,7 @@ Fill the four owned text fields from one validated availability row.
 animation_content_copy_text :: proc(generation: ^Content_Generation, reference: Content_Text_Ref, destination: []u8, length: ^u16) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L52)
 
 Copy admitted packed text into fixed storage, rejecting malformed references or bounds.
 
@@ -179,7 +179,7 @@ Copy admitted packed text into fixed storage, rejecting malformed references or 
 animation_content_default :: proc(generation: ^Content_Generation, subject: uuid.Identifier) -> (: Content_Availability, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L38)
 
 Find the admitted default edition for the declared default locale and subject.
 
@@ -191,7 +191,7 @@ Find the admitted default edition for the declared default locale and subject.
 animation_content_same_selection :: proc(first, second: ^Animation_Content_Specification) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L81)
 
 Compare effective selection only; storage, runtime, and animation identity are orthogonal.
 
@@ -203,7 +203,7 @@ Compare effective selection only; storage, runtime, and animation identity are o
 catalog_text_contains_nul :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L498)
 
 Reject embedded NUL bytes in retained UTF-8 text.
 
@@ -215,7 +215,7 @@ Reject embedded NUL bytes in retained UTF-8 text.
 content_generation_ancestor_chain_is_valid :: proc(generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L467)
 
 Verify parent existence and reject self-parenting or cyclic ancestry.
 
@@ -227,7 +227,7 @@ Verify parent existence and reject self-parenting or cyclic ancestry.
 content_generation_append_record :: proc(generation: ^Content_Generation, record: Content_Generation_Record) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L264)
 
 Append one compact record while preserving its caller-supplied source metadata.
 
@@ -239,7 +239,7 @@ Append one compact record while preserving its caller-supplied source metadata.
 content_generation_append_text :: proc(generation: ^Content_Generation, text: string, field_capacity: int, reference: ^Content_Text_Ref) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L236)
 
 Append validated UTF-8 bytes and return a stable offset/length reference.
 
@@ -251,7 +251,7 @@ Append validated UTF-8 bytes and return a stable offset/length reference.
 content_generation_begin :: proc(generation: ^Content_Generation, identity: u64) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L222)
 
 Begin a new empty generation with a nonzero database identity.
 
@@ -263,7 +263,7 @@ Begin a new empty generation with a nonzero database identity.
 content_generation_builder_text :: proc(generation: ^Content_Generation, reference: Content_Text_Ref) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L410)
 
 Read builder-owned bytes for validation before sealing.
 
@@ -275,7 +275,7 @@ Read builder-owned bytes for validation before sealing.
 content_generation_destroy :: proc(generation: ^Content_Generation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L346)
 
 Destroy one initialized generation after all readers have retired.
 
@@ -287,7 +287,7 @@ Destroy one initialized generation after all readers have retired.
 content_generation_find :: proc(generation: ^Content_Generation, stable_id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L487)
 
 Find a stable identity among the bounded records without allocating an index.
 
@@ -299,7 +299,7 @@ Find a stable identity among the bounded records without allocating an index.
 content_generation_init :: proc(generation: ^Content_Generation, reservation := 64 * uint(mem.Kilobyte)) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L199)
 
 Initialize one stable generation owner with the recomputed whole-content text bound.
 
@@ -311,7 +311,7 @@ Initialize one stable generation owner with the recomputed whole-content text bo
 content_generation_path_is_safe :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L431)
 
 Reject absolute, noncanonical, or package-escaping implementation paths.
 
@@ -323,7 +323,7 @@ Reject absolute, noncanonical, or package-escaping implementation paths.
 content_generation_path_is_valid :: proc(kind: Catalog_Node_Kind, record: ^Catalog_Record, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L418)
 
 Enforce node-kind-specific path presence, capacity, UTF-8, and package safety.
 
@@ -335,7 +335,7 @@ Enforce node-kind-specific path presence, capacity, UTF-8, and package safety.
 content_generation_record_is_unique :: proc(generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L451)
 
 Reject duplicate stable identities and sibling orders within one parent.
 
@@ -347,7 +347,7 @@ Reject duplicate stable identities and sibling orders within one parent.
 content_generation_record_is_valid :: proc(generation: ^Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L387)
 
 Validate one record's references, ordering, uniqueness, and ancestor chain.
 
@@ -359,7 +359,7 @@ Validate one record's references, ordering, uniqueness, and ancestor chain.
 content_generation_reference_is_valid :: proc(generation: ^Content_Generation, reference: Content_Text_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L362)
 
 Validate one reference against the current unsealed builder bounds.
 
@@ -371,7 +371,7 @@ Validate one reference against the current unsealed builder bounds.
 content_generation_reset :: proc(generation: ^Content_Generation) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L324)
 
 Reset an inactive generation and invalidate its prior records and text views.
 
@@ -383,7 +383,7 @@ Reset an inactive generation and invalidate its prior records and text views.
 content_generation_seal :: proc(generation: ^Content_Generation) -> Content_Generation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L280)
 
 Validate and seal all records and packed text for immutable publication.
 
@@ -395,7 +395,7 @@ Validate and seal all records and packed text for immutable publication.
 content_generation_text :: proc(generation: ^Content_Generation, reference: Content_Text_Ref) -> (: string, : Content_Generation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L308)
 
 Resolve a validated reference only after the generation has been sealed.
 
@@ -407,7 +407,7 @@ Resolve a validated reference only after the generation has been sealed.
 content_generation_topology_is_valid :: proc(generation: ^Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L371)
 
 Validate every record's text and topology before generation publication.
 
@@ -419,7 +419,7 @@ Validate every record's text and topology before generation publication.
 content_message_append :: proc(destination: []u8, count: ^int, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L449)
 
 Append a whole literal/value or reject it without truncating the fixed scratch.
 
@@ -431,7 +431,7 @@ Append a whole literal/value or reject it without truncating the fixed scratch.
 content_message_argument_name_valid :: proc(name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L329)
 
 Recognize the frozen ASCII identifier grammar used in named substitutions.
 
@@ -443,7 +443,7 @@ Recognize the frozen ASCII identifier grammar used in named substitutions.
 content_message_expand :: proc(template: string, arguments: []Content_Format_Argument, destination: []u8) -> (: int, : Content_Message_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L460)
 
 Expand the frozen grammar transactionally, requiring every declared argument.
 
@@ -455,7 +455,7 @@ Expand the frozen grammar transactionally, requiring every declared argument.
 content_message_expand_placeholder :: proc(template: string, opening: int, state: ^Content_Message_Expand_State) -> (: Content_Message_Status, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L513)
 
 Expand one validated placeholder and record the matched named argument.
 
@@ -467,7 +467,7 @@ Expand one validated placeholder and record the matched named argument.
 content_message_expand_segment :: proc(template: string, cursor: int, state: ^Content_Message_Expand_State) -> (: Content_Message_Status, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L488)
 
 Expand one template segment and optional following placeholder from the current index.
 
@@ -479,7 +479,7 @@ Expand one template segment and optional following placeholder from the current 
 content_message_format :: proc(generation: ^Content_Generation, id: Content_Message_Id, arguments: []Content_Format_Argument, destination: []u8, locale := "en-US") -> (: string, : Content_Message_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L531)
 
 Format into caller-owned storage only on success; failed calls preserve its bytes.
 
@@ -491,7 +491,7 @@ Format into caller-owned storage only on success; failed calls preserve its byte
 content_message_identity :: proc(id: Content_Message_Id) -> (: Content_Required_Message, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L256)
 
 Resolve an ID to its required key and stable cache ordinal, not its database row.
 
@@ -503,7 +503,7 @@ Resolve an ID to its required key and stable cache ordinal, not its database row
 content_message_kind_matches_value :: proc(kind: Content_Argument_Kind, value: Content_Message_Value) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L413)
 
 Enforce exact wire-kind compatibility before deeper value-specific checks.
 
@@ -515,7 +515,7 @@ Enforce exact wire-kind compatibility before deeper value-specific checks.
 content_message_locale_index :: proc(generation: ^Content_Generation, locale: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L298)
 
 Locate an exact admitted locale without language detection or fallback.
 
@@ -527,7 +527,7 @@ Locate an exact admitted locale without language detection or fallback.
 content_message_lookup :: proc(generation: ^Content_Generation, id: Content_Message_Id, locale := "en-US") -> (: Content_Message_View, : Content_Message_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L268)
 
 Borrow one exact ID/key translation from a complete sealed generation.
 
@@ -539,7 +539,7 @@ Borrow one exact ID/key translation from a complete sealed generation.
 content_message_placeholder :: proc(template: string, opening: int) -> Content_Placeholder {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L343)
 
 Parse one simple placeholder; escaped and nested braces are intentionally invalid.
 
@@ -551,7 +551,7 @@ Parse one simple placeholder; escaped and nested braces are intentionally invali
 content_message_signature :: proc(id: Content_Message_Id) -> Content_Message_Signature {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L241)
 
 Freeze native argument names and wire kinds independently of translated prose.
 
@@ -563,7 +563,7 @@ Freeze native argument names and wire kinds independently of translated prose.
 content_message_substitution :: proc(name: string, arguments: []Content_Format_Argument, storage: []u8) -> (: string, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L437)
 
 Resolve a named caller value; absent or unknown substitutions remain errors.
 
@@ -575,7 +575,7 @@ Resolve a named caller value; absent or unknown substitutions remain errors.
 content_message_translation :: proc(generation: ^Content_Generation, message: ^Content_Message, index, locale_index: int, ordinal: int) -> (: Content_Message_View, : Content_Message_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L310)
 
 Resolve a translation by admitted row references and preserve the native ordinal.
 
@@ -587,7 +587,7 @@ Resolve a translation by admitted row references and preserve the native ordinal
 content_message_validate_arguments :: proc(generation: ^Content_Generation, message: ^Content_Message, arguments: []Content_Format_Argument) -> Content_Message_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L360)
 
 Check caller names and types against the generation-owned declared signature.
 
@@ -599,7 +599,7 @@ Check caller names and types against the generation-owned declared signature.
 content_message_validate_value :: proc(kind: Content_Argument_Kind, value: Content_Message_Value) -> Content_Message_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L390)
 
 Enforce wire widths, bounded UTF-8 text, nonnegative counts, and finite FPS.
 
@@ -611,7 +611,7 @@ Enforce wire widths, bounded UTF-8 text, nonnegative counts, and finite FPS.
 content_message_value_text :: proc(value: Content_Message_Value, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L425)
 
 Render one already validated value into bounded scratch without an allocator.
 
@@ -623,7 +623,7 @@ Render one already validated value into bounded scratch without an allocator.
 resolve_animation_content_specification :: proc(generation: ^Content_Generation, subject: uuid.Identifier, runtime_generation: u64, previous: ^Animation_Content_Specification, output: ^Animation_Content_Specification) -> Animation_Content_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L90)
 
 Resolve one initial specification without retaining any generation-owned pointer.
 
@@ -637,7 +637,7 @@ Resolve one initial specification without retaining any generation-owned pointer
 Animation_Content_Specification :: struct {application_locale: [35]u8, application_locale_length: u16, edition_id: [64]u8, edition_id_length: u16, edition_name: [256]u8, edition_name_length: u16, edition_text_language: [35]u8, edition_text_language_length: u16, selection_revision: u64, animation_identity: uuid.Identifier, content_generation_identity: u64, runtime_generation_identity: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/specification.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/specification.odin#L6)
 
 Fixed copy-out ABI; lengths count UTF-8 bytes without terminators.
 
@@ -649,7 +649,7 @@ Fixed copy-out ABI; lengths count UTF-8 bytes without terminators.
 Catalog_Record :: struct {stable_id: uuid.Identifier, parent_stable_id: uuid.Identifier, has_parent: bool, node_kind: Catalog_Node_Kind, sibling_order: i32, catalog_order: i32, display_name: Content_Text_Ref, implementation_path: Content_Text_Ref}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L46)
 
 Compact catalogue record stored in an arena-backed materialized generation.
 
@@ -661,7 +661,7 @@ Compact catalogue record stored in an arena-backed materialized generation.
 Content_Argument :: struct {name: Content_Text_Ref, kind: Content_Argument_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L38)
 
 Named argument with an admitted wire kind and no borrowed string pointer.
 
@@ -673,7 +673,7 @@ Named argument with an admitted wire kind and no borrowed string pointer.
 Content_Availability :: struct {subject_index: u16, locale_index: u16, edition_index: u16, is_default: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L66)
 
 Available edition for an invocable subject, including the reserved null UUID.
 
@@ -685,7 +685,7 @@ Available edition for an invocable subject, including the reserved null UUID.
 Content_Control_Result :: struct {status: Search_Query_Status, index_generation: u64, cleanup_failed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L139)
 
 Worker-to-coordinator acknowledgement for one catalogue transaction command.
 
@@ -697,7 +697,7 @@ Worker-to-coordinator acknowledgement for one catalogue transaction command.
 Content_Edition :: struct {id: Content_Text_Ref, name: Content_Text_Ref, language: Content_Text_Ref, description: Content_Text_Ref}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L58)
 
 Ordinary edition metadata for translated and original authored content alike.
 
@@ -709,7 +709,7 @@ Ordinary edition metadata for translated and original authored content alike.
 Content_Format_Argument :: struct {name: string, value: Content_Message_Value}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L207)
 
 Caller-owned named value; text is borrowed only for the duration of formatting.
 
@@ -721,7 +721,7 @@ Caller-owned named value; text is borrowed only for the duration of formatting.
 Content_Generation :: struct {arena_owner: storage_pkg.Arena_Owner, text_builder: storage_pkg.Bounded_Byte_Builder, text_bytes: []u8, generation: u64, record_count: u16, records: [CATALOG_RECORD_CAPACITY]Catalog_Record, data: Content_Records, initialized: bool, sealed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L74)
 
 Stable owner for one bounded, sealed complete content dataset and catalogue projection.
 The initialized arena owner must not be copied or moved.
@@ -734,7 +734,7 @@ The initialized arena owner must not be copied or moved.
 Content_Locale :: struct {tag: Content_Text_Ref, is_default: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L23)
 
 Locale identity and authored default, independent of edition text language.
 
@@ -746,7 +746,7 @@ Locale identity and authored default, independent of edition text language.
 Content_Message :: struct {native_id: u16, key: Content_Text_Ref, developer_context: Content_Text_Ref, argument_count: u8, arguments: [2]Content_Argument}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L29)
 
 Stable UI identity and its bounded, ordinal-preserving signature.
 
@@ -758,7 +758,7 @@ Stable UI identity and its bounded, ordinal-preserving signature.
 Content_Message_Expand_State :: struct {arguments: []Content_Format_Argument, destination: []u8, count: ^int, seen: ^[2]bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L227)
 
 Shared mutable state for one transactional template expansion pass.
 
@@ -770,7 +770,7 @@ Shared mutable state for one transactional template expansion pass.
 Content_Message_Signature :: struct {name: string, kind: Content_Argument_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L235)
 
 Current native consumer signature; an empty name denotes a static message.
 
@@ -782,7 +782,7 @@ Current native consumer signature; an empty name denotes a static message.
 Content_Message_View :: struct {message: ^Content_Message, template: string, ordinal: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L213)
 
 Generation-borrowed lookup result; never retain it past generation retirement.
 
@@ -794,7 +794,7 @@ Generation-borrowed lookup result; never retain it past generation retirement.
 Content_Name :: struct {locale_index: u16, record_index: u16, display_name: Content_Text_Ref}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L51)
 
 Locale-scoped catalogue name resolved against a stable topology row.
 
@@ -806,7 +806,7 @@ Locale-scoped catalogue name resolved against a stable topology row.
 Content_Placeholder :: struct {name: string, next: int, closed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L220)
 
 Bounded parser result shared by admission and defensive runtime formatting.
 
@@ -818,7 +818,7 @@ Bounded parser result shared by admission and defensive runtime formatting.
 Content_Records :: struct {locale_count: u16, locales: [CONTENT_LOCALE_CAPACITY]Content_Locale, message_count: u16, messages: [CONTENT_MESSAGE_CAPACITY]Content_Message, argument_count: u16, translation_count: u16, translations: [CONTENT_TRANSLATION_CAPACITY]Content_Translation, subject_count: u16, subjects: [CONTENT_SUBJECT_CAPACITY]uuid.Identifier, name_count: u16, names: [CONTENT_NAME_CAPACITY]Content_Name, edition_count: u16, editions: [CONTENT_EDITION_CAPACITY]Content_Edition, availability_count: u16, availability: [CONTENT_AVAILABILITY_CAPACITY]Content_Availability, projection_count: u16, projections: [CATALOG_RECORD_CAPACITY]Content_Search_Projection, complete: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L86)
 
 Fixed-capacity native projections sharing the generation's packed text owner.
 
@@ -830,7 +830,7 @@ Fixed-capacity native projections sharing the generation's packed text owner.
 Content_Required_Message :: struct {native_id: u16, key: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/messages.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/messages.odin#L99)
 
 One native ID/key identity shared by admission and runtime lookup.
 
@@ -842,7 +842,7 @@ One native ID/key identity shared by admission and runtime lookup.
 Content_Search_Projection :: struct {projection_id: u32, record_index: u16, locale_index: u16, edition_index: u16, display_name: Content_Text_Ref, hierarchy_path: Content_Text_Ref, semantic_text: Content_Text_Ref, aliases: Content_Text_Ref}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L74)
 
 Search-facing facts admitted with names and availability, not independently.
 
@@ -854,7 +854,7 @@ Search-facing facts admitted with names and availability, not independently.
 Content_Service :: struct {requests: chan.Chan(Content_Worker_Request), results: chan.Chan(Search_Query_Result), control_results: chan.Chan(Content_Control_Result), worker: ^thread.Thread, backing: []byte, allocator_state: tlsf.Allocator, synchronized_allocator: mem.Mutex_Allocator, database_path_length: u16, database_path: [CATALOG_DATABASE_PATH_CAPACITY]u8, expected_fingerprint: [SEARCH_FINGERPRINT_BYTE_COUNT]u8, index_generation: u64, active_generation: ^Content_Generation, staged_generation: ^Content_Generation, candidate_state: Content_Candidate_State, running: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L180)
 
 Coordinator storage for one worker and its two stable complete content generations.
 
@@ -866,7 +866,7 @@ Coordinator storage for one worker and its two stable complete content generatio
 Content_Text_Ref :: struct {offset: u32, length: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L40)
 
 Bounded offset/length view into one immutable generation's packed text bytes.
 
@@ -878,7 +878,7 @@ Bounded offset/length view into one immutable generation's packed text bytes.
 Content_Translation :: struct {locale_index: u16, message_index: u16, template: Content_Text_Ref}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/records.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/records.odin#L44)
 
 Locale-specific template resolved against one admitted message.
 
@@ -890,7 +890,7 @@ Locale-specific template resolved against one admitted message.
 Content_Worker_Request :: struct {kind: Content_Worker_Request_Kind, query: Search_Query_Request, database_path_length: u16, database_path: [CATALOG_DATABASE_PATH_CAPACITY]u8, expected_fingerprint: [SEARCH_FINGERPRINT_BYTE_COUNT]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L156)
 
 Worker control envelope kept pointer-free for channel transfer.
 
@@ -902,7 +902,7 @@ Worker control envelope kept pointer-free for channel transfer.
 Search_Document_Id :: struct {bytes: [SEARCH_DOCUMENT_ID_BYTE_COUNT]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L93)
 
 Stable source-local identity for one searchable document.
 
@@ -914,7 +914,7 @@ Stable source-local identity for one searchable document.
 Search_Document_Key :: struct {source_namespace: Search_Source_Namespace, document_id: Search_Document_Id}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L98)
 
 Source-aware identity resolved by the display only after result acceptance.
 
@@ -926,7 +926,7 @@ Source-aware identity resolved by the display only after result acceptance.
 Search_Query_Request :: struct {generation: u64, result_offset: u32, query_length: u16, query_bytes: [SEARCH_QUERY_BYTE_CAPACITY]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L104)
 
 Bounded display-to-worker query value with no borrowed storage.
 
@@ -938,6 +938,6 @@ Bounded display-to-worker query value with no borrowed storage.
 Search_Query_Result :: struct {generation: u64, index_generation: u64, status: Search_Query_Status, total_match_count: u32, result_offset: u32, returned_count: u16, more_available: bool, document_keys: [SEARCH_RESULT_WINDOW_CAPACITY]Search_Document_Key, suggestion_length: u16, suggestion_bytes: [SEARCH_QUERY_BYTE_CAPACITY]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/content/model.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/model.odin#L125)
 
 Bounded worker-to-display result window with no cross-thread pointers.

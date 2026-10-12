@@ -2,12 +2,12 @@
 
 # Odin Package `viewscenario`
 
-Source: [`src/view/scenario`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario)
+Source: [`src/view/scenario`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario)
 
 ## Source Files
 
-- [`src/view/scenario/favorites.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin)
-- [`src/view/scenario/scenario_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin)
+- [`src/view/scenario/favorites.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin)
+- [`src/view/scenario/scenario_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/view/scenario`](https://github.com/derekshoneycutt/Euclid/blob/8d5
 SCENARIO_KEY_NAMES :: [?]Scenario_Key_Name{{"escape", .Escape}, {"enter", .Enter}, {"space", .Space}, {"tab", .Tab}, {"backspace", .Backspace}, {"delete", .Delete}, {"left", .Left}, {"right", .Right}, {"up", .Up}, {"down", .Down}, {"home", .Home}, {"end", .End}, {"page_up", .Page_Up}, {"page_down", .Page_Down}, {"f10", .F10}, {"menu", .Menu}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L81)
 
 Supported deterministic portable keys.
 
@@ -33,7 +33,7 @@ Supported deterministic portable keys.
 Scenario_Ui_Mutation_Kind :: enum u8 {None, View_Scroll, Splitters}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L38)
 
 Deferred display mutation applied before the next frame's UI geometry is prepared.
 
@@ -47,7 +47,7 @@ Deferred display mutation applied before the next frame's UI geometry is prepare
 scenario_add_arena_diagnostics :: proc(snapshot: ^evidence_allocation.Arena_Snapshot, diagnostics: storage.Arena_Owner_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L622)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L622)
 
 Aggregate one owner diagnostic into a fixed scenario arena sample.
 
@@ -59,7 +59,7 @@ Aggregate one owner diagnostic into a fixed scenario arena sample.
 scenario_animation_name_matches :: proc(animation: ^bridgemodel.Euclid_Julia_Animation_Interface, name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L869)
 
 Match an exact display name or one direct-parent-qualified display path.
 
@@ -71,7 +71,7 @@ Match an exact display name or one direct-parent-qualified display path.
 scenario_arena_domain_sample :: proc(state: ^core.Euclid_General_State, name: string) -> (: Scenario_Arena_Sample, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L639)
 
 Resolve and sample one named arena domain at the display synchronization point.
 
@@ -83,7 +83,7 @@ Resolve and sample one named arena domain at the display synchronization point.
 scenario_arena_snapshot :: proc(state: ^core.Euclid_General_State, kind: evidence_allocation.Arena_Domain_Kind) -> evidence_allocation.Arena_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L600)
 
 Evaluate one allocation-domain scenario command.
 
@@ -95,7 +95,7 @@ Evaluate one allocation-domain scenario command.
 scenario_arm_reload_failure :: proc(state: ^core.Euclid_General_State, command: ^scenario.Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L326)
 
 Arm one validated scenario-only failure for the next runtime reload.
 
@@ -107,7 +107,7 @@ Arm one validated scenario-only failure for the next runtime reload.
 scenario_assert_favorites :: proc(runtime: ^Scenario_Runtime, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L374)
 
 Dispatch explicit local tree, playback, capacity and retained-failure assertions.
 
@@ -119,7 +119,7 @@ Dispatch explicit local tree, playback, capacity and retained-failure assertions
 scenario_favorite_control :: proc(runtime: ^Scenario_Runtime, operation: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L72)
 
 Route star focus and pointer gestures through the existing UI owners.
 
@@ -131,7 +131,7 @@ Route star focus and pointer gestures through the existing UI owners.
 scenario_favorites_capacity :: proc(runtime: ^Scenario_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L236)
 
 Prove every eligible canonical animation fits the projection, motion and semantic registry.
 
@@ -143,7 +143,7 @@ Prove every eligible canonical animation fits the projection, motion and semanti
 scenario_favorites_expand_all :: proc(runtime: ^Scenario_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L207)
 
 Expand all existing branches through the tree owner for maximum-row acceptance.
 
@@ -155,7 +155,7 @@ Expand all existing branches through the tree owner for maximum-row acceptance.
 scenario_favorites_item :: proc(runtime: ^Scenario_Runtime, address: string) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L98)
 
 Resolve canonical and Favorites occurrences separately using current stable identities.
 
@@ -167,7 +167,7 @@ Resolve canonical and Favorites occurrences separately using current stable iden
 scenario_favorites_order :: proc(runtime: ^Scenario_Runtime, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L274)
 
 Require exact ordered Favorites membership by unambiguous canonical animation names.
 
@@ -179,7 +179,7 @@ Require exact ordered Favorites membership by unambiguous canonical animation na
 scenario_favorites_placement_assertion :: proc(runtime: ^Scenario_Runtime, operation, argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L305)
 
 Check placement selection, disclosure and visibility against the published tree.
 
@@ -191,7 +191,7 @@ Check placement selection, disclosure and visibility against the published tree.
 scenario_favorites_playback :: proc(runtime: ^Scenario_Runtime, operation, argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L336)
 
 Remember or require an unchanged playback generation across placement removal.
 
@@ -203,7 +203,7 @@ Remember or require an unchanged playback generation across placement removal.
 scenario_favorites_pointer :: proc(runtime: ^Scenario_Runtime, bounds: geometry.Rectangle, operation: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L51)
 
 Queue a control-addressed pointer sample for the next ordinary display frame.
 
@@ -215,7 +215,7 @@ Queue a control-addressed pointer sample for the next ordinary display frame.
 scenario_favorites_remember_placement :: proc(runtime: ^Scenario_Runtime, operation, argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L290)
 
 Check placement identity, disclosure and visibility against the published tree.
 
@@ -227,7 +227,7 @@ Check placement identity, disclosure and visibility against the published tree.
 scenario_favorites_save_feedback :: proc(runtime: ^Scenario_Runtime, recovered: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L355)
 
 Require truthful retained-failure feedback or its successful acknowledgement.
 
@@ -239,7 +239,7 @@ Require truthful retained-failure feedback or its successful acknowledgement.
 scenario_favorites_split :: proc(text: string) -> (: string, : string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L23)
 
 Split a bounded operation or placement address without allocating.
 
@@ -251,7 +251,7 @@ Split a bounded operation or placement address without allocating.
 scenario_find_animation :: proc(interface: ^bridgemodel.Euclid_Julia_Interface, name: string) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L885)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L885)
 
 Find one registered animation by exact or parent-qualified name without allocation.
 
@@ -263,7 +263,7 @@ Find one registered animation by exact or parent-qualified name without allocati
 scenario_issue_allocation_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L651)
 
 Evaluate one allocation-domain scenario command.
 
@@ -275,7 +275,7 @@ Evaluate one allocation-domain scenario command.
 scenario_issue_capture_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L500)
 
 Route one screenshot or GIF command through display-owned capture state.
 
@@ -287,7 +287,7 @@ Route one screenshot or GIF command through display-owned capture state.
 scenario_issue_checkpoint_action :: proc(state: ^core.Euclid_General_State, identity: ^evidence_trace.Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L413)
 
 Store a display checkpoint and publish its retained evidence identity.
 
@@ -299,7 +299,7 @@ Store a display checkpoint and publish its retained evidence identity.
 scenario_issue_display_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L520)
 
 Route one display or capture command through display-owned state.
 
@@ -311,7 +311,7 @@ Route one display or capture command through display-owned state.
 scenario_issue_favorites_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L394)
 
 Dispatch the bounded Favorites acceptance vocabulary without exposing SQL or model mutation.
 
@@ -323,7 +323,7 @@ Dispatch the bounded Favorites acceptance vocabulary without exposing SQL or mod
 scenario_issue_generic_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L761)
 
 Route one generic scenario command through ordinary Euclid request state and APIs.
 
@@ -335,7 +335,7 @@ Route one generic scenario command through ordinary Euclid request state and API
 scenario_issue_julia_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L383)
 
 Route one animation or Julia-service command through its ordinary owner API.
 
@@ -347,7 +347,7 @@ Route one animation or Julia-service command through its ordinary owner API.
 scenario_issue_key :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L256)
 
 Inject one supported portable key into ordinary next-frame input.
 
@@ -359,7 +359,7 @@ Inject one supported portable key into ordinary next-frame input.
 scenario_issue_library_search_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L465)
 
 Route one scenario search action through the display-owned search model.
 
@@ -371,7 +371,7 @@ Route one scenario search action through the display-owned search model.
 scenario_issue_particle_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L731)
 
 Queue one bounded scenario dust request for the next particle step.
 
@@ -383,7 +383,7 @@ Queue one bounded scenario dust request for the next particle step.
 scenario_issue_settings_action :: proc(state: ^core.Euclid_General_State, command: ^scenario.Command) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L558)
 
 Route typed setting edits through control policy and assertions through preference intent.
 
@@ -395,7 +395,7 @@ Route typed setting edits through control policy and assertions through preferen
 scenario_issue_simulation_policy_action :: proc(state: ^core.Euclid_General_State, command: ^scenario.Command) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L452)
 
 Apply one display-owned simulation or animation policy command.
 
@@ -407,7 +407,7 @@ Apply one display-owned simulation or animation policy command.
 scenario_issue_terminal_text :: proc(runtime: ^Scenario_Runtime, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L233)
 
 Inject one complete UTF-8 text action into ordinary next-frame input.
 
@@ -419,7 +419,7 @@ Inject one complete UTF-8 text action into ordinary next-frame input.
 scenario_issue_view_content :: proc(state: ^core.Euclid_General_State, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L359)
 
 Submit one scenario presentation override through the Julia-owner ingress path.
 
@@ -431,7 +431,7 @@ Submit one scenario presentation override through the Julia-owner ingress path.
 scenario_issue_viewport_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L427)
 
 Queue one validated viewport mutation for the next pre-geometry frame boundary.
 
@@ -443,7 +443,7 @@ Queue one validated viewport mutation for the next pre-geometry frame boundary.
 scenario_library_apply :: proc(runtime: ^Scenario_Runtime, item: ^viewmodel.Ui_Tree_Item, operation: string, clip: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L169)
 
 Apply an admitted semantic tree action while preserving occurrence-specific keyboard focus.
 
@@ -455,7 +455,7 @@ Apply an admitted semantic tree action while preserving occurrence-specific keyb
 scenario_library_placement :: proc(runtime: ^Scenario_Runtime, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L131)
 
 Address a published tree occurrence; hidden or disabled rows reject actions.
 
@@ -467,7 +467,7 @@ Address a published tree occurrence; hidden or disabled rows reject actions.
 scenario_pointer_frame :: proc(runtime: ^Scenario_Runtime, frame: input.Input_Frame) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L33)
 
 Override only scenario-authored pointer facts through the ordinary UI input path.
 
@@ -479,7 +479,7 @@ Override only scenario-authored pointer facts through the ordinary UI input path
 scenario_queue_dust_emission :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L705)
 
 Queue one validated deterministic dust emission for the particle worker.
 
@@ -491,7 +491,7 @@ Queue one validated deterministic dust emission for the particle worker.
 scenario_record_allocation_evidence :: proc(runtime: ^Scenario_Runtime, event_kind: evidence_trace.Kind, domain_kind: evidence_allocation.Arena_Domain_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L684)
 
 Record the outcome of one named arena checkpoint operation.
 
@@ -503,7 +503,7 @@ Record the outcome of one named arena checkpoint operation.
 scenario_record_issued_action :: proc(runtime: ^Scenario_Runtime, command: ^scenario.Command, identity: evidence_trace.Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L791)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L791)
 
 Record one accepted scenario action under its final correlation identity.
 
@@ -515,7 +515,7 @@ Record one accepted scenario action under its final correlation identity.
 scenario_runtime_after_present :: proc(runtime: ^Scenario_Runtime, sink: capture.Sink) -> capture.Checkpoint_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L292)
 
 Fulfill pending capture work after the display has presented a complete frame.
 
@@ -527,7 +527,7 @@ Fulfill pending capture work after the display has presented a complete frame.
 scenario_runtime_apply_pending_ui :: proc(runtime: ^Scenario_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L573)
 
 Consume one accepted viewport mutation before authoritative UI geometry is built.
 
@@ -539,7 +539,7 @@ Consume one accepted viewport mutation before authoritative UI geometry is built
 scenario_runtime_capture_screenshot :: proc(user_data: rawptr, checkpoint: capture.Checkpoint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L828)
 
 Materialize one requested screenshot after a complete frame presentation.
 
@@ -551,7 +551,7 @@ Materialize one requested screenshot after a complete frame presentation.
 scenario_runtime_finished :: proc(runtime: ^Scenario_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L855)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L855)
 
 Report whether the scenario reached any terminal outcome.
 
@@ -563,7 +563,7 @@ Report whether the scenario reached any terminal outcome.
 scenario_runtime_init :: proc(runtime: ^Scenario_Runtime, state: ^core.Euclid_General_State, program: scenario.Program) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L113)
 
 Initialize one display-owned runtime from a validated fixed program.
 
@@ -575,7 +575,7 @@ Initialize one display-owned runtime from a validated fixed program.
 scenario_runtime_issue :: proc(user_data: rawptr, command: ^scenario.Command) -> scenario.Action_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L807)
 
 Route one generic scenario command through ordinary Euclid request state and APIs.
 
@@ -587,7 +587,7 @@ Route one generic scenario command through ordinary Euclid request state and API
 scenario_runtime_load_file :: proc(runtime: ^Scenario_Runtime, state: ^core.Euclid_General_State, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L91)
 
 Load and validate one bounded JSONL scenario before runtime execution.
 
@@ -599,7 +599,7 @@ Load and validate one bounded JSONL scenario before runtime execution.
 scenario_runtime_log_terminal :: proc(runtime: ^Scenario_Runtime, status: scenario.Run_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L128)
 
 Emit one operational record for a terminal scenario outcome.
 
@@ -611,7 +611,7 @@ Emit one operational record for a terminal scenario outcome.
 scenario_runtime_record_terminal :: proc(runtime: ^Scenario_Runtime, status: scenario.Run_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L151)
 
 Record one terminal scenario outcome and its stable failure reason.
 
@@ -623,7 +623,7 @@ Record one terminal scenario outcome and its stable failure reason.
 scenario_runtime_succeeded :: proc(runtime: ^Scenario_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L864)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L864)
 
 Report whether the scenario completed with authoritative success.
 
@@ -635,7 +635,7 @@ Report whether the scenario completed with authoritative success.
 scenario_runtime_update :: proc(runtime: ^Scenario_Runtime, now_ns: u64, input_runtime: ^input.Input_Runtime = nil) -> scenario.Run_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L193)
 
 Advance a scenario using an explicit monotonic timestamp for deterministic tests.
 
@@ -647,7 +647,7 @@ Advance a scenario using an explicit monotonic timestamp for deterministic tests
 scenario_runtime_update_current :: proc(runtime: ^Scenario_Runtime, input_runtime: ^input.Input_Runtime) -> scenario.Run_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L186)
 
 Advance the display scenario using its owner's current monotonic clock.
 
@@ -659,7 +659,7 @@ Advance the display scenario using its owner's current monotonic clock.
 scenario_select_animation :: proc(state: ^core.Euclid_General_State, command: ^scenario.Command, identity: ^evidence_trace.Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L344)
 
 Select one named animation and retain its next generation identity.
 
@@ -671,7 +671,7 @@ Select one named animation and retain its next generation identity.
 scenario_terminal_contains :: proc(state: ^core.Euclid_General_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L281)
 
 Report whether retained Terminal cells contain one requested text fragment.
 
@@ -683,7 +683,7 @@ Report whether retained Terminal cells contain one requested text fragment.
 scenario_terminal_input_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L224)
 
 Report whether the Terminal can admit local or foreground-session input.
 
@@ -697,7 +697,7 @@ Report whether the Terminal can admit local or foreground-session input.
 Scenario_Arena_Sample :: struct {kind: evidence_allocation.Arena_Domain_Kind, snapshot: evidence_allocation.Arena_Snapshot}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L72)
 
 Resolved owner-domain identity and its synchronized arena diagnostics.
 
@@ -709,7 +709,7 @@ Resolved owner-domain identity and its synchronized arena diagnostics.
 Scenario_Favorites_Memory :: struct {placement: uuid.Identifier, playback: uuid.Identifier, animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/favorites.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/favorites.odin#L16)
 
 One bounded placement baseline for remove/reappend acceptance.
 
@@ -721,7 +721,7 @@ One bounded placement baseline for remove/reappend acceptance.
 Scenario_Key_Name :: struct {name: string, key: input.Input_Key}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L78)
 
 Stable scenario spelling paired with one portable input key.
 
@@ -733,6 +733,6 @@ Stable scenario spelling paired with one portable input key.
 Scenario_Runtime :: struct {runner: scenario.Runner, capture: capture.Coordinator, state: ^core.Euclid_General_State, input_runtime: ^input.Input_Runtime, framebuffer_operations: capturemodel.Framebuffer_Capture_Operations, next_action_id: u64, presented_frame: u64, shutdown_requested: bool, terminal_recorded: bool, terminal_reason: artifact.Reason, pending_ui_mutation: Scenario_Ui_Mutation, pointer_override: bool, pointer_position: geometry.Vector2, pointer_down: bool, pointer_pressed: bool, pointer_released: bool, favorites_memory: Scenario_Favorites_Memory}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/scenario/scenario_runtime.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/scenario/scenario_runtime.odin#L51)
 
 Display-owned coordinator connecting the generic runner to Euclid actions.

@@ -2,11 +2,11 @@
 
 # Odin Package `viewterminalmodel`
 
-Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model)
+Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model)
 
 ## Source Files
 
-- [`src/view/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin)
+- [`src/view/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/bl
 Shell_Launch_Phase :: enum u8 {Inactive, Running, Closing}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L107)
 
 Shell_Launch_Phase tracks one foreground shell submission.
 
@@ -32,7 +32,7 @@ Shell_Launch_Phase tracks one foreground shell submission.
 Terminal_Graphics_Lifecycle_Proc :: proc(user_data: rawptr, pool: ^taskpool.Task_Pool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L28)
 
 Terminal_Graphics_Lifecycle_Proc releases display-owned graphics session resources.
 
@@ -44,7 +44,7 @@ Terminal_Graphics_Lifecycle_Proc releases display-owned graphics session resourc
 shell_runtime_close_begin :: proc(runtime: ^Shell_Runtime, now_ns: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L137)
 
 Begin bounded close for the current shell generation without blocking its owner.
 
@@ -56,7 +56,7 @@ Begin bounded close for the current shell generation without blocking its owner.
 shell_runtime_close_finished :: proc(runtime: ^Shell_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L129)
 
 Report whether one bounded shell close no longer owns an active backend operation.
 
@@ -68,7 +68,7 @@ Report whether one bounded shell close no longer owns an active backend operatio
 shell_terminfo_directory :: proc(runtime: ^Shell_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L174)
 
 shell_terminfo_directory returns the packaged terminfo directory captured at startup.
 
@@ -80,7 +80,7 @@ shell_terminfo_directory returns the packaged terminfo directory captured at sta
 shell_working_directory :: proc(runtime: ^Shell_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L165)
 
 shell_working_directory returns the absolute cwd snapshot owned by the shell runtime.
 
@@ -94,7 +94,7 @@ shell_working_directory returns the absolute cwd snapshot owned by the shell run
 Shell_Runtime :: struct {backend: termsession.Native_Terminal_Backend, session: termsession.Terminal_Session_Manager, cleanup: termsession.Process_Cleanup_Registry, close: termsession.Terminal_Process_Close_Coordinator, phase: Shell_Launch_Phase, request_id: protocol.Request_Id, operation_id: termsession.Terminal_Session_Operation_Id, working_directory: [termsession.PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES]u8, working_directory_byte_count: int, terminfo_directory: [termsession.PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES]u8, terminfo_directory_byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L114)
 
 Shell_Runtime owns the native shell service and one bounded foreground transaction.
 
@@ -106,7 +106,7 @@ Shell_Runtime owns the native shell service and one bounded foreground transacti
 Terminal_State :: struct {animation_generation: u64, allocator: runtime.Allocator, initialized: bool, history_storage: termhist.Termhist_State, history: ^termhist.Termhist_State, output_grid: termgrid.Grid, output_alternate_grid: termgrid.Grid, output_scrollback: termgrid.Scrollback, output_interpreter: termemulator.Interpreter, hyperlink_registry: ^termhyperlink.Hyperlink_Registry, clipboard_actions: ^termclipboard.Clipboard_Action_Queue, shell_integration: ^termshellintegration.Shell_Integration_State, raster_renderer: termattachment.Raster_Renderer, output_producer: termmodel.Terminal_Producer, geometry: protocol.Terminal_Geometry, julia_geometry_generation: u64, dimension_limits: protocol.Terminal_Dimension_Limits, rejected_geometry_count: u64, output_checkpoint: ^termgrid.Display_Checkpoint, synchronized_output: ^termemulator.Synchronized_Output_State, scroll_offset_y: f32, scroll_content_height: f32, view_selection_anchor: Terminal_View_Position, view_selection_head: Terminal_View_Position, hyperlink_pressed: termmodel.Hyperlink_Handle, banner_ready: bool, julia_session_ready: bool, julia_session_start_sent: bool, awaiting_eval: bool, collecting_continuation: bool, input_mode: protocol.Evaluation_Mode, input_mode_backup: protocol.Evaluation_Mode, output_checkpoint_started: bool, output_started: bool, julia_capabilities_observed: bool, view_selection_active: bool, view_selection_dragging: bool, completion_result_received: bool, completion_request_scheduled: bool, pending_eval_storage: []u8, pending_eval_source: string, next_eval_request_id: protocol.Request_Id, pending_eval_request_id: protocol.Request_Id, interactive_input_request_id: protocol.Request_Id, interactive_input_dropped_event_count: u64, next_completion_request_id: protocol.Request_Id, pending_completion_request_id: protocol.Request_Id, pending_completion_cursor: int, pending_completion_storage: []u8, pending_completion_source: string, completion_request_due: f64, completion_preview_start: int, completion_preview_end: int, completion_preview_storage: []u8, completion_preview_insertion: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L32)
 
 Terminal_State owns the display-thread terminal runtime for one animation generation.
 
@@ -118,7 +118,7 @@ Terminal_State owns the display-thread terminal runtime for one animation genera
 Terminal_Tick_Publisher :: struct {animation_generation: u64, stream_generation: u64, interval_steps: u64, next_sequence: u64, accumulated_steps: u64, accumulated_first_tick: u64, accumulated_last_tick: u64, acknowledgement: protocol.Tick_Stream_Configuration_Acknowledged, pulse: protocol.Tick_Pulse, active: bool, acknowledgement_pending: bool, pulse_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L91)
 
 Terminal_Tick_Publisher owns one generation-scoped bounded tick stream.
 
@@ -130,6 +130,6 @@ Terminal_Tick_Publisher owns one generation-scoped bounded tick stream.
 Terminal_View_Position :: struct {line: int, byte_offset: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/model/model.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/model/model.odin#L22)
 
 Terminal_View_Position identifies one rendered cell by line and byte offset.

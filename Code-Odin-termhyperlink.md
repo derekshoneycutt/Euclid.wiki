@@ -2,11 +2,11 @@
 
 # Odin Package `termhyperlink`
 
-Source: [`src/terminal/hyperlink`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink)
+Source: [`src/terminal/hyperlink`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink)
 
 ## Source Files
 
-- [`src/terminal/hyperlink/hyperlink.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin)
+- [`src/terminal/hyperlink/hyperlink.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/hyperlink`](https://github.com/derekshoneycutt/Euclid/blo
 Hyperlink_Scheme :: enum u8 {Http, Https, Mailto, File}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L12)
 
 URI schemes accepted for user-initiated terminal hyperlink activation.
 
@@ -32,7 +32,7 @@ URI schemes accepted for user-initiated terminal hyperlink activation.
 ascii_is_hex_digit :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L246)
 
 Return whether one ASCII byte is a hexadecimal digit.
 
@@ -44,7 +44,7 @@ Return whether one ASCII byte is a hexadecimal digit.
 hyperlink_authority_end :: proc(bytes: []u8, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L121)
 
 Return the end of an authority component beginning after `//`.
 
@@ -56,7 +56,7 @@ Return the end of an authority component beginning after `//`.
 hyperlink_file_path_canonical :: proc(bytes: []u8, start: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L142)
 
 Reject file paths containing decoded dot segments or encoded separators.
 
@@ -68,7 +68,7 @@ Reject file paths containing decoded dot segments or encoded separators.
 hyperlink_hex_value :: proc(byte: u8) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L131)
 
 Decode one ASCII hexadecimal digit; callers validate the input first.
 
@@ -80,7 +80,7 @@ Decode one ASCII hexadecimal digit; callers validate the input first.
 hyperlink_parameters_valid :: proc(parameters: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L203)
 
 Accept empty OSC 8 parameters or one bounded `id=` parameter.
 
@@ -92,7 +92,7 @@ Accept empty OSC 8 parameters or one bounded `id=` parameter.
 hyperlink_registry_admit :: proc(registry: ^Hyperlink_Registry, uri: string) -> (: termmodel.Hyperlink_Handle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L252)
 
 Return the stable handle for one admitted URI, reusing an exact existing entry.
 
@@ -104,7 +104,7 @@ Return the stable handle for one admitted URI, reusing an exact existing entry.
 hyperlink_registry_cstring :: proc(registry: ^Hyperlink_Registry, handle: termmodel.Hyperlink_Handle) -> (: cstring, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L306)
 
 Borrow the NUL-terminated URI named by one current registry handle.
 
@@ -116,7 +116,7 @@ Borrow the NUL-terminated URI named by one current registry handle.
 hyperlink_registry_destroy :: proc(registry: ^Hyperlink_Registry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L75)
 
 Release registry storage and invalidate every issued handle.
 
@@ -128,7 +128,7 @@ Release registry storage and invalidate every issued handle.
 hyperlink_registry_init :: proc(registry: ^Hyperlink_Registry, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L60)
 
 Allocate fixed hyperlink entry storage for one terminal lifetime.
 
@@ -140,7 +140,7 @@ Allocate fixed hyperlink entry storage for one terminal lifetime.
 hyperlink_registry_note_activation :: proc(registry: ^Hyperlink_Registry, handle: termmodel.Hyperlink_Handle, accepted: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L323)
 
 Record one display-thread activation outcome without retaining user content.
 
@@ -152,7 +152,7 @@ Record one display-thread activation outcome without retaining user content.
 hyperlink_registry_uri :: proc(registry: ^Hyperlink_Registry, handle: termmodel.Hyperlink_Handle) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L289)
 
 Borrow the validated URI named by one current registry handle.
 
@@ -164,7 +164,7 @@ Borrow the validated URI named by one current registry handle.
 hyperlink_uri_byte_rejected :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L84)
 
 Report whether a byte begins an ASCII control or whitespace code point.
 
@@ -176,7 +176,7 @@ Report whether a byte begins an ASCII control or whitespace code point.
 hyperlink_uri_scheme :: proc(uri: string) -> (: Hyperlink_Uri_Parse, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L89)
 
 Decode one exact supported URI scheme prefix.
 
@@ -188,7 +188,7 @@ Decode one exact supported URI scheme prefix.
 hyperlink_uri_shape_valid :: proc(bytes: []u8, scheme: Hyperlink_Scheme, payload_start: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L173)
 
 Validate supported scheme-specific authority and path requirements.
 
@@ -200,7 +200,7 @@ Validate supported scheme-specific authority and path requirements.
 hyperlink_uri_valid :: proc(uri: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L221)
 
 Validate one bounded absolute URI before it enters retained terminal storage.
 
@@ -214,7 +214,7 @@ Validate one bounded absolute URI before it enters retained terminal storage.
 Hyperlink_Entry :: struct {uri: [HYPERLINK_URI_BYTE_CAPACITY]u8, uri_byte_count: int, generation: u16, scheme: Hyperlink_Scheme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L26)
 
 One validated URI retained without native resources.
 
@@ -226,7 +226,7 @@ One validated URI retained without native resources.
 Hyperlink_Registry :: struct {allocator: mem.Allocator, entries: []Hyperlink_Entry, count: int, candidate: [HYPERLINK_URI_BYTE_CAPACITY]u8, candidate_byte_count: int, acceptance_count: u64, rejection_count: u64, activation_count: u64, activation_rejection_count: u64, acceptance_by_scheme: [Hyperlink_Scheme]u64, activation_by_scheme: [Hyperlink_Scheme]u64, detected_pressed_hash: u64, detected_pressed_line: int, detected_pressed_start: int, detected_pressed_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L34)
 
 Terminal-owned bounded URI registry; admitted entries are never recycled.
 
@@ -238,6 +238,6 @@ Terminal-owned bounded URI registry; admitted entries are never recycled.
 Hyperlink_Uri_Parse :: struct {scheme: Hyperlink_Scheme, payload_start: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/hyperlink/hyperlink.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/hyperlink/hyperlink.odin#L20)
 
 Validated scheme and byte offset of one URI's scheme-specific payload.

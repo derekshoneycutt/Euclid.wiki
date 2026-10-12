@@ -35,7 +35,7 @@ test suites, so it is not a replacement for `check`.
 
 ## Runtime Scenarios
 
-Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/scenarios/).
+Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/).
 Use them when a behavioral claim crosses ordinary application boundaries—for example,
 when a request must be correlated with a later event, a frame must be captured after a
 state change, or shutdown evidence matters.
@@ -105,9 +105,9 @@ pass condition.
 The scenario runner enforces bounded command, source, line, payload, alias, wait, and
 event-retention limits. Query `evidence capabilities` and `evidence schema` for the
 current vocabulary and bounds. Keep scenarios focused on one behavioral claim, and use
-the checked-in [MIME presentation](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/scenarios/mime-presentation-acceptance.jsonl),
-[keyboard focus](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/scenarios/keyboard-focus-acceptance.jsonl), and
-[context menu](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/scenarios/context-menu-acceptance.jsonl) scenarios as
+the checked-in [MIME presentation](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/mime-presentation-acceptance.jsonl),
+[keyboard focus](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/keyboard-focus-acceptance.jsonl), and
+[context menu](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/context-menu-acceptance.jsonl) scenarios as
 examples of longer flows.
 
 For a successful result, inspect the bundle's `manifest.json` and require both

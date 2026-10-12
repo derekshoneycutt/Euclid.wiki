@@ -2,12 +2,12 @@
 
 # Odin Package `viewpresentation`
 
-Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation)
+Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation)
 
 ## Source Files
 
-- [`src/view/presentation/presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin)
-- [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin)
+- [`src/view/presentation/presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin)
+- [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob
 create_presentation_runtime :: proc() -> ^Presentation_Runtime {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L101)
 
 Allocate durable parser output storage that remains valid across display frames.
 
@@ -31,7 +31,7 @@ Allocate durable parser output storage that remains valid across display frames.
 destroy_presentation_runtime :: proc(runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L122)
 
 Release an idle presentation runtime after all shared-pool work has joined.
 
@@ -43,7 +43,7 @@ Release an idle presentation runtime after all shared-pool work has joined.
 presentation_admission_is_bounded_and_clears_visible_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L147)
 
 Verify admission retains only the newest message and clears published aliases.
 
@@ -55,7 +55,7 @@ Verify admission retains only the newest message and clears published aliases.
 presentation_admit :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, message: ^bridgemodel.Julia_Host_Egress, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L221)
 
 Retain only the newest current presentation and cancel superseded active work.
 
@@ -67,7 +67,7 @@ Retain only the newest current presentation and cancel superseded active work.
 presentation_cancel_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L464)
 
 Request cancellation exactly once while preserving ownership through join.
 
@@ -79,7 +79,7 @@ Request cancellation exactly once while preserving ownership through join.
 presentation_cancel_stale_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L454)
 
 Cooperatively cancel active work once a newer or invalid generation exists.
 
@@ -91,7 +91,7 @@ Cooperatively cancel active work once a newer or invalid generation exists.
 presentation_commit_joined :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L382)
 
 Commit one current joined result and publish semantics or the exact literal source.
 
@@ -103,7 +103,7 @@ Commit one current joined result and publish semantics or the exact literal sour
 presentation_content_is_current :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L442)
 
 Require the newest presentation and a quiescent current runtime generation.
 
@@ -115,7 +115,7 @@ Require the newest presentation and a quiescent current runtime generation.
 presentation_content_matches :: proc(state: ^core.Euclid_General_State, content: bridgemodel.View_Content_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L421)
 
 Match producer identities against the current display-owned runtime selection.
 
@@ -127,7 +127,7 @@ Match producer identities against the current display-owned runtime selection.
 presentation_lifecycle_change_cancels_stale_parse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L244)
 
 Verify a lifecycle generation change clears content and retires stale parse work.
 
@@ -139,7 +139,7 @@ Verify a lifecycle generation change clears content and retires stale parse work
 presentation_literal_staging_preserves_exact_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L127)
 
 Verify literal staging preserves embedded zero bytes for visible text.
 
@@ -151,7 +151,7 @@ Verify literal staging preserves embedded zero bytes for visible text.
 presentation_materialize :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, request: bridge.Presentation_Snapshot_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L407)
 
 Publish one current semantic document or exact literal fallback.
 
@@ -163,7 +163,7 @@ Publish one current semantic document or exact literal fallback.
 presentation_parse_key :: proc(content: presentation_model.Presented_Text, generation: u64) -> Presentation_Parse_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L135)
 
 Derive the parser key while retaining exact envelope bytes separately.
 
@@ -175,7 +175,7 @@ Derive the parser key while retaining exact envelope bytes separately.
 presentation_parse_miss_then_cache_hit_publishes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L174)
 
 Verify a miss publishes after poll/join and its exact repeat uses the cache.
 
@@ -187,7 +187,7 @@ Verify a miss publishes after poll/join and its exact repeat uses the cache.
 presentation_parse_task :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L340)
 
 Build one parser result without touching display-owned document-store state.
 
@@ -199,7 +199,7 @@ Build one parser result without touching display-owned document-store state.
 presentation_pending_matches_current :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L210)
 
 Report whether pre-completion lifecycle content became current at generation commit.
 
@@ -211,7 +211,7 @@ Report whether pre-completion lifecycle content became current at generation com
 presentation_poll_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L357)
 
 Join one ready operation, then commit and publish only if it is still current.
 
@@ -223,7 +223,7 @@ Join one ready operation, then commit and publish only if it is still current.
 presentation_record_event :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind, animation_generation: u64, presentation_generation: u64, origin: evidence_trace.Identity = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L49)
 
 Record one required display-owned presentation lifecycle transition.
 
@@ -235,7 +235,7 @@ Record one required display-owned presentation lifecycle transition.
 presentation_record_semantic_published :: proc(state: ^core.Euclid_General_State, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L77)
 
 Record successful semantic publication under its originating action identity.
 
@@ -247,7 +247,7 @@ Record successful semantic publication under its originating action identity.
 presentation_rejected_tex_publishes_exact_literal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L211)
 
 Verify a current rejected document publishes its exact source as visible text.
 
@@ -259,7 +259,7 @@ Verify a current rejected document publishes its exact source as visible text.
 presentation_release_pending :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L305)
 
 Return the pending envelope after all source borrows and materialization end.
 
@@ -271,7 +271,7 @@ Return the pending envelope after all source borrows and materialization end.
 presentation_resolve_cached :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, request: bridge.Presentation_Snapshot_Request, parse: Presentation_Parse_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L280)
 
 Materialize a positive or negative cache hit and report a true cache decision.
 
@@ -283,7 +283,7 @@ Materialize a positive or negative cache hit and report a true cache decision.
 presentation_start_pending :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L249)
 
 Start the newest pending value through a cache hit or one shared-pool task.
 
@@ -295,7 +295,7 @@ Start the newest pending value through a cache hit or one shared-pool task.
 presentation_submit_parse :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, message: ^bridgemodel.Julia_Host_Egress, parse: Presentation_Parse_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L313)
 
 Submit one parser operation while preserving its envelope and exact source borrow.
 
@@ -307,7 +307,7 @@ Submit one parser operation while preserving its envelope and exact source borro
 presentation_sync_lifecycle :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L176)
 
 Cancel stale work and clear visible content after an accepted lifecycle transition.
 
@@ -319,7 +319,7 @@ Cancel stale work and clear visible content after an accepted lifecycle transiti
 presentation_test_bytes_equal :: proc(left, right: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L100)
 
 Compare exact bytes without treating embedded zero as a terminator.
 
@@ -331,7 +331,7 @@ Compare exact bytes without treating embedded zero as a terminator.
 presentation_test_fixture_create :: proc(t: ^testing.T) -> Presentation_Test_Fixture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L22)
 
 Allocate the minimal typed state needed to exercise presentation admission.
 
@@ -343,7 +343,7 @@ Allocate the minimal typed state needed to exercise presentation admission.
 presentation_test_fixture_destroy :: proc(fixture: Presentation_Test_Fixture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L56)
 
 Release all test-owned transport and runtime storage after returned envelopes drain.
 
@@ -355,7 +355,7 @@ Release all test-owned transport and runtime storage after returned envelopes dr
 presentation_test_message :: proc(state: ^core.Euclid_General_State, generation: u64, bytes: []u8) -> ^bridgemodel.Julia_Host_Egress {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L84)
 
 Allocate one test envelope whose source bytes outlive presentation admission.
 
@@ -367,7 +367,7 @@ Allocate one test envelope whose source bytes outlive presentation admission.
 presentation_test_wait_for_idle :: proc(state: ^core.Euclid_General_State, presentation: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L113)
 
 Advance nonblocking polls until one test operation joins or the bound expires.
 
@@ -379,7 +379,7 @@ Advance nonblocking polls until one test operation joins or the bound expires.
 quiesce_presentation_runtime :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L475)
 
 Cancel and join all parser work before its shared pool or producer is destroyed.
 
@@ -391,7 +391,7 @@ Cancel and join all parser work before its shared pool or producer is destroyed.
 service_presentation_runtime :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L161)
 
 Drain Julia egress and advance presentation work without blocking a frame.
 
@@ -405,7 +405,7 @@ Drain Julia egress and advance presentation work without blocking a frame.
 Presentation_Operation :: struct {message: ^bridgemodel.Julia_Host_Egress, handle: taskpool.Task_Handle, key: dyncore.Dynview_Document_Key, parse_source: string, mode: bridge.Presentation_Source_Mode, result: ^dyncore.Dynview_Parse_Result, store_generation: u64, submitted: bool, cancellation_requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L16)
 
 Presentation_Operation retains one producer envelope through parse task join.
 
@@ -417,7 +417,7 @@ Presentation_Operation retains one producer envelope through parse task join.
 Presentation_Parse_Request :: struct {source: string, key: dyncore.Dynview_Document_Key, mode: bridge.Presentation_Source_Mode, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L41)
 
 Presentation_Parse_Request retains one classified exact parse operation.
 
@@ -429,7 +429,7 @@ Presentation_Parse_Request retains one classified exact parse operation.
 Presentation_Runtime :: struct {state: ^core.Euclid_General_State, active: Presentation_Operation, pending: ^bridgemodel.Julia_Host_Egress, newest_generation: u64, observed_runtime_generation: u64, observed_animation_generation: u64, lifecycle_observed: bool, staging: ^dynviewmodel.Dynview_System}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L29)
 
 Presentation_Runtime owns one active parse and one newest bounded replacement.
 
@@ -441,6 +441,6 @@ Presentation_Runtime owns one active parse and one newest bounded replacement.
 Presentation_Test_Fixture :: struct {state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service, presentation: ^Presentation_Runtime}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/presentation/presentation_runtime_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L15)
 
 Presentation_Test_Fixture owns the heap-backed state used by Phase 4 tests.

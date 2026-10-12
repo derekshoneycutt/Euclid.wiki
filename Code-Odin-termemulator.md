@@ -2,15 +2,15 @@
 
 # Odin Package `termemulator`
 
-Source: [`src/terminal/emulator`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator)
+Source: [`src/terminal/emulator`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator)
 
 ## Source Files
 
-- [`src/terminal/emulator/dec_editing.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin)
-- [`src/terminal/emulator/graphics_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin)
-- [`src/terminal/emulator/interpreter.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin)
-- [`src/terminal/emulator/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin)
-- [`src/terminal/emulator/shell_integration_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/shell_integration_adapter.odin)
+- [`src/terminal/emulator/dec_editing.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin)
+- [`src/terminal/emulator/graphics_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin)
+- [`src/terminal/emulator/interpreter.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin)
+- [`src/terminal/emulator/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin)
+- [`src/terminal/emulator/shell_integration_adapter.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/shell_integration_adapter.odin)
 
 ## Constants
 
@@ -22,7 +22,7 @@ Source: [`src/terminal/emulator`](https://github.com/derekshoneycutt/Euclid/blob
 CSI_PARAMETER_CAPACITY :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L16)
 
 Fixed parser limits bound CSI parameter storage, numeric values, and bytes held
 before an overlong CSI or OSC enters a terminator-aware discard state.
@@ -35,7 +35,7 @@ before an overlong CSI or OSC enters a terminator-aware discard state.
 KITTY_KEYBOARD_STACK_CAPACITY :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L60)
 
 Maximum saved Kitty keyboard flag values retained independently per screen.
 
@@ -47,7 +47,7 @@ Maximum saved Kitty keyboard flag values retained independently per screen.
 KITTY_KEYBOARD_SUPPORTED_FLAGS :: u8(31)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L63)
 
 Kitty keyboard enhancement bits 1, 2, 4, 8, and 16.
 
@@ -59,7 +59,7 @@ Kitty keyboard enhancement bits 1, 2, 4, 8, and 16.
 TERMINAL_CAPABILITY_NAME_CAPACITY :: 8
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L9)
 
 Maximum hexadecimal bytes reflected by one validated XTGETTCAP name.
 
@@ -71,7 +71,7 @@ Maximum hexadecimal bytes reflected by one validated XTGETTCAP name.
 TERMINAL_RESPONSE_CAPACITY :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L57)
 
 Maximum semantic replies retained until owner-matched input delivery.
 
@@ -83,7 +83,7 @@ Maximum semantic replies retained until owner-matched input delivery.
 TERMINAL_SGR_BOLD :: u32(1 << 0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L34)
 
 Bit flags encoding supported active SGR attributes in one semantic response.
 
@@ -97,7 +97,7 @@ Bit flags encoding supported active SGR attributes in one semantic response.
 Csi_Parameter_Separator :: enum u8 {None, Semicolon, Colon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L106)
 
 Separator preceding one committed CSI parameter token.
 
@@ -109,7 +109,7 @@ Separator preceding one committed CSI parameter token.
 Csi_Private_Marker :: enum u8 {None, Less_Than, Equal, Greater_Than, Question}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L97)
 
 Private parameter prefix retained for one CSI transaction.
 
@@ -121,7 +121,7 @@ Private parameter prefix retained for one CSI transaction.
 Interpreter_State :: enum {Ground, Escape, Escape_Intermediate, Csi, Csi_Intermediate, Csi_Discard, Osc, Osc_Escape, Osc_Discard, Osc_Discard_Escape, Apc, Apc_Escape, Apc_Discard, Apc_Discard_Escape, Dcs, Dcs_Data, Dcs_Escape, Dcs_Query_Data, Dcs_Query_Escape, Dcs_Discard, Dcs_Discard_Escape, Iterm2, Iterm2_Escape, Iterm2_Discard, Iterm2_Discard_Escape}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L28)
 
 Incremental terminal-control parser state.
 
@@ -136,7 +136,7 @@ byte or terminator so arbitrary chunks cannot leak control bytes into grid text.
 Terminal_Capability_Kind :: enum u8 {Unknown, Terminal_Name, Colors, Rgb, Truecolor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L12)
 
 Allowlisted terminal capability represented by one semantic reply.
 
@@ -150,7 +150,7 @@ Allowlisted terminal capability represented by one semantic reply.
 interpreter_active_kitty_state :: proc(interpreter: ^Interpreter) -> ^Kitty_Keyboard_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L406)
 
 Borrow the Kitty keyboard state associated with the active screen.
 
@@ -165,7 +165,7 @@ Returns:
 interpreter_append_preflighted_response :: proc(state: ^Terminal_Title_State, response: termmodel.Terminal_Response) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L39)
 
 Append one response after caller-side capacity preflight.
 
@@ -177,7 +177,7 @@ Append one response after caller-side capacity preflight.
 interpreter_apply_cell_row_edit :: proc(interpreter: ^Interpreter, final: u8, amount: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L45)
 
 Apply one character or line insertion, deletion, or erase command.
 
@@ -189,7 +189,7 @@ Apply one character or line insertion, deletion, or erase command.
 interpreter_apply_csi :: proc(interpreter: ^Interpreter, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1780)
 
 Apply one completed CSI command or record it as unsupported.
 
@@ -209,7 +209,7 @@ Side effects:
 interpreter_apply_cursor_state :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2396)
 
 Apply cursor positioning, save, and restore CSI commands.
 
@@ -232,7 +232,7 @@ Side effects:
 interpreter_apply_dec_editing_csi :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L106)
 
 Apply one supported unprefixed DEC/xterm editing CSI command.
 
@@ -244,7 +244,7 @@ Apply one supported unprefixed DEC/xterm editing CSI command.
 interpreter_apply_dec_editing_mode :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L95)
 
 Apply tab clearing, margin setting, or insert-mode selection.
 
@@ -256,7 +256,7 @@ Apply tab clearing, margin setting, or insert-mode selection.
 interpreter_apply_dec_state_private_mode :: proc(interpreter: ^Interpreter, parameter: int, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2504)
 
 Apply one supported screen-local DEC state mode.
 
@@ -268,7 +268,7 @@ Apply one supported screen-local DEC state mode.
 interpreter_apply_decsca :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L126)
 
 Apply DECSCA protected-field state from `CSI Ps " q`.
 
@@ -280,7 +280,7 @@ Apply DECSCA protected-field state from `CSI Ps " q`.
 interpreter_apply_device_status_report :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1907)
 
 Queue one supported device-status or cursor-position response.
 
@@ -292,7 +292,7 @@ Queue one supported device-status or cursor-position response.
 interpreter_apply_display_private_mode :: proc(interpreter: ^Interpreter, parameter: int, final: u8) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2526)
 
 Apply alternate-screen or synchronized-output private modes.
 
@@ -304,7 +304,7 @@ Apply alternate-screen or synchronized-output private modes.
 interpreter_apply_editing_toggle :: proc(interpreter: ^Interpreter, enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L81)
 
 Apply one supported insert or sixel scrolling mode toggle.
 
@@ -316,7 +316,7 @@ Apply one supported insert or sixel scrolling mode toggle.
 interpreter_apply_escape_control :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L561)
 
 Consume one ESC-state control or DEL byte when applicable.
 
@@ -328,7 +328,7 @@ Consume one ESC-state control or DEL byte when applicable.
 interpreter_apply_escape_final :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L544)
 
 Apply one complete supported ESC final-byte command.
 
@@ -340,7 +340,7 @@ Apply one complete supported ESC final-byte command.
 interpreter_apply_kitty_flags :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2233)
 
 Apply one exact Kitty replace, set, or clear command to the active screen.
 
@@ -352,7 +352,7 @@ Apply one exact Kitty replace, set, or clear command to the active screen.
 interpreter_apply_kitty_keyboard :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2282)
 
 Apply one Kitty keyboard query or mutation.
 
@@ -367,7 +367,7 @@ Returns:
 interpreter_apply_kitty_pop :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2221)
 
 Apply one exact Kitty pop command to the active screen.
 
@@ -379,7 +379,7 @@ Apply one exact Kitty pop command to the active screen.
 interpreter_apply_kitty_push :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2209)
 
 Apply one exact Kitty push command to the active screen.
 
@@ -391,7 +391,7 @@ Apply one exact Kitty push command to the active screen.
 interpreter_apply_mode_query :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1857)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1857)
 
 Queue one ANSI mode status report for `CSI Ps $ p`.
 
@@ -403,7 +403,7 @@ Queue one ANSI mode status report for `CSI Ps $ p`.
 interpreter_apply_modify_other_keys :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2161)
 
 Apply one exact xterm modifyOtherKeys mutation or query.
 
@@ -418,7 +418,7 @@ Returns:
 interpreter_apply_mouse_private_mode_value :: proc(interpreter: ^Interpreter, parameter: int, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2484)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2484)
 
 Apply one supported mouse-reporting DEC private mode value.
 
@@ -442,7 +442,7 @@ Side effects:
 interpreter_apply_mouse_tracking_mode :: proc(interpreter: ^Interpreter, tracking: termmodel.Terminal_Mouse_Tracking_Mode, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2461)
 
 Select or conditionally clear one mutually exclusive mouse tracking mode.
 
@@ -462,7 +462,7 @@ Side effects:
 interpreter_apply_osc_color_operation :: proc(interpreter: ^Interpreter, operation: termpalette.Terminal_Palette_Operation, producer: termmodel.Terminal_Producer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1381)
 
 Apply one parsed color operation and report whether it mutated the palette.
 
@@ -474,7 +474,7 @@ Apply one parsed color operation and report whether it mutated the palette.
 interpreter_apply_prefixed_csi :: proc(interpreter: ^Interpreter, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1976)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1976)
 
 Apply one marker-qualified CSI command or count it as unsupported.
 
@@ -493,7 +493,7 @@ Side effects:
 interpreter_apply_primary_device_attributes :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1893)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1893)
 
 Queue the minimal VT100 primary device-attributes identity.
 
@@ -511,7 +511,7 @@ Side effects:
 interpreter_apply_private_mode :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2437)
 
 Apply supported DEC private mode transitions in parameter order.
 
@@ -538,7 +538,7 @@ Side effects:
 interpreter_apply_private_mode_query :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2087)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2087)
 
 Queue one DEC private-mode status report for `CSI ? Ps $ p`.
 
@@ -550,7 +550,7 @@ Queue one DEC private-mode status report for `CSI ? Ps $ p`.
 interpreter_apply_private_mode_value :: proc(interpreter: ^Interpreter, parameter: int, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2561)
 
 Apply one DEC private mode value.
 
@@ -574,7 +574,7 @@ Side effects:
 interpreter_apply_secondary_device_attributes :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2004)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2004)
 
 Queue Euclid's fixed secondary device identity.
 
@@ -586,7 +586,7 @@ Queue Euclid's fixed secondary device identity.
 interpreter_apply_sgr :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2839)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2839)
 
 Apply all parameters from one completed SGR sequence.
 
@@ -609,7 +609,7 @@ Side effects:
 interpreter_apply_sgr_attribute :: proc(grid: ^termgrid.Grid, parameter: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L3072)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L3072)
 
 Apply one supported SGR text-attribute transition.
 
@@ -631,7 +631,7 @@ Side effects:
 interpreter_apply_sgr_color :: proc(interpreter: ^Interpreter, index: int, foreground: bool) -> (consumed: int, supported: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2876)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2876)
 
 Apply one complete indexed or direct-color SGR group.
 
@@ -654,7 +654,7 @@ Side effects:
 interpreter_apply_sgr_direct_color :: proc(interpreter: ^Interpreter, index: int, separator: Csi_Parameter_Separator, foreground: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2947)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2947)
 
 Apply one validated semicolon or colon direct-RGB color.
 
@@ -679,7 +679,7 @@ Side effects:
 interpreter_apply_sgr_indexed_color :: proc(interpreter: ^Interpreter, index: int, separator: Csi_Parameter_Separator, foreground: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2912)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2912)
 
 Apply one validated `38/48;5` or `38/48:5` indexed color.
 
@@ -704,7 +704,7 @@ Side effects:
 interpreter_apply_sgr_parameter :: proc(grid: ^termgrid.Grid, parameter: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L3030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L3030)
 
 Apply one SGR parameter to the grid's active rendition.
 
@@ -727,7 +727,7 @@ Side effects:
 interpreter_apply_tab_clear :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L66)
 
 Apply tab clearing, margin setting, or insert-mode selection.
 
@@ -739,7 +739,7 @@ Apply tab clearing, margin setting, or insert-mode selection.
 interpreter_apply_unprefixed_csi :: proc(interpreter: ^Interpreter, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1815)
 
 Apply one unprefixed CSI command or count it as unsupported.
 
@@ -758,7 +758,7 @@ Side effects:
 interpreter_apply_unprefixed_query :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1845)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1845)
 
 Apply one unprefixed terminal query after shared CSI validation.
 
@@ -777,7 +777,7 @@ Returns:
 interpreter_apply_window_report :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1931)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1931)
 
 Queue one supported terminal size report from committed semantic geometry.
 
@@ -789,7 +789,7 @@ Queue one supported terminal size report from committed semantic geometry.
 interpreter_begin_synchronized_output :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2597)
 
 Capture the current presentation once before synchronized mutations continue.
 
@@ -801,7 +801,7 @@ Capture the current presentation once before synchronized mutations continue.
 interpreter_cancel_sequence :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L677)
 
 Cancel the active sequence when one cancellation control is received.
 
@@ -813,7 +813,7 @@ Cancel the active sequence when one cancellation control is received.
 interpreter_consume_graphics_frames :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L73)
 
 Consume queued graphics frames through explicit terminal capabilities.
 
@@ -825,7 +825,7 @@ Consume queued graphics frames through explicit terminal capabilities.
 interpreter_csi_private_marker :: proc(byte: u8) -> (marker: Csi_Private_Marker, recognized: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1652)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1652)
 
 Classify one CSI private parameter prefix byte.
 
@@ -843,7 +843,7 @@ Returns:
 interpreter_display_mode_status :: proc(interpreter: ^Interpreter, parameter: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2047)
 
 Return DECRQM state for display lifecycle modes.
 
@@ -855,7 +855,7 @@ Return DECRQM state for display lifecycle modes.
 interpreter_edit_lines :: proc(interpreter: ^Interpreter, insert: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L39)
 
 Insert or delete rows from the cursor through the bottom margin.
 
@@ -867,7 +867,7 @@ Insert or delete rows from the cursor through the bottom margin.
 interpreter_enqueue_response :: proc(interpreter: ^Interpreter, response: termmodel.Terminal_Response) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2307)
 
 Retain one semantic reply in the fixed interpreter queue.
 
@@ -885,7 +885,7 @@ Side effects:
 interpreter_enter_alternate_screen :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2659)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2659)
 
 Enter a freshly cleared alternate viewport while preserving primary state.
 
@@ -909,7 +909,7 @@ Side effects:
 interpreter_enter_escape_family :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L571)
 
 Enter the terminal sequence family introduced by one ESC follower.
 
@@ -921,7 +921,7 @@ Enter the terminal sequence family introduced by one ESC follower.
 interpreter_erase_display :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2804)
 
 Apply supported CSI erase-in-display mode without moving the cursor.
 
@@ -940,7 +940,7 @@ Side effects:
 interpreter_erase_line :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2779)
 
 Apply supported CSI erase-in-line mode without moving the cursor.
 
@@ -958,7 +958,7 @@ Side effects:
 interpreter_finish_csi :: proc(interpreter: ^Interpreter, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1710)
 
 Commit parameters, apply one CSI final byte, and return to ground.
 
@@ -978,7 +978,7 @@ Side effects:
 interpreter_finish_dcs_query :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L183)
 
 Finish one bounded DECRQSS or XTGETTCAP query after its complete ST terminator.
 
@@ -990,7 +990,7 @@ Finish one bounded DECRQSS or XTGETTCAP query after its complete ST terminator.
 interpreter_finish_input :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L354)
 
 Finalize incomplete UTF-8 or terminal-control input at a stream boundary.
 
@@ -1009,7 +1009,7 @@ Side effects:
 interpreter_finish_iterm2 :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L979)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L979)
 
 Complete one specialized OSC 1337 command after BEL or ST.
 
@@ -1021,7 +1021,7 @@ Complete one specialized OSC 1337 command after BEL or ST.
 interpreter_finish_osc :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1315)
 
 Commit one complete supported OSC title or preserve the previous title.
 
@@ -1040,7 +1040,7 @@ Side effects:
 interpreter_finish_osc_color :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1402)
 
 Commit one complete dynamic-color OSC transaction or reject it atomically.
 
@@ -1052,7 +1052,7 @@ Commit one complete dynamic-color OSC transaction or reject it atomically.
 interpreter_finish_osc_hyperlink :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1475)
 
 Commit one OSC 8 open/replace/close transaction to active grid write state.
 
@@ -1064,7 +1064,7 @@ Commit one OSC 8 open/replace/close transaction to active grid write state.
 interpreter_finish_osc_shell_integration :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1432)
 
 Commit one complete OSC 7 cwd or OSC 133 marker transaction.
 
@@ -1076,7 +1076,7 @@ Commit one complete OSC 7 cwd or OSC 133 marker transaction.
 interpreter_finish_osc_title :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1231)
 
 Commit one complete OSC 0/2 title candidate.
 
@@ -1088,7 +1088,7 @@ Commit one complete OSC 0/2 title candidate.
 interpreter_graphics_advance_columns :: proc(user_data: rawptr, columns: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L51)
 
 Advance terminal columns for one synchronous graphics placement effect.
 
@@ -1100,7 +1100,7 @@ Advance terminal columns for one synchronous graphics placement effect.
 interpreter_graphics_advance_rows :: proc(user_data: rawptr, rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L62)
 
 Advance terminal rows for one synchronous graphics placement effect.
 
@@ -1112,7 +1112,7 @@ Advance terminal rows for one synchronous graphics placement effect.
 interpreter_graphics_anchor :: proc(user_data: rawptr) -> (: gfxsemantics.Anchor, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L8)
 
 Snapshot the active screen anchor for one synchronous graphics semantic effect.
 
@@ -1124,7 +1124,7 @@ Snapshot the active screen anchor for one synchronous graphics semantic effect.
 interpreter_graphics_cell_height :: proc(user_data: rawptr) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L40)
 
 Return the display-committed terminal cell height used by graphics layout.
 
@@ -1136,7 +1136,7 @@ Return the display-committed terminal cell height used by graphics layout.
 interpreter_graphics_cell_width :: proc(user_data: rawptr) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/graphics_adapter.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/graphics_adapter.odin#L29)
 
 Return the display-committed terminal cell width used by graphics layout.
 
@@ -1148,7 +1148,7 @@ Return the display-committed terminal cell width used by graphics layout.
 interpreter_grid_mode_status :: proc(interpreter: ^Interpreter, parameter: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2033)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2033)
 
 Return DECRQM state for grid editing modes.
 
@@ -1160,7 +1160,7 @@ Return DECRQM state for grid editing modes.
 interpreter_has_colon_parameter :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2356)
 
 Return whether one committed CSI parameter was introduced by a colon.
 
@@ -1178,7 +1178,7 @@ Returns:
 interpreter_index_forward :: proc(interpreter: ^Interpreter, reset_column: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L16)
 
 Apply IND or NEL within the active vertical margin region.
 
@@ -1190,7 +1190,7 @@ Apply IND or NEL within the active vertical margin region.
 interpreter_index_reverse :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L21)
 
 Apply RI within the active vertical margin region.
 
@@ -1202,7 +1202,7 @@ Apply RI within the active vertical margin region.
 interpreter_ingest_apc_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L785)
 
 Consume one byte in an active Kitty APC candidate.
 
@@ -1214,7 +1214,7 @@ Consume one byte in an active Kitty APC candidate.
 interpreter_ingest_apc_escape_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L811)
 
 Finish a Kitty APC candidate or enter discard recovery for malformed ST.
 
@@ -1226,7 +1226,7 @@ Finish a Kitty APC candidate or enter discard recovery for malformed ST.
 interpreter_ingest_apc_state_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L836)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L836)
 
 Consume one byte in a Kitty APC candidate or terminator-aware discard state.
 
@@ -1238,7 +1238,7 @@ Consume one byte in a Kitty APC candidate or terminator-aware discard state.
 interpreter_ingest_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L749)
 
 Route one byte through the current terminal parser state.
 
@@ -1261,7 +1261,7 @@ Side effects:
 interpreter_ingest_control_sequence_byte :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L707)
 
 Route one byte through ground, escape, or CSI parser states.
 
@@ -1273,7 +1273,7 @@ Route one byte through ground, escape, or CSI parser states.
 interpreter_ingest_csi_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1516)
 
 Parse one bounded CSI byte or enter recovery discard after rejection.
 
@@ -1296,7 +1296,7 @@ Side effects:
 interpreter_ingest_csi_digit :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1690)
 
 Accumulate one decimal CSI parameter digit or enter overflow recovery.
 
@@ -1316,7 +1316,7 @@ Side effects:
 interpreter_ingest_csi_discard_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L665)
 
 Consume one byte while recovering from a rejected CSI sequence.
 
@@ -1335,7 +1335,7 @@ Side effects:
 interpreter_ingest_csi_intermediate :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1671)
 
 Enter CSI intermediate state after committing a pending numeric parameter.
 
@@ -1354,7 +1354,7 @@ Side effects:
 interpreter_ingest_csi_intermediate_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1559)
 
 Retain one CSI intermediate byte or enter unsupported-sequence recovery.
 
@@ -1374,7 +1374,7 @@ Side effects:
 interpreter_ingest_csi_parameter_byte :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1582)
 
 Consume one CSI parameter byte while parameters remain syntactically valid.
 
@@ -1397,7 +1397,7 @@ Side effects:
 interpreter_ingest_csi_private_marker :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1630)
 
 Consume one CSI private marker and retain it only in the leading position.
 
@@ -1419,7 +1419,7 @@ Side effects:
 interpreter_ingest_csi_separator :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1610)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1610)
 
 Commit one CSI parameter separator or enter bounded overflow recovery.
 
@@ -1439,7 +1439,7 @@ Side effects:
 interpreter_ingest_dcs_control_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L859)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L859)
 
 Consume one DCS introducer or Sixel parameter byte.
 
@@ -1451,7 +1451,7 @@ Consume one DCS introducer or Sixel parameter byte.
 interpreter_ingest_dcs_data_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L911)
 
 Consume one raw Sixel payload byte or begin its string terminator.
 
@@ -1463,7 +1463,7 @@ Consume one raw Sixel payload byte or begin its string terminator.
 interpreter_ingest_dcs_query_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L889)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L889)
 
 Retain one bounded DECRQSS or XTGETTCAP selector byte.
 
@@ -1475,7 +1475,7 @@ Retain one bounded DECRQSS or XTGETTCAP selector byte.
 interpreter_ingest_dcs_query_state_byte :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L922)
 
 Consume one byte in a Sixel DCS candidate or terminator-aware discard state.
 
@@ -1487,7 +1487,7 @@ Consume one byte in a Sixel DCS candidate or terminator-aware discard state.
 interpreter_ingest_dcs_state_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L942)
 
 Consume one byte in a Sixel DCS candidate or terminator-aware discard state.
 
@@ -1499,7 +1499,7 @@ Consume one byte in a Sixel DCS candidate or terminator-aware discard state.
 interpreter_ingest_escape_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L593)
 
 Select the sequence family introduced by one byte after escape.
 
@@ -1519,7 +1519,7 @@ Side effects:
 interpreter_ingest_escape_intermediate_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L631)
 
 Consume an ESC intermediate sequence through its final byte.
 
@@ -1539,7 +1539,7 @@ Side effects:
 interpreter_ingest_ground_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L525)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L525)
 
 Consume one byte while the parser is in ground state.
 
@@ -1559,7 +1559,7 @@ Side effects:
 interpreter_ingest_iterm2_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1043)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1043)
 
 Consume one byte in an active OSC 1337 image command.
 
@@ -1571,7 +1571,7 @@ Consume one byte in an active OSC 1337 image command.
 interpreter_ingest_iterm2_content_byte :: proc(interpreter: ^Interpreter, graphics: ^gfxprotocol.Graphics_Parser_State, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1017)
 
 Consume one OSC 1337 header or Base64 payload byte.
 
@@ -1583,7 +1583,7 @@ Consume one OSC 1337 header or Base64 payload byte.
 interpreter_ingest_iterm2_state_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1057)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1057)
 
 Consume one byte in an OSC 1337 image command or its discard recovery state.
 
@@ -1595,7 +1595,7 @@ Consume one byte in an OSC 1337 image command or its discard recovery state.
 interpreter_ingest_osc_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1155)
 
 Consume one active OSC payload byte without rendering terminal metadata.
 
@@ -1614,7 +1614,7 @@ Side effects:
 interpreter_ingest_osc_command_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1257)
 
 Parse one OSC command byte before its required semicolon.
 
@@ -1634,7 +1634,7 @@ Side effects:
 interpreter_ingest_osc_hyperlink_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L760)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L760)
 
 Retain one OSC hyperlink payload byte.
 
@@ -1646,7 +1646,7 @@ Retain one OSC hyperlink payload byte.
 interpreter_ingest_osc_palette_byte :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1181)
 
 Retain one OSC palette byte, returning whether this command owns the payload.
 
@@ -1658,7 +1658,7 @@ Retain one OSC palette byte, returning whether this command owns the payload.
 interpreter_ingest_osc_payload_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1205)
 
 Retain one supported OSC payload byte in its command-specific candidate storage.
 
@@ -1670,7 +1670,7 @@ Retain one supported OSC payload byte in its command-specific candidate storage.
 interpreter_ingest_osc_shell_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L772)
 
 Retain one OSC shell-integration payload byte.
 
@@ -1682,7 +1682,7 @@ Retain one OSC shell-integration payload byte.
 interpreter_ingest_osc_state_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1099)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1099)
 
 Consume one byte in an active or overflow-discard OSC state.
 
@@ -1705,7 +1705,7 @@ Side effects:
 interpreter_ingest_osc_title_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1289)
 
 Retain one OSC 0/2 title byte or mark the candidate invalid.
 
@@ -1725,7 +1725,7 @@ Side effects:
 interpreter_ingest_string_sequence_byte :: proc(interpreter: ^Interpreter, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L722)
 
 Route one byte through OSC, APC, DCS, or iTerm2 string parser states.
 
@@ -1737,7 +1737,7 @@ Route one byte through OSC, APC, DCS, or iTerm2 string parser states.
 interpreter_init :: proc(interpreter: ^Interpreter, grid: ^termgrid.Grid, options := Interpreter_Init_Options{}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L252)
 
 Initialize an allocation-free interpreter over one or two fixed grids.
 
@@ -1760,7 +1760,7 @@ Side effects:
 interpreter_input_mode :: proc(interpreter: ^Interpreter) -> termmodel.Terminal_Input_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L386)
 
 Return the current terminal input-mode value without exposing parser ownership.
 
@@ -1778,7 +1778,7 @@ Returns:
 interpreter_input_mode_status :: proc(interpreter: ^Interpreter, parameter: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2018)
 
 Return DECRQM state for mouse and focus input modes.
 
@@ -1790,7 +1790,7 @@ Return DECRQM state for mouse and focus input modes.
 interpreter_invalidate_palette_rendering :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1350)
 
 Mark every cell in both retained screens dirty after a palette mutation.
 
@@ -1802,7 +1802,7 @@ Mark every cell in both retained screens dirty after a palette mutation.
 interpreter_kitty_keyboard_flags :: proc(interpreter: ^Interpreter) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L418)
 
 Return the accepted Kitty keyboard flags for the active screen.
 
@@ -1814,7 +1814,7 @@ Return the accepted Kitty keyboard flags for the active screen.
 interpreter_kitty_parameters_are_semicolon :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2198)
 
 Return whether every Kitty parameter boundary uses a semicolon.
 
@@ -1826,7 +1826,7 @@ Return whether every Kitty parameter boundary uses a semicolon.
 interpreter_leave_alternate_screen :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2698)
 
 Leave the alternate viewport and restore exact primary presentation state.
 
@@ -1847,7 +1847,7 @@ Side effects:
 interpreter_modify_other_keys_level :: proc(interpreter: ^Interpreter) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L395)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L395)
 
 Return the terminal-global xterm modifyOtherKeys negotiation level.
 
@@ -1859,7 +1859,7 @@ Return the terminal-global xterm modifyOtherKeys negotiation level.
 interpreter_move_cursor :: proc(interpreter: ^Interpreter, final: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2751)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2751)
 
 Move the cursor by one defaulted positive CSI distance.
 
@@ -1878,7 +1878,7 @@ Side effects:
 interpreter_mutate_kitty_keyboard :: proc(interpreter: ^Interpreter, marker: Csi_Private_Marker) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2259)
 
 Apply one Kitty keyboard mutation to the active screen.
 
@@ -1890,7 +1890,7 @@ Apply one Kitty keyboard mutation to the active screen.
 interpreter_osc_hyperlink_uri :: proc(interpreter: ^Interpreter, candidate: []u8) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1458)
 
 Validate one complete OSC 8 candidate and return its URI payload.
 
@@ -1902,7 +1902,7 @@ Validate one complete OSC 8 candidate and return its URI payload.
 interpreter_parameter :: proc(interpreter: ^Interpreter, index, default: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1758)
 
 Read one CSI parameter with command-specific default substitution.
 
@@ -1922,7 +1922,7 @@ Returns:
 interpreter_parameter_separator :: proc(interpreter: ^Interpreter, index: int) -> Csi_Parameter_Separator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2374)
 
 Return the separator that introduced one committed CSI parameter.
 
@@ -1942,7 +1942,7 @@ Returns:
 interpreter_peek_response :: proc(interpreter: ^Interpreter) -> (: termmodel.Terminal_Response, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2323)
 
 Read the oldest semantic reply without removing it.
 
@@ -1954,7 +1954,7 @@ Read the oldest semantic reply without removing it.
 interpreter_pop_kitty_keyboard :: proc(state: ^Kitty_Keyboard_State, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2182)
 
 Pop bounded Kitty state, resetting flags when the requested count exhausts it.
 
@@ -1966,7 +1966,7 @@ Pop bounded Kitty state, resetting flags when the requested count exhausts it.
 interpreter_pop_response :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2334)
 
 Remove the oldest semantic reply after admission or stale-owner rejection.
 
@@ -1978,7 +1978,7 @@ Remove the oldest semantic reply after admission or stale-owner rejection.
 interpreter_private_mode_status :: proc(interpreter: ^Interpreter, parameter: int) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2063)
 
 Return the DECRQM state code for one implemented DEC private mode.
 
@@ -1990,7 +1990,7 @@ Return the DECRQM state code for one implemented DEC private mode.
 interpreter_publish_synchronized_output :: proc(interpreter: ^Interpreter, forced: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2625)
 
 Publish live authoritative state after a normal reset or forced boundary.
 
@@ -2002,7 +2002,7 @@ Publish live authoritative state after a normal reset or forced boundary.
 interpreter_push_kitty_keyboard :: proc(state: ^Kitty_Keyboard_State, flags: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2167)
 
 Push the active Kitty flags, evicting the oldest entry when storage is full.
 
@@ -2014,7 +2014,7 @@ Push the active Kitty flags, evicting the oldest entry when storage is full.
 interpreter_push_parameter :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1731)
 
 Commit the current CSI parameter into fixed parser storage.
 
@@ -2035,7 +2035,7 @@ Side effects:
 interpreter_query_context :: proc(interpreter: ^Interpreter) -> Query_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L161)
 
 Snapshot all query-visible terminal values without exposing parser storage.
 
@@ -2047,7 +2047,7 @@ Snapshot all query-visible terminal values without exposing parser storage.
 interpreter_query_modify_other_keys :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2112)
 
 Apply one exact xterm modifyOtherKeys query.
 
@@ -2065,7 +2065,7 @@ Side effects:
 interpreter_reject_osc_color_candidate :: proc(state: ^Terminal_Title_State, result: termpalette.Terminal_Palette_Parse_Result, candidate_invalid: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1363)
 
 Reject an invalid or response-blocked color transaction before mutation.
 
@@ -2077,7 +2077,7 @@ Reject an invalid or response-blocked color transaction before mutation.
 interpreter_reject_osc_overflow :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1126)
 
 Record command-specific rejection telemetry for an oversized OSC sequence.
 
@@ -2089,7 +2089,7 @@ Record command-specific rejection telemetry for an oversized OSC sequence.
 interpreter_reset_input_mode :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L453)
 
 Restore default keyboard modes at an evaluation or process boundary.
 
@@ -2108,7 +2108,7 @@ Side effects:
 interpreter_reset_retained_candidates :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L460)
 
 Clear retained command candidates owned outside the interpreter value.
 
@@ -2120,7 +2120,7 @@ Clear retained command candidates owned outside the interpreter value.
 interpreter_reset_sequence :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L495)
 
 Reset bounded sequence storage and return the parser to ground.
 
@@ -2138,7 +2138,7 @@ Side effects:
 interpreter_resize_state :: proc(interpreter: ^Interpreter, old_columns, old_rows, new_columns, new_rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L289)
 
 Reconcile interpreter-owned cursors after both borrowed grids resize.
 
@@ -2160,7 +2160,7 @@ Side effects:
 interpreter_restart_escape_sequence :: proc(interpreter: ^Interpreter, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L690)
 
 Restart an escape-family sequence when another ESC arrives.
 
@@ -2172,7 +2172,7 @@ Restart an escape-family sequence when another ESC arrives.
 interpreter_restore_dec_state :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L11)
 
 Restore previously saved DEC state, clamped to current screen geometry.
 
@@ -2184,7 +2184,7 @@ Restore previously saved DEC state, clamped to current screen geometry.
 interpreter_restore_primary_screen :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2726)
 
 Recover a usable primary viewport after abnormal backend termination.
 
@@ -2206,7 +2206,7 @@ Side effects:
 interpreter_save_dec_state :: proc(interpreter: ^Interpreter) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L6)
 
 Save the active DEC cursor, rendition, and addressing state.
 
@@ -2218,7 +2218,7 @@ Save the active DEC cursor, rendition, and addressing state.
 interpreter_selective_erase :: proc(interpreter: ^Interpreter, final: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L142)
 
 Erase one line or display while preserving DECSCA-protected cells.
 
@@ -2230,7 +2230,7 @@ Erase one line or display while preserving DECSCA-protected cells.
 interpreter_sequence_producer :: proc(interpreter: ^Interpreter) -> termmodel.Terminal_Producer {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L1878)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L1878)
 
 Return the producer captured when the current control sequence began.
 
@@ -2242,7 +2242,7 @@ Return the producer captured when the current control sequence began.
 interpreter_set_margins :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/dec_editing.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/dec_editing.odin#L26)
 
 Set vertical margins from one-based parameters and home the cursor.
 
@@ -2254,7 +2254,7 @@ Set vertical margins from one-based parameters and home the cursor.
 interpreter_set_modify_other_keys :: proc(interpreter: ^Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2135)
 
 Apply one exact xterm modifyOtherKeys level mutation.
 
@@ -2272,7 +2272,7 @@ Side effects:
 interpreter_set_sgr_color :: proc(grid: ^termgrid.Grid, color: termmodel.Terminal_Color_Reference, foreground: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L3009)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L3009)
 
 Set one active rendition color channel.
 
@@ -2292,7 +2292,7 @@ Side effects:
 interpreter_sgr_colon_group_length :: proc(interpreter: ^Interpreter, index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L2990)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L2990)
 
 Count one colon-delimited SGR group through its next semicolon boundary.
 
@@ -2311,7 +2311,7 @@ Returns:
 interpreter_title :: proc(interpreter: ^Interpreter) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L434)
 
 Borrow the last validated OSC 0/2 title until the next commit or finalization.
 
@@ -2333,7 +2333,7 @@ Notes:
 interpreter_write :: proc(interpreter: ^Interpreter, input: string, producer: termmodel.Terminal_Producer = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L317)
 
 Ingest arbitrarily chunked terminal bytes without allocating parser storage.
 
@@ -2355,7 +2355,7 @@ Side effects:
 query_prepare_decrqss_response :: proc(query_context: Query_Context, selector: []u8) -> termmodel.Terminal_Response {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L47)
 
 Prepare one producer-correlated DECRQSS response from an immutable query snapshot.
 
@@ -2367,7 +2367,7 @@ Prepare one producer-correlated DECRQSS response from an immutable query snapsho
 query_prepare_xtgetcap_responses :: proc(query_context: Query_Context, candidate: []u8, responses: []termmodel.Terminal_Response) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L137)
 
 Prepare every semicolon-separated XTGETTCAP reply from one query snapshot.
 
@@ -2379,7 +2379,7 @@ Prepare every semicolon-separated XTGETTCAP reply from one query snapshot.
 shell_integration_admit_marker :: proc(state: ^termshellintegration.Shell_Integration_State, grid: ^termgrid.Grid, payload: []u8, persistent := true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/shell_integration_adapter.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/shell_integration_adapter.odin#L7)
 
 Commit one exact OSC 133 payload at the grid's current logical position.
 
@@ -2391,7 +2391,7 @@ Commit one exact OSC 133 payload at the grid's current logical position.
 terminal_capability_classify :: proc(decoded: []u8) -> Terminal_Capability_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L91)
 
 Classify one valid hexadecimal XTGETTCAP name without retaining arbitrary text.
 
@@ -2403,7 +2403,7 @@ Classify one valid hexadecimal XTGETTCAP name without retaining arbitrary text.
 terminal_capability_pack_name :: proc(bytes: []u8, first, second: ^u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L79)
 
 Pack at most eight validated ASCII bytes into two response words.
 
@@ -2415,7 +2415,7 @@ Pack at most eight validated ASCII bytes into two response words.
 terminal_capability_prepare_response :: proc(encoded: []u8, producer: termmodel.Terminal_Producer) -> (: termmodel.Terminal_Response, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L109)
 
 Decode one bounded hexadecimal XTGETTCAP name and prepare its semantic reply.
 
@@ -2429,7 +2429,7 @@ Decode one bounded hexadecimal XTGETTCAP name and prepare its semantic reply.
 Interpreter :: struct {grid: ^termgrid.Grid, alternate_grid: ^termgrid.Grid, title_state: ^Terminal_Title_State, synchronized_output: ^Synchronized_Output_State, hyperlink_registry: ^termhyperlink.Hyperlink_Registry, clipboard_actions: ^termclipboard.Clipboard_Action_Queue, shell_integration: ^termshellintegration.Shell_Integration_State, active_hyperlink: termmodel.Hyperlink_Handle, alternate_screen_active: bool, line_feed_resets_column: bool, input_mode: termmodel.Terminal_Input_Mode, state: Interpreter_State, parameters: [CSI_PARAMETER_CAPACITY]int, parameter_count: int, parameter_value: int, parameter_present: bool, parameter_separator_is_colon: bool, csi_private_marker: Csi_Private_Marker, csi_intermediate: u8, dcs_query_prefix: u8, unsupported_parameter_bytes: bool, sequence_bytes: int, osc_command: int, osc_command_present: bool, osc_payload_started: bool, osc_command_invalid: bool, title_candidate_invalid: bool, hyperlink_candidate_invalid: bool, cursor_visible: bool, saved_cursor: termgrid.Cursor, has_saved_cursor: bool, primary_cursor: termgrid.Cursor, primary_cursor_visible: bool, primary_saved_cursor: termgrid.Cursor, primary_has_saved_cursor: bool, malformed_sequence_count: u64, unsupported_sequence_count: u64, cancelled_sequence_count: u64, overflow_sequence_count: u64, title_acceptance_count: u64, title_rejection_count: u64, hyperlink_acceptance_count: u64, hyperlink_rejection_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L165)
 
 Allocation-free terminal-control interpreter over one active fixed grid.
 
@@ -2444,7 +2444,7 @@ mutate those grids synchronously; neither grid may move or be destroyed first.
 Interpreter_Init_Options :: struct {alternate_grid: ^termgrid.Grid, title_state: ^Terminal_Title_State, synchronized_output: ^Synchronized_Output_State, hyperlink_registry: ^termhyperlink.Hyperlink_Registry, clipboard_actions: ^termclipboard.Clipboard_Action_Queue, shell_integration: ^termshellintegration.Shell_Integration_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L231)
 
 Optional alternate viewport and retained terminal services borrowed by an interpreter.
 
@@ -2456,7 +2456,7 @@ Optional alternate viewport and retained terminal services borrowed by an interp
 Kitty_Keyboard_State :: struct {flags: u8, stack: [KITTY_KEYBOARD_STACK_CAPACITY]u8, stack_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L66)
 
 Screen-local Kitty keyboard flags and bounded push/pop history.
 
@@ -2468,7 +2468,7 @@ Screen-local Kitty keyboard flags and bounded push/pop history.
 Query_Context :: struct {geometry: termmodel.Terminal_Query_Geometry, style: termgrid.Cell_Style, scroll_top: int, scroll_bottom: int, palette: ^termpalette.Terminal_Palette_State, producer: termmodel.Terminal_Producer, input_mode: termmodel.Terminal_Input_Mode, modify_other_keys_level: u8, kitty_keyboard_flags: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/query.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/query.odin#L21)
 
 Immutable terminal state snapshot used to construct semantic query responses.
 
@@ -2480,7 +2480,7 @@ Immutable terminal state snapshot used to construct semantic query responses.
 Synchronized_Output_State :: struct {checkpoint: termgrid.Display_Checkpoint, scrollback: ^termgrid.Scrollback, output_started: ^bool, attachments: ^termattachment.Store, producer: termmodel.Terminal_Producer, captured_output_started: bool, captured_alternate_screen_active: bool, captured_cursor_visible: bool, active: bool, deadline_armed: bool, deadline: f64, begin_count: u64, publish_count: u64, forced_publish_count: u64, capture_failure_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L73)
 
 Display-owned synchronized-output transaction bound to one interpreter.
 
@@ -2492,6 +2492,6 @@ Display-owned synchronized-output transaction bound to one interpreter.
 Terminal_Title_State :: struct {palette: termpalette.Terminal_Palette_State, title: [TERMINAL_TITLE_BYTE_CAPACITY]u8, title_byte_count: int, candidate: [TERMINAL_TITLE_BYTE_CAPACITY]u8, candidate_byte_count: int, query_candidate: [TERMINAL_QUERY_BYTE_CAPACITY]u8, query_candidate_byte_count: int, query_candidate_invalid: bool, query_acceptance_count: u64, query_rejection_count: u64, responses: [TERMINAL_RESPONSE_CAPACITY]termmodel.Terminal_Response, response_start: int, response_count: int, response_rejection_count: u64, response_stale_discard_count: u64, query_geometry: termmodel.Terminal_Query_Geometry, modify_other_keys_level: u8, primary_kitty: Kitty_Keyboard_State, alternate_kitty: Kitty_Keyboard_State, sequence_producer: termmodel.Terminal_Producer, write_producer: termmodel.Terminal_Producer, graphics: ^gfxprotocol.Graphics_Parser_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/emulator/interpreter.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/emulator/interpreter.odin#L113)
 
 Fixed title, producer, and semantic-response storage borrowed by one interpreter.

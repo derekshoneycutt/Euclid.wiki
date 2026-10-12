@@ -46,7 +46,7 @@ implementation instead of duplicating geometry math.
 
 ## Source Files
 
-- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl)
+- [`src/julia/geometry.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl)
 
 ## Functions
 
@@ -63,7 +63,7 @@ circle_circle_intersections_xy(
     atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L237)
 
     circle_circle_intersections_xy(center1, radius1, center2, radius2; atol=1f-5)
 
@@ -89,7 +89,7 @@ circle_line_intersections_xy(
     atol::Real=1f-5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L178)
 
     circle_line_intersections_xy(line_a, line_b, center, radius; atol=1f-5)
 
@@ -112,7 +112,7 @@ cycloid_contact_point(first, second, rolling_radius::Real,
     parameter_start::Real, parameter_finish::Real, parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L77)
 
 Resolve the centered no-slip contact point for one rolling parameter.
 
@@ -124,7 +124,7 @@ Resolve the centered no-slip contact point for one rolling parameter.
 cycloid_line_basis(first, second)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L68)
 
 Resolve one literal Cycloid rail's unit tangent and upward planar normal.
 
@@ -138,7 +138,7 @@ cycloid_point(first, second, rolling_radius::Real,
     parameter_finish::Real=4f0 * Float32(pi), tracer_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L88)
 
 Evaluate one point on a literal-line Cycloid.
 
@@ -152,7 +152,7 @@ cycloid_tool_pose(first, second, rolling_radius::Real,
     parameter_finish::Real=4f0 * Float32(pi), orientation_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L101)
 
 Resolve the literal rail, rolling center, and material orientation.
 
@@ -169,7 +169,7 @@ line_intersection_3d(
     atol::Real=1f-4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L308)
 
     line_intersection_3d(a1, a2, b1, b2; atol=1f-4)
 
@@ -195,7 +195,7 @@ marker_geometry(
     prev::Vector{Float32}, curr::Vector{Float32}, nxt::Vector{Float32}, radius)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L124)
 
 Generate marker geometry information from vector information
 
@@ -207,7 +207,7 @@ Generate marker geometry information from vector information
 reflect_about_axis_x_half(point::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L151)
 
 Reflect a point around the x axis half
 
@@ -220,7 +220,7 @@ trochoid_orbit_radius(
     mode::TrochoidMode, fixed_radius::Real, rolling_radius::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L22)
 
 Return the rolling-center orbital radius for one valid circle pair.
 
@@ -234,7 +234,7 @@ trochoid_point(center, mode::TrochoidMode, fixed_radius::Real,
     rotation::Real=0f0, tracer_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L40)
 
 Evaluate one planar trochoid point while preserving the center elevation.
 
@@ -248,7 +248,7 @@ trochoid_rolling_orientation(mode::TrochoidMode,
     rotation::Real=0f0, phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L29)
 
 Return one rolling circle's contact-aligned material orientation.
 
@@ -262,7 +262,7 @@ trochoid_tool_pose(center, mode::TrochoidMode, fixed_radius::Real,
     orientation_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L54)
 
 Resolve fixed center, rolling center, and body orientation for a guide pose.
 
@@ -274,7 +274,7 @@ Resolve fixed center, rolling center, and body orientation for a guide pose.
 vec3_xy(x::Real, y::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L164)
 
 Build a z-zero 3D vector from x and y components.
 
@@ -286,6 +286,6 @@ Build a z-zero 3D vector from x and y components.
 xy_components(v::AbstractVector{<:Real})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/geometry.jl#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/geometry.jl#L156)
 
 Return the x and y components of a vector, requiring at least two.

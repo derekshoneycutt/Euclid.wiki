@@ -2,11 +2,11 @@
 
 # Odin Package `uianimation`
 
-Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation)
+Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation)
 
 ## Source Files
 
-- [`src/view/ui/animation/animation_controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin)
+- [`src/view/ui/animation/animation_controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob
 animation_control_button_params :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, descriptor: Animation_Control_Descriptor, mouse_input: input.Input_Frame, clip: geometry.Rectangle) -> uiwidgets.Icon_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L197)
 
 Build shared icon-button parameters for one animation control.
 
@@ -30,7 +30,7 @@ Build shared icon-button parameters for one animation control.
 animation_control_hit_test :: proc(world_rect: geometry.Rectangle, phase: capturemodel.Gif_Capture_Phase, favorite_visible: bool, point: geometry.Vector2) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L138)
 
 Return the animation-control identity under one screen-space point.
 
@@ -42,7 +42,7 @@ Return the animation-control identity under one screen-space point.
 animation_control_hover_geometry :: proc(rectangle: geometry.Rectangle) -> Animation_Control_Hover_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L163)
 
 Tessellate a clockwise rounded boundary for a non-overlapping triangle fan.
 
@@ -54,7 +54,7 @@ Tessellate a clockwise rounded boundary for a non-overlapping triangle fan.
 animation_control_id :: proc(id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L191)
 
 Report whether one widget identity belongs to the animation overlay.
 
@@ -66,7 +66,7 @@ Report whether one widget identity belongs to the animation overlay.
 animation_control_layout_slots :: proc(world_rect: geometry.Rectangle, favorite_visible: bool) -> Animation_Control_Slots {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L104)
 
 Anchor transport controls bottom-left and eligible Favorites bottom-right.
 
@@ -78,7 +78,7 @@ Anchor transport controls bottom-left and eligible Favorites bottom-right.
 animation_controls_visible :: proc(phase: capturemodel.Gif_Capture_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L77)
 
 Report whether animation controls should be presented and interactive.
 
@@ -90,7 +90,7 @@ Report whether animation controls should be presented and interactive.
 animation_favorite_eligible :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L98)
 
 Report whether the current selection can be placed in Favorites.
 
@@ -102,7 +102,7 @@ Report whether the current selection can be placed in Favorites.
 animation_favorite_entry :: proc(set: ^collections.Set, animation_id: uuid.Identifier) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L254)
 
 Find one existing Favorites placement for the selected canonical animation.
 
@@ -114,7 +114,7 @@ Find one existing Favorites placement for the selected canonical animation.
 animation_favorite_new_entry_id :: proc(set: ^collections.Set) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L271)
 
 Generate a collision-checked random identity for one new placement.
 
@@ -126,7 +126,7 @@ Generate a collision-checked random identity for one new placement.
 animation_favorite_target :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L83)
 
 Resolve the selected canonical animation eligible for Favorites membership.
 
@@ -138,7 +138,7 @@ Resolve the selected canonical animation eligible for Favorites membership.
 apply_animation_control_hit :: proc(state: ^core.Euclid_General_State, hit: Animation_Control_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L406)
 
 Apply reset and pause requests to their display-owned animation state.
 
@@ -150,7 +150,7 @@ Apply reset and pause requests to their display-owned animation state.
 cancel_gif_capture_if_paused_mid_capture :: proc(state: ^core.Euclid_General_State, ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L421)
 
 Cancel an in-flight GIF capture when refresh interrupts a paused capture.
 
@@ -162,7 +162,7 @@ Cancel an in-flight GIF capture when refresh interrupts a paused capture.
 draw_encoded_animation_control_backing :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, hovered, pressed: bool, toggle_active: bool) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L564)
 
 Draw the animation-control backing state below its existing glyph.
 
@@ -174,7 +174,7 @@ Draw the animation-control backing state below its existing glyph.
 draw_encoded_animation_control_hover :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L542)
 
 Encode one atomic rounded fill; disjoint fan triangles keep alpha uniform.
 
@@ -186,7 +186,7 @@ Encode one atomic rounded fill; disjoint fan triangles keep alpha uniform.
 draw_encoded_animation_control_panel :: proc(encoder: ^native.Draw_Encoder, panel: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L583)
 
 Draw matching background and border chrome for either animation-control group.
 
@@ -198,7 +198,7 @@ Draw matching background and border chrome for either animation-control group.
 draw_encoded_animation_controls :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L590)
 
 draw_encoded_animation_controls encodes the prepared font-independent overlay.
 
@@ -210,7 +210,7 @@ draw_encoded_animation_controls encodes the prepared font-independent overlay.
 draw_encoded_control_glyph :: proc(encoder: ^native.Draw_Encoder, icon: uiwidgets.Icon_Button_Id, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8, favorite_active := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L470)
 
 draw_encoded_control_glyph encodes one refresh, pause, or play symbol.
 
@@ -222,7 +222,7 @@ draw_encoded_control_glyph encodes one refresh, pause, or play symbol.
 draw_encoded_favorite_star :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, outline_color: color.Color_RGBA8, active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L503)
 
 Draw one outlined or filled five-point Favorites star.
 
@@ -234,7 +234,7 @@ Draw one outlined or filled five-point Favorites star.
 draw_encoded_refresh_glyph :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L435)
 
 draw_encoded_refresh_glyph encodes the two-arrow refresh symbol.
 
@@ -246,7 +246,7 @@ draw_encoded_refresh_glyph encodes the two-arrow refresh symbol.
 prepare_animation_control_button :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, descriptor: Animation_Control_Descriptor, mouse_input: input.Input_Frame, clip: geometry.Rectangle) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L232)
 
 Resolve one animation-control button and offer its label as the tooltip text.
 
@@ -260,7 +260,7 @@ A pointer press dismisses the control's tooltip until the pointer leaves it.
 prepare_animation_controls :: proc(state: ^core.Euclid_General_State, mouse_input: input.Input_Frame) -> Animation_Control_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L372)
 
 Resolve animation-control interaction and commit its actions before simulation.
 
@@ -272,7 +272,7 @@ Resolve animation-control interaction and commit its actions before simulation.
 prepare_animation_favorite_control :: proc(state: ^core.Euclid_General_State, target: ^bridgemodel.Euclid_Julia_Animation_Interface, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> (: uiwidgets.Icon_Button_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L291)
 
 Prepare the Favorites control only for a canonical eligible selection.
 
@@ -284,7 +284,7 @@ Prepare the Favorites control only for a canonical eligible selection.
 prepare_animation_transport_controls :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> (: uiwidgets.Icon_Button_Result, : uiwidgets.Icon_Button_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L314)
 
 Prepare the always-visible refresh and pause animation controls.
 
@@ -296,7 +296,7 @@ Prepare the always-visible refresh and pause animation controls.
 toggle_animation_favorite :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L337)
 
 Toggle membership through the existing accepted-edit and ordered-save flow.
 
@@ -310,7 +310,7 @@ Toggle membership through the existing accepted-edit and ordered-save flow.
 Animation_Control_Descriptor :: struct {id: int, rect: geometry.Rectangle, icon_id: uiwidgets.Icon_Button_Id, toggle: bool, label: string, order: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L67)
 
 Animation_Control_Descriptor describes one overlay button instance.
 
@@ -322,7 +322,7 @@ Animation_Control_Descriptor describes one overlay button instance.
 Animation_Control_Hit :: struct {refresh_requested: bool, toggle_pause_requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L51)
 
 Actions emitted by one prepared animation-control frame.
 
@@ -334,7 +334,7 @@ Actions emitted by one prepared animation-control frame.
 Animation_Control_Hover_Geometry :: struct {center: geometry.Vector2, boundary: [ANIMATION_CONTROL_HOVER_POINTS]geometry.Vector2, radius: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L60)
 
 Convex rounded hover boundary, independent from control hit bounds.
 
@@ -346,7 +346,7 @@ Convex rounded hover boundary, independent from control hit bounds.
 Animation_Control_Preparation :: struct {visible: bool, slots: Animation_Control_Slots, refresh: uiwidgets.Icon_Button_Result, pause: uiwidgets.Icon_Button_Result, favorite_visible: bool, favorite_active: bool, favorite: uiwidgets.Icon_Button_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L40)
 
 Prepared interaction state for the world animation controls.
 
@@ -358,6 +358,6 @@ Prepared interaction state for the world animation controls.
 Animation_Control_Slots :: struct {panel: geometry.Rectangle, favorite_panel: geometry.Rectangle, refresh: geometry.Rectangle, pause: geometry.Rectangle, favorite: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/animation/animation_controls.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/animation_controls.odin#L31)
 
 Fixed board-relative geometry for the animation controls.

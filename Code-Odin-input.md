@@ -2,17 +2,17 @@
 
 # Odin Package `input`
 
-Source: [`src/view/input`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input)
+Source: [`src/view/input`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input)
 
 Report whether a frame contains a key event of one kind.
 
 ## Source Files
 
-- [`src/view/input/bindings.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin)
-- [`src/view/input/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/clipboard.odin)
-- [`src/view/input/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin)
-- [`src/view/input/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin)
-- [`src/view/input/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin)
+- [`src/view/input/bindings.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin)
+- [`src/view/input/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/clipboard.odin)
+- [`src/view/input/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin)
+- [`src/view/input/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin)
+- [`src/view/input/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin)
 
 ## Constants
 
@@ -24,7 +24,7 @@ Report whether a frame contains a key event of one kind.
 INPUT_BYTE_QUEUE_CAPACITY :: 64 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L14)
 
 Maximum encoded terminal bytes retained across display frames.
 
@@ -36,7 +36,7 @@ Maximum encoded terminal bytes retained across display frames.
 INPUT_EVENT_CAPACITY :: 128
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L8)
 
 Maximum device-independent events retained in one device-poll frame.
 
@@ -48,7 +48,7 @@ Maximum device-independent events retained in one device-poll frame.
 INPUT_HOTKEY_CAPACITY :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L20)
 
 Maximum active or staged bindings in one hotkey registry generation.
 
@@ -60,7 +60,7 @@ Maximum active or staged bindings in one hotkey registry generation.
 INPUT_INJECTED_EVENT_CAPACITY :: 512
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L11)
 
 Maximum synthetic events retained across frame boundaries.
 
@@ -72,7 +72,7 @@ Maximum synthetic events retained across frame boundaries.
 INPUT_PASTE_MAX_BYTES :: INPUT_BYTE_QUEUE_CAPACITY - 12
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L17)
 
 Largest paste payload that leaves room for both bracketed-paste delimiters.
 
@@ -84,7 +84,7 @@ Largest paste payload that leaves room for both bracketed-paste delimiters.
 Input_Modifiers :: bit_set[Input_Modifier]
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L113)
 
 Modifier combination captured atomically with one input event.
 
@@ -98,7 +98,7 @@ Modifier combination captured atomically with one input event.
 Input_Event_Correlation_Status :: enum u8 {None, Ambiguous, Accepted}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L101)
 
 Outcome of classifying one frame's conservative correlation evidence.
 
@@ -110,7 +110,7 @@ Outcome of classifying one frame's conservative correlation evidence.
 Input_Event_Kind :: enum {Press, Repeat, Release, Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L116)
 
 Device-independent event kinds retained in deterministic frame order.
 
@@ -122,7 +122,7 @@ Device-independent event kinds retained in deterministic frame order.
 Input_Event_Origin :: enum u8 {Unknown, Device, Synthetic}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L124)
 
 Source category used to prevent synthetic and device events from being paired.
 
@@ -134,7 +134,7 @@ Source category used to prevent synthetic and device events from being paired.
 Input_Key :: enum {Space, Apostrophe, Comma, Minus, Period, Slash, Digit0, Digit1, Digit2, Digit3, Digit4, Digit5, Digit6, Digit7, Digit8, Digit9, Semicolon, Equal, A, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z, Left_Bracket, Backslash, Right_Bracket, Grave, Escape, Enter, Tab, Backspace, Insert, Delete, Right, Left, Down, Up, Page_Up, Page_Down, Home, End, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12, Keypad0, Keypad1, Keypad2, Keypad3, Keypad4, Keypad5, Keypad6, Keypad7, Keypad8, Keypad9, Keypad_Decimal, Keypad_Divide, Keypad_Multiply, Keypad_Subtract, Keypad_Add, Keypad_Enter, Keypad_Equal, Menu, Count}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L8)
 
 Stable physical keys understood by input routing and terminal encoding.
 
@@ -148,7 +148,7 @@ Values are rendering-backend independent and may cross device, scenario, and pol
 Input_Modifier :: enum {Control, Shift, Alt, Super}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L105)
 
 Modifier levels captured with one input event.
 
@@ -160,7 +160,7 @@ Modifier levels captured with one input event.
 Input_Mouse_Button :: enum u8 {Left, Middle, Right}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L154)
 
 Mouse buttons supported by SGR terminal reporting.
 
@@ -172,7 +172,7 @@ Mouse buttons supported by SGR terminal reporting.
 Input_Owner_Kind :: enum u8 {None, Terminal_Session, Julia_Interactive}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L241)
 
 Exclusive destination for bytes retained across display frames.
 
@@ -184,7 +184,7 @@ Exclusive destination for bytes retained across display frames.
 Input_Pointer_Field :: enum u8 {Screen_Position, Motion, Press_Edges, Release_Edges, Levels, Wheel, Terminal_Position, Terminal_Ownership}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L163)
 
 Independently routable pointer fields in one input-frame value copy.
 
@@ -196,7 +196,7 @@ Independently routable pointer fields in one input-frame value copy.
 Input_Protocol_Key_Outcome :: enum {Not_Applicable, Consumed, Blocked}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L16)
 
 Outcome of attempting one negotiated keyboard-protocol encoding.
 
@@ -210,7 +210,7 @@ Outcome of attempting one negotiated keyboard-protocol encoding.
 input_chord_pressed :: proc(frame: Input_Frame, key: Input_Key, required: Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L25)
 
 Report whether one pressed key event contains every required modifier.
 
@@ -222,7 +222,7 @@ Report whether one pressed key event contains every required modifier.
 input_event_claim :: proc(frame: Input_Frame, event_index: int, state: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L113)
 
 input_event_claim atomically claims one event and any reciprocal text pair.
 
@@ -234,7 +234,7 @@ input_event_claim atomically claims one event and any reciprocal text pair.
 input_event_claim_pair :: proc(frame: Input_Frame, event_index: int, state: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L454)
 
 Atomically mark one correlated physical/text group after protocol-byte admission.
 
@@ -254,7 +254,7 @@ Returns:
 input_event_is_text_candidate :: proc(event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L325)
 
 Report whether one device key can plausibly produce a text event.
 
@@ -266,7 +266,7 @@ Report whether one device key can plausibly produce a text event.
 input_event_text_claims_valid :: proc(frame: Input_Frame, physical_index, text_start, text_count: int, state: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L431)
 
 Return whether every correlated text event is valid and unclaimed.
 
@@ -278,7 +278,7 @@ Return whether every correlated text event is valid and unclaimed.
 input_frame_copy_unclaimed_events :: proc(frame: Input_Frame, claims: ^Input_Event_Claim_State, storage: []Input_Event) -> Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L149)
 
 Copy ordered unclaimed events into caller storage and preserve valid correlation links.
 
@@ -290,7 +290,7 @@ Copy ordered unclaimed events into caller storage and preserve valid correlation
 input_frame_filter_pointer :: proc(frame: Input_Frame, fields: Input_Pointer_Fields, hidden_position: Input_Position = {}) -> Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L272)
 
 Return a value copy exposing only the selected pointer field classes.
 
@@ -305,7 +305,7 @@ may provide an off-surface screen position when hidden coordinates must not hit-
 input_frame_remove_event :: proc(frame: Input_Frame, event_index: int) -> Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L66)
 
 Remove one consumed event while preserving the order of all remaining input.
 
@@ -317,7 +317,7 @@ Remove one consumed event while preserving the order of all remaining input.
 input_frame_repair_copied_correlations :: proc(source_events: []Input_Event, copied_events: []Input_Event, remap: []int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L127)
 
 Remap copied-event correlation indexes and clear links to omitted or invalid partners.
 
@@ -329,7 +329,7 @@ Remap copied-event correlation indexes and clear links to omitted or invalid par
 input_frame_terminal_focused :: proc(frame: Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L308)
 
 Return routed effective focus, defaulting isolated non-routed calls to focused.
 
@@ -341,7 +341,7 @@ Return routed effective focus, defaulting isolated non-routed calls to focused.
 input_get_clipboard_text :: proc() -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/clipboard.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/clipboard.odin#L30)
 
 Copy plain text from SDL ownership into temporary frame storage.
 
@@ -353,7 +353,7 @@ Copy plain text from SDL ownership into temporary frame storage.
 input_hotkey_key :: proc(key: protocol.Hotkey_Key) -> (: Input_Key, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L656)
 
 Convert one protocol key into the portable input vocabulary.
 
@@ -371,7 +371,7 @@ Returns:
 input_key_event_present :: proc(frame: Input_Frame, key: Input_Key, kind: Input_Event_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L4)
 
 Report whether a frame contains a key event of one kind.
 
@@ -383,7 +383,7 @@ Report whether a frame contains a key event of one kind.
 input_key_pressed :: proc(frame: Input_Frame, key: Input_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L15)
 
 Report whether a key has a press edge in this frame.
 
@@ -395,7 +395,7 @@ Report whether a key has a press edge in this frame.
 input_key_pressed_or_repeat :: proc(frame: Input_Frame, key: Input_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L37)
 
 Report whether a key was pressed or auto-repeated this frame.
 
@@ -407,7 +407,7 @@ Report whether a key was pressed or auto-repeated this frame.
 input_key_released :: proc(frame: Input_Frame, key: Input_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L20)
 
 Report whether a key has a release edge in this frame.
 
@@ -419,7 +419,7 @@ Report whether a key has a release edge in this frame.
 input_read_clipboard_text :: proc() -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/clipboard.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/clipboard.odin#L19)
 
 input_read_clipboard_text distinguishes empty content from native read failure.
 
@@ -431,7 +431,7 @@ input_read_clipboard_text distinguishes empty content from native read failure.
 input_registry_action_pressed :: proc(runtime: ^Input_Runtime, frame: Input_Frame, reserved_global_only: bool) -> (: Input_Hotkey_Match, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/bindings.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/bindings.odin#L43)
 
 Resolve the first active semantic chord pressed in deterministic event order.
 
@@ -443,7 +443,7 @@ Resolve the first active semantic chord pressed in deterministic event order.
 input_registry_binding :: proc(command: protocol.Hotkey_Registry_Entry) -> (: Input_Hotkey_Binding, : protocol.Hotkey_Registry_Reason) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L695)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L695)
 
 Validate protocol values independent of transaction index state.
 
@@ -464,7 +464,7 @@ Notes:
 input_runtime_accept_correlation :: proc(runtime: ^Input_Runtime, candidates: Input_Event_Correlation_Candidates) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L365)
 
 Publish one physical/bounded-text correlation and update diagnostics.
 
@@ -476,7 +476,7 @@ Publish one physical/bounded-text correlation and update diagnostics.
 input_runtime_append_event :: proc(runtime: ^Input_Runtime, event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L310)
 
 Append one input event or record bounded capture pressure.
 
@@ -498,7 +498,7 @@ Side effects:
 input_runtime_begin_frame :: proc(runtime: ^Input_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L254)
 
 Reset frame-local capture while preserving queues and lifetime diagnostics.
 
@@ -520,7 +520,7 @@ Side effects:
 input_runtime_begin_registry :: proc(runtime: ^Input_Runtime, command: protocol.Hotkey_Registry_Begin) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L627)
 
 Begin one complete hotkey snapshot, abandoning any older incomplete staging.
 
@@ -540,7 +540,7 @@ Side effects:
 input_runtime_commit_registry :: proc(runtime: ^Input_Runtime, command: protocol.Hotkey_Registry_Commit) -> protocol.Hotkey_Registry_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L777)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L777)
 
 Atomically publish one complete valid snapshot and report its disposition.
 
@@ -563,7 +563,7 @@ Side effects:
 input_runtime_copy_queued_bytes :: proc(runtime: ^Input_Runtime, destination: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L580)
 
 Copy the oldest retained bytes into caller storage without consuming them.
 
@@ -585,7 +585,7 @@ Side effects:
 input_runtime_correlation_candidates :: proc(runtime: ^Input_Runtime) -> Input_Event_Correlation_Candidates {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L336)
 
 Collect device-originated physical and text candidates from current frame storage.
 
@@ -597,7 +597,7 @@ Collect device-originated physical and text candidates from current frame storag
 input_runtime_correlation_status :: proc(runtime: ^Input_Runtime, candidates: Input_Event_Correlation_Candidates) -> Input_Event_Correlation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L384)
 
 Classify whether current candidates support one trustworthy frame-local pair.
 
@@ -609,7 +609,7 @@ Classify whether current candidates support one trustworthy frame-local pair.
 input_runtime_create :: proc(allocator: mem.Allocator) -> ^Input_Runtime {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L224)
 
 Allocate one zeroed fixed-layout input runtime for the display lifetime.
 
@@ -630,7 +630,7 @@ Side effects:
 input_runtime_destroy :: proc(runtime: ^Input_Runtime, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L236)
 
 Release a display-owned input runtime through its creating allocator.
 
@@ -649,7 +649,7 @@ Side effects:
 input_runtime_enqueue_bytes :: proc(runtime: ^Input_Runtime, bytes: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L550)
 
 Atomically append one complete byte sequence to the circular queue.
 
@@ -672,7 +672,7 @@ Side effects:
 input_runtime_events :: proc(runtime: ^Input_Runtime) -> []Input_Event {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L499)
 
 Borrow the valid input-event prefix until the next frame reset.
 
@@ -693,7 +693,7 @@ Notes:
 input_runtime_inject_events :: proc(runtime: ^Input_Runtime, events: []Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L279)
 
 Retain one complete synthetic event sequence for ordinary next-frame polling.
 
@@ -715,7 +715,7 @@ Side effects:
 input_runtime_pop_queued_bytes :: proc(runtime: ^Input_Runtime, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L605)
 
 Consume an accepted byte prefix from the circular queue.
 
@@ -737,7 +737,7 @@ Side effects:
 input_runtime_reconcile_events :: proc(runtime: ^Input_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L414)
 
 Correlate one unambiguous device physical/text pair without inferring OS order.
 
@@ -756,7 +756,7 @@ Side effects:
 input_runtime_reject_registry :: proc(runtime: ^Input_Runtime, reason: protocol.Hotkey_Registry_Reason, index: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L676)
 
 Record the first staging failure while retaining the active snapshot.
 
@@ -776,7 +776,7 @@ Side effects:
 input_runtime_reset_correlations :: proc(runtime: ^Input_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L358)
 
 Clear frame-local correlation metadata before one reconciliation pass.
 
@@ -788,7 +788,7 @@ Clear frame-local correlation metadata before one reconciliation pass.
 input_runtime_set_owner :: proc(runtime: ^Input_Runtime, owner: Input_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L517)
 
 Change byte ownership, discarding anything retained for a stale consumer.
 
@@ -810,7 +810,7 @@ Side effects:
 input_runtime_stage_registry_entry :: proc(runtime: ^Input_Runtime, command: protocol.Hotkey_Registry_Entry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L733)
 
 Validate and stage one indexed semantic binding.
 
@@ -830,7 +830,7 @@ Side effects:
 input_runtime_update_mouse_position :: proc(runtime: ^Input_Runtime, position: Input_Position) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L202)
 
 Record one device-pointer sample and report movement after initialization.
 
@@ -852,7 +852,7 @@ Side effects:
 input_runtime_update_window_focus :: proc(runtime: ^Input_Runtime, focused: bool) -> (current, changed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L180)
 
 Record one window-focus sample and return current state plus transition status.
 
@@ -864,7 +864,7 @@ Record one window-focus sample and return current state plus transition status.
 input_set_clipboard_text :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/clipboard.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/clipboard.odin#L9)
 
 Write plain UTF-8 text to the SDL-owned system clipboard boundary.
 
@@ -876,7 +876,7 @@ Write plain UTF-8 text to the SDL-owned system clipboard boundary.
 input_terminal_admit_kitty_functional :: proc(runtime: ^Input_Runtime, event: Input_Event, flags: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1269)
 
 Admit a canonical functional repeat or release with Kitty event type.
 
@@ -888,7 +888,7 @@ Admit a canonical functional repeat or release with Kitty event type.
 input_terminal_admit_kitty_key :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, flags: u8, claims: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1246)
 
 Atomically admit one Kitty CSI-u key and its correlated text claim.
 
@@ -900,7 +900,7 @@ Atomically admit one Kitty CSI-u key and its correlated text claim.
 input_terminal_admit_modify_other_key :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, codepoint: rune, claims: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1008)
 
 Atomically claim and admit one resolved modifyOtherKeys event.
 
@@ -918,7 +918,7 @@ Side effects:
 input_terminal_append_capability_name :: proc(bytes: []u8, count: ^int, response: termmodel.Terminal_Response) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L663)
 
 Append packed validated XTGETTCAP name bytes from one semantic response.
 
@@ -930,7 +930,7 @@ Append packed validated XTGETTCAP name bytes from one semantic response.
 input_terminal_append_decimal :: proc(bytes: []u8, count: ^int, value: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L491)
 
 Append one nonnegative decimal integer to fixed byte storage.
 
@@ -954,7 +954,7 @@ Side effects:
 input_terminal_append_hex_channel :: proc(bytes: []u8, count: ^int, channel: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L722)
 
 Append one lowercase four-digit hexadecimal channel to fixed storage.
 
@@ -966,7 +966,7 @@ Append one lowercase four-digit hexadecimal channel to fixed storage.
 input_terminal_append_kitty_graphics_identity :: proc(bytes: []u8, count: ^int, response: gfxprotocol.Kitty_Graphics_Response) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L782)
 
 Append Kitty image and placement identity fields to one response header.
 
@@ -978,7 +978,7 @@ Append Kitty image and placement identity fields to one response header.
 input_terminal_append_kitty_modifiers :: proc(bytes: []u8, count: ^int, event: Input_Event, flags: u8, force: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1101)
 
 Append a Kitty modifier field and optional non-press event type.
 
@@ -990,7 +990,7 @@ Append a Kitty modifier field and optional non-press event type.
 input_terminal_append_sgr_color :: proc(bytes: []u8, count: ^int, color: termmodel.Terminal_Color_Reference, foreground: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L580)
 
 Append one semantic SGR color reference to a DECRQSS parameter list.
 
@@ -1002,7 +1002,7 @@ Append one semantic SGR color reference to a DECRQSS parameter list.
 input_terminal_control_byte :: proc(key: Input_Key, modifiers: Input_Modifiers) -> (: u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L206)
 
 Map conventional Ctrl chords to one terminal control byte.
 
@@ -1022,7 +1022,7 @@ Returns:
 input_terminal_drain_graphics_responses :: proc(runtime: ^Input_Runtime, interpreter: ^termemulator.Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L828)
 
 Drain owner-matched Kitty graphics replies after ordinary semantic responses.
 
@@ -1034,7 +1034,7 @@ Drain owner-matched Kitty graphics replies after ordinary semantic responses.
 input_terminal_drain_responses :: proc(runtime: ^Input_Runtime, interpreter: ^termemulator.Interpreter) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L887)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L887)
 
 Drain owner-matched semantic replies before admitting new frame input.
 
@@ -1053,7 +1053,7 @@ Side effects:
 input_terminal_enqueue_clipboard_chord :: proc(runtime: ^Input_Runtime, event: Input_Event, mode: termmodel.Terminal_Input_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1357)
 
 Consume the reserved terminal clipboard chord when present.
 
@@ -1068,7 +1068,7 @@ Returns:
 input_terminal_enqueue_control :: proc(runtime: ^Input_Runtime, event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L232)
 
 Enqueue one control byte, with the conventional Alt ESC prefix when present.
 
@@ -1094,7 +1094,7 @@ Side effects:
 input_terminal_enqueue_editing_event :: proc(runtime: ^Input_Runtime, event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L303)
 
 Enqueue Insert/Delete/Page keys using ordinary or modified CSI forms.
 
@@ -1119,7 +1119,7 @@ Side effects:
 input_terminal_enqueue_frame :: proc(runtime: ^Input_Runtime, frame: Input_Frame, mode: termmodel.Terminal_Input_Mode, modify_other_keys_level: u8 = 0, kitty_keyboard_flags: u8 = 0) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1689)
 
 Encode frame events in retained order into the runtime-owned byte ring.
 
@@ -1146,7 +1146,7 @@ Side effects:
 input_terminal_enqueue_frame_event :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, mode: Input_Terminal_Encoding_Mode, claims: ^Input_Event_Claim_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1648)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1648)
 
 Encode one retained event through clipboard, negotiated, and legacy paths.
 
@@ -1161,7 +1161,7 @@ Returns:
 input_terminal_enqueue_function_event :: proc(runtime: ^Input_Runtime, event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L337)
 
 Enqueue F1-F12 using xterm SS3/CSI conventions.
 
@@ -1187,7 +1187,7 @@ Side effects:
 input_terminal_enqueue_interpreter_frame :: proc(runtime: ^Input_Runtime, interpreter: ^termemulator.Interpreter, frame: Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L916)
 
 Drain semantic replies and then encode one frame under interpreter-owned modes.
 
@@ -1202,7 +1202,7 @@ Side effects:
 input_terminal_enqueue_key_event :: proc(runtime: ^Input_Runtime, event: Input_Event, mode: termmodel.Terminal_Input_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L420)
 
 Enqueue one physical key event while preserving event order.
 
@@ -1226,7 +1226,7 @@ Side effects:
 input_terminal_enqueue_keypad_event :: proc(runtime: ^Input_Runtime, event: Input_Event, mode: termmodel.Terminal_Input_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L385)
 
 Enqueue application-keypad forms, leaving numeric-mode text to Text events.
 
@@ -1254,7 +1254,7 @@ Side effects:
 input_terminal_enqueue_kitty_functional :: proc(runtime: ^Input_Runtime, event: Input_Event, flags: u8) -> Input_Protocol_Key_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1277)
 
 Encode a canonical functional repeat or release when Kitty flag 2 applies.
 
@@ -1266,7 +1266,7 @@ Encode a canonical functional repeat or release when Kitty flag 2 applies.
 input_terminal_enqueue_kitty_key :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, flags: u8, claims: ^Input_Event_Claim_State) -> Input_Protocol_Key_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1307)
 
 Encode one key under accepted Kitty disambiguation and event-type flags.
 
@@ -1278,7 +1278,7 @@ Encode one key under accepted Kitty disambiguation and event-type flags.
 input_terminal_enqueue_modified_final :: proc(runtime: ^Input_Runtime, final: u8, modifiers: Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L140)
 
 Enqueue CSI 1;modifier plus one final byte.
 
@@ -1301,7 +1301,7 @@ Side effects:
 input_terminal_enqueue_modified_tilde :: proc(runtime: ^Input_Runtime, number: int, modifiers: Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L159)
 
 Enqueue CSI number;modifier~ for editing and higher function keys.
 
@@ -1324,7 +1324,7 @@ Side effects:
 input_terminal_enqueue_modify_other_key :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, level: u8, claims: ^Input_Event_Claim_State) -> Input_Protocol_Key_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1034)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1034)
 
 Admit one xterm modifyOtherKeys sequence and claim correlated duplicates.
 
@@ -1340,7 +1340,7 @@ Returns:
 input_terminal_enqueue_mouse :: proc(runtime: ^Input_Runtime, frame: Input_Frame, mode: termmodel.Terminal_Input_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1613)
 
 Encode resolved SGR mouse activity and retain capture across frames.
 
@@ -1367,7 +1367,7 @@ Side effects:
 input_terminal_enqueue_mouse_buttons :: proc(runtime: ^Input_Runtime, frame: Input_Frame, modifier_code: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1486)
 
 Encode button transitions and update application capture state.
 
@@ -1392,7 +1392,7 @@ Side effects:
 input_terminal_enqueue_mouse_motion :: proc(runtime: ^Input_Runtime, frame: Input_Frame, tracking: termmodel.Terminal_Mouse_Tracking_Mode, modifier_code: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1544)
 
 Encode at most one changed-cell motion report.
 
@@ -1418,7 +1418,7 @@ Side effects:
 input_terminal_enqueue_mouse_report :: proc(runtime: ^Input_Runtime, code: int, position: Input_Terminal_Position, released: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1383)
 
 Atomically enqueue one SGR mouse report.
 
@@ -1443,7 +1443,7 @@ Side effects:
 input_terminal_enqueue_mouse_wheel :: proc(runtime: ^Input_Runtime, frame: Input_Frame, modifier_code: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1577)
 
 Encode at most one wheel report from this frame's signed delta.
 
@@ -1467,7 +1467,7 @@ Side effects:
 input_terminal_enqueue_navigation_event :: proc(runtime: ^Input_Runtime, event: Input_Event, mode: termmodel.Terminal_Input_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L264)
 
 Enqueue cursor/navigation keys using DECCKM and xterm modifier forms.
 
@@ -1494,7 +1494,7 @@ Side effects:
 input_terminal_enqueue_paste :: proc(runtime: ^Input_Runtime, text: string, bracketed: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L76)
 
 Atomically admit one bounded clipboard payload and optional DEC wrappers.
 
@@ -1522,7 +1522,7 @@ Side effects:
 input_terminal_enqueue_protocol_key :: proc(runtime: ^Input_Runtime, frame: Input_Frame, event_index: int, mode: Input_Terminal_Encoding_Mode, claims: ^Input_Event_Claim_State) -> Input_Protocol_Key_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1326)
 
 Apply negotiated keyboard precedence for one physical key event.
 
@@ -1534,7 +1534,7 @@ Apply negotiated keyboard precedence for one physical key event.
 input_terminal_enqueue_response :: proc(runtime: ^Input_Runtime, response: termmodel.Terminal_Response) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L757)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L757)
 
 Encode one parsed semantic response into fixed stack storage.
 
@@ -1546,7 +1546,7 @@ Encode one parsed semantic response into fixed stack storage.
 input_terminal_enqueue_string :: proc(runtime: ^Input_Runtime, sequence: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L54)
 
 Enqueue one complete string without exposing ring storage.
 
@@ -1569,7 +1569,7 @@ Side effects:
 input_terminal_enqueue_text_event :: proc(runtime: ^Input_Runtime, event: Input_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L462)
 
 Enqueue one Unicode text event, adding an Alt/meta ESC prefix atomically.
 
@@ -1593,7 +1593,7 @@ Side effects:
 input_terminal_format_color_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L733)
 
 Format one xterm dynamic-color query reply into fixed storage.
 
@@ -1605,7 +1605,7 @@ Format one xterm dynamic-color query reply into fixed storage.
 input_terminal_format_decrqss_payload :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L607)
 
 Format one positive DECRQSS payload after its fixed response introducer.
 
@@ -1617,7 +1617,7 @@ Format one positive DECRQSS payload after its fixed response introducer.
 input_terminal_format_decrqss_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L646)
 
 Format one DECRQSS positive or standard negative response.
 
@@ -1629,7 +1629,7 @@ Format one DECRQSS positive or standard negative response.
 input_terminal_format_keyboard_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L520)
 
 Format one keyboard-negotiation response into caller-owned fixed storage.
 
@@ -1641,7 +1641,7 @@ Format one keyboard-negotiation response into caller-owned fixed storage.
 input_terminal_format_kitty_functional :: proc(bytes: []u8, event: Input_Event, flags: u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1171)
 
 Format one canonical Kitty functional key with a non-press event type.
 
@@ -1653,7 +1653,7 @@ Format one canonical Kitty functional key with a non-press event type.
 input_terminal_format_kitty_graphics_response :: proc(bytes: []u8, response: gfxprotocol.Kitty_Graphics_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L804)
 
 Format one structured Kitty graphics acknowledgement into fixed storage.
 
@@ -1665,7 +1665,7 @@ Format one structured Kitty graphics acknowledgement into fixed storage.
 input_terminal_format_kitty_key :: proc(bytes: []u8, codepoint: rune, frame: Input_Frame, event_index: int, flags: u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1119)
 
 Format one Kitty CSI-u key sequence into caller-owned fixed storage.
 
@@ -1677,7 +1677,7 @@ Format one Kitty CSI-u key sequence into caller-owned fixed storage.
 input_terminal_format_modify_other_key :: proc(bytes: []u8, modifiers: Input_Modifiers, codepoint: rune) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L987)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L987)
 
 Format one xterm modifyOtherKeys sequence into caller-owned fixed storage.
 
@@ -1695,7 +1695,7 @@ Side effects:
 input_terminal_format_size_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L701)
 
 Format one terminal-size response with its xterm report selector.
 
@@ -1707,7 +1707,7 @@ Format one terminal-size response with its xterm report selector.
 input_terminal_format_static_response :: proc(bytes: []u8, kind: termmodel.Terminal_Response_Kind) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L543)
 
 Copy one fixed identity or status response into caller-owned storage.
 
@@ -1719,7 +1719,7 @@ Copy one fixed identity or status response into caller-owned storage.
 input_terminal_format_status_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L559)
 
 Format one cursor or private-mode status response into fixed storage.
 
@@ -1731,7 +1731,7 @@ Format one cursor or private-mode status response into fixed storage.
 input_terminal_format_xtgetcap_response :: proc(bytes: []u8, response: termmodel.Terminal_Response) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L679)
 
 Format one allowlisted or valid-unknown XTGETTCAP response.
 
@@ -1743,7 +1743,7 @@ Format one allowlisted or valid-unknown XTGETTCAP response.
 input_terminal_frame_has_text :: proc(frame: Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1195)
 
 Return whether a frame contains any unclaimed text evidence.
 
@@ -1755,7 +1755,7 @@ Return whether a frame contains any unclaimed text evidence.
 input_terminal_kitty_associated_text :: proc(frame: Input_Frame, event_index: int) -> Input_Terminal_Kitty_Associated_Text {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1074)
 
 Resolve one physical event's validated contiguous associated-text run.
 
@@ -1767,7 +1767,7 @@ Resolve one physical event's validated contiguous associated-text run.
 input_terminal_kitty_codepoint :: proc(frame: Input_Frame, event_index: int, flags: u8) -> (: rune, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1221)
 
 Resolve one key represented in CSI-u form by accepted Kitty flags.
 
@@ -1779,7 +1779,7 @@ Resolve one key represented in CSI-u form by accepted Kitty flags.
 input_terminal_kitty_event_applies :: proc(event: Input_Event, flags: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1292)
 
 Return whether accepted Kitty flags represent this physical event kind.
 
@@ -1791,7 +1791,7 @@ Return whether accepted Kitty flags represent this physical event kind.
 input_terminal_kitty_event_type :: proc(kind: Input_Event_Kind) -> (: u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1063)
 
 Return the Kitty event-type value for one physical event.
 
@@ -1803,7 +1803,7 @@ Return the Kitty event-type value for one physical event.
 input_terminal_kitty_functional_key :: proc(key: Input_Key) -> Input_Terminal_Kitty_Functional_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1153)
 
 Resolve one navigation, editing, or function key to its canonical Kitty form.
 
@@ -1815,7 +1815,7 @@ Resolve one navigation, editing, or function key to its canonical Kitty form.
 input_terminal_kitty_keypad_codepoint :: proc(key: Input_Key) -> (: rune, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1187)
 
 Map one distinct keypad key to its Kitty private-use codepoint.
 
@@ -1827,7 +1827,7 @@ Map one distinct keypad key to its Kitty private-use codepoint.
 input_terminal_kitty_modifier_parameter :: proc(modifiers: Input_Modifiers) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1054)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1054)
 
 Return the Kitty modifier parameter, including the supported Super bit.
 
@@ -1839,7 +1839,7 @@ Return the Kitty modifier parameter, including the supported Super bit.
 input_terminal_kitty_reports_ordinary :: proc(frame: Input_Frame, event: Input_Event, flags: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1205)
 
 Return whether accepted Kitty reporting flags require one ordinary key identity.
 
@@ -1851,7 +1851,7 @@ Return whether accepted Kitty reporting flags require one ordinary key identity.
 input_terminal_modifier_parameter :: proc(modifiers: Input_Modifiers) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L114)
 
 Return the xterm modifier parameter, where one represents no modifiers.
 
@@ -1869,7 +1869,7 @@ Returns:
 input_terminal_modify_other_keys_applies :: proc(level: u8, event: Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L939)
 
 Return whether the selected xterm level extends one modifier combination.
 
@@ -1881,7 +1881,7 @@ Return whether the selected xterm level extends one modifier combination.
 input_terminal_modify_other_keys_codepoint :: proc(frame: Input_Frame, event_index: int) -> (: rune, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L959)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L959)
 
 Resolve the xterm codepoint from paired text or stable physical identity.
 
@@ -1893,7 +1893,7 @@ Resolve the xterm codepoint from paired text or stable physical identity.
 input_terminal_mouse_button_code :: proc(button: Input_Mouse_Button) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1407)
 
 Return the SGR base code for one supported mouse button.
 
@@ -1911,7 +1911,7 @@ Returns:
 input_terminal_mouse_modifier_code :: proc(modifiers: Input_Modifiers) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1426)
 
 Add protocol-supported keyboard modifiers to one SGR mouse code.
 
@@ -1932,7 +1932,7 @@ Notes:
 input_terminal_mouse_motion_code :: proc(runtime: ^Input_Runtime) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1519)
 
 Resolve the SGR motion code for the first captured button or no-button motion.
 
@@ -1950,7 +1950,7 @@ Returns:
 input_terminal_ordinary_key_codepoint :: proc(key: Input_Key) -> (: rune, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L929)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L929)
 
 Map one ordinary physical key to its stable unshifted ASCII identity.
 
@@ -1962,7 +1962,7 @@ Map one ordinary physical key to its stable unshifted ASCII identity.
 input_terminal_producer_matches_owner :: proc(producer: termmodel.Terminal_Producer, owner: Input_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L505)
 
 Return whether one interpreter producer is the runtime's current input owner.
 
@@ -1974,7 +1974,7 @@ Return whether one interpreter producer is the runtime's current input owner.
 input_terminal_response_ready :: proc(interpreter: ^termemulator.Interpreter, response: termmodel.Terminal_Response, owner: Input_Owner) -> (ready, waiting: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L863)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L863)
 
 Resolve whether the semantic response head is ready for the current owner.
 
@@ -1992,7 +1992,7 @@ Side effects:
 input_terminal_retry_mouse_releases :: proc(runtime: ^Input_Runtime, modifiers: Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1453)
 
 Retry captured releases before accepting newer mouse activity.
 
@@ -2019,7 +2019,7 @@ Side effects:
 input_terminal_select_mouse_position :: proc(frame: Input_Frame, pixel_coordinates: bool) -> Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L1588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L1588)
 
 Select the UI-resolved coordinate space negotiated for SGR reporting.
 
@@ -2031,7 +2031,7 @@ Select the UI-resolved coordinate space negotiated for SGR reporting.
 input_terminal_special_control_byte :: proc(key: Input_Key) -> (: u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L184)
 
 Map one non-alphabetic key to its conventional terminal control byte.
 
@@ -2051,7 +2051,7 @@ Returns:
 Input_Event :: struct {kind: Input_Event_Kind, key: Input_Key, modifiers: Input_Modifiers, codepoint: rune, origin: Input_Event_Origin, correlation: Input_Event_Correlation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L138)
 
 One bounded keyboard or Unicode text event.
 
@@ -2063,7 +2063,7 @@ One bounded keyboard or Unicode text event.
 Input_Event_Claim_State :: struct {claimed: [INPUT_EVENT_CAPACITY]bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L108)
 
 Fixed frame-local record of events already consumed by an extended encoder.
 
@@ -2075,7 +2075,7 @@ Fixed frame-local record of events already consumed by an extended encoder.
 Input_Event_Correlation :: struct {partner_index: u16, partner_count: u16, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L131)
 
 Reciprocal frame-local relationship between one physical event and bounded text.
 
@@ -2087,7 +2087,7 @@ Reciprocal frame-local relationship between one physical event and bounded text.
 Input_Event_Correlation_Candidates :: struct {physical_index: int, physical_count: int, text_start: int, text_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L93)
 
 Candidate indexes and counts collected for one conservative reconciliation pass.
 
@@ -2099,7 +2099,7 @@ Candidate indexes and counts collected for one conservative reconciliation pass.
 Input_Frame :: struct {events: []Input_Event, window_focused: bool, window_focus_changed: bool, mouse_position: Input_Position, mouse_moved: bool, mouse_modifiers: Input_Modifiers, mouse_pressed: Input_Mouse_Buttons, mouse_left_clicks: u8, mouse_released: Input_Mouse_Buttons, mouse_down: Input_Mouse_Buttons, mouse_wheel_delta: f32, sample_time_seconds: f64, terminal_mouse_position: Input_Terminal_Position, terminal_mouse_pixel_position: Input_Terminal_Position, terminal_mouse_position_valid: bool, terminal_mouse_inside: bool, terminal_mouse_owned: bool, terminal_focus_known: bool, terminal_focused: bool, terminal_focus_changed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L198)
 
 Borrowed once-per-frame input snapshot spanning keyboard, focus, and pointer state.
 
@@ -2115,7 +2115,7 @@ Only `events` borrows runtime storage; every other field is a frame-local value.
 Input_Hotkey_Binding :: struct {action: protocol.Logical_Action, key: Input_Key, modifiers: Input_Modifiers, scope: protocol.Hotkey_Scope}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L255)
 
 Validated semantic chord retained in one active or staged registry snapshot.
 
@@ -2127,7 +2127,7 @@ Validated semantic chord retained in one active or staged registry snapshot.
 Input_Hotkey_Match :: struct {action: protocol.Logical_Action, event_index: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L263)
 
 First registered semantic action matched to its device-frame event position.
 
@@ -2139,7 +2139,7 @@ First registered semantic action matched to its device-frame event position.
 Input_Owner :: struct {kind: Input_Owner_Kind, id: u64, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L248)
 
 Generational identity preventing retained bytes from reaching a later consumer.
 
@@ -2151,7 +2151,7 @@ Generational identity preventing retained bytes from reaching a later consumer.
 Input_Position :: struct {x: f32, y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L148)
 
 Device-independent screen-space mouse coordinates.
 
@@ -2163,7 +2163,7 @@ Device-independent screen-space mouse coordinates.
 Input_Runtime :: struct {events: [INPUT_EVENT_CAPACITY]Input_Event, event_count: int, event_overflow_count: u64, event_frame_overflowed: bool, correlation_accepted_count: u64, correlation_ambiguous_count: u64, injected_events: [INPUT_INJECTED_EVENT_CAPACITY]Input_Event, injected_event_count: int, injected_event_rejection_count: u64, window_focus_known: bool, window_focused: bool, mouse_position_known: bool, device_mouse_position: Input_Position, device_mouse_down: Input_Mouse_Buttons, byte_queue: [INPUT_BYTE_QUEUE_CAPACITY]u8, byte_queue_start: int, byte_queue_count: int, byte_queue_high_water: int, byte_queue_rejection_count: u64, input_fallback_count: u64, input_atomic_rejection_count: u64, byte_delivery_rejection_count: u64, paste_admission_count: u64, paste_rejection_count: u64, stale_byte_discard_count: u64, owner: Input_Owner, mouse_captured: Input_Mouse_Buttons, mouse_pending_releases: Input_Mouse_Buttons, mouse_release_positions: [3]Input_Terminal_Position, mouse_last_position: Input_Terminal_Position, mouse_last_position_valid: bool, mouse_last_pixel_coordinates: bool, active_bindings: [INPUT_HOTKEY_CAPACITY]Input_Hotkey_Binding, active_binding_count: int, active_registry_generation: u64, staging_bindings: [INPUT_HOTKEY_CAPACITY]Input_Hotkey_Binding, staging_indexes: [INPUT_HOTKEY_CAPACITY]bool, staging_binding_count: int, staging_expected_count: int, staging_registry_generation: u64, staging_reason: protocol.Hotkey_Registry_Reason, staging_offending_index: i32, registry_acceptance_count: u64, registry_rejection_count: u64, registry_abandonment_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/runtime.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/runtime.odin#L26)
 
 Display-lifetime fixed storage for input capture and queued terminal bytes.
 
@@ -2178,7 +2178,7 @@ shutdown. Frame views borrow its storage and remain valid only until the next po
 Input_Terminal_Encoding_Mode :: struct {terminal: termmodel.Terminal_Input_Mode, modify_other_keys_level: u8, kitty_keyboard_flags: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L23)
 
 Interpreter-owned modes used while encoding one terminal input frame.
 
@@ -2190,7 +2190,7 @@ Interpreter-owned modes used while encoding one terminal input frame.
 Input_Terminal_Kitty_Associated_Text :: struct {start: int, count: int, available: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L36)
 
 Validated frame-local run of committed text associated with one physical key.
 
@@ -2202,7 +2202,7 @@ Validated frame-local run of committed text associated with one physical key.
 Input_Terminal_Kitty_Functional_Key :: struct {number: int, final: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/terminal.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/terminal.odin#L30)
 
 Canonical Kitty number and final byte for one functional key.
 
@@ -2214,6 +2214,6 @@ Canonical Kitty number and final byte for one functional key.
 Input_Terminal_Position :: struct {column: int, row: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/types.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/types.odin#L188)
 
 One-based live terminal-grid coordinates resolved by the UI.

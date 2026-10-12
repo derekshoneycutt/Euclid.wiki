@@ -2,12 +2,12 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin)
-- [`src/audio/chalk_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin)
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin)
+- [`src/audio/chalk_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f
 advance_chalk_gain :: proc(current, target, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L17)
 
 Advance a bounded linear gain envelope without overshooting its target.
 
@@ -31,7 +31,7 @@ Advance a bounded linear gain envelope without overshooting its target.
 chalk_drawing_activity_is_binary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L29)
 
 Verify semantic drawing activity is idempotent and explicitly replaceable.
 
@@ -43,7 +43,7 @@ Verify semantic drawing activity is idempotent and explicitly replaceable.
 chalk_gain_envelope_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L7)
 
 Verify the gain envelope reaches each target without overshoot.
 
@@ -55,7 +55,7 @@ Verify the gain envelope reaches each target without overshoot.
 chalk_loop_segment :: proc(cursor, total, requested: u32) -> Chalk_Loop_Segment {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L30)
 
 Select the next contiguous source span, wrapping only at the authored boundary.
 
@@ -67,7 +67,7 @@ Select the next contiguous source span, wrapping only at the authored boundary.
 chalk_loop_segments_wrap_at_source_boundary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L15)
 
 Verify queue slices wrap only at the authored end-to-start boundary.
 
@@ -79,7 +79,7 @@ Verify queue slices wrap only at the authored end-to-start boundary.
 set_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime, active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L40)
 
 Replace activity with the semantic state of the latest accepted animation tick.
 
@@ -91,6 +91,6 @@ Replace activity with the semantic state of the latest accepted animation tick.
 update_chalk_policy :: proc(runtime: ^Chalk_Audio_Runtime, enabled, paused: bool, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/chalk.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L48)
 
 Advance the display-independent envelope for the current audible policy.

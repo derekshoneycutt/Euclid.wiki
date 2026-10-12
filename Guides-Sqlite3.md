@@ -294,8 +294,8 @@ The vendored SQLite build includes FTS5 and the spellfix extension needed by the
 index. Runtime extension loading is not used. Connections must have exclusive,
 sequential ownership; the content worker owns its connection, while the user-data store
 is only handed to a settings worker for bounded work that is joined before reuse. See
-[`sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/sqlite/), the [SQLite binding](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/libs/sqlite3/sqlite3.odin),
-and [SQLite build configuration](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/build_config.jl).
+[`sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/sqlite/), the [SQLite binding](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/libs/sqlite3/sqlite3.odin),
+and [SQLite build configuration](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/build_config.jl).
 
 The low-level binding also uses temporary scratch storage for operations such as
 immutable-URI path encoding, and `SQLITE_TRANSIENT` when binding text so SQLite copies
@@ -307,16 +307,16 @@ the substrate rather than in consumer schema policy.
 
 | If the change is about… | Start here |
 | --- | --- |
-| Connection, statement, binding, or column mechanics | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/sqlite/) |
-| SQLite native build and binding | [`libs/sqlite3/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/libs/sqlite3/) and [`build_config.jl`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/build_config.jl) |
-| Content declarations, editions, or search corpus | [`src/content/localization/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/content/localization/), [`src/julia/search/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/julia/search/) |
-| Content database schema and generation | [`schema.sql`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/content_builder/sql/schema.sql), [`content_builder/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/content_builder/) |
-| Content admission, named SQL, or worker lifecycle | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/) |
-| Search syntax and query validation | [`query.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/content/query.odin) |
-| Known preference identities, defaults, and validation | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/settings/) |
-| User database schema, path, admission, and transactions | [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/) |
-| Startup preference loading and overrides | [`launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/app/launch.odin) |
-| Runtime saves and shutdown drain | [`settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin), [`shutdown.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/shutdown.odin) |
+| Connection, statement, binding, or column mechanics | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/sqlite/) |
+| SQLite native build and binding | [`libs/sqlite3/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/libs/sqlite3/) and [`build_config.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/build_config.jl) |
+| Content declarations, editions, or search corpus | [`src/content/localization/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/content/localization/), [`src/julia/search/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/search/) |
+| Content database schema and generation | [`schema.sql`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/content_builder/sql/schema.sql), [`content_builder/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/content_builder/) |
+| Content admission, named SQL, or worker lifecycle | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/) |
+| Search syntax and query validation | [`query.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/query.odin) |
+| Known preference identities, defaults, and validation | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/settings/) |
+| User database schema, path, admission, and transactions | [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/) |
+| Startup preference loading and overrides | [`launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin) |
+| Runtime saves and shutdown drain | [`settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin), [`shutdown.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/shutdown.odin) |
 
 The tests beside these modules cover substrate mechanics, database admission,
 content-generation validation, settings loads and commits, and save lifecycle behavior.

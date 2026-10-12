@@ -2,19 +2,19 @@
 
 # Odin Package `termsession`
 
-Source: [`src/terminal/session`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session)
+Source: [`src/terminal/session`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session)
 
 ## Source Files
 
-- [`src/terminal/session/backend.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin)
-- [`src/terminal/session/fake_backend.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin)
-- [`src/terminal/session/native_backend_linux.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/native_backend_linux.odin)
-- [`src/terminal/session/plan.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin)
-- [`src/terminal/session/plan_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan_test.odin)
-- [`src/terminal/session/session.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin)
-- [`src/terminal/session/session_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin)
-- [`src/terminal/session/unix_backend_unix.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin)
-- [`src/terminal/session/windows_launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin)
+- [`src/terminal/session/backend.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin)
+- [`src/terminal/session/fake_backend.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin)
+- [`src/terminal/session/native_backend_linux.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/native_backend_linux.odin)
+- [`src/terminal/session/plan.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin)
+- [`src/terminal/session/plan_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan_test.odin)
+- [`src/terminal/session/session.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin)
+- [`src/terminal/session/session_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin)
+- [`src/terminal/session/unix_backend_unix.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin)
+- [`src/terminal/session/windows_launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin)
 
 ## Constants
 
@@ -26,7 +26,7 @@ Source: [`src/terminal/session`](https://github.com/derekshoneycutt/Euclid/blob/
 Native_Terminal_Backend :: Unix_Terminal_Backend
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/native_backend_linux.odin#L5)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/native_backend_linux.odin#L5)
 
 Production terminal backend selected for Linux builds.
 
@@ -38,7 +38,7 @@ Production terminal backend selected for Linux builds.
 PROCESS_CLEANUP_REGISTRY_CAPACITY :: 4
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L12)
 
 Maximum application-lived cleanup records retained after session transfer.
 
@@ -50,7 +50,7 @@ Maximum application-lived cleanup records retained after session transfer.
 PROCESS_CLEANUP_TOKEN_WORDS :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L15)
 
 Fixed aligned opaque storage available to one platform cleanup record.
 
@@ -62,7 +62,7 @@ Fixed aligned opaque storage available to one platform cleanup record.
 PROCESS_PLAN_ARGUMENT_CAPACITY :: shell.SHELL_RESOLVED_ARGUMENT_CAPACITY
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L7)
 
 Maximum argv entries inherited from bounded shell resolution.
 
@@ -74,7 +74,7 @@ Maximum argv entries inherited from bounded shell resolution.
 PROCESS_PLAN_ARGUMENT_MAX_BYTES :: 4 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L10)
 
 Maximum UTF-8 bytes in one process argument.
 
@@ -86,7 +86,7 @@ Maximum UTF-8 bytes in one process argument.
 PROCESS_PLAN_ARGUMENT_TOTAL_MAX_BYTES :: shell.SHELL_RESOLVED_BYTE_CAPACITY
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L13)
 
 Maximum combined UTF-8 argument bytes in one owned plan.
 
@@ -98,7 +98,7 @@ Maximum combined UTF-8 argument bytes in one owned plan.
 PROCESS_PLAN_ENVIRONMENT_CAPACITY :: 64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L19)
 
 Maximum ordered environment mutations in one plan.
 
@@ -110,7 +110,7 @@ Maximum ordered environment mutations in one plan.
 PROCESS_PLAN_ENVIRONMENT_TOTAL_MAX_BYTES :: 16 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L22)
 
 Maximum combined UTF-8 key/value bytes for environment mutations.
 
@@ -122,7 +122,7 @@ Maximum combined UTF-8 key/value bytes for environment mutations.
 PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES :: 4 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L16)
 
 Maximum UTF-8 bytes in the absolute launch directory.
 
@@ -134,7 +134,7 @@ Maximum UTF-8 bytes in the absolute launch directory.
 TERMINAL_PROCESS_CLOSE_GRACE_NS :: u64(2_000_000_000)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L45)
 
 Default graceful and final reconciliation windows in monotonic nanoseconds.
 
@@ -146,7 +146,7 @@ Default graceful and final reconciliation windows in monotonic nanoseconds.
 TERMINAL_SESSION_INPUT_MAX_BYTES :: 256
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L9)
 
 Maximum input bytes carried by one session input request.
 
@@ -158,7 +158,7 @@ Maximum input bytes carried by one session input request.
 TERMINAL_SESSION_OUTPUT_MAX_BYTES :: 8 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L6)
 
 Maximum output bytes returned by one session-manager update.
 
@@ -170,7 +170,7 @@ Maximum output bytes returned by one session-manager update.
 Terminal_Dimensions :: protocol.Terminal_Dimensions
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L18)
 
 Shared pseudoterminal viewport dimensions owned by the protocol boundary.
 
@@ -182,7 +182,7 @@ Shared pseudoterminal viewport dimensions owned by the protocol boundary.
 UNIX_TERMINAL_ENVIRONMENT_CAPACITY :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L16)
 
 Maximum effective child environment entries, excluding the trailing nil pointer.
 
@@ -194,7 +194,7 @@ Maximum effective child environment entries, excluding the trailing nil pointer.
 UNIX_TERMINAL_INPUT_CAPACITY :: 8 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L19)
 
 Maximum input bytes retained while the nonblocking PTY is backpressured.
 
@@ -206,7 +206,7 @@ Maximum input bytes retained while the nonblocking PTY is backpressured.
 UNIX_TERMINAL_PATH_MAX_BYTES :: 4 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L22)
 
 Maximum bytes in one executable path candidate including its NUL terminator.
 
@@ -218,7 +218,7 @@ Maximum bytes in one executable path candidate including its NUL terminator.
 UNIX_TERMINAL_WORKSPACE_ARENA_SIZE :: 256 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L13)
 
 Virtual storage reserved once for the reusable workspace plus alignment.
 
@@ -230,7 +230,7 @@ Virtual storage reserved once for the reusable workspace plus alignment.
 UNIX_TERMINAL_WORKSPACE_BYTES :: 192 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L10)
 
 Bytes in the sole per-session Linux native-string workspace.
 
@@ -254,7 +254,7 @@ Linux request from asm-generic/ioctls.h.
 Backend_Exit_Kind :: enum u8 {Exited, Signalled, Infrastructure_Failure}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L29)
 
 Mechanism-level classification of one fully reconciled process exit.
 
@@ -266,7 +266,7 @@ Mechanism-level classification of one fully reconciled process exit.
 Backend_Start_Status :: enum u8 {Started, Executable_Not_Found, Resource_Unavailable, Internal_Failure}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L21)
 
 Result of acquiring all resources needed for one backend operation.
 
@@ -278,7 +278,7 @@ Result of acquiring all resources needed for one backend operation.
 Environment_Change_Kind :: enum u8 {Set, Unset}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L40)
 
 Mutation applied to the inherited or initially empty process environment.
 
@@ -290,7 +290,7 @@ Mutation applied to the inherited or initially empty process environment.
 Process_Cleanup_Status :: enum u8 {Pending, Complete, Incomplete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L49)
 
 Lifecycle of one application-owned platform cleanup responsibility.
 
@@ -302,7 +302,7 @@ Lifecycle of one application-owned platform cleanup responsibility.
 Process_Plan_Error :: enum u8 {None, Empty_Arguments, Too_Many_Arguments, Empty_Executable, Argument_Too_Long, Arguments_Too_Long, Invalid_Argument, Invalid_Working_Directory, Working_Directory_Too_Long, Too_Many_Environment_Changes, Invalid_Environment_Key, Invalid_Environment_Value, Environment_Too_Long}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L97)
 
 Canonical reason a process plan cannot be built or admitted.
 
@@ -314,7 +314,7 @@ Canonical reason a process plan cannot be built or admitted.
 Process_Plan_Execution_Mode :: enum u8 {Direct}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L25)
 
 Supported process creation strategy; direct launch performs no shell evaluation.
 
@@ -326,7 +326,7 @@ Supported process creation strategy; direct launch performs no shell evaluation.
 Process_Plan_Exit_Policy :: enum u8 {Report_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L35)
 
 Supported process-completion reporting policy.
 
@@ -338,7 +338,7 @@ Supported process-completion reporting policy.
 Process_Plan_Result_Kind :: enum u8 {Success, Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L114)
 
 Discriminator for process-plan construction.
 
@@ -350,7 +350,7 @@ Discriminator for process-plan construction.
 Process_Plan_Terminal_Mode :: enum u8 {Foreground_Pseudoterminal}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L30)
 
 Supported terminal attachment policy for directly launched processes.
 
@@ -362,7 +362,7 @@ Supported terminal attachment policy for directly launched processes.
 Terminal_Input_Target :: enum u8 {Julia_Repl, Terminal_Session}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L22)
 
 Destination selected for user terminal input at the service boundary.
 
@@ -374,7 +374,7 @@ Destination selected for user terminal input at the service boundary.
 Terminal_Process_Close_Phase :: enum u8 {None, Graceful_Requested, Force_Requested, Reaping, Transferred, Complete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L35)
 
 Escalation phase for bounded foreground-process reconciliation.
 
@@ -386,7 +386,7 @@ Escalation phase for bounded foreground-process reconciliation.
 Terminal_Session_Completion_Kind :: enum u8 {Exited, Signalled, Cancelled, Infrastructure_Failure}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L126)
 
 Owner-visible classification of one completed foreground operation.
 
@@ -398,7 +398,7 @@ Owner-visible classification of one completed foreground operation.
 Terminal_Session_Rejection :: enum u8 {None, Invalid_Request, Stale_Owner, Foreground_Busy, Invalid_Plan, Executable_Not_Found, Resource_Unavailable, Backend_Failure, Stale_Operation, Unsupported}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L65)
 
 Stable semantic reason a session request was not applied.
 
@@ -410,7 +410,7 @@ Stable semantic reason a session request was not applied.
 Terminal_Session_Signal :: enum u8 {Interrupt, Terminate, Force_Terminate}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L112)
 
 Control action requested for the active foreground process group.
 
@@ -422,7 +422,7 @@ Control action requested for the active foreground process group.
 Terminal_Session_State :: enum u8 {Inactive, Running, Cancelling}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L28)
 
 Foreground operation lifecycle held by the session manager.
 
@@ -436,7 +436,7 @@ Foreground operation lifecycle held by the session manager.
 Process_Cleanup_Handler :: proc(entry: ^Process_Cleanup_Entry) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L56)
 
 Advance or release one opaque platform cleanup token without blocking.
 
@@ -448,7 +448,7 @@ Advance or release one opaque platform cleanup token without blocking.
 Terminal_Backend_Close_Handler :: proc(user_data: rawptr)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L98)
 
 Release resources for the active or partially started backend operation.
 
@@ -460,7 +460,7 @@ Release resources for the active or partially started backend operation.
 Terminal_Backend_Poll_Exit_Handler :: proc(user_data: rawptr) -> Backend_Exit_Progress
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L94)
 
 Report a final exit only after all process output has become pollable or drained.
 
@@ -472,7 +472,7 @@ Report a final exit only after all process output has become pollable or drained
 Terminal_Backend_Poll_Output_Handler :: proc(user_data: rawptr, destination: []u8) -> int
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L79)
 
 Copy currently available output without blocking and return bytes written.
 
@@ -484,7 +484,7 @@ Copy currently available output without blocking and return bytes written.
 Terminal_Backend_Request_Handler :: proc(user_data: rawptr) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L91)
 
 Request an interrupt from the active foreground process group.
 
@@ -496,7 +496,7 @@ Request an interrupt from the active foreground process group.
 Terminal_Backend_Resize_Handler :: proc(user_data: rawptr, dimensions: Terminal_Dimensions) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L87)
 
 Apply positive character dimensions to one active pseudoterminal.
 
@@ -508,7 +508,7 @@ Apply positive character dimensions to one active pseudoterminal.
 Terminal_Backend_Start_Handler :: proc(user_data: rawptr, plan: ^Process_Plan, dimensions: Terminal_Dimensions) -> Backend_Start_Status
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L74)
 
 Start one process from a validated owned plan and positive viewport dimensions.
 
@@ -520,7 +520,7 @@ Start one process from a validated owned plan and positive viewport dimensions.
 Terminal_Backend_Transfer_Handler :: proc(user_data: rawptr, registry: ^Process_Cleanup_Registry, generation: u64) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L101)
 
 Transfer unreconciled platform state into application-owned fixed storage.
 
@@ -532,7 +532,7 @@ Transfer unreconciled platform state into application-owned fixed storage.
 Terminal_Backend_Write_Input_Handler :: proc(user_data: rawptr, bytes: []u8) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L83)
 
 Accept one bounded input fragment without retaining the caller's slice.
 
@@ -544,7 +544,7 @@ Accept one bounded input fragment without retaining the caller's slice.
 fake_terminal_backend_cleanup_poll :: proc(entry: ^Process_Cleanup_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L157)
 
 Poll one transferred fake token and report its configured readiness.
 
@@ -556,7 +556,7 @@ Poll one transferred fake token and report its configured readiness.
 fake_terminal_backend_cleanup_release :: proc(entry: ^Process_Cleanup_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L164)
 
 Record final release of one transferred fake token.
 
@@ -568,7 +568,7 @@ Record final release of one transferred fake token.
 fake_terminal_backend_close :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L149)
 
 Record deterministic resource closure and clear exit readiness.
 
@@ -580,7 +580,7 @@ Record deterministic resource closure and clear exit readiness.
 fake_terminal_backend_finish :: proc(backend: ^Fake_Terminal_Backend, exit: Backend_Exit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L234)
 
 Configure one fully reconciled exit for the next service update.
 
@@ -595,7 +595,7 @@ Side effects:
 fake_terminal_backend_force_terminate :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L128)
 
 Record one accepted forced-termination request.
 
@@ -607,7 +607,7 @@ Record one accepted forced-termination request.
 fake_terminal_backend_make :: proc(backend: ^Fake_Terminal_Backend) -> Terminal_Process_Backend {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L196)
 
 Build the common backend table around one fake mechanism state.
 
@@ -625,7 +625,7 @@ Returns:
 fake_terminal_backend_poll_exit :: proc(user_data: rawptr) -> Backend_Exit_Progress {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L138)
 
 Poll the configured fake exit readiness without consuming it.
 
@@ -640,7 +640,7 @@ Returns:
 fake_terminal_backend_poll_output :: proc(user_data: rawptr, destination: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L85)
 
 Transfer queued fake output at most once.
 
@@ -662,7 +662,7 @@ Side effects:
 fake_terminal_backend_queue_output :: proc(backend: ^Fake_Terminal_Backend, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L220)
 
 Replace queued output with one fragment for the next service update.
 
@@ -680,7 +680,7 @@ Side effects:
 fake_terminal_backend_request_interrupt :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L114)
 
 Record one accepted interrupt request.
 
@@ -692,7 +692,7 @@ Record one accepted interrupt request.
 fake_terminal_backend_request_terminate :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L121)
 
 Record one accepted graceful-termination request.
 
@@ -704,7 +704,7 @@ Record one accepted graceful-termination request.
 fake_terminal_backend_resize :: proc(user_data: rawptr, dimensions: Terminal_Dimensions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L41)
 
 Record one fake resize and return its configured outcome.
 
@@ -716,7 +716,7 @@ Record one fake resize and return its configured outcome.
 fake_terminal_backend_start :: proc(user_data: rawptr, plan: ^Process_Plan, dimensions: Terminal_Dimensions) -> Backend_Start_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L64)
 
 Record one fake launch without allocating platform resources.
 
@@ -739,7 +739,7 @@ Side effects:
 fake_terminal_backend_transfer :: proc(user_data: rawptr, registry: ^Process_Cleanup_Registry, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L172)
 
 Transfer one fake operation into bounded application cleanup storage.
 
@@ -751,7 +751,7 @@ Transfer one fake operation into bounded application cleanup storage.
 fake_terminal_backend_write_input :: proc(user_data: rawptr, bytes: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L101)
 
 Append foreground input to bounded fake capture storage.
 
@@ -769,7 +769,7 @@ Side effects:
 native_terminal_backend_destroy :: proc(backend: ^Native_Terminal_Backend) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/native_backend_linux.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/native_backend_linux.odin#L17)
 
 Release Linux backend workspace ownership after session shutdown.
 
@@ -781,7 +781,7 @@ Release Linux backend workspace ownership after session shutdown.
 native_terminal_backend_init :: proc(backend: ^Native_Terminal_Backend) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/native_backend_linux.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/native_backend_linux.odin#L11)
 
 Initialize the production terminal backend for Linux.
 
@@ -796,7 +796,7 @@ Returns:
 native_terminal_backend_make :: proc(backend: ^Native_Terminal_Backend) -> Terminal_Process_Backend {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/native_backend_linux.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/native_backend_linux.odin#L25)
 
 Expose the Linux backend through the common session contract.
 
@@ -811,7 +811,7 @@ Returns:
 process_cleanup_registry_destroy :: proc(registry: ^Process_Cleanup_Registry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L180)
 
 Release every retained cleanup token and report unfinished records.
 
@@ -823,7 +823,7 @@ Release every retained cleanup token and report unfinished records.
 process_cleanup_registry_reserve :: proc(registry: ^Process_Cleanup_Registry, generation: u64) -> ^Process_Cleanup_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L144)
 
 Reserve one fixed cleanup entry for a transferred session generation.
 
@@ -838,7 +838,7 @@ Returns:
 process_cleanup_registry_update :: proc(registry: ^Process_Cleanup_Registry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L167)
 
 Poll every pending cleanup record once without blocking.
 
@@ -850,7 +850,7 @@ Poll every pending cleanup record once without blocking.
 process_plan_absolute_path_valid :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L295)
 
 Return whether a platform-neutral path is recognizably absolute.
 
@@ -868,7 +868,7 @@ Returns:
 process_plan_append_argument :: proc(plan: ^Process_Plan, text: string, index: int) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L320)
 
 Append one validated argument to the plan's owned argv storage.
 
@@ -891,7 +891,7 @@ Side effects:
 process_plan_append_environment :: proc(plan: ^Process_Plan, change: Environment_Change, index: int) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L357)
 
 Append one validated environment mutation to owned plan storage.
 
@@ -914,7 +914,7 @@ Side effects:
 process_plan_argument :: proc(plan: ^Process_Plan, index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L471)
 
 Return one argument from storage owned by the plan.
 
@@ -933,7 +933,7 @@ Returns:
 process_plan_build :: proc(arguments: []string, working_directory: string, environment: []Environment_Change, inherit_environment := true) -> Process_Plan_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L400)
 
 Build a self-contained process plan from transient launch views.
 
@@ -954,7 +954,7 @@ Returns:
 process_plan_build_resolved :: proc(command: ^shell.Resolved_Command, working_directory: string, environment: []Environment_Change, inherit_environment := true) -> Process_Plan_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L444)
 
 Freeze one bounded resolved shell command into an owned process plan.
 
@@ -975,7 +975,7 @@ Returns:
 process_plan_environment_change :: proc(plan: ^Process_Plan, index: int) -> (: Environment_Change, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L501)
 
 Return one environment mutation from plan-owned storage.
 
@@ -994,7 +994,7 @@ Returns:
 process_plan_text_valid :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L276)
 
 Return whether text can cross a native process boundary unchanged.
 
@@ -1012,7 +1012,7 @@ Returns:
 process_plan_validate :: proc(plan: ^Process_Plan) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L214)
 
 Validate a complete owned plan before any backend resource allocation.
 
@@ -1030,7 +1030,7 @@ Returns:
 process_plan_validate_arguments :: proc(plan: ^Process_Plan) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L136)
 
 Validate argument descriptors and bytes owned by a process plan.
 
@@ -1049,7 +1049,7 @@ Returns:
 process_plan_validate_build_inputs :: proc(arguments: []string, working_directory: string, environment: []Environment_Change) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L248)
 
 Validate top-level transient build inputs before copying any bytes.
 
@@ -1069,7 +1069,7 @@ Returns:
 process_plan_validate_environment :: proc(plan: ^Process_Plan) -> Process_Plan_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L174)
 
 Validate environment descriptors and bytes owned by a process plan.
 
@@ -1088,7 +1088,7 @@ Returns:
 process_plan_working_directory :: proc(plan: ^Process_Plan) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L486)
 
 Return the absolute working directory owned by the plan.
 
@@ -1106,7 +1106,7 @@ Returns:
 terminal_process_backend_valid :: proc(backend: Terminal_Process_Backend) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L131)
 
 Return whether a backend table implements the complete mechanism contract.
 
@@ -1124,7 +1124,7 @@ Returns:
 terminal_process_close_advance :: proc(coordinator: ^Terminal_Process_Close_Coordinator, manager: ^Terminal_Session_Manager, registry: ^Process_Cleanup_Registry, now_ns: u64) -> Terminal_Session_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L770)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L770)
 
 Advance one close step using caller-supplied monotonic time.
 
@@ -1139,7 +1139,7 @@ Returns:
 terminal_process_close_begin :: proc(coordinator: ^Terminal_Process_Close_Coordinator, manager: ^Terminal_Session_Manager, registry: ^Process_Cleanup_Registry, request: Terminal_Process_Close_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L686)
 
 Begin graceful bounded close for the manager's current operation.
 
@@ -1155,7 +1155,7 @@ Returns:
 terminal_process_close_begin_fallback :: proc(coordinator: ^Terminal_Process_Close_Coordinator, manager: ^Terminal_Session_Manager, registry: ^Process_Cleanup_Registry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L663)
 
 Escalate a failed graceful request and transfer if forced signaling also fails.
 
@@ -1167,7 +1167,7 @@ Escalate a failed graceful request and transfer if forced signaling also fails.
 terminal_process_close_deadline :: proc(now_ns, duration_ns: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L655)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L655)
 
 Add a duration to monotonic time without integer wraparound.
 
@@ -1179,7 +1179,7 @@ Add a duration to monotonic time without integer wraparound.
 terminal_process_close_force :: proc(coordinator: ^Terminal_Process_Close_Coordinator, manager: ^Terminal_Session_Manager, registry: ^Process_Cleanup_Registry) -> Terminal_Session_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L721)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L721)
 
 Request forced termination and transfer immediately on backend failure.
 
@@ -1191,7 +1191,7 @@ Request forced termination and transfer immediately on backend failure.
 terminal_process_close_transfer_update :: proc(manager: ^Terminal_Session_Manager, registry: ^Process_Cleanup_Registry, coordinator: ^Terminal_Process_Close_Coordinator) -> Terminal_Session_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L743)
 
 Emit one infrastructure completion after exceptional backend transfer.
 
@@ -1203,7 +1203,7 @@ Emit one infrastructure completion after exceptional backend transfer.
 terminal_session_admission_rejection :: proc(manager: ^Terminal_Session_Manager, request: ^Terminal_Session_Begin_Request) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L236)
 
 Perform all admission checks before allocating backend resources.
 
@@ -1223,7 +1223,7 @@ Returns:
 terminal_session_begin :: proc(manager: ^Terminal_Session_Manager, request: ^Terminal_Session_Begin_Request) -> Terminal_Session_Begin_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L329)
 
 Begin one directly launched foreground operation after canonical validation.
 
@@ -1246,7 +1246,7 @@ Side effects:
 terminal_session_completion_kind :: proc(operation: ^Terminal_Session_Operation, exit: Backend_Exit) -> Terminal_Session_Completion_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L576)
 
 Translate one backend exit into the stable owner-visible completion outcome.
 
@@ -1265,7 +1265,7 @@ Returns:
 terminal_session_destroy :: proc(manager: ^Terminal_Session_Manager) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L813)
 
 Close an active backend during application teardown.
 
@@ -1284,7 +1284,7 @@ Side effects:
 terminal_session_detach :: proc(^Terminal_Session_Manager, Terminal_Session_Operation_Id) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L562)
 
 Reject detached operation lifetime under the owner-bound policy.
 
@@ -1299,7 +1299,7 @@ Returns:
 terminal_session_init :: proc(manager: ^Terminal_Session_Manager, owner: Session_Owner, backend: Terminal_Process_Backend) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L197)
 
 Initialize one foreground-session registry for a current actor owner.
 
@@ -1322,7 +1322,7 @@ Side effects:
 terminal_session_log_admission_rejection :: proc(request: ^Terminal_Session_Begin_Request, rejection: Terminal_Session_Rejection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L278)
 
 Record one rejected admission without dereferencing an absent request.
 
@@ -1334,7 +1334,7 @@ Record one rejected admission without dereferencing an absent request.
 terminal_session_log_cancellation :: proc(manager: ^Terminal_Session_Manager, request: Terminal_Session_Signal_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L466)
 
 Record the first accepted transition into cancelling state.
 
@@ -1346,7 +1346,7 @@ Record the first accepted transition into cancelling state.
 terminal_session_log_completion :: proc(completion: Terminal_Session_Completion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L594)
 
 Record one owner-visible terminal-session completion at outcome severity.
 
@@ -1358,7 +1358,7 @@ Record one owner-visible terminal-session completion at outcome severity.
 terminal_session_log_signal_failure :: proc(manager: ^Terminal_Session_Manager, request: Terminal_Session_Signal_Request, rejection: Terminal_Session_Rejection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L447)
 
 Record one rejected or failed operation signal without terminal payload data.
 
@@ -1370,7 +1370,7 @@ Record one rejected or failed operation signal without terminal payload data.
 terminal_session_log_start_rejection :: proc(request: ^Terminal_Session_Begin_Request, rejection: Terminal_Session_Rejection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L291)
 
 Record one backend start rejection at recoverable or failed-operation severity.
 
@@ -1382,7 +1382,7 @@ Record one backend start rejection at recoverable or failed-operation severity.
 terminal_session_log_started :: proc(request: ^Terminal_Session_Begin_Request, operation_id: Terminal_Session_Operation_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L307)
 
 Record one accepted foreground operation and its authoritative dimensions.
 
@@ -1394,7 +1394,7 @@ Record one accepted foreground operation and its authoritative dimensions.
 terminal_session_operation_current :: proc(manager: ^Terminal_Session_Manager, owner: Session_Owner, operation_id: Terminal_Session_Operation_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L404)
 
 Return whether a control request addresses the active owner-bound operation.
 
@@ -1414,7 +1414,7 @@ Returns:
 terminal_session_owner_current :: proc(manager: ^Terminal_Session_Manager, owner: Session_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L222)
 
 Return whether one request addresses the registered actor generation.
 
@@ -1433,7 +1433,7 @@ Returns:
 terminal_session_owner_stopped :: proc(manager: ^Terminal_Session_Manager, owner: Session_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L534)
 
 Request graceful cancellation when the supervising actor stops.
 
@@ -1453,7 +1453,7 @@ Returns:
 terminal_session_resize :: proc(manager: ^Terminal_Session_Manager, request: Terminal_Session_Resize_Request) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L368)
 
 Apply one newer accepted geometry to the correlated active operation.
 
@@ -1465,7 +1465,7 @@ Apply one newer accepted geometry to the correlated active operation.
 terminal_session_signal :: proc(manager: ^Terminal_Session_Manager, request: Terminal_Session_Signal_Request) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L488)
 
 Apply interrupt or cancellation policy to the active operation.
 
@@ -1489,7 +1489,7 @@ Side effects:
 terminal_session_start_rejection :: proc(status: Backend_Start_Status) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L262)
 
 Translate one backend start status into a stable admission rejection.
 
@@ -1507,7 +1507,7 @@ Returns:
 terminal_session_test_log_proc :: proc(data: rawptr, _: log.Level, text: string, _: log.Options, _ := #caller_location) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L19)
 
 Capture session lifecycle records and their stable correlation metadata.
 
@@ -1519,7 +1519,7 @@ Capture session lifecycle records and their stable correlation metadata.
 terminal_session_transfer_owner :: proc(^Terminal_Session_Manager, Session_Owner, Session_Owner) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L552)
 
 Reject ownership transfer until a safe protocol is defined.
 
@@ -1534,7 +1534,7 @@ Returns:
 terminal_session_update :: proc(manager: ^Terminal_Session_Manager) -> Terminal_Session_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L623)
 
 Poll bounded output and reconcile backend completion exactly once.
 
@@ -1556,7 +1556,7 @@ Side effects:
 terminal_session_write_input :: proc(manager: ^Terminal_Session_Manager, request: ^Terminal_Session_Input_Request) -> Terminal_Session_Rejection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L422)
 
 Forward bounded input only to the active foreground operation.
 
@@ -1578,7 +1578,7 @@ Side effects:
 termsession_test_admission_precedes_backend_start :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L60)
 
 Verify invalid and stale requests fail before backend resource allocation.
 
@@ -1590,7 +1590,7 @@ Verify invalid and stale requests fail before backend resource allocation.
 termsession_test_begin :: proc(t: ^testing.T, manager: ^Terminal_Session_Manager, request_id: protocol.Request_Id = 11) -> Terminal_Session_Operation_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L43)
 
 Begin one fake foreground session and return its stable operation identity.
 
@@ -1602,7 +1602,7 @@ Begin one fake foreground session and return its stable operation identity.
 termsession_test_bounded_close_completes_gracefully :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L283)
 
 Verify ordinary graceful completion closes directly without transfer.
 
@@ -1614,7 +1614,7 @@ Verify ordinary graceful completion closes directly without transfer.
 termsession_test_bounded_close_escalates_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L311)
 
 Verify a live process is force-terminated at the graceful deadline.
 
@@ -1626,7 +1626,7 @@ Verify a live process is force-terminated at the graceful deadline.
 termsession_test_bounded_close_reaps_then_transfers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L331)
 
 Verify process exit enters bounded output reaping before final transfer.
 
@@ -1638,7 +1638,7 @@ Verify process exit enters bounded output reaping before final transfer.
 termsession_test_bounded_close_registry_full_retains_operation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L390)
 
 Verify a full cleanup registry leaves the active backend tracked for retry.
 
@@ -1650,7 +1650,7 @@ Verify a full cleanup registry leaves the active backend tracked for retry.
 termsession_test_bounded_close_signal_failure_transfers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L361)
 
 Verify backend signal failure transfers immediately without forgetting ownership.
 
@@ -1662,7 +1662,7 @@ Verify backend signal failure transfers immediately without forgetting ownership
 termsession_test_cleanup_registry_polls_and_releases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L435)
 
 Verify registry polling completes transferred ownership and destroy releases it.
 
@@ -1674,7 +1674,7 @@ Verify registry polling completes transferred ownership and destroy releases it.
 termsession_test_cleanup_registry_reuses_completed_slot :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L419)
 
 Verify completed fixed cleanup storage is reused by a later generation.
 
@@ -1686,7 +1686,7 @@ Verify completed fixed cleanup storage is reused by a later generation.
 termsession_test_close_manager :: proc(t: ^testing.T, backend: ^Fake_Terminal_Backend) -> Terminal_Session_Manager {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L271)
 
 Build one active fake manager for bounded-close tests.
 
@@ -1698,7 +1698,7 @@ Build one active fake manager for bounded-close tests.
 termsession_test_executable_not_found_is_explicit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L249)
 
 Verify executable discovery failures remain explicit admission outcomes.
 
@@ -1710,7 +1710,7 @@ Verify executable discovery failures remain explicit admission outcomes.
 termsession_test_expect_completion :: proc(t: ^testing.T, manager: ^Terminal_Session_Manager, backend: ^Fake_Terminal_Backend) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L177)
 
 Verify backend completion restores Julia input and closes exactly once.
 
@@ -1722,7 +1722,7 @@ Verify backend completion restores Julia input and closes exactly once.
 termsession_test_expect_foreground_busy :: proc(t: ^testing.T, manager: ^Terminal_Session_Manager, backend: ^Fake_Terminal_Backend) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L141)
 
 Verify a second foreground request is rejected without another backend start.
 
@@ -1734,7 +1734,7 @@ Verify a second foreground request is rejected without another backend start.
 termsession_test_expect_input_output :: proc(t: ^testing.T, manager: ^Terminal_Session_Manager, backend: ^Fake_Terminal_Backend, operation_id: Terminal_Session_Operation_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L157)
 
 Verify one active session accepts input and emits bounded output.
 
@@ -1746,7 +1746,7 @@ Verify one active session accepts input and emits bounded output.
 termsession_test_expect_resize_failure :: proc(t: ^testing.T, manager: ^Terminal_Session_Manager, backend: ^Fake_Terminal_Backend, request: Terminal_Session_Resize_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L90)
 
 Verify backend failure preserves the last successfully applied geometry.
 
@@ -1758,7 +1758,7 @@ Verify backend failure preserves the last successfully applied geometry.
 termsession_test_fake_backend_lifecycle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L193)
 
 Verify foreground admission, input targeting, bounded output, and exact completion.
 
@@ -1770,7 +1770,7 @@ Verify foreground admission, input targeting, bounded output, and exact completi
 termsession_test_owner_stop_cancels_without_transfer_or_detach :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L221)
 
 Verify owner stop requests cancellation and completion reconciles once.
 
@@ -1782,7 +1782,7 @@ Verify owner stop requests cancellation and completion reconciles once.
 termsession_test_plan :: proc() -> Process_Plan {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L36)
 
 Build one valid direct plan for operation tests.
 
@@ -1794,7 +1794,7 @@ Build one valid direct plan for operation tests.
 termsession_test_process_plan_builds_from_resolved_command :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan_test.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan_test.odin#L65)
 
 Verify shell resolution freezes directly into the process-plan owner.
 
@@ -1806,7 +1806,7 @@ Verify shell resolution freezes directly into the process-plan owner.
 termsession_test_process_plan_owns_input :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan_test.odin#L8)
 
 Verify a successful plan owns every byte after transient inputs change.
 
@@ -1818,7 +1818,7 @@ Verify a successful plan owns every byte after transient inputs change.
 termsession_test_process_plan_rejects_forged_environment_span :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan_test.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan_test.odin#L82)
 
 Verify forged environment spans fail canonical validation without slicing.
 
@@ -1830,7 +1830,7 @@ Verify forged environment spans fail canonical validation without slicing.
 termsession_test_process_plan_rejects_invalid_data :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan_test.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan_test.odin#L38)
 
 Verify malformed semantic data is rejected before a backend can observe it.
 
@@ -1842,7 +1842,7 @@ Verify malformed semantic data is rejected before a backend can observe it.
 termsession_test_resize_is_correlated_and_ordered :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session_test.odin#L113)
 
 Verify resize applies only to the current operation and newer geometry generation.
 
@@ -1864,7 +1864,7 @@ Create a controlling PTY and child session using parent-prepared launch state.
 unix_process_cleanup_poll :: proc(entry: ^Process_Cleanup_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L95)
 
 Drain PTY output and poll child reaping once without blocking.
 
@@ -1879,7 +1879,7 @@ Returns:
 unix_process_cleanup_release :: proc(entry: ^Process_Cleanup_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L124)
 
 Force-signal and release one transferred Unix cleanup token without waiting.
 
@@ -1894,7 +1894,7 @@ Returns:
 unix_process_cleanup_token :: proc(entry: ^Process_Cleanup_Entry) -> ^Unix_Process_Cleanup_Token {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L86)
 
 Borrow the Unix token stored inline in one cleanup registry entry.
 
@@ -1906,7 +1906,7 @@ Borrow the Unix token stored inline in one cleanup registry entry.
 unix_terminal_abort_child :: proc(backend: ^Unix_Terminal_Backend, child: posix.pid_t, master: posix.FD) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L459)
 
 Roll back a child that cannot be admitted after `forkpty` succeeds.
 
@@ -1922,7 +1922,7 @@ Side effects:
 unix_terminal_append_environment :: proc(backend: ^Unix_Terminal_Backend, entry: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L261)
 
 Append one native environment entry to the fixed table and workspace.
 
@@ -1937,7 +1937,7 @@ Returns:
 unix_terminal_append_environment_change :: proc(backend: ^Unix_Terminal_Backend, key, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L280)
 
 Append one `key=value` entry without temporary concatenation.
 
@@ -1952,7 +1952,7 @@ Returns:
 unix_terminal_backend_close :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L747)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L747)
 
 Close all Unix resources and reset the backend for reuse.
 
@@ -1968,7 +1968,7 @@ Side effects:
 unix_terminal_backend_destroy :: proc(backend: ^Unix_Terminal_Backend) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L803)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L803)
 
 Release reusable Unix backend storage after the final session close.
 
@@ -1980,7 +1980,7 @@ Release reusable Unix backend storage after the final session close.
 unix_terminal_backend_flush_input :: proc(backend: ^Unix_Terminal_Backend) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L602)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L602)
 
 Flush as much queued input as the nonblocking PTY currently accepts.
 
@@ -1998,7 +1998,7 @@ Side effects:
 unix_terminal_backend_force_terminate :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L693)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L693)
 
 Force `SIGKILL` termination after graceful policy expires.
 
@@ -2010,7 +2010,7 @@ Force `SIGKILL` termination after graceful policy expires.
 unix_terminal_backend_init :: proc(backend: ^Unix_Terminal_Backend) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L165)
 
 Initialize an idle Unix backend with one reusable native workspace.
 
@@ -2028,7 +2028,7 @@ Side effects:
 unix_terminal_backend_make :: proc(backend: ^Unix_Terminal_Backend) -> Terminal_Process_Backend {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L818)
 
 Bind one Unix PTY state object to the common backend contract.
 
@@ -2043,7 +2043,7 @@ Returns:
 unix_terminal_backend_poll_exit :: proc(user_data: rawptr) -> Backend_Exit_Progress {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L706)
 
 Poll child status while withholding completion until final PTY EOF.
 
@@ -2062,7 +2062,7 @@ Side effects:
 unix_terminal_backend_poll_output :: proc(user_data: rawptr, destination: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L632)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L632)
 
 Poll one bounded output fragment without blocking the display owner.
 
@@ -2081,7 +2081,7 @@ Side effects:
 unix_terminal_backend_release_workspace :: proc(backend: ^Unix_Terminal_Backend) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L194)
 
 Release the sole workspace allocation and reset transient launch storage.
 
@@ -2096,7 +2096,7 @@ Side effects:
 unix_terminal_backend_request_interrupt :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L681)
 
 Request terminal-style `SIGINT` interruption of the foreground process group.
 
@@ -2108,7 +2108,7 @@ Request terminal-style `SIGINT` interruption of the foreground process group.
 unix_terminal_backend_request_terminate :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L687)
 
 Request graceful `SIGTERM` termination of the foreground process group.
 
@@ -2120,7 +2120,7 @@ Request graceful `SIGTERM` termination of the foreground process group.
 unix_terminal_backend_resize :: proc(user_data: rawptr, dimensions: Terminal_Dimensions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L581)
 
 Apply character dimensions to the active PTY and notify its foreground group.
 
@@ -2132,7 +2132,7 @@ Apply character dimensions to the active PTY and notify its foreground group.
 unix_terminal_backend_signal :: proc(backend: ^Unix_Terminal_Backend, signal: posix.Signal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L674)
 
 Deliver one POSIX signal to the entire `forkpty` process group.
 
@@ -2147,7 +2147,7 @@ Returns:
 unix_terminal_backend_start :: proc(user_data: rawptr, plan: ^Process_Plan, dimensions: Terminal_Dimensions) -> Backend_Start_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L547)
 
 Start one child attached to a fixed-size pseudoterminal.
 
@@ -2171,7 +2171,7 @@ Side effects:
 unix_terminal_backend_transfer :: proc(user_data: rawptr, registry: ^Process_Cleanup_Registry, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L770)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L770)
 
 Move unreconciled child and PTY ownership into application cleanup storage.
 
@@ -2186,7 +2186,7 @@ Returns:
 unix_terminal_backend_write_input :: proc(user_data: rawptr, bytes: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L658)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L658)
 
 Queue bounded input and opportunistically write it to the PTY master.
 
@@ -2202,7 +2202,7 @@ Returns:
 unix_terminal_build_arguments :: proc(backend: ^Unix_Terminal_Backend, plan: ^Process_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L342)
 
 Freeze argv and cwd into the per-session native workspace.
 
@@ -2217,7 +2217,7 @@ Returns:
 unix_terminal_build_environment :: proc(backend: ^Unix_Terminal_Backend, plan: ^Process_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L311)
 
 Freeze the effective child environment before acquiring OS resources.
 
@@ -2236,7 +2236,7 @@ Returns:
 unix_terminal_environment_change_superseded :: proc(plan: ^Process_Plan, index: int, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L246)
 
 Return whether a later plan mutation supersedes the indexed key.
 
@@ -2251,7 +2251,7 @@ Notes:
 unix_terminal_environment_key_matches :: proc(entry: string, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L225)
 
 Return whether one native `key=value` entry has the exact requested key.
 
@@ -2263,7 +2263,7 @@ Return whether one native `key=value` entry has the exact requested key.
 unix_terminal_environment_overridden :: proc(plan: ^Process_Plan, entry: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L231)
 
 Return whether any plan mutation replaces or removes an inherited key.
 
@@ -2275,7 +2275,7 @@ Return whether any plan mutation replaces or removes an inherited key.
 unix_terminal_environment_path :: proc(backend: ^Unix_Terminal_Backend) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L366)
 
 Return PATH from the completed child environment.
 
@@ -2290,7 +2290,7 @@ Returns:
 unix_terminal_exec_child :: proc(backend: ^Unix_Terminal_Backend, directory: posix.FD) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L523)
 
 Enter the prepared directory and replace the forked child with its executable.
 
@@ -2305,7 +2305,7 @@ Side effects:
 unix_terminal_prepare_launch :: proc(backend: ^Unix_Terminal_Backend, plan: ^Process_Plan) -> Backend_Start_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L481)
 
 Prepare every workspace-backed launch value before `forkpty`.
 
@@ -2324,7 +2324,7 @@ Side effects:
 unix_terminal_register_parent :: proc(backend: ^Unix_Terminal_Backend, child: posix.pid_t, master: posix.FD) -> Backend_Start_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L504)
 
 Configure and register the parent's nonblocking PTY master after fork.
 
@@ -2339,7 +2339,7 @@ Returns:
 unix_terminal_resolve_executable :: proc(backend: ^Unix_Terminal_Backend, executable: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L420)
 
 Resolve a direct executable against the effective child PATH.
 
@@ -2354,7 +2354,7 @@ Returns:
 unix_terminal_try_executable :: proc(backend: ^Unix_Terminal_Backend, candidate: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L383)
 
 Test one executable candidate and retain its absolute launch path on success.
 
@@ -2372,7 +2372,7 @@ Returns:
 unix_terminal_workspace_string :: proc(backend: ^Unix_Terminal_Backend, text: string) -> (: cstring, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L211)
 
 Copy one string into the session workspace with a native NUL terminator.
 
@@ -2390,7 +2390,7 @@ Side effects:
 windows_terminal_append_command_byte :: proc(destination: []u8, used: ^int, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin#L23)
 
 Append one command-line byte without exceeding caller-owned storage.
 
@@ -2405,7 +2405,7 @@ Returns:
 windows_terminal_append_quoted_argument :: proc(destination: []u8, used: ^int, argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin#L55)
 
 Append one argv element using Microsoft CRT backslash and quote rules.
 
@@ -2427,7 +2427,7 @@ Side effects:
 windows_terminal_append_repeated_byte :: proc(destination: []u8, used: ^int, byte: u8, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin#L34)
 
 Append one byte repeatedly without exceeding caller-owned storage.
 
@@ -2439,7 +2439,7 @@ Append one byte repeatedly without exceeding caller-owned storage.
 windows_terminal_argument_needs_quotes :: proc(argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin#L7)
 
 Return whether one argv element requires Microsoft CRT quoting.
 
@@ -2454,7 +2454,7 @@ Returns:
 windows_terminal_encode_command_line :: proc(plan: ^Process_Plan, destination: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/windows_launch.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/windows_launch.odin#L102)
 
 Encode a process plan as one bounded Windows command line.
 
@@ -2478,7 +2478,7 @@ Notes:
 Backend_Exit :: struct {kind: Backend_Exit_Kind, status: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L36)
 
 Final backend outcome after the process exits and output reaches EOF.
 
@@ -2490,7 +2490,7 @@ Final backend outcome after the process exits and output reaches EOF.
 Backend_Exit_Progress :: struct {exit: Backend_Exit, process_exited: bool, output_drained: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L42)
 
 Independently observed process and output reconciliation state.
 
@@ -2502,7 +2502,7 @@ Independently observed process and output reconciliation state.
 Environment_Change :: struct {kind: Environment_Change_Kind, key: string, value: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L48)
 
 Transient environment mutation copied into a process plan during construction.
 
@@ -2516,7 +2516,7 @@ Transient environment mutation copied into a process plan during construction.
 Fake_Terminal_Backend :: struct {start_status: Backend_Start_Status, start_count: int, plan: Process_Plan, dimensions: Terminal_Dimensions, resize_succeeds: bool, resize_count: int, write_count: int, interrupt_count: int, terminate_count: int, force_terminate_count: int, transfer_count: int, close_count: int, cleanup_poll_count: int, cleanup_release_count: int, cleanup_ready: bool, input: [1024]u8, input_count: int, output: [TERMINAL_SESSION_OUTPUT_MAX_BYTES]u8, output_count: int, exit: Backend_Exit, process_exited: bool, output_drained: bool, terminate_fails: bool, force_terminate_fails: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/fake_backend.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/fake_backend.odin#L4)
 
 Deterministic allocation-free backend state for session-manager tests.
 
@@ -2528,7 +2528,7 @@ Deterministic allocation-free backend state for session-manager tests.
 Process_Cleanup_Entry :: struct {generation: u64, status: Process_Cleanup_Status, poll: Process_Cleanup_Handler, release: Process_Cleanup_Handler, token: [PROCESS_CLEANUP_TOKEN_WORDS]u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L59)
 
 Fixed application-lived record for OS state transferred from one session backend.
 
@@ -2540,7 +2540,7 @@ Fixed application-lived record for OS state transferred from one session backend
 Process_Cleanup_Registry :: struct {entries: [PROCESS_CLEANUP_REGISTRY_CAPACITY]Process_Cleanup_Entry, entry_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L68)
 
 Bounded owner of platform state that outlives a terminal-session generation.
 
@@ -2552,7 +2552,7 @@ Bounded owner of platform state that outlives a terminal-session generation.
 Process_Plan :: struct {argument_bytes: [PROCESS_PLAN_ARGUMENT_TOTAL_MAX_BYTES]u8, arguments: [PROCESS_PLAN_ARGUMENT_CAPACITY]Process_Plan_Text, argument_count: int, argument_byte_count: int, working_directory_bytes: [PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES]u8, working_directory_byte_count: int, environment_bytes: [PROCESS_PLAN_ENVIRONMENT_TOTAL_MAX_BYTES]u8, environment: [PROCESS_PLAN_ENVIRONMENT_CAPACITY]Process_Plan_Environment_Change, environment_count: int, environment_byte_count: int, inherit_environment: bool, execution_mode: Process_Plan_Execution_Mode, terminal_mode: Process_Plan_Terminal_Mode, exit_policy: Process_Plan_Exit_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L72)
 
 Self-contained bounded process-launch specification.
 
@@ -2568,7 +2568,7 @@ request direct foreground pseudoterminal execution with status reporting.
 Process_Plan_Environment_Change :: struct {kind: Environment_Change_Kind, key: Process_Plan_Text, value: Process_Plan_Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L61)
 
 Owned environment mutation represented by spans into `Process_Plan.environment_bytes`.
 
@@ -2580,7 +2580,7 @@ Owned environment mutation represented by spans into `Process_Plan.environment_b
 Process_Plan_Result :: struct {kind: Process_Plan_Result_Kind, plan: Process_Plan, error: Process_Plan_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L122)
 
 Owned process-plan construction result.
 
@@ -2594,7 +2594,7 @@ Owned process-plan construction result.
 Process_Plan_Text :: struct {start: u16, end: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/plan.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/plan.odin#L55)
 
 Half-open byte span into one of a process plan's owned byte arrays.
 
@@ -2606,7 +2606,7 @@ Half-open byte span into one of a process plan's owned byte arrays.
 Session_Owner :: struct {id: u64, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L7)
 
 Generational identity of the actor supervising a foreground terminal session.
 
@@ -2618,7 +2618,7 @@ Generational identity of the actor supervising a foreground terminal session.
 Terminal_Process_Backend :: struct {user_data: rawptr, start: Terminal_Backend_Start_Handler, resize: Terminal_Backend_Resize_Handler, poll_output: Terminal_Backend_Poll_Output_Handler, write_input: Terminal_Backend_Write_Input_Handler, request_interrupt: Terminal_Backend_Request_Handler, request_terminate: Terminal_Backend_Request_Handler, force_terminate: Terminal_Backend_Request_Handler, poll_exit: Terminal_Backend_Poll_Exit_Handler, transfer: Terminal_Backend_Transfer_Handler, close: Terminal_Backend_Close_Handler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/backend.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/backend.odin#L110)
 
 Pluggable single-operation pseudoterminal mechanism contract.
 
@@ -2634,7 +2634,7 @@ close after final exit reconciliation or manager destruction.
 Terminal_Process_Close_Coordinator :: struct {phase: Terminal_Process_Close_Phase, generation: u64, graceful_deadline_ns: u64, final_deadline_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L49)
 
 Display-driven state for one bounded process close attempt.
 
@@ -2646,7 +2646,7 @@ Display-driven state for one bounded process close attempt.
 Terminal_Process_Close_Request :: struct {generation: u64, now_ns: u64, graceful_ns: u64, final_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L57)
 
 Generation and fakeable monotonic timing for one bounded close request.
 
@@ -2658,7 +2658,7 @@ Generation and fakeable monotonic timing for one bounded close request.
 Terminal_Session_Begin_Request :: struct {request_id: protocol.Request_Id, owner: Session_Owner, plan: Process_Plan, dimensions: Terminal_Dimensions, geometry_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L79)
 
 Owned request to admit one direct foreground pseudoterminal process.
 
@@ -2670,7 +2670,7 @@ Owned request to admit one direct foreground pseudoterminal process.
 Terminal_Session_Begin_Result :: struct {request_id: protocol.Request_Id, operation_id: Terminal_Session_Operation_Id, rejection: Terminal_Session_Rejection, accepted: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L88)
 
 Correlated begin outcome; operation identity is meaningful only when accepted.
 
@@ -2682,7 +2682,7 @@ Correlated begin outcome; operation identity is meaningful only when accepted.
 Terminal_Session_Completion :: struct {request_id: protocol.Request_Id, owner: Session_Owner, operation_id: Terminal_Session_Operation_Id, kind: Terminal_Session_Completion_Kind, status: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L134)
 
 Final correlated operation outcome emitted exactly once by the manager.
 
@@ -2694,7 +2694,7 @@ Final correlated operation outcome emitted exactly once by the manager.
 Terminal_Session_Input_Request :: struct {owner: Session_Owner, operation_id: Terminal_Session_Operation_Id, bytes: [TERMINAL_SESSION_INPUT_MAX_BYTES]u8, byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L96)
 
 Owner- and operation-bound bounded input submission.
 
@@ -2706,7 +2706,7 @@ Owner- and operation-bound bounded input submission.
 Terminal_Session_Manager :: struct {owner: Session_Owner, next_generation: u64, input_target: Terminal_Input_Target, operation: Terminal_Session_Operation, backend: Terminal_Process_Backend}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L172)
 
 Single-owner registry for at most one foreground terminal operation.
 
@@ -2721,7 +2721,7 @@ to the terminal until update emits completion or destroy tears the operation dow
 Terminal_Session_Operation :: struct {state: Terminal_Session_State, request_id: protocol.Request_Id, owner: Session_Owner, id: Terminal_Session_Operation_Id, cancellation_requested: bool, applied_geometry_generation: u64, applied_dimensions: Terminal_Dimensions}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L153)
 
 Active operation identity and lifecycle state.
 
@@ -2733,7 +2733,7 @@ Active operation identity and lifecycle state.
 Terminal_Session_Operation_Id :: struct {slot: u32, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L16)
 
 Generational handle for one admitted foreground operation.
 
@@ -2748,7 +2748,7 @@ targeting a later operation that reuses it.
 Terminal_Session_Resize_Request :: struct {owner: Session_Owner, operation_id: Terminal_Session_Operation_Id, geometry_generation: u64, dimensions: Terminal_Dimensions}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L104)
 
 Owner- and operation-bound accepted geometry publication.
 
@@ -2760,7 +2760,7 @@ Owner- and operation-bound accepted geometry publication.
 Terminal_Session_Signal_Request :: struct {owner: Session_Owner, operation_id: Terminal_Session_Operation_Id, signal: Terminal_Session_Signal}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L119)
 
 Owner- and operation-bound process-control request.
 
@@ -2772,7 +2772,7 @@ Owner- and operation-bound process-control request.
 Terminal_Session_Update :: struct {output: [TERMINAL_SESSION_OUTPUT_MAX_BYTES]u8, output_count: int, completion: Terminal_Session_Completion, completion_available: bool, process_exited: bool, output_drained: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/session.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/session.odin#L143)
 
 One bounded service update containing independently optional output and completion.
 
@@ -2784,7 +2784,7 @@ One bounded service update containing independently optional output and completi
 Unix_Process_Cleanup_Token :: struct {child: posix.pid_t, master: posix.FD, child_reaped: bool, output_eof: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L78)
 
 Application-lived cleanup token for one transferred Unix process and PTY.
 
@@ -2796,7 +2796,7 @@ Application-lived cleanup token for one transferred Unix process and PTY.
 Unix_Terminal_Backend :: struct {workspace_arena: vmem.Arena, workspace_arena_initialized: bool, workspace_storage: []u8, workspace: []u8, workspace_used: int, arguments: [PROCESS_PLAN_ARGUMENT_CAPACITY + 1]cstring, environment: [UNIX_TERMINAL_ENVIRONMENT_CAPACITY + 1]cstring, environment_count: int, executable: cstring, working_directory: cstring, master: posix.FD, child: posix.pid_t, input: [UNIX_TERMINAL_INPUT_CAPACITY]u8, input_count: int, child_exited: bool, output_eof: bool, exit: Backend_Exit, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L47)
 
 Unix-owned state for one foreground PTY process and its launch workspace.
 
@@ -2812,6 +2812,6 @@ and is released by close or failed-start rollback.
 Unix_Winsize :: struct {rows: u16, columns: u16, x_pixels: u16, y_pixels: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/session/unix_backend_unix.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/session/unix_backend_unix.odin#L25)
 
 Native `winsize` layout passed to `forkpty`; character dimensions are authoritative.

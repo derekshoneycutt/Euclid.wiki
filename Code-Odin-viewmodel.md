@@ -2,14 +2,14 @@
 
 # Odin Package `viewmodel`
 
-Source: [`src/view/ui/model`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model)
+Source: [`src/view/ui/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model)
 
 Return one target with its focus owner and optional stable interaction identity.
 
 ## Source Files
 
-- [`src/view/ui/model/interaction_contracts.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/interaction_contracts.odin)
-- [`src/view/ui/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin)
+- [`src/view/ui/model/interaction_contracts.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/interaction_contracts.odin)
+- [`src/view/ui/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Return one target with its focus owner and optional stable interaction identity.
 UI_SEMANTIC_NODE_CAPACITY :: UI_TREE_NODE_CAPACITY + 1024 + 64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L30)
 
 Capacity covers 512 tree nodes, 1,024 Dynview copy targets, and 64
 static, container, and responsive-layout nodes.
@@ -36,7 +36,7 @@ static, container, and responsive-layout nodes.
 Ui_Accordion_Section :: enum u8 {Library, Save_Gif, Settings, View}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L64)
 
 Ui_Accordion_Section identifies the one expanded auxiliary application view.
 
@@ -48,7 +48,7 @@ Ui_Accordion_Section identifies the one expanded auxiliary application view.
 Ui_Context_Command :: enum u8 {None, Copy, Select_All, Paste}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L448)
 
 Ui_Context_Command identifies an operation executed by the originating surface.
 
@@ -60,7 +60,7 @@ Ui_Context_Command identifies an operation executed by the originating surface.
 Ui_Control_Action_Source_Flag :: enum u8 {Pointer, Semantic, Scenario}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L229)
 
 Ui_Control_Action_Source records which input routes produced one control action.
 
@@ -72,7 +72,7 @@ Ui_Control_Action_Source records which input routes produced one control action.
 Ui_Cursor_Kind :: enum u8 {Default, Text, Resize_Ew, Resize_Ns}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L438)
 
 Ui_Cursor_Kind is the portable pointer shape requested by UI interaction.
 
@@ -84,7 +84,7 @@ Ui_Cursor_Kind is the portable pointer shape requested by UI interaction.
 Ui_Editable_Text_Mode :: enum u8 {Read_Only, Editable}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L260)
 
 Ui_Editable_Text_Mode distinguishes mutable input from read-only text fields.
 
@@ -96,7 +96,7 @@ Ui_Editable_Text_Mode distinguishes mutable input from read-only text fields.
 Ui_Focus_Command_Kind :: enum u8 {None, Focus, Activate, Toggle, Increment, Decrement, Set_Minimum, Set_Maximum, Set_Value, Page_Step, Tree_Previous, Tree_Next, Tree_Parent, Tree_Child, Tree_First, Tree_Last, Select, Expand, Collapse, Copy, Scroll_Page, Set_Scroll_Value, Replace_Selected_Text, Replace_Text, Set_Text_Selection, Show_Context_Menu}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L291)
 
 Ui_Focus_Command_Kind identifies one action addressed to its current owner.
 
@@ -108,7 +108,7 @@ Ui_Focus_Command_Kind identifies one action addressed to its current owner.
 Ui_Focus_Region :: enum u8 {None, Animation_Overlay, Accordion_Headers, Accordion_Content, Pane_Layout, Presentation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L334)
 
 Ui_Focus_Region defines explicit global traversal groups.
 
@@ -120,7 +120,7 @@ Ui_Focus_Region defines explicit global traversal groups.
 Ui_Node_Domain :: enum u8 {None, Application, Animation_Control, Accordion, Library_Control, Animation_Tree, Gif_Control, Settings_Control, Presentation, Terminal, Context_Menu}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L152)
 
 Ui_Node_Domain qualifies semantic identities across independently owned UI areas.
 
@@ -132,7 +132,7 @@ Ui_Node_Domain qualifies semantic identities across independently owned UI areas
 Ui_Node_Role :: enum u8 {Surface, Button, Input, Text_Run, Checkbox, Slider, Accordion_Header, Panel, Status, Tree, Tree_Item, Document, Terminal, Menu, Menu_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L175)
 
 Ui_Node_Role describes the application-level meaning of one semantic node.
 
@@ -144,7 +144,7 @@ Ui_Node_Role describes the application-level meaning of one semantic node.
 Ui_Range_Orientation :: enum u8 {Horizontal, Vertical}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L244)
 
 Ui_Range_Orientation describes the axis of one numeric control.
 
@@ -156,7 +156,7 @@ Ui_Range_Orientation describes the axis of one numeric control.
 Ui_Tooltip_Source :: enum u8 {None, Pointer, Keyboard}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L483)
 
 Ui_Tooltip_Source identifies how the current tooltip owner was reached.
 
@@ -168,7 +168,7 @@ Ui_Tooltip_Source identifies how the current tooltip owner was reached.
 Ui_Tree_Reveal_Reason :: enum {Programmatic, Navigation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L624)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L624)
 
 Ui_Tree_Reveal_Reason distinguishes navigation from external topology replacement.
 
@@ -182,7 +182,7 @@ Ui_Tree_Reveal_Reason distinguishes navigation from external topology replacemen
 library_search_clear_results :: proc(search: ^Library_Search_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L691)
 
 library_search_clear_results removes accepted topology and suggestion state.
 
@@ -194,7 +194,7 @@ library_search_clear_results removes accepted topology and suggestion state.
 library_search_query_changed :: proc(search: ^Library_Search_State, debounce_seconds: f32, content_replaced: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L701)
 
 library_search_query_changed invalidates results and starts the typeahead debounce.
 
@@ -206,7 +206,7 @@ library_search_query_changed invalidates results and starts the typeahead deboun
 ui_interaction_target :: proc(kind: Ui_Interaction_Target_Kind, focus: Ui_Focus_Kind = .None, id: int = 0) -> Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/interaction_contracts.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/interaction_contracts.odin#L6)
 
 Return one target with its focus owner and optional stable interaction identity.
 
@@ -218,7 +218,7 @@ Return one target with its focus owner and optional stable interaction identity.
 ui_refresh_surface_interaction :: proc(frame: ^Ui_Interaction_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/interaction_contracts.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/interaction_contracts.odin#L14)
 
 Refresh narrow surface eligibility after static or layout-dependent routing.
 
@@ -232,7 +232,7 @@ Refresh narrow surface eligibility after static or layout-dependent routing.
 Euclid_Ui_Runtime_State :: struct {tree_scroll_y: f32, settings_scroll_y: f32, settings_scroll_dragging: bool, settings_scroll_drag_off: f32, tree_reveal_pending: bool, tree_reveal_stable_id: uuid.Identifier, tree_reveal_reason: Ui_Tree_Reveal_Reason, selected_tree_item_id: uuid.Identifier, tree_projection: Ui_Tree_Projection, tree_motion: Ui_Tree_Motion, view_text_scroll_y: f32, view_text_scroll_max: f32, tree_scroll_dragging: bool, tree_scroll_drag_off: f32, ui_press_owner: Ui_Press_Owner_State, active_accordion_section: Ui_Accordion_Section, accordion_transition: Ui_Accordion_Transition, platform_reduce_motion: bool, presentation_visible: bool, settings_slider_dragging: bool, settings_slider_drag_offset_x: f32, text_scroll_dragging: bool, text_scroll_drag_off: f32, terminal_scroll_dragging: bool, terminal_scroll_drag_off: f32, terminal_semantic_focus_initialized: bool, terminal_semantic_focus_generation: u64, dynview_selection: dynviewmodel.Dynview_Selection_State, vertical_split_x: f32, horizontal_split_y: f32, vertical_split_hover: f32, horizontal_split_hover: f32, splitter_drag_offset: f32, cursor: Ui_Cursor_Kind, limit_fps: bool, display_fps: bool, settings_preferences: settings.Preferences, settings_save_status: preferencesmodel.Settings_Save_Status, settings_store_available: bool, simulation_paused: bool, animation_policy_paused: bool, use_simd_batch_projection: bool, gpu_dust_instancing_available: bool, use_gpu_dust_instancing: bool, gif_path_input: Ui_Input_Box_State, library_search: Library_Search_State, window: Ui_Window_Metrics, layout_preference: settings.Layout_Preference, landscape: Ui_Landscape_Layout_State, portrait: Ui_Portrait_Layout_State, current_layout_mode: Ui_Layout_Mode, ui_regions: Ui_Regions, interaction: Ui_Interaction_State, interaction_frame: Ui_Interaction_Frame, tooltip: Ui_Tooltip_State, context_menu: Ui_Context_Menu_State, semantic_focus: ^Ui_Semantic_Focus_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L630)
 
 Euclid_Ui_Runtime_State owns persistent display interaction and panel state.
 
@@ -244,7 +244,7 @@ Euclid_Ui_Runtime_State owns persistent display interaction and panel state.
 Library_Search_State :: struct {query: [LIBRARY_SEARCH_QUERY_BYTE_CAPACITY]u8, query_length: int, query_revision: u64, input: Ui_Input_Box_State, generation: u64, committed_generation: u64, index_generation: u64, debounce_remaining_seconds: f32, query_dirty: bool, submit_requested: bool, worker_available: bool, invalid_query: bool, active: bool, visible_ids: [LIBRARY_SEARCH_VISIBLE_ID_CAPACITY]uuid.Identifier, visible_id_count: int, total_match_count: u32, more_available: bool, suggestion: [LIBRARY_SEARCH_QUERY_BYTE_CAPACITY]u8, suggestion_length: int, scenario_correlation: u64, scenario_correlation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L523)
 
 Library_Search_State owns bounded display-side query and accepted-result state.
 
@@ -256,7 +256,7 @@ Library_Search_State owns bounded display-side query and accepted-result state.
 Ui_Accordion_Transition :: struct {initialized: bool, running: bool, panel: geometry.Rectangle, section_count: int, selected: Ui_Accordion_Section, start_seconds: f64, heights: [4]f32, start_heights: [4]f32, contents: [4]geometry.Rectangle, clips: [4]geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L548)
 
 Ui_Accordion_Transition owns geometry only; content and labels remain frame-borrowed.
 
@@ -268,7 +268,7 @@ Ui_Accordion_Transition owns geometry only; content and labels remain frame-borr
 Ui_Context_Menu_Item :: struct {command: Ui_Context_Command, enabled: bool, label: [128]u8, label_length: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L451)
 
 Ui_Context_Menu_Item owns a bounded localized command label and availability.
 
@@ -280,7 +280,7 @@ Ui_Context_Menu_Item owns a bounded localized command label and availability.
 Ui_Context_Menu_State :: struct {active: bool, target: Ui_Node_Id, content_revision: u64, process_id: u64, process_generation: u64, generation: u64, focused: int, items: [UI_CONTEXT_MENU_CAPACITY]Ui_Context_Menu_Item, count: int, bounds: geometry.Rectangle, viewport: geometry.Rectangle, window: Ui_Window_Metrics, pressed_item: int, captured_buttons: u8, pending: Ui_Context_Command, focus_changed: bool, swallowed_activation_keys: u8, keyboard_anchor: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L459)
 
 Ui_Context_Menu_State retains no borrowed text or display-resource pointers.
 
@@ -292,7 +292,7 @@ Ui_Context_Menu_State retains no borrowed text or display-resource pointers.
 Ui_Control_Geometry :: struct {bounds: geometry.Rectangle, clip_bounds: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L238)
 
 Ui_Control_Geometry carries authoritative interaction and clipping bounds.
 
@@ -304,7 +304,7 @@ Ui_Control_Geometry carries authoritative interaction and clipping bounds.
 Ui_Editable_Text_Descriptor :: struct {id: Ui_Node_Id, text_run_id: Ui_Node_Id, parent: Ui_Node_Id, region: Ui_Focus_Region, traversal_order: u16, label: string, placeholder: string, text: string, mode: Ui_Editable_Text_Mode, cursor_byte: int, anchor_byte: int, content_revision: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L266)
 
 Ui_Editable_Text_Descriptor borrows one committed UTF-8 value for a frame.
 
@@ -316,7 +316,7 @@ Ui_Editable_Text_Descriptor borrows one committed UTF-8 value for a frame.
 Ui_Editable_Text_Geometry :: struct {control: Ui_Control_Geometry, caret: geometry.Rectangle, selection: geometry.Rectangle, cursor_column: int, anchor_column: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L282)
 
 Ui_Editable_Text_Geometry carries prepared control, caret, and selection facts.
 
@@ -328,7 +328,7 @@ Ui_Editable_Text_Geometry carries prepared control, caret, and selection facts.
 Ui_Focus_Command :: struct {target: Ui_Node_Id, kind: Ui_Focus_Command_Kind, amount: i32, numeric_value: f64, payload: [UI_FOCUS_COMMAND_PAYLOAD_CAPACITY]u8, payload_length: u16, selection_anchor: u16, selection_focus: u16, event_index: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L321)
 
 Ui_Focus_Command carries one bounded event-derived action to a semantic owner.
 
@@ -340,7 +340,7 @@ Ui_Focus_Command carries one bounded event-derived action to a semantic owner.
 Ui_Input_Box_State :: struct {cursor_byte: int, anchor_byte: int, scroll_x: f32, content_revision: u64, dragging: bool, fixed_selection: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L513)
 
 Ui_Input_Box_State retains bounded interaction state while borrowing model text.
 
@@ -352,7 +352,7 @@ Ui_Input_Box_State retains bounded interaction state while borrowing model text.
 Ui_Landscape_Layout_State :: struct {vertical_ratio: f32, horizontal_ratio: f32, active_section: Ui_Accordion_Section}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L50)
 
 Ui_Landscape_Layout_State retains split intent independently of pixel extent.
 
@@ -364,7 +364,7 @@ Ui_Landscape_Layout_State retains split intent independently of pixel extent.
 Ui_Node_Id :: struct {domain: Ui_Node_Domain, local_id: u64, stable_id: uuid.Identifier, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L167)
 
 Ui_Node_Id identifies one semantic node across stable and generated content.
 
@@ -376,7 +376,7 @@ Ui_Node_Id identifies one semantic node across stable and generated content.
 Ui_Numeric_Range :: struct {minimum: f64, maximum: f64, current: f64, step: f64, orientation: Ui_Range_Orientation, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L250)
 
 Ui_Numeric_Range exposes typed range facts without parsing display text.
 
@@ -388,7 +388,7 @@ Ui_Numeric_Range exposes typed range facts without parsing display text.
 Ui_Portrait_Layout_State :: struct {world_height_ratio: f32, active_section: Ui_Accordion_Section, entered: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L57)
 
 Ui_Portrait_Layout_State retains portrait split and accordion intent.
 
@@ -400,7 +400,7 @@ Ui_Portrait_Layout_State retains portrait split and accordion intent.
 Ui_Semantic_Diagnostics :: struct {node_high_water: int, text_high_water: int, rejection_count: u64, last_rejection: Ui_Semantic_Status, offending_id: Ui_Node_Id}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L408)
 
 Ui_Semantic_Diagnostics records bounded-storage pressure and publication failures.
 
@@ -412,7 +412,7 @@ Ui_Semantic_Diagnostics records bounded-storage pressure and publication failure
 Ui_Semantic_Focus_State :: struct {snapshots: [2]Ui_Semantic_Snapshot, committed_index: u8, staging_index: u8, staging_active: bool, staging_rejected: bool, staging_accordion_parent: Ui_Node_Id, staging_accordion_clip: geometry.Rectangle, staging_accordion_clip_set: bool, window_focused: bool, logical_focus: Ui_Node_Id, focus_origin: Ui_Focus_Origin, last_region: Ui_Focus_Region, last_traversal_order: u16, active_tree_item: uuid.Identifier, commands: [UI_FOCUS_COMMAND_CAPACITY]Ui_Focus_Command, command_count: int, diagnostics: Ui_Semantic_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L417)
 
 Ui_Semantic_Focus_State owns double-buffered snapshots and persistent logical focus.
 
@@ -424,7 +424,7 @@ Ui_Semantic_Focus_State owns double-buffered snapshots and persistent logical fo
 Ui_Semantic_Node :: struct {id: Ui_Node_Id, parent: Ui_Node_Id, active_descendant: Ui_Node_Id, controls: Ui_Node_Id, role: Ui_Node_Role, states: Ui_Node_State, actions: Ui_Node_Action_Set, region: Ui_Focus_Region, traversal_order: u16, bounds: geometry.Rectangle, clip_bounds: geometry.Rectangle, numeric_range: Ui_Numeric_Range, label_offset: u32, label_length: u16, value_offset: u32, value_length: u16, placeholder_offset: u32, placeholder_length: u16, text_cursor_byte: u16, text_anchor_byte: u16, text_present: bool, level: u16, position_in_set: u16, set_size: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L344)
 
 Ui_Semantic_Node owns offsets into its containing snapshot's UTF-8 storage.
 
@@ -436,7 +436,7 @@ Ui_Semantic_Node owns offsets into its containing snapshot's UTF-8 storage.
 Ui_Semantic_Node_Registration :: struct {node: Ui_Semantic_Node, label: string, value: string, placeholder: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L372)
 
 Ui_Semantic_Node_Registration borrows text only for one atomic registration.
 
@@ -448,7 +448,7 @@ Ui_Semantic_Node_Registration borrows text only for one atomic registration.
 Ui_Semantic_Snapshot :: struct {nodes: [UI_SEMANTIC_NODE_CAPACITY]Ui_Semantic_Node, text: [UI_SEMANTIC_TEXT_CAPACITY]u8, node_count: int, text_count: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L380)
 
 Ui_Semantic_Snapshot owns one complete immutable semantic tree publication.
 
@@ -460,7 +460,7 @@ Ui_Semantic_Snapshot owns one complete immutable semantic tree publication.
 Ui_Tooltip_Content :: struct {owner: Ui_Node_Id, source: Ui_Tooltip_Source, anchor: geometry.Rectangle, text: [UI_TOOLTIP_TEXT_CAPACITY]u8, text_length: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L490)
 
 Ui_Tooltip_Content owns one bounded plain-text tooltip and its control anchor.
 
@@ -472,7 +472,7 @@ Ui_Tooltip_Content owns one bounded plain-text tooltip and its control anchor.
 Ui_Tooltip_State :: struct {offer: Ui_Tooltip_Content, shown: Ui_Tooltip_Content, visible: bool, hover_owner: Ui_Node_Id, hover_started_seconds: f64, warm_until_seconds: f64, dismissed_owner: Ui_Node_Id}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L502)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L502)
 
 Ui_Tooltip_State retains the single display-owned tooltip slot across frames.
 
@@ -487,7 +487,7 @@ Controls replace `offer` during preparation each frame; resolution then derives
 Ui_Tree_Branch_Motion :: struct {stable_id: uuid.Identifier, expanded: bool, running: bool, start_seconds: f64, start_height: f32, height: f32, full_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L562)
 
 Ui_Tree_Branch_Motion retains one sampled descendant extent, never row content.
 
@@ -499,7 +499,7 @@ Ui_Tree_Branch_Motion retains one sampled descendant extent, never row content.
 Ui_Tree_Item :: struct {key: uuid.Identifier, target_animation_id: uuid.Identifier, kind: Ui_Tree_Item_Kind, parent: int, first_child: int, last_child: int, next_sibling: int, expanded: bool, selectable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L580)
 
 Ui_Tree_Item is a display-owned placement that resolves canonical targets by UUID.
 
@@ -511,7 +511,7 @@ Ui_Tree_Item is a display-owned placement that resolves canonical targets by UUI
 Ui_Tree_Motion :: struct {initialized: bool, generation: u64, topology_revision: u64, query_revision: u64, search_generation: u64, search_active: bool, panel: geometry.Rectangle, count: int, visual_height: f32, branches: [UI_TREE_NODE_CAPACITY]Ui_Tree_Branch_Motion, anchor_id: uuid.Identifier, anchor_view_y: f32, anchored: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L607)
 
 Ui_Tree_Motion retains only generation-scoped identities and reveal geometry.
 
@@ -523,7 +523,7 @@ Ui_Tree_Motion retains only generation-scoped identities and reveal geometry.
 Ui_Tree_Projection :: struct {valid: bool, content_generation: u64, collections_revision: u64, topology_revision: u64, count: int, first_root: int, last_root: int, collections_expanded: bool, favorites_expanded: bool, items: [UI_TREE_NODE_CAPACITY]Ui_Tree_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L593)
 
 Ui_Tree_Projection caches bounded topology without retaining content pointers.
 
@@ -535,6 +535,6 @@ Ui_Tree_Projection caches bounded topology without retaining content pointers.
 Ui_Window_Metrics :: struct {width: int, height: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/model/model.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/model/model.odin#L44)
 
 Ui_Window_Metrics records the display thread's authoritative logical extent.

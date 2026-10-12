@@ -2,11 +2,11 @@
 
 # Odin Package `inputbackend`
 
-Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend)
+Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend)
 
 ## Source Files
 
-- [`src/view/input/backend/sdl_input.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin)
+- [`src/view/input/backend/sdl_input.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blo
 SDL_INPUT_SCANCODES :: [int(input.Input_Key.Count)]sdl.Scancode{.SPACE, .APOSTROPHE, .COMMA, .MINUS, .PERIOD, .SLASH, ._0, ._1, ._2, ._3, ._4, ._5, ._6, ._7, ._8, ._9, .SEMICOLON, .EQUALS, .A, .B, .C, .D, .E, .F, .G, .H, .I, .J, .K, .L, .M, .N, .O, .P, .Q, .R, .S, .T, .U, .V, .W, .X, .Y, .Z, .LEFTBRACKET, .BACKSLASH, .RIGHTBRACKET, .GRAVE, .ESCAPE, .RETURN, .TAB, .BACKSPACE, .INSERT, .DELETE, .RIGHT, .LEFT, .DOWN, .UP, .PAGEUP, .PAGEDOWN, .HOME, .END, .F1, .F2, .F3, .F4, .F5, .F6, .F7, .F8, .F9, .F10, .F11, .F12, .KP_0, .KP_1, .KP_2, .KP_3, .KP_4, .KP_5, .KP_6, .KP_7, .KP_8, .KP_9, .KP_PERIOD, .KP_DIVIDE, .KP_MULTIPLY, .KP_MINUS, .KP_PLUS, .KP_ENTER, .KP_EQUALS, .APPLICATION}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L9)
 
 SDL scancode for each portable physical key, indexed by Input_Key.
 
@@ -32,7 +32,7 @@ SDL scancode for each portable physical key, indexed by Input_Key.
 sdl_input_append_keyboard :: proc(runtime: ^input.Input_Runtime, event: sdl.KeyboardEvent, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L66)
 
 sdl_input_append_keyboard publishes one mapped physical SDL event.
 
@@ -44,7 +44,7 @@ sdl_input_append_keyboard publishes one mapped physical SDL event.
 sdl_input_append_text :: proc(runtime: ^input.Input_Runtime, text: cstring, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L89)
 
 sdl_input_append_text publishes every valid rune in one committed UTF-8 event.
 
@@ -56,7 +56,7 @@ sdl_input_append_text publishes every valid rune in one committed UTF-8 event.
 sdl_input_commit_diagnostics :: proc(platform: ^native.Sdl_Platform, diagnostics: native.Sdl_Input_Diagnostics, event_overflows: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L180)
 
 sdl_input_commit_diagnostics adds one drain's content-free outcomes.
 
@@ -68,7 +68,7 @@ sdl_input_commit_diagnostics adds one drain's content-free outcomes.
 sdl_input_consume_event :: proc(runtime: ^input.Input_Runtime, event: ^sdl.Event, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L131)
 
 sdl_input_consume_event translates one window-owned SDL input event.
 
@@ -80,7 +80,7 @@ sdl_input_consume_event translates one window-owned SDL input event.
 sdl_input_finish_frame :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, accumulation: Sdl_Input_Accumulation) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L195)
 
 sdl_input_finish_frame samples final pointer levels and publishes one frame.
 
@@ -92,7 +92,7 @@ sdl_input_finish_frame samples final pointer levels and publishes one frame.
 sdl_input_key_from_scancode :: proc(scancode: sdl.Scancode) -> (: input.Input_Key, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L37)
 
 sdl_input_key_from_scancode maps one SDL physical key into portable input.
 
@@ -104,7 +104,7 @@ sdl_input_key_from_scancode maps one SDL physical key into portable input.
 sdl_input_modifiers :: proc(modifiers: sdl.Keymod) -> input.Input_Modifiers {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L48)
 
 sdl_input_modifiers converts one event-time SDL modifier snapshot.
 
@@ -116,7 +116,7 @@ sdl_input_modifiers converts one event-time SDL modifier snapshot.
 sdl_input_mouse_button :: proc(device_button: u8) -> (: input.Input_Mouse_Button, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L117)
 
 sdl_input_mouse_button maps one supported SDL pointer button.
 
@@ -128,7 +128,7 @@ sdl_input_mouse_button maps one supported SDL pointer button.
 sdl_input_mouse_buttons :: proc(flags: sdl.MouseButtonFlags) -> input.Input_Mouse_Buttons {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L164)
 
 sdl_input_mouse_buttons converts current SDL button levels.
 
@@ -140,7 +140,7 @@ sdl_input_mouse_buttons converts current SDL button levels.
 sdl_platform_handle_event :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, event: ^sdl.Event, window_id: sdl.WindowID, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L232)
 
 sdl_platform_handle_event applies one event to its owning platform state.
 
@@ -152,7 +152,7 @@ sdl_platform_handle_event applies one event to its owning platform state.
 sdl_platform_poll_events :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime = nil) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L270)
 
 sdl_platform_poll_events drains lifecycle and optional application input once.
 
@@ -164,7 +164,7 @@ sdl_platform_poll_events drains lifecycle and optional application input once.
 sdl_platform_refresh_observed_metrics :: proc(platform: ^native.Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L260)
 
 sdl_platform_refresh_observed_metrics updates last-good window observations.
 
@@ -178,6 +178,6 @@ sdl_platform_refresh_observed_metrics updates last-good window observations.
 Sdl_Input_Accumulation :: struct {modifiers: input.Input_Modifiers, mouse_pressed: input.Input_Mouse_Buttons, mouse_left_clicks: u8, mouse_released: input.Input_Mouse_Buttons, mouse_wheel_delta: f32, focused: bool, diagnostics: native.Sdl_Input_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/input/backend/sdl_input.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/input/backend/sdl_input.odin#L26)
 
 Sdl_Input_Accumulation retains ordered edge facts while one queue is drained.

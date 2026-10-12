@@ -2,14 +2,14 @@
 
 # Odin Package `storage`
 
-Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage)
+Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage)
 
 ## Source Files
 
-- [`src/core/storage/arena_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin)
-- [`src/core/storage/arena_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner_test.odin)
-- [`src/core/storage/bounded_builder.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin)
-- [`src/core/storage/bounded_builder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin)
+- [`src/core/storage/arena_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin)
+- [`src/core/storage/arena_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner_test.odin)
+- [`src/core/storage/bounded_builder.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin)
+- [`src/core/storage/bounded_builder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/8d5c
 ARENA_OWNER_DEFAULT_RESERVATION :: uint(mem.Megabyte)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L8)
 
 Default first-block virtual-memory reservation for a growing arena owner.
 
@@ -35,7 +35,7 @@ Default first-block virtual-memory reservation for a growing arena owner.
 Bounded_Builder_Status :: enum {Ok, Invalid_Argument, Limit_Exceeded, Allocation_Failed, Sealed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L6)
 
 Report the result of a bounded builder mutation or lifecycle request.
 
@@ -49,7 +49,7 @@ Report the result of a bounded builder mutation or lifecycle request.
 Arena_Owner_Init_Proc :: proc(arena: ^vmem.Arena, reservation: uint) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L19)
 
 Initialize a supplied virtual arena with one explicit first-block reservation.
 
@@ -69,7 +69,7 @@ Returns:
 arena_owner_allocator :: proc(owner: ^Arena_Owner) -> runtime.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L92)
 
 Return the allocator for a live owner, or a zero allocator otherwise.
 
@@ -87,7 +87,7 @@ Returns:
 arena_owner_committed :: proc(owner: ^Arena_Owner) -> uint {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L235)
 
 Sum committed bytes across the live growing-arena block chain.
 
@@ -105,7 +105,7 @@ Returns:
 arena_owner_destroy :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L124)
 
 Destroy virtual storage while retaining terminal high-water diagnostics.
 
@@ -124,7 +124,7 @@ Side effects:
 arena_owner_diagnostics :: proc(owner: ^Arena_Owner) -> Arena_Owner_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L145)
 
 Snapshot current and lifetime-high arena usage for evidence and diagnostics.
 
@@ -145,7 +145,7 @@ Side effects:
 arena_owner_growing_init :: proc(arena: ^vmem.Arena, reservation: uint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L206)
 
 Adapt Odin's allocator-error result to the owner initialization contract.
 
@@ -164,7 +164,7 @@ Returns:
 arena_owner_init :: proc(owner: ^Arena_Owner, reservation := ARENA_OWNER_DEFAULT_RESERVATION) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L79)
 
 Initialize one growing arena with an explicit first-block reservation.
 
@@ -186,7 +186,7 @@ Side effects:
 arena_owner_init_with :: proc(owner: ^Arena_Owner, reservation: uint, init_proc: Arena_Owner_Init_Proc) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L176)
 
 Initialize through a supplied primitive so failure cleanup is deterministic.
 
@@ -209,7 +209,7 @@ Side effects:
 arena_owner_reset :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L107)
 
 Reset logical usage and release growth blocks while retaining the first block.
 
@@ -228,7 +228,7 @@ Side effects:
 arena_owner_sample :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L218)
 
 Include current arena counters in the owner's lifetime high-water values.
 
@@ -246,7 +246,7 @@ Side effects:
 arena_owner_test_init_failure :: proc(arena: ^vmem.Arena, reservation: uint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner_test.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner_test.odin#L65)
 
 Supply a deterministic failed initialization for owner cleanup tests.
 
@@ -258,7 +258,7 @@ Supply a deterministic failed initialization for owner cleanup tests.
 bounded_builder_growth_capacity :: proc(current, required, maximum: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L296)
 
 Select the smallest doubled capacity that admits `required` within `maximum`.
 
@@ -270,7 +270,7 @@ Select the smallest doubled capacity that admits `required` within `maximum`.
 bounded_builder_required_count :: proc(count, additional_count, max_count: int) -> (: int, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L283)
 
 Validate checked addition against one hard logical maximum.
 
@@ -282,7 +282,7 @@ Validate checked addition against one hard logical maximum.
 bounded_builder_test_allocator :: proc(remaining_allocations: ^int) -> mem.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L124)
 
 Create an allocator using a test-owned allocation-request counter.
 
@@ -294,7 +294,7 @@ Create an allocator using a test-owned allocation-request counter.
 bounded_builder_test_allocator_proc :: proc(allocator_data: rawptr, mode: mem.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L133)
 
 Fail allocation requests after the configured test limit is exhausted.
 
@@ -306,7 +306,7 @@ Fail allocation requests after the configured test limit is exhausted.
 bounded_byte_builder_append :: proc(builder: ^Bounded_Byte_Builder, values: []u8) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L92)
 
 Append bytes transactionally while enforcing the logical limit.
 
@@ -325,7 +325,7 @@ Returns:
 bounded_byte_builder_init :: proc(builder: ^Bounded_Byte_Builder, max_count: int, owner: ^Arena_Owner) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L64)
 
 Initialize an empty bounded byte builder without allocating storage.
 
@@ -345,7 +345,7 @@ Returns:
 bounded_byte_builder_init_with_allocator :: proc(builder: ^Bounded_Byte_Builder, max_count: int, allocator: runtime.Allocator) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L73)
 
 Initialize a byte builder through a supplied allocator for failure testing.
 
@@ -357,7 +357,7 @@ Initialize a byte builder through a supplied allocator for failure testing.
 bounded_byte_builder_reserve :: proc(builder: ^Bounded_Byte_Builder, additional_count: int) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L229)
 
 Ensure one byte builder can admit an additional populated count.
 
@@ -369,7 +369,7 @@ Ensure one byte builder can admit an additional populated count.
 bounded_byte_builder_seal :: proc(builder: ^Bounded_Byte_Builder) -> (: []u8, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L114)
 
 Seal a byte builder and return its populated storage.
 
@@ -390,7 +390,7 @@ Side effects:
 bounded_element_builder_append :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), values: []Element) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L163)
 
 Append plain elements transactionally while enforcing the logical limit.
 
@@ -409,7 +409,7 @@ Returns:
 bounded_element_builder_clear :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L179)
 
 Clear populated elements while retaining reusable allocator-owned capacity.
 
@@ -424,7 +424,7 @@ Returns:
 bounded_element_builder_init :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), max_count: int, owner: ^Arena_Owner) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L135)
 
 Initialize an empty bounded plain-element builder without allocating storage.
 
@@ -444,7 +444,7 @@ Returns:
 bounded_element_builder_init_with_allocator :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), max_count: int, allocator: runtime.Allocator) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L144)
 
 Initialize a typed builder through a supplied allocator for failure testing.
 
@@ -456,7 +456,7 @@ Initialize a typed builder through a supplied allocator for failure testing.
 bounded_element_builder_reserve :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), additional_count: int) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L256)
 
 Ensure one typed builder can admit an additional populated count.
 
@@ -468,7 +468,7 @@ Ensure one typed builder can admit an additional populated count.
 bounded_element_builder_seal :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> (: []Element, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L215)
 
 Seal a typed builder and return its populated storage.
 
@@ -489,7 +489,7 @@ Side effects:
 bounded_element_builder_view :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> (: []Element, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L193)
 
 Return the populated prefix of an initialized reusable element builder.
 
@@ -501,7 +501,7 @@ Return the populated prefix of an initialized reusable element builder.
 storage_test_arena_owner_destroy_preserves_diagnostics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner_test.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner_test.odin#L45)
 
 Release all storage and retain terminal counters for teardown evidence.
 
@@ -513,7 +513,7 @@ Release all storage and retain terminal counters for teardown evidence.
 storage_test_arena_owner_rejects_initialization_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner_test.odin#L10)
 
 Reject deterministic initialization failure without publishing owner state.
 
@@ -525,7 +525,7 @@ Reject deterministic initialization failure without publishing owner state.
 storage_test_arena_owner_reset_releases_growth_blocks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner_test.odin#L22)
 
 Retain the first block, release growth blocks, and preserve peak diagnostics.
 
@@ -537,7 +537,7 @@ Retain the first block, release growth blocks, and preserve peak diagnostics.
 storage_test_bounded_byte_builder_enforces_exact_limit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L9)
 
 Verify byte builders admit the exact limit and reject one byte beyond it.
 
@@ -549,7 +549,7 @@ Verify byte builders admit the exact limit and reject one byte beyond it.
 storage_test_bounded_byte_builder_preserves_state_on_failed_growth :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L26)
 
 Verify failed growth preserves all previously admitted byte state.
 
@@ -561,7 +561,7 @@ Verify failed growth preserves all previously admitted byte state.
 storage_test_bounded_byte_builder_seals_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L48)
 
 Verify sealing publishes the populated prefix and rejects every later mutation.
 
@@ -573,7 +573,7 @@ Verify sealing publishes the populated prefix and rejects every later mutation.
 storage_test_bounded_element_builder_bounds_geometric_waste :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L69)
 
 Verify typed builders preserve values and bound abandoned geometric capacity.
 
@@ -585,7 +585,7 @@ Verify typed builders preserve values and bound abandoned geometric capacity.
 storage_test_bounded_element_builder_clear_reuses_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder_test.odin#L98)
 
 Verify reusable element builders clear content without abandoning capacity.
 
@@ -599,7 +599,7 @@ Verify reusable element builders clear content without abandoning capacity.
 Arena_Owner :: struct {arena: vmem.Arena, allocator: runtime.Allocator, initial_reservation: uint, peak_used: uint, peak_reserved: uint, peak_committed: uint, reset_count: u64, destroy_count: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L51)
 
 Own one growing virtual arena, its allocator, and terminal lifecycle diagnostics.
 
@@ -615,7 +615,7 @@ Notes:
 Arena_Owner_Diagnostics :: struct {initialized: bool, initial_reservation: uint, current_used: uint, current_reserved: uint, current_committed: uint, peak_used: uint, peak_reserved: uint, peak_committed: uint, reset_count: u64, destroy_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/arena_owner.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/arena_owner.odin#L26)
 
 Report live and lifetime arena usage without exposing mutable owner state.
 
@@ -631,7 +631,7 @@ Notes:
 Bounded_Byte_Builder :: struct {allocator: runtime.Allocator, max_count: int, storage: []u8, count: int, allocated_capacity: int, sealed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L20)
 
 Build a bounded byte sequence in allocator-owned storage.
 
@@ -648,7 +648,7 @@ Notes:
 Bounded_Element_Builder :: struct ($Element: typeid) {allocator: runtime.Allocator, max_count: int, storage: []Element, count: int, allocated_capacity: int, sealed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/storage/bounded_builder.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/bounded_builder.odin#L41)
 
 Build a bounded sequence of plain values in allocator-owned storage.
 

@@ -2,14 +2,14 @@
 
 # Odin Package `userdata`
 
-Source: [`src/userdata`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata)
+Source: [`src/userdata`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata)
 
 ## Source Files
 
-- [`src/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin)
-- [`src/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin)
-- [`src/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/model.odin)
-- [`src/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin)
+- [`src/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin)
+- [`src/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin)
+- [`src/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/model.odin)
+- [`src/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin)
 
 ## Procedures
 
@@ -21,7 +21,7 @@ Source: [`src/userdata`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e
 default_database_path :: proc(allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L9)
 
 Return an allocator-owned durable path; the caller must delete it with allocator.
 
@@ -33,7 +33,7 @@ Return an allocator-owned durable path; the caller must delete it with allocator
 resolve_database_path :: proc(filename: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L24)
 
 Return an allocator-owned absolute path, including for already absolute input.
 
@@ -45,7 +45,7 @@ Return an allocator-owned absolute path, including for already absolute input.
 store_abort_open :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1136)
 
 Close a rejected open path and preserve both admission and cleanup failures.
 
@@ -57,7 +57,7 @@ Close a rejected open path and preserve both admission and cleanup failures.
 store_admit_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L135)
 
 Admit an empty database or verify the stable identity of an existing store.
 
@@ -69,7 +69,7 @@ Admit an empty database or verify the stable identity of an existing store.
 store_admit_existing_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L159)
 
 Admit a known store, applying a transactional migration when the schema is v1.
 
@@ -81,7 +81,7 @@ Admit a known store, applying a transactional migration when the schema is v1.
 store_apply_batch_changes :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Batch_Apply_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L890)
 
 Apply each bounded change and preserve the first failing setting identity.
 
@@ -93,7 +93,7 @@ Apply each bounded change and preserve the first failing setting identity.
 store_apply_change :: proc(store: ^Store, change: settings.Change) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L911)
 
 Apply one prepared Set or Reset operation inside the active transaction.
 
@@ -105,7 +105,7 @@ Apply one prepared Set or Reset operation inside the active transaction.
 store_apply_collection_mutations :: proc(store: ^Store, mutations: []collections.Mutation) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L75)
 
 Replay an immutable operation batch and persist its final topology in a caller transaction.
 
@@ -117,7 +117,7 @@ Replay an immutable operation batch and persist its final topology in a caller t
 store_apply_collection_snapshot :: proc(store: ^Store, snapshot: ^collections.Set) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L342)
 
 Apply a complete snapshot, deferring parent foreign keys until commit.
 
@@ -129,7 +129,7 @@ Apply a complete snapshot, deferring parent foreign keys until commit.
 store_bind_setting_value :: proc(statement: ^sqlite.Statement, kind: settings.Setting_Storage_Kind, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L978)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L978)
 
 Bind both value columns according to the catalog's scalar storage kind.
 
@@ -141,7 +141,7 @@ Bind both value columns according to the catalog's scalar storage kind.
 store_can_open :: proc(store: ^Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L78)
 
 Validate that no native resources remain before opening another database.
 
@@ -153,7 +153,7 @@ Validate that no native resources remain before opening another database.
 store_close :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1095)
 
 Close all prepared statements and the connection, preserving first cleanup error.
 
@@ -165,7 +165,7 @@ Close all prepared statements and the connection, preserving first cleanup error
 store_collect_known_settings :: proc(store: ^Store, staged: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L524)
 
 Read every catalog key into a staged preference snapshot.
 
@@ -177,7 +177,7 @@ Read every catalog key into a staged preference snapshot.
 store_collection_read_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L444)
 
 Preserve an operation error while resetting the reusable read statement.
 
@@ -189,7 +189,7 @@ Preserve an operation error while resetting the reusable read statement.
 store_collection_read_reset :: proc(statement: ^sqlite.Statement) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L451)
 
 Reset one completed collection query and surface finalization-state errors.
 
@@ -201,7 +201,7 @@ Reset one completed collection query and surface finalization-state errors.
 store_column_read_failure :: proc(failure: sqlite.Error) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L752)
 
 Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 
@@ -213,7 +213,7 @@ Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 store_commit_batch :: proc(store: ^Store, changes: settings.Change_Set) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L811)
 
 Commit a coalesced settings batch in one transaction.
 
@@ -225,7 +225,7 @@ Commit a coalesced settings batch in one transaction.
 store_commit_batch_internal :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L816)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L816)
 
 Commit a batch with a deterministic write failure point available to tests.
 
@@ -237,7 +237,7 @@ Commit a batch with a deterministic write failure point available to tests.
 store_commit_rollback_result :: proc(store: ^Store, failure: sqlite.Error, id: settings.Setting_Id, has_id: bool) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1033)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1033)
 
 Preserve the failed write result and report a rollback failure as unusable.
 
@@ -249,7 +249,7 @@ Preserve the failed write result and report a rollback failure as unusable.
 store_commit_transaction :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L860)
 
 Apply and commit one nonempty transaction, rolling back every failed outcome.
 
@@ -261,7 +261,7 @@ Apply and commit one nonempty transaction, rolling back every failed outcome.
 store_commit_user_data :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L825)
 
 Commit settings and ordered collection mutations on the same store transaction.
 
@@ -273,7 +273,7 @@ Commit settings and ordered collection mutations on the same store transaction.
 store_commit_user_data_internal :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L833)
 
 Validate and commit one bounded immutable user-data task payload.
 
@@ -285,7 +285,7 @@ Validate and commit one bounded immutable user-data task payload.
 store_configure_writable :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L352)
 
 Apply per-connection zero-wait, rollback-journal, and full-sync policy.
 
@@ -297,7 +297,7 @@ Apply per-connection zero-wait, rollback-journal, and full-sync policy.
 store_decode_collection :: proc(statement: ^sqlite.Statement) -> Collection_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L139)
 
 Decode a collection row using exact SQLite types and bounded copied text.
 
@@ -309,7 +309,7 @@ Decode a collection row using exact SQLite types and bounded copied text.
 store_decode_collection_entry :: proc(statement: ^sqlite.Statement) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L241)
 
 Decode one placement row and reject malformed nullable UUID columns.
 
@@ -321,7 +321,7 @@ Decode one placement row and reject malformed nullable UUID columns.
 store_decode_collection_role :: proc(statement: ^sqlite.Statement, value: ^collections.Collection) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L172)
 
 Decode Favorites role versus a named user collection without label inference.
 
@@ -333,7 +333,7 @@ Decode Favorites role versus a named user collection without label inference.
 store_decode_entry_links :: proc(statement: ^sqlite.Statement) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L266)
 
 Decode placement, collection, and nullable parent UUID fields.
 
@@ -345,7 +345,7 @@ Decode placement, collection, and nullable parent UUID fields.
 store_decode_enum_text :: proc(id: settings.Setting_Id, value: string) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L787)
 
 Decode one persisted spelling for the application's closed text enums.
 
@@ -357,7 +357,7 @@ Decode one persisted spelling for the application's closed text enums.
 store_decode_setting_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L617)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L617)
 
 Decode generic columns into a known setting type, copying text before reset.
 
@@ -369,7 +369,7 @@ Decode generic columns into a known setting type, copying text before reset.
 store_delete_setting :: proc(store: ^Store, definition: settings.Setting_Definition) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L926)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L926)
 
 Delete one known preference so its current application default applies.
 
@@ -381,7 +381,7 @@ Delete one known preference so its current application default applies.
 store_enable_foreign_keys :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L276)
 
 Enable and verify referential checks on this exclusively owned connection.
 
@@ -393,7 +393,7 @@ Enable and verify referential checks on this exclusively owned connection.
 store_ensure_parent_directory :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L128)
 
 Create the containing directory only after ordinary database admission fails.
 
@@ -405,7 +405,7 @@ Create the containing directory only after ordinary database admission fails.
 store_enum_text :: proc(value: settings.Setting_Value) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1011)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1011)
 
 Serialize one closed application enum to its stable durable spelling.
 
@@ -417,7 +417,7 @@ Serialize one closed application enum to its stable durable spelling.
 store_error_is_clear :: proc(failure: Store_Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1153)
 
 Distinguish a successful store operation from a structured store failure.
 
@@ -429,7 +429,7 @@ Distinguish a successful store operation from a structured store failure.
 store_exec :: proc(store: ^Store, sql: string) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1074)
 
 Execute fixed store-owned SQL and return its structured SQLite failure.
 
@@ -441,7 +441,7 @@ Execute fixed store-owned SQL and return its structured SQLite failure.
 store_execute_prepared :: proc(statement: ^sqlite.Statement) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L434)
 
 Execute one store-owned parameterless statement and return its first failure.
 
@@ -453,7 +453,7 @@ Execute one store-owned parameterless statement and return its first failure.
 store_fetch_known_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L584)
 
 Decode one result row and verify the query returns no duplicate match.
 
@@ -465,7 +465,7 @@ Decode one result row and verify the query returns no duplicate match.
 store_finalize_owned :: proc(store: ^Store, statement: ^sqlite.Statement, failure: ^Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1124)
 
 Finalize one owned statement and retain its first teardown error.
 
@@ -477,7 +477,7 @@ Finalize one owned statement and retain its first teardown error.
 store_finalize_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1063)
 
 Finalize a temporary statement while retaining its query failure.
 
@@ -489,7 +489,7 @@ Finalize a temporary statement while retaining its query failure.
 store_finish_open :: proc(store: ^Store, read_only, fail_migration_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L63)
 
 Complete schema, statement, and collection admission before publishing the store.
 
@@ -501,7 +501,7 @@ Complete schema, statement, and collection admission before publishing the store
 store_initialize_empty_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L231)
 
 Initialize only a completely empty writable database.
 
@@ -513,7 +513,7 @@ Initialize only a completely empty writable database.
 store_initialize_schema :: proc(store: ^Store, fail_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L363)
 
 Initialize schema and identity atomically for a genuinely empty database.
 
@@ -525,7 +525,7 @@ Initialize schema and identity atomically for a genuinely empty database.
 store_insert_collection :: proc(statement: ^sqlite.Statement, value: ^collections.Collection) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L366)
 
 Bind and insert one collection row using transient SQLite-owned copies.
 
@@ -537,7 +537,7 @@ Bind and insert one collection row using transient SQLite-owned copies.
 store_insert_collection_entry :: proc(statement: ^sqlite.Statement, value: ^collections.Entry) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L398)
 
 Bind and insert one hierarchical entry, including nullable identity links.
 
@@ -549,7 +549,7 @@ Bind and insert one hierarchical entry, including nullable identity links.
 store_load_collections :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L14)
 
 Load collection and entry rows from one validated SQLite snapshot.
 
@@ -561,7 +561,7 @@ Load collection and entry rows from one validated SQLite snapshot.
 store_load_settings :: proc(store: ^Store, preferences: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L493)
 
 Load the bounded known settings from one consistent SQLite read snapshot.
 
@@ -573,7 +573,7 @@ Load the bounded known settings from one consistent SQLite read snapshot.
 store_migrate_v1_to_v2 :: proc(store: ^Store, fail_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L397)
 
 Upgrade settings-only schema v1 atomically without rewriting user preferences.
 
@@ -585,7 +585,7 @@ Upgrade settings-only schema v1 atomically without rewriting user preferences.
 store_open :: proc(store: ^Store, path: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L25)
 
 Open or safely admit one database at an explicit durable path.
 
@@ -597,7 +597,7 @@ Open or safely admit one database at an explicit durable path.
 store_open_connection :: proc(store: ^Store, path: string, force_read_only: bool) -> (: Store_Error, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L90)
 
 Select read/write access, falling back to read-only only for an existing file.
 
@@ -609,7 +609,7 @@ Select read/write access, falling back to read-only only for an existing file.
 store_open_internal :: proc(store: ^Store, path: string, fail_migration_after_schema: bool, force_read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L30)
 
 Open a store with deterministic admission options used only by substrate tests.
 
@@ -621,7 +621,7 @@ Open a store with deterministic admission options used only by substrate tests.
 store_prepare_collection_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L460)
 
 Prepare collection snapshot mutations for one writable connection.
 
@@ -633,7 +633,7 @@ Prepare collection snapshot mutations for one writable connection.
 store_prepare_setting_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L450)
 
 Prepare the settings mutation statements for one writable connection.
 
@@ -645,7 +645,7 @@ Prepare the settings mutation statements for one writable connection.
 store_prepare_statement :: proc(store: ^Store, statement: ^sqlite.Statement, sql: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L481)
 
 Prepare one bounded static query and map schema failures consistently.
 
@@ -657,7 +657,7 @@ Prepare one bounded static query and map schema failures consistently.
 store_prepare_statements :: proc(store: ^Store, read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L423)
 
 Prepare only the known-key statements needed by admitted stores.
 
@@ -669,7 +669,7 @@ Prepare only the known-key statements needed by admitted stores.
 store_read_boolean :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L705)
 
 Require an exact boolean integer and a NULL text column.
 
@@ -681,7 +681,7 @@ Require an exact boolean integer and a NULL text column.
 store_read_collection_entry_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L207)
 
 Read all entry rows and preserve their UUID parent and animation links.
 
@@ -693,7 +693,7 @@ Read all entry rows and preserve their UUID parent and animation links.
 store_read_collection_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L105)
 
 Read bounded collection rows without retaining SQLite-owned memory.
 
@@ -705,7 +705,7 @@ Read bounded collection rows without retaining SQLite-owned memory.
 store_read_entry_kind :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Kind_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L291)
 
 Decode only the two persisted collection entry kinds.
 
@@ -717,7 +717,7 @@ Decode only the two persisted collection entry kinds.
 store_read_enum_text :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L761)
 
 Require a bounded text enum and a NULL integer column.
 
@@ -729,7 +729,7 @@ Require a bounded text enum and a NULL integer column.
 store_read_header :: proc(store: ^Store) -> Store_Header {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L293)
 
 Read and validate the database identity, version, and initial emptiness.
 
@@ -741,7 +741,7 @@ Read and validate the database identity, version, and initial emptiness.
 store_read_integer :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L728)
 
 Require an exact integer value and a NULL text column.
 
@@ -753,7 +753,7 @@ Require an exact integer value and a NULL text column.
 store_read_integer_query :: proc(connection: ^sqlite.Connection, sql: string) -> (: i64, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L318)
 
 Query exactly one integer row and finalize the temporary statement.
 
@@ -765,7 +765,7 @@ Query exactly one integer row and finalize the temporary statement.
 store_read_known_setting :: proc(store: ^Store, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L554)
 
 Find one known row and decode its value without retaining SQLite column memory.
 
@@ -777,7 +777,7 @@ Find one known row and decode its value without retaining SQLite column memory.
 store_read_nullable_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L332)
 
 Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 
@@ -789,7 +789,7 @@ Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 store_read_stored_value :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id, kind: settings.Setting_Storage_Kind) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L686)
 
 Read the exact scalar columns required by a setting's storage definition.
 
@@ -801,7 +801,7 @@ Read the exact scalar columns required by a setting's storage definition.
 store_read_type_name :: proc(statement: ^sqlite.Statement) -> Setting_Storage_Type_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L643)
 
 Read the bounded discriminator string from its statement-owned column.
 
@@ -813,7 +813,7 @@ Read the bounded discriminator string from its statement-owned column.
 store_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L315)
 
 Copy an exact 16-byte UUID BLOB from a result row.
 
@@ -825,7 +825,7 @@ Copy an exact 16-byte UUID BLOB from a result row.
 store_replace_collections :: proc(store: ^Store, snapshot: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L44)
 
 Persist a complete validated collection snapshot atomically.
 
@@ -837,7 +837,7 @@ Persist a complete validated collection snapshot atomically.
 store_reset_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1052)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1052)
 
 Reset a reusable statement while preserving the first operation failure.
 
@@ -849,7 +849,7 @@ Reset a reusable statement while preserving the first operation failure.
 store_rollback_failure :: proc(store: ^Store, kind: Store_Error_Kind, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1080)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1080)
 
 Roll back one failed transaction and mark the connection unusable on rollback failure.
 
@@ -861,7 +861,7 @@ Roll back one failed transaction and mark the connection unusable on rollback fa
 store_set_busy_timeout :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L358)
 
 Set zero busy timeout on either admitted connection.
 
@@ -873,7 +873,7 @@ Set zero busy timeout on either admitted connection.
 store_sqlite_error_is_clear :: proc(failure: sqlite.Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L1147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1147)
 
 Distinguish a successful zero-valued SQLite error from a native failure.
 
@@ -885,7 +885,7 @@ Distinguish a successful zero-valued SQLite error from a native failure.
 store_upgrade_legacy_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L216)
 
 Upgrade only schema v1, rejecting read-only legacy stores without mutation.
 
@@ -897,7 +897,7 @@ Upgrade only schema v1, rejecting read-only legacy stores without mutation.
 store_upsert_setting :: proc(store: ^Store, definition: settings.Setting_Definition, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L948)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L948)
 
 Upsert one validated typed setting with exact scalar storage columns.
 
@@ -909,7 +909,7 @@ Upsert one validated typed setting with exact scalar storage columns.
 store_validate_database_identity :: proc(header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L250)
 
 Reject database ownership and schema versions without altering the file.
 
@@ -921,7 +921,7 @@ Reject database ownership and schema versions without altering the file.
 store_validate_pre_migration_identity :: proc(header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L189)
 
 Reject unrelated and unsupported schemas before changing connection policy.
 
@@ -933,7 +933,7 @@ Reject unrelated and unsupported schemas before changing connection policy.
 store_value_type_name :: proc(kind: settings.Setting_Storage_Kind) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/database.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L676)
 
 Map one storage discriminator to its canonical database spelling.
 
@@ -945,7 +945,7 @@ Map one storage discriminator to its canonical database spelling.
 store_verify_collection_admission :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/collections.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L8)
 
 Admit the persisted collection topology before a store becomes available.
 
@@ -957,7 +957,7 @@ Admit the persisted collection topology before a store becomes available.
 userdata_owned_path_validate :: proc(path: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L49)
 
 Release an owned path on validation failure instead of discarding its allocation.
 
@@ -969,7 +969,7 @@ Release an owned path on validation failure instead of discarding its allocation
 userdata_path_is_valid :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L70)
 
 Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 
@@ -981,6 +981,6 @@ Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 userdata_path_validate :: proc(path: string) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/userdata/paths.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L59)
 
 Validate the stable bounded UTF-8 path contract before filesystem or SQLite use.

@@ -2,13 +2,13 @@
 
 # Odin Package `uiterminal`
 
-Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal)
+Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal)
 
 ## Source Files
 
-- [`src/view/ui/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin)
-- [`src/view/ui/terminal/terminal_routing.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin)
-- [`src/view/ui/terminal/terminal_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_selection.odin)
+- [`src/view/ui/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin)
+- [`src/view/ui/terminal/terminal_routing.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin)
+- [`src/view/ui/terminal/terminal_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_selection.odin)
 
 ## Constants
 
@@ -20,7 +20,7 @@ Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/
 Terminal_Frame_Update :: terminalview.Terminal_Frame_Update
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L20)
 
 UI-facing actions produced by one terminal input frame.
 
@@ -34,7 +34,7 @@ UI-facing actions produced by one terminal input frame.
 is_terminal_selected :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_selection.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_selection.odin#L6)
 
 Return whether the selected catalog node owns the Terminal surface.
 
@@ -46,7 +46,7 @@ Return whether the selected catalog node owns the Terminal surface.
 register_terminal_semantics :: proc(state: ^core.Euclid_General_State, bounds: geometry.Rectangle, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L129)
 
 register_terminal_semantics publishes one application-level Terminal surface.
 
@@ -58,7 +58,7 @@ register_terminal_semantics publishes one application-level Terminal surface.
 terminal_commit_prepared_scroll :: proc(state: ^core.Euclid_General_State, route: Terminal_Content_Route, scroll: uiwidgets.Scroll_Container_Update_Result) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L223)
 
 Persist prepared scrolling and remove locally owned input from the content frame.
 
@@ -70,7 +70,7 @@ Persist prepared scrolling and remove locally owned input from the content frame
 terminal_content_panel :: proc(panel: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L162)
 
 Return the fixed terminal content rectangle inside the former text panel.
 
@@ -82,7 +82,7 @@ Return the fixed terminal content rectangle inside the former text panel.
 terminal_draw_encoded :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L319)
 
 terminal_draw_encoded emits one prepared Terminal surface into the SDL encoder.
 
@@ -94,7 +94,7 @@ terminal_draw_encoded emits one prepared Terminal surface into the SDL encoder.
 terminal_draw_theme :: proc() -> terminalview.Terminal_Draw_Theme {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L193)
 
 Return the fixed semantic colors used by Terminal presentation.
 
@@ -106,7 +106,7 @@ Return the fixed semantic colors used by Terminal presentation.
 terminal_editable_cursor_row :: proc(text: string, cursor: int) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L61)
 
 terminal_editable_cursor_row resolves the cursor's physical row and row start.
 
@@ -118,7 +118,7 @@ terminal_editable_cursor_row resolves the cursor's physical row and row start.
 terminal_editable_text_adapter :: proc(state: ^core.Euclid_General_State, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result) -> (: viewmodel.Ui_Editable_Text_Descriptor, : viewmodel.Ui_Editable_Text_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L106)
 
 terminal_editable_text_adapter exposes committed prompt input without preview text.
 
@@ -130,7 +130,7 @@ terminal_editable_text_adapter exposes committed prompt input without preview te
 terminal_editable_text_geometry :: proc(state: ^core.Euclid_General_State, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result, text: string, cursor: int) -> viewmodel.Ui_Editable_Text_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L74)
 
 Build caret and selection geometry for committed Terminal text.
 
@@ -142,7 +142,7 @@ Build caret and selection geometry for committed Terminal text.
 terminal_filter_content_pointer :: proc(frame: input.Input_Frame, bounds: geometry.Rectangle, local_capture: bool, child_capture: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L203)
 
 Filter Terminal pointer fields for focused routing tests and isolated callers.
 
@@ -154,7 +154,7 @@ Filter Terminal pointer fields for focused routing tests and isolated callers.
 terminal_line_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L182)
 
 Return the bounded output row count currently visible to the terminal UI.
 
@@ -166,7 +166,7 @@ Return the bounded output row count currently visible to the terminal UI.
 terminal_line_text :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L187)
 
 Return one terminal output row as selectable UTF-8 text.
 
@@ -178,7 +178,7 @@ Return one terminal output row as selectable UTF-8 text.
 terminal_prepare_frame :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, font_face: font.Font_Face, bounds: geometry.Rectangle, child_pointer_capture: bool) -> Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L294)
 
 Prepare Terminal geometry, scroll ownership, and routed content input.
 
@@ -190,7 +190,7 @@ Prepare Terminal geometry, scroll ownership, and routed content input.
 terminal_prepare_scroll :: proc(state: ^core.Euclid_General_State, resolved: input.Input_Frame, layout: terminalview.Terminal_Draw_Layout, bounds: geometry.Rectangle, child_pointer_capture: bool) -> Terminal_Scroll_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L256)
 
 Resolve Terminal scrollbar and content wheel ownership for one frame.
 
@@ -202,7 +202,7 @@ Resolve Terminal scrollbar and content wheel ownership for one frame.
 terminal_prepare_visual :: proc(state: ^core.Euclid_General_State, bounds: geometry.Rectangle) -> Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L352)
 
 terminal_prepare_visual preserves grid and service ownership for an outgoing View tail.
 
@@ -214,7 +214,7 @@ terminal_prepare_visual preserves grid and service ownership for an outgoing Vie
 terminal_scroll_input :: proc(term: ^viewterminalmodel.Terminal_State, resolved: input.Input_Frame, over_track: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L244)
 
 Resolve Terminal scrollbar and content wheel ownership for one frame.
 
@@ -226,7 +226,7 @@ Resolve Terminal scrollbar and content wheel ownership for one frame.
 terminal_scroll_wheel_delta :: proc(frame: input.Input_Frame, over_track: bool, child_owns_mouse: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L212)
 
 Resolve wheel input admitted to the local scroll container.
 
@@ -238,7 +238,7 @@ Resolve wheel input admitted to the local scroll container.
 terminal_semantic_id :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L51)
 
 terminal_semantic_id identifies one replaceable Terminal animation session.
 
@@ -250,7 +250,7 @@ terminal_semantic_id identifies one replaceable Terminal animation session.
 terminal_update :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, font_face: font.Font_Face, bounds: geometry.Rectangle) -> Terminal_Frame_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L167)
 
 Update Terminal from one routed frame using the bounds later supplied to drawing.
 
@@ -262,7 +262,7 @@ Update Terminal from one routed frame using the bounds later supplied to drawing
 ui_refine_terminal_scroll_route :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, over_track: bool, pointer_reserved: bool, wheel_present: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin#L26)
 
 Refine the static Terminal panel target with prepared scrollbar geometry.
 
@@ -274,7 +274,7 @@ Refine the static Terminal panel target with prepared scrollbar geometry.
 ui_route_terminal_content_frame :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame, bounds: geometry.Rectangle, route: Ui_Terminal_Content_Route_Input) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin#L65)
 
 Route one resolved frame to Terminal content from the shared interaction result.
 
@@ -286,7 +286,7 @@ Route one resolved frame to Terminal content from the shared interaction result.
 ui_terminal_captured_pointer_fields :: proc(local_capture: bool, child_capture: bool) -> input.Input_Pointer_Fields {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin#L50)
 
 Return pointer fields required to finish admitted local or child transactions.
 
@@ -298,7 +298,7 @@ Return pointer fields required to finish admitted local or child transactions.
 ui_terminal_effectively_focused :: proc(logical_focus: viewmodel.Ui_Focus_Target, window_focused: bool, terminal_present, presentation_visible: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin#L17)
 
 Return whether Terminal is the active and valid keyboard focus target.
 
@@ -312,7 +312,7 @@ Return whether Terminal is the active and valid keyboard focus target.
 Terminal_Content_Route :: struct {resolved: input.Input_Frame, bounds: geometry.Rectangle, layout: terminalview.Terminal_Draw_Layout, child_pointer_capture: bool, over_track: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L42)
 
 Inputs needed to route Terminal content after committing prepared scrolling.
 
@@ -324,7 +324,7 @@ Inputs needed to route Terminal content after committing prepared scrolling.
 Terminal_Prepared_Frame :: struct {available: bool, bounds: geometry.Rectangle, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result, content_frame: input.Input_Frame, hyperlink_hover: terminalview.Terminal_Link_Hit, geometry_change: terminalview.Terminal_Geometry_Change, editable_descriptor: viewmodel.Ui_Editable_Text_Descriptor, editable_geometry: viewmodel.Ui_Editable_Text_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L23)
 
 Frame-local Terminal layout and interaction prepared before rendering.
 
@@ -336,7 +336,7 @@ Frame-local Terminal layout and interaction prepared before rendering.
 Terminal_Scroll_Preparation :: struct {scroll: uiwidgets.Scroll_Container_Update_Result, content_frame: input.Input_Frame}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal.odin#L36)
 
 Scroll result and routed Terminal content input prepared together.
 
@@ -348,6 +348,6 @@ Scroll result and routed Terminal content input prepared together.
 Ui_Terminal_Content_Route_Input :: struct {local_capture: bool, child_capture: bool, wheel_consumed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/terminal/terminal_routing.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/terminal/terminal_routing.odin#L10)
 
 Capture and wheel facts needed to filter one resolved Terminal frame.

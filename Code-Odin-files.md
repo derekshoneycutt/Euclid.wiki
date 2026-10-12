@@ -2,16 +2,16 @@
 
 # Odin Package `files`
 
-Source: [`src/files`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files)
+Source: [`src/files`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files)
 
 The main point here is to unpack assets.pkg from next to the executable into a
 user-writable location and provide the unpacked file paths to other modules.
 
 ## Source Files
 
-- [`src/files/files.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin)
-- [`src/files/files_tar_extract.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin)
-- [`src/files/files_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin)
+- [`src/files/files.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin)
+- [`src/files/files_tar_extract.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin)
+- [`src/files/files_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin)
 
 ## Procedures
 
@@ -23,7 +23,7 @@ user-writable location and provide the unpacked file paths to other modules.
 asset_package_cache_path_is_identity_addressed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L61)
 
 Verify distinct package identities map to distinct immutable cache generations.
 
@@ -35,7 +35,7 @@ Verify distinct package identities map to distinct immutable cache generations.
 asset_package_sidecar_requires_canonical_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L10)
 
 Verify package identity sidecars require complete canonical digest fields.
 
@@ -47,7 +47,7 @@ Verify package identity sidecars require complete canonical digest fields.
 assign_asset_sidecar_field :: proc(state: ^Asset_Sidecar_Parse_State, key, value: string, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L279)
 
 Assign one recognized sidecar field while rejecting duplicates.
 
@@ -59,7 +59,7 @@ Assign one recognized sidecar field while rejecting duplicates.
 assign_content_manifest_field :: proc(state: ^Manifest_Parse_State, key, value: string, allocator: mem.Allocator) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L167)
 
 Capture one recognized content manifest field and report whether it matched.
 
@@ -71,7 +71,7 @@ Capture one recognized content manifest field and report whether it matched.
 assign_sysimage_manifest_field :: proc(state: ^Manifest_Parse_State, key, value: string, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L194)
 
 Capture one recognized manifest field while rejecting duplicates.
 
@@ -83,7 +83,7 @@ Capture one recognized manifest field while rejecting duplicates.
 assign_unique_manifest_string :: proc(target: ^string, seen: ^bool, value: string, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L155)
 
 Clone one manifest value exactly once.
 
@@ -95,7 +95,7 @@ Clone one manifest value exactly once.
 baseline_asset_entries_exist :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L966)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L966)
 
 Return whether all fixed baseline files exist in one extracted tree.
 
@@ -107,7 +107,7 @@ Return whether all fixed baseline files exist in one extracted tree.
 build_ready_unpack_tree :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L216)
 
 Build the full required unpack tree (scripts, icon, fonts, manifest).
 
@@ -119,7 +119,7 @@ Build the full required unpack tree (scripts, icon, fonts, manifest).
 bytes_are_zero :: proc(data: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L28)
 
 Return true when every byte in the slice is zero.
 
@@ -131,7 +131,7 @@ Return true when every byte in the slice is zero.
 decode_and_extract_archive_payload :: proc(archive_path, unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1089)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1089)
 
 Decode archive gzip payload and extract tar entries into unpack directory.
 
@@ -143,7 +143,7 @@ Decode archive gzip payload and extract tar entries into unpack directory.
 destroy_asset_package_sidecar :: proc(sidecar: ^Asset_Package_Sidecar, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L114)
 
 Release strings retained from one package identity sidecar.
 
@@ -155,7 +155,7 @@ Release strings retained from one package identity sidecar.
 destroy_asset_root_config :: proc(config: ^Asset_Root_Config, allocator := context.allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L563)
 
 Release any override path captured in a packaged-asset-root config.
 
@@ -174,7 +174,7 @@ Returns:
 destroy_gif_output_transaction :: proc(transaction: ^Gif_Output_Transaction, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L689)
 
 Remove an unpublished temporary GIF and release transaction path storage.
 
@@ -186,7 +186,7 @@ Remove an unpublished temporary GIF and release transaction path storage.
 destroy_packaged_sysimage_metadata :: proc(metadata: ^Packaged_Sysimage_Metadata, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L98)
 
 Release strings retained by packaged sysimage metadata.
 
@@ -198,7 +198,7 @@ Release strings retained by packaged sysimage metadata.
 ensure_directory_exists :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L904)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L904)
 
 Ensure a directory path exists, creating parent directories as needed.
 
@@ -213,7 +213,7 @@ Notes:
 ensure_packaged_assets_unpacked_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L712)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L712)
 
 Ensure assets.pkg is unpacked for the current executable directory.
 
@@ -234,7 +234,7 @@ Notes:
 ensure_packaged_assets_unpacked_with_force :: proc(exe_dir: string, force: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1194)
 
 Unpack assets.pkg for an executable directory with optional forced refresh.
 
@@ -249,7 +249,7 @@ Notes:
 extract_packaged_asset_dir_entry :: proc(unpack_dir, entry_path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L151)
 
 Ensure one directory tar entry exists in the unpack directory.
 
@@ -261,7 +261,7 @@ Ensure one directory tar entry exists in the unpack directory.
 extract_packaged_asset_file_entry :: proc(unpack_dir, entry_path: string, file_data: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L119)
 
 Write one regular-file tar entry into the unpack directory.
 
@@ -273,7 +273,7 @@ Write one regular-file tar entry into the unpack directory.
 extract_packaged_assets_blob :: proc(unpack_dir: string, payload: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L264)
 
 Extract a gzip-decoded tar payload blob into the unpack directory.
 
@@ -288,7 +288,7 @@ Notes:
 file_matches_sha256 :: proc(path, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L386)
 
 Verify one regular file against its expected SHA-256 without loading it whole.
 
@@ -300,7 +300,7 @@ Verify one regular file against its expected SHA-256 without loading it whole.
 gif_output_filename :: proc() -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L628)
 
 Generate the timestamped filename used for one GIF export.
 
@@ -312,7 +312,7 @@ Generate the timestamped filename used for one GIF export.
 gif_output_transaction_abort_removes_partial_file :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L119)
 
 Verify abort cleanup removes a reserved partial GIF without publishing it.
 
@@ -324,7 +324,7 @@ Verify abort cleanup removes a reserved partial GIF without publishing it.
 gif_output_transaction_publishes_only_complete_file :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L98)
 
 Verify GIF transactions hide partial output until atomic publication.
 
@@ -336,7 +336,7 @@ Verify GIF transactions hide partial output until atomic publication.
 handle_packaged_asset_tar_entry :: proc(unpack_dir, entry_path: string, file_data: []u8, typeflag: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L173)
 
 Dispatch one tar entry based on type flag.
 
@@ -348,7 +348,7 @@ Dispatch one tar entry based on type flag.
 is_assets_unpack_ready :: proc(unpack_dir, expected_package_identity: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1002)
 
 Check whether an unpack directory has baseline assets and a declared image.
 
@@ -360,7 +360,7 @@ Check whether an unpack directory has baseline assets and a declared image.
 is_assets_unpack_ready_requires_all_entries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L249)
 
 Verify is_assets_unpack_ready reports false until every required entry exists.
 
@@ -372,7 +372,7 @@ Verify is_assets_unpack_ready reports false until every required entry exists.
 is_lower_sha256 :: proc(value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L125)
 
 Return whether text is one full lowercase SHA-256 digest.
 
@@ -384,7 +384,7 @@ Return whether text is one full lowercase SHA-256 digest.
 is_safe_asset_relative_path :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L79)
 
 Validate that an archive entry path is a safe relative path.
 
@@ -399,7 +399,7 @@ Notes:
 join_archive_path :: proc(exe_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L887)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L887)
 
 Build an assets archive path from a known executable directory.
 
@@ -411,7 +411,7 @@ Build an assets archive path from a known executable directory.
 make_asset_root_config :: proc(root_dir: string, allocator: mem.Allocator) -> Asset_Root_Config {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L546)
 
 Construct a packaged-asset-root config that can override the executable-root lookup.
 
@@ -430,7 +430,7 @@ Returns:
 materialize_current_packaged_sysimage :: proc(exe_dir: string, allocator: mem.Allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L482)
 
 Materialize the image declared by the currently extracted asset tree.
 
@@ -442,7 +442,7 @@ Materialize the image declared by the currently extracted asset tree.
 materialize_packaged_sysimage :: proc(unpack_dir: string, metadata: ^Packaged_Sysimage_Metadata, allocator: mem.Allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L446)
 
 Materialize and verify one image at its immutable digest-addressed path.
 
@@ -454,7 +454,7 @@ Materialize and verify one image at its immutable digest-addressed path.
 materialize_packaged_sysimage_repairs_corrupt_cache :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L390)
 
 Verify digest-addressed image materialization reuses and repairs its cache.
 
@@ -466,7 +466,7 @@ Verify digest-addressed image materialization reuses and repairs its cache.
 packaged_asset_archive_exists_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L724)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L724)
 
 Return whether assets.pkg exists beside the selected application executable.
 
@@ -478,7 +478,7 @@ Return whether assets.pkg exists beside the selected application executable.
 packaged_asset_package_identity_with_config :: proc(config: ^Asset_Root_Config) -> (: [32]byte, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L786)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L786)
 
 Read the committed semantic identity under an optional asset root.
 
@@ -490,7 +490,7 @@ Read the committed semantic identity under an optional asset root.
 packaged_asset_path :: proc(relative_path: string, allocator: mem.Allocator) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L809)
 
 Resolve an absolute path for a packaged asset relative path.
 
@@ -509,7 +509,7 @@ Returns:
 packaged_asset_path_with_config :: proc(config: ^Asset_Root_Config, relative_path: string, allocator: mem.Allocator) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L843)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L843)
 
 Resolve an absolute path for a packaged asset relative path under an optional root config.
 
@@ -521,7 +521,7 @@ Resolve an absolute path for a packaged asset relative path under an optional ro
 packaged_content_asset_with_config :: proc(config: ^Asset_Root_Config, allocator: mem.Allocator) -> (: Packaged_Content_Asset, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L815)
 
 Resolve the validated immutable content database under an optional asset root.
 
@@ -533,7 +533,7 @@ Resolve the validated immutable content database under an optional asset root.
 packaged_manifest_rejects_legacy_catalog_contract :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L27)
 
 Require schema-four manifests to identify the normalized content database.
 
@@ -545,7 +545,7 @@ Require schema-four manifests to identify the normalized content database.
 packaged_sysimage_input_fingerprint_with_config :: proc(config: ^Asset_Root_Config, allocator: mem.Allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L517)
 
 Return the selected package's validated sysimage input fingerprint.
 
@@ -557,7 +557,7 @@ Return the selected package's validated sysimage input fingerprint.
 packaged_sysimage_manifest_is_valid :: proc(state: ^Manifest_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L230)
 
 Return whether all required manifest fields and values are canonical.
 
@@ -569,7 +569,7 @@ Return whether all required manifest fields and values are canonical.
 parse_asset_package_sidecar :: proc(source: string, allocator: mem.Allocator) -> (: Asset_Package_Sidecar, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L307)
 
 Parse one bounded package identity sidecar.
 
@@ -581,7 +581,7 @@ Parse one bounded package identity sidecar.
 parse_lower_sha256 :: proc(value: string) -> (: [32]byte, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L139)
 
 Decode one canonical lowercase SHA-256 identity into fixed storage.
 
@@ -593,7 +593,7 @@ Decode one canonical lowercase SHA-256 identity into fixed storage.
 parse_packaged_sysimage_manifest :: proc(source: string, allocator: mem.Allocator) -> (: Packaged_Sysimage_Metadata, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L248)
 
 Parse and validate bounded packaged sysimage metadata.
 
@@ -605,7 +605,7 @@ Parse and validate bounded packaged sysimage metadata.
 parse_tar_entry_metadata :: proc(header: []u8) -> Tar_Entry_Metadata {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L221)
 
 Parse and validate tar entry path and size from one tar header block.
 
@@ -622,7 +622,7 @@ Returns:
 parse_tar_entry_path :: proc(header: []u8) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L102)
 
 Parse a tar entry path from a 512-byte tar header block.
 
@@ -637,7 +637,7 @@ Notes:
 parse_tar_octal_i64 :: proc(field: []u8, out: ^i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L56)
 
 Parse an octal tar header field into an i64 value.
 
@@ -652,7 +652,7 @@ Notes:
 platform_terminfo_exists :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L987)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L987)
 
 Return whether this platform's compiled terminfo entry exists when required.
 
@@ -664,7 +664,7 @@ Return whether this platform's compiled terminfo entry exists when required.
 prepare_sandbox_dir :: proc(dir_name: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L77)
 
 Create a clean per-test sandbox directory under the OS temp directory.
 
@@ -676,7 +676,7 @@ Create a clean per-test sandbox directory under the OS temp directory.
 prepare_unpack_directory :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1078)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1078)
 
 Reset and recreate unpack directory before writing extracted assets.
 
@@ -688,7 +688,7 @@ Reset and recreate unpack directory before writing extracted assets.
 prepare_unpack_directory_clears_and_recreates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L326)
 
 Verify prepare_unpack_directory clears stale contents and recreates the directory.
 
@@ -700,7 +700,7 @@ Verify prepare_unpack_directory clears stale contents and recreates the director
 publish_candidate_unpack_directory :: proc(candidate_dir, unpack_dir, backup_dir: string, report_failure := true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1109)
 
 Publish a validated candidate tree while preserving the previous tree on failure.
 
@@ -712,7 +712,7 @@ Publish a validated candidate tree while preserving the previous tree on failure
 publish_candidate_unpack_directory_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L348)
 
 Verify candidate publication replaces valid trees and preserves them on failure.
 
@@ -724,7 +724,7 @@ Verify candidate publication replaces valid trees and preserves them on failure.
 publish_gif_output_transaction :: proc(transaction: ^Gif_Output_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L680)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L680)
 
 Atomically publish a completed temporary GIF at its reserved final path.
 
@@ -736,7 +736,7 @@ Atomically publish a completed temporary GIF at its reserved final path.
 publish_validated_asset_candidate :: proc(candidate_dir, unpack_dir, backup_dir, package_identity: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1134)
 
 Publish one validated candidate or accept a concurrent validated winner.
 
@@ -748,7 +748,7 @@ Publish one validated candidate or accept a concurrent validated winner.
 publish_verified_sysimage_copy :: proc(source, destination, expected_digest: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L431)
 
 Copy and atomically publish one verified image at an empty destination path.
 
@@ -760,7 +760,7 @@ Copy and atomically publish one verified image at an empty destination path.
 read_asset_package_sidecar :: proc(exe_dir: string, allocator: mem.Allocator) -> (: Asset_Package_Sidecar, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L340)
 
 Read the committed identity paired with one adjacent assets package.
 
@@ -772,7 +772,7 @@ Read the committed identity paired with one adjacent assets package.
 read_packaged_sysimage_metadata :: proc(unpack_dir: string, allocator: mem.Allocator) -> (: Packaged_Sysimage_Metadata, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L355)
 
 Read validated sysimage metadata from one extracted asset tree.
 
@@ -784,7 +784,7 @@ Read validated sysimage metadata from one extracted asset tree.
 read_tar_header :: proc(payload: []u8, idx: int) -> Tar_Header_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L200)
 
 Read one 512-byte tar header at idx and advance to entry-data start.
 
@@ -802,7 +802,7 @@ Returns:
 reload_compatible_packaged_assets_root :: proc(expected_fingerprint: string, config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L763)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L763)
 
 Reload assets only when their image fingerprint matches the active runtime.
 
@@ -814,7 +814,7 @@ Reload assets only when their image fingerprint matches the active runtime.
 reload_packaged_assets_root :: proc(config: ^Asset_Root_Config = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L753)
 
 Force a fresh unpack of assets.pkg from the executable directory.
 
@@ -832,7 +832,7 @@ Returns:
 reload_packaged_assets_root_with_config :: proc(config: ^Asset_Root_Config) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L780)
 
 Force a fresh unpack of assets.pkg from an explicit root config.
 
@@ -844,7 +844,7 @@ Force a fresh unpack of assets.pkg from an explicit root config.
 replace_packaged_asset_tree :: proc(archive_path, unpack_dir, package_identity, archive_sha256: string, expected_fingerprint: string = "") -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1152)
 
 Extract and validate an archive into a sibling candidate directory.
 
@@ -856,7 +856,7 @@ Extract and validate an archive into a sibling candidate directory.
 replace_packaged_asset_tree_preserves_active_on_rejection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L372)
 
 Verify a rejected candidate archive leaves the active asset tree untouched.
 
@@ -868,7 +868,7 @@ Verify a rejected candidate archive leaves the active asset tree untouched.
 reserve_gif_output_transaction :: proc(allocator: mem.Allocator) -> (: Gif_Output_Transaction, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L669)
 
 Reserve one generated GIF destination and its sibling temporary file.
 
@@ -880,7 +880,7 @@ Reserve one generated GIF destination and its sibling temporary file.
 reserve_gif_output_transaction_in_directory :: proc(output_dir, filename: string, allocator: mem.Allocator) -> (: Gif_Output_Transaction, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L640)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L640)
 
 Reserve an empty sibling temporary file for one exact GIF output filename.
 
@@ -892,7 +892,7 @@ Reserve an empty sibling temporary file for one exact GIF output filename.
 resolve_asset_unpack_dir :: proc(package_identity: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L920)
 
 Resolve the writable cache generation for one semantic package identity.
 
@@ -907,7 +907,7 @@ Notes:
 resolve_current_asset_unpack_dir :: proc(exe_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L954)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L954)
 
 Resolve the cache generation committed beside one executable directory.
 
@@ -919,7 +919,7 @@ Resolve the cache generation committed beside one executable directory.
 resolve_executable_dir_with_config :: proc(config: ^Asset_Root_Config, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L871)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L871)
 
 Resolve the executable directory while honoring an explicit asset-root config.
 
@@ -931,7 +931,7 @@ Resolve the executable directory while honoring an explicit asset-root config.
 resolve_packaged_sysimage_path :: proc(config: ^Asset_Root_Config = nil, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L498)
 
 Resolve the mandatory verified image, retrying one archive extraction on damage.
 
@@ -943,7 +943,7 @@ Resolve the mandatory verified image, retrying one archive extraction on damage.
 resolve_sysimage_cache_root :: proc(unpack_dir: string, allocator: mem.Allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L416)
 
 Return the immutable cache root beside the mutable unpack directory.
 
@@ -955,7 +955,7 @@ Return the immutable cache root beside the mutable unpack directory.
 resolve_unpack_targets :: proc(exe_dir: string) -> Unpack_Targets {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1035)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1035)
 
 Resolve archive/unpack paths and validate baseline unpack prerequisites.
 
@@ -972,7 +972,7 @@ Returns:
 resolve_writable_gif_output_dir :: proc(base_dir: string, allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L584)
 
 Join a base directory with GIF_OUTPUT_DIR_NAME and ensure it exists.
 
@@ -992,7 +992,7 @@ Returns:
 resolve_writable_gif_output_dir_behaviour :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L422)
 
 Verify resolve_writable_gif_output_dir rejects empty input and creates the dir.
 
@@ -1004,7 +1004,7 @@ Verify resolve_writable_gif_output_dir rejects empty input and creates the dir.
 resolve_writable_pictures_dir :: proc(allocator := context.temp_allocator) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L609)
 
 Resolve a writable directory for GIF output and create it if needed.
 
@@ -1023,7 +1023,7 @@ Returns:
 sha256_digest_matches :: proc(digest: [32]byte, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L370)
 
 Compare a SHA-256 digest with its canonical lowercase hexadecimal form.
 
@@ -1035,7 +1035,7 @@ Compare a SHA-256 digest with its canonical lowercase hexadecimal form.
 should_continue_unpack :: proc(archive_path, unpack_dir, package_identity: string, force: bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L1062)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L1062)
 
 Decide whether unpack work is needed based on archive presence and force flag.
 
@@ -1051,7 +1051,7 @@ Returns:
 should_continue_unpack_matrix :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L283)
 
 Verify should_continue_unpack across the missing/partial/complete/forced matrix.
 
@@ -1063,7 +1063,7 @@ Verify should_continue_unpack across the missing/partial/complete/forced matrix.
 slice_tar_entry_data :: proc(payload: []u8, data_idx, file_size: int) -> Tar_Entry_Data_Slice {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L242)
 
 Slice entry file bytes and compute the next tar-header index.
 
@@ -1080,7 +1080,7 @@ Returns:
 trim_tar_field :: proc(data: []u8) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_tar_extract.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_tar_extract.odin#L38)
 
 Trim leading and trailing spaces/nulls from a tar header field byte slice.
 
@@ -1092,7 +1092,7 @@ Trim leading and trailing spaces/nulls from a tar header field byte slice.
 write_required_entry :: proc(root_dir, rel_path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L141)
 
 Write one required file entry (with parent dirs) under a test root.
 
@@ -1104,7 +1104,7 @@ Write one required file entry (with parent dirs) under a test root.
 write_test_content_database :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L172)
 
 Write the fixed content database fixture required by manifest readiness tests.
 
@@ -1116,7 +1116,7 @@ Write the fixed content database fixture required by manifest readiness tests.
 write_test_sysimage_manifest :: proc(unpack_dir: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files_test.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files_test.odin#L188)
 
 Write the required image and its matching package manifest.
 
@@ -1130,7 +1130,7 @@ Write the required image and its matching package manifest.
 Gif_Output_Transaction :: struct {final_path: string, temporary_path: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L41)
 
 Gif_Output_Transaction owns one reserved sibling temporary path until publication.
 
@@ -1142,6 +1142,6 @@ Gif_Output_Transaction owns one reserved sibling temporary path until publicatio
 Packaged_Content_Asset :: struct {database_path: string, corpus_fingerprint: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/files/files.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/files/files.odin#L66)
 
 Resolved immutable whole-content asset and the corpus identity it must contain.

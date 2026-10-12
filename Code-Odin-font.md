@@ -2,17 +2,17 @@
 
 # Odin Package `font`
 
-Source: [`src/view/font`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font)
+Source: [`src/view/font`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font)
 
 ## Source Files
 
-- [`src/view/font/async.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin)
-- [`src/view/font/finalize.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin)
-- [`src/view/font/font.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin)
-- [`src/view/font/freetype.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin)
-- [`src/view/font/harfbuzz.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin)
-- [`src/view/font/prepare.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin)
-- [`src/view/font/watch.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin)
+- [`src/view/font/async.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin)
+- [`src/view/font/finalize.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin)
+- [`src/view/font/font.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin)
+- [`src/view/font/freetype.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin)
+- [`src/view/font/harfbuzz.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin)
+- [`src/view/font/prepare.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin)
+- [`src/view/font/watch.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin)
 
 ## Constants
 
@@ -24,7 +24,7 @@ Source: [`src/view/font`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4
 FONT_ATLAS_CORNER_SIZE :: 3
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L11)
 
 Opaque white marker dimensions written into the atlas bottom-right corner.
 
@@ -36,7 +36,7 @@ Opaque white marker dimensions written into the atlas bottom-right corner.
 FONT_FILENAMES :: [FONT_KEY_COUNT]string{"JuliaMono-Regular.ttf", "JuliaMono-RegularItalic.ttf", "JuliaMono-Light.ttf", "JuliaMono-LightItalic.ttf", "JuliaMono-Medium.ttf", "JuliaMono-MediumItalic.ttf", "JuliaMono-SemiBold.ttf", "JuliaMono-SemiBoldItalic.ttf", "JuliaMono-Bold.ttf", "JuliaMono-BoldItalic.ttf", "JuliaMono-ExtraBold.ttf", "JuliaMono-ExtraBoldItalic.ttf", "JuliaMono-Black.ttf", "JuliaMono-BlackItalic.ttf", "NewCMSansMath-Regular.otf"}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L33)
 
 JuliaMono asset filename indexed exactly by `Font_Key`.
 
@@ -48,7 +48,7 @@ JuliaMono asset filename indexed exactly by `Font_Key`.
 FONT_GLYPH_PADDING :: i32(4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L8)
 
 Empty pixels reserved around each glyph during row packing.
 
@@ -60,7 +60,7 @@ Empty pixels reserved around each glyph during row packing.
 FONT_GLYPH_PAGE_REQUEST_CAPACITY :: 256
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L18)
 
 Maximum face glyphs admitted to one prepared atlas page.
 
@@ -72,7 +72,7 @@ Maximum face glyphs admitted to one prepared atlas page.
 FONT_KEY_COUNT :: fontmodel.FONT_KEY_COUNT
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L21)
 
 Number of indexed font variants through the final `Font_Key` value.
 
@@ -84,7 +84,7 @@ Number of indexed font variants through the final `Font_Key` value.
 FONT_PREPARATION_ARENA_INITIAL_COMMIT_SIZE :: 1 * mem.Megabyte
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L30)
 
 Physical pages committed eagerly when the preparation arena is created.
 
@@ -96,7 +96,7 @@ Physical pages committed eagerly when the preparation arena is created.
 FONT_PREPARATION_ARENA_RESERVE_SIZE :: 96 * mem.Megabyte
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L27)
 
 Virtual address-space reservation shared by serialized font preparations.
 
@@ -108,7 +108,7 @@ Virtual address-space reservation shared by serialized font preparations.
 FONT_SEED_CODEPOINT_CAPACITY :: fontmodel.FONT_SEED_CODEPOINT_CAPACITY
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L15)
 
 Maximum runes in either required startup seed policy.
 
@@ -120,7 +120,7 @@ Maximum runes in either required startup seed policy.
 FONT_SEED_CODEPOINT_RANGES :: [?]Font_Codepoint_Range{{0x0020, 0x007e}, {0xfffd, 0xfffd}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L114)
 
 Startup and unshaped fallback coverage retained by every resident face.
 
@@ -132,7 +132,7 @@ Startup and unshaped fallback coverage retained by every resident face.
 FONT_SOURCE_DEBOUNCE_NS :: i64(150 * time.Millisecond)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L12)
 
 Quiet period required before one observed source change triggers reload.
 
@@ -144,7 +144,7 @@ Quiet period required before one observed source change triggers reload.
 FONT_SOURCE_POLL_INTERVAL_NS :: i64(100 * time.Millisecond)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L9)
 
 Minimum monotonic interval between font-source metadata scans.
 
@@ -156,7 +156,7 @@ Minimum monotonic interval between font-source metadata scans.
 Font_Prepare_Cancel_Proc :: #type proc(user_data: rawptr) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L14)
 
 Caller-owned cancellation query used at bounded font-preparation checkpoints.
 
@@ -168,7 +168,7 @@ Caller-owned cancellation query used at bounded font-preparation checkpoints.
 Font_Prepare_Operation_State :: fontmodel.Font_Prepare_Operation_State
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L13)
 
 Display-owned lifecycle of the single optional-font preparation slot.
 
@@ -183,7 +183,7 @@ Idle guarantees no worker can access task or arena storage.
 Font_Source_Monitor :: fontmodel.Font_Source_Monitor
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L21)
 
 Display-owned polling/debounce state for every configured font source.
 
@@ -195,7 +195,7 @@ Display-owned polling/debounce state for every configured font source.
 Font_Source_Monitor_Entry :: fontmodel.Font_Source_Monitor_Entry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L18)
 
 Per-font committed and debounce-pending source observation.
 
@@ -207,7 +207,7 @@ Per-font committed and debounce-pending source observation.
 Font_Source_Signature :: fontmodel.Font_Source_Signature
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L15)
 
 Comparable file identity used for polling without retaining OS metadata.
 
@@ -219,7 +219,7 @@ Comparable file identity used for polling without retaining OS metadata.
 JULIA_MONO_FONT_SIZE :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L24)
 
 Pixel height used for synchronous and asynchronously prepared JuliaMono fonts.
 
@@ -231,7 +231,7 @@ Pixel height used for synchronous and asynchronously prepared JuliaMono fonts.
 MATH_SEED_CODEPOINT_RANGES :: [?]Font_Codepoint_Range{{0x0020, 0x007e}, {0x0391, 0x03a1}, {0x03a3, 0x03a9}, {0x210e, 0x210e}, {0x2202, 0x2202}, {0x220f, 0x2211}, {0x2212, 0x2212}, {0x221a, 0x221a}, {0x221e, 0x221e}, {0x222b, 0x222b}, {0x2248, 0x2248}, {0x2260, 0x2260}, {0x2264, 0x2265}, {0x2102, 0x2134}, {0x1d400, 0x1d433}, {0x1d434, 0x1d467}, {0x1d49c, 0x1d4b5}, {0x1d538, 0x1d56b}, {0x1d6fc, 0x1d71b}, {0x1d7ce, 0x1d7e1}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L120)
 
 Required NewCM coverage for ordinary operators and projected math variables.
 
@@ -245,7 +245,7 @@ Required NewCM coverage for ordinary operators and projected math variables.
 Font_Raster_Request_Handler :: proc(user_data: rawptr, key: Font_Key, logical_size, scene_pixels_per_logical_unit: f32) -> (: fontmodel.Font_Raster_Request, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L171)
 
 Build a generation-exact raster request from logical size and scene scale.
 
@@ -257,7 +257,7 @@ Build a generation-exact raster request from logical size and scene scale.
 Font_Resolve_Codepoint_Handler :: proc(user_data: rawptr, key: Font_Key, codepoint: rune, request: fontmodel.Font_Raster_Request) -> (: Resolved_Glyph, : Font_Glyph_Resolve_Status)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L164)
 
 Resolve one Unicode scalar through the effective face cmap and glyph pages.
 
@@ -269,7 +269,7 @@ Resolve one Unicode scalar through the effective face cmap and glyph pages.
 Font_Resolve_Glyph_Handler :: proc(user_data: rawptr, key: Font_Key, glyph_id: u32, request: fontmodel.Font_Raster_Request) -> (: Resolved_Glyph, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L147)
 
 Resolve one shaped face glyph to immutable display-owned page data.
 
@@ -281,7 +281,7 @@ Resolve one shaped face glyph to immutable display-owned page data.
 Font_Resolve_Handler :: proc(user_data: rawptr, key: Font_Key) -> Font_Face
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L144)
 
 Resolve one cache-owned font handle for the requested semantic variant.
 
@@ -293,7 +293,7 @@ Resolve one cache-owned font handle for the requested semantic variant.
 Font_Resolve_Selected_Glyph_Handler :: proc(user_data: rawptr, key: Font_Key, glyph_id: u32, request: fontmodel.Font_Raster_Request, selection: Font_Raster_Selection) -> (: Resolved_Glyph, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L158)
 
 Resolve one glyph only from the exact raster selected for its complete run.
 
@@ -305,7 +305,7 @@ Resolve one glyph only from the exact raster selected for its complete run.
 Font_Select_Glyph_Raster_Handler :: proc(user_data: rawptr, key: Font_Key, glyph_ids: []u32, request: fontmodel.Font_Raster_Request) -> (: Font_Raster_Selection, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L153)
 
 Select one resident raster containing every glyph in a shaped run.
 
@@ -317,7 +317,7 @@ Select one resident raster containing every glyph in a shaped run.
 Font_Shape_Fallback_Handler :: proc(user_data: rawptr, reason: Shape_Fallback_Reason)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L189)
 
 Record one bounded shaped-presentation fallback without retaining source text.
 
@@ -329,7 +329,7 @@ Record one bounded shaped-presentation fallback without retaining source text.
 Font_Shape_Handler :: proc(user_data: rawptr, key: Font_Key, text: string, output: []Shaped_Glyph) -> (: int, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L177)
 
 Shape one borrowed UTF-8 run into caller-owned bounded glyph storage.
 
@@ -341,7 +341,7 @@ Shape one borrowed UTF-8 run into caller-owned bounded glyph storage.
 cache_begin_next_request :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L351)
 
 Move the oldest recorded optional demand into the single preparation slot.
 
@@ -360,7 +360,7 @@ Side effects:
 cache_begin_page_request :: proc(cache: ^Font_Cache, key: Font_Key, raster_slot_index := i32(-1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L285)
 
 Start one glyph-page operation in the serialized preparation slot.
 
@@ -372,7 +372,7 @@ Start one glyph-page operation in the serialized preparation slot.
 cache_begin_preparation_upload :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L470)
 
 Queue one atlas upload while retaining its CPU storage until completion.
 
@@ -384,7 +384,7 @@ Queue one atlas upload while retaining its CPU storage until completion.
 cache_begin_seed_request :: proc(cache: ^Font_Cache, key: Font_Key) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L306)
 
 Start one seed-generation operation in the serialized preparation slot.
 
@@ -396,7 +396,7 @@ Start one seed-generation operation in the serialized preparation slot.
 cache_borrow :: proc(cache: ^Font_Cache, key: Font_Key) -> Font_Face {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1249)
 
 Borrow a resident font or Regular without recording new demand.
 
@@ -414,7 +414,7 @@ Notes:
 cache_canonical_raster_metrics :: proc(cache: ^Font_Cache, requested_key: Font_Key) -> (: fontmodel.Font_Raster_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2171)
 
 Describe baseline metrics for the pinned canonical raster of one resident face.
 
@@ -426,7 +426,7 @@ Describe baseline metrics for the pinned canonical raster of one resident face.
 cache_commit_glyph_page :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, prepared: ^Prepared_Font, task: ^Font_Prepare_Task, texture: Font_Texture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1774)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1774)
 
 Commit one immutable page descriptor and its publication telemetry.
 
@@ -438,7 +438,7 @@ Commit one immutable page descriptor and its publication telemetry.
 cache_commit_uploaded_preparation :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L422)
 
 cache_commit_uploaded_preparation publishes one successfully submitted atlas.
 
@@ -450,7 +450,7 @@ cache_commit_uploaded_preparation publishes one successfully submitted atlas.
 cache_complete_preparation :: proc(cache: ^Font_Cache, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L589)
 
 Join and classify one terminal worker result, then release the operation.
 
@@ -462,7 +462,7 @@ Join and classify one terminal worker result, then release the operation.
 cache_destroy :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1161)
 
 Unload every resident font owned by the cache.
 
@@ -480,7 +480,7 @@ Side effects:
 cache_destroy_stale_optional_rasters :: proc(cache: ^Font_Cache, key: Font_Key, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L540)
 
 Reclaim every optional instance invalidated by one source-generation commit.
 
@@ -492,7 +492,7 @@ Reclaim every optional instance invalidated by one source-generation commit.
 cache_effective_entry :: proc(cache: ^Font_Cache, key: Font_Key) -> ^Font_Cache_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1285)
 
 Select the same resident generation used by shaping and glyph resolution.
 
@@ -504,7 +504,7 @@ Select the same resident generation used by shaping and glyph resolution.
 cache_fail_preparation :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L746)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L746)
 
 Mark the active optional generation failed while preserving any resident font.
 
@@ -520,7 +520,7 @@ Side effects:
 cache_finalize_required_seed :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, prepared: ^Prepared_Font, shaping: ^Font_Shaping_Resource, rgba_bytes: u64) -> (: Font_Face, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1020)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1020)
 
 Finalize a required seed and account for its texture before entry publication.
 
@@ -532,7 +532,7 @@ Finalize a required seed and account for its texture before entry publication.
 cache_find_optional_raster :: proc(cache: ^Font_Cache, request: fontmodel.Font_Raster_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L590)
 
 Find an already admitted exact raster identity.
 
@@ -544,7 +544,7 @@ Find an already admitted exact raster identity.
 cache_finish_preparation :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L728)
 
 Release a terminal operation result and return its owner state to idle.
 
@@ -559,7 +559,7 @@ Side effects:
 cache_frame_begin :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L511)
 
 Begin one display frame's bounded optional-raster pin collection.
 
@@ -571,7 +571,7 @@ Begin one display frame's bounded optional-raster pin collection.
 cache_frame_end :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L520)
 
 Release every optional-raster pin after frame encoding and submission return.
 
@@ -583,7 +583,7 @@ Release every optional-raster pin after frame encoding and submission return.
 cache_frame_pin_glyph :: proc(cache: ^Font_Cache, resolved: Resolved_Glyph) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L473)
 
 Pin one resolved optional raster until all commands in this frame are submitted.
 
@@ -595,7 +595,7 @@ Pin one resolved optional raster until all commands in this frame are submitted.
 cache_generation_is_resident :: proc(cache: ^Font_Cache, key: Font_Key, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1299)
 
 Report whether one exact font generation is resident for cached drawing.
 
@@ -607,7 +607,7 @@ Report whether one exact font generation is resident for cached drawing.
 cache_glyph_extents_generation :: proc(cache: ^Font_Cache, key: Font_Key, generation: u64, glyph_id: u32) -> (: fontmodel.Font_Glyph_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2225)
 
 Query one glyph through one exact resident face generation.
 
@@ -619,7 +619,7 @@ Query one glyph through one exact resident face generation.
 cache_glyph_page_can_publish :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1710)
 
 Validate one completed page against current generation and queued demand.
 
@@ -634,7 +634,7 @@ Returns:
 cache_glyph_page_matches_task :: proc(prepared: ^Prepared_Font, task: ^Font_Prepare_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1734)
 
 Report whether a prepared page exactly matches its submitted glyph-ID batch.
 
@@ -649,7 +649,7 @@ Returns:
 cache_init :: proc(cache: ^Font_Cache, operations: Font_Texture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1125)
 
 Load permanent text and math faces at startup.
 
@@ -668,7 +668,7 @@ Side effects:
 cache_load_required :: proc(cache: ^Font_Cache, key: Font_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1067)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1067)
 
 Prepare and finalize one synchronous required font generation.
 
@@ -680,7 +680,7 @@ Prepare and finalize one synchronous required font generation.
 cache_next_optional_raster_slot :: proc(cache: ^Font_Cache) -> fontmodel.Font_Raster_Slot_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L34)
 
 Select the oldest optional raster with bounded pending glyph work.
 
@@ -692,7 +692,7 @@ Select the oldest optional raster with bounded pending glyph work.
 cache_next_page_key :: proc(cache: ^Font_Cache) -> (: Font_Key, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L173)
 
 Select the first resident generation with unresolved glyph demand.
 
@@ -707,7 +707,7 @@ Returns:
 cache_next_requested_key :: proc(cache: ^Font_Cache) -> (: Font_Key, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L160)
 
 Move the oldest recorded optional demand into the single preparation slot.
 
@@ -726,7 +726,7 @@ Side effects:
 cache_optional_raster_admit :: proc(cache: ^Font_Cache, request: fontmodel.Font_Raster_Request) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L560)
 
 Find or admit one exact optional height for an already resident face.
 
@@ -738,7 +738,7 @@ Find or admit one exact optional height for an already resident face.
 cache_optional_raster_destroy :: proc(cache: ^Font_Cache, raster: ^Font_Raster_Instance) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L373)
 
 Destroy one optional raster and release all owned atlas textures and records.
 
@@ -750,7 +750,7 @@ Destroy one optional raster and release all owned atlas textures and records.
 cache_optional_raster_initialize :: proc(cache: ^Font_Cache, request: fontmodel.Font_Raster_Request, slot_index: i32, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L670)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L670)
 
 Initialize one reserved slot with the request identity and bounded glyph table.
 
@@ -762,7 +762,7 @@ Initialize one reserved slot with the request identity and bounded glyph table.
 cache_optional_raster_reserve_metadata :: proc(cache: ^Font_Cache, byte_count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L627)
 
 Reserve bounded dense glyph metadata, retiring unused instances as needed.
 
@@ -774,7 +774,7 @@ Reserve bounded dense glyph metadata, retiring unused instances as needed.
 cache_optional_raster_reserve_slot :: proc(cache: ^Font_Cache, glyph_count: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L644)
 
 Reserve one optional slot and charge its dense face-indexed glyph metadata.
 
@@ -786,7 +786,7 @@ Reserve one optional slot and charge its dense face-indexed glyph metadata.
 cache_optional_raster_retire_lru :: proc(cache: ^Font_Cache, excluded_slot_index := i32(-1)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L410)
 
 Release the least-recently-used optional instance that has no live frame or task use.
 
@@ -798,7 +798,7 @@ Release the least-recently-used optional instance that has no live frame or task
 cache_optional_raster_vacant_slot :: proc(cache: ^Font_Cache) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L605)
 
 Find one vacant slot, retiring its least-recently-used resident when necessary.
 
@@ -810,7 +810,7 @@ Find one vacant slot, retiring its least-recently-used resident when necessary.
 cache_page_task_fill_missing :: proc(raster: ^Font_Raster_Instance, task: ^Font_Prepare_Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L207)
 
 Fill unused page slots with missing face glyphs in glyph-ID order.
 
@@ -822,7 +822,7 @@ Fill unused page slots with missing face glyphs in glyph-ID order.
 cache_page_task_queue_pending :: proc(raster: ^Font_Raster_Instance, task: ^Font_Prepare_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L188)
 
 Queue pending demand first and report whether the task owns any demand.
 
@@ -834,7 +834,7 @@ Queue pending demand first and report whether the task owns any demand.
 cache_page_task_raster :: proc(cache: ^Font_Cache, key: Font_Key, raster_slot_index: i32) -> ^Font_Raster_Instance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L224)
 
 Resolve the canonical or currently preparable optional raster for a page task.
 
@@ -846,7 +846,7 @@ Resolve the canonical or currently preparable optional raster for a page task.
 cache_preparation_arena_destroy :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L579)
 
 Release the preparation arena's reservation and every committed page.
 
@@ -861,7 +861,7 @@ Side effects:
 cache_preparation_arena_init :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L544)
 
 Lazily reserve one fixed virtual arena shared by serialized preparations.
 
@@ -876,7 +876,7 @@ Returns:
 cache_preparation_arena_reset :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L567)
 
 Reset logical usage while retaining committed pages for the next preparation.
 
@@ -891,7 +891,7 @@ Side effects:
 cache_preparation_idle :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L720)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L720)
 
 Report whether no optional preparation request remains owner-visible.
 
@@ -906,7 +906,7 @@ Returns:
 cache_preparation_is_current :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L387)
 
 Report whether the active result still targets its owning generation.
 
@@ -921,7 +921,7 @@ Returns:
 cache_preparation_owns_raster :: proc(cache: ^Font_Cache, raster: ^Font_Raster_Instance) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L458)
 
 Report whether the serialized task still owns one exact optional slot.
 
@@ -933,7 +933,7 @@ Report whether the serialized task still owns one exact optional slot.
 cache_preparation_raster :: proc(cache: ^Font_Cache, task: ^Font_Prepare_Task) -> ^Font_Raster_Instance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1684)
 
 Resolve one preparation task's raster only while its incarnation still matches.
 
@@ -945,7 +945,7 @@ Resolve one preparation task's raster only while its incarnation still matches.
 cache_prepare_page_task :: proc(cache: ^Font_Cache, key: Font_Key, task: ^Font_Prepare_Task, raster_slot_index := i32(-1)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L245)
 
 Copy pending IDs first, then fill the page with deterministic missing IDs.
 
@@ -960,7 +960,7 @@ Returns:
 cache_prepare_required_candidate :: proc(cache: ^Font_Cache, key: Font_Key, reservation_bytes: ^u64, prepared: ^Prepared_Font, shaping: ^Font_Shaping_Resource) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1100)
 
 Prepare one bounded seed and its matching shaper under an active reservation.
 
@@ -972,7 +972,7 @@ Prepare one bounded seed and its matching shaper under an active reservation.
 cache_prepare_required_seed :: proc(cache: ^Font_Cache, key: Font_Key, prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1053)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1053)
 
 Prepare one required face seed using the cache's serialized preparation arena.
 
@@ -984,7 +984,7 @@ Prepare one required face seed using the cache's serialized preparation arena.
 cache_publication_candidates :: proc(cache: ^Font_Cache, prepared: ^Prepared_Font, texture: Font_Texture, candidate: ^Font_Cache_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1886)
 
 Build generation-owned shaping and GPU candidates from one prepared font.
 
@@ -996,7 +996,7 @@ Build generation-owned shaping and GPU candidates from one prepared font.
 cache_publish :: proc(cache: ^Font_Cache, prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1929)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1929)
 
 Finalize and atomically publish a prepared font on the display thread.
 
@@ -1015,7 +1015,7 @@ Side effects:
 cache_publish_glyph_page_texture :: proc(cache: ^Font_Cache, prepared: ^Prepared_Font, task: ^Font_Prepare_Task, texture: Font_Texture) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1793)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1793)
 
 cache_publish_glyph_page_texture commits one successfully uploaded page.
 
@@ -1027,7 +1027,7 @@ cache_publish_glyph_page_texture commits one successfully uploaded page.
 cache_publish_glyph_records :: proc(raster: ^Font_Raster_Instance, prepared: ^Prepared_Font, task: ^Font_Prepare_Task, page_index: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1750)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1750)
 
 Publish page-local glyph records and resolve demanded counters.
 
@@ -1039,7 +1039,7 @@ Publish page-local glyph records and resolve demanded counters.
 cache_publish_required_seed :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, prepared: ^Prepared_Font, shaping: ^Font_Shaping_Resource, rgba_bytes: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L987)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L987)
 
 Finalize and publish one synchronous required seed candidate.
 
@@ -1051,7 +1051,7 @@ Finalize and publish one synchronous required seed candidate.
 cache_publish_texture :: proc(cache: ^Font_Cache, prepared: ^Prepared_Font, texture: Font_Texture, rgba_bytes: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1964)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1964)
 
 cache_publish_texture atomically installs one successfully uploaded seed.
 
@@ -1063,7 +1063,7 @@ cache_publish_texture atomically installs one successfully uploaded seed.
 cache_publish_texture_commit :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, prepared: ^Prepared_Font, rgba_bytes: u64, candidate: ^Font_Cache_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1981)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1981)
 
 Commit a candidate generation and retire its previous texture ownership.
 
@@ -1075,7 +1075,7 @@ Commit a candidate generation and retire its previous texture ownership.
 cache_raster_budget_reserve_with_retirement :: proc(cache: ^Font_Cache, byte_count: u64, excluded_slot_index := i32(-1)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L439)
 
 Reserve candidate bytes, retiring unused optional instances until the bound fits.
 
@@ -1087,7 +1087,7 @@ Reserve candidate bytes, retiring unused optional instances until the bound fits
 cache_raster_contains_glyphs :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, glyph_ids: []u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1425)
 
 Test whether one resident raster contains every glyph in a run.
 
@@ -1099,7 +1099,7 @@ Test whether one resident raster contains every glyph in a run.
 cache_raster_fallback :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, request: fontmodel.Font_Raster_Request, glyph_id: u32) -> Resolved_Glyph {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1633)
 
 Select the closest resident same-face raster, preferring larger-height ties.
 
@@ -1111,7 +1111,7 @@ Select the closest resident same-face raster, preferring larger-height ties.
 cache_raster_fallback_optional :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, request: fontmodel.Font_Raster_Request, glyph_id: u32, candidate: ^Font_Raster_Fallback_Candidate) -> Font_Raster_Fallback_Candidate {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1657)
 
 Compare eligible optional images against the canonical fallback candidate.
 
@@ -1123,7 +1123,7 @@ Compare eligible optional images against the canonical fallback candidate.
 cache_raster_identity :: proc(cache: ^Font_Cache, requested_key: Font_Key) -> (: fontmodel.Font_Raster_Identity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2145)
 
 Describe the resident image identity independently from face shaping identity.
 
@@ -1135,7 +1135,7 @@ Describe the resident image identity independently from face shaping identity.
 cache_raster_metadata_allocator_destroy :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L358)
 
 Destroy reusable metadata storage after every optional raster has been released.
 
@@ -1147,7 +1147,7 @@ Destroy reusable metadata storage after every optional raster has been released.
 cache_raster_metadata_allocator_init :: proc(cache: ^Font_Cache) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L334)
 
 Reserve one reusable cache-owned allocator for optional raster glyph records.
 
@@ -1159,7 +1159,7 @@ Reserve one reusable cache-owned allocator for optional raster glyph records.
 cache_raster_request :: proc(cache: ^Font_Cache, requested_key: Font_Key, logical_size: f32, scene_pixels_per_logical_unit: f32) -> (: fontmodel.Font_Raster_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2112)
 
 Build a generation-exact raster request from a resident face and scene transform.
 
@@ -1171,7 +1171,7 @@ Build a generation-exact raster request from a resident face and scene transform
 cache_raster_request_is_current :: proc(cache: ^Font_Cache, request: fontmodel.Font_Raster_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1365)
 
 Confirm a draw request still names the exact currently resident face generation.
 
@@ -1183,7 +1183,7 @@ Confirm a draw request still names the exact currently resident face generation.
 cache_raster_request_matches_key :: proc(cache: ^Font_Cache, key: Font_Key, request: fontmodel.Font_Raster_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1377)
 
 Match a request to the effective face selected for a semantic font key.
 
@@ -1195,7 +1195,7 @@ Match a request to the effective face selected for a semantic font key.
 cache_raster_select_closest_complete :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, glyph_ids: []u32, request: fontmodel.Font_Raster_Request) -> Font_Raster_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1443)
 
 Choose the nearest resident raster that contains the complete glyph run.
 
@@ -1207,7 +1207,7 @@ Choose the nearest resident raster that contains the complete glyph run.
 cache_reload :: proc(cache: ^Font_Cache, key: Font_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L137)
 
 Record a replacement generation while preserving the current resident font.
 
@@ -1226,7 +1226,7 @@ Side effects:
 cache_request :: proc(cache: ^Font_Cache, key: Font_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L113)
 
 Record optional demand once and activate it when the preparation slot is idle.
 
@@ -1245,7 +1245,7 @@ Side effects:
 cache_request_preparation_cancellation :: proc(cache: ^Font_Cache, pool: ^taskpool.Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L409)
 
 Request cancellation for one accepted font preparation exactly once.
 
@@ -1263,7 +1263,7 @@ Side effects:
 cache_request_raster_glyph :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, request: fontmodel.Font_Raster_Request, glyph_id: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L706)
 
 Request optional glyph coverage, falling back to canonical demand on pressure.
 
@@ -1275,7 +1275,7 @@ Request optional glyph coverage, falling back to canonical demand on pressure.
 cache_resolve :: proc(cache: ^Font_Cache, key: Font_Key) -> Font_Face {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1265)
 
 Record optional demand and borrow its resident font or Regular immediately.
 
@@ -1293,7 +1293,7 @@ Side effects:
 cache_restore_page_demand :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L508)
 
 Restore demanded and prefetched page IDs after failure or supersession.
 
@@ -1305,7 +1305,7 @@ Restore demanded and prefetched page IDs after failure or supersession.
 cache_retire_published_generation :: proc(cache: ^Font_Cache, previous: ^Font_Cache_Entry, retired_bytes: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2015)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2015)
 
 Release a replaced generation after the new generation is committed.
 
@@ -1317,7 +1317,7 @@ Release a replaced generation after the new generation is committed.
 cache_seed_task_set_codepoints :: proc(task: ^Font_Prepare_Task, key: Font_Key) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L299)
 
 Copy the key's required startup coverage into the seed preparation task.
 
@@ -1329,7 +1329,7 @@ Copy the key's required startup coverage into the seed preparation task.
 cache_service :: proc(cache: ^Font_Cache, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L624)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L624)
 
 Submit, poll, join, and publish optional preparation without frame waits.
 
@@ -1349,7 +1349,7 @@ Side effects:
 cache_shape :: proc(cache: ^Font_Cache, key: Font_Key, text: string, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2030)
 
 Shape one run through a resident variant's generation-owned native state.
 
@@ -1361,7 +1361,7 @@ Shape one run through a resident variant's generation-owned native state.
 cache_shape_generation :: proc(cache: ^Font_Cache, key: Font_Key, generation: u64, text: string, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2214)
 
 Shape through one exact resident face generation without fallback substitution.
 
@@ -1373,7 +1373,7 @@ Shape through one exact resident face generation without fallback substitution.
 cache_shaping_identity :: proc(cache: ^Font_Cache, requested_key: Font_Key) -> (: fontmodel.Font_Shaping_Identity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2190)
 
 Describe the resident face that currently satisfies one requested JuliaMono key.
 
@@ -1385,7 +1385,7 @@ Describe the resident face that currently satisfies one requested JuliaMono key.
 cache_shutdown_service :: proc(cache: ^Font_Cache, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L694)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L694)
 
 Drain accepted font work before the general pool releases task storage.
 
@@ -1406,7 +1406,7 @@ Side effects:
 cache_source_path :: proc(cache: ^Font_Cache, key: Font_Key) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L761)
 
 Borrow one cache-owned source path, resolving it lazily for zero-valued tests.
 
@@ -1418,7 +1418,7 @@ Borrow one cache-owned source path, resolving it lazily for zero-valued tests.
 cache_source_paths_init :: proc(cache: ^Font_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L747)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L747)
 
 Resolve and retain every configured source path for this cache lifetime.
 
@@ -1430,7 +1430,7 @@ Resolve and retain every configured source path for this cache lifetime.
 cache_submit_preparation :: proc(cache: ^Font_Cache, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L666)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L666)
 
 Submit worker-only CPU preparation, retaining ownership on queue pressure.
 
@@ -1446,7 +1446,7 @@ Side effects:
 cache_terminal_make_raster_request :: proc(user_data: rawptr, key: Font_Key, logical_size, scene_pixels_per_logical_unit: f32) -> (: fontmodel.Font_Raster_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1870)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1870)
 
 Adapt raster request selection to the cache-backed frame resolver.
 
@@ -1458,7 +1458,7 @@ Adapt raster request selection to the cache-backed frame resolver.
 cache_terminal_record_shape_fallback :: proc(user_data: rawptr, reason: Shape_Fallback_Reason) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1831)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1831)
 
 Record one shaped-presentation rejection in aggregate cache telemetry.
 
@@ -1470,7 +1470,7 @@ Record one shaped-presentation rejection in aggregate cache telemetry.
 cache_terminal_resolve :: proc(user_data: rawptr, key: Font_Key) -> Font_Face {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1280)
 
 Adapt cache resolution to the terminal's borrowing capability.
 
@@ -1485,7 +1485,7 @@ Returns:
 cache_terminal_resolve_codepoint :: proc(user_data: rawptr, key: Font_Key, codepoint: rune, request: fontmodel.Font_Raster_Request) -> (: Resolved_Glyph, : Font_Glyph_Resolve_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1575)
 
 Resolve one codepoint through the effective cmap and page state.
 
@@ -1497,7 +1497,7 @@ Resolve one codepoint through the effective cmap and page state.
 cache_terminal_resolve_codepoint_glyph :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, request: fontmodel.Font_Raster_Request, glyph_id: u32) -> (: Resolved_Glyph, : Font_Glyph_Resolve_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1599)
 
 Resolve raster demand, fallback, and status for one already mapped glyph ID.
 
@@ -1509,7 +1509,7 @@ Resolve raster demand, fallback, and status for one already mapped glyph ID.
 cache_terminal_resolve_glyph :: proc(user_data: rawptr, key: Font_Key, glyph_id: u32, request: fontmodel.Font_Raster_Request) -> (: Resolved_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1393)
 
 Resolve one shaped glyph from the effective resident generation.
 
@@ -1524,7 +1524,7 @@ Returns:
 cache_terminal_resolve_glyph_canonical :: proc(user_data: rawptr, key: Font_Key, glyph_id: u32) -> (: Resolved_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1562)
 
 Resolve a direct construction probe against the canonical resident raster.
 
@@ -1536,7 +1536,7 @@ Resolve a direct construction probe against the canonical resident raster.
 cache_terminal_resolve_selected_glyph :: proc(user_data: rawptr, key: Font_Key, glyph_id: u32, request: fontmodel.Font_Raster_Request, selection: Font_Raster_Selection) -> (: Resolved_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1511)
 
 Resolve one glyph from a run's exact raster selection.
 
@@ -1548,7 +1548,7 @@ Resolve one glyph from a run's exact raster selection.
 cache_terminal_resolver :: proc(cache: ^Font_Cache) -> Font_Resolver {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1854)
 
 Create a frame-local terminal resolver borrowing from the cache.
 
@@ -1563,7 +1563,7 @@ Returns:
 cache_terminal_select_glyph_raster :: proc(user_data: rawptr, key: Font_Key, glyph_ids: []u32, request: fontmodel.Font_Raster_Request) -> (: Font_Raster_Selection, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1477)
 
 Select and pin the closest complete same-face raster for one glyph run.
 
@@ -1575,7 +1575,7 @@ Select and pin the closest complete same-face raster for one glyph run.
 cache_terminal_shape :: proc(user_data: rawptr, key: Font_Key, text: string, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1823)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1823)
 
 Adapt cache shaping to a frame-local resolver capability.
 
@@ -1587,7 +1587,7 @@ Adapt cache shaping to a frame-local resolver capability.
 cache_texture_upload_completed :: proc(user_data: rawptr, identity, generation: u64, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L438)
 
 cache_texture_upload_completed commits or rolls back one exact pending atlas.
 
@@ -1599,7 +1599,7 @@ cache_texture_upload_completed commits or rolls back one exact pending atlas.
 finalize_face :: proc(prepared: ^Prepared_Font, operations: Font_Texture_Operations, identity, generation: u64) -> (: Font_Face, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin#L89)
 
 finalize_face uploads one seed atlas and returns its portable face metrics.
 
@@ -1611,7 +1611,7 @@ finalize_face uploads one seed atlas and returns its portable face metrics.
 finalize_texture :: proc(prepared: ^Prepared_Font, operations: Font_Texture_Operations, request: Font_Texture_Finalize_Request) -> (: Font_Texture, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin#L35)
 
 finalize_texture creates and uploads one immutable-size atlas transactionally.
 
@@ -1623,7 +1623,7 @@ finalize_texture creates and uploads one immutable-size atlas transactionally.
 font_asset_path :: proc(filename: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L733)
 
 Resolve one font source from packaged assets or the source-tree fallback.
 
@@ -1635,7 +1635,7 @@ Resolve one font source from packaged assets or the source-tree fallback.
 font_freetype_face_close :: proc(face: ^Font_Freetype_Face, allocator: mem.Allocator, allocation_mode: Prepared_Font_Allocation_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L141)
 
 Close the native face before releasing the source bytes it borrows.
 
@@ -1647,7 +1647,7 @@ Close the native face before releasing the source bytes it borrows.
 font_freetype_face_configure :: proc(handle: ^freetype.Freetype_Face, info: freetype.Freetype_Info, pixel_size: i32) -> Font_Freetype_Size_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L58)
 
 Set the rounded 26.6 EM size while retaining the exact historical float scale.
 
@@ -1659,7 +1659,7 @@ Set the rounded 26.6 EM size while retaining the exact historical float scale.
 font_freetype_face_open :: proc(path: string, pixel_size: i32, allocator: mem.Allocator, allocation_mode: Prepared_Font_Allocation_Mode, output: ^Font_Freetype_Face) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L115)
 
 Open one source with an operation-owned FreeType face and normalized size.
 
@@ -1671,7 +1671,7 @@ Open one source with an operation-owned FreeType face and normalized size.
 font_freetype_face_open_native :: proc(source: []u8, pixel_size: i32, output: ^Font_Freetype_Face) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L84)
 
 Acquire, normalize, and publish one native face over caller-owned source bytes.
 
@@ -1683,7 +1683,7 @@ Acquire, normalize, and publish one native face over caller-owned source bytes.
 font_freetype_face_release_partial :: proc(source: []u8, handle: ^freetype.Freetype_Face, allocator: mem.Allocator, allocation_mode: Prepared_Font_Allocation_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L43)
 
 Release partial native acquisition before its borrowed source storage.
 
@@ -1695,7 +1695,7 @@ Release partial native acquisition before its borrowed source storage.
 font_freetype_glyph_advance :: proc(face: ^Font_Freetype_Face, glyph_id: u32) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L170)
 
 Read one glyph's unscaled horizontal advance in font units.
 
@@ -1707,7 +1707,7 @@ Read one glyph's unscaled horizontal advance in font units.
 font_freetype_glyph_index :: proc(face: ^Font_Freetype_Face, codepoint: rune) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L154)
 
 Resolve one Unicode codepoint through the admitted FreeType cmap.
 
@@ -1719,7 +1719,7 @@ Resolve one Unicode codepoint through the admitted FreeType cmap.
 font_freetype_render_glyph :: proc(face: ^Font_Freetype_Face, glyph_id: u32) -> (: Font_Freetype_Bitmap, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L186)
 
 Render one glyph using the selected grayscale raster policy.
 
@@ -1731,7 +1731,7 @@ Render one glyph using the selected grayscale raster policy.
 font_freetype_source_read :: proc(path: string, allocator: mem.Allocator, allocation_mode: Prepared_Font_Allocation_Mode) -> (: []u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/freetype.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/freetype.odin#L29)
 
 Read one font source and release it on failure when individually allocated.
 
@@ -1743,7 +1743,7 @@ Read one font source and release it on failure when individually allocated.
 font_generation_canonical_advance :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, glyph_id: u32, raster_advance: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1310)
 
 Return one glyph advance in the canonical raster's metric units.
 
@@ -1755,7 +1755,7 @@ Return one glyph advance in the canonical raster's metric units.
 font_generation_destroy :: proc(entry: ^Font_Cache_Entry, operations: Font_Texture_Operations = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L942)
 
 Destroy every display and native resource owned by one font generation.
 
@@ -1767,7 +1767,7 @@ Destroy every display and native resource owned by one font generation.
 font_generation_glyphs_destroy :: proc(entry: ^Font_Cache_Entry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L836)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L836)
 
 Release generation metadata after every page texture has been retired.
 
@@ -1779,7 +1779,7 @@ Release generation metadata after every page texture has been retired.
 font_generation_glyphs_init :: proc(entry: ^Font_Cache_Entry, glyph_count: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L817)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L817)
 
 Allocate one directly indexed glyph-state table for a candidate generation.
 
@@ -1794,7 +1794,7 @@ Returns:
 font_generation_request_glyph :: proc(entry: ^Font_Cache_Entry, glyph_id: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L873)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L873)
 
 Mark one unresolved glyph ID as pending without duplicate queue storage.
 
@@ -1809,7 +1809,7 @@ Returns:
 font_generation_resolve_glyph :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, glyph_id: u32, raster_slot_index := i32(-1)) -> (: Resolved_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1329)
 
 Normalize one resident glyph record to borrowed draw data.
 
@@ -1821,7 +1821,7 @@ Normalize one resident glyph record to borrowed draw data.
 font_generation_seed_records_init :: proc(entry: ^Font_Cache_Entry, prepared: ^Prepared_Font, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L910)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L910)
 
 Copy one prepared seed's metrics into exact-size generation storage.
 
@@ -1836,7 +1836,7 @@ Returns:
 font_key_from_flags :: proc(flags: fontmodel.Font_Variant_Flags) -> Font_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1881)
 
 Convert dynview's weight and italic flags to one indexed cache key.
 
@@ -1848,7 +1848,7 @@ Convert dynview's weight and italic flags to one indexed cache key.
 font_raster_bitmap_top_logical :: proc(placement: Font_Raster_Bitmap_Placement) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2096)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2096)
 
 Place raster bitmap coverage relative to the unchanged canonical baseline.
 
@@ -1860,7 +1860,7 @@ Place raster bitmap coverage relative to the unchanged canonical baseline.
 font_raster_budget_begin_retirement :: proc(budget: ^Font_Raster_Budget, byte_count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L286)
 
 Keep retired bytes charged until the display owner releases their textures.
 
@@ -1872,7 +1872,7 @@ Keep retired bytes charged until the display owner releases their textures.
 font_raster_budget_publish :: proc(budget: ^Font_Raster_Budget, byte_count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L262)
 
 Commit one candidate's charge after its atlas publication succeeds.
 
@@ -1884,7 +1884,7 @@ Commit one candidate's charge after its atlas publication succeeds.
 font_raster_budget_release_bytes :: proc(budget: ^Font_Raster_Budget, byte_count: u64, retiring: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L298)
 
 Release one completed candidate or retirement charge and its optional slot.
 
@@ -1896,7 +1896,7 @@ Release one completed candidate or retirement charge and its optional slot.
 font_raster_budget_release_instance :: proc(budget: ^Font_Raster_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L236)
 
 Release an optional instance slot after candidate rollback or retirement.
 
@@ -1908,7 +1908,7 @@ Release an optional instance slot after candidate rollback or retirement.
 font_raster_budget_reserve_bytes :: proc(budget: ^Font_Raster_Budget, byte_count: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L245)
 
 Reserve conservative atlas bytes before CPU pixels or a native texture exist.
 
@@ -1920,7 +1920,7 @@ Reserve conservative atlas bytes before CPU pixels or a native texture exist.
 font_raster_budget_reserve_instance :: proc(budget: ^Font_Raster_Budget) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L224)
 
 Admit one optional instance slot independently from its atlas storage.
 
@@ -1932,7 +1932,7 @@ Admit one optional instance slot independently from its atlas storage.
 font_raster_budget_shrink_candidate :: proc(budget: ^Font_Raster_Budget, reserved_bytes, actual_bytes: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L274)
 
 Shrink a conservative candidate charge to its measured atlas allocation.
 
@@ -1944,7 +1944,7 @@ Shrink a conservative candidate charge to its measured atlas allocation.
 font_raster_height_distance :: proc(first, second: u32) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1557)
 
 Return the absolute difference between requested and resident raster heights.
 
@@ -1956,7 +1956,7 @@ Return the absolute difference between requested and resident raster heights.
 font_raster_height_select :: proc(logical_size: f32, scene_pixels_per_logical_unit: f32) -> fontmodel.Font_Raster_Height_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2055)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2055)
 
 Select a clamped integer raster height from logical size and scene transform.
 
@@ -1968,7 +1968,7 @@ Select a clamped integer raster height from logical size and scene transform.
 font_raster_instance_glyphs_init :: proc(raster: ^Font_Raster_Instance, glyph_count: int, allocator: mem.Allocator) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L314)
 
 Allocate one exact face-indexed glyph table for a raster instance.
 
@@ -1980,7 +1980,7 @@ Allocate one exact face-indexed glyph table for a raster instance.
 font_raster_metric_to_logical :: proc(metric: f32, logical_size: f32, raster_pixel_height: u32) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L2085)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L2085)
 
 Convert one raster-pixel metric to logical units using that raster's height.
 
@@ -1992,7 +1992,7 @@ Convert one raster-pixel metric to logical units using that raster's height.
 font_raster_request_glyph :: proc(entry: ^Font_Cache_Entry, raster: ^Font_Raster_Instance, glyph_id: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L880)
 
 Mark one unresolved glyph in a selected raster without duplicate demand.
 
@@ -2004,7 +2004,7 @@ Mark one unresolved glyph in a selected raster without duplicate demand.
 font_raster_required_page_count :: proc(raster: ^Font_Raster_Instance, additional_demand: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L852)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L852)
 
 Calculate bounded page capacity for one independent raster instance.
 
@@ -2016,7 +2016,7 @@ Calculate bounded page capacity for one independent raster instance.
 font_raster_selection :: proc(raster: ^Font_Raster_Instance, slot_index: i32) -> Font_Raster_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1546)
 
 Build the exact selection descriptor for one resident raster.
 
@@ -2028,7 +2028,7 @@ Build the exact selection descriptor for one resident raster.
 font_shaping_create :: proc(cache: ^Font_Cache, key: Font_Key, path: string, resource: ^Font_Shaping_Resource) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L962)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L962)
 
 Read transient source through the preparation arena and acquire a native shaper.
 
@@ -2040,7 +2040,7 @@ Read transient source through the preparation arena and acquire a native shaper.
 font_shaping_destroy :: proc(resource: ^Font_Shaping_Resource) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L809)
 
 Release one generation's shaping handles and native source copy.
 
@@ -2052,7 +2052,7 @@ Release one generation's shaping handles and native source copy.
 harfbuzz_copy_result :: proc(buffer: ^Harfbuzz_Buffer, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L579)
 
 Copy one completed native shape result into caller-owned bounded storage.
 
@@ -2075,7 +2075,7 @@ Side effects:
 harfbuzz_face_has_math_table :: proc(shaper: ^Font_Shaping_Resource) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L143)
 
 Report whether one initialized face exposes a nonempty OpenType MATH table.
 
@@ -2087,7 +2087,7 @@ Report whether one initialized face exposes a nonempty OpenType MATH table.
 harfbuzz_glyph_extents :: proc(shaper: ^Font_Shaping_Resource, glyph_id: u32) -> (: Font_Glyph_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L266)
 
 Query one initialized face glyph's ink extents in configured 26.6 pixel units.
 
@@ -2099,7 +2099,7 @@ Query one initialized face glyph's ink extents in configured 26.6 pixel units.
 harfbuzz_lowercase_ink_height :: proc(shaper: ^Font_Shaping_Resource) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L75)
 
 Measure one face's lowercase ink height in its configured 26.6 pixel units.
 
@@ -2114,7 +2114,7 @@ Notes:
 harfbuzz_math_constants_capture :: proc(shaper: ^Font_Shaping_Resource, generation: u64, base_pixel_size: f32, output: ^Font_Math_Constants, text_match_scale: f32 = 1) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L106)
 
 Capture all OpenType MATH constants for one initialized capability generation.
 
@@ -2126,7 +2126,7 @@ Capture all OpenType MATH constants for one initialized capability generation.
 harfbuzz_nominal_glyph :: proc(shaper: ^Font_Shaping_Resource, codepoint: rune) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L251)
 
 Resolve one valid Unicode scalar through the immutable face cmap.
 
@@ -2142,7 +2142,7 @@ Returns:
 harfbuzz_shape :: proc(shaper: ^Font_Shaping_Resource, text: string, calt_enabled: bool, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L802)
 
 Shape borrowed UTF-8 into bounded presentation glyphs using JuliaMono `calt`.
 
@@ -2171,7 +2171,7 @@ Notes:
 harfbuzz_shaper_destroy :: proc(shaper: ^Font_Shaping_Resource) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L167)
 
 Release every native handle owned by one shaper in reverse acquisition order.
 
@@ -2193,7 +2193,7 @@ Notes:
 harfbuzz_shaper_finish_init :: proc(shaper: ^Font_Shaping_Resource, pixel_size: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L187)
 
 Configure font behavior and acquire the reusable shaping buffer.
 
@@ -2205,7 +2205,7 @@ Configure font behavior and acquire the reusable shaping buffer.
 harfbuzz_shaper_init :: proc(source: []u8, pixel_size: i32, shaper: ^Font_Shaping_Resource) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L219)
 
 Acquire one reusable shaper for a single immutable font face.
 
@@ -2232,7 +2232,7 @@ Notes:
 harfbuzz_tag :: proc(a, b, c, d: u8) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L138)
 
 Pack four ASCII bytes into HarfBuzz's canonical OpenType tag order.
 
@@ -2250,7 +2250,7 @@ Returns:
 harfbuzz_text_match_scale :: proc(text, math_face: ^Font_Shaping_Resource) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L96)
 
 Resolve the optical scale matching a math face's lowercase height to the text face.
 
@@ -2265,7 +2265,7 @@ Returns:
 math_projection_decode_utf8 :: proc(text: string, offset: int) -> Math_Projection_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L607)
 
 Decode one strict UTF-8 scalar and its byte width at `offset`.
 
@@ -2277,7 +2277,7 @@ Decode one strict UTF-8 scalar and its byte width at `offset`.
 math_projection_encode_utf8 :: proc(value: rune, output: ^[4]u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L642)
 
 Encode one valid Unicode scalar into caller-provided four-byte storage.
 
@@ -2289,7 +2289,7 @@ Encode one valid Unicode scalar into caller-provided four-byte storage.
 math_projection_italic_scalar :: proc(value: rune) -> rune {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L665)
 
 Map one source scalar to NewCM's mathematical italic alphabet repertoire.
 
@@ -2301,7 +2301,7 @@ Map one source scalar to NewCM's mathematical italic alphabet repertoire.
 math_seed_codepoint_set :: proc() -> Font_Seed_Codepoint_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L803)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L803)
 
 Build the required NewCM math seed in the rasterizer's required flat form.
 
@@ -2313,7 +2313,7 @@ Build the required NewCM math seed in the rasterizer's required flat form.
 math_shaping_buffer_has_glyphs :: proc(buffer: ^Harfbuzz_Buffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L717)
 
 Report whether every shaped glyph identity in one buffer is valid.
 
@@ -2325,7 +2325,7 @@ Report whether every shaped glyph identity in one buffer is valid.
 math_shaping_copy_assembly_parts :: proc(native: []Harfbuzz_Math_Glyph_Part, output: []fontmodel.Font_Math_Glyph_Part) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L493)
 
 Validate and copy native assembly parts into bounded application records.
 
@@ -2337,7 +2337,7 @@ Validate and copy native assembly parts into bounded application records.
 math_shaping_copy_kern_table :: proc(font: ^Harfbuzz_Font, glyph_id: u32, corner: Harfbuzz_Math_Kern, native: []Harfbuzz_Math_Kern_Entry, output: []fontmodel.Font_Math_Kern_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L377)
 
 Validate and copy one complete native MATH kern table.
 
@@ -2349,7 +2349,7 @@ Validate and copy one complete native MATH kern table.
 math_shaping_destroy :: proc(capability: ^Font_Math_Shaping_Capability) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L297)
 
 Release one worker-owned math capability and clear its generation identity.
 
@@ -2361,7 +2361,7 @@ Release one worker-owned math capability and clear its generation identity.
 math_shaping_directional_assembly :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, direction: Harfbuzz_Direction, output: []fontmodel.Font_Math_Glyph_Part) -> Math_Assembly_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L514)
 
 Copy one glyph's directional MATH assembly into caller-owned bounded storage.
 
@@ -2373,7 +2373,7 @@ Copy one glyph's directional MATH assembly into caller-owned bounded storage.
 math_shaping_directional_variants :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, direction: Harfbuzz_Direction, output: []fontmodel.Font_Math_Glyph_Variant) -> Math_Variant_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L439)
 
 Copy one glyph's directional MATH variants into caller-owned bounded storage.
 
@@ -2385,7 +2385,7 @@ Copy one glyph's directional MATH variants into caller-owned bounded storage.
 math_shaping_generation_matches :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L286)
 
 Report whether one capability is ready for an exact resident generation.
 
@@ -2397,7 +2397,7 @@ Report whether one capability is ready for an exact resident generation.
 math_shaping_glyph_extents :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32) -> (: Font_Glyph_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L318)
 
 Query one math glyph's ink extents in configured 26.6 pixel units.
 
@@ -2409,7 +2409,7 @@ Query one math glyph's ink extents in configured 26.6 pixel units.
 math_shaping_glyph_kern_table :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, corner: Harfbuzz_Math_Kern, output: []fontmodel.Font_Math_Kern_Entry) -> Math_Kern_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L409)
 
 Copy one glyph corner's complete MATH kern table into bounded caller storage.
 
@@ -2421,7 +2421,7 @@ Copy one glyph corner's complete MATH kern table into bounded caller storage.
 math_shaping_glyph_kerning :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, corner: Harfbuzz_Math_Kern, correction_height: i32) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L358)
 
 Query one glyph's MATH kern at a validated corner and correction height.
 
@@ -2433,7 +2433,7 @@ Query one glyph's MATH kern at a validated corner and correction height.
 math_shaping_has_glyph :: proc(capability: ^Font_Math_Shaping_Capability, glyph_id: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L306)
 
 Report whether a glyph identity belongs to the capability's immutable face.
 
@@ -2445,7 +2445,7 @@ Report whether a glyph identity belongs to the capability's immutable face.
 math_shaping_has_math_properties :: proc(capability: ^Font_Math_Shaping_Capability) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L773)
 
 Report whether explicit math direction and script remain installed on the buffer.
 
@@ -2457,7 +2457,7 @@ Report whether explicit math direction and script remain installed on the buffer
 math_shaping_horizontal_assembly :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, output: []fontmodel.Font_Math_Glyph_Part) -> Math_Assembly_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L557)
 
 Copy one glyph's horizontal MATH assembly into caller-owned bounded storage.
 
@@ -2469,7 +2469,7 @@ Copy one glyph's horizontal MATH assembly into caller-owned bounded storage.
 math_shaping_horizontal_variants :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, output: []fontmodel.Font_Math_Glyph_Variant) -> Math_Variant_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L482)
 
 Copy one glyph's horizontal MATH variants into caller-owned bounded storage.
 
@@ -2481,7 +2481,7 @@ Copy one glyph's horizontal MATH variants into caller-owned bounded storage.
 math_shaping_italic_correction :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L330)
 
 Query one math glyph's italic correction in configured 26.6 pixel units.
 
@@ -2493,7 +2493,7 @@ Query one math glyph's italic correction in configured 26.6 pixel units.
 math_shaping_project_source :: proc(text: string, role: Math_Shaping_Role, workspace: []u8) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L688)
 
 Project source math into bounded worker-owned shaping bytes without mutation.
 
@@ -2509,7 +2509,7 @@ Returns:
 math_shaping_replace :: proc(cache: ^Font_Cache, entry: ^Font_Cache_Entry, capability: ^Font_Math_Shaping_Capability) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1181)
 
 Build and atomically install one resident math-font shaping candidate.
 
@@ -2521,7 +2521,7 @@ Build and atomically install one resident math-font shaping candidate.
 math_shaping_shape :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, input: Math_Shaping_Input, output: []Shaped_Glyph) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L740)
 
 Shape one math run with explicit left-to-right mathematical script properties.
 
@@ -2540,7 +2540,7 @@ Side effects:
 math_shaping_sync :: proc(cache: ^Font_Cache, capability: ^Font_Math_Shaping_Capability) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1222)
 
 Synchronize a separate Dynview math shaper to the resident NewCM generation.
 
@@ -2560,7 +2560,7 @@ Side effects:
 math_shaping_top_accent_attachment :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L344)
 
 Query one math glyph's top-accent attachment in configured 26.6 pixel units.
 
@@ -2572,7 +2572,7 @@ Query one math glyph's top-accent attachment in configured 26.6 pixel units.
 math_shaping_vertical_assembly :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, output: []fontmodel.Font_Math_Glyph_Part) -> Math_Assembly_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L546)
 
 Copy one glyph's vertical MATH assembly into caller-owned bounded storage.
 
@@ -2584,7 +2584,7 @@ Copy one glyph's vertical MATH assembly into caller-owned bounded storage.
 math_shaping_vertical_variants :: proc(capability: ^Font_Math_Shaping_Capability, generation: u64, glyph_id: u32, output: []fontmodel.Font_Math_Glyph_Variant) -> Math_Variant_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L471)
 
 Copy one glyph's vertical MATH variants into caller-owned bounded storage.
 
@@ -2596,7 +2596,7 @@ Copy one glyph's vertical MATH variants into caller-owned bounded storage.
 prepare :: proc(request: Font_Prepare_Request, prepared: ^Prepared_Font, allocator: mem.Allocator, allocation_mode := Prepared_Font_Allocation_Mode.Individual) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L161)
 
 Prepare one FreeType-backed font without native GPU calls.
 
@@ -2620,7 +2620,7 @@ Notes:
 prepare_allocate_atlas :: proc(prepared: ^Prepared_Font, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L332)
 
 Allocate the prepared atlas while preserving individual-allocation rollback.
 
@@ -2635,7 +2635,7 @@ Returns:
 prepare_allocate_glyph_metadata :: proc(face: ^Font_Freetype_Face, request: Font_Prepare_Request, prepared: ^Prepared_Font, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L99)
 
 Count mapped glyphs and allocate their parallel metadata slices.
 
@@ -2647,7 +2647,7 @@ Count mapped glyphs and allocate their parallel metadata slices.
 prepare_allocate_metadata :: proc(prepared: ^Prepared_Font, glyph_count: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L309)
 
 Allocate prepared metadata while preserving individual-allocation rollback.
 
@@ -2662,7 +2662,7 @@ Returns:
 prepare_cancellation_requested :: proc(cancellation: Font_Prepare_Cancellation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L56)
 
 Query an optional caller-owned cancellation capability.
 
@@ -2674,7 +2674,7 @@ Query an optional caller-owned cancellation capability.
 prepare_commit_layout :: proc(request: Font_Prepare_Request, prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L80)
 
 Lay out prepared glyphs and commit stable result metadata.
 
@@ -2686,7 +2686,7 @@ Lay out prepared glyphs and commit stable result metadata.
 prepare_complete_glyph_metrics :: proc(face: ^Font_Freetype_Face, request: Font_Prepare_Request, glyphs: []Prepared_Glyph) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L396)
 
 Populate metrics for every face glyph ID, including missing glyph ID zero.
 
@@ -2698,7 +2698,7 @@ Populate metrics for every face glyph ID, including missing glyph ID zero.
 prepare_copy_freetype_bitmap :: proc(bitmap: Font_Freetype_Bitmap, rectangle: Prepared_Rectangle, prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L631)
 
 Copy one borrowed grayscale FreeType bitmap into the atlas alpha channel.
 
@@ -2713,7 +2713,7 @@ Side effects:
 prepare_count_glyphs :: proc(face: ^Font_Freetype_Face, codepoints: []rune) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L349)
 
 Count requested codepoints represented by real glyphs in the font.
 
@@ -2728,7 +2728,7 @@ Returns:
 prepare_destroy :: proc(prepared: ^Prepared_Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L67)
 
 Release every allocation owned by a prepared CPU font result.
 
@@ -2744,7 +2744,7 @@ Side effects:
 prepare_face_glyph_metric :: proc(face: ^Font_Freetype_Face, glyph_id: u32) -> (: Prepared_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L429)
 
 Calculate one face glyph's compatible advance, offsets, and bitmap bounds.
 
@@ -2756,7 +2756,7 @@ Calculate one face glyph's compatible advance, offsets, and bitmap bounds.
 prepare_glyph_metric :: proc(face: ^Font_Freetype_Face, codepoint: rune, glyph_id: u32) -> (: Prepared_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L462)
 
 Calculate one glyph's cache-compatible offsets, advance, and bitmap bounds.
 
@@ -2775,7 +2775,7 @@ Returns:
 prepare_glyph_metrics :: proc(face: ^Font_Freetype_Face, request: Font_Prepare_Request, glyphs: []Prepared_Glyph) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L369)
 
 Derive metrics and synthesized space bitmap dimensions.
 
@@ -2790,7 +2790,7 @@ Returns:
 prepare_glyph_page :: proc(request: Font_Glyph_Page_Request, prepared: ^Prepared_Font, allocator: mem.Allocator, allocation_mode := Prepared_Font_Allocation_Mode.Individual) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L276)
 
 Parse, rasterize, and pack one bounded glyph-ID subset without GPU calls.
 
@@ -2805,7 +2805,7 @@ Returns:
 prepare_glyph_page_metrics :: proc(face: ^Font_Freetype_Face, glyph_ids: []u32, glyphs: []Prepared_Glyph, cancellation: Font_Prepare_Cancellation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L217)
 
 Populate compact page-local metrics while preserving original face glyph IDs.
 
@@ -2817,7 +2817,7 @@ Populate compact page-local metrics while preserving original face glyph IDs.
 prepare_glyph_page_populate :: proc(face: ^Font_Freetype_Face, request: Font_Glyph_Page_Request, prepared: ^Prepared_Font, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L236)
 
 Allocate, lay out, and rasterize one validated glyph page.
 
@@ -2829,7 +2829,7 @@ Allocate, lay out, and rasterize one validated glyph page.
 prepare_glyph_page_request_is_valid :: proc(face: ^Font_Freetype_Face, glyph_ids: []u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L196)
 
 Report whether one page request contains unique in-range glyph IDs.
 
@@ -2844,7 +2844,7 @@ Returns:
 prepare_initial_atlas_size :: proc(glyphs: []Prepared_Glyph, pixel_size: i32) -> (: i32, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L495)
 
 Estimate power-of-two atlas dimensions from prepared glyph area.
 
@@ -2856,7 +2856,7 @@ Estimate power-of-two atlas dimensions from prepared glyph area.
 prepare_initialize_atlas :: proc(prepared: ^Prepared_Font, cancellation: Font_Prepare_Cancellation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L563)
 
 Initialize the atlas gray channel while observing cancellation once per row.
 
@@ -2868,7 +2868,7 @@ Initialize the atlas gray channel while observing cancellation once per row.
 prepare_layout :: proc(glyphs: []Prepared_Glyph, pixel_size: i32, rectangles: []Prepared_Rectangle, cancellation: Font_Prepare_Cancellation = {}) -> Font_Prepare_Layout_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L528)
 
 Apply the cache's row-packing and atlas-growth policy.
 
@@ -2888,7 +2888,7 @@ Returns:
 prepare_mark_atlas_corner :: proc(prepared: ^Prepared_Font) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L600)
 
 Mark the atlas validation corner after every glyph is complete.
 
@@ -2900,7 +2900,7 @@ Mark the atlas validation corner after every glyph is complete.
 prepare_populate :: proc(face: ^Font_Freetype_Face, request: Font_Prepare_Request, prepared: ^Prepared_Font, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L113)
 
 Populate one opened FreeType face into prepared CPU atlas ownership.
 
@@ -2912,7 +2912,7 @@ Populate one opened FreeType face into prepared CPU atlas ownership.
 prepare_render_atlas :: proc(face: ^Font_Freetype_Face, prepared: ^Prepared_Font, cancellation: Font_Prepare_Cancellation = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L616)
 
 Rasterize glyph alpha into the atlas and add its white validation corner.
 
@@ -2928,7 +2928,7 @@ Side effects:
 prepare_render_glyphs :: proc(face: ^Font_Freetype_Face, prepared: ^Prepared_Font, cancellation: Font_Prepare_Cancellation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L579)
 
 Rasterize each nonempty glyph while observing cancellation between glyphs.
 
@@ -2940,7 +2940,7 @@ Rasterize each nonempty glyph while observing cancellation between glyphs.
 prepare_task_cancel_requested :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L28)
 
 Prepare one task-owned font result without touching display resources.
 
@@ -2961,7 +2961,7 @@ Side effects:
 prepare_task_execute :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L59)
 
 Prepare one task-owned font result without touching display resources.
 
@@ -2973,7 +2973,7 @@ Prepare one task-owned font result without touching display resources.
 prepare_task_set_path :: proc(task: ^Font_Prepare_Task, path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/async.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/async.odin#L96)
 
 Copy one source path into task-owned storage for safe asynchronous use.
 
@@ -2985,7 +2985,7 @@ Copy one source path into task-owned storage for safe asynchronous use.
 prepared_face :: proc(prepared: ^Prepared_Font, texture: Font_Texture) -> (: Font_Face, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin#L64)
 
 prepared_face binds validated portable metrics to one uploaded atlas.
 
@@ -2997,7 +2997,7 @@ prepared_face binds validated portable metrics to one uploaded atlas.
 prepared_is_valid :: proc(prepared: ^Prepared_Font) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin#L12)
 
 prepared_is_valid checks one complete CPU atlas before native publication.
 
@@ -3009,7 +3009,7 @@ prepared_is_valid checks one complete CPU atlas before native publication.
 required_seed_codepoints :: proc(key: Font_Key) -> Font_Seed_Codepoint_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L1047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L1047)
 
 Return the bounded startup seed policy for one required font key.
 
@@ -3021,7 +3021,7 @@ Return the bounded startup seed policy for one required font key.
 seed_codepoint_set :: proc() -> Font_Seed_Codepoint_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L797)
 
 Build the JuliaMono compatibility seed in the rasterizer's required flat form.
 
@@ -3033,7 +3033,7 @@ Build the JuliaMono compatibility seed in the rasterizer's required flat form.
 seed_codepoint_set_from_ranges :: proc(ranges: []Font_Codepoint_Range) -> Font_Seed_Codepoint_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L779)
 
 Build the compatibility seed in the rasterizer's required flat form.
 
@@ -3048,7 +3048,7 @@ Returns:
 source_monitor_commit :: proc(cache: ^Font_Cache, now_ns: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L91)
 
 Commit quiet source changes and record replacement generations when relevant.
 
@@ -3064,7 +3064,7 @@ Side effects:
 source_monitor_init :: proc(cache: ^Font_Cache, now_ns: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L52)
 
 Establish source baselines without treating startup files as changes.
 
@@ -3079,7 +3079,7 @@ Side effects:
 source_monitor_now_ns :: proc() -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L27)
 
 Return monotonic nanoseconds for display-owned polling and debounce deadlines.
 
@@ -3094,7 +3094,7 @@ Returns:
 source_monitor_observe :: proc(cache: ^Font_Cache, key: Font_Key, signature: Font_Source_Signature, now_ns: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L70)
 
 Reset one quiet-period deadline whenever its source signature changes again.
 
@@ -3113,7 +3113,7 @@ Side effects:
 source_monitor_service :: proc(cache: ^Font_Cache, now_ns: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L111)
 
 Poll font metadata at a bounded cadence and debounce changes across frames.
 
@@ -3129,7 +3129,7 @@ Side effects:
 source_signature :: proc(path: string) -> Font_Source_Signature {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/watch.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/watch.odin#L36)
 
 Snapshot one source without retaining filesystem metadata past this frame.
 
@@ -3147,7 +3147,7 @@ Returns:
 Font_Codepoint_Range :: struct {first: rune, last: rune}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L102)
 
 Inclusive Unicode interval included in the JuliaMono loading policy.
 
@@ -3159,7 +3159,7 @@ Inclusive Unicode interval included in the JuliaMono loading policy.
 Font_Glyph_Page_Request :: struct {key: Font_Key, generation: u64, path: string, pixel_size: i32, glyph_ids: []u32, cancellation: Font_Prepare_Cancellation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L41)
 
 Immutable subset request whose glyph IDs are borrowed for the preparation call.
 
@@ -3171,7 +3171,7 @@ Immutable subset request whose glyph IDs are borrowed for the preparation call.
 Font_Prepare_Cancellation :: struct {user_data: rawptr, requested: Font_Prepare_Cancel_Proc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L17)
 
 Optional cooperative cancellation capability borrowed for one preparation call.
 
@@ -3183,7 +3183,7 @@ Optional cooperative cancellation capability borrowed for one preparation call.
 Font_Prepare_Layout_Result :: struct {width: i32, height: i32, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L23)
 
 Result of cancellable glyph layout before atlas allocation.
 
@@ -3195,7 +3195,7 @@ Result of cancellable glyph layout before atlas allocation.
 Font_Prepare_Request :: struct {key: Font_Key, generation: u64, path: string, pixel_size: i32, codepoints: []rune, complete_face: bool, cancellation: Font_Prepare_Cancellation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/prepare.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/prepare.odin#L30)
 
 Immutable CPU preparation request; path/codepoints are borrowed for the call/task lifetime.
 
@@ -3207,7 +3207,7 @@ Immutable CPU preparation request; path/codepoints are borrowed for the call/tas
 Font_Raster_Bitmap_Placement :: struct {line_top: f32, logical_size: f32, canonical_pixel_height: u32, canonical_ascent: f32, bitmap_offset_y: i32, raster_pixel_height: u32, raster_ascent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L207)
 
 Baseline inputs for placing bitmap coverage from a selected raster.
 
@@ -3219,7 +3219,7 @@ Baseline inputs for placing bitmap coverage from a selected raster.
 Font_Raster_Selection :: struct {slot_index: i32, slot_incarnation: u64, pixel_height: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L87)
 
 Exact raster identity selected for one complete glyph run.
 
@@ -3231,7 +3231,7 @@ Exact raster identity selected for one complete glyph run.
 Font_Resolver :: struct {user_data: rawptr, resolve: Font_Resolve_Handler, request_raster: Font_Raster_Request_Handler, resolve_glyph: Font_Resolve_Glyph_Handler, select_glyph_raster: Font_Select_Glyph_Raster_Handler, resolve_selected_glyph: Font_Resolve_Selected_Glyph_Handler, resolve_codepoint: Font_Resolve_Codepoint_Handler, shape: Font_Shape_Handler, record_shape_fallback: Font_Shape_Fallback_Handler, workspace: []Shaped_Glyph}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L193)
 
 Borrowing capability drawing to resolve semantic font keys.
 
@@ -3243,7 +3243,7 @@ Borrowing capability drawing to resolve semantic font keys.
 Font_Seed_Codepoint_Set :: struct {values: [FONT_SEED_CODEPOINT_CAPACITY]rune, count: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L108)
 
 Fixed flat rune set passed to the seed-loading path.
 
@@ -3255,7 +3255,7 @@ Fixed flat rune set passed to the seed-loading path.
 Font_Texture_Finalize_Request :: struct {identity: u64, generation: u64, completion: Font_Texture_Completion_Handler, completion_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/finalize.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/finalize.odin#L4)
 
 Font_Texture_Finalize_Request identifies one upload and optional completion owner.
 
@@ -3267,7 +3267,7 @@ Font_Texture_Finalize_Request identifies one upload and optional completion owne
 Math_Assembly_Query_Result :: struct {count: int, min_connector_overlap: i32, italic_correction: i32, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L31)
 
 Math_Assembly_Query_Result reports one bounded native assembly query outcome.
 
@@ -3279,7 +3279,7 @@ Math_Assembly_Query_Result reports one bounded native assembly query outcome.
 Math_Kern_Query_Result :: struct {count: int, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L39)
 
 Math_Kern_Query_Result reports one bounded native corner-table query outcome.
 
@@ -3291,7 +3291,7 @@ Math_Kern_Query_Result reports one bounded native corner-table query outcome.
 Math_Variant_Query_Result :: struct {count: int, extended_shape: bool, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/harfbuzz.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/harfbuzz.odin#L24)
 
 Math_Variant_Query_Result reports one bounded native variant query outcome.
 
@@ -3303,6 +3303,6 @@ Math_Variant_Query_Result reports one bounded native variant query outcome.
 Resolved_Glyph :: struct {glyph_id: u32, texture: Font_Texture, source: geometry.Rectangle, offset_x: i32, offset_y: i32, advance_x: i32, canonical_advance_x: i32, raster_pixel_height: i32, raster_ascent: f32, canonical_pixel_height: u32, canonical_raster_ascent: f32, raster_slot_index: i32, raster_slot_incarnation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/font/font.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/font.odin#L70)
 
 Borrowed display-thread glyph data normalized across seed and paged textures.

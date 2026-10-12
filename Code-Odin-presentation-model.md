@@ -2,13 +2,13 @@
 
 # Odin Package `presentation_model`
 
-Source: [`src/bridge/presentation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/presentation)
+Source: [`src/bridge/presentation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/presentation)
 
 Maximum canonical presentation source admitted by native transport.
 
 ## Source Files
 
-- [`src/bridge/presentation/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/presentation/model.odin)
+- [`src/bridge/presentation/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/presentation/model.odin)
 
 ## Constants
 
@@ -20,7 +20,7 @@ Maximum canonical presentation source admitted by native transport.
 PRESENTATION_MAX_SOURCE_BYTES :: 32 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/presentation/model.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/presentation/model.odin#L4)
 
 Maximum canonical presentation source admitted by native transport.
 
@@ -34,7 +34,7 @@ Maximum canonical presentation source admitted by native transport.
 Presentation_Mime :: enum u8 {Text_Plain, Text_Latex}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/presentation/model.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/presentation/model.odin#L7)
 
 Presentation_Mime identifies the language of canonical presentation bytes.
 
@@ -48,6 +48,6 @@ Presentation_Mime identifies the language of canonical presentation bytes.
 Presented_Text :: struct {mime: Presentation_Mime, bytes: []u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/presentation/model.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/presentation/model.odin#L13)
 
 Presented_Text borrows exact bytes from its containing producer-owned envelope.

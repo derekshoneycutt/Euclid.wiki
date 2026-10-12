@@ -2,11 +2,11 @@
 
 # Odin Package `viewpreferences`
 
-Source: [`src/view/preferences`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences)
+Source: [`src/view/preferences`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences)
 
 ## Source Files
 
-- [`src/view/preferences/settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin)
+- [`src/view/preferences/settings_save.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/preferences`](https://github.com/derekshoneycutt/Euclid/blob/
 settings_save_apply_committed_result :: proc(state: ^core.Euclid_General_State, runtime: ^preferencesmodel.Settings_Save_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L150)
 
 Publish aggregate status after a committed batch resolves covered errors.
 
@@ -30,7 +30,7 @@ Publish aggregate status after a committed batch resolves covered errors.
 settings_save_apply_failed_result :: proc(state: ^core.Euclid_General_State, runtime: ^preferencesmodel.Settings_Save_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L163)
 
 Retain and report a failed transaction before its bounded retry policy.
 
@@ -42,7 +42,7 @@ Retain and report a failed transaction before its bounded retry policy.
 settings_save_apply_result :: proc(state: ^core.Euclid_General_State, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L135)
 
 Update visible status and bounded retry state for one joined result.
 
@@ -54,7 +54,7 @@ Update visible status and bounded retry state for one joined result.
 settings_save_collection_mutation :: proc(state: ^core.Euclid_General_State, mutation: collections.Mutation) -> collections.Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L63)
 
 Accept one in-memory Favorites edit and retain it for ordered durable replay.
 
@@ -66,7 +66,7 @@ Accept one in-memory Favorites edit and retain it for ordered durable replay.
 settings_save_failure_status :: proc(failure: user_data.Store_Error_Kind, attempts: int) -> preferencesmodel.Settings_Save_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L238)
 
 Map one commit failure and attempt count to its durable UI state.
 
@@ -78,7 +78,7 @@ Map one commit failure and attempt count to its durable UI state.
 settings_save_has_pending :: proc(runtime: ^preferencesmodel.Settings_Save_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L29)
 
 Treat settings and collection edits as one outstanding persistence batch.
 
@@ -90,7 +90,7 @@ Treat settings and collection edits as one outstanding persistence batch.
 settings_save_log_failure :: proc(event: string, attempt: int, failure: user_data.Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L218)
 
 Log structured SQLite and store error details without discarding them from state.
 
@@ -102,7 +102,7 @@ Log structured SQLite and store error details without discarding them from state
 settings_save_note_edit :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L36)
 
 Record an accepted user-data edit and preserve unresolved failure context.
 
@@ -114,7 +114,7 @@ Record an accepted user-data edit and preserve unresolved failure context.
 settings_save_poll :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L107)
 
 Poll and join a completed save before its fixed payload can be reused.
 
@@ -126,7 +126,7 @@ Poll and join a completed save before its fixed payload can be reused.
 settings_save_record_event :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L337)
 
 Record an accepted task identity, batch size, and joined error or owner-execution bit.
 
@@ -138,7 +138,7 @@ Record an accepted task identity, batch size, and joined error or owner-executio
 settings_save_record_result :: proc(state: ^core.Euclid_General_State, committed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L319)
 
 Publish joined durability and executor evidence without reading a live worker payload.
 
@@ -150,7 +150,7 @@ Publish joined durability and executor evidence without reading a live worker pa
 settings_save_remember_failure :: proc(runtime: ^preferencesmodel.Settings_Save_Runtime, revision: u64, failure: user_data.Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L190)
 
 Retain only the newest unresolved transaction failure.
 
@@ -162,7 +162,7 @@ Retain only the newest unresolved transaction failure.
 settings_save_requeue :: proc(state: ^core.Euclid_General_State, failed: setting_model.Change_Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L249)
 
 Requeue failed values while newer pending edits retain precedence.
 
@@ -174,7 +174,7 @@ Requeue failed values while newer pending edits retain precedence.
 settings_save_requeue_mutations :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L92)
 
 Restore failed operations ahead of edits accepted during the worker transaction.
 
@@ -186,7 +186,7 @@ Restore failed operations ahead of edits accepted during the worker transaction.
 settings_save_resolve_failure :: proc(runtime: ^preferencesmodel.Settings_Save_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L203)
 
 Resolve an error only when a committed batch covers its failed revision.
 
@@ -198,7 +198,7 @@ Resolve an error only when a committed batch covers its failed revision.
 settings_save_service :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L264)
 
 Submit one pending batch without allowing owner-help execution of its SQLite IO.
 
@@ -210,7 +210,7 @@ Submit one pending batch without allowing owner-help execution of its SQLite IO.
 settings_save_shutdown :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L362)
 
 Join accepted saves and make a bounded final flush before pool teardown.
 
@@ -222,7 +222,7 @@ Join accepted saves and make a bounded final flush before pool teardown.
 settings_save_submit :: proc(state: ^core.Euclid_General_State, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L291)
 
 Preserve pending edits when the shared pool cannot admit save work.
 
@@ -234,6 +234,6 @@ Preserve pending edits when the shared pool cannot admit save work.
 settings_save_worker :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/preferences/settings_save.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/settings_save.odin#L18)
 
 Commit one immutable preference payload on a shared worker.

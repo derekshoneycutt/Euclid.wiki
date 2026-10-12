@@ -2,13 +2,13 @@
 
 # Odin Package `audiomodel`
 
-Source: [`src/audio/model`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/model)
+Source: [`src/audio/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/model)
 
 Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
 
 ## Source Files
 
-- [`src/audio/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/model/model.odin)
+- [`src/audio/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/model/model.odin)
 
 ## Structs
 
@@ -20,6 +20,6 @@ Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
 Chalk_Audio_Runtime :: struct {drawing_active: bool, gain: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/audio/model/model.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/model/model.odin#L4)
 
 Chalk_Audio_Runtime retains display-independent drawing-audio policy state.

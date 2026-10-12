@@ -2,12 +2,12 @@
 
 # Odin Package `viewevidence`
 
-Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence)
+Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence)
 
 ## Source Files
 
-- [`src/view/evidence/evidence_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_capture.odin)
-- [`src/view/evidence/evidence_observation.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_observation.odin)
+- [`src/view/evidence/evidence_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_capture.odin)
+- [`src/view/evidence/evidence_observation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_observation.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/8d5
 capture_evidence_checkpoint :: proc(state: ^core.Euclid_General_State) -> evidence_checkpoint.Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_capture.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_capture.odin#L99)
 
 Copy authoritative post-join Euclid state into one fixed checkpoint value.
 
@@ -31,7 +31,7 @@ Copy authoritative post-join Euclid state into one fixed checkpoint value.
 capture_evidence_point :: proc(world: ^shapemodel.Shape_World, transform_index: int, captured: ^evidence_checkpoint.Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_capture.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_capture.odin#L76)
 
 Project one dense world transform and its optional rendering state.
 
@@ -43,7 +43,7 @@ Project one dense world transform and its optional rendering state.
 observe_display_state :: proc(state: ^core.Euclid_General_State) -> observe.Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_observation.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_observation.odin#L8)
 
 Copy display-owned composition into the evidence model at an owner boundary.
 
@@ -55,7 +55,7 @@ Copy display-owned composition into the evidence model at an owner boundary.
 observe_simulation_executor :: proc(executor: ^core.Simulation_Executor) -> observe.Simulation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_observation.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_observation.odin#L36)
 
 Copy joined simulation producer rings into the evidence model.
 
@@ -67,7 +67,7 @@ Copy joined simulation producer rings into the evidence model.
 record_constraint_trace_summary :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_capture.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_capture.odin#L10)
 
 Record one post-join constraint summary for semantic trace consumers.
 
@@ -79,7 +79,7 @@ Record one post-join constraint summary for semantic trace consumers.
 record_evidence_checkpoint :: proc(state: ^core.Euclid_General_State, required: bool) -> evidence_checkpoint.Handle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/evidence/evidence_capture.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/evidence/evidence_capture.odin#L40)
 
 Capture and record one bounded canonical checkpoint after worker join.
 

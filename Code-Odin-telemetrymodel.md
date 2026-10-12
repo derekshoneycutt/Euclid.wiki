@@ -2,13 +2,13 @@
 
 # Odin Package `telemetrymodel`
 
-Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/telemetry/model)
+Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model)
 
 Runtime retains display-owned renderer observations and rolling FPS buckets.
 
 ## Source Files
 
-- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/telemetry/model/model.odin)
+- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model/model.odin)
 
 ## Structs
 
@@ -20,6 +20,6 @@ Runtime retains display-owned renderer observations and rolling FPS buckets.
 Runtime :: struct {colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, fps_avg_bucket_seconds: [60]f32, fps_avg_bucket_frames: [60]int, fps_avg_bucket_cursor: int, fps_avg_bucket_elapsed: f32, fps_avg_rolling_seconds: f32, fps_avg_rolling_frames: int, fps_avg_live: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/telemetry/model/model.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model/model.odin#L4)
 
 Runtime retains display-owned renderer observations and rolling FPS buckets.

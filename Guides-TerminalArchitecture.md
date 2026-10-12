@@ -641,7 +641,7 @@ resets managed geometry and stops tick admission before actors become quiescent.
 Terminal generation always receives a fresh runtime; drawing jobs never cross generations.
 
 The default diagonal draw has a
-[line acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/tools/scenarios/terminal-line-acceptance.jsonl).
+[line acceptance scenario](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/terminal-line-acceptance.jsonl).
 It verifies animation pause freezes job progress and captures the completed line before
 checking allocation safety and orderly shutdown.
 

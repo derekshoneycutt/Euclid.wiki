@@ -2,11 +2,11 @@
 
 # Odin Package `termhist`
 
-Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history)
+Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history)
 
 ## Source Files
 
-- [`src/terminal/history/termhist.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin)
+- [`src/terminal/history/termhist.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/
 Termhist_Font_Weight :: enum {Regular, Light, Medium, Semi_Bold, Bold, Extra_Bold, Black}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L17)
 
 Termhist_Font_Weight selects a supplied JuliaMono weight for one text run.
 
@@ -32,7 +32,7 @@ Termhist_Font_Weight selects a supplied JuliaMono weight for one text run.
 termhist_accept_current :: proc(state: ^Termhist_State, tag: int = 0, replace_latest: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L347)
 
 Accept the current line into committed history and clear the editor.
 
@@ -52,7 +52,7 @@ Returns:
 termhist_allocate_storage :: proc(state: ^Termhist_State, text_capacity, history_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L63)
 
 Allocate every slice required by one history state.
 
@@ -67,7 +67,7 @@ Returns:
 termhist_backspace :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L243)
 
 Delete the UTF-8 codepoint before the cursor.
 
@@ -85,7 +85,7 @@ Returns:
 termhist_backup_current :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L474)
 
 Preserve the current line so browsing back to history can restore it later.
 
@@ -103,7 +103,7 @@ Returns:
 termhist_clear :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L186)
 
 Clear the active line without modifying history.
 
@@ -121,7 +121,7 @@ Side effects:
 termhist_clone_text :: proc(allocator: mem.Allocator, text: string) -> (: []u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L638)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L638)
 
 Clone UTF-8 text into allocator-backed persistent storage.
 
@@ -141,7 +141,7 @@ Returns:
 termhist_content_revision :: proc(state: ^Termhist_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L172)
 
 termhist_content_revision returns the live input's monotonic content generation.
 
@@ -153,7 +153,7 @@ termhist_content_revision returns the live input's monotonic content generation.
 termhist_current_text :: proc(state: ^Termhist_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L156)
 
 Return the current editable line as a UTF-8 string view.
 
@@ -171,7 +171,7 @@ Returns:
 termhist_cursor :: proc(state: ^Termhist_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L167)
 
 Return the active UTF-8 cursor byte offset.
 
@@ -189,7 +189,7 @@ Returns:
 termhist_delete_forward :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L261)
 
 Delete the UTF-8 codepoint at the cursor.
 
@@ -207,7 +207,7 @@ Returns:
 termhist_destroy :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L135)
 
 Release all persistent storage owned by a term history state.
 
@@ -225,7 +225,7 @@ Side effects:
 termhist_end_history_browse :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L433)
 
 Return the editor to browsing mode after mutation.
 
@@ -240,7 +240,7 @@ Parameters:
 termhist_ensure_history_capacity :: proc(state: ^Termhist_State, needed: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L568)
 
 Grow the history entry slice when another committed line is appended.
 
@@ -259,7 +259,7 @@ Returns:
 termhist_ensure_u8_capacity :: proc(state: ^Termhist_State, buffer: ^[]u8, needed, copy_len: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L603)
 
 Grow a mutable UTF-8 byte buffer while preserving the requested prefix.
 
@@ -280,7 +280,7 @@ Returns:
 termhist_history_next :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L411)
 
 Step to the next committed entry or return to the preserved draft.
 
@@ -298,7 +298,7 @@ Returns:
 termhist_history_prev :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L385)
 
 Step to the previous committed entry and load it into the editor.
 
@@ -316,7 +316,7 @@ Returns:
 termhist_history_push :: proc(state: ^Termhist_State, text: string, tag: int = 0) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L450)
 
 Append a committed UTF-8 snapshot to the growing history store.
 
@@ -336,7 +336,7 @@ Returns:
 termhist_init_with_allocator :: proc(state: ^Termhist_State, initial_text_capacity, initial_history_capacity: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L96)
 
 Initialize caller-owned UTF-8 editing state with explicit storage ownership.
 
@@ -359,7 +359,7 @@ Side effects:
 termhist_insert_text :: proc(state: ^Termhist_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L201)
 
 Insert UTF-8 text at the cursor.
 
@@ -378,7 +378,7 @@ Returns:
 termhist_load_entry :: proc(state: ^Termhist_State, text: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L497)
 
 Load a UTF-8 byte slice into the live editor buffer.
 
@@ -397,7 +397,7 @@ Returns:
 termhist_move_end :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L330)
 
 Move the cursor to the end of the active line.
 
@@ -415,7 +415,7 @@ Returns:
 termhist_move_home :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L315)
 
 Move the cursor to the start of the active line.
 
@@ -433,7 +433,7 @@ Returns:
 termhist_move_left :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L279)
 
 Move the cursor one UTF-8 codepoint to the left.
 
@@ -451,7 +451,7 @@ Returns:
 termhist_move_right :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L297)
 
 Move the cursor one UTF-8 codepoint to the right.
 
@@ -469,7 +469,7 @@ Returns:
 termhist_replace_input_range :: proc(state: ^Termhist_State, start, end: int, replacement: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L220)
 
 Replace an explicit UTF-8 codepoint-aligned byte range in the live input.
 
@@ -490,7 +490,7 @@ Returns:
 termhist_replace_range :: proc(state: ^Termhist_State, start, end: int, replacement: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L522)
 
 Replace a byte range in the live line with new UTF-8 bytes.
 
@@ -511,7 +511,7 @@ Returns:
 utf8_is_continuation :: proc(b: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L699)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L699)
 
 Report whether a byte is a UTF-8 continuation byte.
 
@@ -529,7 +529,7 @@ Returns:
 utf8_next_boundary :: proc(text: []u8, index, limit: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L678)
 
 Step right to the next UTF-8 codepoint boundary.
 
@@ -549,7 +549,7 @@ Returns:
 utf8_prev_boundary :: proc(text: []u8, index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L660)
 
 Step left to the previous UTF-8 codepoint boundary.
 
@@ -570,7 +570,7 @@ Returns:
 Termhist_Entry :: struct {text: []u8, tag: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L11)
 
 Termhist_Entry stores one committed UTF-8 line snapshot.
 
@@ -586,7 +586,7 @@ Notes:
 Termhist_State :: struct {allocator: mem.Allocator, text: []u8, text_len: int, backup: []u8, backup_len: int, history: []Termhist_Entry, history_len: int, history_index: int, cursor: int, content_revision: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L42)
 
 Termhist_State stores the current editable line plus committed history.
 
@@ -603,6 +603,6 @@ Notes:
 Termhist_Text_Style :: struct {color_rgba: u32, font_weight: Termhist_Font_Weight, is_bold: bool, is_italic: bool, is_underline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/terminal/history/termhist.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L28)
 
 Termhist_Text_Style stores render style metadata for one output run.

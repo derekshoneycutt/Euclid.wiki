@@ -2,26 +2,26 @@
 
 # Odin Package `native`
 
-Source: [`src/view/native`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native)
+Source: [`src/view/native`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native)
 
 ## Source Files
 
-- [`src/view/native/color.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/color.odin)
-- [`src/view/native/draw_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin)
-- [`src/view/native/sdl_audio.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin)
-- [`src/view/native/sdl_draw_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin)
-- [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin)
-- [`src/view/native/sdl_gif_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin)
-- [`src/view/native/sdl_gif_encoder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder_test.odin)
-- [`src/view/native/sdl_icon.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_icon.odin)
-- [`src/view/native/sdl_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion.odin)
-- [`src/view/native/sdl_motion_linux.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin)
-- [`src/view/native/sdl_platform.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin)
-- [`src/view/native/sdl_platform_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin)
-- [`src/view/native/sdl_services.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin)
-- [`src/view/native/sdl_stroke_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin)
-- [`src/view/native/sdl_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin)
-- [`src/view/native/texture_operations.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin)
+- [`src/view/native/color.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/color.odin)
+- [`src/view/native/draw_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin)
+- [`src/view/native/sdl_audio.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin)
+- [`src/view/native/sdl_draw_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin)
+- [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin)
+- [`src/view/native/sdl_gif_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin)
+- [`src/view/native/sdl_gif_encoder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder_test.odin)
+- [`src/view/native/sdl_icon.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_icon.odin)
+- [`src/view/native/sdl_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion.odin)
+- [`src/view/native/sdl_motion_linux.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin)
+- [`src/view/native/sdl_platform.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin)
+- [`src/view/native/sdl_platform_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin)
+- [`src/view/native/sdl_services.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin)
+- [`src/view/native/sdl_stroke_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin)
+- [`src/view/native/sdl_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin)
+- [`src/view/native/texture_operations.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin)
 
 ## Constants
 
@@ -33,7 +33,7 @@ Source: [`src/view/native`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4
 SDL_GIO_NODELETE :: posix.RTLD_Flag_Bits(12)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L11)
 
 GObject type registration retains code pointers for the process lifetime.
 
@@ -45,7 +45,7 @@ GObject type registration retains code pointers for the process lifetime.
 Texture_Operation_Completion :: #type proc(user_data: rawptr, identity, generation: u64, succeeded: bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L28)
 
 Texture_Operation_Completion reports one exact native submission result.
 
@@ -59,7 +59,7 @@ Texture_Operation_Completion reports one exact native submission result.
 Draw_Command_Kind :: enum u8 {Batch, Tool, Dust_Instanced, Dust_Expanded}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L131)
 
 Draw_Command_Kind identifies one ordered native submission operation.
 
@@ -71,7 +71,7 @@ Draw_Command_Kind identifies one ordered native submission operation.
 Draw_Pipeline :: enum u8 {Colored, Textured}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L15)
 
 Draw_Pipeline selects one immutable native 2D graphics pipeline.
 
@@ -83,7 +83,7 @@ Draw_Pipeline selects one immutable native 2D graphics pipeline.
 Draw_Polyline_Cap :: enum u8 {Butt, Round}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L182)
 
 Draw_Polyline_Cap selects whether an open end receives a round fan.
 
@@ -95,7 +95,7 @@ Draw_Polyline_Cap selects whether an open end receives a round fan.
 Draw_Polyline_Point_Kind :: enum u8 {Ordinary, Cusp}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L170)
 
 Draw_Polyline_Point_Kind preserves semantic cusp intent through tessellation.
 
@@ -107,7 +107,7 @@ Draw_Polyline_Point_Kind preserves semantic cusp intent through tessellation.
 Draw_Polyline_Topology :: enum u8 {Open, Closed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L176)
 
 Draw_Polyline_Topology controls endpoint and closure treatment.
 
@@ -119,7 +119,7 @@ Draw_Polyline_Topology controls endpoint and closure treatment.
 Draw_Sampler :: enum u8 {Nearest, Linear}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L21)
 
 Draw_Sampler selects texture filtering without exposing native handles.
 
@@ -131,7 +131,7 @@ Draw_Sampler selects texture filtering without exposing native handles.
 Sdl_Cursor_Kind :: enum u8 {Default, Text, Resize_Ew, Resize_Ns}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L6)
 
 Sdl_Cursor_Kind identifies one retained platform cursor.
 
@@ -143,7 +143,7 @@ Sdl_Cursor_Kind identifies one retained platform cursor.
 Sdl_Frame_Result :: enum u8 {Presented, Unavailable, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L38)
 
 Sdl_Frame_Result distinguishes presentation from temporary unavailability and failure.
 
@@ -155,7 +155,7 @@ Sdl_Frame_Result distinguishes presentation from temporary unavailability and fa
 Sdl_Motion_Status :: enum u8 {Not_Queried, Supported, Unavailable, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion.odin#L6)
 
 Sdl_Motion_Status distinguishes a platform preference from absent native support.
 
@@ -167,7 +167,7 @@ Sdl_Motion_Status distinguishes a platform preference from absent native support
 Texture_Operation_Kind :: enum u8 {Create, Update, Retire}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L21)
 
 Texture_Operation_Kind identifies one ordered native texture mutation.
 
@@ -179,7 +179,7 @@ Texture_Operation_Kind identifies one ordered native texture mutation.
 Texture_Pixel_Format :: enum u8 {Gray_Alpha8, Rgb8, Rgba8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L7)
 
 Texture_Pixel_Format identifies one supported CPU upload representation.
 
@@ -193,7 +193,7 @@ Texture_Pixel_Format identifies one supported CPU upload representation.
 draw_encoder_append_custom_command :: proc(encoder: ^Draw_Encoder, kind: Draw_Command_Kind, index: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L455)
 
 draw_encoder_append_custom_command appends one owner-indexed custom draw marker.
 
@@ -205,7 +205,7 @@ draw_encoder_append_custom_command appends one owner-indexed custom draw marker.
 draw_encoder_append_stroke :: proc(encoder: ^Draw_Encoder, vertices: []Stroke_Vertex, vertex_uniforms: Stroke_Vertex_Uniforms, fragment_uniforms: Stroke_Fragment_Uniforms) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L471)
 
 draw_encoder_append_stroke atomically appends one complete triangle-list draw.
 
@@ -217,7 +217,7 @@ draw_encoder_append_stroke atomically appends one complete triangle-list draw.
 draw_encoder_batch_compatible :: proc(batch: Draw_Batch, state: Draw_State, scissor: Draw_Scissor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L413)
 
 draw_encoder_batch_compatible reports whether one state extends a batch.
 
@@ -229,7 +229,7 @@ draw_encoder_batch_compatible reports whether one state extends a batch.
 draw_encoder_begin :: proc(encoder: ^Draw_Encoder, storage: Draw_Storage, logical_extent: geometry.Vector2, physical_extent: [2]u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L324)
 
 draw_encoder_begin resets one frame over caller-owned bounded storage.
 
@@ -241,7 +241,7 @@ draw_encoder_begin resets one frame over caller-owned bounded storage.
 draw_encoder_circle :: proc(encoder: ^Draw_Encoder, center: geometry.Vector2, radius: f32, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1196)
 
 draw_encoder_circle appends one atomic filled circle.
 
@@ -253,7 +253,7 @@ draw_encoder_circle appends one atomic filled circle.
 draw_encoder_commit :: proc(encoder: ^Draw_Encoder, positions: []geometry.Vector2, relative_indices: []u32, draw_color: color.Color_RGBA8, state: Draw_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L619)
 
 draw_encoder_commit appends one complete topology or rejects it unchanged.
 
@@ -265,7 +265,7 @@ draw_encoder_commit appends one complete topology or rejects it unchanged.
 draw_encoder_commit_dust :: proc(encoder: ^Draw_Encoder, count: int, texture: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L594)
 
 draw_encoder_commit_dust atomically appends one full prepared dust prefix.
 
@@ -277,7 +277,7 @@ draw_encoder_commit_dust atomically appends one full prepared dust prefix.
 draw_encoder_commit_expanded_dust :: proc(encoder: ^Draw_Encoder, count: int, texture: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L568)
 
 draw_encoder_commit_expanded_dust admits one CPU-expanded dust command.
 
@@ -289,7 +289,7 @@ draw_encoder_commit_expanded_dust admits one CPU-expanded dust command.
 draw_encoder_commit_instanced_dust :: proc(encoder: ^Draw_Encoder, count: int, texture: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L550)
 
 draw_encoder_commit_instanced_dust admits one instance-stream command.
 
@@ -301,7 +301,7 @@ draw_encoder_commit_instanced_dust admits one instance-stream command.
 draw_encoder_commit_textured :: proc(encoder: ^Draw_Encoder, vertices: Draw_Textured_Vertices, relative_indices: []u32, draw_color: color.Color_RGBA8, binding: Draw_Texture_Binding) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L645)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L645)
 
 draw_encoder_commit_textured appends one textured topology with explicit UVs.
 
@@ -313,7 +313,7 @@ draw_encoder_commit_textured appends one textured topology with explicit UVs.
 draw_encoder_dust_color :: proc(instance: Dust_Instance) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L505)
 
 draw_encoder_dust_color converts one normalized instance tint to RGBA8.
 
@@ -325,7 +325,7 @@ draw_encoder_dust_color converts one normalized instance tint to RGBA8.
 draw_encoder_enable_dust_instancing :: proc(encoder: ^Draw_Encoder, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L355)
 
 draw_encoder_enable_dust_instancing records optional pipeline availability.
 
@@ -337,7 +337,7 @@ draw_encoder_enable_dust_instancing records optional pipeline availability.
 draw_encoder_enable_strokes :: proc(encoder: ^Draw_Encoder, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L317)
 
 draw_encoder_enable_strokes records optional pipeline availability for fallbacks.
 
@@ -349,7 +349,7 @@ draw_encoder_enable_strokes records optional pipeline availability for fallbacks
 draw_encoder_expand_dust :: proc(destination: []Draw_Vertex, instance: Dust_Instance) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L516)
 
 draw_encoder_expand_dust writes one atlas-selected textured quad.
 
@@ -361,7 +361,7 @@ draw_encoder_expand_dust writes one atlas-selected textured quad.
 draw_encoder_finish_dust :: proc(encoder: ^Draw_Encoder, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L538)
 
 draw_encoder_finish_dust publishes shared command statistics after admission.
 
@@ -373,7 +373,7 @@ draw_encoder_finish_dust publishes shared command statistics after admission.
 draw_encoder_intersect :: proc(first, second: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L363)
 
 draw_encoder_intersect returns the visible overlap of two logical clips.
 
@@ -385,7 +385,7 @@ draw_encoder_intersect returns the visible overlap of two logical clips.
 draw_encoder_line :: proc(encoder: ^Draw_Encoder, first, second: geometry.Vector2, width: f32, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L724)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L724)
 
 draw_encoder_line appends one atomic thick line with square ends.
 
@@ -397,7 +397,7 @@ draw_encoder_line appends one atomic thick line with square ends.
 draw_encoder_physical_scissor :: proc(encoder: ^Draw_Encoder) -> Draw_Scissor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L397)
 
 draw_encoder_physical_scissor converts the active clip outward to physical pixels.
 
@@ -409,7 +409,7 @@ draw_encoder_physical_scissor converts the active clip outward to physical pixel
 draw_encoder_polyline :: proc(encoder: ^Draw_Encoder, points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, style: Draw_Polyline_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1168)
 
 draw_encoder_polyline appends one atomic topology-aware colored stroke.
 
@@ -421,7 +421,7 @@ draw_encoder_polyline appends one atomic topology-aware colored stroke.
 draw_encoder_pop_scissor :: proc(encoder: ^Draw_Encoder) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L387)
 
 draw_encoder_pop_scissor restores the previous logical clip.
 
@@ -433,7 +433,7 @@ draw_encoder_pop_scissor restores the previous logical clip.
 draw_encoder_prepare :: proc(encoder: ^Draw_Encoder, vertex_count, index_count: int, state: Draw_State) -> (: ^Draw_Batch, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L420)
 
 draw_encoder_prepare reserves one atomic primitive and its compatible batch.
 
@@ -445,7 +445,7 @@ draw_encoder_prepare reserves one atomic primitive and its compatible batch.
 draw_encoder_push_scissor :: proc(encoder: ^Draw_Encoder, rectangle: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L373)
 
 draw_encoder_push_scissor intersects and pushes one logical clip.
 
@@ -457,7 +457,7 @@ draw_encoder_push_scissor intersects and pushes one logical clip.
 draw_encoder_record_curve_reduction :: proc(encoder: ^Draw_Encoder, candidate_count, retained_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L307)
 
 draw_encoder_record_curve_reduction accumulates bounded projected point counts.
 
@@ -469,7 +469,7 @@ draw_encoder_record_curve_reduction accumulates bounded projected point counts.
 draw_encoder_rectangle :: proc(encoder: ^Draw_Encoder, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L686)
 
 draw_encoder_rectangle appends one atomic colored rectangle.
 
@@ -481,7 +481,7 @@ draw_encoder_rectangle appends one atomic colored rectangle.
 draw_encoder_rectangle_outline :: proc(encoder: ^Draw_Encoder, rectangle: geometry.Rectangle, thickness: f32, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L705)
 
 draw_encoder_rectangle_outline appends one atomic inset rectangle border.
 
@@ -493,7 +493,7 @@ draw_encoder_rectangle_outline appends one atomic inset rectangle border.
 draw_encoder_ring :: proc(encoder: ^Draw_Encoder, center: geometry.Vector2, inner_radius, outer_radius: f32, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1219)
 
 draw_encoder_ring appends one atomic ring between positive ordered radii.
 
@@ -505,7 +505,7 @@ draw_encoder_ring appends one atomic ring between positive ordered radii.
 draw_encoder_texture_quad :: proc(encoder: ^Draw_Encoder, rectangle: geometry.Rectangle, uv_rectangle: geometry.Rectangle, tint: color.Color_RGBA8, binding: Draw_Texture_Binding) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1246)
 
 draw_encoder_texture_quad appends one atomic tinted textured rectangle.
 
@@ -517,7 +517,7 @@ draw_encoder_texture_quad appends one atomic tinted textured rectangle.
 draw_encoder_triangle :: proc(encoder: ^Draw_Encoder, first, second, third: geometry.Vector2, draw_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L675)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L675)
 
 draw_encoder_triangle appends one atomic colored triangle.
 
@@ -529,7 +529,7 @@ draw_encoder_triangle appends one atomic colored triangle.
 draw_polyline_compact_summary :: proc(points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, topology: Draw_Polyline_Topology) -> (: Draw_Polyline_Summary, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L842)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L842)
 
 draw_polyline_compact_summary validates and counts retained points.
 
@@ -541,7 +541,7 @@ draw_polyline_compact_summary validates and counts retained points.
 draw_polyline_count_join :: proc(summary: ^Draw_Polyline_Summary, previous, current, next: Draw_Polyline_Group, miter_limit: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L895)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L895)
 
 draw_polyline_count_join adds one classified node to an exact summary.
 
@@ -553,7 +553,7 @@ draw_polyline_count_join adds one classified node to an exact summary.
 draw_polyline_distance_squared :: proc(first, second: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L751)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L751)
 
 draw_polyline_distance_squared returns squared projected separation.
 
@@ -565,7 +565,7 @@ draw_polyline_distance_squared returns squared projected separation.
 draw_polyline_emit_bevel :: proc(builder: ^Draw_Polyline_Builder, point, incoming, outgoing: geometry.Vector2, radius: f32) -> Draw_Polyline_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1035)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1035)
 
 draw_polyline_emit_bevel appends separate outside corners and one filled wedge.
 
@@ -577,7 +577,7 @@ draw_polyline_emit_bevel appends separate outside corners and one filled wedge.
 draw_polyline_emit_body :: proc(builder: ^Draw_Polyline_Builder, first, second: Draw_Polyline_Pair) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L974)
 
 draw_polyline_emit_body joins two boundary pairs without overlap.
 
@@ -589,7 +589,7 @@ draw_polyline_emit_body joins two boundary pairs without overlap.
 draw_polyline_emit_closed :: proc(builder: ^Draw_Polyline_Builder, points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, summary: Draw_Polyline_Summary, style: Draw_Polyline_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1144)
 
 draw_polyline_emit_closed writes one preflighted wrapped stroke.
 
@@ -601,7 +601,7 @@ draw_polyline_emit_closed writes one preflighted wrapped stroke.
 draw_polyline_emit_cusp :: proc(builder: ^Draw_Polyline_Builder, point, incoming, outgoing: geometry.Vector2, radius: f32) -> Draw_Polyline_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1070)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1070)
 
 draw_polyline_emit_cusp terminates both branches and adds one outward fan.
 
@@ -613,7 +613,7 @@ draw_polyline_emit_cusp terminates both branches and adds one outward fan.
 draw_polyline_emit_endpoint :: proc(builder: ^Draw_Polyline_Builder, point, tangent: geometry.Vector2, style: Draw_Polyline_Style, start: bool) -> Draw_Polyline_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L997)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L997)
 
 draw_polyline_emit_endpoint appends one butt pair and optional round fan.
 
@@ -625,7 +625,7 @@ draw_polyline_emit_endpoint appends one butt pair and optional round fan.
 draw_polyline_emit_fan :: proc(builder: ^Draw_Polyline_Builder, center, outward: geometry.Vector2, radius: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L981)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L981)
 
 draw_polyline_emit_fan appends one outward semicircle without body overlap.
 
@@ -637,7 +637,7 @@ draw_polyline_emit_fan appends one outward semicircle without body overlap.
 draw_polyline_emit_join :: proc(builder: ^Draw_Polyline_Builder, previous, current, next: Draw_Polyline_Group, style: Draw_Polyline_Style) -> Draw_Polyline_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1089)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1089)
 
 draw_polyline_emit_join appends one classified interior topology.
 
@@ -649,7 +649,7 @@ draw_polyline_emit_join appends one classified interior topology.
 draw_polyline_emit_miter :: proc(builder: ^Draw_Polyline_Builder, point, incoming, outgoing: geometry.Vector2, radius: f32) -> Draw_Polyline_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1017)
 
 draw_polyline_emit_miter appends one shared offset-line intersection pair.
 
@@ -661,7 +661,7 @@ draw_polyline_emit_miter appends one shared offset-line intersection pair.
 draw_polyline_emit_open :: proc(builder: ^Draw_Polyline_Builder, points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, summary: Draw_Polyline_Summary, style: Draw_Polyline_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1120)
 
 draw_polyline_emit_open writes one preflighted open stroke.
 
@@ -673,7 +673,7 @@ draw_polyline_emit_open writes one preflighted open stroke.
 draw_polyline_emit_pair :: proc(builder: ^Draw_Polyline_Builder, point, normal: geometry.Vector2, radius: f32) -> Draw_Polyline_Pair {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L966)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L966)
 
 draw_polyline_emit_pair appends one left/right stroke boundary pair.
 
@@ -685,7 +685,7 @@ draw_polyline_emit_pair appends one left/right stroke boundary pair.
 draw_polyline_emit_triangle :: proc(builder: ^Draw_Polyline_Builder, first, second, third: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L956)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L956)
 
 draw_polyline_emit_triangle appends one preflighted relative triangle.
 
@@ -697,7 +697,7 @@ draw_polyline_emit_triangle appends one preflighted relative triangle.
 draw_polyline_emit_vertex :: proc(builder: ^Draw_Polyline_Builder, point: geometry.Vector2) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L946)
 
 draw_polyline_emit_vertex appends one preflighted relative vertex.
 
@@ -709,7 +709,7 @@ draw_polyline_emit_vertex appends one preflighted relative vertex.
 draw_polyline_endpoint_cost :: proc(cap: Draw_Polyline_Cap) -> (vertices, indices: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L833)
 
 draw_polyline_endpoint_cost returns exact pair and optional fan counts.
 
@@ -721,7 +721,7 @@ draw_polyline_endpoint_cost returns exact pair and optional fan counts.
 draw_polyline_finish :: proc(builder: ^Draw_Polyline_Builder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L1110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L1110)
 
 draw_polyline_finish publishes one fully written preflighted primitive.
 
@@ -733,7 +733,7 @@ draw_polyline_finish publishes one fully written preflighted primitive.
 draw_polyline_finite_point :: proc(point: geometry.Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L745)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L745)
 
 draw_polyline_finite_point reports whether one projected point is usable.
 
@@ -745,7 +745,7 @@ draw_polyline_finite_point reports whether one projected point is usable.
 draw_polyline_join :: proc(previous, current, next: geometry.Vector2, kind: Draw_Polyline_Point_Kind, miter_limit: f32) -> Draw_Polyline_Join {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L795)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L795)
 
 draw_polyline_join classifies one ordinary or semantic interior point.
 
@@ -757,7 +757,7 @@ draw_polyline_join classifies one ordinary or semantic interior point.
 draw_polyline_join_cost :: proc(join: Draw_Polyline_Join) -> (vertices, indices: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L819)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L819)
 
 draw_polyline_join_cost returns exact local geometry counts.
 
@@ -769,7 +769,7 @@ draw_polyline_join_cost returns exact local geometry counts.
 draw_polyline_kind_at :: proc(kinds: []Draw_Polyline_Point_Kind, index: int) -> Draw_Polyline_Point_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L766)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L766)
 
 draw_polyline_kind_at reads an optional parallel semantic-kind stream.
 
@@ -781,7 +781,7 @@ draw_polyline_kind_at reads an optional parallel semantic-kind stream.
 draw_polyline_last_group :: proc(points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, raw_end: int) -> Draw_Polyline_Group {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L882)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L882)
 
 draw_polyline_last_group returns the final compacted point in a range.
 
@@ -793,7 +793,7 @@ draw_polyline_last_group returns the final compacted point in a range.
 draw_polyline_next_group :: proc(points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, raw_start, raw_end: int) -> (: Draw_Polyline_Group, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L775)
 
 draw_polyline_next_group compacts one consecutive projected-point cluster.
 
@@ -805,7 +805,7 @@ draw_polyline_next_group compacts one consecutive projected-point cluster.
 draw_polyline_preflight :: proc(points: []geometry.Vector2, kinds: []Draw_Polyline_Point_Kind, style: Draw_Polyline_Style) -> (: Draw_Polyline_Summary, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L913)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L913)
 
 draw_polyline_preflight computes exact topology cost before encoder mutation.
 
@@ -817,7 +817,7 @@ draw_polyline_preflight computes exact topology cost before encoder mutation.
 draw_polyline_unit :: proc(first, second: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L758)
 
 draw_polyline_unit returns the direction of one validated edge.
 
@@ -829,7 +829,7 @@ draw_polyline_unit returns the direction of one validated edge.
 draw_polyline_valid_style :: proc(style: Draw_Polyline_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L906)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L906)
 
 draw_polyline_valid_style rejects nonfinite or geometrically invalid policy.
 
@@ -841,7 +841,7 @@ draw_polyline_valid_style rejects nonfinite or geometrically invalid policy.
 gif_encoder_test_decode :: proc(path: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder_test.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder_test.odin#L23)
 
 gif_encoder_test_decode verifies dimensions and delays from one encoded stream.
 
@@ -853,7 +853,7 @@ gif_encoder_test_decode verifies dimensions and delays from one encoded stream.
 gif_encoder_test_path :: proc(filename: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder_test.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder_test.odin#L12)
 
 gif_encoder_test_path creates one allocator-owned temporary GIF path.
 
@@ -865,7 +865,7 @@ gif_encoder_test_path creates one allocator-owned temporary GIF path.
 sampled_texture_is_valid :: proc(texture: Sampled_Texture) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L73)
 
 sampled_texture_is_valid reports whether one complete texture is drawable.
 
@@ -877,7 +877,7 @@ sampled_texture_is_valid reports whether one complete texture is drawable.
 sdl_application_coordinate :: proc(coordinate, content_scale: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L201)
 
 sdl_application_coordinate converts native window coordinates to content units.
 
@@ -889,7 +889,7 @@ sdl_application_coordinate converts native window coordinates to content units.
 sdl_application_extent :: proc(pixel_extent: int, display_scale: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L196)
 
 sdl_application_extent converts physical pixels to readable content units.
 
@@ -901,7 +901,7 @@ sdl_application_extent converts physical pixels to readable content units.
 sdl_capture_complete :: proc(completion: Sdl_Capture_Completion, operations: Sdl_Capture_Completion_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L493)
 
 sdl_capture_complete normalizes one submitted download and releases completion state.
 
@@ -913,7 +913,7 @@ sdl_capture_complete normalizes one submitted download and releases completion s
 sdl_capture_completion_releases_after_map_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L272)
 
 Verify map failure releases the fence without unmapping absent storage.
 
@@ -925,7 +925,7 @@ Verify map failure releases the fence without unmapping absent storage.
 sdl_capture_completion_releases_after_wait_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L257)
 
 Verify wait failure releases the fence without mapping the transfer.
 
@@ -937,7 +937,7 @@ Verify wait failure releases the fence without mapping the transfer.
 sdl_capture_completion_unmaps_and_releases_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L287)
 
 Verify successful completion unmaps and releases exactly once.
 
@@ -949,7 +949,7 @@ Verify successful completion unmaps and releases exactly once.
 sdl_capture_copy_rgba8 :: proc(destination: []u8, source: rawptr, width, height, source_pitch: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L446)
 
 sdl_capture_copy_rgba8 normalizes padded top-left rows into tight storage.
 
@@ -961,7 +961,7 @@ sdl_capture_copy_rgba8 normalizes padded top-left rows into tight storage.
 sdl_capture_copy_rgba8_removes_row_padding :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L239)
 
 Verify padded transfer rows normalize to tight top-left RGBA8 storage.
 
@@ -973,7 +973,7 @@ Verify padded transfer rows normalize to tight top-left RGBA8 storage.
 sdl_capture_map :: proc(_: rawptr, device: ^sdl.GPUDevice, transfer: ^sdl.GPUTransferBuffer) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L474)
 
 sdl_capture_map maps one completed download transfer through SDL.
 
@@ -985,7 +985,7 @@ sdl_capture_map maps one completed download transfer through SDL.
 sdl_capture_png_preserves_padded_rgba_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L303)
 
 Verify SDL core persists padded RGBA rows without changing pixel channels.
 
@@ -997,7 +997,7 @@ Verify SDL core persists padded RGBA rows without changing pixel channels.
 sdl_capture_png_reports_validation_and_persistence_failures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L337)
 
 Verify PNG persistence rejects invalid geometry and failed destinations.
 
@@ -1009,7 +1009,7 @@ Verify PNG persistence rejects invalid geometry and failed destinations.
 sdl_capture_release_fence :: proc(_: rawptr, device: ^sdl.GPUDevice, fence: ^sdl.GPUFence) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L487)
 
 sdl_capture_release_fence releases one submitted capture fence through SDL.
 
@@ -1021,7 +1021,7 @@ sdl_capture_release_fence releases one submitted capture fence through SDL.
 sdl_capture_submit_scene :: proc(platform: ^Sdl_Platform, transfer: ^sdl.GPUTransferBuffer, layout: Sdl_Capture_Transfer_Layout) -> ^sdl.GPUFence {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L525)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L525)
 
 sdl_capture_submit_scene records and submits one owned-target download.
 
@@ -1033,7 +1033,7 @@ sdl_capture_submit_scene records and submits one owned-target download.
 sdl_capture_test_map :: proc(user_data: rawptr, _: ^sdl.GPUDevice, _: ^sdl.GPUTransferBuffer) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L192)
 
 sdl_capture_test_map records one injected transfer map.
 
@@ -1045,7 +1045,7 @@ sdl_capture_test_map records one injected transfer map.
 sdl_capture_test_operations :: proc(state: ^Sdl_Capture_Completion_Test_State) -> Sdl_Capture_Completion_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L215)
 
 sdl_capture_test_operations builds deterministic completion operations.
 
@@ -1057,7 +1057,7 @@ sdl_capture_test_operations builds deterministic completion operations.
 sdl_capture_test_release :: proc(user_data: rawptr, _: ^sdl.GPUDevice, _: ^sdl.GPUFence) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L208)
 
 sdl_capture_test_release records one injected fence release.
 
@@ -1069,7 +1069,7 @@ sdl_capture_test_release records one injected fence release.
 sdl_capture_test_unmap :: proc(user_data: rawptr, _: ^sdl.GPUDevice, _: ^sdl.GPUTransferBuffer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L201)
 
 sdl_capture_test_unmap records one injected transfer unmap.
 
@@ -1081,7 +1081,7 @@ sdl_capture_test_unmap records one injected transfer unmap.
 sdl_capture_test_wait :: proc(user_data: rawptr, _: ^sdl.GPUDevice, _: ^sdl.GPUFence) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L184)
 
 sdl_capture_test_wait records one injected fence wait.
 
@@ -1093,7 +1093,7 @@ sdl_capture_test_wait records one injected fence wait.
 sdl_capture_transfer_layout :: proc(width, height: u32) -> Sdl_Capture_Transfer_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L426)
 
 sdl_capture_transfer_layout resolves one backend-friendly RGBA8 download layout.
 
@@ -1105,7 +1105,7 @@ sdl_capture_transfer_layout resolves one backend-friendly RGBA8 download layout.
 sdl_capture_transfer_layout_aligns_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L228)
 
 Verify capture transfer rows use the documented backend-friendly alignment.
 
@@ -1117,7 +1117,7 @@ Verify capture transfer rows use the documented backend-friendly alignment.
 sdl_capture_unmap :: proc(_: rawptr, device: ^sdl.GPUDevice, transfer: ^sdl.GPUTransferBuffer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L481)
 
 sdl_capture_unmap unmaps one completed download transfer through SDL.
 
@@ -1129,7 +1129,7 @@ sdl_capture_unmap unmaps one completed download transfer through SDL.
 sdl_capture_wait :: proc(_: rawptr, device: ^sdl.GPUDevice, fence: ^sdl.GPUFence) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L467)
 
 sdl_capture_wait waits for one submitted capture fence through SDL.
 
@@ -1141,7 +1141,7 @@ sdl_capture_wait waits for one submitted capture fence through SDL.
 sdl_chalk_audio_create :: proc(runtime: ^Sdl_Chalk_Audio_Runtime, texture_path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L73)
 
 Load one seamless WAV and admit a paused callback-free playback stream.
 
@@ -1153,7 +1153,7 @@ Load one seamless WAV and admit a paused callback-free playback stream.
 sdl_chalk_audio_destroy :: proc(runtime: ^Sdl_Chalk_Audio_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L56)
 
 Release a complete or partially admitted drawing-audio runtime.
 
@@ -1165,7 +1165,7 @@ Release a complete or partially admitted drawing-audio runtime.
 sdl_chalk_audio_queue_target :: proc(spec: sdl.AudioSpec) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L26)
 
 Return the low-latency queue watermark for one source format.
 
@@ -1177,7 +1177,7 @@ Return the low-latency queue watermark for one source format.
 sdl_chalk_audio_refill :: proc(runtime: ^Sdl_Chalk_Audio_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L32)
 
 Queue authored samples until the stream reaches its low-latency watermark.
 
@@ -1189,7 +1189,7 @@ Queue authored samples until the stream reaches its low-latency watermark.
 sdl_chalk_audio_update :: proc(native_runtime: ^Sdl_Chalk_Audio_Runtime, policy: ^audio.Chalk_Audio_Runtime, enabled, paused: bool, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L112)
 
 Service queueing and apply the display-independent policy envelope.
 
@@ -1201,7 +1201,7 @@ Service queueing and apply the display-independent policy envelope.
 sdl_content_scale :: proc(display_scale, pixel_density: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L188)
 
 sdl_content_scale separates platform content scaling from pixel density.
 
@@ -1213,7 +1213,7 @@ sdl_content_scale separates platform content scaling from pixel density.
 sdl_delay_until_rate :: proc(started_at: u64, frames_per_second: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L34)
 
 sdl_delay_until_rate sleeps for the remainder of one requested frame interval.
 
@@ -1225,7 +1225,7 @@ sdl_delay_until_rate sleeps for the remainder of one requested frame interval.
 sdl_draw_accumulate_high_waters :: proc(statistics: ^Sdl_Draw_Runtime_Statistics, frame: Sdl_Draw_Frame_Statistics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L563)
 
 sdl_draw_accumulate_high_waters updates observed bounded-storage peaks.
 
@@ -1237,7 +1237,7 @@ sdl_draw_accumulate_high_waters updates observed bounded-storage peaks.
 sdl_draw_accumulate_statistics :: proc(statistics: ^Sdl_Draw_Runtime_Statistics, frame: Sdl_Draw_Frame_Statistics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L590)
 
 sdl_draw_accumulate_statistics adds one frame and updates capacity high waters.
 
@@ -1249,7 +1249,7 @@ sdl_draw_accumulate_statistics adds one frame and updates capacity high waters.
 sdl_draw_accumulate_totals :: proc(statistics: ^Sdl_Draw_Runtime_Statistics, frame: Sdl_Draw_Frame_Statistics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L537)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L537)
 
 sdl_draw_accumulate_totals adds one submitted frame to lifetime totals.
 
@@ -1261,7 +1261,7 @@ sdl_draw_accumulate_totals adds one submitted frame to lifetime totals.
 sdl_draw_batch_command_valid :: proc(encoder: ^Draw_Encoder, command: Draw_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L473)
 
 sdl_draw_batch_command_valid checks one ordinary indexed draw reference.
 
@@ -1273,7 +1273,7 @@ sdl_draw_batch_command_valid checks one ordinary indexed draw reference.
 sdl_draw_bind_2d_buffers :: proc(runtime: ^Sdl_Draw_Runtime, pass: ^sdl.GPURenderPass) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L860)
 
 sdl_draw_bind_2d_buffers restores the core vertex and index bindings.
 
@@ -1285,7 +1285,7 @@ sdl_draw_bind_2d_buffers restores the core vertex and index bindings.
 sdl_draw_command_valid :: proc(encoder: ^Draw_Encoder, command: Draw_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L515)
 
 sdl_draw_command_valid dispatches validation by encoded command family.
 
@@ -1297,7 +1297,7 @@ sdl_draw_command_valid dispatches validation by encoded command family.
 sdl_draw_commit_texture_operations :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L799)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L799)
 
 sdl_draw_commit_texture_operations retires queued resources after submission.
 
@@ -1309,7 +1309,7 @@ sdl_draw_commit_texture_operations retires queued resources after submission.
 sdl_draw_discard_texture_operations :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L790)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L790)
 
 sdl_draw_discard_texture_operations rolls back queued candidate ownership.
 
@@ -1321,7 +1321,7 @@ sdl_draw_discard_texture_operations rolls back queued candidate ownership.
 sdl_draw_encoder_commands_valid :: proc(encoder: ^Draw_Encoder) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L527)
 
 sdl_draw_encoder_commands_valid rejects incomplete or unsupported command state.
 
@@ -1333,7 +1333,7 @@ sdl_draw_encoder_commands_valid rejects incomplete or unsupported command state.
 sdl_draw_expanded_dust_command_valid :: proc(encoder: ^Draw_Encoder, command: Draw_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L504)
 
 sdl_draw_expanded_dust_command_valid checks one expanded vertex prefix.
 
@@ -1345,7 +1345,7 @@ sdl_draw_expanded_dust_command_valid checks one expanded vertex prefix.
 sdl_draw_finish_texture_operations :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L773)
 
 sdl_draw_finish_texture_operations reports outcomes and releases owned resources.
 
@@ -1357,7 +1357,7 @@ sdl_draw_finish_texture_operations reports outcomes and releases owned resources
 sdl_draw_instanced_dust_command_valid :: proc(encoder: ^Draw_Encoder, command: Draw_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L494)
 
 sdl_draw_instanced_dust_command_valid checks one instance prefix.
 
@@ -1369,7 +1369,7 @@ sdl_draw_instanced_dust_command_valid checks one instance prefix.
 sdl_draw_issue_buffer_uploads :: proc(runtime: ^Sdl_Draw_Runtime, copy_pass: ^sdl.GPUCopyPass, vertex_bytes, index_bytes: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L656)
 
 Issue the already staged vertex and index transfers for one frame.
 
@@ -1381,7 +1381,7 @@ Issue the already staged vertex and index transfers for one frame.
 sdl_draw_normalize_textures :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L704)
 
 sdl_draw_normalize_textures writes queued source pixels into upload storage.
 
@@ -1393,7 +1393,7 @@ sdl_draw_normalize_textures writes queued source pixels into upload storage.
 sdl_draw_pipeline_binding_count :: proc(encoder: ^Draw_Encoder) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L972)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L972)
 
 sdl_draw_pipeline_binding_count counts ordered native state transitions.
 
@@ -1405,7 +1405,7 @@ sdl_draw_pipeline_binding_count counts ordered native state transitions.
 sdl_draw_pipeline_create :: proc(device: ^sdl.GPUDevice, vertex_path, fragment_path: string, textured: bool, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUGraphicsPipeline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L244)
 
 sdl_draw_pipeline_create creates one straight-alpha 2D graphics pipeline.
 
@@ -1417,7 +1417,7 @@ sdl_draw_pipeline_create creates one straight-alpha 2D graphics pipeline.
 sdl_draw_pipeline_create_from_shaders :: proc(device: ^sdl.GPUDevice, vertex_shader, fragment_shader: ^sdl.GPUShader, textured: bool, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUGraphicsPipeline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L288)
 
 sdl_draw_pipeline_create_from_shaders binds the fixed Draw_Vertex ABI.
 
@@ -1429,7 +1429,7 @@ sdl_draw_pipeline_create_from_shaders binds the fixed Draw_Vertex ABI.
 sdl_draw_prepare_submission :: proc(platform: ^Sdl_Platform, runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, submission: Sdl_Draw_Submission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L955)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L955)
 
 sdl_draw_prepare_submission uploads and records one scene command stream.
 
@@ -1441,7 +1441,7 @@ sdl_draw_prepare_submission uploads and records one scene command stream.
 sdl_draw_push_2d_uniform :: proc(command_buffer: ^sdl.GPUCommandBuffer, encoder: ^Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L851)
 
 sdl_draw_push_2d_uniform restores the viewport cbuffer after a custom draw.
 
@@ -1453,7 +1453,7 @@ sdl_draw_push_2d_uniform restores the viewport cbuffer after a custom draw.
 sdl_draw_record_batch :: proc(runtime: ^Sdl_Draw_Runtime, pass: ^sdl.GPURenderPass, batch: Draw_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L829)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L829)
 
 sdl_draw_record_batch binds one compatible state interval and draws it.
 
@@ -1465,7 +1465,7 @@ sdl_draw_record_batch binds one compatible state interval and draws it.
 sdl_draw_record_batch_command :: proc(ctx: Sdl_Draw_Record_Context, state: ^Sdl_Draw_Command_State, command: Draw_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L869)
 
 sdl_draw_record_batch_command restores core state and records one batch.
 
@@ -1477,7 +1477,7 @@ sdl_draw_record_batch_command restores core state and records one batch.
 sdl_draw_record_commands :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, command_buffer: ^sdl.GPUCommandBuffer, pass: ^sdl.GPURenderPass) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L912)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L912)
 
 sdl_draw_record_commands records every ordered operation inside one pass.
 
@@ -1489,7 +1489,7 @@ sdl_draw_record_commands records every ordered operation inside one pass.
 sdl_draw_record_expanded_dust_command :: proc(ctx: Sdl_Draw_Record_Context, state: ^Sdl_Draw_Command_State, command: Draw_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L901)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L901)
 
 sdl_draw_record_expanded_dust_command records one fallback dust draw.
 
@@ -1501,7 +1501,7 @@ sdl_draw_record_expanded_dust_command records one fallback dust draw.
 sdl_draw_record_scene :: proc(platform: ^Sdl_Platform, runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, command_buffer: ^sdl.GPUCommandBuffer, clear_color: sdl.FColor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L933)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L933)
 
 sdl_draw_record_scene clears and records the ordered native command stream.
 
@@ -1513,7 +1513,7 @@ sdl_draw_record_scene clears and records the ordered native command stream.
 sdl_draw_record_statistics :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, pipeline_bindings, vertex_bytes, index_bytes: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L619)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L619)
 
 sdl_draw_record_statistics publishes one successful submission observation.
 
@@ -1525,7 +1525,7 @@ sdl_draw_record_statistics publishes one successful submission observation.
 sdl_draw_record_texture_uploads :: proc(runtime: ^Sdl_Draw_Runtime, command_buffer: ^sdl.GPUCommandBuffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L733)
 
 sdl_draw_record_texture_uploads records normalized texture copies in order.
 
@@ -1537,7 +1537,7 @@ sdl_draw_record_texture_uploads records normalized texture copies in order.
 sdl_draw_record_tool_command :: proc(ctx: Sdl_Draw_Record_Context, state: ^Sdl_Draw_Command_State, command: Draw_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L890)
 
 sdl_draw_record_tool_command records one custom stroke draw.
 
@@ -1549,7 +1549,7 @@ sdl_draw_record_tool_command records one custom stroke draw.
 sdl_draw_runtime_allocate_core_storage :: proc(runtime: ^Sdl_Draw_Runtime, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L331)
 
 sdl_draw_runtime_allocate_core_storage admits the ordinary command streams.
 
@@ -1561,7 +1561,7 @@ sdl_draw_runtime_allocate_core_storage admits the ordinary command streams.
 sdl_draw_runtime_allocate_custom_storage :: proc(runtime: ^Sdl_Draw_Runtime, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L345)
 
 sdl_draw_runtime_allocate_custom_storage admits optional draw streams.
 
@@ -1573,7 +1573,7 @@ sdl_draw_runtime_allocate_custom_storage admits optional draw streams.
 sdl_draw_runtime_allocate_storage :: proc(runtime: ^Sdl_Draw_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L376)
 
 sdl_draw_runtime_allocate_storage admits fixed arena-backed CPU staging.
 
@@ -1585,7 +1585,7 @@ sdl_draw_runtime_allocate_storage admits fixed arena-backed CPU staging.
 sdl_draw_runtime_create :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, paths: Sdl_Draw_Shader_Paths, sample_count: sdl.GPUSampleCount) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L416)
 
 sdl_draw_runtime_create admits a complete renderer candidate transactionally.
 
@@ -1597,7 +1597,7 @@ sdl_draw_runtime_create admits a complete renderer candidate transactionally.
 sdl_draw_runtime_create_gpu_resources :: proc(candidate: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, paths: Sdl_Draw_Shader_Paths, sample_count: sdl.GPUSampleCount) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L390)
 
 Create all GPU resources for one not-yet-published draw runtime candidate.
 
@@ -1609,7 +1609,7 @@ Create all GPU resources for one not-yet-published draw runtime candidate.
 sdl_draw_runtime_destroy :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L211)
 
 sdl_draw_runtime_destroy releases all display-owned draw resources.
 
@@ -1621,7 +1621,7 @@ sdl_draw_runtime_destroy releases all display-owned draw resources.
 sdl_draw_runtime_release_buffers :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L160)
 
 sdl_draw_runtime_release_buffers releases core transfer and data buffers.
 
@@ -1633,7 +1633,7 @@ sdl_draw_runtime_release_buffers releases core transfer and data buffers.
 sdl_draw_runtime_release_core_state :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L177)
 
 sdl_draw_runtime_release_core_state releases samplers and 2D pipelines.
 
@@ -1645,7 +1645,7 @@ sdl_draw_runtime_release_core_state releases samplers and 2D pipelines.
 sdl_draw_runtime_release_gpu :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L194)
 
 sdl_draw_runtime_release_gpu releases admitted GPU members in reverse order.
 
@@ -1657,7 +1657,7 @@ sdl_draw_runtime_release_gpu releases admitted GPU members in reverse order.
 sdl_draw_sampler_create :: proc(device: ^sdl.GPUDevice, filter: sdl.GPUFilter) -> ^sdl.GPUSampler {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L318)
 
 sdl_draw_sampler_create creates one clamped nearest or linear sampler.
 
@@ -1669,7 +1669,7 @@ sdl_draw_sampler_create creates one clamped nearest or linear sampler.
 sdl_draw_shader_create :: proc(device: ^sdl.GPUDevice, path: string, stage: sdl.GPUShaderStage, sampler_count, uniform_count: u32) -> ^sdl.GPUShader {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L225)
 
 sdl_draw_shader_create loads one packaged native shader for immediate admission.
 
@@ -1681,7 +1681,7 @@ sdl_draw_shader_create loads one packaged native shader for immediate admission.
 sdl_draw_submit :: proc(platform: ^Sdl_Platform, runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, submission: Sdl_Draw_Submission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L992)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L992)
 
 sdl_draw_submit uploads, renders, blits, and submits one eligible frame.
 
@@ -1693,7 +1693,7 @@ sdl_draw_submit uploads, renders, blits, and submits one eligible frame.
 sdl_draw_submit_texture_operations :: proc(platform: ^Sdl_Platform, runtime: ^Sdl_Draw_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L805)
 
 sdl_draw_submit_texture_operations completes startup-only uploads synchronously.
 
@@ -1705,7 +1705,7 @@ sdl_draw_submit_texture_operations completes startup-only uploads synchronously.
 sdl_draw_tool_command_valid :: proc(encoder: ^Draw_Encoder, command: Draw_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L483)
 
 sdl_draw_tool_command_valid checks one stroke-stream draw reference.
 
@@ -1717,7 +1717,7 @@ sdl_draw_tool_command_valid checks one stroke-stream draw reference.
 sdl_draw_upload :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, device: ^sdl.GPUDevice, command_buffer: ^sdl.GPUCommandBuffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L673)
 
 sdl_draw_upload records cycled vertex and index uploads for one frame.
 
@@ -1729,7 +1729,7 @@ sdl_draw_upload records cycled vertex and index uploads for one frame.
 sdl_draw_upload_statistics :: proc(encoder: ^Draw_Encoder) -> Sdl_Draw_Upload_Statistics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L598)
 
 sdl_draw_upload_statistics calculates custom-stream upload counts and bytes.
 
@@ -1741,7 +1741,7 @@ sdl_draw_upload_statistics calculates custom-stream upload counts and bytes.
 sdl_draw_upload_textures :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, command_buffer: ^sdl.GPUCommandBuffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L765)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L765)
 
 sdl_draw_upload_textures normalizes and records queued texture copies.
 
@@ -1753,7 +1753,7 @@ sdl_draw_upload_textures normalizes and records queued texture copies.
 sdl_draw_vertex_input :: proc(textured: bool) -> Sdl_Draw_Vertex_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L268)
 
 sdl_draw_vertex_input describes the fixed Draw_Vertex ABI.
 
@@ -1765,7 +1765,7 @@ sdl_draw_vertex_input describes the fixed Draw_Vertex ABI.
 sdl_dust_pipeline_create :: proc(device: ^sdl.GPUDevice, paths: Sdl_Dust_Shader_Paths, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUGraphicsPipeline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L44)
 
 sdl_dust_pipeline_create binds static quad and per-instance vertex streams.
 
@@ -1777,7 +1777,7 @@ sdl_dust_pipeline_create binds static quad and per-instance vertex streams.
 sdl_dust_record_expanded :: proc(runtime: ^Sdl_Draw_Runtime, pass: ^sdl.GPURenderPass, draw: ^Dust_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L239)
 
 sdl_dust_record_expanded binds the dedicated fallback stream and atlas.
 
@@ -1789,7 +1789,7 @@ sdl_dust_record_expanded binds the dedicated fallback stream and atlas.
 sdl_dust_record_instanced :: proc(runtime: ^Sdl_Draw_Runtime, command_buffer: ^sdl.GPUCommandBuffer, pass: ^sdl.GPURenderPass, draw: ^Dust_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L217)
 
 sdl_dust_record_instanced binds atlas state and draws one instance prefix.
 
@@ -1801,7 +1801,7 @@ sdl_dust_record_instanced binds atlas state and draws one instance prefix.
 sdl_dust_record_upload :: proc(runtime: ^Sdl_Draw_Runtime, command_buffer: ^sdl.GPUCommandBuffer, layout: Sdl_Dust_Upload_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L173)
 
 sdl_dust_record_upload copies staged dust bytes into resident GPU buffers.
 
@@ -1813,7 +1813,7 @@ sdl_dust_record_upload copies staged dust bytes into resident GPU buffers.
 sdl_dust_runtime_admit :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, paths: Sdl_Dust_Shader_Paths, sample_count: sdl.GPUSampleCount) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L80)
 
 sdl_dust_runtime_admit publishes dedicated fallback and optional instance resources.
 
@@ -1825,7 +1825,7 @@ sdl_dust_runtime_admit publishes dedicated fallback and optional instance resour
 sdl_dust_runtime_release :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L119)
 
 sdl_dust_runtime_release releases all optional dust resources in reverse order.
 
@@ -1837,7 +1837,7 @@ sdl_dust_runtime_release releases all optional dust resources in reverse order.
 sdl_dust_stage_upload :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, device: ^sdl.GPUDevice, layout: Sdl_Dust_Upload_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L145)
 
 sdl_dust_stage_upload writes one occupied dust stream into transfer storage.
 
@@ -1849,7 +1849,7 @@ sdl_dust_stage_upload writes one occupied dust stream into transfer storage.
 sdl_dust_upload :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, device: ^sdl.GPUDevice, command_buffer: ^sdl.GPUCommandBuffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L196)
 
 sdl_dust_upload records the occupied instanced or expanded stream upload.
 
@@ -1861,7 +1861,7 @@ sdl_dust_upload records the occupied instanced or expanded stream upload.
 sdl_dust_vertex_input :: proc() -> Sdl_Dust_Vertex_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L27)
 
 sdl_dust_vertex_input describes static-quad and per-instance streams.
 
@@ -1873,7 +1873,7 @@ sdl_dust_vertex_input describes static-quad and per-instance streams.
 sdl_frame_clock_reset :: proc(clock: ^Sdl_Frame_Clock) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L18)
 
 sdl_frame_clock_reset starts one frame clock at the current monotonic tick.
 
@@ -1885,7 +1885,7 @@ sdl_frame_clock_reset starts one frame clock at the current monotonic tick.
 sdl_frame_clock_step :: proc(clock: ^Sdl_Frame_Clock) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L23)
 
 sdl_frame_clock_step returns elapsed seconds since the previous sample.
 
@@ -1897,7 +1897,7 @@ sdl_frame_clock_step returns elapsed seconds since the previous sample.
 sdl_gif_encoder_abort :: proc(encoder: ^Sdl_Gif_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L126)
 
 sdl_gif_encoder_abort closes and clears one stream without publishing it.
 
@@ -1909,7 +1909,7 @@ sdl_gif_encoder_abort closes and clears one stream without publishing it.
 sdl_gif_encoder_begin :: proc(encoder: ^Sdl_Gif_Encoder, path: cstring, width, height: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L30)
 
 sdl_gif_encoder_begin opens one GIF stream at an exact temporary path.
 
@@ -1921,7 +1921,7 @@ sdl_gif_encoder_begin opens one GIF stream at an exact temporary path.
 sdl_gif_encoder_close :: proc(encoder: ^Sdl_Gif_Encoder) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L108)
 
 sdl_gif_encoder_close closes one nonempty stream exactly once.
 
@@ -1933,7 +1933,7 @@ sdl_gif_encoder_close closes one nonempty stream exactly once.
 sdl_gif_encoder_commit_frame :: proc(encoder: ^Sdl_Gif_Encoder, duration_ms: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L83)
 
 sdl_gif_encoder_commit_frame submits and clears the staged frame.
 
@@ -1945,7 +1945,7 @@ sdl_gif_encoder_commit_frame submits and clears the staged frame.
 sdl_gif_encoder_stage_frame :: proc(encoder: ^Sdl_Gif_Encoder, frame: Sdl_Gif_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L60)
 
 sdl_gif_encoder_stage_frame copies one borrowed RGBA32 frame into bounded storage.
 
@@ -1957,7 +1957,7 @@ sdl_gif_encoder_stage_frame copies one borrowed RGBA32 frame into bounded storag
 sdl_gif_encoder_streams_two_frames_and_tears_down_safely :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder_test.odin#L57)
 
 Verify the native wrapper validates input and round-trips a streaming GIF.
 
@@ -1969,7 +1969,7 @@ Verify the native wrapper validates input and round-trips a streaming GIF.
 sdl_gsettings_motion :: proc(gio: Sdl_Motion_Gio, source: rawptr, schema_name: cstring) -> (: bool, : Sdl_Motion_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L26)
 
 sdl_gsettings_motion reads only an admitted schema/key without assuming a desktop.
 
@@ -1981,7 +1981,7 @@ sdl_gsettings_motion reads only an admitted schema/key without assuming a deskto
 sdl_hidpi_invalid_scales_fall_back_to_one :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L166)
 
 Verify failed SDL scale queries retain usable one-to-one coordinates.
 
@@ -1993,7 +1993,7 @@ Verify failed SDL scale queries retain usable one-to-one coordinates.
 sdl_hidpi_retina_density_preserves_content_coordinates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L155)
 
 Verify Retina pixel density adds detail without changing content coordinates.
 
@@ -2005,7 +2005,7 @@ Verify Retina pixel density adds detail without changing content coordinates.
 sdl_hidpi_windows_content_coordinates_scale :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L144)
 
 Verify Windows content scaling preserves baseline application dimensions.
 
@@ -2017,7 +2017,7 @@ Verify Windows content scaling preserves baseline application dimensions.
 sdl_motion_gio_symbols :: proc(handle: posix.Symbol_Table) -> (: Sdl_Motion_Gio, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L85)
 
 sdl_motion_gio_symbols admits the complete optional ABI before calling any entry point.
 
@@ -2029,7 +2029,7 @@ sdl_motion_gio_symbols admits the complete optional ABI before calling any entry
 sdl_platform_admit_cursors :: proc(platform: ^Sdl_Platform) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L26)
 
 sdl_platform_admit_cursors creates every cursor required by current UI policy.
 
@@ -2041,7 +2041,7 @@ sdl_platform_admit_cursors creates every cursor required by current UI policy.
 sdl_platform_admit_gpu :: proc(platform: ^Sdl_Platform, vsync: bool) -> (: sdl.GPUPresentMode, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L811)
 
 sdl_platform_admit_gpu creates, claims, and configures the native GPU device.
 
@@ -2053,7 +2053,7 @@ sdl_platform_admit_gpu creates, claims, and configures the native GPU device.
 sdl_platform_admit_window :: proc(platform: ^Sdl_Platform, options: Sdl_Platform_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L864)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L864)
 
 sdl_platform_admit_window creates the native high-density application window.
 
@@ -2065,7 +2065,7 @@ sdl_platform_admit_window creates the native high-density application window.
 sdl_platform_cocoa_window :: proc(platform: ^Sdl_Platform) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L690)
 
 sdl_platform_cocoa_window returns SDL's borrowed NSWindow property.
 
@@ -2077,7 +2077,7 @@ sdl_platform_cocoa_window returns SDL's borrowed NSWindow property.
 sdl_platform_create :: proc(platform: ^Sdl_Platform, options: Sdl_Platform_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L876)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L876)
 
 sdl_platform_create initializes one native GPU window and owned scene target.
 
@@ -2089,7 +2089,7 @@ sdl_platform_create initializes one native GPU window and owned scene target.
 sdl_platform_destroy :: proc(platform: ^Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L628)
 
 sdl_platform_destroy releases all admitted native resources in reverse order.
 
@@ -2101,7 +2101,7 @@ sdl_platform_destroy releases all admitted native resources in reverse order.
 sdl_platform_destroy_cursors :: proc(platform: ^Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L65)
 
 sdl_platform_destroy_cursors releases every admitted system cursor.
 
@@ -2113,7 +2113,7 @@ sdl_platform_destroy_cursors releases every admitted system cursor.
 sdl_platform_destroy_gpu :: proc(platform: ^Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L612)
 
 sdl_platform_destroy_gpu releases admitted GPU resources in owner order.
 
@@ -2125,7 +2125,7 @@ sdl_platform_destroy_gpu releases admitted GPU resources in owner order.
 sdl_platform_drain_accessibility_action :: proc(platform: ^Sdl_Platform, destination: ^Sdl_Accessibility_Action) -> Sdl_Accessibility_Action_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L791)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L791)
 
 sdl_platform_drain_accessibility_action returns one validated native request.
 
@@ -2137,7 +2137,7 @@ sdl_platform_drain_accessibility_action returns one validated native request.
 sdl_platform_log_ready :: proc(platform: ^Sdl_Platform, present_mode: sdl.GPUPresentMode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L834)
 
 sdl_platform_log_ready records the admitted runtime and presentation contract.
 
@@ -2149,7 +2149,7 @@ sdl_platform_log_ready records the admitted runtime and presentation contract.
 sdl_platform_metrics :: proc(window: ^sdl.Window) -> (: Sdl_Window_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L221)
 
 sdl_platform_metrics reads positive logical and physical extents from one window.
 
@@ -2161,7 +2161,7 @@ sdl_platform_metrics reads positive logical and physical extents from one window
 sdl_platform_open_url :: proc(url: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L86)
 
 sdl_platform_open_url requests host activation of one validated URL.
 
@@ -2173,7 +2173,7 @@ sdl_platform_open_url requests host activation of one validated URL.
 sdl_platform_present_draw :: proc(platform: ^Sdl_Platform, runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, clear_color: sdl.FColor) -> Sdl_Frame_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L399)
 
 sdl_platform_present_draw submits one bounded encoded scene and swapchain blit.
 
@@ -2185,7 +2185,7 @@ sdl_platform_present_draw submits one bounded encoded scene and swapchain blit.
 sdl_platform_publish_accessibility_controls :: proc(platform: ^Sdl_Platform, input: Sdl_Accessibility_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L770)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L770)
 
 sdl_platform_publish_accessibility_controls publishes one complete control tree.
 
@@ -2197,7 +2197,7 @@ sdl_platform_publish_accessibility_controls publishes one complete control tree.
 sdl_platform_read_scene_rgba8 :: proc(platform: ^Sdl_Platform, destination: []u8, timing: ^Sdl_Capture_Timing = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L546)
 
 sdl_platform_read_scene_rgba8 synchronously copies the owned scene target.
 
@@ -2209,7 +2209,7 @@ sdl_platform_read_scene_rgba8 synchronously copies the owned scene target.
 sdl_platform_refresh_motion :: proc(platform: ^Sdl_Platform, now_seconds: f64, query: proc() -> (: bool, : Sdl_Motion_Status) = sdl_query_reduced_motion) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion.odin#L22)
 
 sdl_platform_refresh_motion samples native policy on reactivation or every five seconds.
 
@@ -2221,7 +2221,7 @@ sdl_platform_refresh_motion samples native policy on reactivation or every five 
 sdl_platform_refresh_target :: proc(platform: ^Sdl_Platform) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L334)
 
 sdl_platform_refresh_target atomically replaces a mismatched scene target.
 
@@ -2233,7 +2233,7 @@ sdl_platform_refresh_target atomically replaces a mismatched scene target.
 sdl_platform_save_png :: proc(pixels: []u8, width, height, pitch_bytes: int, path: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L584)
 
 sdl_platform_save_png persists borrowed top-left RGBA8 rows through SDL core.
 
@@ -2245,7 +2245,7 @@ sdl_platform_save_png persists borrowed top-left RGBA8 rows through SDL core.
 sdl_platform_service_accessibility :: proc(platform: ^Sdl_Platform, focused: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L660)
 
 sdl_platform_service_accessibility retains and forwards native host focus.
 
@@ -2257,7 +2257,7 @@ sdl_platform_service_accessibility retains and forwards native host focus.
 sdl_platform_set_cursor :: proc(platform: ^Sdl_Platform, kind: Sdl_Cursor_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L41)
 
 sdl_platform_set_cursor applies one retained cursor only when it changes.
 
@@ -2269,7 +2269,7 @@ sdl_platform_set_cursor applies one retained cursor only when it changes.
 sdl_platform_set_icon :: proc(platform: ^Sdl_Platform, path: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_icon.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_icon.odin#L7)
 
 sdl_platform_set_icon applies one decoded image and releases its temporary surface.
 
@@ -2281,7 +2281,7 @@ sdl_platform_set_icon applies one decoded image and releases its temporary surfa
 sdl_platform_sync_text_input :: proc(platform: ^Sdl_Platform, focused: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_services.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_services.odin#L14)
 
 sdl_platform_sync_text_input follows the window's effective focus exactly once.
 
@@ -2293,7 +2293,7 @@ sdl_platform_sync_text_input follows the window's effective focus exactly once.
 sdl_platform_win32_hwnd :: proc(window: ^sdl.Window) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L706)
 
 sdl_platform_win32_hwnd returns SDL's borrowed HWND property.
 
@@ -2305,7 +2305,7 @@ sdl_platform_win32_hwnd returns SDL's borrowed HWND property.
 sdl_platform_window_flags :: proc(options: Sdl_Platform_Options) -> sdl.WindowFlags {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L854)
 
 sdl_platform_window_flags selects platform-specific initial visibility.
 
@@ -2317,7 +2317,7 @@ sdl_platform_window_flags selects platform-specific initial visibility.
 sdl_platform_windows_publish_with_operations :: proc(platform: ^Sdl_Platform, input: Sdl_Accessibility_Tree_Input, operations: Sdl_Windows_Accessibility_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L744)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L744)
 
 sdl_platform_windows_publish_with_operations admits before one show attempt.
 
@@ -2329,7 +2329,7 @@ sdl_platform_windows_publish_with_operations admits before one show attempt.
 sdl_primary_content_scale :: proc() -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L212)
 
 sdl_primary_content_scale returns the startup display's readable-content scale.
 
@@ -2341,7 +2341,7 @@ sdl_primary_content_scale returns the startup display's readable-content scale.
 sdl_query_gsettings_motion :: proc(schema: cstring) -> (: bool, : Sdl_Motion_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L65)
 
 sdl_query_gsettings_motion balances handles while keeping registered GIO types resident.
 
@@ -2353,7 +2353,7 @@ sdl_query_gsettings_motion balances handles while keeping registered GIO types r
 sdl_query_reduced_motion :: proc() -> (: bool, : Sdl_Motion_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L46)
 
 sdl_query_reduced_motion supports optional GNOME/Cinnamon GSettings without shell calls.
 
@@ -2365,7 +2365,7 @@ sdl_query_reduced_motion supports optional GNOME/Cinnamon GSettings without shel
 sdl_sampled_texture_create :: proc(platform: ^Sdl_Platform, width, height: u32) -> Sampled_Texture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L441)
 
 sdl_sampled_texture_create creates one immutable-size RGBA8 sampled texture.
 
@@ -2377,7 +2377,7 @@ sdl_sampled_texture_create creates one immutable-size RGBA8 sampled texture.
 sdl_sampled_texture_release :: proc(platform: ^Sdl_Platform, texture: ^Sampled_Texture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L460)
 
 sdl_sampled_texture_release immediately releases one owner-held texture.
 
@@ -2389,7 +2389,7 @@ sdl_sampled_texture_release immediately releases one owner-held texture.
 sdl_scale_or_one :: proc(scale: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L183)
 
 sdl_scale_or_one normalizes failed SDL scale queries.
 
@@ -2401,7 +2401,7 @@ sdl_scale_or_one normalizes failed SDL scale queries.
 sdl_scene_color_target_info :: proc(platform: ^Sdl_Platform, clear_color: sdl.FColor) -> sdl.GPUColorTargetInfo {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L370)
 
 sdl_scene_color_target_info resolves optional MSAA into the capture target.
 
@@ -2413,7 +2413,7 @@ sdl_scene_color_target_info resolves optional MSAA into the capture target.
 sdl_scene_multisample_target_create :: proc(device: ^sdl.GPUDevice, width, height: u32, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUTexture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L293)
 
 sdl_scene_multisample_target_create creates the optional resolve source.
 
@@ -2425,7 +2425,7 @@ sdl_scene_multisample_target_create creates the optional resolve source.
 sdl_scene_sample_count :: proc(device: ^sdl.GPUDevice, antialiasing: bool) -> sdl.GPUSampleCount {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L267)
 
 sdl_scene_sample_count selects the best requested scene sample count.
 
@@ -2437,7 +2437,7 @@ sdl_scene_sample_count selects the best requested scene sample count.
 sdl_scene_sample_count_value :: proc(sample_count: sdl.GPUSampleCount) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L282)
 
 sdl_scene_sample_count_value returns the physical sample count for diagnostics.
 
@@ -2449,7 +2449,7 @@ sdl_scene_sample_count_value returns the physical sample count for diagnostics.
 sdl_scene_sample_count_values_are_physical :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L176)
 
 Verify SDL sample-count enum ordinals are not exposed as physical counts.
 
@@ -2461,7 +2461,7 @@ Verify SDL sample-count enum ordinals are not exposed as physical counts.
 sdl_scene_target_create :: proc(device: ^sdl.GPUDevice, width, height: u32, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUTexture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L244)
 
 sdl_scene_target_create creates one physical-pixel color target.
 
@@ -2473,7 +2473,7 @@ sdl_scene_target_create creates one physical-pixel color target.
 sdl_scene_targets_create :: proc(device: ^sdl.GPUDevice, width, height: u32, sample_count: sdl.GPUSampleCount) -> Sdl_Scene_Targets {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L303)
 
 sdl_scene_targets_create admits a complete render and resolve target pair.
 
@@ -2485,7 +2485,7 @@ sdl_scene_targets_create admits a complete render and resolve target pair.
 sdl_scene_targets_release :: proc(device: ^sdl.GPUDevice, scene_target, multisample_target: ^sdl.GPUTexture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L322)
 
 sdl_scene_targets_release releases a render target before its resolve target.
 
@@ -2497,7 +2497,7 @@ sdl_scene_targets_release releases a render target before its resolve target.
 sdl_startup_extent :: proc(extent: int, content_scale: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L207)
 
 sdl_startup_extent converts requested content units to native window units.
 
@@ -2509,7 +2509,7 @@ sdl_startup_extent converts requested content units to native window units.
 sdl_stroke_bind :: proc(runtime: ^Sdl_Draw_Runtime, pass: ^sdl.GPURenderPass) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L181)
 
 sdl_stroke_bind selects the stroke pipeline and dedicated vertex stream.
 
@@ -2521,7 +2521,7 @@ sdl_stroke_bind selects the stroke pipeline and dedicated vertex stream.
 sdl_stroke_pipeline_build :: proc(device: ^sdl.GPUDevice, vertex_shader, fragment_shader: ^sdl.GPUShader, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUGraphicsPipeline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L49)
 
 Create a stroke pipeline from shaders whose lifetime is held by the caller.
 
@@ -2533,7 +2533,7 @@ Create a stroke pipeline from shaders whose lifetime is held by the caller.
 sdl_stroke_pipeline_create :: proc(device: ^sdl.GPUDevice, paths: Sdl_Stroke_Shader_Paths, sample_count: sdl.GPUSampleCount) -> ^sdl.GPUGraphicsPipeline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L78)
 
 sdl_stroke_pipeline_create binds the reflected 36-byte stroke vertex ABI.
 
@@ -2545,7 +2545,7 @@ sdl_stroke_pipeline_create binds the reflected 36-byte stroke vertex ABI.
 sdl_stroke_record_draw :: proc(command_buffer: ^sdl.GPUCommandBuffer, pass: ^sdl.GPURenderPass, draw: ^Stroke_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L189)
 
 sdl_stroke_record_draw pushes one complete uniform pair and draws its triangles.
 
@@ -2557,7 +2557,7 @@ sdl_stroke_record_draw pushes one complete uniform pair and draws its triangles.
 sdl_stroke_runtime_admit :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice, paths: Sdl_Stroke_Shader_Paths, sample_count: sdl.GPUSampleCount) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L98)
 
 sdl_stroke_runtime_admit transactionally publishes optional stroke resources.
 
@@ -2569,7 +2569,7 @@ sdl_stroke_runtime_admit transactionally publishes optional stroke resources.
 sdl_stroke_runtime_release :: proc(runtime: ^Sdl_Draw_Runtime, device: ^sdl.GPUDevice) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L134)
 
 sdl_stroke_runtime_release releases optional stroke resources in reverse order.
 
@@ -2581,7 +2581,7 @@ sdl_stroke_runtime_release releases optional stroke resources in reverse order.
 sdl_stroke_target_description :: proc() -> sdl.GPUColorTargetDescription {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L33)
 
 sdl_stroke_target_description returns straight-alpha scene target state.
 
@@ -2593,7 +2593,7 @@ sdl_stroke_target_description returns straight-alpha scene target state.
 sdl_stroke_upload :: proc(runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, device: ^sdl.GPUDevice, command_buffer: ^sdl.GPUCommandBuffer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L152)
 
 sdl_stroke_upload records one cycled occupied stroke-vertex prefix upload.
 
@@ -2605,7 +2605,7 @@ sdl_stroke_upload records one cycled occupied stroke-vertex prefix upload.
 sdl_stroke_vertex_input :: proc() -> Sdl_Stroke_Vertex_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L20)
 
 sdl_stroke_vertex_input describes the reflected stroke vertex ABI.
 
@@ -2617,7 +2617,7 @@ sdl_stroke_vertex_input describes the reflected stroke vertex ABI.
 sdl_swapchain_acquire :: proc(platform: ^Sdl_Platform, command_buffer: ^^sdl.GPUCommandBuffer) -> (: Sdl_Swapchain_Image, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L382)
 
 sdl_swapchain_acquire acquires one command buffer and its presentation image.
 
@@ -2629,7 +2629,7 @@ sdl_swapchain_acquire acquires one command buffer and its presentation image.
 sdl_time_seconds :: proc() -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L13)
 
 sdl_time_seconds returns monotonic seconds since SDL initialization.
 
@@ -2641,7 +2641,7 @@ sdl_time_seconds returns monotonic seconds since SDL initialization.
 sdl_time_ticks :: proc() -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L46)
 
 sdl_time_ticks returns the current monotonic nanosecond counter.
 
@@ -2653,7 +2653,7 @@ sdl_time_ticks returns the current monotonic nanosecond counter.
 sdl_windows_accessibility_admission_precedes_one_shot_show :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L97)
 
 Verify HWND lookup and publication precede one show attempt.
 
@@ -2665,7 +2665,7 @@ Verify HWND lookup and publication precede one show attempt.
 sdl_windows_accessibility_failure_still_shows_without_retry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L122)
 
 Verify failed accessibility still shows once and cannot retry admission.
 
@@ -2677,7 +2677,7 @@ Verify failed accessibility still shows once and cannot retry admission.
 sdl_windows_admission_test_hwnd :: proc(user_data: rawptr, _: ^sdl.Window) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L40)
 
 sdl_windows_admission_test_hwnd records borrowed-handle lookup.
 
@@ -2689,7 +2689,7 @@ sdl_windows_admission_test_hwnd records borrowed-handle lookup.
 sdl_windows_admission_test_operations :: proc(state: ^Sdl_Windows_Admission_Test_State) -> Sdl_Windows_Accessibility_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L71)
 
 sdl_windows_admission_test_operations binds one deterministic fixture.
 
@@ -2701,7 +2701,7 @@ sdl_windows_admission_test_operations binds one deterministic fixture.
 sdl_windows_admission_test_publish :: proc(user_data: rawptr, owner: ^native_accessibility.Adapter, _: rawptr, _: Sdl_Accessibility_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L49)
 
 sdl_windows_admission_test_publish records adapter publication and admission.
 
@@ -2713,7 +2713,7 @@ sdl_windows_admission_test_publish records adapter publication and admission.
 sdl_windows_admission_test_record :: proc(state: ^Sdl_Windows_Admission_Test_State, value: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L33)
 
 sdl_windows_admission_test_record appends one observed lifecycle step.
 
@@ -2725,7 +2725,7 @@ sdl_windows_admission_test_record appends one observed lifecycle step.
 sdl_windows_admission_test_show :: proc(user_data: rawptr, _: ^sdl.Window) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L62)
 
 sdl_windows_admission_test_show records one native visibility request.
 
@@ -2737,7 +2737,7 @@ sdl_windows_admission_test_show records one native visibility request.
 sdl_windows_native_hwnd :: proc(_: rawptr, window: ^sdl.Window) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L722)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L722)
 
 sdl_windows_native_hwnd resolves the borrowed handle after SDL window creation.
 
@@ -2749,7 +2749,7 @@ sdl_windows_native_hwnd resolves the borrowed handle after SDL window creation.
 sdl_windows_native_publish :: proc(_: rawptr, owner: ^native_accessibility.Adapter, hwnd: rawptr, input: Sdl_Accessibility_Tree_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L727)
 
 sdl_windows_native_publish attaches or updates the HWND subclassing adapter.
 
@@ -2761,7 +2761,7 @@ sdl_windows_native_publish attaches or updates the HWND subclassing adapter.
 sdl_windows_native_show :: proc(_: rawptr, window: ^sdl.Window) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L738)
 
 sdl_windows_native_show makes one successfully created SDL window visible.
 
@@ -2773,7 +2773,7 @@ sdl_windows_native_show makes one successfully created SDL window visible.
 sdl_windows_window_flags_start_hidden :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform_test.odin#L84)
 
 Verify only Windows starts SDL's application window hidden.
 
@@ -2785,7 +2785,7 @@ Verify only Windows starts SDL's application window hidden.
 texture_normalize_rgba8 :: proc(destination, source: []u8, format: Texture_Pixel_Format) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L103)
 
 texture_normalize_rgba8 expands one supported payload into exact RGBA8 storage.
 
@@ -2797,7 +2797,7 @@ texture_normalize_rgba8 expands one supported payload into exact RGBA8 storage.
 texture_operation_enqueue :: proc(queue: ^Texture_Operation_Queue, operation: Texture_Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L138)
 
 texture_operation_enqueue appends one complete request or rejects it atomically.
 
@@ -2809,7 +2809,7 @@ texture_operation_enqueue appends one complete request or rejects it atomically.
 texture_operation_enqueue_retire :: proc(queue: ^Texture_Operation_Queue, texture: Sampled_Texture, identity, generation: u64, callback: Texture_Operation_Callback = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L199)
 
 texture_operation_enqueue_retire queues release after successful submission.
 
@@ -2821,7 +2821,7 @@ texture_operation_enqueue_retire queues release after successful submission.
 texture_operation_enqueue_upload :: proc(queue: ^Texture_Operation_Queue, request: Texture_Upload_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L175)
 
 texture_operation_enqueue_upload validates and queues one create or update copy.
 
@@ -2833,7 +2833,7 @@ texture_operation_enqueue_upload validates and queues one create or update copy.
 texture_rgba8_byte_count :: proc(width, height: u32) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L78)
 
 texture_rgba8_byte_count returns the normalized resident/upload byte count.
 
@@ -2845,7 +2845,7 @@ texture_rgba8_byte_count returns the normalized resident/upload byte count.
 texture_source_byte_count :: proc(width, height: u32, format: Texture_Pixel_Format) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L86)
 
 texture_source_byte_count returns the exact source size for one pixel format.
 
@@ -2857,7 +2857,7 @@ texture_source_byte_count returns the exact source size for one pixel format.
 to_sdl_color :: proc(value: color.Color_RGBA8) -> sdl.FColor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/color.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/color.odin#L8)
 
 Convert one portable RGBA8 value to a normalized SDL GPU clear color.
 
@@ -2871,7 +2871,7 @@ Convert one portable RGBA8 value to a normalized SDL GPU clear color.
 Draw_Batch :: struct {pipeline: Draw_Pipeline, texture: rawptr, sampler: Draw_Sampler, scissor: Draw_Scissor, first_index: u32, index_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L121)
 
 Draw_Batch identifies one contiguous compatible indexed draw interval.
 
@@ -2883,7 +2883,7 @@ Draw_Batch identifies one contiguous compatible indexed draw interval.
 Draw_Command :: struct {kind: Draw_Command_Kind, index: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L139)
 
 Draw_Command references one fixed record in an owner-specific command array.
 
@@ -2895,7 +2895,7 @@ Draw_Command references one fixed record in an owner-specific command array.
 Draw_Custom_Storage :: struct {stroke_vertices: []Stroke_Vertex, stroke_draws: []Stroke_Draw, dust_instances: []Dust_Instance, dust_draws: []Dust_Draw, dust_expanded_vertices: []Draw_Vertex, dust_expanded_draws: []Dust_Draw}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L257)
 
 Draw_Custom_Storage groups optional fixed custom-pipeline frame records.
 
@@ -2907,7 +2907,7 @@ Draw_Custom_Storage groups optional fixed custom-pipeline frame records.
 Draw_Encoder :: struct {vertices: []Draw_Vertex, indices: []u32, batches: []Draw_Batch, commands: []Draw_Command, stroke_vertices: []Stroke_Vertex, stroke_draws: []Stroke_Draw, dust_instances: []Dust_Instance, dust_draws: []Dust_Draw, dust_expanded_vertices: []Draw_Vertex, dust_expanded_draws: []Dust_Draw, vertex_count: int, index_count: int, batch_count: int, command_count: int, stroke_vertex_count: int, stroke_draw_count: int, dust_instance_count: int, dust_draw_count: int, dust_expanded_vertex_count: int, dust_expanded_draw_count: int, strokes_enabled: bool, dust_instancing_enabled: bool, logical_extent: geometry.Vector2, physical_extent: [2]u32, scissors: [DRAW_SCISSOR_STACK_CAPACITY]geometry.Rectangle, scissor_count: int, statistics: Draw_Encoder_Statistics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L276)
 
 Draw_Encoder stores one frame in caller-owned fixed-capacity slices.
 
@@ -2919,7 +2919,7 @@ Draw_Encoder stores one frame in caller-owned fixed-capacity slices.
 Draw_Encoder_Statistics :: struct {vertices: u32, indices: u32, batches: u32, commands: u32, stroke_vertices: u32, stroke_draws: u32, curve_candidate_points: u32, curve_retained_points: u32, dust_instances: u32, dust_draws: u32, dust_expanded_vertices: u32, primitive_overflows: u32, scissor_overflows: u32, command_overflows: u32, stroke_overflows: u32, dust_overflows: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L237)
 
 Draw_Encoder_Statistics records bounded work and rejected primitives.
 
@@ -2931,7 +2931,7 @@ Draw_Encoder_Statistics records bounded work and rejected primitives.
 Draw_Polyline_Style :: struct {width: f32, miter_limit: f32, color: color.Color_RGBA8, topology: Draw_Polyline_Topology, start_cap: Draw_Polyline_Cap, finish_cap: Draw_Polyline_Cap}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L188)
 
 Draw_Polyline_Style groups one colored stroke's topology and geometry policy.
 
@@ -2943,7 +2943,7 @@ Draw_Polyline_Style groups one colored stroke's topology and geometry policy.
 Draw_Scissor :: struct {x: i32, y: i32, width: u32, height: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L113)
 
 Draw_Scissor stores one physical-pixel top-left clipping rectangle.
 
@@ -2955,7 +2955,7 @@ Draw_Scissor stores one physical-pixel top-left clipping rectangle.
 Draw_State :: struct {pipeline: Draw_Pipeline, texture: rawptr, sampler: Draw_Sampler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L163)
 
 Draw_State groups native batch compatibility without exposing SDL handles.
 
@@ -2967,7 +2967,7 @@ Draw_State groups native batch compatibility without exposing SDL handles.
 Draw_Storage :: struct {vertices: []Draw_Vertex, indices: []u32, batches: []Draw_Batch, commands: []Draw_Command, custom: ^Draw_Custom_Storage}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L267)
 
 Draw_Storage borrows fixed-capacity frame buffers from the display owner.
 
@@ -2979,7 +2979,7 @@ Draw_Storage borrows fixed-capacity frame buffers from the display owner.
 Draw_Texture_Binding :: struct {texture: rawptr, sampler: Draw_Sampler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L27)
 
 Draw_Texture_Binding pairs one texture handle with its sampling policy.
 
@@ -2991,7 +2991,7 @@ Draw_Texture_Binding pairs one texture handle with its sampling policy.
 Draw_Textured_Vertices :: struct {positions: []geometry.Vector2, texcoords: []geometry.Vector2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L33)
 
 Draw_Textured_Vertices holds parallel positions and texture coordinates.
 
@@ -3003,7 +3003,7 @@ Draw_Textured_Vertices holds parallel positions and texture coordinates.
 Draw_Vertex :: struct {position: geometry.Vector2, texcoord: geometry.Vector2, color: color.Color_RGBA8, padding: [4]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L39)
 
 Draw_Vertex is the fixed CPU/GPU record shared by both 2D pipelines.
 
@@ -3015,7 +3015,7 @@ Draw_Vertex is the fixed CPU/GPU record shared by both 2D pipelines.
 Dust_Draw :: struct {first: u32, count: u32, texture: rawptr, scissor: Draw_Scissor, viewport_extent: [2]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L154)
 
 Dust_Draw identifies one instanced or expanded atlas draw interval.
 
@@ -3027,7 +3027,7 @@ Dust_Draw identifies one instanced or expanded atlas draw interval.
 Dust_Instance :: struct {center_diameter: [3]f32, color: [4]f32, sprite_index: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L100)
 
 Dust_Instance is the fixed per-instance ABI consumed by dust_instanced.vert.
 
@@ -3039,7 +3039,7 @@ Dust_Instance is the fixed per-instance ABI consumed by dust_instanced.vert.
 Dust_Quad_Vertex :: struct {position: [2]f32, texcoord: [2]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L92)
 
 Dust_Quad_Vertex is the static per-vertex ABI consumed by dust_instanced.vert.
 
@@ -3051,7 +3051,7 @@ Dust_Quad_Vertex is the static per-vertex ABI consumed by dust_instanced.vert.
 Sampled_Texture :: struct {handle: rawptr, width: u32, height: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L14)
 
 Sampled_Texture is one display-owned native texture with portable dimensions.
 
@@ -3063,7 +3063,7 @@ Sampled_Texture is one display-owned native texture with portable dimensions.
 Sdl_Capture_Completion :: struct {device: ^sdl.GPUDevice, transfer: ^sdl.GPUTransferBuffer, fence: ^sdl.GPUFence, destination: []u8, width: int, height: int, source_pitch: int, timing: ^Sdl_Capture_Timing}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L83)
 
 Sdl_Capture_Completion identifies one submitted download awaiting CPU copy.
 
@@ -3075,7 +3075,7 @@ Sdl_Capture_Completion identifies one submitted download awaiting CPU copy.
 Sdl_Capture_Completion_Operations :: struct {user_data: rawptr, wait: proc(user_data: rawptr, device: ^sdl.GPUDevice, fence: ^sdl.GPUFence) -> bool, map_transfer: proc(user_data: rawptr, device: ^sdl.GPUDevice, transfer: ^sdl.GPUTransferBuffer) -> rawptr, unmap: proc(user_data: rawptr, device: ^sdl.GPUDevice, transfer: ^sdl.GPUTransferBuffer), release_fence: proc(user_data: rawptr, device: ^sdl.GPUDevice, fence: ^sdl.GPUFence)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L95)
 
 Sdl_Capture_Completion_Operations supplies post-submission GPU capture calls.
 
@@ -3087,7 +3087,7 @@ Sdl_Capture_Completion_Operations supplies post-submission GPU capture calls.
 Sdl_Capture_Timing :: struct {fence_wait_ns: u64, map_copy_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L70)
 
 Sdl_Capture_Timing reports synchronous GPU wait and CPU copy costs.
 
@@ -3099,7 +3099,7 @@ Sdl_Capture_Timing reports synchronous GPU wait and CPU copy costs.
 Sdl_Capture_Transfer_Layout :: struct {pitch_bytes: int, transfer_bytes: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L76)
 
 Sdl_Capture_Transfer_Layout describes one padded GPU download allocation.
 
@@ -3111,7 +3111,7 @@ Sdl_Capture_Transfer_Layout describes one padded GPU download allocation.
 Sdl_Chalk_Audio_Runtime :: struct {initialized: bool, audio_subsystem_owned: bool, stream: ^sdl.AudioStream, wav_spec: sdl.AudioSpec, wav_buffer: [^]u8, wav_length: u32, wav_cursor: u32, queue_target_bytes: int, stream_paused: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_audio.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_audio.odin#L13)
 
 Sdl_Chalk_Audio_Runtime owns one authored loop and its default-device stream.
 
@@ -3123,7 +3123,7 @@ Sdl_Chalk_Audio_Runtime owns one authored loop and its default-device stream.
 Sdl_Draw_Command_State :: struct {active_pipeline: Draw_Pipeline, active_kind: Draw_Command_Kind, pipeline_bound: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L53)
 
 Sdl_Draw_Command_State tracks bindings across the ordered command stream.
 
@@ -3135,7 +3135,7 @@ Sdl_Draw_Command_State tracks bindings across the ordered command stream.
 Sdl_Draw_Frame_Statistics :: struct {vertices: u32, indices: u32, batches: u32, commands: u32, stroke_vertices: u32, stroke_draws: u32, curve_candidate_points: u32, curve_retained_points: u32, dust_instances: u32, dust_draws: u32, dust_expanded_vertices: u32, pipeline_bindings: u32, upload_operations: u32, upload_bytes: u32, dust_upload_operations: u32, dust_upload_bytes: u32, primitive_overflows: u32, scissor_overflows: u32, command_overflows: u32, stroke_overflows: u32, dust_overflows: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L67)
 
 Sdl_Draw_Frame_Statistics records the last successfully submitted frame.
 
@@ -3147,7 +3147,7 @@ Sdl_Draw_Frame_Statistics records the last successfully submitted frame.
 Sdl_Draw_Record_Context :: struct {runtime: ^Sdl_Draw_Runtime, encoder: ^Draw_Encoder, command_buffer: ^sdl.GPUCommandBuffer, pass: ^sdl.GPURenderPass}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L45)
 
 Sdl_Draw_Record_Context groups the immutable state for one render pass.
 
@@ -3159,7 +3159,7 @@ Sdl_Draw_Record_Context groups the immutable state for one render pass.
 Sdl_Draw_Runtime :: struct {colored_pipeline: ^sdl.GPUGraphicsPipeline, textured_pipeline: ^sdl.GPUGraphicsPipeline, nearest_sampler: ^sdl.GPUSampler, linear_sampler: ^sdl.GPUSampler, vertex_buffer: ^sdl.GPUBuffer, index_buffer: ^sdl.GPUBuffer, upload_buffer: ^sdl.GPUTransferBuffer, texture_upload_buffer: ^sdl.GPUTransferBuffer, stroke_pipeline: ^sdl.GPUGraphicsPipeline, stroke_vertex_buffer: ^sdl.GPUBuffer, stroke_upload_buffer: ^sdl.GPUTransferBuffer, stroke_ready: bool, dust_pipeline: ^sdl.GPUGraphicsPipeline, dust_quad_buffer: ^sdl.GPUBuffer, dust_instance_buffer: ^sdl.GPUBuffer, dust_expanded_buffer: ^sdl.GPUBuffer, dust_upload_buffer: ^sdl.GPUTransferBuffer, dust_ready: bool, dust_atlas: Sampled_Texture, texture_operations: Texture_Operation_Queue, arena: vmem.Arena, arena_initialized: bool, storage: Draw_Storage, custom_storage: Draw_Custom_Storage, last_frame: Sdl_Draw_Frame_Statistics, statistics: Sdl_Draw_Runtime_Statistics, telemetry_reported: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L129)
 
 Sdl_Draw_Runtime owns fixed CPU staging and display-thread SDL GPU resources.
 
@@ -3171,7 +3171,7 @@ Sdl_Draw_Runtime owns fixed CPU staging and display-thread SDL GPU resources.
 Sdl_Draw_Runtime_Statistics :: struct {submitted_frames: u64, vertices: u64, indices: u64, batches: u64, commands: u64, stroke_vertices: u64, stroke_draws: u64, curve_candidate_points: u64, curve_retained_points: u64, dust_instances: u64, dust_draws: u64, dust_expanded_vertices: u64, upload_bytes: u64, dust_upload_operations: u64, dust_upload_bytes: u64, primitive_overflows: u64, scissor_overflows: u64, command_overflows: u64, stroke_overflows: u64, dust_overflows: u64, max_vertices: u32, max_indices: u32, max_batches: u32, max_commands: u32, max_stroke_vertices: u32, max_stroke_draws: u32, max_curve_candidate_points: u32, max_curve_retained_points: u32, max_dust_instances: u32, max_dust_draws: u32, max_dust_expanded_vertices: u32, max_dust_upload_bytes: u32, max_upload_bytes: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L92)
 
 Sdl_Draw_Runtime_Statistics records cumulative work and capacity high waters.
 
@@ -3183,7 +3183,7 @@ Sdl_Draw_Runtime_Statistics records cumulative work and capacity high waters.
 Sdl_Draw_Shader_Paths :: struct {colored_vertex: string, colored_fragment: string, textured_vertex: string, textured_fragment: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L23)
 
 Sdl_Draw_Shader_Paths names the four packaged 2D shader artifacts.
 
@@ -3195,7 +3195,7 @@ Sdl_Draw_Shader_Paths names the four packaged 2D shader artifacts.
 Sdl_Draw_Submission :: struct {command_buffer: ^sdl.GPUCommandBuffer, image: Sdl_Swapchain_Image, clear_color: sdl.FColor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L60)
 
 Sdl_Draw_Submission groups frame-specific GPU submission inputs.
 
@@ -3207,7 +3207,7 @@ Sdl_Draw_Submission groups frame-specific GPU submission inputs.
 Sdl_Draw_Upload_Statistics :: struct {stroke_bytes: u32, dust_operations: u32, dust_bytes: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L38)
 
 Sdl_Draw_Upload_Statistics describes custom stream upload work for one frame.
 
@@ -3219,7 +3219,7 @@ Sdl_Draw_Upload_Statistics describes custom stream upload work for one frame.
 Sdl_Draw_Vertex_Input :: struct {descriptions: [1]sdl.GPUVertexBufferDescription, attributes: [3]sdl.GPUVertexAttribute, attribute_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_draw_runtime.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_draw_runtime.odin#L31)
 
 Sdl_Draw_Vertex_Input owns one complete fixed 2D vertex-input description.
 
@@ -3231,7 +3231,7 @@ Sdl_Draw_Vertex_Input owns one complete fixed 2D vertex-input description.
 Sdl_Dust_Shader_Paths :: struct {vertex: string, fragment: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L8)
 
 Sdl_Dust_Shader_Paths names the packaged instanced dust artifacts.
 
@@ -3243,7 +3243,7 @@ Sdl_Dust_Shader_Paths names the packaged instanced dust artifacts.
 Sdl_Dust_Upload_Layout :: struct {quad_bytes: u32, instance_bytes: u32, expanded_bytes: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L20)
 
 Sdl_Dust_Upload_Layout describes occupied bytes in the dust transfer buffer.
 
@@ -3255,7 +3255,7 @@ Sdl_Dust_Upload_Layout describes occupied bytes in the dust transfer buffer.
 Sdl_Dust_Vertex_Input :: struct {descriptions: [2]sdl.GPUVertexBufferDescription, attributes: [5]sdl.GPUVertexAttribute}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_dust_pipeline.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_dust_pipeline.odin#L14)
 
 Sdl_Dust_Vertex_Input owns the fixed instanced dust stream description.
 
@@ -3267,7 +3267,7 @@ Sdl_Dust_Vertex_Input owns the fixed instanced dust stream description.
 Sdl_Frame_Clock :: struct {previous_tick: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_timing.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_timing.odin#L8)
 
 Sdl_Frame_Clock retains the previous monotonic sample for one display loop.
 
@@ -3279,7 +3279,7 @@ Sdl_Frame_Clock retains the previous monotonic sample for one display loop.
 Sdl_Gif_Encoder :: struct {handle: ^image.AnimationEncoder, width: int, height: int, frame_count: u64, staged_pixels: []u8, staged: bool, allocator: mem.Allocator}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L11)
 
 Sdl_Gif_Encoder owns one display-thread SDL_image streaming encoder.
 
@@ -3291,7 +3291,7 @@ Sdl_Gif_Encoder owns one display-thread SDL_image streaming encoder.
 Sdl_Gif_Frame :: struct {pixels: []u8, width: int, height: int, pitch_bytes: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_gif_encoder.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_gif_encoder.odin#L22)
 
 Sdl_Gif_Frame describes one borrowed RGBA32 frame copied into native staging.
 
@@ -3303,7 +3303,7 @@ Sdl_Gif_Frame describes one borrowed RGBA32 frame copied into native staging.
 Sdl_Input_Diagnostics :: struct {key_events: u64, unmapped_key_events: u64, text_runes: u64, invalid_text_events: u64, button_events: u64, wheel_events: u64, focus_events: u64, event_overflows: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L58)
 
 Sdl_Input_Diagnostics records content-free lifetime input outcomes.
 
@@ -3315,7 +3315,7 @@ Sdl_Input_Diagnostics records content-free lifetime input outcomes.
 Sdl_Motion_Gio :: struct {g_settings_schema_source_get_default: proc() -> rawptr, g_settings_schema_source_lookup: proc(source: rawptr, name: cstring, recursive: i32) -> rawptr, g_settings_schema_has_key: proc(schema: rawptr, name: cstring) -> i32, g_settings_schema_unref: proc(schema: rawptr), g_settings_new_full: proc(schema, backend: rawptr, path: cstring) -> rawptr, g_settings_get_boolean: proc(settings: rawptr, key: cstring) -> i32, g_object_unref: proc(object: rawptr)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion_linux.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion_linux.odin#L14)
 
 Sdl_Motion_Gio borrows optional GSettings entry points for one bounded policy query.
 
@@ -3327,7 +3327,7 @@ Sdl_Motion_Gio borrows optional GSettings entry points for one bounded policy qu
 Sdl_Motion_Preference :: struct {status: Sdl_Motion_Status, requested: bool, sampled_seconds: f64, focused: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_motion.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_motion.odin#L14)
 
 Sdl_Motion_Preference retains the last successful request through query failures.
 
@@ -3339,7 +3339,7 @@ Sdl_Motion_Preference retains the last successful request through query failures
 Sdl_Platform :: struct {window: ^sdl.Window, device: ^sdl.GPUDevice, scene_target: ^sdl.GPUTexture, multisample_target: ^sdl.GPUTexture, default_cursor: ^sdl.Cursor, text_cursor: ^sdl.Cursor, resize_ew_cursor: ^sdl.Cursor, resize_ns_cursor: ^sdl.Cursor, active_cursor: ^sdl.Cursor, metrics: Sdl_Window_Metrics, scene_width: u32, scene_height: u32, sample_count: sdl.GPUSampleCount, window_claimed: bool, close_requested: bool, resize_pending: bool, text_input_active: bool, window_focused: bool, accessibility_admission_attempted: bool, window_show_attempted: bool, window_shown: bool, unavailable_frames: u64, input_diagnostics: Sdl_Input_Diagnostics, motion: Sdl_Motion_Preference, accessibility_process_state: native_accessibility.Adapter_Process_State, accessibility: native_accessibility.Adapter}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L115)
 
 Sdl_Platform owns display-thread native state for one window session.
 
@@ -3351,7 +3351,7 @@ Sdl_Platform owns display-thread native state for one window session.
 Sdl_Platform_Options :: struct {title: cstring, width: int, height: int, resizable: bool, vsync: bool, antialiasing: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L145)
 
 Sdl_Platform_Options defines immutable creation policy for one window session.
 
@@ -3363,7 +3363,7 @@ Sdl_Platform_Options defines immutable creation policy for one window session.
 Sdl_Scene_Targets :: struct {scene: ^sdl.GPUTexture, multisample: ^sdl.GPUTexture}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L171)
 
 Sdl_Scene_Targets owns one complete render and resolve target pair.
 
@@ -3375,7 +3375,7 @@ Sdl_Scene_Targets owns one complete render and resolve target pair.
 Sdl_Stroke_Shader_Paths :: struct {vertex: string, fragment: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L8)
 
 Sdl_Stroke_Shader_Paths names the packaged stroke pipeline artifacts.
 
@@ -3387,7 +3387,7 @@ Sdl_Stroke_Shader_Paths names the packaged stroke pipeline artifacts.
 Sdl_Stroke_Vertex_Input :: struct {description: [1]sdl.GPUVertexBufferDescription, attributes: [3]sdl.GPUVertexAttribute}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_stroke_pipeline.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_stroke_pipeline.odin#L14)
 
 Sdl_Stroke_Vertex_Input owns the fixed stroke stream description.
 
@@ -3399,7 +3399,7 @@ Sdl_Stroke_Vertex_Input owns the fixed stroke stream description.
 Sdl_Swapchain_Image :: struct {texture: ^sdl.GPUTexture, width: u32, height: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L164)
 
 Sdl_Swapchain_Image records one acquired presentation texture and extent.
 
@@ -3411,7 +3411,7 @@ Sdl_Swapchain_Image records one acquired presentation texture and extent.
 Sdl_Window_Metrics :: struct {window_width: int, window_height: int, logical_width: int, logical_height: int, pixel_width: int, pixel_height: int, pixel_density: f32, display_scale: f32, content_scale: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L45)
 
 Sdl_Window_Metrics records one stable logical and physical window observation.
 
@@ -3423,7 +3423,7 @@ Sdl_Window_Metrics records one stable logical and physical window observation.
 Sdl_Windows_Accessibility_Operations :: struct {user_data: rawptr, hwnd: proc(user_data: rawptr, window: ^sdl.Window) -> rawptr, publish: proc(user_data: rawptr, owner: ^native_accessibility.Adapter, hwnd: rawptr, input: Sdl_Accessibility_Tree_Input) -> bool, show: proc(user_data: rawptr, window: ^sdl.Window) -> bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/sdl_platform.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/sdl_platform.odin#L155)
 
 Sdl_Windows_Accessibility_Operations isolates HWND admission ordering for tests.
 
@@ -3435,7 +3435,7 @@ Sdl_Windows_Accessibility_Operations isolates HWND admission ordering for tests.
 Stroke_Draw :: struct {first_vertex: u32, vertex_count: u32, scissor: Draw_Scissor, vertex_uniforms: Stroke_Vertex_Uniforms, fragment_uniforms: Stroke_Fragment_Uniforms}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L145)
 
 Stroke_Draw identifies one contiguous triangle-list stroke and its uniforms.
 
@@ -3447,7 +3447,7 @@ Stroke_Draw identifies one contiguous triangle-list stroke and its uniforms.
 Stroke_Fragment_Uniforms :: struct {light_direction_view: [3]f32, ambient: f32, diffuse: f32, material_roughness: f32, material_fresnel_0: f32, material_specular_tint: f32, material_shadow_limit: f32, radius: f32, stroke_mode: f32, strip_alpha: f32, segment_p0: [2]f32, segment_p1: [2]f32, strip_color: [3]f32, strip_side_extent: f32, arc_intersections_enabled: f32, intersection_depth_width: f32, attachment_extent: f32, occluder_count: u32, occluder_p0_p1: [2][4]f32, occluder_radius_depths: [2][4]f32, occluder_tangent: [2][4]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L65)
 
 Stroke_Fragment_Uniforms matches the reflected stroke3d fragment cbuffer.
 
@@ -3459,7 +3459,7 @@ Stroke_Fragment_Uniforms matches the reflected stroke3d fragment cbuffer.
 Stroke_Vertex :: struct {position: [3]f32, auxiliary: [2]f32, color: [4]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L49)
 
 Stroke_Vertex is the fixed vertex ABI consumed by stroke3d.vert.
 
@@ -3471,7 +3471,7 @@ Stroke_Vertex is the fixed vertex ABI consumed by stroke3d.vert.
 Stroke_Vertex_Uniforms :: struct {clip_from_model: [16]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/draw_encoder.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/draw_encoder.odin#L58)
 
 Stroke_Vertex_Uniforms maps one logical frame into GPU clip coordinates.
 
@@ -3483,7 +3483,7 @@ Stroke_Vertex_Uniforms maps one logical frame into GPU clip coordinates.
 Texture_Operation :: struct {kind: Texture_Operation_Kind, texture: rawptr, width: u32, height: u32, format: Texture_Pixel_Format, source: []u8, byte_offset: u32, byte_count: u32, identity: u64, generation: u64, completion: Texture_Operation_Completion, user_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L49)
 
 Texture_Operation is one bounded request retaining no source pixel ownership.
 
@@ -3495,7 +3495,7 @@ Texture_Operation is one bounded request retaining no source pixel ownership.
 Texture_Operation_Callback :: struct {handler: Texture_Operation_Completion, user_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L32)
 
 Texture_Operation_Callback groups one optional completion and its owner context.
 
@@ -3507,7 +3507,7 @@ Texture_Operation_Callback groups one optional completion and its owner context.
 Texture_Operation_Queue :: struct {operations: [TEXTURE_OPERATION_CAPACITY]Texture_Operation, count: int, byte_count: u32, overflow_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L65)
 
 Texture_Operation_Queue stores ordered requests in caller-owned fixed storage.
 
@@ -3519,6 +3519,6 @@ Texture_Operation_Queue stores ordered requests in caller-owned fixed storage.
 Texture_Upload_Request :: struct {kind: Texture_Operation_Kind, texture: Sampled_Texture, format: Texture_Pixel_Format, source: []u8, identity: u64, generation: u64, callback: Texture_Operation_Callback}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/native/texture_operations.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/texture_operations.odin#L38)
 
 Texture_Upload_Request describes one complete queued create or update copy.

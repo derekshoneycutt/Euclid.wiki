@@ -2,12 +2,12 @@
 
 # Odin Package `libraryservice`
 
-Source: [`src/view/ui/library/service`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service)
+Source: [`src/view/ui/library/service`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service)
 
 ## Source Files
 
-- [`src/view/ui/library/service/library_search.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin)
-- [`src/view/ui/library/service/library_search_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin)
+- [`src/view/ui/library/service/library_search.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin)
+- [`src/view/ui/library/service/library_search_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/ui/library/service`](https://github.com/derekshoneycutt/Eucli
 library_search_add_result_path :: proc(search: ^viewmodel.Library_Search_State, ji: ^bridgemodel.Euclid_Julia_Interface, key: ^viewcontent.Search_Document_Key) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L83)
 
 library_search_add_result_path resolves one key and retains its complete ancestry.
 
@@ -31,7 +31,7 @@ library_search_add_result_path resolves one key and retains its complete ancestr
 library_search_add_visible_id :: proc(search: ^viewmodel.Library_Search_State, stable_id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L53)
 
 library_search_add_visible_id inserts one UUID into the bounded visible set.
 
@@ -43,7 +43,7 @@ library_search_add_visible_id inserts one UUID into the bounded visible set.
 library_search_commit_derives_visible_ancestry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L157)
 
 Verify a current result derives ancestors without mutating stored expansion.
 
@@ -55,7 +55,7 @@ Verify a current result derives ancestors without mutating stored expansion.
 library_search_commit_records_typed_evidence :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L204)
 
 Verify accepted results publish counts, generations, and suggestion status.
 
@@ -67,7 +67,7 @@ Verify accepted results publish counts, generations, and suggestion status.
 library_search_commit_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L189)
 
 Verify stale result generations cannot replace accepted display state.
 
@@ -79,7 +79,7 @@ Verify stale result generations cannot replace accepted display state.
 library_search_commit_result :: proc(state: ^core.Euclid_General_State, result: ^viewcontent.Search_Query_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L102)
 
 library_search_commit_result accepts one current worker result into display state.
 
@@ -91,7 +91,7 @@ library_search_commit_result accepts one current worker result into display stat
 library_search_content_generation_changed :: proc(search: ^viewmodel.Library_Search_State, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L202)
 
 Requery retained intent against new content without accepting retired-index results.
 
@@ -103,7 +103,7 @@ Requery retained intent against new content without accepting retired-index resu
 library_search_debounce_and_submit_timing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L242)
 
 Verify debounce waits for elapsed time while explicit submit is immediate.
 
@@ -115,7 +115,7 @@ Verify debounce waits for elapsed time while explicit submit is immediate.
 library_search_debounce_ready :: proc(search: ^viewmodel.Library_Search_State, frame_dt: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L173)
 
 library_search_debounce_ready advances pending input and reports submission timing.
 
@@ -127,7 +127,7 @@ library_search_debounce_ready advances pending input and reports submission timi
 library_search_drain_results :: proc(state: ^core.Euclid_General_State, service: ^viewcontent.Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L137)
 
 library_search_drain_results commits only current worker publications.
 
@@ -139,7 +139,7 @@ library_search_drain_results commits only current worker publications.
 library_search_find_node :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L68)
 
 library_search_find_node resolves one built-in UUID against the current registry.
 
@@ -151,7 +151,7 @@ library_search_find_node resolves one built-in UUID against the current registry
 library_search_packaged_index_commits_visible_node :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L273)
 
 Verify the packaged index reaches display-owned tree identity through the real worker.
 
@@ -163,7 +163,7 @@ Verify the packaged index reaches display-owned tree identity through the real w
 library_search_quality_fixture_matches :: proc(t: ^testing.T, service: ^viewcontent.Content_Service, registry: ^bridgemodel.Euclid_Julia_Interface, fixture: Library_Search_Quality_Fixture, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L121)
 
 library_search_quality_fixture_matches checks one natural query against the packaged corpus.
 
@@ -175,7 +175,7 @@ library_search_quality_fixture_matches checks one natural query against the pack
 library_search_record_clear_commit :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L48)
 
 library_search_record_clear_commit publishes immediate restoration of the full tree.
 
@@ -187,7 +187,7 @@ library_search_record_clear_commit publishes immediate restoration of the full t
 library_search_record_commit :: proc(state: ^core.Euclid_General_State, returned_count, total_count: u32, more_available, suggestion_available: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L12)
 
 library_search_record_commit publishes one accepted display-owned search result.
 
@@ -199,7 +199,7 @@ library_search_record_commit publishes one accepted display-owned search result.
 library_search_requeries_after_content_publication :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L254)
 
 Content replacement invalidates old projections and immediately reissues retained intent.
 
@@ -211,7 +211,7 @@ Content replacement invalidates old projections and immediately reissues retaine
 library_search_submit_current :: proc(state: ^core.Euclid_General_State, service: ^viewcontent.Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L149)
 
 library_search_submit_current validates and nonblockingly submits current intent.
 
@@ -223,7 +223,7 @@ library_search_submit_current validates and nonblockingly submits current intent
 search_test_document_key :: proc(text: string) -> viewcontent.Search_Document_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search_test.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search_test.odin#L114)
 
 search_test_document_key builds one canonical built-in result identity.
 
@@ -235,6 +235,6 @@ search_test_document_key builds one canonical built-in result identity.
 service_library_search :: proc(state: ^core.Euclid_General_State, service: ^viewcontent.Content_Service, frame_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/library/service/library_search.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/service/library_search.odin#L184)
 
 service_library_search advances debounce, submission, and result commitment.

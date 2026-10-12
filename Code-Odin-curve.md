@@ -2,12 +2,12 @@
 
 # Odin Package `curve`
 
-Source: [`src/shapes/curve`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve)
+Source: [`src/shapes/curve`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve)
 
 ## Source Files
 
-- [`src/shapes/curve/curve.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin)
-- [`src/shapes/curve/curve_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin)
+- [`src/shapes/curve/curve.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin)
+- [`src/shapes/curve/curve_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/shapes/curve`](https://github.com/derekshoneycutt/Euclid/blob/8d5c
 Curve_Explication_Status :: enum u8 {Complete, Capacity_Limited, Invalid_Input}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L26)
 
 Report whether bounded explication satisfied every requested subdivision.
 
@@ -33,7 +33,7 @@ Report whether bounded explication satisfied every requested subdivision.
 curve_cusp_parameter :: proc(sequence: Curve_Cusp_Sequence, member: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L234)
 
 Return the exact parameter associated with one cusp sequence member.
 
@@ -45,7 +45,7 @@ Return the exact parameter associated with one cusp sequence member.
 curve_cusp_scales_match :: proc(first, second: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L206)
 
 Return whether two positive curve scales agree within floating-point noise.
 
@@ -57,7 +57,7 @@ Return whether two positive curve scales agree within floating-point noise.
 curve_cusp_sequence :: proc(start, finish: f32, frequency, offset: f64) -> Curve_Cusp_Sequence {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L218)
 
 Build the bounded directed integer range intersecting one cusp equation.
 
@@ -69,7 +69,7 @@ Build the bounded directed integer range intersecting one cusp equation.
 curve_explication_result :: proc(vertices: []Vector3, kinds: []Curve_Point_Kind, finalization: Curve_Explication_Finalization) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L419)
 
 Build one bounded result from sampled points and the reached frontier.
 
@@ -81,7 +81,7 @@ Build one bounded result from sampled points and the reached frontier.
 curve_explication_status :: proc(capacity_limited: bool) -> Curve_Explication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L335)
 
 Map bounded construction pressure to the public explication status.
 
@@ -93,7 +93,7 @@ Map bounded construction pressure to the public explication status.
 curve_explication_topology :: proc(vertices: []Vector3, kinds: []Curve_Point_Kind, count: int, complete: bool) -> Curve_Topology {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L300)
 
 Classify closure from complete world-space output and endpoint cusp intent.
 
@@ -105,7 +105,7 @@ Classify closure from complete world-space output and endpoint cusp intent.
 curve_insert_base_parameters :: proc(buffer: Curve_Parameter_Buffer, count: int, finish: f32, segment_count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L318)
 
 Insert the optional base grid after every mandatory cusp boundary.
 
@@ -117,7 +117,7 @@ Insert the optional base grid after every mandatory cusp boundary.
 curve_insert_parameter :: proc(buffer: Curve_Parameter_Buffer, count: int, parameter: f32, kind: Curve_Point_Kind) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L240)
 
 Insert or merge one parameter in directed order without weakening cusp intent.
 
@@ -129,7 +129,7 @@ Insert or merge one parameter in directed order without weakening cusp intent.
 curve_insert_parameter_midpoint :: proc(parameters: []f32, kinds: []Curve_Point_Kind, count, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L344)
 
 Insert one ordinary midpoint while preserving aligned cusp kinds.
 
@@ -141,7 +141,7 @@ Insert one ordinary midpoint while preserving aligned cusp kinds.
 curve_parameters_match :: proc(first, second: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L212)
 
 Return whether two parameters identify the same stable boundary.
 
@@ -153,7 +153,7 @@ Return whether two parameters identify the same stable boundary.
 curve_seed_cusp_parameters :: proc(parameters: []f32, kinds: []Curve_Point_Kind, start, finish: f32, sequence: Curve_Cusp_Sequence) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L268)
 
 Seed mandatory cusp boundaries, retaining a directed prefix on overflow.
 
@@ -165,7 +165,7 @@ Seed mandatory cusp boundaries, retaining a directed prefix on overflow.
 curve_test_distinct_cusp_count :: proc(kinds: []Curve_Point_Kind, result: Curve_Explication_Result) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L10)
 
 Count geometric cusp vertices, excluding a duplicated cusp-closed endpoint.
 
@@ -177,7 +177,7 @@ Count geometric cusp vertices, excluding a duplicated cusp-closed endpoint.
 curve_test_has_marked_point :: proc(vertices: []Vector3, kinds: []Curve_Point_Kind, count: int, expected: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L25)
 
 Return whether a marked output contains the exact point at one parameter.
 
@@ -189,7 +189,7 @@ Return whether a marked output contains the exact point at one parameter.
 cycloid_contact_point :: proc(first, second: Vector3, rolling_radius, parameter_midpoint, parameter: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L170)
 
 Resolve the centered no-slip contact point for one rolling parameter.
 
@@ -201,7 +201,7 @@ Resolve the centered no-slip contact point for one rolling parameter.
 cycloid_curve_explication_preserves_revealed_prefix :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L229)
 
 Verify adaptive reveal preserves completed boundaries and exact frontier.
 
@@ -213,7 +213,7 @@ Verify adaptive reveal preserves completed boundaries and exact frontier.
 cycloid_curve_frontier_preserves_cusp_transition :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L360)
 
 Verify a reveal endpoint changes kind only when it reaches an analytic cusp.
 
@@ -225,7 +225,7 @@ Verify a reveal endpoint changes kind only when it reaches an analytic cusp.
 cycloid_curve_marked_explication_rejects_short_kinds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L405)
 
 Verify marked explication rejects a kind stream that cannot remain aligned.
 
@@ -237,7 +237,7 @@ Verify marked explication rejects a kind stream that cannot remain aligned.
 cycloid_curve_marks_phase_shifted_cusps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L341)
 
 Verify phase-shifted cycloid cusps are inserted at their exact parameters.
 
@@ -249,7 +249,7 @@ Verify phase-shifted cycloid cusps are inserted at their exact parameters.
 cycloid_curve_rejects_curtate_and_prolate_cusps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L386)
 
 Verify noncontact cycloids remain ordinary for both tracer-distance directions.
 
@@ -261,7 +261,7 @@ Verify noncontact cycloids remain ordinary for both tracer-distance directions.
 cycloid_curve_two_revolutions_use_literal_line :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L190)
 
 Verify two revolutions are centered on the literal rail with three cusp contacts.
 
@@ -273,7 +273,7 @@ Verify two revolutions are centered on the literal rail with three cusp contacts
 cycloid_emit_frontier_samples :: proc(input: Cycloid_Explication_Samples) -> Curve_Explication_Finalization {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L431)
 
 Emit sampled cycloid points through its requested draw frontier.
 
@@ -285,7 +285,7 @@ Emit sampled cycloid points through its requested draw frontier.
 cycloid_explicate :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, vertices: []Vector3) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L496)
 
 Explicate one cycloid for consumers that need only its sampled positions.
 
@@ -297,7 +297,7 @@ Explicate one cycloid for consumers that need only its sampled positions.
 cycloid_explicate_internal :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, vertices: []Vector3, output_kinds: []Curve_Point_Kind) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L465)
 
 Explicate a cycloid interval through the shared marked implementation.
 
@@ -309,7 +309,7 @@ Explicate a cycloid interval through the shared marked implementation.
 cycloid_explicate_marked :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, vertices: []Vector3, kinds: []Curve_Point_Kind) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L489)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L489)
 
 Explicate one cycloid while preserving aligned analytic cusp metadata.
 
@@ -321,7 +321,7 @@ Explicate one cycloid while preserving aligned analytic cusp metadata.
 cycloid_explication_is_valid :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, vertices: []Vector3, kinds: []Curve_Point_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L409)
 
 Validate cycloid geometry and aligned output capacity before mutation.
 
@@ -333,7 +333,7 @@ Validate cycloid geometry and aligned output capacity before mutation.
 cycloid_full_domain_parameters :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, parameters: ^[CYCLOID_MAX_VERTICES]f32, kinds: ^[CYCLOID_MAX_VERTICES]Curve_Point_Kind) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L371)
 
 Build deterministic adaptive boundaries over one complete cycloid domain.
 
@@ -345,7 +345,7 @@ Build deterministic adaptive boundaries over one complete cycloid domain.
 cycloid_line_basis :: proc(first, second: Vector3) -> (: Vector3, : Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L162)
 
 Resolve one literal cycloid rail's unit tangent and upward planar normal.
 
@@ -357,7 +357,7 @@ Resolve one literal cycloid rail's unit tangent and upward planar normal.
 cycloid_point :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, parameter: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L179)
 
 Evaluate one point from a validated literal-line cycloid description.
 
@@ -369,7 +369,7 @@ Evaluate one point from a validated literal-line cycloid description.
 cycloid_segment_needs_refinement :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid, parameter_a, parameter_b: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L355)
 
 Return whether one cycloid interval needs another midpoint sample.
 
@@ -381,7 +381,7 @@ Return whether one cycloid interval needs another midpoint sample.
 cycloid_tool_pose :: proc(first, second: Vector3, value: shapemodel.Shape_Cycloid_Tool) -> Cycloid_Tool_Pose {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L192)
 
 Resolve one validated line-and-circle guide into render-ready pose values.
 
@@ -393,7 +393,7 @@ Resolve one validated line-and-circle guide into render-ready pose values.
 cycloid_tool_pose_follows_endpoint_direction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L212)
 
 Verify rotated rails determine both rolling centers and material orientation.
 
@@ -405,7 +405,7 @@ Verify rotated rails determine both rolling centers and material orientation.
 parameter_precedes_frontier :: proc(start, finish, parameter, frontier: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L503)
 
 Return whether a parameter is no later than the frontier in domain direction.
 
@@ -417,7 +417,7 @@ Return whether a parameter is no later than the frontier in domain direction.
 rotate_planar :: proc(vector: Vector3, angle: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L106)
 
 Rotate one planar vector while preserving its z coordinate.
 
@@ -429,7 +429,7 @@ Rotate one planar vector while preserving its z coordinate.
 trochoid_curve_cusp_capacity_is_bounded_and_deterministic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L315)
 
 Verify pathological cusp density reports a deterministic bounded result.
 
@@ -441,7 +441,7 @@ Verify pathological cusp density reports a deterministic bounded result.
 trochoid_curve_eleven_half_hypocycloid_is_complete_and_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L143)
 
 Verify the longest planned rational hypocycloid closes without exhausting storage.
 
@@ -453,7 +453,7 @@ Verify the longest planned rational hypocycloid closes without exhausting storag
 trochoid_curve_explication_preserves_revealed_prefix :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L88)
 
 Verify reveal growth retains every established adaptive vertex and adds its endpoint.
 
@@ -465,7 +465,7 @@ Verify reveal growth retains every established adaptive vertex and adds its endp
 trochoid_curve_explication_rejects_short_output :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L130)
 
 Verify insufficient output storage is rejected without writing a partial curve.
 
@@ -477,7 +477,7 @@ Verify insufficient output storage is rejected without writing a partial curve.
 trochoid_curve_explication_supports_reverse_domains :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L112)
 
 Verify reverse directed domains explicate from their start toward their frontier.
 
@@ -489,7 +489,7 @@ Verify reverse directed domains explicate from their start toward their frontier
 trochoid_curve_external_cardioid_starts_at_fixed_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L39)
 
 Verify an external equal-circle trochoid starts at its contact-aligned cusp.
 
@@ -501,7 +501,7 @@ Verify an external equal-circle trochoid starts at its contact-aligned cusp.
 trochoid_curve_five_point_hypotrochoid_is_complete_and_closed :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L168)
 
 Verify the planned 5:3:5 Hypotrochoid closes within bounded curve storage.
 
@@ -513,7 +513,7 @@ Verify the planned 5:3:5 Hypotrochoid closes within bounded curve storage.
 trochoid_curve_internal_contact_and_orientation_are_outward :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L57)
 
 Verify an internal rolling circle starts at the outward fixed-circle contact.
 
@@ -525,7 +525,7 @@ Verify an internal rolling circle starts at the outward fixed-circle contact.
 trochoid_curve_marks_canonical_cusp_families :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L254)
 
 Verify canonical closed trochoids expose their distinct analytic cusp counts.
 
@@ -537,7 +537,7 @@ Verify canonical closed trochoids expose their distinct analytic cusp counts.
 trochoid_curve_marks_reverse_domain_cusps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L299)
 
 Verify reverse domains retain the same exact cusp family in reverse order.
 
@@ -549,7 +549,7 @@ Verify reverse domains retain the same exact cusp family in reverse order.
 trochoid_curve_refinement_capacity_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L420)
 
 Verify optional refinement saturation remains bounded after mandatory cusp work.
 
@@ -561,7 +561,7 @@ Verify optional refinement saturation remains bounded after mandatory cusp work.
 trochoid_curve_rejects_noncontact_cusp_candidates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L283)
 
 Verify curtate and prolate trochoids never acquire analytic cusp marks.
 
@@ -573,7 +573,7 @@ Verify curtate and prolate trochoids never acquire analytic cusp marks.
 trochoid_curve_rotation_and_tracer_phase_are_independent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve_test.odin#L75)
 
 Verify planar rotation and independent tracer phase transform the evaluator.
 
@@ -585,7 +585,7 @@ Verify planar rotation and independent tracer phase transform the evaluator.
 trochoid_cusp_sequence :: proc(value: shapemodel.Shape_Trochoid) -> Curve_Cusp_Sequence {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L528)
 
 Return the analytic cusp sequence for one canonical trochoid.
 
@@ -597,7 +597,7 @@ Return the analytic cusp sequence for one canonical trochoid.
 trochoid_emit_frontier_samples :: proc(input: Trochoid_Explication_Samples) -> Curve_Explication_Finalization {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L577)
 
 Emit sampled trochoid points through its requested draw frontier.
 
@@ -609,7 +609,7 @@ Emit sampled trochoid points through its requested draw frontier.
 trochoid_explicate :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, vertices: []Vector3) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L643)
 
 Explicate one trochoid for consumers that need only its sampled positions.
 
@@ -621,7 +621,7 @@ Explicate one trochoid for consumers that need only its sampled positions.
 trochoid_explicate_internal :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, vertices: []Vector3, output_kinds: []Curve_Point_Kind) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L611)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L611)
 
 Explicate a trochoid interval through the shared marked implementation.
 
@@ -633,7 +633,7 @@ Explicate a trochoid interval through the shared marked implementation.
 trochoid_explicate_marked :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, vertices: []Vector3, kinds: []Curve_Point_Kind) -> Curve_Explication_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L636)
 
 Explicate one trochoid while preserving aligned analytic cusp metadata.
 
@@ -645,7 +645,7 @@ Explicate one trochoid while preserving aligned analytic cusp metadata.
 trochoid_full_domain_parameters :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, parameters: ^[TROCHOID_MAX_VERTICES]f32, kinds: ^[TROCHOID_MAX_VERTICES]Curve_Point_Kind) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L543)
 
 Build deterministic adaptive boundaries over the complete directed domain.
 
@@ -657,7 +657,7 @@ Build deterministic adaptive boundaries over the complete directed domain.
 trochoid_orbit_radius :: proc(mode: shapemodel.Shape_Trochoid_Mode, fixed_radius, rolling_radius: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L113)
 
 Return the rolling-center orbital radius for one valid circle pair.
 
@@ -669,7 +669,7 @@ Return the rolling-center orbital radius for one valid circle pair.
 trochoid_point :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, parameter: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L133)
 
 Evaluate one point from a validated canonical trochoid description.
 
@@ -681,7 +681,7 @@ Evaluate one point from a validated canonical trochoid description.
 trochoid_rolling_orientation :: proc(mode: shapemodel.Shape_Trochoid_Mode, orbit_radius, rolling_radius, parameter, orientation_offset: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L122)
 
 Return one rolling circle's contact-aligned material orientation.
 
@@ -693,7 +693,7 @@ Return one rolling circle's contact-aligned material orientation.
 trochoid_segment_needs_refinement :: proc(center: Vector3, value: shapemodel.Shape_Trochoid, first, second: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L512)
 
 Return whether one parameter interval needs another midpoint sample.
 
@@ -705,7 +705,7 @@ Return whether one parameter interval needs another midpoint sample.
 trochoid_tool_pose :: proc(center: Vector3, value: shapemodel.Shape_Trochoid_Tool) -> Trochoid_Tool_Pose {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L148)
 
 Resolve one validated two-ring guide into render-ready planar pose values.
 
@@ -719,7 +719,7 @@ Resolve one validated two-ring guide into render-ready planar pose values.
 Curve_Cusp_Sequence :: struct {first: int, last: int, step: int, frequency: f64, offset: f64, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L40)
 
 Hold one directed integer family of analytic cusp parameters.
 
@@ -731,7 +731,7 @@ Hold one directed integer family of analytic cusp parameters.
 Curve_Explication_Finalization :: struct {vertex_count: int, capacity_limited: bool, frontier_reached: bool, domain_finished: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L73)
 
 Final sampled extent and status inputs shared by marked curve explications.
 
@@ -743,7 +743,7 @@ Final sampled extent and status inputs shared by marked curve explications.
 Curve_Explication_Result :: struct {vertex_count: int, status: Curve_Explication_Status, topology: Curve_Topology}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L33)
 
 Report the initialized output prefix and its bounded completion status.
 
@@ -755,7 +755,7 @@ Report the initialized output prefix and its bounded completion status.
 Curve_Parameter_Buffer :: struct {parameters: []f32, kinds: []Curve_Point_Kind, start: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L50)
 
 Group aligned directed parameter storage for bounded insertion helpers.
 
@@ -767,7 +767,7 @@ Group aligned directed parameter storage for bounded insertion helpers.
 Cycloid_Explication_Samples :: struct {first, second: Vector3, value: shapemodel.Shape_Cycloid, parameters: []f32, kinds: []Curve_Point_Kind, parameter_count: int, capacity_limited: bool, vertices: []Vector3, output_kinds: []Curve_Point_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L81)
 
 Prepared cycloid samples and destinations for one bounded frontier emission.
 
@@ -779,7 +779,7 @@ Prepared cycloid samples and destinations for one bounded frontier emission.
 Cycloid_Tool_Pose :: struct {baseline_start: Vector3, baseline_finish: Vector3, contact: Vector3, rolling_center: Vector3, rolling_orientation: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L64)
 
 Resolve the literal rail, rolling circle, and material orientation for one parameter.
 
@@ -791,7 +791,7 @@ Resolve the literal rail, rolling circle, and material orientation for one param
 Trochoid_Explication_Samples :: struct {center: Vector3, value: shapemodel.Shape_Trochoid, parameters: []f32, kinds: []Curve_Point_Kind, parameter_count: int, capacity_limited: bool, vertices: []Vector3, output_kinds: []Curve_Point_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L93)
 
 Prepared trochoid samples and destinations for one bounded frontier emission.
 
@@ -803,6 +803,6 @@ Prepared trochoid samples and destinations for one bounded frontier emission.
 Trochoid_Tool_Pose :: struct {fixed_center: Vector3, rolling_center: Vector3, rolling_orientation: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/shapes/curve/curve.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/curve/curve.odin#L57)
 
 Resolve the two centers and rolling-body orientation for one guide parameter.

@@ -2,12 +2,12 @@
 
 # Odin Package `viewgraphics`
 
-Source: [`src/view/terminal/graphics`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics)
+Source: [`src/view/terminal/graphics`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics)
 
 ## Source Files
 
-- [`src/view/terminal/graphics/playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin)
-- [`src/view/terminal/graphics/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin)
+- [`src/view/terminal/graphics/playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin)
+- [`src/view/terminal/graphics/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/view/terminal/graphics`](https://github.com/derekshoneycutt/Euclid
 Playback_Upload_Handler :: #type proc(user_data: rawptr, id: termattachment.Attachment_Id, pixels: []u8) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L21)
 
 Display-owned upload capability used to commit one complete animation canvas.
 
@@ -33,7 +33,7 @@ Display-owned upload capability used to commit one complete animation canvas.
 Operation_State :: enum u8 {Idle, Preflight_Retry, Preflight_Queued, Retry, Queued}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L32)
 
 Display-owner lifecycle for one decode request and its task payload.
 
@@ -47,7 +47,7 @@ Display-owner lifecycle for one decode request and its task payload.
 gif_preflight_task_execute :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L328)
 
 Inspect one complete GIF without allocating decoded pixel storage.
 
@@ -59,7 +59,7 @@ Inspect one complete GIF without allocating decoded pixel storage.
 operation_apply_mutations :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1144)
 
 Commit every ready Kitty store mutation in retained terminal stream order.
 
@@ -71,7 +71,7 @@ Commit every ready Kitty store mutation in retained terminal stream order.
 operation_discard :: proc(service: ^Service, operation: ^Operation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L496)
 
 Release all terminal ownership associated with one failed or stale decode.
 
@@ -86,7 +86,7 @@ Side effects:
 operation_finish :: proc(service: ^Service, operation: ^Operation, result: taskpool.Task_Result, joined: taskpool.Task_Join_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1163)
 
 Consume one joined task result and release its operation slot.
 
@@ -101,7 +101,7 @@ Side effects:
 operation_intake :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1253)
 
 Fill idle operation slots from the terminal decode queue.
 
@@ -113,7 +113,7 @@ Fill idle operation slots from the terminal decode queue.
 operation_poll_all :: proc(service: ^Service, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1233)
 
 Join every ready operation without waiting on pending work.
 
@@ -125,7 +125,7 @@ Join every ready operation without waiting on pending work.
 operation_preflight_admit :: proc(service: ^Service, operation: ^Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L539)
 
 Reserve and place the exact target selected by one joined GIF inspection.
 
@@ -137,7 +137,7 @@ Reserve and place the exact target selected by one joined GIF inspection.
 operation_preflight_finish :: proc(service: ^Service, operation: ^Operation, result: taskpool.Task_Result, joined: taskpool.Task_Join_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1197)
 
 Consume one joined GIF inspection and transition its slot into decode retry.
 
@@ -149,7 +149,7 @@ Consume one joined GIF inspection and transition its slot into decode retry.
 operation_preflight_prepare :: proc(service: ^Service, operation: ^Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L477)
 
 Bind immutable transfer input and limits for one asynchronous GIF inspection.
 
@@ -161,7 +161,7 @@ Bind immutable transfer input and limits for one asynchronous GIF inspection.
 operation_preflight_reserve :: proc(service: ^Service, operation: ^Operation, inspection: termgraphicsprepare.Gif_Animation_Inspection) -> (: termattachment.Attachment_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L512)
 
 Reserve and place the exact target selected by one joined GIF inspection.
 
@@ -173,7 +173,7 @@ Reserve and place the exact target selected by one joined GIF inspection.
 operation_preparation_publish :: proc(service: ^Service, decode: gfxprotocol.Graphics_Decode_Request) -> termattachment.Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1101)
 
 Commit one joined decode through its matching static or animation publication path.
 
@@ -188,7 +188,7 @@ Returns:
 operation_prepare :: proc(service: ^Service, operation: ^Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L443)
 
 Convert protocol-neutral decode metadata into one worker preparation request.
 
@@ -203,7 +203,7 @@ Returns:
 operation_prepare_kind :: proc(decode_kind: gfxprotocol.Graphics_Decode_Kind) -> (: termgraphicsprepare.Prepare_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L411)
 
 Convert protocol-neutral decode metadata into one worker preparation request.
 
@@ -215,7 +215,7 @@ Convert protocol-neutral decode metadata into one worker preparation request.
 operation_prepare_output :: proc(service: ^Service, operation: ^Operation, kind: termgraphicsprepare.Prepare_Kind) -> Prepare_Output {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L426)
 
 Bind the pending attachment destinations required by one preparation kind.
 
@@ -227,7 +227,7 @@ Bind the pending attachment destinations required by one preparation kind.
 operation_publish :: proc(service: ^Service, decode: gfxprotocol.Graphics_Decode_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1113)
 
 Publish one successfully decoded attachment or record its rejection.
 
@@ -239,7 +239,7 @@ Publish one successfully decoded attachment or record its rejection.
 operation_submit_all :: proc(service: ^Service, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1282)
 
 Attempt bounded submissions while retaining ownership on queue pressure.
 
@@ -251,7 +251,7 @@ Attempt bounded submissions while retaining ownership on queue pressure.
 playback_apply_command :: proc(service: ^Service, command: gfxprotocol.Kitty_Animation_Command, now_ns: u64, upload: Playback_Upload_Handler, user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L904)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L904)
 
 Apply one retained Kitty animation effect after exact-generation validation.
 
@@ -263,7 +263,7 @@ Apply one retained Kitty animation effect after exact-generation validation.
 playback_apply_commands :: proc(service: ^Service, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L980)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L980)
 
 Consume retained Kitty animation effects in terminal stream order.
 
@@ -275,7 +275,7 @@ Consume retained Kitty animation effects in terminal stream order.
 playback_apply_texture_command :: proc(service: ^Service, command: gfxprotocol.Kitty_Animation_Command, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L941)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L941)
 
 Apply one parser-retained frame command to the resident texture.
 
@@ -287,7 +287,7 @@ Apply one parser-retained frame command to the resident texture.
 playback_begin :: proc(id: termattachment.Attachment_Id, animation: termattachment.Animation_View, now_ns: u64) -> (: Playback_Entry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L39)
 
 Initialize playback at frame zero for one published immutable timeline.
 
@@ -299,7 +299,7 @@ Initialize playback at frame zero for one published immutable timeline.
 playback_command_candidate :: proc(entry: Playback_Entry, command: gfxprotocol.Kitty_Animation_Command, animation: termattachment.Animation_View, now_ns: u64) -> (: Playback_Entry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L865)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L865)
 
 Build one Kitty-selected playback candidate without changing committed state.
 
@@ -311,7 +311,7 @@ Build one Kitty-selected playback candidate without changing committed state.
 playback_commit_plan :: proc(service: ^Service, entry: ^Playback_Entry, plan: Playback_Plan) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L992)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L992)
 
 Advance one exact-generation playback entry and commit only after upload succeeds.
 
@@ -323,7 +323,7 @@ Advance one exact-generation playback entry and commit only after upload succeed
 playback_deadline :: proc(now_ns, duration_ns: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L31)
 
 Add one frame duration to display time without wrapping.
 
@@ -335,7 +335,7 @@ Add one frame duration to display time without wrapping.
 playback_entry_valid :: proc(entry: Playback_Entry, animation: termattachment.Animation_View) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L54)
 
 Plan bounded due transitions without mutating the committed playback entry.
 
@@ -347,7 +347,7 @@ Plan bounded due transitions without mutating the committed playback entry.
 playback_pause :: proc(entry: ^Playback_Entry, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L106)
 
 Freeze one timeline while retaining its exact remaining frame duration.
 
@@ -359,7 +359,7 @@ Freeze one timeline while retaining its exact remaining frame duration.
 playback_plan :: proc(entry: Playback_Entry, animation: termattachment.Animation_View, now_ns: u64) -> Playback_Plan {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L67)
 
 Plan bounded due transitions without mutating the committed playback entry.
 
@@ -375,7 +375,7 @@ Returns:
 playback_resume :: proc(entry: ^Playback_Entry, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L115)
 
 Resume one frozen timeline without applying elapsed wall-clock catch-up.
 
@@ -387,7 +387,7 @@ Resume one frozen timeline without applying elapsed wall-clock catch-up.
 playback_update_all :: proc(service: ^Service, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1042)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1042)
 
 Advance every fixed playback slot with bounded per-entry transition work.
 
@@ -399,7 +399,7 @@ Advance every fixed playback slot with bounded per-entry transition work.
 playback_update_entry :: proc(service: ^Service, entry: ^Playback_Entry, now_ns: u64, upload: Playback_Upload_Handler, user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1011)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1011)
 
 Advance one exact-generation playback entry and commit only after upload succeeds.
 
@@ -411,7 +411,7 @@ Advance one exact-generation playback entry and commit only after upload succeed
 playback_upload_frame :: proc(service: ^Service, id: termattachment.Attachment_Id, animation: termattachment.Animation_View, frame_index: int, upload: Playback_Upload) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L849)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L849)
 
 Upload one selected full canvas from an exact live animation generation.
 
@@ -423,7 +423,7 @@ Upload one selected full canvas from an exact live animation generation.
 playback_upload_texture :: proc(user_data: rawptr, id: termattachment.Attachment_Id, pixels: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L821)
 
 Upload one complete animation canvas into its stable display-owned texture.
 
@@ -435,7 +435,7 @@ Upload one complete animation canvas into its stable display-owned texture.
 playback_visibility_begin_frame :: proc(service: ^Service, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L154)
 
 Commit the completed display epoch and open the next fixed visibility epoch.
 
@@ -447,7 +447,7 @@ Commit the completed display epoch and open the next fixed visibility epoch.
 playback_visibility_commit :: proc(entry: ^Playback_Entry, completed_epoch, now_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L125)
 
 Apply one completed draw epoch without charging hidden wall-clock time.
 
@@ -459,7 +459,7 @@ Apply one completed draw epoch without charging hidden wall-clock time.
 playback_visibility_record :: proc(service: ^Service, id: termattachment.Attachment_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L142)
 
 Record an exact animation generation drawn during the open display epoch.
 
@@ -471,7 +471,7 @@ Record an exact animation generation drawn during the open display epoch.
 prepare_task_execute :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L317)
 
 Execute one finite CPU preparation without GPU calls or terminal owners.
 
@@ -486,7 +486,7 @@ Returns:
 raster_rectangles_intersect :: proc(destination, clip: termattachment.Render_Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L129)
 
 Report whether positive frame-local rectangles have visible overlap.
 
@@ -498,7 +498,7 @@ Report whether positive frame-local rectangles have visible overlap.
 service_bind_native :: proc(service: ^Service, platform: ^native.Sdl_Platform, runtime: ^native.Sdl_Draw_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L241)
 
 service_bind_native borrows live display resources for texture publication.
 
@@ -510,7 +510,7 @@ service_bind_native borrows live display resources for texture publication.
 service_bind_session :: proc(service: ^Service, session_generation: u64, parser: ^gfxprotocol.Graphics_Parser_State, store: ^termattachment.Store, trace_ring: ^trace.Ring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L343)
 
 Bind one reusable service to terminal-owned parser and attachment storage.
 
@@ -525,7 +525,7 @@ Returns:
 service_cancel_producer :: proc(service: ^Service, pool: ^taskpool.Task_Pool, producer: termmodel.Terminal_Producer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1352)
 
 Cancel unpublished graphics work from one exact terminal producer.
 
@@ -546,7 +546,7 @@ Side effects:
 service_discard_parser_requests :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1391)
 
 Reject every decode request still waiting in the parser queue.
 
@@ -558,7 +558,7 @@ Reject every decode request still waiting in the parser queue.
 service_draw_raster :: proc(user_data: rawptr, request: termattachment.Raster_Draw_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L217)
 
 Draw one exact-generation texture through the terminal renderer capability.
 
@@ -576,7 +576,7 @@ Notes:
 service_draw_resolved_raster :: proc(service: ^Service, request: termattachment.Raster_Draw_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L178)
 
 Draw a validated raster request through the display-owned encoder.
 
@@ -588,7 +588,7 @@ Draw a validated raster request through the display-owned encoder.
 service_finish_operations :: proc(service: ^Service, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1404)
 
 Discard retry operations and join every queued graphics decode operation.
 
@@ -600,7 +600,7 @@ Discard retry operations and join every queued graphics decode operation.
 service_observe :: proc(service: ^Service, result: ^observe.Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L305)
 
 Copy content-free graphics lifecycle counters into a display observation.
 
@@ -612,7 +612,7 @@ Copy content-free graphics lifecycle counters into a display observation.
 service_observe_attachment_counters :: proc(service: ^Service, result: ^observe.Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L261)
 
 Copy attachment, byte, and admission counters into one observation.
 
@@ -624,7 +624,7 @@ Copy attachment, byte, and admission counters into one observation.
 service_observe_runtime_counters :: proc(service: ^Service, result: ^observe.Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L280)
 
 Copy worker, draw, GIF, and playback counters into one observation.
 
@@ -636,7 +636,7 @@ Copy worker, draw, GIF, and playback counters into one observation.
 service_record_animation :: proc(service: ^Service, id: termattachment.Attachment_Id, frame_index: int, completed_cycles: u64, completed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L384)
 
 Record one committed animation frame or finite completion without pixel content.
 
@@ -648,7 +648,7 @@ Record one committed animation frame or finite completion without pixel content.
 service_record_publication :: proc(service: ^Service, id: termattachment.Attachment_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L360)
 
 Record one exact-generation texture publication as required presentation evidence.
 
@@ -660,7 +660,7 @@ Record one exact-generation texture publication as required presentation evidenc
 service_renderer :: proc(service: ^Service) -> termattachment.Raster_Renderer {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L233)
 
 Return the borrowing renderer capability for one live display service.
 
@@ -672,7 +672,7 @@ Return the borrowing renderer capability for one live display service.
 service_set_draw_encoder :: proc(service: ^Service, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L253)
 
 service_set_draw_encoder binds the encoder used only during one frame build.
 
@@ -684,7 +684,7 @@ service_set_draw_encoder binds the encoder used only during one frame build.
 service_shutdown :: proc(service: ^Service, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1473)
 
 Permanently stop the graphics service after unbinding its current session.
 
@@ -696,7 +696,7 @@ Permanently stop the graphics service after unbinding its current session.
 service_unbind_session :: proc(service: ^Service, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1447)
 
 Unbind one session after quiescing work and destroying every native texture.
 
@@ -712,7 +712,7 @@ Side effects:
 service_unload_textures :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1431)
 
 Unload every resident texture and remove its residency accounting.
 
@@ -724,7 +724,7 @@ Unload every resident texture and remove its residency accounting.
 service_update :: proc(service: ^Service, pool: ^taskpool.Task_Pool, monotonic_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1324)
 
 Advance decode submission, joining, publication, eviction, and deletion once.
 
@@ -739,7 +739,7 @@ Notes:
 texture_activate_playback :: proc(service: ^Service, id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L737)
 
 Start playback for one newly resident animated generation without resetting it.
 
@@ -751,7 +751,7 @@ Start playback for one newly resident animated generation without resetting it.
 texture_animation_payload :: proc(service: ^Service, id: termattachment.Attachment_Id) -> (: termattachment.Payload_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L697)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L697)
 
 Select the committed current canvas of one exact animated attachment.
 
@@ -763,7 +763,7 @@ Select the committed current canvas of one exact animated attachment.
 texture_candidate_commit :: proc(service: ^Service, entry: ^Texture_Entry, id: termattachment.Attachment_Id, candidate: native.Sampled_Texture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L614)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L614)
 
 texture_candidate_commit publishes one successful upload and replacement policy.
 
@@ -775,7 +775,7 @@ texture_candidate_commit publishes one successful upload and replacement policy.
 texture_candidate_enqueue :: proc(service: ^Service, id: termattachment.Attachment_Id, payload: termattachment.Payload_View, info: Texture_Payload_Info) -> native.Sampled_Texture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L756)
 
 Create and enqueue one candidate texture, releasing residency on failure.
 
@@ -787,7 +787,7 @@ Create and enqueue one candidate texture, releasing residency on failure.
 texture_candidate_take_sixel_replacement :: proc(entry: ^Texture_Entry) -> (: termattachment.Placement_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L604)
 
 texture_candidate_take_sixel_replacement consumes pending replacement policy.
 
@@ -799,7 +799,7 @@ texture_candidate_take_sixel_replacement consumes pending replacement policy.
 texture_evict :: proc(user_data: rawptr, id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L568)
 
 Destroy one cache entry selected by attachment residency policy.
 
@@ -814,7 +814,7 @@ Returns:
 texture_payload :: proc(service: ^Service, id: termattachment.Attachment_Id) -> (: termattachment.Payload_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L726)
 
 Select one static payload or the committed current animation canvas.
 
@@ -826,7 +826,7 @@ Select one static payload or the committed current animation canvas.
 texture_payload_info :: proc(payload: termattachment.Payload_View) -> (: Texture_Payload_Info, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L585)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L585)
 
 texture_payload_info resolves exact dimensions and native upload format.
 
@@ -838,7 +838,7 @@ texture_payload_info resolves exact dimensions and native upload format.
 texture_publish :: proc(service: ^Service, id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L788)
 
 Publish one immutable RGBA attachment as an exact display-owned texture.
 
@@ -856,7 +856,7 @@ Notes:
 texture_publish_prepared_all :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1079)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1079)
 
 Publish prepared generations that bypass asynchronous decode, such as Kitty raw data.
 
@@ -872,7 +872,7 @@ Notes:
 texture_service_removals :: proc(service: ^Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L1306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L1306)
 
 Complete deferred deletions after unloading their display-owned textures.
 
@@ -884,7 +884,7 @@ Complete deferred deletions after unloading their display-owned textures.
 texture_update_completed :: proc(user_data: rawptr, identity, generation: u64, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L675)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L675)
 
 texture_update_completed commits one pending playback plan after submission.
 
@@ -896,7 +896,7 @@ texture_update_completed commits one pending playback plan after submission.
 texture_upload_completed :: proc(user_data: rawptr, identity, generation: u64, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L644)
 
 texture_upload_completed publishes one exact candidate after GPU submission.
 
@@ -910,7 +910,7 @@ texture_upload_completed publishes one exact candidate after GPU submission.
 Gif_Preflight_Task :: struct {session_generation: u64, input: []u8, limits: termgraphicsprepare.Gif_Animation_Limits, inspection: termgraphicsprepare.Gif_Animation_Inspection}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L41)
 
 Self-contained GIF inspection payload exclusively owned while queued.
 
@@ -922,7 +922,7 @@ Self-contained GIF inspection payload exclusively owned while queued.
 Operation :: struct {state: Operation_State, decode: gfxprotocol.Graphics_Decode_Request, preflight: Gif_Preflight_Task, task: Prepare_Task, handle: taskpool.Task_Handle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L55)
 
 One decode request retained across queue pressure, execution, and publication.
 
@@ -934,7 +934,7 @@ One decode request retained across queue pressure, execution, and publication.
 Playback_Entry :: struct {attachment_id: termattachment.Attachment_Id, frame_index: int, completed_cycles: u64, deadline_ns: u64, remaining_ns: u64, visible_epoch: u64, active: bool, paused: bool, stopped: bool, loading: bool, completed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L8)
 
 Display-owned shared playback state for one exact attachment generation.
 
@@ -946,7 +946,7 @@ Display-owned shared playback state for one exact attachment generation.
 Playback_Plan :: struct {candidate: Playback_Entry, transition_count: int, frame_changed: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/playback.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/playback.odin#L23)
 
 Transactional frame-selection result committed only after texture upload.
 
@@ -958,7 +958,7 @@ Transactional frame-selection result committed only after texture upload.
 Playback_Upload :: struct {handler: Playback_Upload_Handler, user_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L26)
 
 Borrowed texture upload capability and its opaque display-owned context.
 
@@ -970,7 +970,7 @@ Borrowed texture upload capability and its opaque display-owned context.
 Prepare_Output :: struct {pixels: []u8, frames: []termattachment.Animation_Frame, found: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L64)
 
 Borrowed preparation destinations resolved from one pending attachment.
 
@@ -982,7 +982,7 @@ Borrowed preparation destinations resolved from one pending attachment.
 Prepare_Task :: struct {session_generation: u64, request: termgraphicsprepare.Prepare_Request}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L49)
 
 Self-contained CPU preparation payload exclusively owned while queued.
 
@@ -994,7 +994,7 @@ Self-contained CPU preparation payload exclusively owned while queued.
 Service :: struct {parser: ^gfxprotocol.Graphics_Parser_State, store: ^termattachment.Store, trace_ring: ^trace.Ring, operations: [GRAPHICS_OPERATION_CAPACITY]Operation, textures: [GRAPHICS_TEXTURE_CAPACITY]Texture_Entry, playbacks: [GRAPHICS_TEXTURE_CAPACITY]Playback_Entry, session_generation: u64, monotonic_ns: u64, visibility_epoch: u64, unbinding: bool, stopped: bool, platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, encoder: ^native.Draw_Encoder, queue_full_count: u64, pending_poll_count: u64, failure_count: u64, decode_count: u64, publication_count: u64, cancellation_count: u64, stale_completion_count: u64, eviction_count: u64, playback_transition_count: u64, playback_completion_count: u64, playback_upload_failure_count: u64, playback_stale_count: u64, visibility_pause_count: u64, visibility_resume_count: u64, draw_count: u64, draw_rejection_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L92)
 
 Bounded display service joining CPU work before publishing native resources.
 
@@ -1006,7 +1006,7 @@ Bounded display service joining CPU work before publishing native resources.
 Texture_Entry :: struct {attachment_id: termattachment.Attachment_Id, texture: native.Sampled_Texture, candidate_id: termattachment.Attachment_Id, candidate: native.Sampled_Texture, candidate_sixel_geometry: termattachment.Placement_Geometry, candidate_replaces_sixel: bool, resident: bool, publishing: bool, updating: bool, pending_playback: Playback_Plan}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L71)
 
 One display-owned native texture correlated to an exact attachment generation.
 
@@ -1018,6 +1018,6 @@ One display-owned native texture correlated to an exact attachment generation.
 Texture_Payload_Info :: struct {width: u32, height: u32, format: native.Texture_Pixel_Format}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/terminal/graphics/service.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/graphics/service.odin#L85)
 
 Texture_Payload_Info describes one validated CPU upload surface.

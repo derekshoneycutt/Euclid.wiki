@@ -2,14 +2,14 @@
 
 # Odin Package `dynview_compile`
 
-Source: [`src/dynview/compile`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile)
+Source: [`src/dynview/compile`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile)
 
 ## Source Files
 
-- [`src/dynview/compile/compile.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin)
-- [`src/dynview/compile/compiled_bytes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin)
-- [`src/dynview/compile/prose_shaping.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin)
-- [`src/dynview/compile/prose_shaping_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin)
+- [`src/dynview/compile/compile.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin)
+- [`src/dynview/compile/compiled_bytes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin)
+- [`src/dynview/compile/prose_shaping.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin)
+- [`src/dynview/compile/prose_shaping_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Source: [`src/dynview/compile`](https://github.com/derekshoneycutt/Euclid/blob/8
 COMPILE_COMMAND_HANDLERS :: [dynviewmodel.Dynview_Command_Kind]Compile_Command_Handler{.Begin_Block = compile_handle_begin_block, .End_Block = compile_handle_end_block, .Text_Run = compile_text_run, .Math_Glyph_Run = compile_text_run, .Math_Block = compile_text_run, .Script_Attach = compile_script_attach_recursive, .Frac = compile_text_run, .Stretch_Delimiter = compile_text_run, .Matrix = compile_text_run, .Style_Override = compile_text_run, .Stack = compile_text_run, .Large_Op = compile_large_op_recursive, .Accent_Bar = compile_text_run, .Radical_Bar = compile_text_run, .Line_Break = compile_handle_newline, .Divider = compile_handle_newline, .Inline_Line = compile_handle_inline_line, .Inline_Box = compile_handle_inline_box, .Inline_Circle = compile_handle_inline_circle, .Inline_Filled_Box = compile_handle_inline_filled_box, .Inline_Filled_Circle = compile_handle_inline_filled_circle, .Inline_Pie_Section = compile_handle_inline_pie_section, .Inline_Perpendicular = compile_handle_inline_box, .Inline_Triangle = compile_handle_inline_box, .Inline_Pentagon = compile_handle_inline_box}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L26)
 
 Dispatch table mapping each dynview command kind to its compile handler.
 
@@ -33,7 +33,7 @@ Dispatch table mapping each dynview command kind to its compile handler.
 Compile_Command_Handler :: #type proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L19)
 
 Uniform handler shape for one dynview command kind during compilation.
 
@@ -45,7 +45,7 @@ Uniform handler shape for one dynview command kind during compilation.
 DOCUMENT_PROSE_FONT_COUNT :: int(fontmodel.Font_Key.Math_Regular)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L13)
 
 Number of JuliaMono variants preceding the dedicated math face.
 
@@ -57,7 +57,7 @@ Number of JuliaMono variants preceding the dedicated math face.
 Document_Prose_Extents_Handler :: #type proc(user_data: rawptr, key: fontmodel.Font_Key, generation: u64, glyph_id: u32) -> (: fontmodel.Font_Glyph_Extents, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L36)
 
 Query one exact-generation prose glyph's ink extents.
 
@@ -69,7 +69,7 @@ Query one exact-generation prose glyph's ink extents.
 Document_Prose_Shape_Handler :: #type proc(user_data: rawptr, request: Document_Prose_Shape_Request) -> (: int, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L31)
 
 Shape one prose run without retaining its source or output storage.
 
@@ -83,7 +83,7 @@ Shape one prose run without retaining its source or output storage.
 append_compiled_byte :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State, value: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L62)
 
 Append one compiled plain-text byte through the bounded cache builder.
 
@@ -95,7 +95,7 @@ Append one compiled plain-text byte through the bounded cache builder.
 append_compiled_group :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State, prefix, body: string, close: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L194)
 
 Append a wrapped text group: prefix bytes, body bytes, then a closing byte.
 
@@ -107,7 +107,7 @@ Append a wrapped text group: prefix bytes, body bytes, then a closing byte.
 append_compiled_optional_group :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, group: Compiled_Optional_Group) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L216)
 
 Append one wrapped group only when its body is non-empty.
 
@@ -119,7 +119,7 @@ Append one wrapped group only when its body is non-empty.
 append_compiled_text_slice :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, offset, count: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L76)
 
 Copy one command text slice into compiled plain-text cache with bounds checks.
 
@@ -131,7 +131,7 @@ Copy one command text slice into compiled plain-text cache with bounds checks.
 clear_document_shaped_records :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L123)
 
 Remove every sealed prose shaping alias from a compile cache.
 
@@ -143,7 +143,7 @@ Remove every sealed prose shaping alias from a compile cache.
 clear_partial_derived_views :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L543)
 
 Clear worker-built views after a failed compile without touching semantic input.
 
@@ -155,7 +155,7 @@ Clear worker-built views after a failed compile without touching semantic input.
 compile_begin_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L107)
 
 Apply begin-block ordering rule.
 
@@ -167,7 +167,7 @@ Apply begin-block ordering rule.
 compile_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L470)
 
 Compile one command into cache and enforce the ordering contract.
 
@@ -179,7 +179,7 @@ Compile one command into cache and enforce the ordering contract.
 compile_derived_views :: proc(runtime: ^dynviewmodel.Dynview_System, cache_arena: ^storage.Arena_Owner, shaping_service: dynmath.Math_Shaping_Service, prose_service: Document_Prose_Shaping_Service) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L571)
 
 Rebuild compiled text, shaped math, and layout views in dependency order.
 
@@ -191,7 +191,7 @@ Rebuild compiled text, shaped math, and layout views in dependency order.
 compile_end_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L121)
 
 Apply end-block ordering rule.
 
@@ -203,7 +203,7 @@ Apply end-block ordering rule.
 compile_handle_begin_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L389)
 
 Adapt compile_begin_block (no command buffer) to the uniform table shape.
 
@@ -215,7 +215,7 @@ Adapt compile_begin_block (no command buffer) to the uniform table shape.
 compile_handle_end_block :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L398)
 
 Adapt compile_end_block (no command payload) to the uniform table shape.
 
@@ -227,7 +227,7 @@ Adapt compile_end_block (no command payload) to the uniform table shape.
 compile_handle_inline_box :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L425)
 
 Adapt compile_inline_box (no cache or buffer) to the uniform table shape.
 
@@ -239,7 +239,7 @@ Adapt compile_inline_box (no cache or buffer) to the uniform table shape.
 compile_handle_inline_circle :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L434)
 
 Adapt compile_inline_circle (no cache or buffer) to the uniform table shape.
 
@@ -251,7 +251,7 @@ Adapt compile_inline_circle (no cache or buffer) to the uniform table shape.
 compile_handle_inline_filled_box :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L443)
 
 Adapt compile_inline_filled_box (no cache or buffer) to the uniform shape.
 
@@ -263,7 +263,7 @@ Adapt compile_inline_filled_box (no cache or buffer) to the uniform shape.
 compile_handle_inline_filled_circle :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L452)
 
 Adapt compile_inline_filled_circle (no cache or buffer) to the uniform shape.
 
@@ -275,7 +275,7 @@ Adapt compile_inline_filled_circle (no cache or buffer) to the uniform shape.
 compile_handle_inline_line :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L416)
 
 Adapt compile_inline_line (no cache or buffer) to the uniform table shape.
 
@@ -287,7 +287,7 @@ Adapt compile_inline_line (no cache or buffer) to the uniform table shape.
 compile_handle_inline_pie_section :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L461)
 
 Adapt compile_inline_pie_section (no cache or buffer) to the uniform shape.
 
@@ -299,7 +299,7 @@ Adapt compile_inline_pie_section (no cache or buffer) to the uniform shape.
 compile_handle_newline :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L407)
 
 Adapt newline commands (no command payload) to the uniform table shape.
 
@@ -311,7 +311,7 @@ Adapt newline commands (no command payload) to the uniform table shape.
 compile_if_needed :: proc(runtime: ^dynviewmodel.Dynview_System, cache_arena: ^storage.Arena_Owner, shaping_service: dynmath.Math_Shaping_Service = {}, prose_service: Document_Prose_Shaping_Service = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L609)
 
 Compile invalidated command and layout caches through worker-owned arena lifetime.
 
@@ -327,7 +327,7 @@ Side effects:
 compile_inline_box :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L284)
 
 Apply inline-box compilation rule.
 
@@ -339,7 +339,7 @@ Apply inline-box compilation rule.
 compile_inline_circle :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L302)
 
 Apply inline-circle compilation rule.
 
@@ -351,7 +351,7 @@ Apply inline-circle compilation rule.
 compile_inline_filled_box :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L319)
 
 Apply inline-filled-box compilation rule.
 
@@ -363,7 +363,7 @@ Apply inline-filled-box compilation rule.
 compile_inline_filled_circle :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L337)
 
 Apply inline-filled-circle compilation rule.
 
@@ -375,7 +375,7 @@ Apply inline-filled-circle compilation rule.
 compile_inline_line :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L267)
 
 Apply inline-line compilation rule.
 
@@ -387,7 +387,7 @@ Apply inline-line compilation rule.
 compile_inline_pie_section :: proc(state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L354)
 
 Apply inline pie-section compilation rule.
 
@@ -399,7 +399,7 @@ Apply inline pie-section compilation rule.
 compile_is_needed :: proc(runtime: ^dynviewmodel.Dynview_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L691)
 
 Return whether the current command stream or layout inputs require compilation.
 
@@ -411,7 +411,7 @@ Return whether the current command stream or layout inputs require compilation.
 compile_large_op_recursive :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L230)
 
 Apply display-style large-operator compilation with canonical limits ordering.
 
@@ -423,7 +423,7 @@ Apply display-style large-operator compilation with canonical limits ordering.
 compile_newline_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L371)
 
 Apply newline-like command rule shared by line-break and divider.
 
@@ -435,7 +435,7 @@ Apply newline-like command rule shared by line-break and divider.
 compile_script_attach_recursive :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L149)
 
 Apply recursive script-wrapper compilation using grouped parent serialization.
 
@@ -447,7 +447,7 @@ Apply recursive script-wrapper compilation using grouped parent serialization.
 compile_text_run :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, state: ^Dynview_Compile_State, cmd: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L134)
 
 Apply text-run compilation rule.
 
@@ -459,7 +459,7 @@ Apply text-run compilation rule.
 compile_worker_can_rebuild :: proc(runtime: ^dynviewmodel.Dynview_System, cache_arena: ^storage.Arena_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L660)
 
 Validate worker ownership and arena lifetime before one invalidated rebuild.
 
@@ -471,7 +471,7 @@ Validate worker ownership and arena lifetime before one invalidated rebuild.
 compiled_builders_init :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State, cache_arena: ^storage.Arena_Owner) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L489)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L489)
 
 Initialize bounded storage for one compiled Dynview cache transaction.
 
@@ -483,7 +483,7 @@ Initialize bounded storage for one compiled Dynview cache transaction.
 compiled_builders_seal :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, state: ^Dynview_Compile_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L502)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L502)
 
 Seal and publish compiled plain text atomically.
 
@@ -495,7 +495,7 @@ Seal and publish compiled plain text atomically.
 compiled_bytes_consume_published_content_views :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L92)
 
 Verify published immutable views override conflicting fixed staging records.
 
@@ -507,7 +507,7 @@ Verify published immutable views override conflicting fixed staging records.
 compiled_bytes_publish_sealed_plain_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L51)
 
 Verify compilation seals command text.
 
@@ -519,7 +519,7 @@ Verify compilation seals command text.
 compiled_bytes_reject_incomplete_stream_without_publication :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L75)
 
 Verify an incomplete command stream publishes no compiled byte aliases.
 
@@ -531,7 +531,7 @@ Verify an incomplete command stream publishes no compiled byte aliases.
 compiled_bytes_reject_plain_text_overflow_without_publication :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L122)
 
 Verify compiled plain text cannot grow beyond its hard admission limit.
 
@@ -543,7 +543,7 @@ Verify compiled plain text cannot grow beyond its hard admission limit.
 compiled_bytes_test_arena_init :: proc(t: ^testing.T, arena: ^storage.Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L13)
 
 Initialize caller-owned display-cache arena storage without copying its allocator.
 
@@ -555,7 +555,7 @@ Initialize caller-owned display-cache arena storage without copying its allocato
 document_append_measured_run :: proc(builder: ^Document_Shaped_Builder, service: Document_Prose_Shaping_Service, font: Document_Prose_Font, glyphs: []fontmodel.Shaped_Glyph, run: dynviewmodel.Dynview_Document_Shaped_Run) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L228)
 
 Measure one complete shaped result and append its sealed run metadata.
 
@@ -567,7 +567,7 @@ Measure one complete shaped result and append its sealed run metadata.
 document_inline_text :: proc(document_text: []u8, item: dynviewmodel.Dynview_Document_Inline) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L248)
 
 Resolve one nonempty inline text span without escaping snapshot-owned bytes.
 
@@ -579,7 +579,7 @@ Resolve one nonempty inline text span without escaping snapshot-owned bytes.
 document_prose_generations :: proc(service: Document_Prose_Shaping_Service) -> [fontmodel.FONT_KEY_COUNT]u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L333)
 
 Snapshot effective generations by cache key for final publication validation.
 
@@ -591,7 +591,7 @@ Snapshot effective generations by cache key for final publication validation.
 document_prose_shaping_measures_semantic_inlines_deterministically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L190)
 
 Verify text, spaces, clusters, and requested variants survive deterministic rebuilds.
 
@@ -603,7 +603,7 @@ Verify text, spaces, clusters, and requested variants survive deterministic rebu
 document_prose_shaping_rejects_glyph_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L158)
 
 Verify glyph admission fails transactionally at the fixed prose capacity.
 
@@ -615,7 +615,7 @@ Verify glyph admission fails transactionally at the fixed prose capacity.
 document_prose_shaping_rejects_invalid_cluster :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L228)
 
 Verify clusters outside an inline's source byte span are rejected.
 
@@ -627,7 +627,7 @@ Verify clusters outside an inline's source byte span are rejected.
 document_prose_shaping_rejects_run_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L174)
 
 Verify run admission fails transactionally at the fixed prose capacity.
 
@@ -639,7 +639,7 @@ Verify run admission fails transactionally at the fixed prose capacity.
 document_prose_shaping_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L137)
 
 Verify publication rejects a run measured against a stale effective generation.
 
@@ -651,7 +651,7 @@ Verify publication rejects a run measured against a stale effective generation.
 document_prose_shaping_seals_complete_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L113)
 
 Verify ordered complete runs seal into immutable compile-cache aliases.
 
@@ -663,7 +663,7 @@ Verify ordered complete runs seal into immutable compile-cache aliases.
 document_prose_shaping_service_ready :: proc(service: Document_Prose_Shaping_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L297)
 
 Return true when every requested JuliaMono variant has an effective generation.
 
@@ -675,7 +675,7 @@ Return true when every requested JuliaMono variant has an effective generation.
 document_shape_all_inlines :: proc(builder: ^Document_Shaped_Builder, runtime: ^dynviewmodel.Dynview_System, service: Document_Prose_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L314)
 
 Shape every text and space inline in immutable semantic document order.
 
@@ -687,7 +687,7 @@ Shape every text and space inline in immutable semantic document order.
 document_shape_inline :: proc(builder: ^Document_Shaped_Builder, service: Document_Prose_Shaping_Service, document_text: []u8, item: dynviewmodel.Dynview_Document_Inline, inline_index: int) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L261)
 
 Shape and append one eligible semantic prose inline.
 
@@ -699,7 +699,7 @@ Shape and append one eligible semantic prose inline.
 document_shaped_builder_append :: proc(builder: ^Document_Shaped_Builder, append: Document_Shaped_Append) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L94)
 
 Append one complete prose run without exposing a partial glyph span.
 
@@ -711,7 +711,7 @@ Append one complete prose run without exposing a partial glyph span.
 document_shaped_builder_can_seal :: proc(builder: ^Document_Shaped_Builder, inline_count, text_count: int, current_generations: []u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L132)
 
 Validate ordered inline, text, glyph, and generation spans before publication.
 
@@ -723,7 +723,7 @@ Validate ordered inline, text, glyph, and generation spans before publication.
 document_shaped_builder_init :: proc(builder: ^Document_Shaped_Builder, allocator: runtime.Allocator) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L71)
 
 Initialize prose shaping builders through a supplied allocator.
 
@@ -735,7 +735,7 @@ Initialize prose shaping builders through a supplied allocator.
 document_shaped_builder_seal :: proc(builder: ^Document_Shaped_Builder, cache: ^dynviewmodel.Dynview_Compile_Cache, inline_count, text_count: int, current_generations: []u64) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L159)
 
 Seal validated prose records and publish both immutable slices atomically.
 
@@ -747,7 +747,7 @@ Seal validated prose records and publish both immutable slices atomically.
 document_shaped_clusters_are_valid :: proc(glyphs: []fontmodel.Shaped_Glyph, text_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L214)
 
 Report whether HarfBuzz clusters remain ordered inside one source byte span.
 
@@ -759,7 +759,7 @@ Report whether HarfBuzz clusters remain ordered inside one source byte span.
 document_shaped_run_metrics :: proc(service: Document_Prose_Shaping_Service, font: Document_Prose_Font, glyphs: []fontmodel.Shaped_Glyph) -> (: Document_Shaped_Run_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L186)
 
 Accumulate one shaped run's advance and ink bounds in HarfBuzz pixel units.
 
@@ -771,7 +771,7 @@ Accumulate one shaped run's advance and ink bounds in HarfBuzz pixel units.
 fail_compile_rebuild :: proc(runtime: ^dynviewmodel.Dynview_System, status: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L653)
 
 Mark one rebuild failure and discard all partially derived cache views.
 
@@ -783,7 +783,7 @@ Mark one rebuild failure and discard all partially derived cache views.
 prepare_math_working_records :: proc(runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L556)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L556)
 
 Seed mutable math measurement records from the immutable published content.
 
@@ -795,7 +795,7 @@ Seed mutable math measurement records from the immutable published content.
 presentation_text_or_fallback :: proc(runtime: ^dynviewmodel.Dynview_System, fallback_text: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L703)
 
 Return compiled text when validation succeeds without mutating compile state.
 
@@ -807,7 +807,7 @@ Return compiled text when validation succeeds without mutating compile state.
 prose_shaping_rebuild_fixture_init :: proc(runtime: ^dynviewmodel.Dynview_System, fixture: ^Prose_Shaping_Rebuild_Fixture) -> Document_Prose_Shaping_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L61)
 
 Populate one semantic text, space, and variant run for deterministic rebuild tests.
 
@@ -819,7 +819,7 @@ Populate one semantic text, space, and variant run for deterministic rebuild tes
 prose_shaping_test_append :: proc(inline_index: int, glyphs: []fontmodel.Shaped_Glyph) -> Document_Shaped_Append {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L92)
 
 Build one valid Regular prose run for builder boundary tests.
 
@@ -831,7 +831,7 @@ Build one valid Regular prose run for builder boundary tests.
 prose_shaping_test_builder :: proc(t: ^testing.T, arena: ^storage.Arena_Owner) -> Document_Shaped_Builder {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L80)
 
 Initialize bounded test storage for prose shaping records.
 
@@ -843,7 +843,7 @@ Initialize bounded test storage for prose shaping records.
 prose_shaping_test_extents :: proc(_: rawptr, _: fontmodel.Font_Key, generation: u64, glyph_id: u32) -> (: fontmodel.Font_Glyph_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L33)
 
 Return stable one-pixel ink metrics for fake prose glyphs.
 
@@ -855,7 +855,7 @@ Return stable one-pixel ink metrics for fake prose glyphs.
 prose_shaping_test_service :: proc(workspace: []fontmodel.Shaped_Glyph) -> Document_Prose_Shaping_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L44)
 
 Build a complete service with Bold resolved to its own generation.
 
@@ -867,7 +867,7 @@ Build a complete service with Bold resolved to its own generation.
 prose_shaping_test_shape :: proc(_: rawptr, request: Document_Prose_Shape_Request) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping_test.odin#L18)
 
 Shape ASCII test text one glyph per byte with source-relative clusters.
 
@@ -879,7 +879,7 @@ Shape ASCII test text one glyph per byte with source-relative clusters.
 rebuild_compiled_plain_text :: proc(runtime: ^dynviewmodel.Dynview_System, cache_arena: ^storage.Arena_Owner) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L515)
 
 Validate ordering contract and materialize stream text for host rendering.
 
@@ -891,7 +891,7 @@ Validate ordering contract and materialize stream text for host rendering.
 rebuild_document_shaped_cache :: proc(runtime: ^dynviewmodel.Dynview_System, arena: ^storage.Arena_Owner, service: Document_Prose_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L344)
 
 Build and atomically seal authoritative JuliaMono measurements for semantic prose.
 
@@ -903,7 +903,7 @@ Build and atomically seal authoritative JuliaMono measurements for semantic pros
 require_open_block :: proc(open_block: bool) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L99)
 
 Require an open block before consuming block-scoped content commands.
 
@@ -915,7 +915,7 @@ Require an open block before consuming block-scoped content commands.
 semantic_documents_publish_without_command_layout :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compiled_bytes_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compiled_bytes_test.odin#L22)
 
 Verify semantic compilation skips command layout while standalone streams retain it.
 
@@ -927,7 +927,7 @@ Verify semantic compilation skips command layout while standalone streams retain
 shaped_builder_error_status :: proc(status: storage.Bounded_Builder_Status) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/compile.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/compile.odin#L676)
 
 Translate bounded shaping storage failures into stable Dynview status values.
 
@@ -941,7 +941,7 @@ Translate bounded shaping storage failures into stable Dynview status values.
 Document_Prose_Font :: struct {effective_key: fontmodel.Font_Key, generation: u64, raster_ascent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L16)
 
 Identify one effective resident face borrowed for a prose rebuild.
 
@@ -953,7 +953,7 @@ Identify one effective resident face borrowed for a prose rebuild.
 Document_Prose_Shape_Request :: struct {key: fontmodel.Font_Key, generation: u64, text: string, output: []fontmodel.Shaped_Glyph}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L23)
 
 Request exact-generation shaping into caller-owned temporary storage.
 
@@ -965,7 +965,7 @@ Request exact-generation shaping into caller-owned temporary storage.
 Document_Prose_Shaping_Service :: struct {user_data: rawptr, fonts: [DOCUMENT_PROSE_FONT_COUNT]Document_Prose_Font, base_pixel_size: f32, shape: Document_Prose_Shape_Handler, glyph_extents: Document_Prose_Extents_Handler, glyph_workspace: []fontmodel.Shaped_Glyph}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L41)
 
 Borrow immutable face identities, callbacks, and workspace for one rebuild.
 
@@ -977,7 +977,7 @@ Borrow immutable face identities, callbacks, and workspace for one rebuild.
 Document_Shaped_Append :: struct {run: dynviewmodel.Dynview_Document_Shaped_Run, glyphs: []fontmodel.Shaped_Glyph}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L65)
 
 Describe one complete prose run presented for transactional append.
 
@@ -989,7 +989,7 @@ Describe one complete prose run presented for transactional append.
 Document_Shaped_Builder :: struct {runs: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Shaped_Run), glyphs: storage.Bounded_Element_Builder(fontmodel.Shaped_Glyph), initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L58)
 
 Build bounded prose runs and glyphs before atomic cache publication.
 
@@ -1001,6 +1001,6 @@ Build bounded prose runs and glyphs before atomic cache publication.
 Document_Shaped_Run_Metrics :: struct {width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/dynview/compile/prose_shaping.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/compile/prose_shaping.odin#L51)
 
 Hold one shaped prose run's aggregate advance and ink measurements.

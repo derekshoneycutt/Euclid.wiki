@@ -176,9 +176,9 @@ systems. New native data whose useful lifetime is exactly one animation
 generation SHOULD use this allocator rather than introducing a parallel
 generation arena. Keep its owner and generation contract explicit, and ensure
 all borrowers and derived aliases are detached before the shared reset.
-The allocator API is [`animation_memory_allocator`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin);
+The allocator API is [`animation_memory_allocator`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin);
 its shared borrowers are coordinated in
-[`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/bridge/animation_storage.odin).
+[`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animation_storage.odin).
 
 Use `context.temp_allocator` only when the data is truly temporary and cannot
 escape the operation/frame reset. Do not use it for generation-lived state.

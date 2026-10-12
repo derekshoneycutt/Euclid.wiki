@@ -2,12 +2,12 @@
 
 # Odin Package `viewsimulation`
 
-Source: [`src/view/simulation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation)
+Source: [`src/view/simulation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation)
 
 ## Source Files
 
-- [`src/view/simulation/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin)
-- [`src/view/simulation/simulation_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_timing.odin)
+- [`src/view/simulation/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin)
+- [`src/view/simulation/simulation_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/simulation`](https://github.com/derekshoneycutt/Euclid/blob/8
 accumulate_and_update_systems :: proc(state: ^core.Euclid_General_State, frame_dt: f32, gif_extents: capturemodel.Gif_Capture_Extents) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_timing.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin#L16)
 
 Run fixed-step simulation updates and return interpolation alpha for rendering.
 
@@ -31,7 +31,7 @@ Run fixed-step simulation updates and return interpolation alpha for rendering.
 build_shape_cache_task :: proc(payload: rawptr, _: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L146)
 
 Build interpolated shape draw data on a frame-preparation worker.
 
@@ -43,7 +43,7 @@ Build interpolated shape draw data on a frame-preparation worker.
 compile_dynview_task :: proc(payload: rawptr, _: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L167)
 
 Compile invalidated Dynview text and layout caches on a frame-preparation worker.
 
@@ -55,7 +55,7 @@ Compile invalidated Dynview text and layout caches on a frame-preparation worker
 consume_scenario_dust_requests :: proc(data: ^core.Simulation_Task_Data) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L20)
 
 Consume bounded scenario dust requests before ordinary fixed-step integration.
 
@@ -67,7 +67,7 @@ Consume bounded scenario dust requests before ordinary fixed-step integration.
 create_simulation_executor :: proc(state: ^core.Euclid_General_State) -> ^core.Simulation_Executor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L49)
 
 Create and start the persistent fixed-step worker pool.
 
@@ -79,7 +79,7 @@ Create and start the persistent fixed-step worker pool.
 destroy_simulation_executor :: proc(executor: ^core.Simulation_Executor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L88)
 
 Finish queued simulation work and release persistent worker resources.
 
@@ -91,7 +91,7 @@ Finish queued simulation work and release persistent worker resources.
 math_shape_glyph_assembly :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Assembly_Request) -> dynmath.Math_Glyph_Assembly_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L396)
 
 Query and enrich one bounded vertical assembly through the math capability.
 
@@ -103,7 +103,7 @@ Query and enrich one bounded vertical assembly through the math capability.
 math_shape_glyph_kern_table :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Kern_Table_Request) -> dynmath.Math_Glyph_Kern_Table_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L266)
 
 Query one bounded corner table through the generation-checked capability.
 
@@ -115,7 +115,7 @@ Query one bounded corner table through the generation-checked capability.
 math_shape_glyph_metrics :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Metrics_Request) -> dynmath.Math_Glyph_Metrics_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L351)
 
 Query complete extents and approved MATH values for one shaped glyph.
 
@@ -127,7 +127,7 @@ Query complete extents and approved MATH values for one shaped glyph.
 math_shape_glyph_variants :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Variants_Request) -> dynmath.Math_Glyph_Variants_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L366)
 
 Query bounded vertical variants through the generation-checked capability.
 
@@ -139,7 +139,7 @@ Query bounded vertical variants through the generation-checked capability.
 math_shape_horizontal_glyph_assembly :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Assembly_Request) -> dynmath.Math_Glyph_Assembly_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L326)
 
 Query and enrich one bounded horizontal assembly through the math capability.
 
@@ -151,7 +151,7 @@ Query and enrich one bounded horizontal assembly through the math capability.
 math_shape_horizontal_glyph_variants :: proc(user_data: rawptr, request: dynmath.Math_Glyph_Variants_Request) -> dynmath.Math_Glyph_Variants_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L299)
 
 Query and enrich bounded horizontal variants through the math capability.
 
@@ -163,7 +163,7 @@ Query and enrich bounded horizontal variants through the math capability.
 math_shape_run :: proc(user_data: rawptr, request: dynmath.Math_Shape_Request) -> dynmath.Math_Shape_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L279)
 
 Shape one math site through the generation-checked NewCM capability.
 
@@ -175,7 +175,7 @@ Shape one math site through the generation-checked NewCM capability.
 math_shaping_service :: proc(data: ^core.Frame_Preparation_Task_Data) -> dynmath.Math_Shaping_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L189)
 
 Borrow the current capability and task-owned shaping workspaces for one rebuild.
 
@@ -187,7 +187,7 @@ Borrow the current capability and task-owned shaping workspaces for one rebuild.
 prose_shape_glyph_extents :: proc(user_data: rawptr, key: fontmodel.Font_Key, generation: u64, glyph_id: u32) -> (: fontmodel.Font_Glyph_Extents, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L257)
 
 Query exact-generation JuliaMono ink extents for one shaped glyph.
 
@@ -199,7 +199,7 @@ Query exact-generation JuliaMono ink extents for one shaped glyph.
 prose_shape_run :: proc(user_data: rawptr, request: dyncompile.Document_Prose_Shape_Request) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L247)
 
 Shape one prose run through the exact face identity captured for this rebuild.
 
@@ -211,7 +211,7 @@ Shape one prose run through the exact face identity captured for this rebuild.
 prose_shaping_service :: proc(data: ^core.Frame_Preparation_Task_Data) -> dyncompile.Document_Prose_Shaping_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L216)
 
 Borrow exact effective JuliaMono identities and task-owned prose workspace.
 
@@ -223,7 +223,7 @@ Borrow exact effective JuliaMono identities and task-owned prose workspace.
 run_deterministic_fixed_step :: proc(state: ^core.Euclid_General_State, dt: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_timing.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin#L63)
 
 Run one deterministic fixed step through animation publication and worker join.
 
@@ -242,7 +242,7 @@ Returns:
 run_parallel_frame_preparation :: proc(state: ^core.Euclid_General_State, alpha: f32, mouse_input: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L472)
 
 Resolve UI geometry, then prepare frame-owned shape and text caches.
 
@@ -254,7 +254,7 @@ Resolve UI geometry, then prepare frame-owned shape and text caches.
 run_parallel_frame_preparation_after_ui :: proc(state: ^core.Euclid_General_State, alpha: f32, compile_ui: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L450)
 
 Prepare frame-owned shape and text caches after UI geometry was resolved.
 
@@ -266,7 +266,7 @@ Prepare frame-owned shape and text caches after UI geometry was resolved.
 run_parallel_simulation_step :: proc(executor: ^core.Simulation_Executor, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L430)
 
 Submit independent fixed-step systems and wait for the complete batch.
 
@@ -278,7 +278,7 @@ Submit independent fixed-step systems and wait for the complete batch.
 run_windowed_fixed_step :: proc(state: ^core.Euclid_General_State, dt: f32, gif_extents: capturemodel.Gif_Capture_Extents) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_timing.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin#L95)
 
 Run one fixed step and apply windowed presentation side effects after the worker join.
 
@@ -297,7 +297,7 @@ Returns:
 solve_constraints_task :: proc(payload: rawptr, _: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L125)
 
 Solve canonical world constraints on a simulation worker.
 
@@ -309,7 +309,7 @@ Solve canonical world constraints on a simulation worker.
 submit_simulation_task :: proc(executor: ^core.Simulation_Executor, fence: ^taskpool.Task_Fence, procedure: taskpool.Task_Procedure, payload: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L420)
 
 Submit one task into a deterministic batch and require bounded admission.
 
@@ -321,6 +321,6 @@ Submit one task into a deterministic batch and require bounded admission.
 update_particles_task :: proc(payload: rawptr, _: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/simulation/simulation_executor.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_executor.odin#L105)
 
 Run one particle-system fixed step on a simulation worker.

@@ -2,12 +2,12 @@
 
 # Odin Package `uipresentation`
 
-Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation)
+Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation)
 
 ## Source Files
 
-- [`src/view/ui/presentation/presentation_visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin)
-- [`src/view/ui/presentation/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin)
+- [`src/view/ui/presentation/presentation_visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin)
+- [`src/view/ui/presentation/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/b
 draw_encoded_presentation_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L99)
 
 draw_encoded_presentation_geometry encodes panel and cached non-glyph content.
 
@@ -31,7 +31,7 @@ draw_encoded_presentation_geometry encodes panel and cached non-glyph content.
 draw_encoded_presentation_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L123)
 
 Draw clipped Dynview or fallback content, then its prepared scrollbar overlay.
 
@@ -43,7 +43,7 @@ Draw clipped Dynview or fallback content, then its prepared scrollbar overlay.
 prepare_presentation_content_interaction :: proc(state: ^core.Euclid_General_State, request: Presentation_Content_Interaction) -> ui_dynview.Dynview_Selection_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L209)
 
 Resolve copy and selection interaction against prepared presentation layout.
 
@@ -55,7 +55,7 @@ Resolve copy and selection interaction against prepared presentation layout.
 prepare_presentation_interaction :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, keyboard_enabled: bool) -> Presentation_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L234)
 
 Resolve post-layout presentation interaction before rendering.
 
@@ -67,7 +67,7 @@ Resolve post-layout presentation interaction before rendering.
 prepare_presentation_scroll :: proc(state: ^core.Euclid_General_State, text_panel: geometry.Rectangle, content_height: f32, scroll_step: f32, mouse_input: input.Input_Frame) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L185)
 
 Update and commit the presentation scroll container.
 
@@ -79,7 +79,7 @@ Update and commit the presentation scroll container.
 prepare_presentation_visual :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle) -> Presentation_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L40)
 
 prepare_presentation_visual borrows current content without selection or scroll mutations.
 
@@ -91,7 +91,7 @@ prepare_presentation_visual borrows current content without selection or scroll 
 presentation_scroll_is_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L160)
 
 Report whether the display currently owns a non-Terminal presentation surface.
 
@@ -103,7 +103,7 @@ Report whether the display currently owns a non-Terminal presentation surface.
 presentation_semantic_id :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L63)
 
 presentation_semantic_id identifies one compiled document generation.
 
@@ -115,7 +115,7 @@ presentation_semantic_id identifies one compiled document generation.
 register_presentation_semantics :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L73)
 
 register_presentation_semantics publishes the focused document surface.
 
@@ -127,7 +127,7 @@ register_presentation_semantics publishes the focused document surface.
 set_presentation_scroll_position :: proc(state: ^core.Euclid_General_State, requested_y: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L170)
 
 Apply a requested presentation scroll before the next layout interaction pass.
 
@@ -139,7 +139,7 @@ Apply a requested presentation scroll before the next layout interaction pass.
 ui_composition_presentation_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin#L9)
 
 Compute presentation visibility from the resolved composition.
 
@@ -151,7 +151,7 @@ Compute presentation visibility from the resolved composition.
 ui_hide_presentation_interaction :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin#L33)
 
 Clear focus and pointer transactions when composition hides the presentation.
 
@@ -163,7 +163,7 @@ Clear focus and pointer transactions when composition hides the presentation.
 ui_presentation_is_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin#L16)
 
 Report the display-owned presentation visibility published for this frame.
 
@@ -175,7 +175,7 @@ Report the display-owned presentation visibility published for this frame.
 ui_presentation_owns_capture :: proc(owner: viewmodel.Ui_Press_Owner_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin#L22)
 
 Return whether shared capture belongs to hidden Presentation or Terminal UI.
 
@@ -187,7 +187,7 @@ Return whether shared capture belongs to hidden Presentation or Terminal UI.
 ui_publish_presentation_visibility :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/presentation_visibility.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/presentation_visibility.odin#L60)
 
 Publish current composition visibility and reconcile hidden interaction once.
 
@@ -201,7 +201,7 @@ Publish current composition visibility and reconcile hidden interaction once.
 Presentation_Content_Interaction :: struct {scroll: uiwidgets.Scroll_Container_Update_Result, view_text: string, mouse_input: input.Input_Frame, keyboard_enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L31)
 
 Presentation_Content_Interaction groups one prepared interaction request.
 
@@ -213,6 +213,6 @@ Presentation_Content_Interaction groups one prepared interaction request.
 Presentation_Preparation :: struct {active: bool, text_panel: geometry.Rectangle, view_text: string, scroll: uiwidgets.Scroll_Container_Update_Result, selection_view: ui_dynview.Dynview_Selection_View}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/presentation/text_panel.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/presentation/text_panel.odin#L22)
 
 Prepared post-layout interaction state for one non-Terminal presentation.

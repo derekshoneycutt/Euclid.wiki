@@ -2,13 +2,13 @@
 
 # Odin Package `uilayout`
 
-Source: [`src/view/ui/layout`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout)
+Source: [`src/view/ui/layout`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout)
 
 ## Source Files
 
-- [`src/view/ui/layout/capture_invalidation.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/capture_invalidation.odin)
-- [`src/view/ui/layout/layout_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/layout_geometry.odin)
-- [`src/view/ui/layout/stack_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin)
+- [`src/view/ui/layout/capture_invalidation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/capture_invalidation.odin)
+- [`src/view/ui/layout/layout_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/layout_geometry.odin)
+- [`src/view/ui/layout/stack_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/ui/layout`](https://github.com/derekshoneycutt/Euclid/blob/8d
 clamp_non_negative_rect :: proc(rect: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/layout_geometry.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/layout_geometry.odin#L6)
 
 Clamp a rectangle so width and height are never negative.
 
@@ -32,7 +32,7 @@ Clamp a rectangle so width and height are never negative.
 stack_panel_accumulate_used_rect :: proc(cursor_in: Stack_Panel_Cursor, segment_rect: geometry.Rectangle) -> (: bool, : geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L84)
 
 Expand used geometry to include the latest segment rectangle.
 
@@ -44,7 +44,7 @@ Expand used geometry to include the latest segment rectangle.
 stack_panel_clamp_nonnegative :: proc(rect: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L66)
 
 Clamp negative extents without changing the stack origin.
 
@@ -56,7 +56,7 @@ Clamp negative extents without changing the stack origin.
 stack_panel_clamp_x :: proc(rect, bounds: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L58)
 
 Clamp rectangle on X axis against bounds using intersection semantics.
 
@@ -68,7 +68,7 @@ Clamp rectangle on X axis against bounds using intersection semantics.
 stack_panel_clamp_y :: proc(rect, bounds: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L50)
 
 Clamp rectangle on Y axis against bounds using intersection semantics.
 
@@ -80,7 +80,7 @@ Clamp rectangle on Y axis against bounds using intersection semantics.
 stack_panel_cursor_zero :: proc() -> Stack_Panel_Cursor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L37)
 
 Create a zeroed stack cursor for the first placement in a stack sequence.
 
@@ -92,7 +92,7 @@ Create a zeroed stack cursor for the first placement in a stack sequence.
 stack_panel_direction_sign :: proc(direction_sign: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L42)
 
 Normalize direction to +1 or -1 for deterministic stack placement.
 
@@ -104,7 +104,7 @@ Normalize direction to +1 or -1 for deterministic stack placement.
 stack_panel_place_segment :: proc(params: Stack_Panel_Params) -> Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L150)
 
 Resolve one stack segment placement and advance cursor state.
 
@@ -116,7 +116,7 @@ Resolve one stack segment placement and advance cursor state.
 stack_panel_segment_rect_x :: proc(params: Stack_Panel_Params, bounds: geometry.Rectangle, direction: f32, segment_size: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L126)
 
 Compute the segment rect along the X axis with clamping.
 
@@ -128,7 +128,7 @@ Compute the segment rect along the X axis with clamping.
 stack_panel_segment_rect_y :: proc(params: Stack_Panel_Params, bounds: geometry.Rectangle, direction: f32, segment_size: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L102)
 
 Compute the segment rect along the Y axis with clamping.
 
@@ -140,7 +140,7 @@ Compute the segment rect along the Y axis with clamping.
 stack_panel_segment_size :: proc(params: Stack_Panel_Params) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/stack_panel.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/stack_panel.odin#L75)
 
 Resolve the segment size from optional fixed size or caller-provided extent.
 
@@ -152,6 +152,6 @@ Resolve the segment size from optional fixed size or caller-provided extent.
 ui_release_geometry_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/view/ui/layout/capture_invalidation.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/capture_invalidation.odin#L6)
 
 Release display-owned pointer state whose geometry is invalid after a resize.

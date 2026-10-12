@@ -2,14 +2,14 @@
 
 # Odin Package `animation`
 
-Source: [`src/core/animation`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation)
+Source: [`src/core/animation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation)
 
 ## Source Files
 
-- [`src/core/animation/memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin)
-- [`src/core/animation/memory_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory_test.odin)
-- [`src/core/animation/value_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin)
-- [`src/core/animation/value_store_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin)
+- [`src/core/animation/memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin)
+- [`src/core/animation/memory_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory_test.odin)
+- [`src/core/animation/value_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin)
+- [`src/core/animation/value_store_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin)
 
 ## Enums
 
@@ -21,7 +21,7 @@ Source: [`src/core/animation`](https://github.com/derekshoneycutt/Euclid/blob/8d
 Animation_Memory_Status :: enum {Ok, Invalid_Argument, Illegal_State, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L11)
 
 Report shared animation-memory lifecycle outcomes.
 
@@ -33,7 +33,7 @@ Report shared animation-memory lifecycle outcomes.
 Animation_Value_Status :: enum {Ok, Invalid_Argument, Illegal_State, Not_Found, Schema_Mismatch, Out_Of_Capacity, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L15)
 
 Report canonical animation-value operation outcomes without bridge coupling.
 
@@ -47,7 +47,7 @@ Report canonical animation-value operation outcomes without bridge coupling.
 animation_memory_allocator :: proc(memory: ^Animation_Memory) -> runtime.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L40)
 
 Publish the allocator borrowed by generation-scoped animation stores.
 
@@ -59,7 +59,7 @@ Publish the allocator borrowed by generation-scoped animation stores.
 animation_memory_begin_generation :: proc(memory: ^Animation_Memory, generation: u64) -> Animation_Memory_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L49)
 
 Retire shared allocations and publish one nonzero animation generation.
 
@@ -71,7 +71,7 @@ Retire shared allocations and publish one nonzero animation generation.
 animation_memory_destroy :: proc(memory: ^Animation_Memory) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L64)
 
 Release shared animation storage after all borrowers are quiescent.
 
@@ -83,7 +83,7 @@ Release shared animation storage after all borrowers are quiescent.
 animation_memory_diagnostics :: proc(memory: ^Animation_Memory) -> storage.Arena_Owner_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L74)
 
 Snapshot the production animation arena without exposing mutable storage.
 
@@ -95,7 +95,7 @@ Snapshot the production animation arena without exposing mutable storage.
 animation_memory_init :: proc(memory: ^Animation_Memory) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L26)
 
 Initialize shared animation storage without publishing partial state.
 
@@ -107,7 +107,7 @@ Initialize shared animation storage without publishing partial state.
 animation_model_test_animation_memory_advances_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory_test.odin#L20)
 
 Verify valid generation transitions reset shared storage exactly once.
 
@@ -119,7 +119,7 @@ Verify valid generation transitions reset shared storage exactly once.
 animation_model_test_animation_memory_destroy_preserves_diagnostics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory_test.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory_test.odin#L54)
 
 Verify destruction releases storage while retaining terminal diagnostics.
 
@@ -131,7 +131,7 @@ Verify destruction releases storage while retaining terminal diagnostics.
 animation_model_test_animation_memory_initializes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory_test.odin#L8)
 
 Verify initialization publishes one usable shared allocator.
 
@@ -143,7 +143,7 @@ Verify initialization publishes one usable shared allocator.
 animation_model_test_animation_memory_rejects_invalid_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory_test.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory_test.odin#L38)
 
 Verify an invalid generation cannot mutate memory or reset diagnostics.
 
@@ -155,7 +155,7 @@ Verify an invalid generation cannot mutate memory or reset diagnostics.
 animation_model_test_animation_value_pending_reads_newest_write :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L163)
 
 Verify pending reads choose the newest duplicate before snapshot state.
 
@@ -167,7 +167,7 @@ Verify pending reads choose the newest duplicate before snapshot state.
 animation_model_test_animation_value_pending_rejection_is_terminal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L179)
 
 Verify conflicting duplicates and capacity exhaustion poison pending state.
 
@@ -179,7 +179,7 @@ Verify conflicting duplicates and capacity exhaustion poison pending state.
 animation_model_test_animation_value_snapshot_is_immutable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L143)
 
 Verify packed snapshots remain immutable after canonical overwrite.
 
@@ -191,7 +191,7 @@ Verify packed snapshots remain immutable after canonical overwrite.
 animation_model_test_animation_value_snapshot_rejects_malformed_span :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L193)
 
 Verify malformed packed spans reject without changing destination bytes.
 
@@ -203,7 +203,7 @@ Verify malformed packed spans reject without changing destination bytes.
 animation_model_test_animation_value_store_destroy_preserves_diagnostics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L122)
 
 Verify destruction releases backing storage and retains terminal high waters.
 
@@ -215,7 +215,7 @@ Verify destruction releases backing storage and retains terminal high waters.
 animation_model_test_animation_value_store_overwrites_bound_key :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L27)
 
 Verify duplicate sets overwrite one bound entry without additional allocation.
 
@@ -227,7 +227,7 @@ Verify duplicate sets overwrite one bound entry without additional allocation.
 animation_model_test_animation_value_store_rejects_quota_overflow :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L68)
 
 Verify per-value and aggregate FFI quotas reject before canonical mutation.
 
@@ -239,7 +239,7 @@ Verify per-value and aggregate FFI quotas reject before canonical mutation.
 animation_model_test_animation_value_store_rejects_schema_drift :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L49)
 
 Verify schema and size drift reject mutation of an existing binding.
 
@@ -251,7 +251,7 @@ Verify schema and size drift reject mutation of an existing binding.
 animation_model_test_animation_value_store_resets_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L93)
 
 Verify generation reset retires keys, reuses the first block, and keeps peaks.
 
@@ -263,7 +263,7 @@ Verify generation reset retires keys, reuses the first block, and keeps peaks.
 animation_value_entry_schema_matches :: proc(entry: ^Animation_Value_Entry, schema_low, schema_high: u64, payload_size: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L687)
 
 Return whether an existing key agrees on schema and exact payload size.
 
@@ -275,7 +275,7 @@ Return whether an existing key agrees on schema and exact payload size.
 animation_value_packed_copy :: proc(entry: ^Animation_Value_Packed_Entry, payload: []u8, identity: Animation_Value_Identity, destination: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L557)
 
 Copy one validated packed span without exposing slot-owned pointers.
 
@@ -287,7 +287,7 @@ Copy one validated packed span without exposing slot-owned pointers.
 animation_value_packed_find_newest :: proc(entries: []Animation_Value_Packed_Entry, key: u64) -> ^Animation_Value_Packed_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L543)
 
 Return the newest descriptor for one key, or nil when absent.
 
@@ -299,7 +299,7 @@ Return the newest descriptor for one key, or nil when absent.
 animation_value_packed_payload :: proc(entry: ^Animation_Value_Packed_Entry, payload: []u8) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L525)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L525)
 
 Return one already-validated packed payload span.
 
@@ -311,7 +311,7 @@ Return one already-validated packed payload span.
 animation_value_packed_schema_matches :: proc(entry: ^Animation_Value_Packed_Entry, schema_low, schema_high: u64, payload_size: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L577)
 
 Return whether one packed descriptor agrees on schema and exact size.
 
@@ -323,7 +323,7 @@ Return whether one packed descriptor agrees on schema and exact size.
 animation_value_packed_span_valid :: proc(entry: ^Animation_Value_Packed_Entry, payload_size: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L533)
 
 Return whether one descriptor span lies within the used payload prefix.
 
@@ -335,7 +335,7 @@ Return whether one descriptor span lies within the used payload prefix.
 animation_value_pending_allocate_storage :: proc(store: ^Animation_Value_Store, pending: ^Animation_Value_Pending_Writes) -> (: []u8, : Animation_Value_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L423)
 
 Allocate canonical payload storage for one fully validated pending batch.
 
@@ -347,7 +347,7 @@ Allocate canonical payload storage for one fully validated pending batch.
 animation_value_pending_append :: proc(pending: ^Animation_Value_Pending_Writes, identity: Animation_Value_Identity, payload: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L294)
 
 Append one complete copied write to a bounded tick-local pending buffer.
 
@@ -362,7 +362,7 @@ Returns:
 animation_value_pending_copy :: proc(pending: ^Animation_Value_Pending_Writes, identity: Animation_Value_Identity, destination: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L342)
 
 Copy the newest matching pending write into caller-owned storage.
 
@@ -374,7 +374,7 @@ Copy the newest matching pending write into caller-owned storage.
 animation_value_pending_entry_status :: proc(pending: ^Animation_Value_Pending_Writes, index: int) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L488)
 
 Validate one pending descriptor and its agreement with earlier duplicate writes.
 
@@ -386,7 +386,7 @@ Validate one pending descriptor and its agreement with earlier duplicate writes.
 animation_value_pending_new_payload_bytes :: proc(store: ^Animation_Value_Store, pending: ^Animation_Value_Pending_Writes) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L509)
 
 Count storage required by keys absent from the canonical store.
 
@@ -398,7 +398,7 @@ Count storage required by keys absent from the canonical store.
 animation_value_pending_schema_matches :: proc(pending: ^Animation_Value_Pending_Writes, identity: Animation_Value_Identity, payload_size: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L331)
 
 Report whether a pending write agrees with the newest matching schema.
 
@@ -410,7 +410,7 @@ Report whether a pending write agrees with the newest matching schema.
 animation_value_snapshot_copy :: proc(snapshot: ^Animation_Value_Snapshot, identity: Animation_Value_Identity, destination: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L356)
 
 Copy one matching immutable snapshot value into caller-owned storage.
 
@@ -422,7 +422,7 @@ Copy one matching immutable snapshot value into caller-owned storage.
 animation_value_store_apply_pending :: proc(store: ^Animation_Value_Store, generation: u64, pending: ^Animation_Value_Pending_Writes) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L468)
 
 Apply a fully validated pending batch without exposing partial allocation failure.
 
@@ -434,7 +434,7 @@ Apply a fully validated pending batch without exposing partial allocation failur
 animation_value_store_begin_generation :: proc(store: ^Animation_Value_Store, generation: u64) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L151)
 
 Retire all values and begin one new animation generation.
 
@@ -456,7 +456,7 @@ Notes:
 animation_value_store_clear_generation :: proc(store: ^Animation_Value_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L167)
 
 Clear the fixed value index before shared animation memory is reset.
 
@@ -468,7 +468,7 @@ Clear the fixed value index before shared animation memory is reset.
 animation_value_store_commit_pending :: proc(store: ^Animation_Value_Store, pending: ^Animation_Value_Pending_Writes, new_storage: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L440)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L440)
 
 Commit validated writes into canonical entries using preallocated storage.
 
@@ -480,7 +480,7 @@ Commit validated writes into canonical entries using preallocated storage.
 animation_value_store_copy :: proc(store: ^Animation_Value_Store, identity: Animation_Value_Identity, destination: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L232)
 
 Copy one canonical value into caller-owned storage.
 
@@ -500,7 +500,7 @@ Returns:
 animation_value_store_destroy :: proc(store: ^Animation_Value_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L590)
 
 Detach one store after all readers have stopped.
 
@@ -515,7 +515,7 @@ Side effects:
 animation_value_store_diagnostics :: proc(store: ^Animation_Value_Store) -> Animation_Value_Store_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L606)
 
 Snapshot logical and arena diagnostics without exposing mutable entries.
 
@@ -527,7 +527,7 @@ Snapshot logical and arena diagnostics without exposing mutable entries.
 animation_value_store_find :: proc(store: ^Animation_Value_Store, key: u64) -> ^Animation_Value_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L644)
 
 Return the occupied entry for a key, or nil when absent.
 
@@ -539,7 +539,7 @@ Return the occupied entry for a key, or nil when absent.
 animation_value_store_init :: proc(store: ^Animation_Value_Store, memory: ^Animation_Memory) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L123)
 
 Initialize one canonical animation store over shared animation memory.
 
@@ -558,7 +558,7 @@ Returns:
 animation_value_store_insert :: proc(store: ^Animation_Value_Store, key, schema_low, schema_high: u64, payload: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L656)
 
 Allocate and publish one new entry after all logical quotas pass.
 
@@ -570,7 +570,7 @@ Allocate and publish one new entry after all logical quotas pass.
 animation_value_store_pack :: proc(store: ^Animation_Value_Store, generation: u64, snapshot: ^Animation_Value_Snapshot) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L263)
 
 Pack canonical values into one immutable pointer-free tick snapshot.
 
@@ -590,7 +590,7 @@ Returns:
 animation_value_store_publish_generation :: proc(store: ^Animation_Value_Store, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L180)
 
 Publish one generation already established by the shared memory owner.
 
@@ -602,7 +602,7 @@ Publish one generation already established by the shared memory owner.
 animation_value_store_set :: proc(store: ^Animation_Value_Store, identity: Animation_Value_Identity, payload: []u8) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L200)
 
 Set one schema-bound opaque value in the current generation.
 
@@ -622,7 +622,7 @@ Returns:
 animation_value_store_test_destroy :: proc(memory: ^Animation_Memory, store: ^Animation_Value_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L18)
 
 Destroy one focused value-store fixture in borrower-before-owner order.
 
@@ -634,7 +634,7 @@ Destroy one focused value-store fixture in borrower-before-owner order.
 animation_value_store_test_init :: proc(memory: ^Animation_Memory, store: ^Animation_Value_Store, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store_test.odin#L7)
 
 Initialize one value store and its shared-memory owner for focused tests.
 
@@ -646,7 +646,7 @@ Initialize one value store and its shared-memory owner for focused tests.
 animation_value_store_validate_pending :: proc(store: ^Animation_Value_Store, generation: u64, pending: ^Animation_Value_Pending_Writes) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L371)
 
 Validate all pending spans, bindings, and projected canonical quotas.
 
@@ -658,7 +658,7 @@ Validate all pending spans, bindings, and projected canonical quotas.
 animation_value_store_validate_projected_capacity :: proc(store: ^Animation_Value_Store, pending: ^Animation_Value_Pending_Writes) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L390)
 
 Validate descriptors and canonical quotas for a nonempty pending batch.
 
@@ -670,7 +670,7 @@ Validate descriptors and canonical quotas for a nonempty pending batch.
 animation_value_store_validate_request :: proc(store: ^Animation_Value_Store, identity: Animation_Value_Identity, payload_size: int) -> Animation_Value_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L627)
 
 Reject malformed, stale, or oversized requests before mutation or allocation.
 
@@ -684,7 +684,7 @@ Reject malformed, stale, or oversized requests before mutation or allocation.
 Animation_Memory :: struct {arena_owner: storage.Arena_Owner, generation: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/memory.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin#L19)
 
 Own generation-scoped storage shared by native animation subsystems.
 
@@ -696,7 +696,7 @@ Own generation-scoped storage shared by native animation subsystems.
 Animation_Value_Entry :: struct {key: u64, schema_low: u64, schema_high: u64, payload: []u8, occupied: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L60)
 
 Bind one nonzero key to an opaque schema and arena-owned payload.
 
@@ -708,7 +708,7 @@ Bind one nonzero key to an opaque schema and arena-owned payload.
 Animation_Value_Identity :: struct {generation: u64, key: u64, schema_low: u64, schema_high: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L26)
 
 Identify one schema-bound key in one authoritative animation generation.
 
@@ -720,7 +720,7 @@ Identify one schema-bound key in one authoritative animation generation.
 Animation_Value_Packed_Entry :: struct {key: u64, schema_low: u64, schema_high: u64, payload_offset: i32, payload_size: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L34)
 
 Locate one opaque value inside slot-owned packed byte storage.
 
@@ -732,7 +732,7 @@ Locate one opaque value inside slot-owned packed byte storage.
 Animation_Value_Pending_Writes :: struct {write_count: int, payload_size: int, invalid: bool, entries: [ANIMATION_VALUE_PENDING_WRITE_CAPACITY]Animation_Value_Packed_Entry, payload: [ANIMATION_VALUE_TOTAL_PAYLOAD_BYTES]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L51)
 
 Own ordered pointer-free writes staged by one worker tick.
 
@@ -744,7 +744,7 @@ Own ordered pointer-free writes staged by one worker tick.
 Animation_Value_Snapshot :: struct {entry_count: int, payload_size: int, entries: [ANIMATION_VALUE_ENTRY_CAPACITY]Animation_Value_Packed_Entry, payload: [ANIMATION_VALUE_TOTAL_PAYLOAD_BYTES]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L43)
 
 Own one immutable pointer-free canonical value snapshot for a worker tick.
 
@@ -756,7 +756,7 @@ Own one immutable pointer-free canonical value snapshot for a worker tick.
 Animation_Value_Store :: struct {memory: ^Animation_Memory, allocator: runtime.Allocator, entries: [ANIMATION_VALUE_ENTRY_CAPACITY]Animation_Value_Entry, generation: u64, entry_count: int, payload_bytes: int, peak_entry_count: int, peak_payload_bytes: int, quota_rejections: u64, schema_rejections: u64, allocation_failures: u64, generation_resets: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L94)
 
 Index canonical opaque values allocated from shared animation memory.
 
@@ -768,6 +768,6 @@ Index canonical opaque values allocated from shared animation memory.
 Animation_Value_Store_Diagnostics :: struct {initialized: bool, generation: u64, entry_count: int, payload_bytes: int, peak_entry_count: int, peak_payload_bytes: int, quota_rejections: u64, schema_rejections: u64, allocation_failures: u64, generation_resets: u64, arena: storage.Arena_Owner_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/8d5c4e4e73f8929ddf00ba4ea7282157fc1740eb/src/core/animation/value_store.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin#L72)
 
 Report logical quotas and backing arena pressure for one store lifetime.
