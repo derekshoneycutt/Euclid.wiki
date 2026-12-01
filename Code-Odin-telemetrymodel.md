@@ -2,24 +2,46 @@
 
 # Odin Package `telemetrymodel`
 
-Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model)
-
-Runtime retains display-owned renderer observations and rolling FPS buckets.
+Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/model)
 
 ## Source Files
 
-- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model/model.odin)
+- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/model/model.odin)
 
 ## Structs
+
+<a id="symbol-odin-odin-src-view-telemetry-model-struct-Particle-Count-Intervals"></a>
+
+### `Particle_Count_Intervals`
+
+```odin
+Particle_Count_Intervals :: struct {initialized: bool, started_at: u64, collecting: Particle_Counts, published: Particle_Counts}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/model/model.odin#L13)
+
+Particle_Count_Intervals publishes only completed five-second peak observations.
+
+<a id="symbol-odin-odin-src-view-telemetry-model-struct-Particle-Counts"></a>
+
+### `Particle_Counts`
+
+```odin
+Particle_Counts :: struct {dust: int, trail: int, ui_dust: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/model/model.odin#L6)
+
+Particle_Counts holds independent world-render and live UI-dust observations.
 
 <a id="symbol-odin-odin-src-view-telemetry-model-struct-Runtime"></a>
 
 ### `Runtime`
 
 ```odin
-Runtime :: struct {colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, fps_avg_bucket_seconds: [60]f32, fps_avg_bucket_frames: [60]int, fps_avg_bucket_cursor: int, fps_avg_bucket_elapsed: f32, fps_avg_rolling_seconds: f32, fps_avg_rolling_frames: int, fps_avg_live: f32}
+Runtime :: struct {particle_counts: Particle_Count_Intervals, colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, fps_avg_bucket_seconds: [60]f32, fps_avg_bucket_frames: [60]int, fps_avg_bucket_cursor: int, fps_avg_bucket_elapsed: f32, fps_avg_rolling_seconds: f32, fps_avg_rolling_frames: int, fps_avg_live: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/model/model.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/model/model.odin#L21)
 
 Runtime retains display-owned renderer observations and rolling FPS buckets.

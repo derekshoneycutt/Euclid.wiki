@@ -2,13 +2,13 @@
 
 # Odin Package `shapemodel`
 
-Source: [`src/shapes/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model)
+Source: [`src/shapes/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model)
 
 ## Source Files
 
-- [`src/shapes/model/shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin)
-- [`src/shapes/model/shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin)
-- [`src/shapes/model/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin)
+- [`src/shapes/model/shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin)
+- [`src/shapes/model/shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin)
+- [`src/shapes/model/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin)
 
 ## Enums
 
@@ -20,7 +20,7 @@ Source: [`src/shapes/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6
 Curve_Point_Kind :: enum u8 {Ordinary, Cusp}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L211)
 
 Identify whether one frame-local curve point is ordinary or an analytic cusp.
 
@@ -32,9 +32,21 @@ Identify whether one frame-local curve point is ordinary or an analytic cusp.
 Curve_Topology :: enum u8 {Open, Closed, Cusp_Closed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L217)
 
 Describe whether one frame-local curve is open or closes at an ordinary or cusp point.
+
+<a id="symbol-odin-odin-src-shapes-model-enum-Hyperbola-Branches"></a>
+
+### `Hyperbola_Branches`
+
+```odin
+Hyperbola_Branches :: enum i32 {None = -1, Both = 0, Positive = 1, Negative = 2}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L178)
+
+Select intrinsic hyperbola branches; None is reserved for inactive tool contact.
 
 <a id="symbol-odin-odin-src-shapes-model-enum-Shape-Circle-Region-Operation"></a>
 
@@ -44,7 +56,7 @@ Describe whether one frame-local curve is open or closes at an ordinary or cusp 
 Shape_Circle_Region_Operation :: enum u8 {Intersection, Difference}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L79)
 
 Select the Boolean operation represented by one bounded two-circle region.
 
@@ -56,7 +68,7 @@ Select the Boolean operation represented by one bounded two-circle region.
 Shape_Constraint_Kind :: enum u8 {Distance, Floor, Snap_To_Floor, Snap_Point, Max_Angle, Min_Angle, Center_Pivot}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L383)
 
 Distinguish direct-target constraint payloads without geometry coupling.
 
@@ -68,7 +80,7 @@ Distinguish direct-target constraint payloads without geometry coupling.
 Shape_Constraint_Movement_Policy :: enum u8 {Move_First, Move_Both, Move_Second}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L376)
 
 Select which distance or angle endpoints a correction may move.
 
@@ -77,10 +89,10 @@ Select which distance or angle endpoints a correction may move.
 ### `Shape_Geometry_Kind`
 
 ```odin
-Shape_Geometry_Kind :: enum u8 {Point, Line, Arc, Filled_Arc, Circle_Region, Trochoid, Trochoid_Tool, Cycloid, Cycloid_Tool, Polygon, Pen, Compass}
+Shape_Geometry_Kind :: enum u8 {Point, Line, Arc, Filled_Arc, Circle_Region, Trochoid, Trochoid_Tool, Cycloid, Cycloid_Tool, Parabola, Hyperbola, Parabola_Tool, Hyperbola_Tool, Polygon, Pen, Compass}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L252)
 
 Distinguish the immutable topology payload owned by one shape entity.
 
@@ -92,7 +104,7 @@ Distinguish the immutable topology payload owned by one shape entity.
 Shape_Text_Mime :: enum u8 {Text_Plain, Text_Latex}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L346)
 
 Identify the canonical source language for one geometric annotation.
 
@@ -104,7 +116,7 @@ Identify the canonical source language for one geometric annotation.
 Shape_Trochoid_Mode :: enum u8 {External, Internal}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L92)
 
 Select whether the rolling circle travels outside or inside the fixed circle.
 
@@ -116,7 +128,7 @@ Select whether the rolling circle travels outside or inside the fixed circle.
 Shape_World_Status :: enum {Ok, Invalid_Argument, Illegal_State, Not_Found, Already_Present, Out_Of_Capacity, Invalid_Utf8, Unsupported_Mime}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L20)
 
 Report bounded shape-world operation outcomes without bridge coupling.
 
@@ -130,7 +142,7 @@ Report bounded shape-world operation outcomes without bridge coupling.
 core_test_shape_component_freeze_and_rewind :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L209)
 
 Verify frozen components reject late baseline membership and rewind their suffix.
 
@@ -142,7 +154,7 @@ Verify frozen components reject late baseline membership and rewind their suffix
 core_test_shape_component_lookup_and_duplicate_rejection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L162)
 
 Verify sparse membership, duplicate rejection, and mutable lookup use dense values.
 
@@ -154,7 +166,7 @@ Verify sparse membership, duplicate rejection, and mutable lookup use dense valu
 core_test_shape_component_rejects_out_of_order_insertion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L188)
 
 Verify a component dense span cannot diverge from entity construction order.
 
@@ -166,7 +178,7 @@ Verify a component dense span cannot diverge from entity construction order.
 core_test_shape_component_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L240)
 
 Verify a stale identity cannot resolve a component after suffix slot reuse.
 
@@ -178,7 +190,7 @@ Verify a stale identity cannot resolve a component after suffix slot reuse.
 core_test_shape_cycloid_tool_validation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L97)
 
 Verify cycloid-guide validation requires a directed in-domain parameter.
 
@@ -190,7 +202,7 @@ Verify cycloid-guide validation requires a directed in-domain parameter.
 core_test_shape_cycloid_validation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L72)
 
 Verify cycloid scalar and literal-line validation preserve no-slip travel.
 
@@ -202,7 +214,7 @@ Verify cycloid scalar and literal-line validation preserve no-slip travel.
 core_test_shape_entity_pack_round_trip :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L12)
 
 Verify packed entities preserve both ABI-width identity fields.
 
@@ -214,7 +226,7 @@ Verify packed entities preserve both ABI-width identity fields.
 core_test_shape_labels_enforce_source_limit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L365)
 
 Verify the exact per-label byte limit succeeds and one additional byte rejects.
 
@@ -226,7 +238,7 @@ Verify the exact per-label byte limit succeeds and one additional byte rejects.
 core_test_shape_labels_reject_invalid_source :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L349)
 
 Verify malformed, multiline, control, empty, and unsupported label source is rejected.
 
@@ -238,7 +250,7 @@ Verify malformed, multiline, control, empty, and unsupported label source is rej
 core_test_shape_labels_store_unicode_source :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L333)
 
 Verify plain labels admit representative Unicode and preserve exact source bytes.
 
@@ -250,7 +262,7 @@ Verify plain labels admit representative Unicode and preserve exact source bytes
 core_test_shape_polygon_references_require_live_transforms :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L384)
 
 Verify polygon publication rejects stale or transform-free entity references.
 
@@ -262,7 +274,7 @@ Verify polygon publication rejects stale or transform-free entity references.
 core_test_shape_registry_rejects_capacity_exhaustion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L139)
 
 Verify registry exhaustion rejects without changing the live prefix.
 
@@ -274,7 +286,7 @@ Verify registry exhaustion rejects without changing the live prefix.
 core_test_shape_registry_rewinds_animation_suffix :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L114)
 
 Verify registry rewind retains baseline identities and rejects stale animation handles.
 
@@ -286,7 +298,7 @@ Verify registry rewind retains baseline identities and rejects stale animation h
 core_test_shape_trochoid_tool_validation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L57)
 
 Verify guide validation rejects degenerate circles and invalid internal rolling.
 
@@ -298,7 +310,7 @@ Verify guide validation rejects degenerate circles and invalid internal rolling.
 core_test_shape_trochoid_validation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L23)
 
 Verify trochoid validation preserves directed domains and internal-circle limits.
 
@@ -310,9 +322,33 @@ Verify trochoid validation preserves directed domains and internal-circle limits
 core_test_shape_world_repeated_rewind_restores_frontiers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L299)
 
 Verify world-level freeze and repeated rewind restore every inline component frontier.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-hyperbola-branch-is-selected"></a>
+
+### `hyperbola_branch_is_selected`
+
+```odin
+hyperbola_branch_is_selected :: proc(value: Hyperbola_Branches, branch: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L724)
+
+Select one analytic sign without changing the paired apparatus geometry.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-hyperbola-branches-are-valid"></a>
+
+### `hyperbola_branches_are_valid`
+
+```odin
+hyperbola_branches_are_valid :: proc(value: Hyperbola_Branches, allow_none := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L717)
+
+Reject unknown selection values and empty selections on constructed shapes.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-arc-is-valid"></a>
 
@@ -322,7 +358,7 @@ Verify world-level freeze and repeated rewind restore every inline component fro
 shape_arc_is_valid :: proc(arc: Shape_Arc) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L613)
 
 Validate one complete mutable arc value before publication or mutation.
 
@@ -334,7 +370,7 @@ Validate one complete mutable arc value before publication or mutation.
 shape_circle_region_is_valid :: proc(region: Shape_Circle_Region) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L620)
 
 Validate one complete two-circle region value before publication or mutation.
 
@@ -346,7 +382,7 @@ Validate one complete two-circle region value before publication or mutation.
 shape_component_contains :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L923)
 
 Return whether one validated entity owns a value in this component set.
 
@@ -358,7 +394,7 @@ Return whether one validated entity owns a value in this component set.
 shape_component_freeze_baseline :: proc(set: ^Shape_Component_Set($Value)) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L994)
 
 Freeze the current dense prefix as baseline component membership.
 
@@ -370,7 +406,7 @@ Freeze the current dense prefix as baseline component membership.
 shape_component_get :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity) -> (: ^Value, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L766)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L973)
 
 Resolve one immutable component after validating entity identity and membership.
 
@@ -382,7 +418,7 @@ Resolve one immutable component after validating entity identity and membership.
 shape_component_get_mut :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity) -> (: ^Value, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L986)
 
 Resolve one mutable component after validating entity identity and membership.
 
@@ -394,9 +430,33 @@ Resolve one mutable component after validating entity identity and membership.
 shape_component_insert :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity, value: Value) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L940)
 
 Insert one component while preserving entity construction order.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-component-is-last"></a>
+
+### `shape_component_is_last`
+
+```odin
+shape_component_is_last :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1562)
+
+Check that one validated entity is the final dense component entry.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-component-remove-last"></a>
+
+### `shape_component_remove_last`
+
+```odin
+shape_component_remove_last :: proc(set: ^Shape_Component_Set($Value), registry: ^Shape_Registry, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1543)
+
+Remove an entity only when it is the final dense member of its component store.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-component-rewind-animation"></a>
 
@@ -406,7 +466,7 @@ Insert one component while preserving entity construction order.
 shape_component_rewind_animation :: proc(set: ^Shape_Component_Set($Value)) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L801)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1008)
 
 Retire the complete dense animation suffix and clear its sparse membership.
 
@@ -418,9 +478,21 @@ Retire the complete dense animation suffix and clear its sparse membership.
 shape_constraint_append :: proc(world: ^Shape_World, constraint: Shape_Constraint, index: ^u16 = nil) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L863)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1070)
 
 Append one fully validated constraint without partially advancing its store.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-constraint-references-entity"></a>
+
+### `shape_constraint_references_entity`
+
+```odin
+shape_constraint_references_entity :: proc(constraint: Shape_Constraint, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1518)
+
+Match one direct target across every fixed constraint payload variant.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-constraint-target-resolves"></a>
 
@@ -430,7 +502,7 @@ Append one fully validated constraint without partially advancing its store.
 shape_constraint_target_resolves :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1028)
 
 Return whether one entity is a live transform target in the canonical world.
 
@@ -442,7 +514,7 @@ Return whether one entity is a live transform target in the canonical world.
 shape_constraint_targets_resolve :: proc(world: ^Shape_World, constraint: Shape_Constraint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L829)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1036)
 
 Validate every direct target required by one kind-specific constraint payload.
 
@@ -454,7 +526,7 @@ Validate every direct target required by one kind-specific constraint payload.
 shape_cycloid_is_valid :: proc(value: Shape_Cycloid) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L675)
 
 Validate one complete mutable cycloid scalar description.
 
@@ -466,7 +538,7 @@ Validate one complete mutable cycloid scalar description.
 shape_cycloid_line_is_valid :: proc(first, second: Vector3, rolling_radius, parameter_start, parameter_finish: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L790)
 
 Validate a literal two-point rail against one no-slip rolling interval.
 
@@ -478,7 +550,7 @@ Validate a literal two-point rail against one no-slip rolling interval.
 shape_cycloid_tool_is_valid :: proc(value: Shape_Cycloid_Tool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L689)
 
 Validate one complete mutable cycloid-guide scalar description.
 
@@ -490,7 +562,7 @@ Validate one complete mutable cycloid-guide scalar description.
 shape_entity_pack :: proc(entity: Shape_Entity) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L825)
 
 Pack one pointer-free entity identity for bridge and snapshot storage.
 
@@ -502,9 +574,33 @@ Pack one pointer-free entity identity for bridge and snapshot storage.
 shape_entity_unpack :: proc(value: u64) -> Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L640)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L830)
 
 Unpack one pointer-free entity identity without asserting its liveness.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-hyperbola-is-valid"></a>
+
+### `shape_hyperbola_is_valid`
+
+```odin
+shape_hyperbola_is_valid :: proc(value: Shape_Hyperbola) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L730)
+
+Validate a complete hyperbola and its common finite directed frontier.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-hyperbola-tool-is-valid"></a>
+
+### `shape_hyperbola_tool_is_valid`
+
+```odin
+shape_hyperbola_tool_is_valid :: proc(value: Shape_Hyperbola_Tool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L767)
+
+Validate one finite X-rail instrument and guarantee both carriages fit.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-label-source"></a>
 
@@ -514,7 +610,7 @@ Unpack one pointer-free entity identity without asserting its liveness.
 shape_label_source :: proc(store: ^Shape_Label_Store, label: Shape_Label) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L964)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1181)
 
 Resolve one validated immutable label descriptor into borrowed world bytes.
 
@@ -526,7 +622,7 @@ Resolve one validated immutable label descriptor into borrowed world bytes.
 shape_label_store_append :: proc(store: ^Shape_Label_Store, mime: Shape_Text_Mime, source: string, label: ^Shape_Label) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L939)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1152)
 
 Append validated label bytes and return their pointer-free descriptor.
 
@@ -538,9 +634,33 @@ Append validated label bytes and return their pointer-free descriptor.
 shape_label_validate_source :: proc(mime: Shape_Text_Mime, source: string) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L915)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1128)
 
 Validate one immutable, single-line plain-text label source.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-parabola-is-valid"></a>
+
+### `shape_parabola_is_valid`
+
+```odin
+shape_parabola_is_valid :: proc(value: Shape_Parabola) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L702)
+
+Validate one parabola domain and frontier, including its nonflat diamond limit.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-parabola-tool-is-valid"></a>
+
+### `shape_parabola_tool_is_valid`
+
+```odin
+shape_parabola_tool_is_valid :: proc(value: Shape_Parabola_Tool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L748)
+
+Validate an Inwards-inspired tool whose fixed links remain nondegenerate.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-parameter-is-in-directed-domain"></a>
 
@@ -550,7 +670,7 @@ Validate one immutable, single-line plain-text label source.
 shape_parameter_is_in_directed_domain :: proc(start, finish, parameter: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L632)
 
 Return whether a frontier lies in one directed closed parameter interval.
 
@@ -562,7 +682,7 @@ Return whether a frontier lies in one directed closed parameter interval.
 shape_polygon_vertices :: proc(world: ^Shape_World, geometry: Shape_Polygon_Geometry) -> (: []Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L1005)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1225)
 
 Resolve one polygon span after validating bounds and every entity identity.
 
@@ -574,7 +694,7 @@ Resolve one polygon span after validating bounds and every entity identity.
 shape_registry_create :: proc(registry: ^Shape_Registry, entity: ^Shape_Entity) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L851)
 
 Append one entity to the current lifetime suffix.
 
@@ -586,9 +706,21 @@ Append one entity to the current lifetime suffix.
 shape_registry_freeze_baseline :: proc(registry: ^Shape_Registry) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L889)
 
 Freeze the current registry prefix as process-lifetime baseline entities.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-registry-next-entity"></a>
+
+### `shape_registry_next_entity`
+
+```odin
+shape_registry_next_entity :: proc(registry: ^Shape_Registry) -> (: Shape_Entity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L875)
+
+Predict the entity identity that the next append will publish.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-registry-resolves"></a>
 
@@ -598,7 +730,7 @@ Freeze the current registry prefix as process-lifetime baseline entities.
 shape_registry_resolves :: proc(registry: ^Shape_Registry, entity: Shape_Entity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L648)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L838)
 
 Return whether one nonzero entity identity resolves in the live registry prefix.
 
@@ -610,7 +742,7 @@ Return whether one nonzero entity identity resolves in the live registry prefix.
 shape_registry_rewind_animation :: proc(registry: ^Shape_Registry) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L696)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L903)
 
 Retire the complete animation suffix and invalidate every retired identity.
 
@@ -622,7 +754,7 @@ Retire the complete animation suffix and invalidate every retired identity.
 shape_scalar_is_finite :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L627)
 
 Return whether one scalar is finite.
 
@@ -634,7 +766,7 @@ Return whether one scalar is finite.
 shape_test_create_rewind_entity :: proc(t: ^testing.T, world: ^Shape_World) -> Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L272)
 
 Create one animation entity populated across every rewindable component store.
 
@@ -646,7 +778,7 @@ Create one animation entity populated across every rewindable component store.
 shape_trochoid_is_valid :: proc(value: Shape_Trochoid) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L641)
 
 Validate one complete mutable trochoid value before publication or mutation.
 
@@ -658,7 +790,7 @@ Validate one complete mutable trochoid value before publication or mutation.
 shape_trochoid_tool_is_valid :: proc(value: Shape_Trochoid_Tool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L563)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L662)
 
 Validate one complete mutable two-ring guide value before publication or mutation.
 
@@ -670,9 +802,45 @@ Validate one complete mutable two-ring guide value before publication or mutatio
 shape_vertex_references_append :: proc(world: ^Shape_World, entities: []Shape_Entity, geometry: ^Shape_Polygon_Geometry) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L979)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1196)
 
 Append one immutable ordered polygon reference span.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-arc-host-is-exclusive"></a>
+
+### `shape_world_arc_host_is_exclusive`
+
+```odin
+shape_world_arc_host_is_exclusive :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1389)
+
+Reject extra components that a standalone arc rollback does not own.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-arc-removal-is-safe"></a>
+
+### `shape_world_arc_removal_is_safe`
+
+```odin
+shape_world_arc_removal_is_safe :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1362)
+
+Preflight every identity, component, and reference before suffix retirement.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-baseline-is-frozen"></a>
+
+### `shape_world_baseline_is_frozen`
+
+```odin
+shape_world_baseline_is_frozen :: proc(world: ^Shape_World) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1574)
+
+Require every owning store to have a baseline before retiring animation suffixes.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-create-entity"></a>
 
@@ -682,9 +850,21 @@ Append one immutable ordered polygon reference span.
 shape_world_create_entity :: proc(world: ^Shape_World, entity: ^Shape_Entity) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L1026)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1246)
 
 Append one entity through the canonical world's registry.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-entity-is-referenced"></a>
+
+### `shape_world_entity_is_referenced`
+
+```odin
+shape_world_entity_is_referenced :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1502)
+
+Reject point retirement while any topology or constraint retains its identity.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-freeze-baseline"></a>
 
@@ -694,7 +874,7 @@ Append one entity through the canonical world's registry.
 shape_world_freeze_baseline :: proc(world: ^Shape_World) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L1036)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1271)
 
 Freeze every current world frontier as baseline membership.
 
@@ -706,9 +886,21 @@ Freeze every current world frontier as baseline membership.
 shape_world_has_capacity :: proc(world: ^Shape_World, needs: Shape_Construction_Needs) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1093)
 
 Return whether one construction fits every fixed world store without mutation.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-has-frozen-baseline-storage"></a>
+
+### `shape_world_has_frozen_baseline_storage`
+
+```odin
+shape_world_has_frozen_baseline_storage :: proc(world: ^Shape_World) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1256)
+
+Detect any frozen store before baseline publication can mutate world membership.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-invalidate-draw-cache"></a>
 
@@ -718,9 +910,81 @@ Return whether one construction fits every fixed world store without mutation.
 shape_world_invalidate_draw_cache :: proc(world: ^Shape_World) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L807)
 
 Invalidate every published packet frontier before canonical world mutation.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-line-endpoint-is-exclusive"></a>
+
+### `shape_world_line_endpoint_is_exclusive`
+
+```odin
+shape_world_line_endpoint_is_exclusive :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1483)
+
+Reject extra components that a line endpoint-transform rollback does not own.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-line-host-is-exclusive"></a>
+
+### `shape_world_line_host_is_exclusive`
+
+```odin
+shape_world_line_host_is_exclusive :: proc(world: ^Shape_World, entity: Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1465)
+
+Reject extra components that a standalone line rollback does not own.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-line-removal-is-safe"></a>
+
+### `shape_world_line_removal_is_safe`
+
+```odin
+shape_world_line_removal_is_safe :: proc(world: ^Shape_World, handle: Shape_Line_Handle) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1427)
+
+Preflight every identity, reference, and component before line suffix removal.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-arc"></a>
+
+### `shape_world_remove_last_arc`
+
+```odin
+shape_world_remove_last_arc :: proc(world: ^Shape_World, entity: Shape_Entity) -> Shape_World_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1340)
+
+Remove only a newly appended standalone arc whose complete suffix is owned.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-line"></a>
+
+### `shape_world_remove_last_line`
+
+```odin
+shape_world_remove_last_line :: proc(world: ^Shape_World, handle: Shape_Line_Handle) -> Shape_World_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1402)
+
+Remove only a newly appended standalone line and its two owned transforms.
+
+<a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-point"></a>
+
+### `shape_world_remove_last_point`
+
+```odin
+shape_world_remove_last_point :: proc(world: ^Shape_World, entity: Shape_Entity) -> Shape_World_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1304)
+
+Remove only a newly appended standalone point, preserving every other entity identity.
 
 <a id="symbol-odin-odin-src-shapes-model-procedure-shape-world-rewind-animation"></a>
 
@@ -730,7 +994,7 @@ Invalidate every published packet frontier before canonical world mutation.
 shape_world_rewind_animation :: proc(world: ^Shape_World) -> Shape_World_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L1071)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L1589)
 
 Retire every component suffix before invalidating animation entity identities.
 
@@ -744,7 +1008,7 @@ Retire every component suffix before invalidating animation entity identities.
 Bridge_Arc_Geometry :: struct {radius: f32, start_theta: f32, sweep_theta: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L10)
 
 Group radius and arc angle bounds for one circle bridge operation.
 
@@ -756,7 +1020,7 @@ Group radius and arc angle bounds for one circle bridge operation.
 Bridge_Circle_Region_Geometry :: struct {operation: i32, first_radius: f32, second_radius: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L17)
 
 Group one two-circle region operation and its radii for bridge construction.
 
@@ -768,7 +1032,7 @@ Group one two-circle region operation and its radii for bridge construction.
 Bridge_Cycloid_Geometry :: struct {rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L47)
 
 Group one complete mutable literal-line cycloid description for bridge operations.
 
@@ -780,9 +1044,57 @@ Group one complete mutable literal-line cycloid description for bridge operation
 Bridge_Cycloid_Tool_Geometry :: struct {rolling_radius: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, orientation_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L57)
 
 Group one complete mutable permanent cycloid-guide description.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Bridge-Hyperbola-Geometry"></a>
+
+### `Bridge_Hyperbola_Geometry`
+
+```odin
+Bridge_Hyperbola_Geometry :: struct {semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L75)
+
+Group one complete hyperbola description for bridge operations.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Bridge-Hyperbola-Tool-Geometry"></a>
+
+### `Bridge_Hyperbola_Tool_Geometry`
+
+```odin
+Bridge_Hyperbola_Tool_Geometry :: struct {semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, rail_half_length: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L95)
+
+Group complete mutable geometry for the permanent hyperbola instrument.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Bridge-Parabola-Geometry"></a>
+
+### `Bridge_Parabola_Geometry`
+
+```odin
+Bridge_Parabola_Geometry :: struct {focal_distance: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L66)
+
+Group one complete mutable parabola description for bridge operations.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Bridge-Parabola-Tool-Geometry"></a>
+
+### `Bridge_Parabola_Tool_Geometry`
+
+```odin
+Bridge_Parabola_Tool_Geometry :: struct {focal_distance: f32, link_length: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L85)
+
+Group complete mutable geometry for the permanent parabola instrument.
 
 <a id="symbol-odin-odin-src-shapes-model-struct-Bridge-Pentagon-Vertices"></a>
 
@@ -792,7 +1104,7 @@ Group one complete mutable permanent cycloid-guide description.
 Bridge_Pentagon_Vertices :: struct {vertices: [5]Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L116)
 
 Group five vertices for one pentagon bridge operation.
 
@@ -804,7 +1116,7 @@ Group five vertices for one pentagon bridge operation.
 Bridge_Square_Vertices :: struct {vertices: [4]Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L111)
 
 Group four vertices for one square bridge operation.
 
@@ -816,7 +1128,7 @@ Group four vertices for one square bridge operation.
 Bridge_Trochoid_Geometry :: struct {mode: i32, fixed_radius: f32, rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L24)
 
 Group one complete mutable trochoid description for bridge operations.
 
@@ -828,7 +1140,7 @@ Group one complete mutable trochoid description for bridge operations.
 Bridge_Trochoid_Tool_Geometry :: struct {mode: i32, fixed_radius: f32, rolling_radius: f32, parameter: f32, rotation: f32, orientation_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L37)
 
 Group one complete mutable permanent-guide description for bridge operations.
 
@@ -840,7 +1152,7 @@ Group one complete mutable permanent-guide description for bridge operations.
 Shape_Active_Feature :: struct {index: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L247)
 
 Select one active subfeature only for entities whose behavior requires it.
 
@@ -852,7 +1164,7 @@ Select one active subfeature only for entities whose behavior requires it.
 Shape_Angle_Constraint :: struct {first: Shape_Entity, pivot: Shape_Entity, second: Shape_Entity, limit: f32, movement: Shape_Constraint_Movement_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L422)
 
 Bound one direct three-transform angle under an explicit movement policy.
 
@@ -864,7 +1176,7 @@ Bound one direct three-transform angle under an explicit movement policy.
 Shape_Arc :: struct {radius: f32, start_theta: f32, sweep_theta: f32, previous_radius: f32, previous_start_theta: f32, previous_sweep_theta: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L69)
 
 Hold current and previous parameters for one mutable planar arc.
 
@@ -876,7 +1188,7 @@ Hold current and previous parameters for one mutable planar arc.
 Shape_Arc_Geometry :: struct {}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L278)
 
 Mark one host whose mutable parameters live in the arc component set.
 
@@ -888,7 +1200,7 @@ Mark one host whose mutable parameters live in the arc component set.
 Shape_Arc_Handle :: struct {shape: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L500)
 
 Identify one arc host whose transform is its center.
 
@@ -900,7 +1212,7 @@ Identify one arc host whose transform is its center.
 Shape_Center_Pivot_Constraint :: struct {first: Shape_Entity, pivot: Shape_Entity, second: Shape_Entity, limb_length: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L431)
 
 Keep one pivot at the planar midpoint, optionally selecting an upper hinge.
 
@@ -912,7 +1224,7 @@ Keep one pivot at the planar midpoint, optionally selecting an upper hinge.
 Shape_Circle_Region :: struct {operation: Shape_Circle_Region_Operation, first_radius: f32, second_radius: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L85)
 
 Hold the immutable operation and radii for one two-circle filled region.
 
@@ -924,7 +1236,7 @@ Hold the immutable operation and radii for one two-circle filled region.
 Shape_Circle_Region_Geometry :: struct {first_center: Shape_Entity, second_center: Shape_Entity, value: Shape_Circle_Region}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L281)
 
 Name both circle-center transforms required by one filled region.
 
@@ -936,7 +1248,7 @@ Name both circle-center transforms required by one filled region.
 Shape_Circle_Region_Handle :: struct {shape: Shape_Entity, first_center: Shape_Entity, second_center: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L505)
 
 Identify one region host and its two circle-center transforms.
 
@@ -948,7 +1260,7 @@ Identify one region host and its two circle-center transforms.
 Shape_Compass_Geometry :: struct {joint1: Shape_Entity, pivot: Shape_Entity, joint2: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L318)
 
 Name all transform entities required by one compass.
 
@@ -960,7 +1272,7 @@ Name all transform entities required by one compass.
 Shape_Compass_Handle :: struct {shape: Shape_Entity, joint1: Shape_Entity, pivot: Shape_Entity, joint2: Shape_Entity, center_pivot_constraint: u16, limb1_length_constraint: u16, limb2_length_constraint: u16, joint1_floor_constraint: u16, pivot_floor_constraint: u16, joint2_floor_constraint: u16, joint1_lock_constraint: u16, joint2_lock_constraint: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L573)
 
 Identify one compass host and its direct geometry references.
 
@@ -972,7 +1284,7 @@ Identify one compass host and its direct geometry references.
 Shape_Component_Set :: struct ($Value: typeid) {sparse: [MAX_SHAPE_ENTITIES]u16, entities: [MAX_SHAPE_ENTITIES]Shape_Entity, values: [MAX_SHAPE_ENTITIES]Value, count: u16, animation_start: u16, baseline_frozen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L46)
 
 Store one optional component densely with constant-time entity membership.
 
@@ -984,7 +1296,7 @@ Store one optional component densely with constant-time entity membership.
 Shape_Constraint :: struct {kind: Shape_Constraint_Kind, payload: struct #raw_union {distance: Shape_Distance_Constraint, floor: Shape_Floor_Constraint, snap_to_floor: Shape_Snap_To_Floor_Constraint, snap_point: Shape_Snap_Point_Constraint, angle: Shape_Angle_Constraint, center_pivot: Shape_Center_Pivot_Constraint}, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L439)
 
 Store one kind-valid direct-target constraint payload.
 
@@ -996,7 +1308,7 @@ Store one kind-valid direct-target constraint payload.
 Shape_Constraint_Store :: struct {values: [MAX_SHAPE_CONSTRAINTS]Shape_Constraint, count: u16, animation_start: u16, baseline_frozen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L453)
 
 Own constraints in stable solver order with one rewindable animation suffix.
 
@@ -1005,10 +1317,10 @@ Own constraints in stable solver order with one rewindable animation suffix.
 ### `Shape_Construction_Needs`
 
 ```odin
-Shape_Construction_Needs :: struct {entities: int, transforms: int, arcs: int, trochoids: int, trochoid_tools: int, cycloids: int, cycloid_tools: int, render_styles: int, active_features: int, geometries: int, labels: int, label_bytes: int, vertex_references: int, constraints: int}
+Shape_Construction_Needs :: struct {entities: int, transforms: int, arcs: int, trochoids: int, trochoid_tools: int, cycloids: int, cycloid_tools: int, parabolas: int, hyperbolas: int, parabola_tools: int, hyperbola_tools: int, render_styles: int, active_features: int, geometries: int, labels: int, label_bytes: int, vertex_references: int, constraints: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L461)
 
 Describe all fixed capacities required by one transactional construction.
 
@@ -1020,7 +1332,7 @@ Describe all fixed capacities required by one transactional construction.
 Shape_Cycloid :: struct {rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, previous_rolling_radius: f32, previous_tracer_distance: f32, previous_tracer_phase: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_draw_parameter: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L134)
 
 Hold current and previous parameters for one mutable line-rolling cycloid.
 
@@ -1032,7 +1344,7 @@ Hold current and previous parameters for one mutable line-rolling cycloid.
 Shape_Cycloid_Geometry :: struct {first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L294)
 
 Name both immutable endpoint references required by one cycloid rail.
 
@@ -1044,7 +1356,7 @@ Name both immutable endpoint references required by one cycloid rail.
 Shape_Cycloid_Handle :: struct {shape: Shape_Entity, first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L522)
 
 Identify one cycloid host and its two literal rail endpoints.
 
@@ -1056,7 +1368,7 @@ Identify one cycloid host and its two literal rail endpoints.
 Shape_Cycloid_Tool :: struct {rolling_radius: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, orientation_phase: f32, previous_rolling_radius: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_parameter: f32, previous_orientation_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L150)
 
 Hold current and previous parameters for the permanent line-and-circle guide.
 
@@ -1068,7 +1380,7 @@ Hold current and previous parameters for the permanent line-and-circle guide.
 Shape_Cycloid_Tool_Geometry :: struct {first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L300)
 
 Name both immutable endpoint references required by one cycloid guide.
 
@@ -1080,7 +1392,7 @@ Name both immutable endpoint references required by one cycloid guide.
 Shape_Cycloid_Tool_Handle :: struct {shape: Shape_Entity, first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L529)
 
 Identify the permanent cycloid guide and its two literal rail endpoints.
 
@@ -1092,7 +1404,7 @@ Identify the permanent cycloid guide and its two literal rail endpoints.
 Shape_Distance_Constraint :: struct {first: Shape_Entity, second: Shape_Entity, length: f32, movement: Shape_Constraint_Movement_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L414)
 
 Preserve one direct endpoint distance under an explicit movement policy.
 
@@ -1104,7 +1416,7 @@ Preserve one direct endpoint distance under an explicit movement policy.
 Shape_Entity :: struct {slot: u32, generation: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L32)
 
 Identify one entity slot across animation-suffix reuse.
 
@@ -1116,7 +1428,7 @@ Identify one entity slot across animation-suffix reuse.
 Shape_Floor_Constraint :: struct {point: Shape_Entity, height: f32, bounce: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L394)
 
 Keep one transform at or above a floor height with optional bounce.
 
@@ -1125,12 +1437,36 @@ Keep one transform at or above a floor height with optional bounce.
 ### `Shape_Geometry`
 
 ```odin
-Shape_Geometry :: struct {kind: Shape_Geometry_Kind, payload: struct #raw_union {line: Shape_Line_Geometry, arc: Shape_Arc_Geometry, circle_region: Shape_Circle_Region_Geometry, trochoid: Shape_Trochoid_Geometry, trochoid_tool: Shape_Trochoid_Tool_Geometry, cycloid: Shape_Cycloid_Geometry, cycloid_tool: Shape_Cycloid_Tool_Geometry, polygon: Shape_Polygon_Geometry, pen: Shape_Pen_Geometry, compass: Shape_Compass_Geometry}}
+Shape_Geometry :: struct {kind: Shape_Geometry_Kind, payload: struct #raw_union {line: Shape_Line_Geometry, arc: Shape_Arc_Geometry, circle_region: Shape_Circle_Region_Geometry, trochoid: Shape_Trochoid_Geometry, trochoid_tool: Shape_Trochoid_Tool_Geometry, cycloid: Shape_Cycloid_Geometry, cycloid_tool: Shape_Cycloid_Tool_Geometry, parabola: struct {}, hyperbola: struct {}, parabola_tool: struct {}, hyperbola_tool: struct {}, polygon: Shape_Polygon_Geometry, pen: Shape_Pen_Geometry, compass: Shape_Compass_Geometry}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L325)
 
 Store one immutable kind-valid geometry payload.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shape-Hyperbola"></a>
+
+### `Shape_Hyperbola`
+
+```odin
+Shape_Hyperbola :: struct {branches: Hyperbola_Branches, semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, previous_semimajor: f32, previous_semiminor: f32, previous_rotation: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_draw_parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L186)
+
+Hold immutable ink selection and mutable common geometry for one hyperbola.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shape-Hyperbola-Tool"></a>
+
+### `Shape_Hyperbola_Tool`
+
+```odin
+Shape_Hyperbola_Tool :: struct {semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, rail_half_length: f32, active_branches: Hyperbola_Branches, previous_semimajor: f32, previous_semiminor: f32, previous_rotation: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_parameter: f32, previous_rail_half_length: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L220)
+
+Hold the mutable pose and finite rail extent for the permanent hyperbola tool.
 
 <a id="symbol-odin-odin-src-shapes-model-struct-Shape-Label"></a>
 
@@ -1140,7 +1476,7 @@ Store one immutable kind-valid geometry payload.
 Shape_Label :: struct {mime: Shape_Text_Mime, byte_offset: u16, byte_count: u16, revision: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L352)
 
 Locate one immutable label source span without retaining an internal pointer.
 
@@ -1152,7 +1488,7 @@ Locate one immutable label source span without retaining an internal pointer.
 Shape_Label_Handle :: struct {entity: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L488)
 
 Identify one standalone label entity.
 
@@ -1164,7 +1500,7 @@ Identify one standalone label entity.
 Shape_Label_Store :: struct {bytes: [MAX_SHAPE_LABEL_TOTAL_BYTES]u8, byte_count: u16, animation_byte_start: u16, baseline_frozen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L368)
 
 Own canonical label source bytes in one fixed inline pool.
 
@@ -1176,7 +1512,7 @@ Own canonical label source bytes in one fixed inline pool.
 Shape_Line_Geometry :: struct {first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L272)
 
 Name both transform entities required by one line.
 
@@ -1188,9 +1524,46 @@ Name both transform entities required by one line.
 Shape_Line_Handle :: struct {shape: Shape_Entity, first: Shape_Entity, second: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L493)
 
 Identify a line host and both endpoint transforms.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shape-Orientation"></a>
+
+### `Shape_Orientation`
+
+```odin
+Shape_Orientation :: struct {orientation: quaternion128, previous_orientation: quaternion128}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L63)
+
+Hold unit local-to-world rotations; world rotations compose on the left.
+Identity is 1, not zero; the bridge transports explicit XYZW components.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shape-Parabola"></a>
+
+### `Shape_Parabola`
+
+```odin
+Shape_Parabola :: struct {focal_distance: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, previous_focal_distance: f32, previous_rotation: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_draw_parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L164)
+
+Hold current and previous parameters for one mutable analytic parabola.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shape-Parabola-Tool"></a>
+
+### `Shape_Parabola_Tool`
+
+```odin
+Shape_Parabola_Tool :: struct {focal_distance: f32, link_length: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, active: bool, previous_focal_distance: f32, previous_link_length: f32, previous_rotation: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_parameter: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L203)
+
+Hold the mutable pose and linkage dimensions for the permanent parabola tool.
 
 <a id="symbol-odin-odin-src-shapes-model-struct-Shape-Pen-Geometry"></a>
 
@@ -1200,7 +1573,7 @@ Identify a line host and both endpoint transforms.
 Shape_Pen_Geometry :: struct {joint1: Shape_Entity, joint2: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L312)
 
 Name both transform entities required by one pen.
 
@@ -1212,7 +1585,7 @@ Name both transform entities required by one pen.
 Shape_Pen_Handle :: struct {shape: Shape_Entity, joint1: Shape_Entity, joint2: Shape_Entity, length_constraint: u16, joint1_floor_constraint: u16, joint2_floor_constraint: u16, joint1_lock_constraint: u16, joint2_lock_constraint: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L561)
 
 Identify one pen host and its direct geometry references.
 
@@ -1224,7 +1597,7 @@ Identify one pen host and its direct geometry references.
 Shape_Pentagon_Handle :: struct {shape: Shape_Entity, vertices: [5]Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L555)
 
 Identify one pentagon host and its five ordered vertices.
 
@@ -1236,7 +1609,7 @@ Identify one pentagon host and its five ordered vertices.
 Shape_Point_Handle :: struct {entity: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L483)
 
 Identify one standalone point entity.
 
@@ -1248,7 +1621,7 @@ Identify one standalone point entity.
 Shape_Polygon_Geometry :: struct {first_vertex: u16, vertex_count: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L306)
 
 Locate one immutable ordered polygon span in the world reference pool.
 
@@ -1260,7 +1633,7 @@ Locate one immutable ordered polygon span in the world reference pool.
 Shape_Polygon_Handle :: struct {shape: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L536)
 
 Identify one variable-arity polygon host.
 
@@ -1269,10 +1642,10 @@ Identify one variable-arity polygon host.
 ### `Shape_Query_Snapshot`
 
 ```odin
-Shape_Query_Snapshot :: struct {registry: Shape_Registry, transforms: Shape_Component_Set(Shape_Transform), arcs: Shape_Component_Set(Shape_Arc), trochoids: Shape_Component_Set(Shape_Trochoid), trochoid_tools: Shape_Component_Set(Shape_Trochoid_Tool), cycloids: Shape_Component_Set(Shape_Cycloid), cycloid_tools: Shape_Component_Set(Shape_Cycloid_Tool), render_styles: Shape_Component_Set(Shape_Render_Style), active_features: Shape_Component_Set(Shape_Active_Feature), geometries: Shape_Component_Set(Shape_Geometry), labels: Shape_Component_Set(Shape_Label), label_store: Shape_Label_Store}
+Shape_Query_Snapshot :: struct {registry: Shape_Registry, transforms: Shape_Component_Set(Shape_Transform), orientations: Shape_Component_Set(Shape_Orientation), arcs: Shape_Component_Set(Shape_Arc), trochoids: Shape_Component_Set(Shape_Trochoid), trochoid_tools: Shape_Component_Set(Shape_Trochoid_Tool), cycloids: Shape_Component_Set(Shape_Cycloid), cycloid_tools: Shape_Component_Set(Shape_Cycloid_Tool), parabolas: Shape_Component_Set(Shape_Parabola), hyperbolas: Shape_Component_Set(Shape_Hyperbola), parabola_tools: Shape_Component_Set(Shape_Parabola_Tool), hyperbola_tools: Shape_Component_Set(Shape_Hyperbola_Tool), render_styles: Shape_Component_Set(Shape_Render_Style), active_features: Shape_Component_Set(Shape_Active_Feature), geometries: Shape_Component_Set(Shape_Geometry), labels: Shape_Component_Set(Shape_Label), label_store: Shape_Label_Store}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L121)
 
 Hold pointer-free canonical shape projections for one asynchronous query window.
 
@@ -1284,7 +1657,7 @@ Hold pointer-free canonical shape projections for one asynchronous query window.
 Shape_Registry :: struct {generations: [MAX_SHAPE_ENTITIES]u32, entity_count: u32, animation_entity_start: u32, baseline_frozen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L38)
 
 Own append-only entity identities with one frozen baseline prefix.
 
@@ -1296,7 +1669,7 @@ Own append-only entity identities with one frozen baseline prefix.
 Shape_Render_Style :: struct {color: Color, active_color: Maybe(Color), brush_size: f32, visible: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L239)
 
 Hold canonical presentation state for one renderable entity.
 
@@ -1308,7 +1681,7 @@ Hold canonical presentation state for one renderable entity.
 Shape_Snap_Point_Constraint :: struct {point: Shape_Entity, position: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L408)
 
 Snap one transform to an explicit world position.
 
@@ -1320,7 +1693,7 @@ Snap one transform to an explicit world position.
 Shape_Snap_To_Floor_Constraint :: struct {point: Shape_Entity, height: f32, allowance: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L401)
 
 Snap one transform to a floor height outside the allowed tolerance.
 
@@ -1332,7 +1705,7 @@ Snap one transform to a floor height outside the allowed tolerance.
 Shape_Square_Handle :: struct {shape: Shape_Entity, vertices: [4]Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L549)
 
 Identify one square host and its four ordered vertices.
 
@@ -1344,7 +1717,7 @@ Identify one square host and its four ordered vertices.
 Shape_Test_Value :: struct {number: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes_test.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes_test.odin#L6)
 
 Supply a minimal scalar payload for generic component-set tests.
 
@@ -1356,7 +1729,7 @@ Supply a minimal scalar payload for generic component-set tests.
 Shape_Transform :: struct {position: Vector3, previous_position: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L56)
 
 Hold current and previous world positions for one transform-bearing entity.
 
@@ -1368,7 +1741,7 @@ Hold current and previous world positions for one transform-bearing entity.
 Shape_Triangle_Handle :: struct {shape: Shape_Entity, first: Shape_Entity, second: Shape_Entity, third: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L541)
 
 Identify one triangle host and its three ordered vertices.
 
@@ -1380,7 +1753,7 @@ Identify one triangle host and its three ordered vertices.
 Shape_Trochoid :: struct {mode: Shape_Trochoid_Mode, fixed_radius: f32, rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, previous_fixed_radius: f32, previous_rolling_radius: f32, previous_tracer_distance: f32, previous_tracer_phase: f32, previous_rotation: f32, previous_parameter_start: f32, previous_parameter_finish: f32, previous_draw_parameter: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L98)
 
 Hold current and previous parameters for one mutable planar trochoid.
 
@@ -1392,7 +1765,7 @@ Hold current and previous parameters for one mutable planar trochoid.
 Shape_Trochoid_Geometry :: struct {}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L288)
 
 Mark one host whose mutable parameters live in the trochoid component set.
 
@@ -1404,7 +1777,7 @@ Mark one host whose mutable parameters live in the trochoid component set.
 Shape_Trochoid_Handle :: struct {shape: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L512)
 
 Identify one trochoid host whose transform is its fixed center.
 
@@ -1416,7 +1789,7 @@ Identify one trochoid host whose transform is its fixed center.
 Shape_Trochoid_Tool :: struct {mode: Shape_Trochoid_Mode, fixed_radius: f32, rolling_radius: f32, parameter: f32, rotation: f32, orientation_phase: f32, previous_fixed_radius: f32, previous_rolling_radius: f32, previous_parameter: f32, previous_rotation: f32, previous_orientation_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L119)
 
 Hold current and previous parameters for the permanent two-ring trochoid guide.
 
@@ -1428,7 +1801,7 @@ Hold current and previous parameters for the permanent two-ring trochoid guide.
 Shape_Trochoid_Tool_Geometry :: struct {}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L291)
 
 Mark one host whose mutable parameters live in the trochoid-tool component set.
 
@@ -1440,7 +1813,7 @@ Mark one host whose mutable parameters live in the trochoid-tool component set.
 Shape_Trochoid_Tool_Handle :: struct {shape: Shape_Entity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L517)
 
 Identify the permanent trochoid-guide host whose transform is its fixed center.
 
@@ -1452,7 +1825,7 @@ Identify the permanent trochoid-guide host whose transform is its fixed center.
 Shape_Vertex_Reference_Store :: struct {entities: [MAX_SHAPE_VERTEX_REFERENCES]Shape_Entity, count: u16, animation_start: u16, baseline_frozen: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L360)
 
 Own ordered variable-arity polygon topology in one fixed inline pool.
 
@@ -1461,10 +1834,10 @@ Own ordered variable-arity polygon topology in one fixed inline pool.
 ### `Shape_World`
 
 ```odin
-Shape_World :: struct {draw_cache: Shapes_Draw_Cache, registry: Shape_Registry, transforms: Shape_Component_Set(Shape_Transform), arcs: Shape_Component_Set(Shape_Arc), trochoids: Shape_Component_Set(Shape_Trochoid), trochoid_tools: Shape_Component_Set(Shape_Trochoid_Tool), cycloids: Shape_Component_Set(Shape_Cycloid), cycloid_tools: Shape_Component_Set(Shape_Cycloid_Tool), render_styles: Shape_Component_Set(Shape_Render_Style), active_features: Shape_Component_Set(Shape_Active_Feature), geometries: Shape_Component_Set(Shape_Geometry), labels: Shape_Component_Set(Shape_Label), vertex_references: Shape_Vertex_Reference_Store, label_store: Shape_Label_Store, constraints: Shape_Constraint_Store}
+Shape_World :: struct {draw_cache: Shapes_Draw_Cache, registry: Shape_Registry, transforms: Shape_Component_Set(Shape_Transform), orientations: Shape_Component_Set(Shape_Orientation), arcs: Shape_Component_Set(Shape_Arc), trochoids: Shape_Component_Set(Shape_Trochoid), trochoid_tools: Shape_Component_Set(Shape_Trochoid_Tool), cycloids: Shape_Component_Set(Shape_Cycloid), cycloid_tools: Shape_Component_Set(Shape_Cycloid_Tool), parabolas: Shape_Component_Set(Shape_Parabola), hyperbolas: Shape_Component_Set(Shape_Hyperbola), parabola_tools: Shape_Component_Set(Shape_Parabola_Tool), hyperbola_tools: Shape_Component_Set(Shape_Hyperbola_Tool), render_styles: Shape_Component_Set(Shape_Render_Style), active_features: Shape_Component_Set(Shape_Active_Feature), geometries: Shape_Component_Set(Shape_Geometry), labels: Shape_Component_Set(Shape_Label), vertex_references: Shape_Vertex_Reference_Store, label_store: Shape_Label_Store, constraints: Shape_Constraint_Store}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/shapes.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/shapes.odin#L589)
 
 Hold the first bounded canonical world slice during the shape migration.
 
@@ -1476,7 +1849,7 @@ Hold the first bounded canonical world slice during the shape migration.
 Shapes_Curve_Draw :: struct {using base: Shapes_Draw_Base, first_vertex: int, vertex_count: int, capacity_limited: bool, topology: Curve_Topology}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L224)
 
 Locate one explicated analytic curve in the frame-local vertex pool.
 
@@ -1488,9 +1861,33 @@ Locate one explicated analytic curve in the frame-local vertex pool.
 Shapes_Cycloid_Tool_Draw :: struct {using base: Shapes_Draw_Base, baseline_start: Vector3, baseline_finish: Vector3, rolling_center: Vector3, rolling_radius: f32, handle_start: Vector3, handle_finish: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L277)
 
 Hold one resolved literal rail, rolling ring, and orientation handle.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shapes-Hyperbola-Tool-Draw"></a>
+
+### `Shapes_Hyperbola_Tool_Draw`
+
+```odin
+Shapes_Hyperbola_Tool_Draw :: struct {using base: Shapes_Draw_Base, center: Vector3, asymptote_first_start: Vector3, asymptote_first_finish: Vector3, asymptote_second_start: Vector3, asymptote_second_finish: Vector3, moving_rail_start: Vector3, moving_rail_finish: Vector3, tick_first_start: Vector3, tick_first_finish: Vector3, tick_second_start: Vector3, tick_second_finish: Vector3, carriage_positive: Vector3, carriage_negative: Vector3, active_branches: Hyperbola_Branches}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L304)
+
+Resolve separate asymptote rails, pivot rail, and symmetric tracing carriages.
+
+<a id="symbol-odin-odin-src-shapes-model-struct-Shapes-Parabola-Tool-Draw"></a>
+
+### `Shapes_Parabola_Tool_Draw`
+
+```odin
+Shapes_Parabola_Tool_Draw :: struct {using base: Shapes_Draw_Base, vertex: Vector3, focus: Vector3, directrix_contact: Vector3, directrix_rail_start: Vector3, directrix_rail_finish: Vector3, diamond_first: Vector3, diamond_second: Vector3, guide_start: Vector3, guide_finish: Vector3, nib: Vector3, active: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L288)
+
+Resolve an Inwards-inspired articulated diamond and integrated tracing nib.
 
 <a id="symbol-odin-odin-src-shapes-model-struct-Shapes-Trochoid-Tool-Draw"></a>
 
@@ -1500,6 +1897,6 @@ Hold one resolved literal rail, rolling ring, and orientation handle.
 Shapes_Trochoid_Tool_Draw :: struct {using base: Shapes_Draw_Base, fixed_center: Vector3, rolling_center: Vector3, fixed_radius: f32, rolling_radius: f32, handle_start: Vector3, handle_finish: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/model/types.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/model/types.odin#L266)
 
 Hold resolved two-ring guide geometry and its inward orientation handle.

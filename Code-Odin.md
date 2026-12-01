@@ -14,11 +14,25 @@
 
 - [`audio`](Code-Odin-audio) - No package summary.
 
-- [`audiomodel`](Code-Odin-audiomodel) - Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
+- [`audiomodel`](Code-Odin-audiomodel) - No package summary.
 
 - [`bridge`](Code-Odin-bridge) - No package summary.
 
+- [`bridge_abi`](Code-Odin-bridge-abi) - No package summary.
+
+- [`bridge_animation`](Code-Odin-bridge-animation) - No package summary.
+
+- [`bridge_events`](Code-Odin-bridge-events) - No package summary.
+
+- [`bridge_exercise`](Code-Odin-bridge-exercise) - No package summary.
+
+- [`bridge_scene`](Code-Odin-bridge-scene) - No package summary.
+
 - [`bridgemodel`](Code-Odin-bridgemodel) - No package summary.
+
+- [`buildermodel`](Code-Odin-buildermodel) - No package summary.
+
+- [`builderui`](Code-Odin-builderui) - No package summary.
 
 - [`capture`](Code-Odin-capture) - Package capture binds expensive evidence to post-presentation semantic checkpoints.
 
@@ -34,7 +48,11 @@
 
 - [`content_model`](Code-Odin-content-model) - No package summary.
 
+- [`contentstore`](Code-Odin-contentstore) - No package summary.
+
 - [`core`](Code-Odin-core) - No package summary.
+
+- [`coretext`](Code-Odin-coretext) - No package summary.
 
 - [`curve`](Code-Odin-curve) - No package summary.
 
@@ -62,6 +80,10 @@
 
 - [`evidence_trace`](Code-Odin-evidence-trace) - Package evidence_trace defines allocation-free semantic evidence shared by runtime owners.
 
+- [`exercise_link`](Code-Odin-exercise-link) - No package summary.
+
+- [`exerciseheader`](Code-Odin-exerciseheader) - No package summary.
+
 - [`files`](Code-Odin-files) - The main point here is to unpack assets.pkg from next to the executable into a
 
 - [`font`](Code-Odin-font) - No package summary.
@@ -70,17 +92,27 @@
 
 - [`geometry`](Code-Odin-geometry) - Vector2 stores one Euclid-owned two-component floating-point value.
 
+- [`historyruntime`](Code-Odin-historyruntime) - No package summary.
+
+- [`ink`](Code-Odin-ink) - No package summary.
+
 - [`input`](Code-Odin-input) - Report whether a frame contains a key event of one kind.
 
 - [`inputbackend`](Code-Odin-inputbackend) - No package summary.
 
+- [`julia_host`](Code-Odin-julia-host) - No package summary.
+
 - [`libraryservice`](Code-Odin-libraryservice) - No package summary.
+
+- [`magnifier`](Code-Odin-magnifier) - No package summary.
 
 - [`main`](Code-Odin-main-odin-src) - No package summary.
 
 - [`main`](Code-Odin-main-odin-src-harness) - No package summary.
 
-- [`messagesmodel`](Code-Odin-messagesmodel) - Label_Cache owns bounded display-lifetime copies of one content generation's labels.
+- [`messagesmodel`](Code-Odin-messagesmodel) - No package summary.
+
+- [`modifier`](Code-Odin-modifier) - No package summary.
 
 - [`native`](Code-Odin-native) - No package summary.
 
@@ -88,13 +120,21 @@
 
 - [`observe`](Code-Odin-observe) - No package summary.
 
+- [`operations`](Code-Odin-operations) - No package summary.
+
 - [`particlemodel`](Code-Odin-particlemodel) - No package summary.
 
 - [`particles`](Code-Odin-particles) - No package summary.
 
+- [`pcre2`](Code-Odin-pcre2) - No package summary.
+
 - [`preferencesmodel`](Code-Odin-preferencesmodel) - No package summary.
 
+- [`presentation_importer`](Code-Odin-presentation-importer) - No package summary.
+
 - [`presentation_model`](Code-Odin-presentation-model) - Maximum canonical presentation source admitted by native transport.
+
+- [`presentation_source`](Code-Odin-presentation-source) - No package summary.
 
 - [`profile`](Code-Odin-profile) - Package profile provides optional timing evidence that never defines correctness.
 
@@ -112,6 +152,12 @@
 
 - [`shapes`](Code-Odin-shapes) - No package summary.
 
+- [`sharing`](Code-Odin-sharing) - No package summary.
+
+- [`sharinglayout`](Code-Odin-sharinglayout) - No package summary.
+
+- [`sharingmodel`](Code-Odin-sharingmodel) - No package summary.
+
 - [`shell`](Code-Odin-shell) - No package summary.
 
 - [`simulationmodel`](Code-Odin-simulationmodel) - No package summary.
@@ -122,9 +168,11 @@
 
 - [`storage`](Code-Odin-storage) - No package summary.
 
+- [`syntax`](Code-Odin-syntax) - No package summary.
+
 - [`taskpool`](Code-Odin-taskpool) - No package summary.
 
-- [`telemetrymodel`](Code-Odin-telemetrymodel) - Runtime retains display-owned renderer observations and rolling FPS buckets.
+- [`telemetrymodel`](Code-Odin-telemetrymodel) - No package summary.
 
 - [`termattachment`](Code-Odin-termattachment) - No package summary.
 
@@ -144,6 +192,10 @@
 
 - [`termhist`](Code-Odin-termhist) - No package summary.
 
+- [`termhistsearch`](Code-Odin-termhistsearch) - No package summary.
+
+- [`termhiststore`](Code-Odin-termhiststore) - No package summary.
+
 - [`termhyperlink`](Code-Odin-termhyperlink) - No package summary.
 
 - [`terminalservice`](Code-Odin-terminalservice) - No package summary.
@@ -162,11 +214,15 @@
 
 - [`theme`](Code-Odin-theme) - No package summary.
 
+- [`transport`](Code-Odin-transport) - No package summary.
+
 - [`treeview`](Code-Odin-treeview) - No package summary.
 
 - [`treeviewmodel`](Code-Odin-treeviewmodel) - No package summary.
 
 - [`ui`](Code-Odin-ui) - No package summary.
+
+- [`ui_dust`](Code-Odin-ui-dust) - No package summary.
 
 - [`ui_dynview`](Code-Odin-ui-dynview) - No package summary.
 
@@ -191,6 +247,8 @@
 - [`uisemantics`](Code-Odin-uisemantics) - No package summary.
 
 - [`uisettings`](Code-Odin-uisettings) - No package summary.
+
+- [`uisharing`](Code-Odin-uisharing) - No package summary.
 
 - [`uisplitter`](Code-Odin-uisplitter) - No package summary.
 
@@ -218,6 +276,8 @@
 
 - [`viewscenario`](Code-Odin-viewscenario) - No package summary.
 
+- [`viewsharing`](Code-Odin-viewsharing) - No package summary.
+
 - [`viewsimulation`](Code-Odin-viewsimulation) - No package summary.
 
 - [`viewtelemetry`](Code-Odin-viewtelemetry) - No package summary.
@@ -225,6 +285,8 @@
 - [`viewterminalmodel`](Code-Odin-viewterminalmodel) - No package summary.
 
 - [`viewtext`](Code-Odin-viewtext) - No package summary.
+
+- [`viewuserdata`](Code-Odin-viewuserdata) - No package summary.
 
 - [`world`](Code-Odin-world) - No package summary.
 

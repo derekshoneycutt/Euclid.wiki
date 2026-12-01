@@ -2,11 +2,11 @@
 
 # Odin Package `diagnostics`
 
-Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics)
+Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics)
 
 ## Source Files
 
-- [`src/diagnostics/logging.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin)
+- [`src/diagnostics/logging.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/diagnostics`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e
 Diagnostic_Level :: log.Level
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin#L9)
 
 Diagnostic levels are ordered from verbose investigation details to process-ending
 failures. Domain events and trace-hot-path evidence must not be projected here.
@@ -33,7 +33,7 @@ failures. Domain events and trace-hot-path evidence must not be projected here.
 logging_start :: proc(state: ^Logging_State, path: string, lowest_level := Diagnostic_Level.Debug) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin#L50)
 
 Open one synchronized diagnostic file sink for explicit context installation.
 
@@ -51,7 +51,7 @@ Side effects:
 logging_stop :: proc(state: ^Logging_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin#L75)
 
 Disable logging and close its file after every context has detached from the sink.
 
@@ -66,7 +66,7 @@ Side effects:
 synchronized_file_logger_proc :: proc(data: rawptr, level: log.Level, text: string, options: log.Options, location := #caller_location) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin#L27)
 
 Serialize one formatted core logger record into the lifecycle-owned file.
 
@@ -87,6 +87,6 @@ Side effects:
 Logging_State :: struct {mutex: sync.Mutex, file: ^os.File, logger: log.Logger, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/logging.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/logging.odin#L12)
 
 Application-owned state shared by every thread context using the configured logger.

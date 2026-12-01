@@ -21,15 +21,31 @@ controlling tools, managing constraints, and emitting particles.
 
 ### Constants
 
+- [`BRIDGE_FEATURE_ACTIVE_GROUP_TRANSFORMS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-GROUP-TRANSFORMS)
+
+- [`BRIDGE_FEATURE_ACTIVE_OPERATIONS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-OPERATIONS)
+
+- [`BRIDGE_FEATURE_ACTIVE_POLYGON_TRACES`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-POLYGON-TRACES)
+
 - [`BRIDGE_FEATURE_ANIMATION_CONTENT_SPECIFICATION`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ANIMATION-CONTENT-SPECIFICATION)
 
 - [`BRIDGE_FEATURE_ANIMATION_METADATA_CATALOG`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ANIMATION-METADATA-CATALOG)
 
 - [`BRIDGE_FEATURE_CIRCLE_REGIONS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-CIRCLE-REGIONS)
 
+- [`BRIDGE_FEATURE_CONICS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-CONICS)
+
 - [`BRIDGE_FEATURE_CYCLOIDS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-CYCLOIDS)
 
 - [`BRIDGE_FEATURE_MIME_PRESENTATION`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-MIME-PRESENTATION)
+
+- [`BRIDGE_FEATURE_NATIVE_CONIC_OPERATIONS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-CONIC-OPERATIONS)
+
+- [`BRIDGE_FEATURE_NATIVE_MODIFIERS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-MODIFIERS)
+
+- [`BRIDGE_FEATURE_NATIVE_ROLLING_OPERATIONS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-ROLLING-OPERATIONS)
+
+- [`BRIDGE_FEATURE_SETTLING_FORMATION`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-SETTLING-FORMATION)
 
 - [`BRIDGE_FEATURE_TROCHOIDS`](#symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-TROCHOIDS)
 
@@ -59,6 +75,68 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`BridgeShapeFilledCircle`](#symbol-julia-OdinJuliaBridge-constant-BridgeShapeFilledCircle)
 
+- [`EXERCISE_HEADER_MAX_TEXT_BYTES`](#symbol-julia-OdinJuliaBridge-constant-EXERCISE-HEADER-MAX-TEXT-BYTES)
+
+- [`HYPERBOLA_BOTH`](#symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-BOTH)
+
+- [`HYPERBOLA_NEGATIVE`](#symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-NEGATIVE)
+
+- [`HYPERBOLA_POSITIVE`](#symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-POSITIVE)
+
+- [`NATIVE_ACTIVE_POLYGON_TRACE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-ACTIVE-POLYGON-TRACE)
+
+- [`NATIVE_MODIFIER_COMPASS_DESCEND`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-DESCEND)
+
+- [`NATIVE_MODIFIER_COMPASS_HIGHLIGHT_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-HIGHLIGHT-SEQUENCE)
+
+- [`NATIVE_MODIFIER_COMPASS_RISE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-RISE)
+
+- [`NATIVE_MODIFIER_COMPLETE_CIRCLE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-CIRCLE)
+
+- [`NATIVE_MODIFIER_COMPLETE_LINE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-LINE)
+
+- [`NATIVE_MODIFIER_COMPLETE_POINT`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-POINT)
+
+- [`NATIVE_MODIFIER_CONSTRUCT_CIRCLE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-CIRCLE)
+
+- [`NATIVE_MODIFIER_CONSTRUCT_FILLED_CIRCLE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-FILLED-CIRCLE)
+
+- [`NATIVE_MODIFIER_CONSTRUCT_LINE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-LINE)
+
+- [`NATIVE_MODIFIER_CONSTRUCT_POINT`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-POINT)
+
+- [`NATIVE_MODIFIER_CYCLOID_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CYCLOID-SEQUENCE)
+
+- [`NATIVE_MODIFIER_DRAW_CIRCLE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-CIRCLE)
+
+- [`NATIVE_MODIFIER_DRAW_FILLED_CIRCLE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-FILLED-CIRCLE)
+
+- [`NATIVE_MODIFIER_DRAW_LINE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-LINE)
+
+- [`NATIVE_MODIFIER_DRAW_POINT`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-POINT)
+
+- [`NATIVE_MODIFIER_HYPERBOLA_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-HYPERBOLA-SEQUENCE)
+
+- [`NATIVE_MODIFIER_PARABOLA_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PARABOLA-SEQUENCE)
+
+- [`NATIVE_MODIFIER_PEN_DESCEND`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-DESCEND)
+
+- [`NATIVE_MODIFIER_PEN_HIGHLIGHT_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-HIGHLIGHT-SEQUENCE)
+
+- [`NATIVE_MODIFIER_PEN_RISE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-RISE)
+
+- [`NATIVE_MODIFIER_REFLECT_POINT_XY_ABOVE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-REFLECT-POINT-XY-ABOVE)
+
+- [`NATIVE_MODIFIER_REFLECT_POINT_XY_BELOW`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-REFLECT-POINT-XY-BELOW)
+
+- [`NATIVE_MODIFIER_ROTATE_POINT`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-ROTATE-POINT)
+
+- [`NATIVE_MODIFIER_TRANSLATE_POINT`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-TRANSLATE-POINT)
+
+- [`NATIVE_MODIFIER_TROCHOID_SEQUENCE`](#symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-TROCHOID-SEQUENCE)
+
+- [`POLYGON_TRACE_VERTEX_CAPACITY`](#symbol-julia-OdinJuliaBridge-constant-POLYGON-TRACE-VERTEX-CAPACITY)
+
 - [`PRESENTATION_MAX_SOURCE_BYTES`](#symbol-julia-OdinJuliaBridge-constant-PRESENTATION-MAX-SOURCE-BYTES)
 
 - [`TROCHOID_EXTERNAL`](#symbol-julia-OdinJuliaBridge-constant-TROCHOID-EXTERNAL)
@@ -75,7 +153,15 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`apply_all_constraints_bridge`](#symbol-julia-OdinJuliaBridge-function-apply-all-constraints-bridge)
 
+- [`apply_native_identity`](#symbol-julia-OdinJuliaBridge-function-apply-native-identity)
+
+- [`apply_native_modifier_request`](#symbol-julia-OdinJuliaBridge-function-apply-native-modifier-request)
+
+- [`apply_native_set_point_position`](#symbol-julia-OdinJuliaBridge-function-apply-native-set-point-position)
+
 - [`bridge_color`](#symbol-julia-OdinJuliaBridge-function-bridge-color)
+
+- [`BridgeNativeModifierRequest`](#symbol-julia-OdinJuliaBridge-function-BridgeNativeModifierRequest)
 
 - [`clear_compass_active`](#symbol-julia-OdinJuliaBridge-function-clear-compass-active)
 
@@ -111,6 +197,8 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`create_new_filledcircle`](#symbol-julia-OdinJuliaBridge-function-create-new-filledcircle)
 
+- [`create_new_hyperbola`](#symbol-julia-OdinJuliaBridge-function-create-new-hyperbola)
+
 - [`create_new_hypocycloid`](#symbol-julia-OdinJuliaBridge-function-create-new-hypocycloid)
 
 - [`create_new_hypotrochoid`](#symbol-julia-OdinJuliaBridge-function-create-new-hypotrochoid)
@@ -129,6 +217,8 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`create_new_ordinary_cycloid`](#symbol-julia-OdinJuliaBridge-function-create-new-ordinary-cycloid)
 
+- [`create_new_parabola`](#symbol-julia-OdinJuliaBridge-function-create-new-parabola)
+
 - [`create_new_pentagon`](#symbol-julia-OdinJuliaBridge-function-create-new-pentagon)
 
 - [`create_new_point`](#symbol-julia-OdinJuliaBridge-function-create-new-point)
@@ -145,9 +235,9 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`create_snap_to_floor_constraint`](#symbol-julia-OdinJuliaBridge-function-create-snap-to-floor-constraint)
 
-- [`emit_flicker_particle`](#symbol-julia-OdinJuliaBridge-function-emit-flicker-particle)
-
 - [`emit_trailing_particle`](#symbol-julia-OdinJuliaBridge-function-emit-trailing-particle)
+
+- [`ExerciseSummary`](#symbol-julia-OdinJuliaBridge-function-ExerciseSummary)
 
 - [`get_animation_value`](#symbol-julia-OdinJuliaBridge-function-get-animation-value)
 
@@ -163,11 +253,17 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`get_cycloid_geometry`](#symbol-julia-OdinJuliaBridge-function-get-cycloid-geometry)
 
+- [`get_hyperbola_geometry`](#symbol-julia-OdinJuliaBridge-function-get-hyperbola-geometry)
+
+- [`get_parabola_geometry`](#symbol-julia-OdinJuliaBridge-function-get-parabola-geometry)
+
 - [`get_pen_joint1_position`](#symbol-julia-OdinJuliaBridge-function-get-pen-joint1-position)
 
 - [`get_pen_joint2_position`](#symbol-julia-OdinJuliaBridge-function-get-pen-joint2-position)
 
 - [`get_point`](#symbol-julia-OdinJuliaBridge-function-get-point)
+
+- [`get_shape_orientation`](#symbol-julia-OdinJuliaBridge-function-get-shape-orientation)
 
 - [`get_total_constraint_error_bridge`](#symbol-julia-OdinJuliaBridge-function-get-total-constraint-error-bridge)
 
@@ -177,6 +273,12 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`hide_cycloid_tool`](#symbol-julia-OdinJuliaBridge-function-hide-cycloid-tool)
 
+- [`hide_exercise_header`](#symbol-julia-OdinJuliaBridge-function-hide-exercise-header)
+
+- [`hide_hyperbola_tool`](#symbol-julia-OdinJuliaBridge-function-hide-hyperbola-tool)
+
+- [`hide_parabola_tool`](#symbol-julia-OdinJuliaBridge-function-hide-parabola-tool)
+
 - [`hide_pen`](#symbol-julia-OdinJuliaBridge-function-hide-pen)
 
 - [`hide_point`](#symbol-julia-OdinJuliaBridge-function-hide-point)
@@ -184,6 +286,8 @@ controlling tools, managing constraints, and emitting particles.
 - [`hide_point_batch`](#symbol-julia-OdinJuliaBridge-function-hide-point-batch)
 
 - [`hide_trochoid_tool`](#symbol-julia-OdinJuliaBridge-function-hide-trochoid-tool)
+
+- [`hyperbola_branches`](#symbol-julia-OdinJuliaBridge-function-hyperbola-branches)
 
 - [`lock_compass_joint1`](#symbol-julia-OdinJuliaBridge-function-lock-compass-joint1)
 
@@ -201,15 +305,25 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`move_pen_joint2`](#symbol-julia-OdinJuliaBridge-function-move-pen-joint2)
 
+- [`native_modifier_request`](#symbol-julia-OdinJuliaBridge-function-native-modifier-request)
+
 - [`notify_animation_cycle_boundary`](#symbol-julia-OdinJuliaBridge-function-notify-animation-cycle-boundary)
 
 - [`present`](#symbol-julia-OdinJuliaBridge-function-present)
 
 - [`presented_text`](#symbol-julia-OdinJuliaBridge-function-presented-text)
 
+- [`publish_exercise_header`](#symbol-julia-OdinJuliaBridge-function-publish-exercise-header)
+
 - [`publish_presented_text`](#symbol-julia-OdinJuliaBridge-function-publish-presented-text)
 
 - [`publish_view_content`](#symbol-julia-OdinJuliaBridge-function-publish-view-content)
+
+- [`reveal_label!`](#symbol-julia-OdinJuliaBridge-function-reveal-label)
+
+- [`reveal_region!`](#symbol-julia-OdinJuliaBridge-function-reveal-region)
+
+- [`reveal_sweep!`](#symbol-julia-OdinJuliaBridge-function-reveal-sweep)
 
 - [`set_animation_value!`](#symbol-julia-OdinJuliaBridge-function-set-animation-value)
 
@@ -227,7 +341,31 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`set_cycloid_tool_parameter`](#symbol-julia-OdinJuliaBridge-function-set-cycloid-tool-parameter)
 
+- [`set_hyperbola_frontier`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-frontier)
+
+- [`set_hyperbola_geometry`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-geometry)
+
+- [`set_hyperbola_tool_active`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-active)
+
+- [`set_hyperbola_tool_geometry`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-geometry)
+
+- [`set_hyperbola_tool_parameter`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-parameter)
+
+- [`set_hyperbola_tool_position`](#symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-position)
+
 - [`set_null_animations`](#symbol-julia-OdinJuliaBridge-function-set-null-animations)
+
+- [`set_parabola_frontier`](#symbol-julia-OdinJuliaBridge-function-set-parabola-frontier)
+
+- [`set_parabola_geometry`](#symbol-julia-OdinJuliaBridge-function-set-parabola-geometry)
+
+- [`set_parabola_tool_active`](#symbol-julia-OdinJuliaBridge-function-set-parabola-tool-active)
+
+- [`set_parabola_tool_geometry`](#symbol-julia-OdinJuliaBridge-function-set-parabola-tool-geometry)
+
+- [`set_parabola_tool_parameter`](#symbol-julia-OdinJuliaBridge-function-set-parabola-tool-parameter)
+
+- [`set_parabola_tool_position`](#symbol-julia-OdinJuliaBridge-function-set-parabola-tool-position)
 
 - [`set_pen_active`](#symbol-julia-OdinJuliaBridge-function-set-pen-active)
 
@@ -243,6 +381,8 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`set_point_position_status`](#symbol-julia-OdinJuliaBridge-function-set-point-position-status)
 
+- [`set_shape_orientation`](#symbol-julia-OdinJuliaBridge-function-set-shape-orientation)
+
 - [`set_trochoid_frontier`](#symbol-julia-OdinJuliaBridge-function-set-trochoid-frontier)
 
 - [`set_trochoid_geometry`](#symbol-julia-OdinJuliaBridge-function-set-trochoid-geometry)
@@ -257,6 +397,10 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`show_cycloid_tool`](#symbol-julia-OdinJuliaBridge-function-show-cycloid-tool)
 
+- [`show_hyperbola_tool`](#symbol-julia-OdinJuliaBridge-function-show-hyperbola-tool)
+
+- [`show_parabola_tool`](#symbol-julia-OdinJuliaBridge-function-show-parabola-tool)
+
 - [`show_pen`](#symbol-julia-OdinJuliaBridge-function-show-pen)
 
 - [`show_point`](#symbol-julia-OdinJuliaBridge-function-show-point)
@@ -264,6 +408,10 @@ controlling tools, managing constraints, and emitting particles.
 - [`show_trochoid_tool`](#symbol-julia-OdinJuliaBridge-function-show-trochoid-tool)
 
 - [`solve_constraints_to_error`](#symbol-julia-OdinJuliaBridge-function-solve-constraints-to-error)
+
+- [`submit_active_modifier!`](#symbol-julia-OdinJuliaBridge-function-submit-active-modifier)
+
+- [`submit_active_polygon_trace!`](#symbol-julia-OdinJuliaBridge-function-submit-active-polygon-trace)
 
 - [`unlock_compass_joint1`](#symbol-julia-OdinJuliaBridge-function-unlock-compass-joint1)
 
@@ -273,11 +421,21 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`unlock_pen_joint2`](#symbol-julia-OdinJuliaBridge-function-unlock-pen-joint2)
 
+- [`validate_exercise_header_text`](#symbol-julia-OdinJuliaBridge-function-validate-exercise-header-text)
+
 ### Types
 
 - [`AnimationContentSpecification`](#symbol-julia-OdinJuliaBridge-struct-AnimationContentSpecification)
 
 - [`AnimationKey`](#symbol-julia-OdinJuliaBridge-struct-AnimationKey)
+
+- [`BridgeActiveGroupTransformRequest`](#symbol-julia-OdinJuliaBridge-struct-BridgeActiveGroupTransformRequest)
+
+- [`BridgeActiveGroupTransformTarget`](#symbol-julia-OdinJuliaBridge-struct-BridgeActiveGroupTransformTarget)
+
+- [`BridgeActivePolygonTraceRequest`](#symbol-julia-OdinJuliaBridge-struct-BridgeActivePolygonTraceRequest)
+
+- [`BridgeActivePolygonTraceTarget`](#symbol-julia-OdinJuliaBridge-struct-BridgeActivePolygonTraceTarget)
 
 - [`BridgeCircleRegionGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeCircleRegionGeometry)
 
@@ -287,6 +445,16 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`BridgeCycloidToolGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeCycloidToolGeometry)
 
+- [`BridgeHyperbolaGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeHyperbolaGeometry)
+
+- [`BridgeHyperbolaToolGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeHyperbolaToolGeometry)
+
+- [`BridgeNativeModifierRequest`](#symbol-julia-OdinJuliaBridge-struct-BridgeNativeModifierRequest)
+
+- [`BridgeParabolaGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeParabolaGeometry)
+
+- [`BridgeParabolaToolGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeParabolaToolGeometry)
+
 - [`BridgePointView`](#symbol-julia-OdinJuliaBridge-struct-BridgePointView)
 
 - [`BridgeShapeArcQueryResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeArcQueryResult)
@@ -295,11 +463,19 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`BridgeShapeCircleRegion`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeCircleRegion)
 
+- [`BridgeShapeConicResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeConicResult)
+
 - [`BridgeShapeCycloidQueryResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeCycloidQueryResult)
 
 - [`BridgeShapeCycloidResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeCycloidResult)
 
+- [`BridgeShapeHyperbolaQueryResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeHyperbolaQueryResult)
+
 - [`BridgeShapeLine`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeLine)
+
+- [`BridgeShapeOrientationResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeOrientationResult)
+
+- [`BridgeShapeParabolaQueryResult`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapeParabolaQueryResult)
 
 - [`BridgeShapePentagon`](#symbol-julia-OdinJuliaBridge-struct-BridgeShapePentagon)
 
@@ -317,20 +493,74 @@ controlling tools, managing constraints, and emitting particles.
 
 - [`BridgeTrochoidToolGeometry`](#symbol-julia-OdinJuliaBridge-struct-BridgeTrochoidToolGeometry)
 
+- [`ExerciseCatalogueNode`](#symbol-julia-OdinJuliaBridge-struct-ExerciseCatalogueNode)
+
+- [`ExercisePage`](#symbol-julia-OdinJuliaBridge-struct-ExercisePage)
+
+- [`ExerciseQueryError`](#symbol-julia-OdinJuliaBridge-struct-ExerciseQueryError)
+
+- [`ExerciseSummary`](#symbol-julia-OdinJuliaBridge-struct-ExerciseSummary)
+
+- [`NativeActiveOperationOutcome`](#symbol-julia-OdinJuliaBridge-struct-NativeActiveOperationOutcome)
+
+- [`NativeActiveOperationProgress`](#symbol-julia-OdinJuliaBridge-struct-NativeActiveOperationProgress)
+
 - [`PresentedText`](#symbol-julia-OdinJuliaBridge-struct-PresentedText)
+
+- [`UserExerciseError`](#symbol-julia-OdinJuliaBridge-struct-UserExerciseError)
 
 ## Source Files
 
-- [`src/julia/bridge/animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl)
-- [`src/julia/bridge/common.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl)
-- [`src/julia/bridge/constraints.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl)
-- [`src/julia/bridge/content_specification.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl)
-- [`src/julia/bridge/points.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl)
-- [`src/julia/bridge/presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl)
-- [`src/julia/bridge/tools.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl)
-- [`src/julia/odin-julia-bridge.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/odin-julia-bridge.jl)
+- [`src/julia/bridge/animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl)
+- [`src/julia/bridge/common.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl)
+- [`src/julia/bridge/conics.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl)
+- [`src/julia/bridge/constraints.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl)
+- [`src/julia/bridge/content_specification.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl)
+- [`src/julia/bridge/exercise_header.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_header.jl)
+- [`src/julia/bridge/exercise_query.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl)
+- [`src/julia/bridge/points.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl)
+- [`src/julia/bridge/presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl)
+- [`src/julia/bridge/tools.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl)
+- [`src/julia/bridge/user_exercise.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl)
+- [`src/julia/odin-julia-bridge.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/odin-julia-bridge.jl)
 
 ## Constants
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-GROUP-TRANSFORMS"></a>
+
+### `BRIDGE_FEATURE_ACTIVE_GROUP_TRANSFORMS`
+
+```julia
+const BRIDGE_FEATURE_ACTIVE_GROUP_TRANSFORMS = Int32(1 << 15)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L398)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-OPERATIONS"></a>
+
+### `BRIDGE_FEATURE_ACTIVE_OPERATIONS`
+
+```julia
+const BRIDGE_FEATURE_ACTIVE_OPERATIONS = Int32(1 << 14)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L397)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ACTIVE-POLYGON-TRACES"></a>
+
+### `BRIDGE_FEATURE_ACTIVE_POLYGON_TRACES`
+
+```julia
+const BRIDGE_FEATURE_ACTIVE_POLYGON_TRACES = Int32(1 << 16)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L399)
+
+
 
 <a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-ANIMATION-CONTENT-SPECIFICATION"></a>
 
@@ -340,7 +570,7 @@ controlling tools, managing constraints, and emitting particles.
 const BRIDGE_FEATURE_ANIMATION_CONTENT_SPECIFICATION = Int32(1 << 10)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L393)
 
 
 
@@ -352,7 +582,7 @@ const BRIDGE_FEATURE_ANIMATION_CONTENT_SPECIFICATION = Int32(1 << 10)
 const BRIDGE_FEATURE_ANIMATION_METADATA_CATALOG = Int32(1 << 5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L388)
 
 
 
@@ -364,7 +594,19 @@ const BRIDGE_FEATURE_ANIMATION_METADATA_CATALOG = Int32(1 << 5)
 const BRIDGE_FEATURE_CIRCLE_REGIONS = Int32(1 << 9)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L392)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-CONICS"></a>
+
+### `BRIDGE_FEATURE_CONICS`
+
+```julia
+const BRIDGE_FEATURE_CONICS = Int32(1 << 12)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L395)
 
 
 
@@ -376,7 +618,7 @@ const BRIDGE_FEATURE_CIRCLE_REGIONS = Int32(1 << 9)
 const BRIDGE_FEATURE_CYCLOIDS = Int32(1 << 8)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L391)
 
 
 
@@ -388,7 +630,55 @@ const BRIDGE_FEATURE_CYCLOIDS = Int32(1 << 8)
 const BRIDGE_FEATURE_MIME_PRESENTATION = Int32(1 << 6)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L389)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-CONIC-OPERATIONS"></a>
+
+### `BRIDGE_FEATURE_NATIVE_CONIC_OPERATIONS`
+
+```julia
+const BRIDGE_FEATURE_NATIVE_CONIC_OPERATIONS = Int32(1 << 18)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L401)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-MODIFIERS"></a>
+
+### `BRIDGE_FEATURE_NATIVE_MODIFIERS`
+
+```julia
+const BRIDGE_FEATURE_NATIVE_MODIFIERS = Int32(1 << 13)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L396)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-NATIVE-ROLLING-OPERATIONS"></a>
+
+### `BRIDGE_FEATURE_NATIVE_ROLLING_OPERATIONS`
+
+```julia
+const BRIDGE_FEATURE_NATIVE_ROLLING_OPERATIONS = Int32(1 << 17)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L400)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-BRIDGE-FEATURE-SETTLING-FORMATION"></a>
+
+### `BRIDGE_FEATURE_SETTLING_FORMATION`
+
+```julia
+const BRIDGE_FEATURE_SETTLING_FORMATION = Int32(1 << 11)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L394)
 
 
 
@@ -400,7 +690,7 @@ const BRIDGE_FEATURE_MIME_PRESENTATION = Int32(1 << 6)
 const BRIDGE_FEATURE_TROCHOIDS = Int32(1 << 7)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L390)
 
 
 
@@ -412,7 +702,7 @@ const BRIDGE_FEATURE_TROCHOIDS = Int32(1 << 7)
 const BRIDGE_FEATURE_TYPED_ANIMATION_STATE = Int32(1 << 4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L387)
 
 
 
@@ -424,7 +714,7 @@ const BRIDGE_FEATURE_TYPED_ANIMATION_STATE = Int32(1 << 4)
 const BRIDGE_STATUS_ILLEGAL_STATE = Int32(6)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L365)
 
 
 
@@ -436,7 +726,7 @@ const BRIDGE_STATUS_ILLEGAL_STATE = Int32(6)
 const BRIDGE_STATUS_INVALID_ARGUMENT = Int32(2)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L361)
 
 
 
@@ -448,7 +738,7 @@ const BRIDGE_STATUS_INVALID_ARGUMENT = Int32(2)
 const BRIDGE_STATUS_INVALID_CONSTRAINT = Int32(4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L363)
 
 
 
@@ -460,7 +750,7 @@ const BRIDGE_STATUS_INVALID_CONSTRAINT = Int32(4)
 const BRIDGE_STATUS_INVALID_GRAPH = Int32(3)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L362)
 
 
 
@@ -472,7 +762,7 @@ const BRIDGE_STATUS_INVALID_GRAPH = Int32(3)
 const BRIDGE_STATUS_INVALID_INDEX = Int32(1)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L360)
 
 
 
@@ -484,7 +774,7 @@ const BRIDGE_STATUS_INVALID_INDEX = Int32(1)
 const BRIDGE_STATUS_NON_CONVERGED = Int32(7)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L366)
 
 
 
@@ -496,7 +786,7 @@ const BRIDGE_STATUS_NON_CONVERGED = Int32(7)
 const BRIDGE_STATUS_NOT_FOUND = Int32(8)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L367)
 
 
 
@@ -508,7 +798,7 @@ const BRIDGE_STATUS_NOT_FOUND = Int32(8)
 const BRIDGE_STATUS_OK = Int32(0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L359)
 
 
 
@@ -520,7 +810,7 @@ const BRIDGE_STATUS_OK = Int32(0)
 const BRIDGE_STATUS_OUT_OF_CAPACITY = Int32(5)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L364)
 
 
 
@@ -532,7 +822,7 @@ const BRIDGE_STATUS_OUT_OF_CAPACITY = Int32(5)
 const BRIDGE_STATUS_SCHEMA_MISMATCH = Int32(9)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L368)
 
 
 
@@ -541,10 +831,10 @@ const BRIDGE_STATUS_SCHEMA_MISMATCH = Int32(9)
 ### `BRIDGE_VERSION`
 
 ```julia
-const BRIDGE_VERSION = Int32(11)
+const BRIDGE_VERSION = Int32(21)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L382)
 
 
 
@@ -556,7 +846,379 @@ const BRIDGE_VERSION = Int32(11)
 const BridgeShapeFilledCircle = BridgeShapeCircle
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L258)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-EXERCISE-HEADER-MAX-TEXT-BYTES"></a>
+
+### `EXERCISE_HEADER_MAX_TEXT_BYTES`
+
+```julia
+const EXERCISE_HEADER_MAX_TEXT_BYTES = 32 * 1024
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_header.jl#L1)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-BOTH"></a>
+
+### `HYPERBOLA_BOTH`
+
+```julia
+const HYPERBOLA_BOTH = Int32(0)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L386)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-NEGATIVE"></a>
+
+### `HYPERBOLA_NEGATIVE`
+
+```julia
+const HYPERBOLA_NEGATIVE = Int32(2)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L385)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-HYPERBOLA-POSITIVE"></a>
+
+### `HYPERBOLA_POSITIVE`
+
+```julia
+const HYPERBOLA_POSITIVE = Int32(1)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L384)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-ACTIVE-POLYGON-TRACE"></a>
+
+### `NATIVE_ACTIVE_POLYGON_TRACE`
+
+```julia
+const NATIVE_ACTIVE_POLYGON_TRACE = Int32(53)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L106)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-DESCEND"></a>
+
+### `NATIVE_MODIFIER_COMPASS_DESCEND`
+
+```julia
+const NATIVE_MODIFIER_COMPASS_DESCEND = Int32(5)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L58)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-HIGHLIGHT-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_COMPASS_HIGHLIGHT_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_COMPASS_HIGHLIGHT_SEQUENCE = Int32(52)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L105)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPASS-RISE"></a>
+
+### `NATIVE_MODIFIER_COMPASS_RISE`
+
+```julia
+const NATIVE_MODIFIER_COMPASS_RISE = Int32(6)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L59)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-CIRCLE"></a>
+
+### `NATIVE_MODIFIER_COMPLETE_CIRCLE`
+
+```julia
+const NATIVE_MODIFIER_COMPLETE_CIRCLE = Int32(13)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L66)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-LINE"></a>
+
+### `NATIVE_MODIFIER_COMPLETE_LINE`
+
+```julia
+const NATIVE_MODIFIER_COMPLETE_LINE = Int32(12)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L65)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-COMPLETE-POINT"></a>
+
+### `NATIVE_MODIFIER_COMPLETE_POINT`
+
+```julia
+const NATIVE_MODIFIER_COMPLETE_POINT = Int32(11)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L64)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-CIRCLE"></a>
+
+### `NATIVE_MODIFIER_CONSTRUCT_CIRCLE`
+
+```julia
+const NATIVE_MODIFIER_CONSTRUCT_CIRCLE = Int32(49)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L102)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-FILLED-CIRCLE"></a>
+
+### `NATIVE_MODIFIER_CONSTRUCT_FILLED_CIRCLE`
+
+```julia
+const NATIVE_MODIFIER_CONSTRUCT_FILLED_CIRCLE = Int32(50)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L103)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-LINE"></a>
+
+### `NATIVE_MODIFIER_CONSTRUCT_LINE`
+
+```julia
+const NATIVE_MODIFIER_CONSTRUCT_LINE = Int32(48)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L101)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CONSTRUCT-POINT"></a>
+
+### `NATIVE_MODIFIER_CONSTRUCT_POINT`
+
+```julia
+const NATIVE_MODIFIER_CONSTRUCT_POINT = Int32(47)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L100)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-CYCLOID-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_CYCLOID_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_CYCLOID_SEQUENCE = Int32(54)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L107)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-CIRCLE"></a>
+
+### `NATIVE_MODIFIER_DRAW_CIRCLE`
+
+```julia
+const NATIVE_MODIFIER_DRAW_CIRCLE = Int32(9)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L62)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-FILLED-CIRCLE"></a>
+
+### `NATIVE_MODIFIER_DRAW_FILLED_CIRCLE`
+
+```julia
+const NATIVE_MODIFIER_DRAW_FILLED_CIRCLE = Int32(10)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L63)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-LINE"></a>
+
+### `NATIVE_MODIFIER_DRAW_LINE`
+
+```julia
+const NATIVE_MODIFIER_DRAW_LINE = Int32(8)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L61)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-DRAW-POINT"></a>
+
+### `NATIVE_MODIFIER_DRAW_POINT`
+
+```julia
+const NATIVE_MODIFIER_DRAW_POINT = Int32(7)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L60)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-HYPERBOLA-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_HYPERBOLA_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_HYPERBOLA_SEQUENCE = Int32(57)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L110)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PARABOLA-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_PARABOLA_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_PARABOLA_SEQUENCE = Int32(56)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L109)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-DESCEND"></a>
+
+### `NATIVE_MODIFIER_PEN_DESCEND`
+
+```julia
+const NATIVE_MODIFIER_PEN_DESCEND = Int32(2)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L55)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-HIGHLIGHT-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_PEN_HIGHLIGHT_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_PEN_HIGHLIGHT_SEQUENCE = Int32(51)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L104)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-PEN-RISE"></a>
+
+### `NATIVE_MODIFIER_PEN_RISE`
+
+```julia
+const NATIVE_MODIFIER_PEN_RISE = Int32(3)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L56)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-REFLECT-POINT-XY-ABOVE"></a>
+
+### `NATIVE_MODIFIER_REFLECT_POINT_XY_ABOVE`
+
+```julia
+const NATIVE_MODIFIER_REFLECT_POINT_XY_ABOVE = Int32(16)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L69)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-REFLECT-POINT-XY-BELOW"></a>
+
+### `NATIVE_MODIFIER_REFLECT_POINT_XY_BELOW`
+
+```julia
+const NATIVE_MODIFIER_REFLECT_POINT_XY_BELOW = Int32(17)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L70)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-ROTATE-POINT"></a>
+
+### `NATIVE_MODIFIER_ROTATE_POINT`
+
+```julia
+const NATIVE_MODIFIER_ROTATE_POINT = Int32(15)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L68)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-TRANSLATE-POINT"></a>
+
+### `NATIVE_MODIFIER_TRANSLATE_POINT`
+
+```julia
+const NATIVE_MODIFIER_TRANSLATE_POINT = Int32(14)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L67)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-NATIVE-MODIFIER-TROCHOID-SEQUENCE"></a>
+
+### `NATIVE_MODIFIER_TROCHOID_SEQUENCE`
+
+```julia
+const NATIVE_MODIFIER_TROCHOID_SEQUENCE = Int32(55)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L108)
+
+
+
+<a id="symbol-julia-OdinJuliaBridge-constant-POLYGON-TRACE-VERTEX-CAPACITY"></a>
+
+### `POLYGON_TRACE_VERTEX_CAPACITY`
+
+```julia
+const POLYGON_TRACE_VERTEX_CAPACITY = 5
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L402)
 
 
 
@@ -568,9 +1230,21 @@ const BridgeShapeFilledCircle = BridgeShapeCircle
 const PRESENTATION_MAX_SOURCE_BYTES = 32 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L1)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L1)
 
 
+
+<a id="symbol-julia-OdinJuliaBridge-constant-SHAPE-KIND-POINT"></a>
+
+### `SHAPE_KIND_POINT`
+
+```julia
+const SHAPE_KIND_POINT = Int32(0)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L371)
+
+Canonical shape-view kinds; these are not renderer packet discriminants.
 
 <a id="symbol-julia-OdinJuliaBridge-constant-TROCHOID-EXTERNAL"></a>
 
@@ -580,7 +1254,7 @@ const PRESENTATION_MAX_SOURCE_BYTES = 32 * 1024
 const TROCHOID_EXTERNAL = Int32(0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L470)
 
 
 
@@ -592,7 +1266,7 @@ const TROCHOID_EXTERNAL = Int32(0)
 const TROCHOID_INTERNAL = Int32(1)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L471)
 
 
 
@@ -606,9 +1280,35 @@ const TROCHOID_INTERNAL = Int32(1)
 AnimationContentSpecification(value::AnimationContentSpecificationABI)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L71)
 
 Construct one ergonomic owned value from a complete native ABI result.
+
+<a id="symbol-julia-OdinJuliaBridge-function-BridgeNativeModifierRequest"></a>
+
+### `BridgeNativeModifierRequest`
+
+```julia
+BridgeNativeModifierRequest(
+    kind::Integer, entity::Integer, elapsed::Real, duration::Real,
+    start, displacement)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L457)
+
+Construct a native modifier request with zeroed optional payload fields.
+
+<a id="symbol-julia-OdinJuliaBridge-function-ExerciseSummary"></a>
+
+### `ExerciseSummary`
+
+```julia
+ExerciseSummary(id::UUID, animation_id::UUID, reference::String, title::String)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L54)
+
+Preserve the four-field constructor used by built-in exercise summaries.
 
 <a id="symbol-julia-OdinJuliaBridge-function-animation-schema-fingerprint"></a>
 
@@ -618,7 +1318,7 @@ Construct one ergonomic owned value from a complete native ABI result.
 _animation_schema_fingerprint(bytes)::Tuple{UInt64,UInt64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L328)
 
 Return the fixed FNV-1a-128 fingerprint of canonical schema bytes.
 
@@ -630,7 +1330,7 @@ Return the fixed FNV-1a-128 fingerprint of canonical schema bytes.
 _animation_schema_write_parameter(io::IO, parameter)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L288)
 
 Write one deterministic type-parameter description.
 
@@ -642,7 +1342,7 @@ Write one deterministic type-parameter description.
 _animation_schema_write_string(io::IO, value::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L281)
 
 Write one UTF-8 string with an unsigned 32-bit byte length prefix.
 
@@ -654,7 +1354,7 @@ Write one UTF-8 string with an unsigned 32-bit byte length prefix.
 _animation_schema_write_type(io::IO, type::Type)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L300)
 
 Write the recursive canonical identity and memory layout of one concrete type.
 
@@ -666,7 +1366,7 @@ Write the recursive canonical identity and memory layout of one concrete type.
 _animation_schema_write_uint(io::IO, value::Unsigned, width::Int)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L274)
 
 Write one unsigned integer in fixed-width little-endian form.
 
@@ -679,7 +1379,7 @@ _create_arc(filled::Bool, state_ptr::Ptr{Cvoid}, center,
     radius::Real, start_theta::Real, sweep_theta::Real, color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L99)
 
 Create one arc variant through its native packed-handle constructor.
 
@@ -692,7 +1392,7 @@ _create_circle_region(operation::Integer, state_ptr::Ptr{Cvoid},
     first_center, first_radius::Real, second_center, second_radius::Real, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L384)
 
 Create one native two-circle region through its generic ABI constructor.
 
@@ -708,7 +1408,7 @@ _create_rational_trochoid(state_ptr::Ptr{Cvoid}, center,
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L292)
 
 Create one rational Trochoid after validating mode and tracer geometry.
 
@@ -722,9 +1422,36 @@ _cycloid_geometry(; rolling_radius::Real, tracer_distance::Real,
     draw_parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L172)
 
 Build one field-for-field Cycloid ABI value from named scalar parameters.
+
+<a id="symbol-julia-OdinJuliaBridge-function-hyperbola-geometry"></a>
+
+### `_hyperbola_geometry`
+
+```julia
+_hyperbola_geometry(; semimajor::Real, semiminor::Real,
+    rotation::Real, parameter_start::Real, parameter_finish::Real,
+    draw_parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L9)
+
+Build one complete hyperbola description for the native boundary.
+
+<a id="symbol-julia-OdinJuliaBridge-function-parabola-geometry"></a>
+
+### `_parabola_geometry`
+
+```julia
+_parabola_geometry(; focal_distance::Real, rotation::Real,
+    parameter_start::Real, parameter_finish::Real, draw_parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L2)
+
+Build a native parabola description without allocating intermediate arrays.
 
 <a id="symbol-julia-OdinJuliaBridge-function-positioned-shape-input"></a>
 
@@ -734,7 +1461,7 @@ Build one field-for-field Cycloid ABI value from named scalar parameters.
 _positioned_shape_input(position, color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L23)
 
 Build a positioned canonical shape input.
 
@@ -747,7 +1474,7 @@ _present_with(
     state_ptr::Ptr{Cvoid}, value, publisher::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L58)
 
 Serialize and publish one value through the supplied presentation boundary.
 
@@ -760,7 +1487,7 @@ _publish_view_content_with(
     state_ptr::Ptr{Cvoid}, producer::Function, presenter::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L73)
 
 Invoke one producer and pass its value to the supplied presentation boundary.
 
@@ -772,7 +1499,7 @@ Invoke one producer and pass its value to the supplied presentation boundary.
 _rational_trochoid_parameters(fixed_radius::Real, k::Rational)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L280)
 
 Derive one rational Trochoid's rolling radius and minimal closure period.
 
@@ -785,7 +1512,7 @@ _shape_color(color)
 _shape_color(color::BridgeColor)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L2)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L2)
 
 Convert any supported color input to its bridge representation.
 
@@ -797,7 +1524,7 @@ Convert any supported color input to its bridge representation.
 _shape_style(color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L19)
 
 Build canonical shape style values for one native constructor.
 
@@ -811,7 +1538,7 @@ _trochoid_geometry(mode; fixed_radius::Real, rolling_radius::Real,
     parameter_start::Real, parameter_finish::Real, draw_parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L121)
 
 Build one field-for-field trochoid ABI value from named analytic parameters.
 
@@ -823,7 +1550,7 @@ Build one field-for-field trochoid ABI value from named analytic parameters.
 _with_animation_value_destination(copy_to, ::Type{T}) where {T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L357)
 
 Preserve destination storage and return its value only after a successful copy.
 
@@ -835,9 +1562,22 @@ Preserve destination storage and return its value only after a successful copy.
 _with_animation_value_source(consume, value::T) where {T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L348)
 
 Preserve one isbits source value while a synchronous consumer reads its pointer.
+
+<a id="symbol-julia-OdinJuliaBridge-function-acknowledge-active-operation-outcome"></a>
+
+### `acknowledge_active_operation_outcome!`
+
+```julia
+acknowledge_active_operation_outcome!(
+    state_ptr::Ptr{Cvoid}, outcome::NativeActiveOperationOutcome)::Bool
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L215)
+
+Publish one receipt; return `false` only while the display mailbox is full.
 
 <a id="symbol-julia-OdinJuliaBridge-function-animation-content-specification"></a>
 
@@ -848,7 +1588,7 @@ animation_content_specification(
     state_ptr::Ptr{Cvoid})::AnimationContentSpecification
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L86)
 
 **Related guides:** [Localization](Guides-Localization#reading-specifications-from-julia)
 
@@ -862,7 +1602,7 @@ Read this callback's immutable selection without consuming its revision.
 animation_content_string(bytes::NTuple{N,UInt8}, length::UInt16) where {N}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L53)
 
 **Related guides:** [Localization](Guides-Localization#reading-specifications-from-julia)
 
@@ -876,7 +1616,7 @@ Decode a validated fixed UTF-8 field into Julia-owned string storage.
 animation_content_uuid(bytes::NTuple{16,UInt8})::UUID
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L62)
 
 **Related guides:** [Localization](Guides-Localization#reading-specifications-from-julia)
 
@@ -890,7 +1630,7 @@ Decode native UUID bytes in canonical network order without borrowing their stor
 animation_schema_id(::Type{T})::Tuple{UInt64,UInt64} where {T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L339)
 
 Return the deterministic 128-bit schema identity for one concrete isbits type.
 
@@ -902,9 +1642,74 @@ Return the deterministic 128-bit schema identity for one concrete isbits type.
 apply_all_constraints_bridge(state_ptr::Ptr{Cvoid}, reverse::Bool=false)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L69)
 
 Apply every canonical direct-target constraint once.
+
+<a id="symbol-julia-OdinJuliaBridge-function-apply-native-identity"></a>
+
+### `apply_native_identity`
+
+```julia
+apply_native_identity(
+    state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L113)
+
+Capture one native explicit-time identity modifier in the current scene batch.
+
+<a id="symbol-julia-OdinJuliaBridge-function-apply-native-modifier-request"></a>
+
+### `apply_native_modifier_request`
+
+```julia
+apply_native_modifier_request(
+    state_ptr::Ptr{Cvoid}, request::BridgeNativeModifierRequest)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L142)
+
+Capture a typed native modifier request in the current scene transaction.
+
+<a id="symbol-julia-OdinJuliaBridge-function-apply-native-set-point-position"></a>
+
+### `apply_native_set_point_position`
+
+```julia
+apply_native_set_point_position(
+    state_ptr::Ptr{Cvoid}, entity::Integer,
+    elapsed::Real, duration::Real,
+    start_position, displacement)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L125)
+
+Capture one native explicit-point-position sample in the current scene batch.
+
+<a id="symbol-julia-OdinJuliaBridge-function-await-exercise-query"></a>
+
+### `await_exercise_query`
+
+```julia
+await_exercise_query(state_ptr::Ptr{Cvoid}, token::UInt64)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L187)
+
+Poll only the correlated operation into bounded task-owned result storage.
+
+<a id="symbol-julia-OdinJuliaBridge-function-await-user-exercise-operation"></a>
+
+### `await_user_exercise_operation`
+
+```julia
+await_user_exercise_operation(state_ptr::Ptr{Cvoid}, token::UInt64)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L70)
+
+Poll only the correlated user operation into bounded Julia-owned storage.
 
 <a id="symbol-julia-OdinJuliaBridge-function-bridge-color"></a>
 
@@ -912,11 +1717,12 @@ Apply every canonical direct-target constraint once.
 
 ```julia
 bridge_color(c::Colorant)
+bridge_color(color::BridgeColor)
 bridge_color(name::AbstractString)
 bridge_color(name::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L480)
 
 Construct a new BridgeColor from standard Julia color types
 
@@ -924,6 +1730,42 @@ Construct a new BridgeColor from standard Julia color types
 
 Takes in a Julia color and returns `BridgeColor`
 
+
+<a id="symbol-julia-OdinJuliaBridge-function-canonical-exercise-uuid"></a>
+
+### `canonical_exercise_uuid`
+
+```julia
+canonical_exercise_uuid(value)::String
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L134)
+
+Require a canonical, lowercase, nonzero catalogue or exercise UUID.
+
+<a id="symbol-julia-OdinJuliaBridge-function-check-exercise-query-status"></a>
+
+### `check_exercise_query_status`
+
+```julia
+check_exercise_query_status(status::UInt32)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L214)
+
+Keep absence, retirement, unavailable association, and database failure distinct.
+
+<a id="symbol-julia-OdinJuliaBridge-function-check-user-exercise-status"></a>
+
+### `check_user_exercise_status`
+
+```julia
+check_user_exercise_status(status::UInt32)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L97)
+
+Keep busy, retired, collision, and missing-animation outcomes distinct.
 
 <a id="symbol-julia-OdinJuliaBridge-function-clear-compass-active"></a>
 
@@ -933,7 +1775,7 @@ Takes in a Julia color and returns `BridgeColor`
 clear_compass_active(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L354)
 
 Clear any compass active override state.
 
@@ -952,7 +1794,7 @@ Parameters:
 clear_pen_active(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L135)
 
 Clear any pen active override state.
 
@@ -973,7 +1815,7 @@ copy_animation_content_value(
     animation_generation::UInt64, operation::Int32)::AnimationContentSpecification
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L97)
 
 Copy the checked native lifecycle or tick value before entering authored code.
 
@@ -986,7 +1828,7 @@ copy_animation_implementation_path(
     state_ptr::Ptr{Cvoid}, stable_id::String, destination::Vector{UInt8})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L418)
 
 Copy one active native catalogue path into Julia-owned bytes.
 
@@ -999,7 +1841,7 @@ create_center_pivot_constraint(state_ptr::Ptr{Cvoid}, first::Integer,
     pivot::Integer, second::Integer; enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L56)
 
 Create one direct-target center-pivot constraint.
 
@@ -1012,7 +1854,7 @@ create_distance_constraint(state_ptr::Ptr{Cvoid}, first::Integer,
     second::Integer, length::Real, movement::Integer; enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L27)
 
 Create one direct-target distance constraint.
 
@@ -1025,7 +1867,7 @@ create_floor_constraint(state_ptr::Ptr{Cvoid}, point::Integer,
     height::Real=0, bounce::Real=0; enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L2)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L2)
 
 Create one direct-target floor constraint.
 
@@ -1039,7 +1881,7 @@ create_max_angle_constraint(state_ptr::Ptr{Cvoid}, first::Integer,
     enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L36)
 
 Create one direct-target maximum-angle constraint.
 
@@ -1053,7 +1895,7 @@ create_min_angle_constraint(state_ptr::Ptr{Cvoid}, first::Integer,
     enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L46)
 
 Create one direct-target minimum-angle constraint.
 
@@ -1066,7 +1908,7 @@ create_new_astroid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L340)
 
 Create the four-cusped hypocycloid known as an astroid.
 
@@ -1080,7 +1922,7 @@ create_new_cardioid(state_ptr::Ptr{Cvoid}, center, radius::Real;
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L258)
 
 Create one external equal-radius cardioid.
 
@@ -1096,7 +1938,7 @@ create_new_circle(state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real,
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L354)
 
 Create one outlined arc from explicit coordinates.
 
@@ -1109,7 +1951,7 @@ create_new_curtate_cycloid(state_ptr::Ptr{Cvoid}, first, second,
     radius::Real, tracer_distance::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L229)
 
 Create a curtate Cycloid with its tracer strictly inside the rolling circle.
 
@@ -1125,7 +1967,7 @@ create_new_cycloid(state_ptr::Ptr{Cvoid}, first, second;
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L181)
 
 Create one animation-owned Cycloid from a literal two-point rail.
 
@@ -1138,7 +1980,7 @@ create_new_deltoid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L334)
 
 Create the three-cusped hypocycloid known as a deltoid.
 
@@ -1152,7 +1994,7 @@ create_new_ellipse(state_ptr::Ptr{Cvoid}, center, a::Real, b::Real;
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L247)
 
 Create the internal-trochoid representation of an ellipse with semiaxes `a ≥ b`.
 
@@ -1165,7 +2007,7 @@ create_new_epitrochoid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real, k::Rational, tracer_distance::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L312)
 
 Create one closed external Trochoid with exact rational ratio `k = R/r`.
 
@@ -1181,9 +2023,25 @@ create_new_filledcircle(state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real,
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L369)
 
 Create one filled arc from explicit coordinates.
+
+<a id="symbol-julia-OdinJuliaBridge-function-create-new-hyperbola"></a>
+
+### `create_new_hyperbola`
+
+```julia
+create_new_hyperbola(state_ptr::Ptr{Cvoid}, center;
+    semimajor::Real, semiminor::Real, rotation::Real=0f0,
+    parameter_start::Real=-1f0, parameter_finish::Real=1f0,
+    draw_parameter::Real=parameter_finish,
+    color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0, branches::Symbol=:both)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L48)
+
+Create one hyperbola with immutable ink selection and one common frontier.
 
 <a id="symbol-julia-OdinJuliaBridge-function-create-new-hypocycloid"></a>
 
@@ -1194,7 +2052,7 @@ create_new_hypocycloid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real, k::Rational; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L326)
 
 Create one closed hypocycloid with exact rational ratio `k = R/r`.
 
@@ -1207,7 +2065,7 @@ create_new_hypotrochoid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real, k::Rational, tracer_distance::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L319)
 
 Create one closed internal Trochoid with exact rational ratio `k = R/r`.
 
@@ -1230,7 +2088,7 @@ create_new_label(state_ptr::Ptr{Cvoid}, source::UInt32,
     x::Real, y::Real, z::Real, color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L29)
 
 Construct a new label from bounded UTF-8 and return its packed entity handle.
 
@@ -1243,7 +2101,7 @@ create_new_lens(state_ptr::Ptr{Cvoid}, first_center, first_radius::Real,
     second_center, second_radius::Real; color=BridgeColor(0, 0, 0, 0))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L399)
 
 Create the filled intersection of two properly overlapping circles.
 
@@ -1257,7 +2115,7 @@ create_new_limacon(state_ptr::Ptr{Cvoid}, center, radius::Real,
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L268)
 
 Create one equal-radius external limacon with explicit tracer distance.
 
@@ -1273,7 +2131,7 @@ create_new_line(state_ptr::Ptr{Cvoid}, first, second,
     color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L81)
 
 Create one line and return its direct packed entity handles.
 
@@ -1286,7 +2144,7 @@ create_new_lune(state_ptr::Ptr{Cvoid}, first_center, first_radius::Real,
     second_center, second_radius::Real; color=BridgeColor(0, 0, 0, 0))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L406)
 
 Create the filled directional difference of the first circle minus the second.
 
@@ -1299,7 +2157,7 @@ create_new_nephroid(state_ptr::Ptr{Cvoid}, center,
     fixed_radius::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L346)
 
 Create the two-cusped epicycloid known as a Nephroid.
 
@@ -1312,9 +2170,24 @@ create_new_ordinary_cycloid(state_ptr::Ptr{Cvoid}, first, second,
     radius::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L221)
 
 Create an ordinary Cycloid whose tracer lies on the rolling circle.
+
+<a id="symbol-julia-OdinJuliaBridge-function-create-new-parabola"></a>
+
+### `create_new_parabola`
+
+```julia
+create_new_parabola(state_ptr::Ptr{Cvoid}, vertex;
+    focal_distance::Real, rotation::Real=0f0, parameter_start::Real=-1f0,
+    parameter_finish::Real=1f0, draw_parameter::Real=parameter_finish,
+    color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L18)
+
+Create a finite, open parabola with an independently controlled reveal frontier.
 
 <a id="symbol-julia-OdinJuliaBridge-function-create-new-pentagon"></a>
 
@@ -1332,7 +2205,7 @@ create_new_pentagon(state_ptr::Ptr{Cvoid};
     color=BridgeColor(0, 0, 0, 0))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L460)
 
 Create one pentagon from keyword vertex coordinates.
 
@@ -1346,7 +2219,7 @@ create_new_point(state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real,
     color, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L68)
 
 Create one standalone point and return its packed entity handle.
 
@@ -1359,7 +2232,7 @@ create_new_prolate_cycloid(state_ptr::Ptr{Cvoid}, first, second,
     radius::Real, tracer_distance::Real; kwargs...)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L238)
 
 Create a prolate Cycloid with its tracer strictly outside the rolling circle.
 
@@ -1377,7 +2250,7 @@ create_new_square(state_ptr::Ptr{Cvoid};
     color=BridgeColor(0, 0, 0, 0))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L435)
 
 Create one square from keyword vertex coordinates.
 
@@ -1394,7 +2267,7 @@ create_new_triangle(state_ptr::Ptr{Cvoid};
     color=BridgeColor(0, 0, 0, 0))
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L400)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L413)
 
 Create one triangle from keyword vertex coordinates.
 
@@ -1411,7 +2284,7 @@ create_new_trochoid(state_ptr::Ptr{Cvoid}, center;
     color=BridgeColor(0, 0, 0, 0), brush_size::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L130)
 
 Create one animation-owned planar trochoid from its general description.
 
@@ -1424,7 +2297,7 @@ create_snap_point_constraint(state_ptr::Ptr{Cvoid}, point::Integer,
     position; enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L18)
 
 Create one direct-target snap-point constraint.
 
@@ -1437,50 +2310,9 @@ create_snap_to_floor_constraint(state_ptr::Ptr{Cvoid}, point::Integer,
     height::Real=0, allowance::Real=0; enabled::Bool=true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L10)
 
 Create one direct-target snap-to-floor constraint.
-
-<a id="symbol-julia-OdinJuliaBridge-function-emit-flicker-particle"></a>
-
-### `emit_flicker_particle`
-
-```julia
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, pos::AbstractVector{<:Real}, color::AbstractString)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, pos::AbstractVector{<:Real}, color::BridgeColor)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, pos::AbstractVector{<:Real}, color::Colorant)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, pos::AbstractVector{<:Real}, color::Symbol)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real, color::AbstractString)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real, color::BridgeColor)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real, color::Colorant)
-emit_flicker_particle(
-    state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real, color::Symbol)
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L596)
-
-Emit a flicker-only particle at a 3D position.
-
-------
-
-Parameters:
-
-- `state_ptr` : The Euclid application state pointer passed to the native API
-- `x` : Particle x coordinate
-- `y` : Particle y coordinate
-- `z` : Particle z coordinate
-- `pos` : A vector can be provided in [x, y, z] form instead of individual parameters
-- `color` : Particle color
-
-Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and `AbstractString`.
-
 
 <a id="symbol-julia-OdinJuliaBridge-function-emit-trailing-particle"></a>
 
@@ -1505,7 +2337,7 @@ emit_trailing_particle(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real, color::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L538)
 
 Emit a trailing particle at a 2D position.
 
@@ -1523,6 +2355,42 @@ Parameters:
 Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and `AbstractString`.
 
 
+<a id="symbol-julia-OdinJuliaBridge-function-exercise-query-summary"></a>
+
+### `exercise_query_summary`
+
+```julia
+exercise_query_summary(row::ExerciseQueryRowABI)::ExerciseSummary
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L150)
+
+Convert one native row into an exercise summary with an explicit namespace.
+
+<a id="symbol-julia-OdinJuliaBridge-function-exercise-query-text"></a>
+
+### `exercise_query_text`
+
+```julia
+exercise_query_text(bytes)::String
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L143)
+
+Convert one bounded zero-padded ABI field to owned Julia text.
+
+<a id="symbol-julia-OdinJuliaBridge-function-exercise-reference-namespace"></a>
+
+### `exercise_reference_namespace`
+
+```julia
+exercise_reference_namespace(reference::AbstractString)::Symbol
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L116)
+
+Identify a required explicit namespace without resolving by title.
+
 <a id="symbol-julia-OdinJuliaBridge-function-get-animation-value"></a>
 
 ### `get_animation_value`
@@ -1532,7 +2400,7 @@ get_animation_value(
     state_ptr::Ptr{Cvoid}, key::AnimationKey{T}) where {T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L383)
 
 Copy one typed value from native animation storage into Julia-owned memory.
 
@@ -1544,7 +2412,7 @@ Copy one typed value from native animation storage into Julia-owned memory.
 get_arc_geometry(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L115)
 
 Return one arc host's current radius, start angle, and signed sweep.
 
@@ -1556,7 +2424,7 @@ Return one arc host's current radius, start angle, and signed sweep.
 get_bridge_feature_flags()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L462)
 
 Get the native bridge feature flags bitmask.
 
@@ -1573,7 +2441,7 @@ Returns: `Int32` feature flags
 get_bridge_version()
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L451)
 
 Get the native bridge version number.
 
@@ -1590,7 +2458,7 @@ Returns: `Int32` bridge API version
 get_compass_joint1_position(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L436)
 
 Get the current world position of compass joint 1.
 
@@ -1611,7 +2479,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_compass_joint2_position(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L518)
 
 Get the current world position of compass joint 2.
 
@@ -1632,9 +2500,33 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_cycloid_geometry(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L198)
 
 Return one Cycloid host's literal endpoint positions and scalar geometry.
+
+<a id="symbol-julia-OdinJuliaBridge-function-get-hyperbola-geometry"></a>
+
+### `get_hyperbola_geometry`
+
+```julia
+get_hyperbola_geometry(state_ptr::Ptr{Cvoid}, entity::Integer)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L70)
+
+Query mutable geometry and immutable ink selection from the native owner.
+
+<a id="symbol-julia-OdinJuliaBridge-function-get-parabola-geometry"></a>
+
+### `get_parabola_geometry`
+
+```julia
+get_parabola_geometry(state_ptr::Ptr{Cvoid}, entity::Integer)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L64)
+
+Query a parabola from the current owner-controlled native query source.
 
 <a id="symbol-julia-OdinJuliaBridge-function-get-pen-joint1-position"></a>
 
@@ -1644,7 +2536,7 @@ Return one Cycloid host's literal endpoint positions and scalar geometry.
 get_pen_joint1_position(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L211)
 
 Get the current world position of pen joint 1.
 
@@ -1665,7 +2557,7 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_pen_joint2_position(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L287)
 
 Get the current world position of pen joint 2.
 
@@ -1686,9 +2578,21 @@ Returns: `NTuple{3, Cfloat}` as `(x, y, z)`
 get_point(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L489)
 
 Read one packed entity's immutable query projection.
+
+<a id="symbol-julia-OdinJuliaBridge-function-get-shape-orientation"></a>
+
+### `get_shape_orientation`
+
+```julia
+get_shape_orientation(state_ptr::Ptr{Cvoid}, id::Integer)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L6)
+
+Query a host's native local-to-world unit XYZW orientation from the active snapshot.
 
 <a id="symbol-julia-OdinJuliaBridge-function-get-total-constraint-error-bridge"></a>
 
@@ -1698,7 +2602,7 @@ Read one packed entity's immutable query projection.
 get_total_constraint_error_bridge(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L64)
 
 Return aggregate error across canonical direct-target constraints.
 
@@ -1710,7 +2614,7 @@ Return aggregate error across canonical direct-target constraints.
 get_trochoid_geometry(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L147)
 
 Return one trochoid host's complete current analytic description.
 
@@ -1722,7 +2626,7 @@ Return one trochoid host's complete current analytic description.
 hide_compass(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L313)
 
 Hide the compass tool in the surface view.
 
@@ -1741,9 +2645,45 @@ Parameters:
 hide_cycloid_tool(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L42)
 
 Hide the process-global literal-line Cycloid guide.
+
+<a id="symbol-julia-OdinJuliaBridge-function-hide-exercise-header"></a>
+
+### `hide_exercise_header`
+
+```julia
+hide_exercise_header(state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_header.jl#L31)
+
+Enqueue the shared dismissal operation for the display-owned exercise header.
+
+<a id="symbol-julia-OdinJuliaBridge-function-hide-hyperbola-tool"></a>
+
+### `hide_hyperbola_tool`
+
+```julia
+hide_hyperbola_tool(state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L158)
+
+Hide the hyperbola apparatus without departing construction ink.
+
+<a id="symbol-julia-OdinJuliaBridge-function-hide-parabola-tool"></a>
+
+### `hide_parabola_tool`
+
+```julia
+hide_parabola_tool(state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L115)
+
+Hide the parabola apparatus without treating its material as drawn ink.
 
 <a id="symbol-julia-OdinJuliaBridge-function-hide-pen"></a>
 
@@ -1753,7 +2693,7 @@ Hide the process-global literal-line Cycloid guide.
 hide_pen(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L94)
 
 Hide the pen tool in the surface view.
 
@@ -1772,7 +2712,7 @@ Parameters:
 hide_point(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L501)
 
 Set one packed entity hidden.
 
@@ -1784,7 +2724,7 @@ Set one packed entity hidden.
 hide_point_batch(state_ptr::Ptr{Cvoid}, entities)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L507)
 
 Hide each packed entity in one bounded collection.
 
@@ -1796,7 +2736,7 @@ Hide each packed entity in one bounded collection.
 hide_trochoid_tool(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L8)
 
 Hide the process-global two-ring trochoid guide.
 
@@ -1808,7 +2748,7 @@ Hide the process-global two-ring trochoid guide.
 host_symbol(name::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L17)
 
 Resolve an Odin bridge function exported by the Euclid executable.
 
@@ -1816,6 +2756,30 @@ Windows sysimage code must call bridge functions through explicit pointers becau
 the functions belong to the host executable rather than a DLL in Julia's loader path.
 Resolved addresses are cached in `HOST_SYMBOL_CACHE`.
 
+
+<a id="symbol-julia-OdinJuliaBridge-function-hyperbola-branch-mode"></a>
+
+### `hyperbola_branch_mode`
+
+```julia
+hyperbola_branch_mode(selection::Int32)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L40)
+
+Decode immutable native branch selection without allocating a geometry cache.
+
+<a id="symbol-julia-OdinJuliaBridge-function-hyperbola-branches"></a>
+
+### `hyperbola_branches`
+
+```julia
+hyperbola_branches(branches::Symbol)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L32)
+
+Validate constructor/contact selection in the hyperbola's intrinsic axes.
 
 <a id="symbol-julia-OdinJuliaBridge-function-invoke-animation-content-entry"></a>
 
@@ -1825,7 +2789,7 @@ Resolved addresses are cached in `HOST_SYMBOL_CACHE`.
 invoke_animation_content_entry(entry, state_ptr, command)::Bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L115)
 
 Bind an owned specification across the latest-world callback, even on error.
 
@@ -1837,7 +2801,7 @@ Bind an owned specification across the latest-world callback, even on error.
 julia_palette_color(name::AbstractString)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L493)
 
 Return one named Julia logo color, or `nothing` for other color names.
 
@@ -1852,7 +2816,7 @@ lock_compass_joint1(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real; sweep::Bool = true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L372)
 
 Lock compass joint 1 at a world position.
 
@@ -1879,7 +2843,7 @@ lock_compass_joint2(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real; sweep::Bool = true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L454)
 
 Lock compass joint 2 at a world position.
 
@@ -1906,7 +2870,7 @@ lock_pen_joint1(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L152)
 
 Lock pen joint 1 at a world position.
 
@@ -1932,7 +2896,7 @@ lock_pen_joint2(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L228)
 
 Lock pen joint 2 at a world position.
 
@@ -1958,7 +2922,7 @@ move_compass_joint1(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real; sweep::Bool = true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L412)
 
 Move compass joint 1 to a world position.
 
@@ -1985,7 +2949,7 @@ move_compass_joint2(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real; sweep::Bool = true)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L494)
 
 Move compass joint 2 to a world position.
 
@@ -2012,7 +2976,7 @@ move_pen_joint1(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L189)
 
 Move pen joint 1 to a world position.
 
@@ -2038,7 +3002,7 @@ move_pen_joint2(
     state_ptr::Ptr{Cvoid}, x::Real, y::Real, z::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L265)
 
 Move pen joint 2 to a world position.
 
@@ -2053,6 +3017,37 @@ Parameters:
 - `pos` : A vector can be provided in [x, y, z] form instead of individual parameters
 
 
+<a id="symbol-julia-OdinJuliaBridge-function-native-modifier-request"></a>
+
+### `native_modifier_request`
+
+```julia
+native_modifier_request(
+    kind::Integer;
+    entity::Integer=0,
+    second_entity::Integer=0,
+    third_entity::Integer=0,
+    elapsed::Real=0,
+    duration::Real=0,
+    start_position=(0f0, 0f0, 0f0),
+    second_position=(0f0, 0f0, 0f0),
+    third_position=(0f0, 0f0, 0f0),
+    displacement=(0f0, 0f0, 0f0),
+    axis_a=(0f0, 0f0, 0f0),
+    axis_b=(0f0, 0f0, 1f0),
+    angle::Real=0,
+    radius::Real=0,
+    brush::Real=0,
+    color::BridgeColor=BridgeColor(0, 0, 0, 0),
+    scalar::Real=0,
+    integer::Integer=0,
+    flag::Bool=false)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L231)
+
+Build a native modifier request from one explicit typed field set.
+
 <a id="symbol-julia-OdinJuliaBridge-function-notify-animation-cycle-boundary"></a>
 
 ### `notify_animation_cycle_boundary`
@@ -2061,7 +3056,7 @@ Parameters:
 notify_animation_cycle_boundary(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L440)
 
 **Related guides:** [ArchitectureSummary](Guides-ArchitectureSummary#odin-julia-bridge-how-the-boundary-works), [JuliaThreadArchitecture](Guides-JuliaThreadArchitecture#correctness-invariants)
 
@@ -2074,6 +3069,30 @@ Parameters:
 - `state_ptr` : The Euclid application state pointer passed to the native API
 
 
+<a id="symbol-julia-OdinJuliaBridge-function-parse-exercise-reference"></a>
+
+### `parse_exercise_reference`
+
+```julia
+parse_exercise_reference(reference::AbstractString)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L121)
+
+Validate the public namespaced alias or UUID syntax without title-based lookup.
+
+<a id="symbol-julia-OdinJuliaBridge-function-parse-user-exercise-reference"></a>
+
+### `parse_user_exercise_reference`
+
+```julia
+parse_user_exercise_reference(reference::AbstractString)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L123)
+
+Parse an exact user alias or canonical UUID into its worker operation.
+
 <a id="symbol-julia-OdinJuliaBridge-function-present"></a>
 
 ### `present`
@@ -2082,7 +3101,7 @@ Parameters:
 present(state_ptr::Ptr{Cvoid}, value)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L68)
 
 Serialize and publish one value through Euclid's canonical MIME boundary.
 
@@ -2094,9 +3113,21 @@ Serialize and publish one value through Euclid's canonical MIME boundary.
 presented_text(value)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L30)
 
 Select and serialize one Julia displayable into Euclid's canonical MIME value.
+
+<a id="symbol-julia-OdinJuliaBridge-function-publish-exercise-header"></a>
+
+### `publish_exercise_header`
+
+```julia
+publish_exercise_header(state_ptr::Ptr{Cvoid}, text::AbstractString)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_header.jl#L16)
+
+Enqueue validated instructions for the display-owned exercise header.
 
 <a id="symbol-julia-OdinJuliaBridge-function-publish-presented-text"></a>
 
@@ -2106,7 +3137,7 @@ Select and serialize one Julia displayable into Euclid's canonical MIME value.
 publish_presented_text(state_ptr::Ptr{Cvoid}, presentation::PresentedText)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L43)
 
 Clone one canonical presentation value into the Julia-owned host egress pool.
 
@@ -2118,9 +3149,62 @@ Clone one canonical presentation value into the Julia-owned host egress pool.
 publish_view_content(state_ptr::Ptr{Cvoid}, producer::Function)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L80)
 
 Serialize and publish the value returned by one view-content producer.
+
+<a id="symbol-julia-OdinJuliaBridge-function-query-exercises"></a>
+
+### `query_exercises`
+
+```julia
+query_exercises(
+    state_ptr::Ptr{Cvoid}, kind::UInt32, value::String;
+    load::Bool=false, offset::Integer=0, limit::Integer=0)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L165)
+
+Await display-owned completion cooperatively, releasing the slot on interruption.
+
+<a id="symbol-julia-OdinJuliaBridge-function-reveal-label"></a>
+
+### `reveal_label!`
+
+```julia
+reveal_label!(
+    state_ptr::Ptr{Cvoid}, entity::Integer, duration::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L30)
+
+Capture an authored label reveal for the current animation tick transaction.
+
+<a id="symbol-julia-OdinJuliaBridge-function-reveal-region"></a>
+
+### `reveal_region!`
+
+```julia
+reveal_region!(
+    state_ptr::Ptr{Cvoid}, entity::Integer, duration::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L38)
+
+Capture an authored filled-region reveal for the current animation tick.
+
+<a id="symbol-julia-OdinJuliaBridge-function-reveal-sweep"></a>
+
+### `reveal_sweep!`
+
+```julia
+reveal_sweep!(
+    state_ptr::Ptr{Cvoid}, entity::Integer, duration::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L46)
+
+Capture an authored compass-sector reveal that forms behind the swinging leg.
 
 <a id="symbol-julia-OdinJuliaBridge-function-serialize-presented-text"></a>
 
@@ -2130,7 +3214,7 @@ Serialize and publish the value returned by one view-content producer.
 serialize_presented_text(value, mime::MIME)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L22)
 
 Render one displayable through a bounded deterministic MIME context.
 
@@ -2143,7 +3227,7 @@ set_animation_value!(
     state_ptr::Ptr{Cvoid}, key::AnimationKey{T}, value::T) where {T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L367)
 
 Copy one typed isbits value synchronously into native animation storage.
 
@@ -2156,7 +3240,7 @@ set_arc_geometry(state_ptr::Ptr{Cvoid}, entity::Integer,
     radius::Real, start_theta::Real, sweep_theta::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L561)
 
 Atomically set one arc host's radius, start angle, and signed sweep.
 
@@ -2171,7 +3255,7 @@ set_compass_active(state_ptr::Ptr{Cvoid}, active::Integer, name::AbstractString)
 set_compass_active(state_ptr::Ptr{Cvoid}, active::Integer, name::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L330)
 
 Set compass active state and active color.
 
@@ -2195,7 +3279,7 @@ set_cycloid_frontier(
     state_ptr::Ptr{Cvoid}, entity::Integer, frontier::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L214)
 
 Advance one Cycloid's reveal frontier within its directed domain.
 
@@ -2209,7 +3293,7 @@ set_cycloid_geometry(state_ptr::Ptr{Cvoid}, entity::Integer;
     parameter_start::Real, parameter_finish::Real, draw_parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L204)
 
 Atomically replace one Cycloid host's complete scalar description.
 
@@ -2223,7 +3307,7 @@ set_cycloid_tool_geometry(state_ptr::Ptr{Cvoid};
     parameter::Real=parameter_start, orientation_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L56)
 
 Atomically configure the process-global Cycloid guide.
 
@@ -2235,7 +3319,7 @@ Atomically configure the process-global Cycloid guide.
 set_cycloid_tool_line(state_ptr::Ptr{Cvoid}, first, second)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L47)
 
 Atomically move both endpoints of the process-global Cycloid guide.
 
@@ -2247,9 +3331,88 @@ Atomically move both endpoints of the process-global Cycloid guide.
 set_cycloid_tool_parameter(state_ptr::Ptr{Cvoid}, parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L67)
 
 Advance only the process-global Cycloid guide's rolling parameter.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-frontier"></a>
+
+### `set_hyperbola_frontier`
+
+```julia
+set_hyperbola_frontier(
+    state_ptr::Ptr{Cvoid}, entity::Integer, parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L103)
+
+Advance the common reveal frontier, retaining immutable branch selection.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-geometry"></a>
+
+### `set_hyperbola_geometry`
+
+```julia
+set_hyperbola_geometry(state_ptr::Ptr{Cvoid}, entity::Integer;
+    semimajor::Real, semiminor::Real, rotation::Real=0f0,
+    parameter_start::Real, parameter_finish::Real, draw_parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L86)
+
+Replace analytic geometry while preserving the host's immutable branch selection.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-active"></a>
+
+### `set_hyperbola_tool_active`
+
+```julia
+set_hyperbola_tool_active(
+    state_ptr::Ptr{Cvoid}, active::Integer, color; branches::Symbol=:both)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L188)
+
+Activate selected ink contacts while both hyperbola pen bodies keep moving.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-geometry"></a>
+
+### `set_hyperbola_tool_geometry`
+
+```julia
+set_hyperbola_tool_geometry(state_ptr::Ptr{Cvoid};
+    semimajor::Real, semiminor::Real, rotation::Real=0f0,
+    parameter_start::Real, parameter_finish::Real,
+    parameter::Real=parameter_start, rail_half_length::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L170)
+
+Configure the finite three-rail instrument and paired tracing parameter.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-parameter"></a>
+
+### `set_hyperbola_tool_parameter`
+
+```julia
+set_hyperbola_tool_parameter(state_ptr::Ptr{Cvoid}, parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L182)
+
+Advance both sliding pen carriages at equal distances from the center.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-hyperbola-tool-position"></a>
+
+### `set_hyperbola_tool_position`
+
+```julia
+set_hyperbola_tool_position(state_ptr::Ptr{Cvoid}, position)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L163)
+
+Translate the hyperbola instrument's shared center and elevation.
 
 <a id="symbol-julia-OdinJuliaBridge-function-set-null-animations"></a>
 
@@ -2260,7 +3423,7 @@ set_null_animations(
     state_ptr::Ptr{Cvoid}, entry)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L408)
 
 **Related guides:** [ArchitectureSummary](Guides-ArchitectureSummary#odin-julia-bridge-how-the-boundary-works), [JuliaThreadArchitecture](Guides-JuliaThreadArchitecture#correctness-invariants)
 
@@ -2274,6 +3437,85 @@ Parameters:
 - `entry` : The module-owned `(state_ptr, operation, dt) -> Bool` lifecycle entry
 
 
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-frontier"></a>
+
+### `set_parabola_frontier`
+
+```julia
+set_parabola_frontier(
+    state_ptr::Ptr{Cvoid}, entity::Integer, parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L96)
+
+Advance the parabola's reveal frontier within its directed finite domain.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-geometry"></a>
+
+### `set_parabola_geometry`
+
+```julia
+set_parabola_geometry(state_ptr::Ptr{Cvoid}, entity::Integer;
+    focal_distance::Real, rotation::Real=0f0, parameter_start::Real,
+    parameter_finish::Real, draw_parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L76)
+
+Atomically replace a parabola's finite analytic domain and frontier.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-tool-active"></a>
+
+### `set_parabola_tool_active`
+
+```julia
+set_parabola_tool_active(
+    state_ptr::Ptr{Cvoid}, active::Integer, color)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L145)
+
+Set the integrated parabola tip's authored-ink contact indicator.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-tool-geometry"></a>
+
+### `set_parabola_tool_geometry`
+
+```julia
+set_parabola_tool_geometry(state_ptr::Ptr{Cvoid};
+    focal_distance::Real, link_length::Real, rotation::Real=0f0,
+    parameter_start::Real, parameter_finish::Real,
+    parameter::Real=parameter_start)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L127)
+
+Configure the complete finite Inwards-inspired assembly atomically.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-tool-parameter"></a>
+
+### `set_parabola_tool_parameter`
+
+```julia
+set_parabola_tool_parameter(state_ptr::Ptr{Cvoid}, parameter::Real)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L139)
+
+Move the parabola carriage and diamond to one native analytic parameter.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-parabola-tool-position"></a>
+
+### `set_parabola_tool_position`
+
+```julia
+set_parabola_tool_position(state_ptr::Ptr{Cvoid}, position)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L120)
+
+Translate the parabola instrument's vertex and common elevation.
+
 <a id="symbol-julia-OdinJuliaBridge-function-set-pen-active"></a>
 
 ### `set_pen_active`
@@ -2285,7 +3527,7 @@ set_pen_active(state_ptr::Ptr{Cvoid}, active::Integer, name::AbstractString)
 set_pen_active(state_ptr::Ptr{Cvoid}, active::Integer, name::Symbol)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L111)
 
 Set pen active state and active color.
 
@@ -2308,7 +3550,7 @@ Accepts `BridgeColor` directly; overloads also accept `Colorant`, `Symbol`, and 
 set_point_active_color(state_ptr::Ptr{Cvoid}, entity::Integer, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L544)
 
 Set one packed entity's active render color.
 
@@ -2320,7 +3562,7 @@ Set one packed entity's active render color.
 set_point_brush(state_ptr::Ptr{Cvoid}, entity::Integer, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L551)
 
 Set one packed entity's brush size.
 
@@ -2332,7 +3574,7 @@ Set one packed entity's brush size.
 set_point_brush_size(state_ptr::Ptr{Cvoid}, entity::Integer, brush_size::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L557)
 
 Set one packed entity's brush size and return status.
 
@@ -2344,7 +3586,7 @@ Set one packed entity's brush size and return status.
 set_point_color(state_ptr::Ptr{Cvoid}, entity::Integer, color)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L537)
 
 Set one packed entity's render color.
 
@@ -2358,7 +3600,7 @@ set_point_position(state_ptr::Ptr{Cvoid}, entity::Integer,
 set_point_position(state_ptr::Ptr{Cvoid}, entity::Integer, position)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L516)
 
 Set one packed entity's transform position.
 
@@ -2372,9 +3614,22 @@ set_point_position_status(state_ptr::Ptr{Cvoid}, entity::Integer,
 set_point_position_status(state_ptr::Ptr{Cvoid}, entity::Integer, position)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L529)
 
 Set one packed entity's transform position and return status.
+
+<a id="symbol-julia-OdinJuliaBridge-function-set-shape-orientation"></a>
+
+### `set_shape_orientation`
+
+```julia
+set_shape_orientation(
+    state_ptr::Ptr{Cvoid}, id::Integer, orientation::NTuple{4,Cfloat})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L12)
+
+Capture a host's complete unit XYZW orientation in the current scene transaction.
 
 <a id="symbol-julia-OdinJuliaBridge-function-set-trochoid-frontier"></a>
 
@@ -2385,7 +3640,7 @@ set_trochoid_frontier(
     state_ptr::Ptr{Cvoid}, entity::Integer, frontier::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L165)
 
 Advance one trochoid's reveal frontier within its directed domain.
 
@@ -2400,7 +3655,7 @@ set_trochoid_geometry(state_ptr::Ptr{Cvoid}, entity::Integer;
     parameter_finish::Real, draw_parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L153)
 
 Atomically replace one trochoid host's complete analytic description.
 
@@ -2414,7 +3669,7 @@ set_trochoid_tool_geometry(state_ptr::Ptr{Cvoid}; mode,
     rotation::Real=0f0, orientation_phase::Real=0f0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L20)
 
 Atomically configure the process-global trochoid guide.
 
@@ -2426,7 +3681,7 @@ Atomically configure the process-global trochoid guide.
 set_trochoid_tool_parameter(state_ptr::Ptr{Cvoid}, parameter::Real)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L31)
 
 Advance only the process-global guide's rolling parameter.
 
@@ -2438,9 +3693,26 @@ Advance only the process-global guide's rolling parameter.
 set_trochoid_tool_position(state_ptr::Ptr{Cvoid}, position)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L13)
 
 Move the process-global guide's fixed center and elevation.
+
+<a id="symbol-julia-OdinJuliaBridge-function-show"></a>
+
+### `show`
+
+```julia
+Base.show(io::IO, ::MIME"text/plain", node::ExerciseCatalogueNode)
+Base.show(io::IO, ::MIME"text/plain", page::ExercisePage{T}) where {T}
+Base.show(io::IO, ::MIME"text/plain", summary::ExerciseSummary)
+Base.show(io::IO, node::ExerciseCatalogueNode)
+Base.show(io::IO, page::ExercisePage)
+Base.show(io::IO, summary::ExerciseSummary)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L77)
+
+Display the useful title and copyable friendly reference, never an implementation dump.
 
 <a id="symbol-julia-OdinJuliaBridge-function-show-compass"></a>
 
@@ -2450,7 +3722,7 @@ Move the process-global guide's fixed center and elevation.
 show_compass(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L300)
 
 Show the compass tool in the surface view.
 
@@ -2469,9 +3741,33 @@ Parameters:
 show_cycloid_tool(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L37)
 
 Show the process-global literal-line Cycloid guide.
+
+<a id="symbol-julia-OdinJuliaBridge-function-show-hyperbola-tool"></a>
+
+### `show_hyperbola_tool`
+
+```julia
+show_hyperbola_tool(state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L153)
+
+Show the permanent asymptote-rail and paired-tracer instrument.
+
+<a id="symbol-julia-OdinJuliaBridge-function-show-parabola-tool"></a>
+
+### `show_parabola_tool`
+
+```julia
+show_parabola_tool(state_ptr::Ptr{Cvoid})
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/conics.jl#L110)
+
+Show the permanent Inwards-inspired parabola instrument.
 
 <a id="symbol-julia-OdinJuliaBridge-function-show-pen"></a>
 
@@ -2481,7 +3777,7 @@ Show the process-global literal-line Cycloid guide.
 show_pen(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L81)
 
 Show the pen tool in the surface view.
 
@@ -2500,7 +3796,7 @@ Parameters:
 show_point(state_ptr::Ptr{Cvoid}, entity::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/points.jl#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/points.jl#L495)
 
 Set one packed entity visible.
 
@@ -2512,9 +3808,22 @@ Set one packed entity visible.
 show_trochoid_tool(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L3)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L3)
 
 Show the process-global two-ring trochoid guide.
+
+<a id="symbol-julia-OdinJuliaBridge-function-showerror"></a>
+
+### `showerror`
+
+```julia
+Base.showerror(io::IO, failure::ExerciseQueryError)
+Base.showerror(io::IO, failure::UserExerciseError)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L116)
+
+Explain distinct stored-exercise lookup and lifecycle failures to the REPL.
 
 <a id="symbol-julia-OdinJuliaBridge-function-solve-constraints-to-error"></a>
 
@@ -2525,9 +3834,51 @@ solve_constraints_to_error(state_ptr::Ptr{Cvoid}, allowable_error::Real,
     max_iterations::Integer)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/constraints.jl#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/constraints.jl#L75)
 
 Solve canonical direct-target constraints within an iteration budget.
+
+<a id="symbol-julia-OdinJuliaBridge-function-submit-active-group-transform"></a>
+
+### `submit_active_group_transform!`
+
+```julia
+submit_active_group_transform!(
+    state_ptr::Ptr{Cvoid}, request_id::UInt64,
+    request::BridgeActiveGroupTransformRequest)::Int32
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L195)
+
+Capture one bounded group transform and activation-time starts in the Julia batch.
+
+<a id="symbol-julia-OdinJuliaBridge-function-submit-active-modifier"></a>
+
+### `submit_active_modifier!`
+
+```julia
+submit_active_modifier!(
+    state_ptr::Ptr{Cvoid}, request_id::UInt64,
+    request::BridgeNativeModifierRequest)::Int32
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L185)
+
+Capture one caller-correlated native modifier operation in the current batch.
+
+<a id="symbol-julia-OdinJuliaBridge-function-submit-active-polygon-trace"></a>
+
+### `submit_active_polygon_trace!`
+
+```julia
+submit_active_polygon_trace!(
+    state_ptr::Ptr{Cvoid}, request_id::UInt64,
+    request::BridgeActivePolygonTraceRequest)::Int32
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L205)
+
+Capture one bounded polygon trace in callback order within the Julia batch.
 
 <a id="symbol-julia-OdinJuliaBridge-function-unlock-compass-joint1"></a>
 
@@ -2537,7 +3888,7 @@ Solve canonical direct-target constraints within an iteration budget.
 unlock_compass_joint1(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L394)
 
 Unlock compass joint 1 so it can move freely.
 
@@ -2556,7 +3907,7 @@ Parameters:
 unlock_compass_joint2(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L476)
 
 Unlock compass joint 2 so it can move freely.
 
@@ -2575,7 +3926,7 @@ Parameters:
 unlock_pen_joint1(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L172)
 
 Unlock pen joint 1 so it can move freely.
 
@@ -2594,7 +3945,7 @@ Parameters:
 unlock_pen_joint2(state_ptr::Ptr{Cvoid})
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/tools.jl#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/tools.jl#L248)
 
 Unlock pen joint 2 so it can move freely.
 
@@ -2605,6 +3956,71 @@ Parameters:
 - `state_ptr` : The Euclid application state pointer passed to the native API
 
 
+<a id="symbol-julia-OdinJuliaBridge-function-user-exercise-operation"></a>
+
+### `user_exercise_operation`
+
+```julia
+user_exercise_operation(
+    state_ptr::Ptr{Cvoid}, operation::UInt32;
+    identity::String="", animation_id::String="", reference::String="",
+    title::String="", instructions::String="", offset::Integer=0,
+    limit::Integer=0, load::Bool=false)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L37)
+
+Run one typed request and always release its correlated native result slot.
+
+<a id="symbol-julia-OdinJuliaBridge-function-user-exercise-query-summary"></a>
+
+### `user_exercise_query_summary`
+
+```julia
+user_exercise_query_summary(row::ExerciseQueryRowABI)::ExerciseSummary
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L108)
+
+Convert one bounded native row to an explicitly namespaced user summary.
+
+<a id="symbol-julia-OdinJuliaBridge-function-user-exercise-summary"></a>
+
+### `user_exercise_summary`
+
+```julia
+user_exercise_summary(
+    state_ptr::Ptr{Cvoid}, operation::UInt32, identity::String; load::Bool)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L153)
+
+Resolve one user record into a namespaced summary, optionally loading its snapshot.
+
+<a id="symbol-julia-OdinJuliaBridge-function-validate-exercise-header-text"></a>
+
+### `validate_exercise_header_text`
+
+```julia
+validate_exercise_header_text(text::AbstractString)::String
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_header.jl#L4)
+
+Return validated, nonblank plain UTF-8 exercise instructions.
+
+<a id="symbol-julia-OdinJuliaBridge-function-validate-exercise-page"></a>
+
+### `validate_exercise_page`
+
+```julia
+validate_exercise_page(offset::Integer, limit::Integer)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L157)
+
+Reject bad paging locally before reserving native operation storage.
+
 <a id="symbol-julia-OdinJuliaBridge-function-validate-presented-text-size"></a>
 
 ### `validate_presented_text_size`
@@ -2613,9 +4029,22 @@ Parameters:
 validate_presented_text_size(bytes::String)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L15)
 
 Reject one serialized value when its exact UTF-8 representation exceeds the limit.
+
+<a id="symbol-julia-OdinJuliaBridge-function-validate-user-exercise-draft"></a>
+
+### `validate_user_exercise_draft`
+
+```julia
+validate_user_exercise_draft(
+    reference::AbstractString, title::AbstractString, instructions::AbstractString)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L134)
+
+Validate the exact stored byte bounds before user-write admission.
 
 ## Macros
 
@@ -2627,7 +4056,7 @@ Reject one serialized value when its exact UTF-8 representation exceeds the limi
 @ccall(expression)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L40)
 
 Call an Odin bridge export using Julia's typed `@ccall` syntax.
 
@@ -2647,7 +4076,7 @@ Other platforms retain Julia's normal process-wide symbol lookup behavior.
 struct AnimationContentInvocationABI
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L25)
 
 C-compatible identity of the checked native callback requesting a copy.
 
@@ -2659,7 +4088,7 @@ C-compatible identity of the checked native callback requesting a copy.
 struct AnimationContentQueryError <: Exception
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L45)
 
 Explicit native query failure; a missing context never supplies fabricated defaults.
 
@@ -2671,7 +4100,7 @@ Explicit native query failure; a missing context never supplies fabricated defau
 struct AnimationContentSpecification
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L33)
 
 Read-only Julia-owned selection facts for one callback, not its published presentation.
 
@@ -2683,7 +4112,7 @@ Read-only Julia-owned selection facts for one callback, not its published presen
 struct AnimationContentSpecificationABI
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl#L9)
 
 Pointer-free 440-byte native copy-out layout, with explicit UTF-8 byte lengths.
 
@@ -2695,7 +4124,7 @@ Pointer-free 440-byte native copy-out layout, with explicit UTF-8 byte lengths.
 struct AnimationImplementationPathMetadata
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L19)
 
 C-compatible result metadata for native catalogue path copies.
 
@@ -2707,7 +4136,7 @@ C-compatible result metadata for native catalogue path copies.
 struct AnimationKey{T}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L7)
 
 Typed non-owning identity for one animation value stored by the native host.
 
@@ -2719,9 +4148,57 @@ Typed non-owning identity for one animation value stored by the native host.
 struct AnimationValueIdentityABI
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/animations.jl#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L12)
 
 C-compatible animation key and deterministic schema identity.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeActiveGroupTransformRequest"></a>
+
+### `BridgeActiveGroupTransformRequest`
+
+```julia
+struct BridgeActiveGroupTransformRequest
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L434)
+
+C-compatible bounded activation snapshot for one rigid group transform.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeActiveGroupTransformTarget"></a>
+
+### `BridgeActiveGroupTransformTarget`
+
+```julia
+struct BridgeActiveGroupTransformTarget
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L428)
+
+One activation-time point in a native bounded group transform.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeActivePolygonTraceRequest"></a>
+
+### `BridgeActivePolygonTraceRequest`
+
+```julia
+struct BridgeActivePolygonTraceRequest
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L450)
+
+C-compatible ordered vertex snapshot for one native polygon trace.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeActivePolygonTraceTarget"></a>
+
+### `BridgeActivePolygonTraceTarget`
+
+```julia
+struct BridgeActivePolygonTraceTarget
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L444)
+
+One activation-time vertex in a native bounded polygon trace.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-BridgeAngleConstraintInput"></a>
 
@@ -2731,7 +4208,7 @@ C-compatible animation key and deterministic schema identity.
 struct BridgeAngleConstraintInput
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L206)
 
 Direct targets and policy for one angle constraint.
 
@@ -2743,7 +4220,7 @@ Direct targets and policy for one angle constraint.
 struct BridgeArcGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L71)
 
 Radius and arc angle bounds for one circle shape.
 
@@ -2758,7 +4235,7 @@ Mirrors the Odin `Bridge_Arc_Geometry` ABI struct field-for-field.
 struct BridgeCircleRegionGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L78)
 
 Two-circle region operation and radii matching the native ABI layout.
 
@@ -2770,7 +4247,7 @@ Two-circle region operation and radii matching the native ABI layout.
 struct BridgeColor
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L59)
 
 
 
@@ -2782,7 +4259,7 @@ struct BridgeColor
 struct BridgeCycloidGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L108)
 
 Complete mutable literal-line cycloid description matching the native ABI.
 
@@ -2794,7 +4271,7 @@ Complete mutable literal-line cycloid description matching the native ABI.
 struct BridgeCycloidToolGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L118)
 
 Complete permanent Cycloid-guide description matching the native ABI.
 
@@ -2806,9 +4283,69 @@ Complete permanent Cycloid-guide description matching the native ABI.
 struct BridgeDistanceConstraintInput
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L197)
 
 Direct targets and policy for one distance constraint.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeHyperbolaGeometry"></a>
+
+### `BridgeHyperbolaGeometry`
+
+```julia
+struct BridgeHyperbolaGeometry
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L136)
+
+One finite hyperbola with common geometry and frontier for both branches.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeHyperbolaToolGeometry"></a>
+
+### `BridgeHyperbolaToolGeometry`
+
+```julia
+struct BridgeHyperbolaToolGeometry
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L156)
+
+Three-rail paired-tracer configuration matching the native ABI.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeNativeModifierRequest"></a>
+
+### `BridgeNativeModifierRequest`
+
+```julia
+struct BridgeNativeModifierRequest
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L405)
+
+C-compatible native explicit-time modifier request.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeParabolaGeometry"></a>
+
+### `BridgeParabolaGeometry`
+
+```julia
+struct BridgeParabolaGeometry
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L127)
+
+Finite directed parabola geometry matching the native ABI field-for-field.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeParabolaToolGeometry"></a>
+
+### `BridgeParabolaToolGeometry`
+
+```julia
+struct BridgeParabolaToolGeometry
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L146)
+
+Inwards-inspired guide configuration matching the native ABI.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-BridgePentagonVertices"></a>
 
@@ -2818,7 +4355,7 @@ Direct targets and policy for one distance constraint.
 struct BridgePentagonVertices
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L180)
 
 Five vertices for one pentagon shape.
 
@@ -2833,7 +4370,7 @@ Mirrors the Odin `Bridge_Pentagon_Vertices` ABI struct field-for-field.
 struct BridgePointView
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L222)
 
 Pointer-free component projection for one packed entity.
 
@@ -2845,7 +4382,7 @@ Pointer-free component projection for one packed entity.
 struct BridgePositionedShapeInput
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L191)
 
 Position and presentation values passed to standalone shape constructors.
 
@@ -2857,7 +4394,7 @@ Position and presentation values passed to standalone shape constructors.
 struct BridgeShapeArcQueryResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L269)
 
 Pointer-free result of querying one arc host's mutable geometry.
 
@@ -2869,7 +4406,7 @@ Pointer-free result of querying one arc host's mutable geometry.
 struct BridgeShapeCircle
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L253)
 
 
 
@@ -2881,9 +4418,21 @@ struct BridgeShapeCircle
 struct BridgeShapeCircleRegion
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L261)
 
 Result of constructing one circle region and its direct centers.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeConicResult"></a>
+
+### `BridgeShapeConicResult`
+
+```julia
+struct BridgeShapeConicResult
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L295)
+
+Result of constructing one animation-owned conic curve host.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeCycloidQueryResult"></a>
 
@@ -2893,7 +4442,7 @@ Result of constructing one circle region and its direct centers.
 struct BridgeShapeCycloidQueryResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L324)
 
 Pointer-free result of querying one Cycloid's line and scalar geometry.
 
@@ -2905,7 +4454,7 @@ Pointer-free result of querying one Cycloid's line and scalar geometry.
 struct BridgeShapeCycloidResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L316)
 
 Result of constructing one literal-line Cycloid and both endpoints.
 
@@ -2917,9 +4466,21 @@ Result of constructing one literal-line Cycloid and both endpoints.
 struct BridgeShapeEntityResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L216)
 
 Result of constructing one standalone entity.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeHyperbolaQueryResult"></a>
+
+### `BridgeShapeHyperbolaQueryResult`
+
+```julia
+struct BridgeShapeHyperbolaQueryResult
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L308)
+
+Pointer-free query of one complete hyperbola's analytic description.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeLine"></a>
 
@@ -2929,9 +4490,33 @@ Result of constructing one standalone entity.
 struct BridgeShapeLine
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L246)
 
 
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeOrientationResult"></a>
+
+### `BridgeShapeOrientationResult`
+
+```julia
+struct BridgeShapeOrientationResult
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L276)
+
+Pointer-free plane orientation query; quaternion components are local-to-world XYZW.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapeParabolaQueryResult"></a>
+
+### `BridgeShapeParabolaQueryResult`
+
+```julia
+struct BridgeShapeParabolaQueryResult
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L301)
+
+Pointer-free query of one parabola's complete analytic description.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-BridgeShapePentagon"></a>
 
@@ -2941,7 +4526,7 @@ struct BridgeShapeLine
 struct BridgeShapePentagon
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L349)
 
 
 
@@ -2953,7 +4538,7 @@ struct BridgeShapePentagon
 struct BridgeShapeSquare
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L340)
 
 
 
@@ -2965,7 +4550,7 @@ struct BridgeShapeSquare
 struct BridgeShapeStyle
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L185)
 
 Canonical presentation values passed to shape constructors.
 
@@ -2977,7 +4562,7 @@ Canonical presentation values passed to shape constructors.
 struct BridgeShapeTriangle
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L332)
 
 
 
@@ -2989,7 +4574,7 @@ struct BridgeShapeTriangle
 struct BridgeShapeTrochoidQueryResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L288)
 
 Pointer-free result of querying one trochoid's mutable geometry.
 
@@ -3001,7 +4586,7 @@ Pointer-free result of querying one trochoid's mutable geometry.
 struct BridgeShapeTrochoidResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L282)
 
 Result of constructing one animation-owned trochoid.
 
@@ -3013,7 +4598,7 @@ Result of constructing one animation-owned trochoid.
 struct BridgeSolveResult
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L238)
 
 
 
@@ -3025,7 +4610,7 @@ struct BridgeSolveResult
 struct BridgeSquareVertices
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L171)
 
 Four vertices for one square shape.
 
@@ -3040,7 +4625,7 @@ Mirrors the Odin `Bridge_Square_Vertices` ABI struct field-for-field.
 struct BridgeTrochoidGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L85)
 
 Complete mutable trochoid description matching the native ABI layout.
 
@@ -3052,9 +4637,153 @@ Complete mutable trochoid description matching the native ABI layout.
 struct BridgeTrochoidToolGeometry
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/common.jl#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/common.jl#L98)
 
 Complete permanent-guide description matching the native ABI layout.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseCatalogueNode"></a>
+
+### `ExerciseCatalogueNode`
+
+```julia
+struct ExerciseCatalogueNode
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L58)
+
+One actual animation catalogue child, not an exercise-specific folder.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExercisePage"></a>
+
+### `ExercisePage`
+
+```julia
+struct ExercisePage{T}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L64)
+
+One bounded result window; an empty page is successful and distinct from failure.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryBuffersABI"></a>
+
+### `ExerciseQueryBuffersABI`
+
+```julia
+struct ExerciseQueryBuffersABI
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L37)
+
+Bounded task-owned copy-out destinations borrowed during a native poll.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryError"></a>
+
+### `ExerciseQueryError`
+
+```julia
+struct ExerciseQueryError <: Exception
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L72)
+
+Explicit completion failure from the native exercise owner.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryInputABI"></a>
+
+### `ExerciseQueryInputABI`
+
+```julia
+struct ExerciseQueryInputABI
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L27)
+
+Borrowed admission arguments matching the native query input layout.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryMetadataABI"></a>
+
+### `ExerciseQueryMetadataABI`
+
+```julia
+struct ExerciseQueryMetadataABI
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L11)
+
+C-compatible completion metadata for a bounded exercise query.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryReply"></a>
+
+### `ExerciseQueryReply`
+
+```julia
+struct ExerciseQueryReply
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L20)
+
+Completed bounded query data copied out of native operation storage.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseQueryRowABI"></a>
+
+### `ExerciseQueryRowABI`
+
+```julia
+struct ExerciseQueryRowABI
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L2)
+
+C-compatible copy-out row; byte arrays are owned by the querying Julia task.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-ExerciseSummary"></a>
+
+### `ExerciseSummary`
+
+```julia
+struct ExerciseSummary
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/exercise_query.jl#L45)
+
+One stored exercise identity and its associated animation, without instruction text.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-NativeActiveOperationOutcome"></a>
+
+### `NativeActiveOperationOutcome`
+
+```julia
+struct NativeActiveOperationOutcome
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L157)
+
+One completed active operation correlated to its owning generations.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-NativeActiveOperationOutcomeIdentity"></a>
+
+### `NativeActiveOperationOutcomeIdentity`
+
+```julia
+struct NativeActiveOperationOutcomeIdentity
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L177)
+
+C-compatible identity for acknowledging one retained native outcome.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-NativeActiveOperationProgress"></a>
+
+### `NativeActiveOperationProgress`
+
+```julia
+struct NativeActiveOperationProgress
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/animations.jl#L167)
+
+One accepted native elapsed-time sample correlated to its owning generations.
 
 <a id="symbol-julia-OdinJuliaBridge-struct-PresentedText"></a>
 
@@ -3064,6 +4793,30 @@ Complete permanent-guide description matching the native ABI layout.
 struct PresentedText
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl#L9)
 
 One canonical MIME selection and its exact serialized UTF-8 bytes.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-UserExerciseError"></a>
+
+### `UserExerciseError`
+
+```julia
+struct UserExerciseError <: Exception
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L20)
+
+Typed failure from one explicit user exercise namespace operation.
+
+<a id="symbol-julia-OdinJuliaBridge-struct-UserExerciseInputABI"></a>
+
+### `UserExerciseInputABI`
+
+```julia
+struct UserExerciseInputABI
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/user_exercise.jl#L2)
+
+C-compatible request for one user-store exercise operation.

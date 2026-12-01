@@ -2,11 +2,11 @@
 
 # Odin Package `termclipboard`
 
-Source: [`src/terminal/clipboard`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard)
+Source: [`src/terminal/clipboard`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard)
 
 ## Source Files
 
-- [`src/terminal/clipboard/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin)
+- [`src/terminal/clipboard/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/clipboard`](https://github.com/derekshoneycutt/Euclid/blo
 clipboard_action_queue_admit :: proc(queue: ^Clipboard_Action_Queue, producer: termmodel.Terminal_Producer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L183)
 
 Validate and enqueue one complete OSC 52 candidate without partial commit.
 
@@ -30,7 +30,7 @@ Validate and enqueue one complete OSC 52 candidate without partial commit.
 clipboard_action_queue_destroy :: proc(queue: ^Clipboard_Action_Queue) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L63)
 
 Release clipboard action storage and invalidate queued payloads.
 
@@ -42,7 +42,7 @@ Release clipboard action storage and invalidate queued payloads.
 clipboard_action_queue_init :: proc(queue: ^Clipboard_Action_Queue, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L45)
 
 Allocate fixed clipboard action storage for one terminal lifetime.
 
@@ -54,7 +54,7 @@ Allocate fixed clipboard action storage for one terminal lifetime.
 clipboard_action_queue_peek :: proc(queue: ^Clipboard_Action_Queue) -> (: ^Clipboard_Action, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L212)
 
 Borrow the oldest queued clipboard action without consuming it.
 
@@ -66,7 +66,7 @@ Borrow the oldest queued clipboard action without consuming it.
 clipboard_action_queue_pop :: proc(queue: ^Clipboard_Action_Queue) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L221)
 
 Consume the oldest queued clipboard action and clear retained content.
 
@@ -78,7 +78,7 @@ Consume the oldest queued clipboard action and clear retained content.
 clipboard_base64_canonical :: proc(encoded: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L120)
 
 Validate canonical padded Base64 spelling, including zero tail bits.
 
@@ -90,7 +90,7 @@ Validate canonical padded Base64 spelling, including zero tail bits.
 clipboard_base64_spelling_valid :: proc(encoded: []u8, padding: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L106)
 
 Validate the alphabet and terminal padding of one Base64 byte sequence.
 
@@ -102,7 +102,7 @@ Validate the alphabet and terminal padding of one Base64 byte sequence.
 clipboard_base64_value :: proc(byte: u8) -> (: u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L86)
 
 Return whether one byte belongs to the standard Base64 alphabet.
 
@@ -114,7 +114,7 @@ Return whether one byte belongs to the standard Base64 alphabet.
 clipboard_decode_payload :: proc(payload: []u8, destination: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L149)
 
 Decode and validate one canonical OSC 52 payload into caller-owned storage.
 
@@ -126,7 +126,7 @@ Decode and validate one canonical OSC 52 payload into caller-owned storage.
 clipboard_text_valid :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L72)
 
 Return whether decoded UTF-8 excludes NUL and disallowed C0/C1 controls.
 
@@ -140,7 +140,7 @@ Return whether decoded UTF-8 excludes NUL and disallowed C0/C1 controls.
 Clipboard_Action :: struct {bytes: [CLIPBOARD_TEXT_BYTE_CAPACITY]u8, byte_count: int, producer: termmodel.Terminal_Producer}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L14)
 
 One validated terminal clipboard write awaiting display-thread publication.
 
@@ -152,6 +152,6 @@ One validated terminal clipboard write awaiting display-thread publication.
 Clipboard_Action_Queue :: struct {allocator: mem.Allocator, actions: []Clipboard_Action, start: int, count: int, candidate: [CLIPBOARD_CANDIDATE_BYTE_CAPACITY]u8, candidate_byte_count: int, acceptance_count: u64, accepted_byte_count: u64, rejection_count: u64, rejected_byte_count: u64, stale_discard_count: u64, stale_discard_byte_count: u64, publication_count: u64, published_byte_count: u64, publication_rejection_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/clipboard/clipboard.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/clipboard/clipboard.odin#L21)
 
 Terminal-owned bounded FIFO and transactional OSC 52 candidate storage.

@@ -2,19 +2,18 @@
 
 # Odin Package `ui`
 
-Source: [`src/view/ui`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui)
+Source: [`src/view/ui`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui)
 
 ## Source Files
 
-- [`src/view/ui/composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/composition.odin)
-- [`src/view/ui/controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin)
-- [`src/view/ui/focus_names.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_names.odin)
-- [`src/view/ui/focus_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin)
-- [`src/view/ui/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin)
-- [`src/view/ui/interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin)
-- [`src/view/ui/sections.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/sections.odin)
-- [`src/view/ui/tooltip_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin)
-- [`src/view/ui/ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin)
+- [`src/view/ui/composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin)
+- [`src/view/ui/controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin)
+- [`src/view/ui/focus_names.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_names.odin)
+- [`src/view/ui/focus_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin)
+- [`src/view/ui/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin)
+- [`src/view/ui/interaction.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin)
+- [`src/view/ui/tooltip_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin)
+- [`src/view/ui/ui.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin)
 
 ## Procedures
 
@@ -23,22 +22,34 @@ Source: [`src/view/ui`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0f
 ### `accordion_sections_for_layout`
 
 ```odin
-accordion_sections_for_layout :: proc(mode: viewmodel.Ui_Layout_Mode, title: string, state: ^core.Euclid_General_State = nil) -> uiaccordion.Accordion_Section_Set {...}
+accordion_sections_for_layout :: proc(mode: viewmodel.Ui_Layout_Mode, title: string, state: ^core.Euclid_General_State) -> uiaccordion.Accordion_Section_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/sections.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L85)
 
-Resolve application-owned labels before constructing borrowed section descriptors.
+accordion_sections_for_layout resolves application labels and save feedback.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-commit-accordion-section-change"></a>
+
+### `commit_accordion_section_change`
+
+```odin
+commit_accordion_section_change :: proc(state: ^core.Euclid_General_State, active_before: viewmodel.Ui_Accordion_Section) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L174)
+
+Clear section-scoped interactions after the active accordion section changes.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-draw-encoded-accordion-child"></a>
 
 ### `draw_encoded_accordion_child`
 
 ```odin
-draw_encoded_accordion_child :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, section: viewmodel.Ui_Accordion_Section, content: geometry.Rectangle, controls: Ui_Control_Preparation) {...}
+draw_encoded_accordion_child :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, section: viewmodel.Ui_Accordion_Section, content: geometry.Rectangle, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L82)
 
 draw_encoded_accordion_child draws one full-size child beneath its reveal clip.
 
@@ -47,10 +58,10 @@ draw_encoded_accordion_child draws one full-size child beneath its reveal clip.
 ### `draw_encoded_accordion_child_text`
 
 ```odin
-draw_encoded_accordion_child_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, section: viewmodel.Ui_Accordion_Section, content: geometry.Rectangle, controls: Ui_Control_Preparation) {...}
+draw_encoded_accordion_child_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, section: viewmodel.Ui_Accordion_Section, content: geometry.Rectangle, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L187)
 
 draw_encoded_accordion_child_text shares the prepared full-size layout with geometry.
 
@@ -59,10 +70,10 @@ draw_encoded_accordion_child_text shares the prepared full-size layout with geom
 ### `draw_encoded_accordion_content`
 
 ```odin
-draw_encoded_accordion_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: uiaccordion.Accordion_Layout, controls: Ui_Control_Preparation) {...}
+draw_encoded_accordion_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: uiaccordion.Accordion_Layout, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L64)
 
 draw_encoded_accordion_content encodes the active section's geometry.
 
@@ -71,10 +82,10 @@ draw_encoded_accordion_content encodes the active section's geometry.
 ### `draw_encoded_accordion_geometry`
 
 ```odin
-draw_encoded_accordion_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: Ui_Control_Preparation) {...}
+draw_encoded_accordion_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L127)
 
 draw_encoded_accordion_geometry encodes panel chrome while labels stay deferred.
 
@@ -83,10 +94,10 @@ draw_encoded_accordion_geometry encodes panel chrome while labels stay deferred.
 ### `draw_encoded_accordion_headers`
 
 ```odin
-draw_encoded_accordion_headers :: proc(encoder: ^native.Draw_Encoder, sections: uiaccordion.Accordion_Section_Set, layout: uiaccordion.Accordion_Layout, active: viewmodel.Ui_Accordion_Section) {...}
+draw_encoded_accordion_headers :: proc(encoder: ^native.Draw_Encoder, sections: uiaccordion.Accordion_Section_Set, layout: uiaccordion.Accordion_Layout, active: viewmodel.Ui_Accordion_Section, scale := f32(1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L104)
 
 draw_encoded_accordion_headers encodes all section headers and disclosures.
 
@@ -98,7 +109,7 @@ draw_encoded_accordion_headers encodes all section headers and disclosures.
 draw_encoded_focus_outline :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L223)
 
 draw_encoded_focus_outline emits the current keyboard-visible focus bounds.
 
@@ -110,7 +121,7 @@ draw_encoded_focus_outline emits the current keyboard-visible focus bounds.
 draw_encoded_overlay_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L209)
 
 draw_encoded_overlay_text emits transient overlay labels outside accordion panels.
 
@@ -119,10 +130,10 @@ draw_encoded_overlay_text emits transient overlay labels outside accordion panel
 ### `draw_encoded_panel_geometry`
 
 ```odin
-draw_encoded_panel_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: Ui_Control_Preparation) {...}
+draw_encoded_panel_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L31)
 
 draw_encoded_panel_geometry encodes visible composition backgrounds without text.
 
@@ -131,36 +142,60 @@ draw_encoded_panel_geometry encodes visible composition backgrounds without text
 ### `draw_encoded_panel_text`
 
 ```odin
-draw_encoded_panel_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: Ui_Control_Preparation) {...}
+draw_encoded_panel_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, controls: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L151)
 
 draw_encoded_panel_text emits non-presentation labels for the active UI layout.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-draw-encoded-terminal-content"></a>
+
+### `draw_encoded_terminal_content`
+
+```odin
+draw_encoded_terminal_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, terminal: uiterminal.Terminal_Prepared_Frame, panel: geometry.Rectangle, effects: uipresentation.Presentation_Effects_Draw_Params) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L277)
+
+draw_encoded_terminal_content reveals sampled glyphs while keeping non-ink Terminal content immediate.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-draw-encoded-view-content"></a>
 
 ### `draw_encoded_view_content`
 
 ```odin
-draw_encoded_view_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, terminal: uiterminal.Terminal_Prepared_Frame, presentation: uipresentation.Presentation_Preparation) {...}
+draw_encoded_view_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, content: Ui_View_Content_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/ui.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/ui.odin#L246)
 
 draw_encoded_view_content separates a render-only portrait tail from logical visibility.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-finish-ui-control-preparation"></a>
+
+### `finish_ui_control_preparation`
+
+```odin
+finish_ui_control_preparation :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L239)
+
+Reconcile dependent portrait regions and suppress tooltips under either active popup.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-finish-ui-semantics"></a>
 
 ### `finish_ui_semantics`
 
 ```odin
-finish_ui_semantics :: proc(state: ^core.Euclid_General_State) {...}
+finish_ui_semantics :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L421)
 
-finish_ui_semantics atomically publishes all geometry and layout registrations.
+finish_ui_semantics publishes controls and admits owner-approved hover focus.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-prepare-accordion-view"></a>
 
@@ -170,7 +205,7 @@ finish_ui_semantics atomically publishes all geometry and layout registrations.
 prepare_accordion_view :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame) -> uiaccordion.Accordion_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/composition.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L141)
 
 Prepare accordion headers and commit one active section before child updates.
 
@@ -182,9 +217,21 @@ Prepare accordion headers and commit one active section before child updates.
 prepare_active_accordion_controls :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, routed: input.Input_Frame, content: geometry.Rectangle, result: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L150)
 
 prepare_active_accordion_controls resolves controls for one selected section.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-prepare-active-library-controls"></a>
+
+### `prepare_active_library_controls`
+
+```odin
+prepare_active_library_controls :: proc(state: ^core.Euclid_General_State, frame, routed: input.Input_Frame, content: geometry.Rectangle, result: ^Ui_Control_Preparation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L172)
+
+prepare_active_library_controls prepares search and its dependent tree panel.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-prepare-and-finish-ui-layout"></a>
 
@@ -194,7 +241,7 @@ prepare_active_accordion_controls resolves controls for one selected section.
 prepare_and_finish_ui_layout :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, terminal: uiterminal.Terminal_Prepared_Frame) -> Ui_Layout_Interaction_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L451)
 
 prepare_and_finish_ui_layout resolves layout interaction and publishes semantics.
 
@@ -206,9 +253,33 @@ prepare_and_finish_ui_layout resolves layout interaction and publishes semantics
 prepare_outgoing_accordion_controls :: proc(state: ^core.Euclid_General_State, result: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L370)
 
 prepare_outgoing_accordion_controls borrows draw facts without actions or semantics.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-prepare-outgoing-accordion-section"></a>
+
+### `prepare_outgoing_accordion_section`
+
+```odin
+prepare_outgoing_accordion_section :: proc(state: ^core.Euclid_General_State, section: viewmodel.Ui_Accordion_Section, content: geometry.Rectangle, result: ^Ui_Control_Preparation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L388)
+
+prepare_outgoing_accordion_section prepares visuals without interaction side effects.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-prepare-terminal-layout-semantics"></a>
+
+### `prepare_terminal_layout_semantics`
+
+```odin
+prepare_terminal_layout_semantics :: proc(state: ^core.Euclid_General_State, terminal: uiterminal.Terminal_Prepared_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L463)
+
+Register Terminal bounds and anchor popup keyboard placement to the prepared caret.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-prepare-ui-accordion-geometry"></a>
 
@@ -218,7 +289,7 @@ prepare_outgoing_accordion_controls borrows draw facts without actions or semant
 prepare_ui_accordion_geometry :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L94)
 
 prepare_ui_accordion_geometry publishes full-size portrait content and reveal geometry.
 
@@ -227,10 +298,10 @@ prepare_ui_accordion_geometry publishes full-size portrait content and reveal ge
 ### `prepare_ui_controls`
 
 ```odin
-prepare_ui_controls :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, splitters: uisplitter.Splitter_Preparation) -> Ui_Control_Preparation {...}
+prepare_ui_controls :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, splitters: uisplitter.Splitter_Preparation, result: ^Ui_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L208)
 
 Resolve geometry-known controls and commit their actions before services run.
 
@@ -242,7 +313,7 @@ Resolve geometry-known controls and commit their actions before services run.
 prepare_ui_geometry :: proc(state: ^core.Euclid_General_State, mouse_input: input.Input_Frame, frame_dt: f32) -> Ui_Geometry_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L123)
 
 Prepare panel geometry while preserving capture identity from frame start.
 
@@ -254,7 +325,7 @@ Prepare panel geometry while preserving capture identity from frame start.
 prepare_ui_layout_interaction :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, terminal: uiterminal.Terminal_Prepared_Frame) -> Ui_Layout_Interaction_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L480)
 
 Resolve layout-dependent presentation interaction before drawing begins.
 
@@ -266,7 +337,7 @@ Resolve layout-dependent presentation interaction before drawing begins.
 prepare_ui_static_interaction :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, capture: viewmodel.Ui_Press_Owner_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L43)
 
 Resolve static UI targets after authoritative panel geometry is available.
 
@@ -278,7 +349,7 @@ Resolve static UI targets after authoritative panel geometry is available.
 semantic_duplicate_rejects_publication :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L443)
 
 Verify duplicate identity rejects the whole staging tree and retains the commit.
 
@@ -290,7 +361,7 @@ Verify duplicate identity rejects the whole staging tree and retains the commit.
 semantic_external_button_actions_reject_invalid_targets :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1028)
 
 Verify disabled and stale external targets cannot focus or activate.
 
@@ -302,7 +373,7 @@ Verify disabled and stale external targets cannot focus or activate.
 semantic_external_button_actions_validate_and_coalesce :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L967)
 
 Verify native-style focus and activation converge through current semantic facts.
 
@@ -314,7 +385,7 @@ Verify native-style focus and activation converge through current semantic facts
 semantic_external_slider_value_retains_payload :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L532)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1004)
 
 Verify native ranged values retain their exact payload for the current owner.
 
@@ -326,7 +397,7 @@ Verify native ranged values retain their exact payload for the current owner.
 semantic_focus_matches_name :: proc(state: ^viewmodel.Ui_Semantic_Focus_State, name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_names.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_names.odin#L62)
 
 semantic_focus_matches_name resolves stable scenario names without exposing IDs.
 
@@ -338,7 +409,7 @@ semantic_focus_matches_name resolves stable scenario names without exposing IDs.
 semantic_focus_repairs_deterministically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L617)
 
 Verify retired and disabled focus repairs by prior region order, then clears on empty.
 
@@ -350,9 +421,81 @@ Verify retired and disabled focus repairs by prior region order, then clears on 
 semantic_focus_repairs_within_composite_first :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L657)
 
 Verify a retired focused child repairs to its nearest sibling before its parent.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-focus-is-opt-in-and-preserves-input-caret"></a>
+
+### `semantic_hover_focus_is_opt_in_and_preserves_input_caret`
+
+```odin
+semantic_hover_focus_is_opt_in_and_preserves_input_caret :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L154)
+
+Pointer focus is opt-in, focus-only, and does not change an input's caret.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-focus-rejects-disabled-hidden-and-clipped-targets"></a>
+
+### `semantic_hover_focus_rejects_disabled_hidden_and_clipped_targets`
+
+```odin
+semantic_hover_focus_rejects_disabled_hidden_and_clipped_targets :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L240)
+
+Disabled, hidden, and clipped semantic targets never receive pointer focus.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-focus-respects-owner-guards-and-splitter-target"></a>
+
+### `semantic_hover_focus_respects_owner_guards_and_splitter_target`
+
+```odin
+semantic_hover_focus_respects_owner_guards_and_splitter_target :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L284)
+
+Pointer focus respects capture, modal ownership, window focus, and splitter priority.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-focus-targets-tree-items-and-actions"></a>
+
+### `semantic_hover_focus_targets_tree_items_and_actions`
+
+```odin
+semantic_hover_focus_targets_tree_items_and_actions :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L339)
+
+A tree action wins over its row, while motion over the row focuses the item itself.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-focus-waits-for-pointer-motion-after-keyboard-focus"></a>
+
+### `semantic_hover_focus_waits_for_pointer_motion_after_keyboard_focus`
+
+```odin
+semantic_hover_focus_waits_for_pointer_motion_after_keyboard_focus :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L204)
+
+Stationary pointer frames preserve keyboard traversal until the pointer moves.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-hover-test-node"></a>
+
+### `semantic_hover_test_node`
+
+```odin
+semantic_hover_test_node :: proc(id: viewmodel.Ui_Node_Id, bounds: geometry.Rectangle, role: viewmodel.Ui_Node_Role = .Button, region: viewmodel.Ui_Focus_Region = .Accordion_Content, order: u32 = 0) -> viewmodel.Ui_Semantic_Node {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L109)
+
+Build one test focus target with identical visible, hit, and clip bounds.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-identity-is-domain-and-generation-qualified"></a>
 
@@ -362,7 +505,7 @@ Verify a retired focused child repairs to its nearest sibling before its parent.
 semantic_identity_is_domain_and_generation_qualified :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L393)
 
 Verify complete domain, UUID, and generation identity prevents aliases.
 
@@ -374,7 +517,7 @@ Verify complete domain, UUID, and generation identity prevents aliases.
 semantic_keyboard_leaves_tab_unclaimed_without_target :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L875)
 
 Verify absent semantic stops never intercept ordinary or legacy Terminal Tab.
 
@@ -386,7 +529,7 @@ Verify absent semantic stops never intercept ordinary or legacy Terminal Tab.
 semantic_keyboard_rejects_unadvertised_action :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1055)
 
 Verify unsupported role actions remain available to later input consumers.
 
@@ -398,7 +541,7 @@ Verify unsupported role actions remain available to later input consumers.
 semantic_keyboard_routes_role_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L832)
 
 Verify role commands claim one event and remain addressed to current focus.
 
@@ -410,7 +553,7 @@ Verify role commands claim one event and remain addressed to current focus.
 semantic_keyboard_traversal_is_ordered_and_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L697)
 
 Verify global traversal follows explicit region order, reverses, and wraps.
 
@@ -422,9 +565,21 @@ Verify global traversal follows explicit region order, reverses, and wraps.
 semantic_keyboard_traversal_uses_composite_anchor :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L748)
 
 Verify tree descendants anchor traversal at their containing global stop.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-parent-cycles-reject-without-replacing-snapshot"></a>
+
+### `semantic_parent_cycles_reject_without_replacing_snapshot`
+
+```odin
+semantic_parent_cycles_reject_without_replacing_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L57)
+
+Rejected cyclic hierarchy keeps the committed publication and focus alive.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-publication-marks-keyboard-focus-visible"></a>
 
@@ -434,9 +589,21 @@ Verify tree descendants anchor traversal at their containing global stop.
 semantic_publication_marks_keyboard_focus_visible :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L927)
 
 Verify publication marks only effective keyboard-origin focus as visible.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-publish-hover-test-nodes"></a>
+
+### `semantic_publish_hover_test_nodes`
+
+```odin
+semantic_publish_hover_test_nodes :: proc(t: ^testing.T, state: ^viewmodel.Ui_Semantic_Focus_State, nodes: []viewmodel.Ui_Semantic_Node, labels: []string, hover: uisemantics.Semantic_Hover_Focus_Input) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L135)
+
+Register and publish semantic nodes for one synthetic hover sample.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-registration-accepts-maximum-text-capacity"></a>
 
@@ -446,7 +613,7 @@ Verify publication marks only effective keyboard-origin focus as visible.
 semantic_registration_accepts_maximum_text_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L571)
 
 Verify the complete owned-text capacity is accepted and tracked as a high water.
 
@@ -458,9 +625,9 @@ Verify the complete owned-text capacity is accepted and tracked as a high water.
 semantic_registration_enforces_node_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L538)
 
-Verify maximum node capacity publishes and rejects one additional node atomically.
+Verify actual-sized snapshots grow beyond the former fixed node capacity.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-registration-owns-utf8-and-publishes-atomically"></a>
 
@@ -470,7 +637,7 @@ Verify maximum node capacity publishes and rejects one additional node atomicall
 semantic_registration_owns_utf8_and_publishes_atomically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L413)
 
 Verify registration owns UTF-8 and committed publication survives source mutation.
 
@@ -482,9 +649,21 @@ Verify registration owns UTF-8 and committed publication survives source mutatio
 semantic_registration_rejects_text_atomically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L510)
 
 Verify malformed UTF-8 and text overflow leave node and text counts unchanged.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-scaled-publication-reuses-storage-and-indexed-work"></a>
+
+### `semantic_scaled_publication_reuses_storage_and_indexed_work`
+
+```odin
+semantic_scaled_publication_reuses_storage_and_indexed_work :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L35)
+
+Unchanged publication retains logical generation and warmed owner pressure.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-terminal-escape-preserves-plain-tab"></a>
 
@@ -494,7 +673,7 @@ Verify malformed UTF-8 and text overflow leave node and text counts unchanged.
 semantic_terminal_escape_preserves_plain_tab :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L789)
 
 Verify Terminal keeps plain Tab while Ctrl+Tab escapes without an action leak.
 
@@ -506,7 +685,7 @@ Verify Terminal keeps plain Tab while Ctrl+Tab escapes without an action leak.
 semantic_terminal_ownership_suppresses_control_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L898)
 
 Verify Terminal ownership suppresses commands addressed to stale control focus.
 
@@ -518,9 +697,21 @@ Verify Terminal ownership suppresses commands addressed to stale control focus.
 semantic_terminal_reverse_escape_wraps_backward :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1087)
 
 Verify Ctrl+Shift+Tab leaves Terminal in reverse global order.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-test-hover-input"></a>
+
+### `semantic_test_hover_input`
+
+```odin
+semantic_test_hover_input :: proc(target: viewmodel.Ui_Interaction_Target, position: geometry.Vector2) -> uisemantics.Semantic_Hover_Focus_Input {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L122)
+
+Produce one eligible hover sample for synthetic semantic tests.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-test-id"></a>
 
@@ -530,7 +721,7 @@ Verify Ctrl+Shift+Tab leaves Terminal in reverse global order.
 semantic_test_id :: proc(domain: viewmodel.Ui_Node_Domain, local_id: u64, generation: u64 = 0) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L82)
 
 semantic_test_id constructs one static domain-qualified test identity.
 
@@ -539,10 +730,10 @@ semantic_test_id constructs one static domain-qualified test identity.
 ### `semantic_test_node`
 
 ```odin
-semantic_test_node :: proc(id: viewmodel.Ui_Node_Id, parent: viewmodel.Ui_Node_Id = {}, region: viewmodel.Ui_Focus_Region = .Accordion_Content, order: u16 = 0) -> viewmodel.Ui_Semantic_Node {...}
+semantic_test_node :: proc(id: viewmodel.Ui_Node_Id, parent: viewmodel.Ui_Node_Id = {}, region: viewmodel.Ui_Focus_Region = .Accordion_Content, order: u32 = 0) -> viewmodel.Ui_Semantic_Node {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L93)
 
 semantic_test_node constructs one visible and enabled focus candidate.
 
@@ -554,9 +745,46 @@ semantic_test_node constructs one visible and enabled focus candidate.
 semantic_test_publish_controls :: proc(t: ^testing.T, state: ^viewmodel.Ui_Semantic_Focus_State, ids: []viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L601)
 
 Publish an ordered set of enabled controls for focus-repair tests.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-test-publish-scaled"></a>
+
+### `semantic_test_publish_scaled`
+
+```odin
+semantic_test_publish_scaled :: proc(t: ^testing.T, state: ^viewmodel.Ui_Semantic_Focus_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L13)
+
+Populate both reusable slots with widened facts and deterministic qualified IDs.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-traversal-test-runtime"></a>
+
+### `semantic_traversal_test_runtime`
+
+```odin
+semantic_traversal_test_runtime :: proc(state: ^viewmodel.Ui_Semantic_Focus_State) -> viewmodel.Euclid_Ui_Runtime_State {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1149)
+
+Seed transitional UI focus to match the semantic snapshot's Terminal focus.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-semantic-traversal-test-state"></a>
+
+### `semantic_traversal_test_state`
+
+```odin
+semantic_traversal_test_state :: proc(t: ^testing.T) -> ^viewmodel.Ui_Semantic_Focus_State {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1125)
+
+Verify semantic traversal updates transitional Terminal and accordion eligibility.
+Build the two-node semantic snapshot used by the surface-focus transition test.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-semantic-traversal-updates-surface-focus-same-frame"></a>
 
@@ -566,7 +794,7 @@ Publish an ordered set of enabled controls for focus-repair tests.
 semantic_traversal_updates_surface_focus_same_frame :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L624)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L1172)
 
 Verify semantic traversal updates transitional Terminal and accordion eligibility.
 
@@ -578,7 +806,7 @@ Verify semantic traversal updates transitional Terminal and accordion eligibilit
 semantic_validation_rejects_invalid_relations :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_test.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_test.odin#L480)
 
 Verify missing parents and colliding focus order reject complete publication.
 
@@ -590,7 +818,7 @@ Verify missing parents and colliding focus order reject complete publication.
 tooltip_control_source_follows_pointer_and_keyboard_focus :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L223)
 
 Verify control source detection follows the routed pointer and keyboard focus rule.
 
@@ -602,7 +830,7 @@ Verify control source detection follows the routed pointer and keyboard focus ru
 tooltip_dismissal_persists_until_owner_changes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L181)
 
 Verify dismissal persists for the same owner and clears when the owner changes.
 
@@ -614,7 +842,7 @@ Verify dismissal persists for the same owner and clears when the owner changes.
 tooltip_escape_press_requests_dismissal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L253)
 
 Verify only an Escape press requests tooltip dismissal.
 
@@ -626,9 +854,45 @@ Verify only an Escape press requests tooltip dismissal.
 tooltip_keyboard_immediate_and_pointer_precedence :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L166)
 
 Verify keyboard offers show immediately and a pointer offer takes precedence.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-tooltip-offer-preserves-placement-preference"></a>
+
+### `tooltip_offer_preserves_placement_preference`
+
+```odin
+tooltip_offer_preserves_placement_preference :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L95)
+
+Verify placement preference is preserved from the current offer to the shown tooltip.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-tooltip-panel-shadow-preserves-bounds-and-scissor"></a>
+
+### `tooltip_panel_shadow_preserves_bounds_and_scissor`
+
+```odin
+tooltip_panel_shadow_preserves_bounds_and_scissor :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L105)
+
+Tooltip chrome uses the shared high shadow without changing its box or clipping.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-tooltip-place-clamps-preferred-side-when-neither-fits"></a>
+
+### `tooltip_place_clamps_preferred_side_when_neither_fits`
+
+```odin
+tooltip_place_clamps_preferred_side_when_neither_fits :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L87)
+
+Verify preferred-side placement remains inside the window when neither side fits.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-tooltip-place-clamps-when-neither-side-fits"></a>
 
@@ -638,9 +902,21 @@ Verify keyboard offers show immediately and a pointer offer takes precedence.
 tooltip_place_clamps_when_neither_side_fits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L75)
 
 Verify an anchor with no room on either side clamps into the window margins.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-tooltip-place-prefers-above-with-fallback"></a>
+
+### `tooltip_place_prefers_above_with_fallback`
+
+```odin
+tooltip_place_prefers_above_with_fallback :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L62)
+
+Verify above preference and the below fallback when the preferred side cannot fit.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-tooltip-place-prefers-below-and-flips-above"></a>
 
@@ -650,9 +926,10 @@ Verify an anchor with no room on either side clamps into the window margins.
 tooltip_place_prefers_below_and_flips_above :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L46)
 
-Verify placement prefers below, flips above near the bottom, and clamps horizontally.
+Verify default placement prefers below, flips above near the bottom, and
+clamps horizontally.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-tooltip-pointer-hover-delay-and-warm-switching"></a>
 
@@ -662,7 +939,7 @@ Verify placement prefers below, flips above near the bottom, and clamps horizont
 tooltip_pointer_hover_delay_and_warm_switching :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L144)
 
 Verify pointer hover waits for the delay, then neighbours switch while warm.
 
@@ -674,7 +951,7 @@ Verify pointer hover waits for the delay, then neighbours switch while warm.
 tooltip_suppression_and_unfocused_window_hide :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L208)
 
 Verify GIF suppression and lost window focus hide an otherwise ready tooltip.
 
@@ -686,7 +963,7 @@ Verify GIF suppression and lost window focus hide an otherwise ready tooltip.
 tooltip_test_frame :: proc(tooltip: ^viewmodel.Ui_Tooltip_State, offer: Maybe(uioverlay.Tooltip_Offer), now_seconds: f64, facts: uioverlay.Tooltip_Frame_Facts = {window_focused = true}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L27)
 
 tooltip_test_frame runs one focused, unsuppressed prepare pass carrying at most one
 offer; callers override gates through `facts`, whose time is replaced by `now_seconds`.
@@ -699,7 +976,7 @@ offer; callers override gates through `facts`, whose time is replaced by `now_se
 tooltip_test_offer :: proc(local_id: u64, source: viewmodel.Ui_Tooltip_Source, text: string = "Restart animation") -> uioverlay.Tooltip_Offer {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L14)
 
 tooltip_test_offer constructs one bounded offer for an animation-control owner.
 
@@ -711,9 +988,21 @@ tooltip_test_offer constructs one bounded offer for an animation-control owner.
 tooltip_text_truncates_at_codepoint_boundary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/tooltip_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/tooltip_test.odin#L130)
 
 Verify bounded text storage never splits a UTF-8 codepoint.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-track-ui-dynview-geometry"></a>
+
+### `track_ui_dynview_geometry`
+
+```odin
+track_ui_dynview_geometry :: proc(state: ^core.Euclid_General_State, regions: viewmodel.Ui_Regions) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L162)
+
+Track the text panel and typography inputs that invalidate Dynview layout.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-accordion-child-owns-capture"></a>
 
@@ -723,7 +1012,7 @@ Verify bounded text storage never splits a UTF-8 codepoint.
 ui_accordion_child_owns_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L327)
 
 ui_accordion_child_owns_capture excludes header, splitter, and landscape View captures.
 
@@ -735,7 +1024,7 @@ ui_accordion_child_owns_capture excludes header, splitter, and landscape View ca
 ui_accordion_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2, capture_view: capturemodel.Gif_Capture_View) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L310)
 
 Resolve revealed accordion inputs before the surrounding panel background.
 
@@ -747,19 +1036,31 @@ Resolve revealed accordion inputs before the surrounding panel background.
 ui_accordion_input_frame :: proc(frame: input.Input_Frame, routed: viewmodel.Ui_Surface_Interaction) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L82)
 
 Return a frame copy containing only pointer fields routed to the accordion.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-accordion-input-hover-target"></a>
+
+### `ui_accordion_input_hover_target`
+
+```odin
+ui_accordion_input_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2, capture_view: capturemodel.Gif_Capture_View) -> viewmodel.Ui_Interaction_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L278)
+
+Resolve input targets within the revealed accordion content.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-accordion-pointer-is-revealed"></a>
 
 ### `ui_accordion_pointer_is_revealed`
 
 ```odin
-ui_accordion_pointer_is_revealed :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, section: viewmodel.Ui_Accordion_Section, mouse: geometry.Vector2) -> bool {...}
+ui_accordion_pointer_is_revealed :: proc(layout: ^viewmodel.Ui_Layout_State, section: viewmodel.Ui_Accordion_Section, mouse: geometry.Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L149)
 
 ui_accordion_pointer_is_revealed admits only positive-area visible child bounds.
 
@@ -771,7 +1072,7 @@ ui_accordion_pointer_is_revealed admits only positive-area visible child bounds.
 ui_animation_control_input_frame :: proc(frame: input.Input_Frame, routed: viewmodel.Ui_Interaction_Frame) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L114)
 
 Return pointer input only when the animation overlay owns this frame.
 
@@ -783,9 +1084,21 @@ Return pointer input only when the animation overlay owns this frame.
 ui_apply_semantic_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame, terminal_present: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L496)
 
 ui_apply_semantic_focus updates transitional surface routing after key traversal.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-apply-sharing-omission-indicator"></a>
+
+### `ui_apply_sharing_omission_indicator`
+
+```odin
+ui_apply_sharing_omission_indicator :: proc(state: ^core.Euclid_General_State, sections: ^uiaccordion.Accordion_Section_Set) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L119)
+
+Attach omission feedback to the descriptor that owns the Sharing accordion.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-apply-window-metrics"></a>
 
@@ -795,9 +1108,33 @@ ui_apply_semantic_focus updates transitional surface routing after key traversal
 ui_apply_window_metrics :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, metrics: viewmodel.Ui_Window_Metrics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L66)
 
 Apply one logical extent and derive active-layout split pixels from intent.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-builder-input-frame"></a>
+
+### `ui_builder_input_frame`
+
+```odin
+ui_builder_input_frame :: proc(frame: input.Input_Frame, routed: viewmodel.Ui_Surface_Interaction) -> input.Input_Frame {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L100)
+
+Route pointer fields only while Builder owns the visible pointer target or capture.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-capture-kind-target"></a>
+
+### `ui_capture_kind_target`
+
+```odin
+ui_capture_kind_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L90)
+
+Resolve legacy capture ownership by widget kind.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-capture-target"></a>
 
@@ -807,7 +1144,7 @@ Apply one logical extent and derive active-layout split pixels from intent.
 ui_capture_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L67)
 
 Classify legacy singleton capture until widget call sites register with the router.
 
@@ -819,19 +1156,55 @@ Classify legacy singleton capture until widget call sites register with the rout
 ui_clip_accordion_child_frame :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L351)
 
 ui_clip_accordion_child_frame cancels released captures without activating hidden content.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-composition-presentation-visible"></a>
+
+### `ui_composition_presentation_visible`
+
+```odin
+ui_composition_presentation_visible :: proc(layout: ^viewmodel.Ui_Layout_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L26)
+
+ui_composition_presentation_visible resolves the View surface from layout intent.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-guard-library-entry-name-focus"></a>
+
+### `ui_guard_library_entry_name_focus`
+
+```odin
+ui_guard_library_entry_name_focus :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) -> input.Input_Frame {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L258)
+
+ui_guard_library_entry_name_focus rejects a blur whose pending name cannot be saved.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-hide-presentation-interaction"></a>
+
+### `ui_hide_presentation_interaction`
+
+```odin
+ui_hide_presentation_interaction :: proc(shared: ^viewmodel.Ui_Shared_Interaction_State, presentation: ^viewmodel.Ui_Presentation_Interaction_State, terminal: ^viewmodel.Ui_Terminal_Interaction_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L33)
+
+ui_hide_presentation_interaction reconciles all owners when View becomes hidden.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-hover-target"></a>
 
 ### `ui_hover_target`
 
 ```odin
-ui_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame, terminal_present: bool, capture_view: capturemodel.Gif_Capture_View = {}, animation_favorite_eligible := false) -> viewmodel.Ui_Interaction_Target {...}
+ui_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, route: Ui_Interaction_Route_Input) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L213)
 
 Resolve the topmost static target under the current pointer sample.
 
@@ -843,7 +1216,7 @@ Resolve the topmost static target under the current pointer sample.
 ui_icon_button_capture_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L39)
 
 Classify icon-button capture between the world overlay and tree controls.
 
@@ -852,10 +1225,10 @@ Classify icon-button capture between the world overlay and tree controls.
 ### `ui_input_box_keyboard_frame`
 
 ```odin
-ui_input_box_keyboard_frame :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, filtered, complete: input.Input_Frame, id: int) -> input.Input_Frame {...}
+ui_input_box_keyboard_frame :: proc(focus: viewmodel.Ui_Focus_Target, filtered, complete: input.Input_Frame, id: int) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L138)
 
 ui_input_box_keyboard_frame restores events only for the focused input owner.
 
@@ -867,21 +1240,105 @@ ui_input_box_keyboard_frame restores events only for the focused input owner.
 ui_interaction_wheel_target :: proc(delta: f32, capture, hover: viewmodel.Ui_Interaction_Target) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L445)
 
 Route wheel input to hover only when no pointer capture owns the frame.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-legacy-control-capture-target"></a>
+
+### `ui_legacy_control_capture_target`
+
+```odin
+ui_legacy_control_capture_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L114)
+
+Classify a legacy control capture by its stable owning surface.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-note-focus-is-valid"></a>
+
+### `ui_note_focus_is_valid`
+
+```odin
+ui_note_focus_is_valid :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, focus: viewmodel.Ui_Focus_Target) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L397)
+
+Retain note focus only while its editable presentation control is visible.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-note-hover-target"></a>
+
+### `ui_note_hover_target`
+
+```odin
+ui_note_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2) -> viewmodel.Ui_Interaction_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L248)
+
+Resolve the editor and splitter before the presentation backing under them.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-note-pointer-is-routed"></a>
+
+### `ui_note_pointer_is_routed`
+
+```odin
+ui_note_pointer_is_routed :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L519)
+
+Keep note editing and splitter gestures routed while their display owner captures.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-presentation-control-capture-target"></a>
+
+### `ui_presentation_control_capture_target`
+
+```odin
+ui_presentation_control_capture_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L80)
+
+Classify a legacy Presentation button or checkbox capture.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-presentation-target"></a>
 
 ### `ui_presentation_target`
 
 ```odin
-ui_presentation_target :: proc(mouse: geometry.Vector2, regions: viewmodel.Ui_Regions, terminal_present: bool) -> viewmodel.Ui_Interaction_Target {...}
+ui_presentation_target :: proc(mouse: geometry.Vector2, regions: viewmodel.Ui_Regions, terminal_present: bool, builder_present := false) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L128)
 
 Resolve a visible Presentation or Terminal target.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-publish-presentation-visibility"></a>
+
+### `ui_publish_presentation_visibility`
+
+```odin
+ui_publish_presentation_visibility :: proc(layout: ^viewmodel.Ui_Layout_State, presentation: ^viewmodel.Ui_Presentation_Interaction_State, shared: ^viewmodel.Ui_Shared_Interaction_State, terminal: ^viewmodel.Ui_Terminal_Interaction_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L68)
+
+ui_publish_presentation_visibility reconciles hidden interaction after layout changes.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-reconcile-existing-focus"></a>
+
+### `ui_reconcile_existing_focus`
+
+```odin
+ui_reconcile_existing_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, focus: viewmodel.Ui_Focus_Target, capture_view: capturemodel.Gif_Capture_View) -> viewmodel.Ui_Focus_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L342)
+
+Clear focus for controls that ceased to be visible or editable.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-reconcile-focus"></a>
 
@@ -891,9 +1348,45 @@ Resolve a visible Presentation or Terminal target.
 ui_reconcile_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame, terminal_present: bool, capture_view: capturemodel.Gif_Capture_View = {}) -> viewmodel.Ui_Interaction_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L524)
 
 Route focus through the full interaction result for isolated callers and tests.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-reconcile-surface-focus"></a>
+
+### `ui_reconcile_surface_focus`
+
+```odin
+ui_reconcile_surface_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, input: Ui_Interaction_Route_Input, focus: viewmodel.Ui_Focus_Target) -> viewmodel.Ui_Focus_Target {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L371)
+
+Synchronize logical focus when native view surfaces enter or leave Presentation.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-release-geometry-capture"></a>
+
+### `ui_release_geometry_capture`
+
+```odin
+ui_release_geometry_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L58)
+
+ui_release_geometry_capture coordinates owner-local cancellation after invalidation.
+
+<a id="symbol-odin-odin-src-view-ui-procedure-ui-retain-library-entry-name-focus"></a>
+
+### `ui_retain_library_entry_name_focus`
+
+```odin
+ui_retain_library_entry_name_focus :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) -> input.Input_Frame {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L290)
+
+Keep a rejected dirty edit focused until its save can be admitted.
 
 <a id="symbol-odin-odin-src-view-ui-procedure-ui-route-interaction-frame"></a>
 
@@ -903,7 +1396,7 @@ Route focus through the full interaction result for isolated callers and tests.
 ui_route_interaction_frame :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, input: Ui_Interaction_Route_Input) -> viewmodel.Ui_Interaction_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L455)
 
 Reconcile persistent logical focus and this frame's effective Terminal focus.
 
@@ -915,7 +1408,7 @@ Reconcile persistent logical focus and this frame's effective Terminal focus.
 ui_route_logical_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, input: Ui_Interaction_Route_Input, pointer_target: viewmodel.Ui_Interaction_Target) -> viewmodel.Ui_Focus_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L328)
 
 Resolve persistent logical focus from presentation and routed press transitions.
 
@@ -927,7 +1420,7 @@ Resolve persistent logical focus from presentation and routed press transitions.
 ui_save_layout_section :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L27)
 
 Save the active accordion section into the current layout's independent memory.
 
@@ -939,7 +1432,7 @@ Save the active accordion section into the current layout's independent memory.
 ui_scrollbar_capture_target :: proc(capture: viewmodel.Ui_Press_Owner_State) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L48)
 
 ui_scrollbar_capture_target classifies one scrollbar by its owning surface.
 
@@ -951,7 +1444,7 @@ ui_scrollbar_capture_target classifies one scrollbar by its owning surface.
 ui_splitter_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2, phase: capturemodel.Gif_Capture_Phase) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L188)
 
 ui_splitter_hover_target resolves one unlocked splitter under the pointer.
 
@@ -963,7 +1456,7 @@ ui_splitter_hover_target resolves one unlocked splitter under the pointer.
 ui_transition_layout :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, destination: viewmodel.Ui_Layout_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L38)
 
 Restore one resolved layout and its independent accordion memory.
 
@@ -972,10 +1465,10 @@ Restore one resolved layout and its independent accordion memory.
 ### `ui_valid_capture_owner`
 
 ```odin
-ui_valid_capture_owner :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, owner: viewmodel.Ui_Press_Owner_State, capture_view: capturemodel.Gif_Capture_View) -> viewmodel.Ui_Press_Owner_State {...}
+ui_valid_capture_owner :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, owner: viewmodel.Ui_Press_Owner_State, capture_view: capturemodel.Gif_Capture_View, header_scroll_valid := false) -> viewmodel.Ui_Press_Owner_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L410)
 
 ui_valid_capture_owner releases input-box capture after its control disappears.
 
@@ -984,10 +1477,10 @@ ui_valid_capture_owner releases input-box capture after its control disappears.
 ### `ui_world_hover_target`
 
 ```odin
-ui_world_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2, phase: capturemodel.Gif_Capture_Phase, animation_favorite_eligible: bool) -> viewmodel.Ui_Interaction_Target {...}
+ui_world_hover_target :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse: geometry.Vector2, phase: capturemodel.Gif_Capture_Phase, controls: Ui_Animation_Control_Eligibility, builder_present := false) -> viewmodel.Ui_Interaction_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L158)
 
 Resolve the topmost static target under the current pointer sample.
 
@@ -1001,7 +1494,7 @@ Resolve the topmost static target under the current pointer sample.
 Accordion_Draw_Preparation :: struct {controls: Ui_Control_Preparation, terminal: uiterminal.Terminal_Prepared_Frame, presentation: uipresentation.Presentation_Preparation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/composition.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/composition.odin#L19)
 
 Frame-local prepared values consumed by accordion child drawing.
 
@@ -1013,19 +1506,31 @@ Frame-local prepared values consumed by accordion child drawing.
 Scenario_Focus_Name :: struct {name: string, domain: viewmodel.Ui_Node_Domain, local_id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/focus_names.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/focus_names.odin#L11)
 
 Scenario_Focus_Name maps stable test vocabulary to generation-free identity.
+
+<a id="symbol-odin-odin-src-view-ui-struct-Ui-Animation-Control-Eligibility"></a>
+
+### `Ui_Animation_Control_Eligibility`
+
+```odin
+Ui_Animation_Control_Eligibility :: struct {favorite: bool, membership: bool, exercise_header_visible: bool, exercise_header: uianimation.Exercise_Header_Layout, exercise_header_scroll_dragging: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L21)
+
+Eligible world-overlay controls share one geometry admission fact.
 
 <a id="symbol-odin-odin-src-view-ui-struct-Ui-Control-Preparation"></a>
 
 ### `Ui_Control_Preparation`
 
 ```odin
-Ui_Control_Preparation :: struct {animation_controls: uianimation.Animation_Control_Preparation, accordion: uiaccordion.Accordion_Preparation, settings: uisettings.Settings_View_Preparation, gif: uigif.Gif_View_Preparation, tree: uilibrary.Tree_List_Preparation, library_search: uilibrary.Library_Search_Preparation}
+Ui_Control_Preparation :: struct {animation_controls: uianimation.Animation_Control_Preparation, accordion: uiaccordion.Accordion_Preparation, settings: uisettings.Settings_View_Preparation, sharing: uisharing.Sharing_Preparation, tree: uilibrary.Tree_List_Preparation, library_search: uilibrary.Library_Search_Preparation, builder: builderui.Builder_Surface_Preparation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L27)
 
 Fixed frame-local control results prepared before services and rendering.
 
@@ -1037,7 +1542,7 @@ Fixed frame-local control results prepared before services and rendering.
 Ui_Geometry_Preparation :: struct {pointer_capture: viewmodel.Ui_Press_Owner_State, compile_dynview: bool, splitters: uisplitter.Splitter_Preparation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/geometry.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/geometry.odin#L20)
 
 Geometry-stage result carried into static routing and later frame preparation.
 
@@ -1046,10 +1551,10 @@ Geometry-stage result carried into static routing and later frame preparation.
 ### `Ui_Interaction_Route_Input`
 
 ```odin
-Ui_Interaction_Route_Input :: struct {frame: input.Input_Frame, terminal_present: bool, animation_favorite_eligible: bool, capture: viewmodel.Ui_Press_Owner_State, capture_view: capturemodel.Gif_Capture_View}
+Ui_Interaction_Route_Input :: struct {frame: input.Input_Frame, terminal_present: bool, builder_present: bool, animation_controls: Ui_Animation_Control_Eligibility, capture: viewmodel.Ui_Press_Owner_State, capture_view: capturemodel.Gif_Capture_View}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/interaction.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/interaction.odin#L30)
 
 Inputs needed to resolve one immutable device frame against current UI geometry.
 
@@ -1061,6 +1566,6 @@ Inputs needed to resolve one immutable device frame against current UI geometry.
 Ui_Layout_Interaction_Preparation :: struct {presentation: uipresentation.Presentation_Preparation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/controls.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/controls.odin#L38)
 
 Post-layout interaction results prepared after Dynview compilation completes.

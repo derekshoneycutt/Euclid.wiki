@@ -2,11 +2,25 @@
 
 # Odin Package `worldmodel`
 
-Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/model)
+Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/model)
 
 ## Source Files
 
-- [`src/view/world/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/model/model.odin)
+- [`src/view/world/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/model/model.odin)
+
+## Constants
+
+<a id="symbol-odin-odin-src-view-world-model-constant-VIEW-WIDTH"></a>
+
+### `VIEW_WIDTH`
+
+```odin
+VIEW_WIDTH :: 900
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/model/model.odin#L11)
+
+Authored drawing sizes are exact at this reference viewport and projection.
 
 ## Structs
 
@@ -18,7 +32,7 @@ Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/
 Euclid_Drawing_Surface :: struct {zeros: geometry.Vector3, right_up: geometry.Vector3, left_down: geometry.Vector3, right_down: geometry.Vector3, color: portable_color.Color_RGBA8, edge_color: portable_color.Color_RGBA8, edge_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/model/model.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/model/model.odin#L31)
 
 Euclid_Drawing_Surface defines the display-owned world drawing plane.
 
@@ -30,6 +44,6 @@ Euclid_Drawing_Surface defines the display-owned world drawing plane.
 Iso_Scale :: struct {scale: f32, x_offset: f32, y_offset: f32, half_scale: f32, quarter_scale: f32, main_light_dir: geometry.Vector3, use_directional_shadow: bool, screenshake_trauma: f32, screenshake_elapsed: f32, screenshake_offset_x: f32, screenshake_offset_y: f32, screenshake_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/model/model.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/model/model.odin#L15)
 
 Iso_Scale owns display projection and screen-shake state.

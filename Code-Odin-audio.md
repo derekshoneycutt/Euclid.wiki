@@ -2,12 +2,12 @@
 
 # Odin Package `audio`
 
-Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio)
+Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio)
 
 ## Source Files
 
-- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin)
-- [`src/audio/chalk_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin)
+- [`src/audio/chalk.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin)
+- [`src/audio/chalk_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin)
 
 ## Procedures
 
@@ -19,9 +19,33 @@ Source: [`src/audio`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0feb
 advance_chalk_gain :: proc(current, target, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L17)
 
 Advance a bounded linear gain envelope without overshooting its target.
+
+<a id="symbol-odin-odin-src-audio-procedure-chalk-drawing-activity-aggregates-independent-producers"></a>
+
+### `chalk_drawing_activity_aggregates_independent_producers`
+
+```odin
+chalk_drawing_activity_aggregates_independent_producers :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin#L40)
+
+Keep audio active while any Julia or native drawing producer remains active.
+
+<a id="symbol-odin-odin-src-audio-procedure-chalk-drawing-activity-capacity-is-preflightable"></a>
+
+### `chalk_drawing_activity_capacity_is_preflightable`
+
+```odin
+chalk_drawing_activity_capacity_is_preflightable :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin#L55)
+
+Report source exhaustion before an active native producer can publish.
 
 <a id="symbol-odin-odin-src-audio-procedure-chalk-drawing-activity-is-binary"></a>
 
@@ -31,7 +55,7 @@ Advance a bounded linear gain envelope without overshooting its target.
 chalk_drawing_activity_is_binary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin#L29)
 
 Verify semantic drawing activity is idempotent and explicitly replaceable.
 
@@ -43,7 +67,7 @@ Verify semantic drawing activity is idempotent and explicitly replaceable.
 chalk_gain_envelope_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin#L7)
 
 Verify the gain envelope reaches each target without overshoot.
 
@@ -55,7 +79,7 @@ Verify the gain envelope reaches each target without overshoot.
 chalk_loop_segment :: proc(cursor, total, requested: u32) -> Chalk_Loop_Segment {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L30)
 
 Select the next contiguous source span, wrapping only at the authored boundary.
 
@@ -67,9 +91,33 @@ Select the next contiguous source span, wrapping only at the authored boundary.
 chalk_loop_segments_wrap_at_source_boundary :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk_test.odin#L15)
 
 Verify queue slices wrap only at the authored end-to-start boundary.
+
+<a id="symbol-odin-odin-src-audio-procedure-clear-native-drawing-activity"></a>
+
+### `clear_native_drawing_activity`
+
+```odin
+clear_native_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L99)
+
+Retire all native contributors during an owning lifecycle transition.
+
+<a id="symbol-odin-odin-src-audio-procedure-native-drawing-activity-can-set"></a>
+
+### `native_drawing_activity_can_set`
+
+```odin
+native_drawing_activity_can_set :: proc(runtime: ^Chalk_Audio_Runtime, identity: u64, active: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L82)
+
+Report whether a native source identity can be admitted without mutation.
 
 <a id="symbol-odin-odin-src-audio-procedure-set-drawing-activity"></a>
 
@@ -79,9 +127,21 @@ Verify queue slices wrap only at the authored end-to-start boundary.
 set_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime, active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L43)
 
 Replace activity with the semantic state of the latest accepted animation tick.
+
+<a id="symbol-odin-odin-src-audio-procedure-set-native-drawing-activity"></a>
+
+### `set_native_drawing_activity`
+
+```odin
+set_native_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime, identity: u64, active: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L52)
+
+Replace one native producer's activity without silencing other active sources.
 
 <a id="symbol-odin-odin-src-audio-procedure-update-chalk-policy"></a>
 
@@ -91,6 +151,18 @@ Replace activity with the semantic state of the latest accepted animation tick.
 update_chalk_policy :: proc(runtime: ^Chalk_Audio_Runtime, enabled, paused: bool, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/audio/chalk.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L121)
 
 Advance the display-independent envelope for the current audible policy.
+
+<a id="symbol-odin-odin-src-audio-procedure-update-drawing-activity"></a>
+
+### `update_drawing_activity`
+
+```odin
+update_drawing_activity :: proc(runtime: ^Chalk_Audio_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/audio/chalk.odin#L111)
+
+Derive the audible aggregate from the independent producer states.

@@ -2,7 +2,7 @@
 
 # Odin Package `particles`
 
-Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles)
+Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles)
 
 ## Related Guides
 
@@ -11,10 +11,280 @@ Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a
 
 ## Source Files
 
-- [`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin)
-- [`src/particles/field_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin)
-- [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin)
-- [`src/particles/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin)
+- [`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin)
+- [`src/particles/field_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin)
+- [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin)
+- [`src/particles/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin)
+
+## Constants
+
+<a id="symbol-odin-odin-src-particles-constant-DUST-REGION-PUSH-MARGIN"></a>
+
+### `DUST_REGION_PUSH_MARGIN`
+
+```odin
+DUST_REGION_PUSH_MARGIN :: f32(0.025)
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L37)
+
+Region pushes throw grounded dust past the nearest outline edge. Grounded drag
+coasts dust about forty times its impulse, so a gain above 1/40 overshoots the
+edge in proportion to depth: center dust carries furthest past the outline.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LABEL-CELL-FRACTION"></a>
+
+### `FORMATION_LABEL_CELL_FRACTION`
+
+```odin
+FORMATION_LABEL_CELL_FRACTION :: 0.17
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L171)
+
+One glyph coverage cell spans about this fraction of the font size per side.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LABEL-DENSITY"></a>
+
+### `FORMATION_LABEL_DENSITY`
+
+```odin
+FORMATION_LABEL_DENSITY :: 1.2
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L167)
+
+Label ink spends a smaller budget: particles per square logical pixel of full ink.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LABEL-FILL-START"></a>
+
+### `FORMATION_LABEL_FILL_START`
+
+```odin
+FORMATION_LABEL_FILL_START :: 0.45
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L178)
+
+Crisp label ink rises later than a fill so it trails the smaller landing budget.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LABEL-MOTION-SCALE"></a>
+
+### `FORMATION_LABEL_MOTION_SCALE`
+
+```odin
+FORMATION_LABEL_MOTION_SCALE :: 0.4
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L174)
+
+Label lifts and lateral reach shrink to this fraction of the region motion.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LABEL-SIZE-SCALE"></a>
+
+### `FORMATION_LABEL_SIZE_SCALE`
+
+```odin
+FORMATION_LABEL_SIZE_SCALE :: 0.6
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L176)
+
+Label fragments land at this fraction of the region fragment diameter.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LEAPER-HOP-REACH-SCALE"></a>
+
+### `FORMATION_LEAPER_HOP_REACH_SCALE`
+
+```odin
+FORMATION_LEAPER_HOP_REACH_SCALE :: 0.5
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L161)
+
+Low hoppers stay near their landing spot.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LEAPER-POPPER-FRACTION"></a>
+
+### `FORMATION_LEAPER_POPPER_FRACTION`
+
+```odin
+FORMATION_LEAPER_POPPER_FRACTION :: 0.15
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L157)
+
+Most leapers hop low a few times; this hashed fraction pops once, higher.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-LEAPER-SIZE-SCALE"></a>
+
+### `FORMATION_LEAPER_SIZE_SCALE`
+
+```odin
+FORMATION_LEAPER_SIZE_SCALE :: 0.8
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L155)
+
+Leapers are drawn slightly smaller than the pigment they share a sample size with.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-REGION-FILL-START"></a>
+
+### `FORMATION_REGION_FILL_START`
+
+```odin
+FORMATION_REGION_FILL_START :: 0.3
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L165)
+
+The fill rises from this fraction so it trails the landing distribution.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-REGION-HANDOFF-START"></a>
+
+### `FORMATION_REGION_HANDOFF_START`
+
+```odin
+FORMATION_REGION_HANDOFF_START :: 0.86
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L163)
+
+Landed material hands off to the crisp fill over this final fraction of the reveal.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-REGION-LEAPER-INTERVAL"></a>
+
+### `FORMATION_REGION_LEAPER_INTERVAL`
+
+```odin
+FORMATION_REGION_LEAPER_INTERVAL :: 6
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L151)
+
+Every LEAPER_INTERVAL-th sample is a leaper; the rest are pigment.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-REGION-LEAPER-PEAK-SCALE"></a>
+
+### `FORMATION_REGION_LEAPER_PEAK_SCALE`
+
+```odin
+FORMATION_REGION_LEAPER_PEAK_SCALE :: 1.5
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L153)
+
+Launch leaper diameter as a multiple of its landed pigment diameter.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-SWEEP-BIRTH-SPREAD"></a>
+
+### `FORMATION_SWEEP_BIRTH_SPREAD`
+
+```odin
+FORMATION_SWEEP_BIRTH_SPREAD :: 0.12
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L180)
+
+Sweep fragments uncovered together are born up to this many seconds apart.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-SWEEP-FADE-SECONDS"></a>
+
+### `FORMATION_SWEEP_FADE_SECONDS`
+
+```odin
+FORMATION_SWEEP_FADE_SECONDS :: 0.25
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L184)
+
+Landed sweep fragments fade over this many seconds as the crisp sector reaches them.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-SWEEP-FILL-LAG"></a>
+
+### `FORMATION_SWEEP_FILL_LAG`
+
+```odin
+FORMATION_SWEEP_FILL_LAG :: 0.35
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L186)
+
+The crisp sector trails the swinging leg by this many seconds.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-SWEEP-FLIGHT-SECONDS"></a>
+
+### `FORMATION_SWEEP_FLIGHT_SECONDS`
+
+```odin
+FORMATION_SWEEP_FLIGHT_SECONDS :: 1.0
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L182)
+
+Region flight fractions become sweep flight seconds at this scale.
+
+<a id="symbol-odin-odin-src-particles-constant-FORMATION-SWEEP-TAIL"></a>
+
+### `FORMATION_SWEEP_TAIL`
+
+```odin
+FORMATION_SWEEP_TAIL :: 0.8
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L188)
+
+A sweep reveal outlives its authored swing so the last fragments land and fade.
+
+<a id="symbol-odin-odin-src-particles-constant-TRAIL-JITTER"></a>
+
+### `TRAIL_JITTER`
+
+```odin
+TRAIL_JITTER :: 0.003
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L59)
+
+World-space scatter around the nib, a little wider than the stroke; a fraction of
+particles stray further so the edges read irregular rather than traced.
+
+<a id="symbol-odin-odin-src-particles-constant-TRAIL-PIGMENT-FALL-END"></a>
+
+### `TRAIL_PIGMENT_FALL_END`
+
+```odin
+TRAIL_PIGMENT_FALL_END :: 0.2
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L81)
+
+Fraction of a pigment's life spent dropping onto the stroke.
+
+<a id="symbol-odin-odin-src-particles-constant-TRAIL-PIGMENT-PER-SPAWN"></a>
+
+### `TRAIL_PIGMENT_PER_SPAWN`
+
+```odin
+TRAIL_PIGMENT_PER_SPAWN :: 1
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L65)
+
+Each spawn tick lays plain pigment, white-hot pigment that cools as it fades, and
+fewer leapers, since each leaper also lights the ground under it.
+
+<a id="symbol-odin-odin-src-particles-constant-TRAIL-PIGMENT-SIZE-MIN"></a>
+
+### `TRAIL_PIGMENT_SIZE_MIN`
+
+```odin
+TRAIL_PIGMENT_SIZE_MIN :: 5.0
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L73)
+
+Pigment diameters in pixels at landing, around the stroke width; they shrink as they fade.
 
 ## Procedures
 
@@ -26,7 +296,7 @@ Source: [`src/particles`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a
 apply_dust_contact_point :: proc(field: ^Dust_Field_State, position: Vector2, source: particlemodel.Dust_Tool_Contact_Source) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2828)
 
 Apply one radial sample using the force profile owned by its contact source.
 
@@ -38,7 +308,7 @@ Apply one radial sample using the force profile owned by its contact source.
 apply_dust_filled_sweep_leg :: proc(ps: ^Particle_System, intent: ^particlemodel.Dust_Tool_Contact, sweep_t: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2802)
 
 Apply one interpolated leg of a compound filled-compass sweep.
 
@@ -50,7 +320,7 @@ Apply one interpolated leg of a compound filled-compass sweep.
 apply_dust_filled_sweep_to_field :: proc(ps: ^Particle_System, intent: ^particlemodel.Dust_Tool_Contact) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2841)
 
 Apply one filled-compass contact over its complete ruled sweep area.
 
@@ -62,7 +332,7 @@ Apply one filled-compass contact over its complete ruled sweep area.
 apply_dust_tool_contact_to_field :: proc(ps: ^Particle_System, intent: ^particlemodel.Dust_Tool_Contact, field: ^particlemodel.Dust_Field_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2851)
 
 Apply one queued contact to deposited field momentum.
 
@@ -74,9 +344,21 @@ Apply one queued contact to deposited field momentum.
 apply_dust_tool_contacts_to_field :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2880)
 
 Apply queued contacts to deposited field momentum in command order.
+
+<a id="symbol-odin-odin-src-particles-procedure-begin-completed-arrival"></a>
+
+### `begin_completed_arrival`
+
+```odin
+begin_completed_arrival :: proc(ps: ^Particle_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1803)
+
+Wake existing dust once; prepared completed polygons displace their floor footprints.
 
 <a id="symbol-odin-odin-src-particles-procedure-can-queue-dust-tool-contacts"></a>
 
@@ -86,7 +368,7 @@ Apply queued contacts to deposited field momentum in command order.
 can_queue_dust_tool_contacts :: proc(ps: ^Particle_System, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2661)
 
 Queue one ordered tool contact for replay by the particle worker.
 
@@ -98,7 +380,7 @@ Queue one ordered tool contact for replay by the particle worker.
 circle_dust_emission_scales_with_arc_length :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L197)
 
 Verify outlined arc emission scales with visible arc length.
 
@@ -110,7 +392,7 @@ Verify outlined arc emission scales with visible arc length.
 circle_dust_sample_count :: proc(start_radius, end_radius, sweep_delta: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2597)
 
 Derive one bounded particle count from the rendered arc length.
 
@@ -122,7 +404,7 @@ Derive one bounded particle count from the rendered arc length.
 clamp_xy_bounds_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L888)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2404)
 
 Clamp one low-layer dust particle's x/y position to dust bounds and apply bounce damping.
 
@@ -134,7 +416,7 @@ Clamp one low-layer dust particle's x/y position to dust bounds and apply bounce
 clamp_xy_bounds_index_bounces_particles_back_inside_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2072)
 
 Verify out-of-bounds particles clamp to the bounds and bounce their velocity.
 
@@ -146,7 +428,7 @@ Verify out-of-bounds particles clamp to the bounds and bounce their velocity.
 coalesce_dust_tool_contacts :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2764)
 
 Coalesce adjacent redundant contacts without changing raw queue admission.
 
@@ -158,7 +440,7 @@ Coalesce adjacent redundant contacts without changing raw queue admission.
 compute_sweep_delta :: proc(start_theta, end_theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2585)
 
 Compute positive sweep delta between start and end angles.
 
@@ -170,7 +452,7 @@ Compute positive sweep delta between start and end angles.
 count_live_low_particles :: proc(ps: ^particlemodel.Particle_System) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L121)
 
 Count live low-layer particles within the configured test capacity.
 
@@ -182,7 +464,7 @@ Count live low-layer particles within the configured test capacity.
 curve_segment_length :: proc(first, second: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1338)
 
 Return the Euclidean length of one world-space curve segment.
 
@@ -194,7 +476,7 @@ Return the Euclidean length of one world-space curve segment.
 cycloid_tool_hide_is_silent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L289)
 
 Verify hiding the permanent cycloid guide neither emits nor kicks dust.
 
@@ -206,9 +488,9 @@ Verify hiding the permanent cycloid guide neither emits nor kicks dust.
 discard_dust_tool_contacts :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2899)
 
-Discard pending tool contacts at a runtime generation boundary.
+Discard pending tool contacts and region pushes at a runtime generation boundary.
 
 <a id="symbol-odin-odin-src-particles-procedure-dust-below-yield-density-remains-still"></a>
 
@@ -218,7 +500,7 @@ Discard pending tool contacts at a runtime generation boundary.
 dust_below_yield_density_remains_still :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L302)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -232,7 +514,7 @@ Verify sub-yield density cannot create pressure motion from rest.
 dust_boundary_deposit_is_conservative :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L83)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -246,7 +528,7 @@ Verify boundary transfer does not lose density or momentum.
 dust_bounded_solve_matches_full_reference :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L256)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -260,7 +542,7 @@ Verify bounded row traversal matches a full-grid solve for identical deposits.
 dust_clear_resets_all_planes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L415)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -274,7 +556,7 @@ Verify clearing removes prior values from every fixed physics plane.
 dust_corner_weights_and_indices_are_valid :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L39)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -288,7 +570,7 @@ Verify board corners preserve one contribution and valid node indices.
 dust_deposit_conserves_density_and_momentum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L67)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -302,11 +584,26 @@ Verify one transfer conserves unit density and both momentum components.
 dust_empty_step_clears_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L378)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Verify an empty following step clears prior support and publishes no region.
+
+<a id="symbol-odin-odin-src-particles-procedure-dust-field-apply-region-push"></a>
+
+### `dust_field_apply_region_push`
+
+```odin
+dust_field_apply_region_push :: proc(field: ^Dust_Field_State, push: ^particlemodel.Dust_Region_Push) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L302)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Slide occupied nodes inside one floor polygon outward across their nearest edge.
+Speed grows with the edge distance so interior dust banks just past the outline.
 
 <a id="symbol-odin-odin-src-particles-procedure-dust-field-apply-tool-impulse"></a>
 
@@ -316,7 +613,7 @@ Verify an empty following step clears prior support and publishes no region.
 dust_field_apply_tool_impulse :: proc(field: ^Dust_Field_State, position, direction: Vector2, directional: bool, profile: Dust_Field_Impulse_Profile = {DUST_CONTACT_PUSH_RADIUS, DUST_CONTACT_PUSH_SPEED}) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L223)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -330,7 +627,7 @@ Add one radial or authored-direction impulse to occupied nodes near a tool sampl
 dust_field_apply_tool_impulse_node :: proc(field: ^Dust_Field_State, input: Dust_Field_Tool_Impulse_Node) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L199)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -344,7 +641,7 @@ Apply one already weighted radial or directional impulse to a field node.
 dust_field_apply_tool_motion :: proc(field: ^Dust_Field_State, position, direction: Vector2) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L266)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -358,7 +655,7 @@ Add one motion-directed filled-sweep impulse to nearby occupied nodes.
 dust_field_apply_tool_point :: proc(field: ^Dust_Field_State, position: Vector2, radius: f32 = DUST_CONTACT_PUSH_RADIUS, push_speed: f32 = DUST_CONTACT_PUSH_SPEED) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L257)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -372,7 +669,7 @@ Add one radial tool-velocity impulse to occupied nodes inside current support.
 dust_field_assign_grounded :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L513)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -386,7 +683,7 @@ Assign exact field velocity to every grounded particle in stable slot order.
 dust_field_begin_deposit :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L481)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -400,7 +697,7 @@ Deposit every grounded particle into the field in stable slot order.
 dust_field_clear :: proc(field: ^Dust_Field_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L102)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -414,7 +711,7 @@ Clear all five fixed field planes before the next particle-to-grid transfer.
 dust_field_clear_bounds :: proc(field: ^Dust_Field_State, bounds: Dust_Field_Bounds) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L107)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -428,7 +725,7 @@ Clear deposition planes inside one previously visited inclusive rectangle.
 dust_field_coordinates :: proc(position: Vector2) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L52)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -442,7 +739,7 @@ Map a board-space position onto the fixed dust-field lattice.
 dust_field_deposit :: proc(field: ^Dust_Field_State, position, velocity: Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L176)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -456,7 +753,7 @@ Deposit one position's unit density and XY momentum.
 dust_field_deposit_grounded :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L501)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -470,7 +767,7 @@ Deposit every grounded particle into the field in stable slot order.
 dust_field_deposit_grounded_index :: proc(ps: ^Particle_System, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L488)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -484,7 +781,7 @@ Cache and deposit one grounded particle after its local transition update.
 dust_field_deposit_transfer :: proc(field: ^Dust_Field_State, transfer: Dust_Transfer, velocity: Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L162)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -498,7 +795,7 @@ Deposit one particle's unit density and XY momentum in one stencil traversal.
 dust_field_evolve :: proc(field: ^Dust_Field_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L468)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -512,7 +809,7 @@ Evolve every node through one fixed explicit solve and publish its velocity.
 dust_field_evolve_node :: proc(field: ^Dust_Field_State, node: int, neighbors: Dust_Field_Neighbors, dt: f32) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L429)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -526,7 +823,7 @@ Evolve one occupied node through pressure, smoothing, and rational drag.
 dust_field_evolve_row :: proc(field: ^Dust_Field_State, bounds: Dust_Field_Bounds, y: int, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L449)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -540,7 +837,7 @@ Evolve one row using direct horizontal and caller-resolved vertical neighbors.
 dust_field_finish_grounded :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L539)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -554,7 +851,7 @@ Solve and assign a field whose grounded deposits were prepared by the caller.
 dust_field_include_stencil :: proc(field: ^Dust_Field_State, stencil: Dust_Field_Stencil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L130)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -568,7 +865,7 @@ Include one bilinear stencil's two-by-two node footprint in current support.
 dust_field_laplacian :: proc(field: ^Dust_Field_State, node: int, neighbors: Dust_Field_Neighbors) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L415)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -582,7 +879,7 @@ Evaluate the cardinal velocity Laplacian from resolved neighbor indices.
 dust_field_normalize :: proc(field: ^Dust_Field_State, bounds: Dust_Field_Bounds) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L349)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -596,7 +893,7 @@ Convert deposited momentum to velocity inside one inclusive rectangle.
 dust_field_prepare :: proc(field: ^Dust_Field_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L123)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -610,7 +907,7 @@ Prepare deposition by clearing the prior solve region and resetting support.
 dust_field_pressure :: proc(density: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L390)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -624,11 +921,25 @@ Evaluate yielded pressure for one deposited density value.
 dust_field_pressure_acceleration :: proc(field: ^Dust_Field_State, density: f32, neighbors: Dust_Field_Neighbors) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L396)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Evaluate bounded pressure acceleration from resolved cardinal neighbors.
+
+<a id="symbol-odin-odin-src-particles-procedure-dust-field-push-node"></a>
+
+### `dust_field_push_node`
+
+```odin
+dust_field_push_node :: proc(field: ^Dust_Field_State, vertices: []Vector2, node, x, y: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L333)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Push one occupied node toward its nearest polygon exit when it lies inside.
 
 <a id="symbol-odin-odin-src-particles-procedure-dust-field-sample"></a>
 
@@ -638,7 +949,7 @@ Evaluate bounded pressure acceleration from resolved cardinal neighbors.
 dust_field_sample :: proc(field: ^Dust_Field_State, position: Vector2) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L382)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -652,7 +963,7 @@ Reconstruct one XY velocity at a board-space position.
 dust_field_sample_transfer :: proc(field: ^Dust_Field_State, transfer: Dust_Transfer) -> Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L368)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -666,7 +977,7 @@ Reconstruct one XY velocity from the four surrounding field nodes.
 dust_field_solve_bounds :: proc(support: Dust_Field_Bounds) -> Dust_Field_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L147)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -680,7 +991,7 @@ Expand current support by one node and clamp it to the global topology.
 dust_field_stencil :: proc(position: Vector2) -> Dust_Field_Stencil {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L97)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -694,7 +1005,7 @@ Build the four-node bilinear stencil for one clamped board-space position.
 dust_field_tool_bounds :: proc(field: ^Dust_Field_State, position: Vector2, radius: f32) -> Dust_Field_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L183)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -708,7 +1019,7 @@ Intersect one tool sample's radius with occupied field support.
 dust_field_transfer :: proc(position: Vector2, particle_index: int = -1) -> Dust_Transfer {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L61)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -722,7 +1033,7 @@ Build compact transfer coordinates for one clamped board-space position.
 dust_field_transfer_stencil :: proc(transfer: Dust_Transfer) -> Dust_Field_Stencil {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L75)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -736,7 +1047,7 @@ Expand compact transfer coordinates into their four-node bilinear stencil.
 dust_field_update_grounded :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L532)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -750,7 +1061,7 @@ Run one field-only grounded XY update after ballistic and contact mutations.
 dust_filled_compass_sweep_covers_ruled_sector :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L516)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -764,7 +1075,7 @@ Verify a compound filled sweep reaches interior nodes but not distant support.
 dust_filled_sweep_interval_count :: proc(intent: ^particlemodel.Dust_Tool_Contact) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2792)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -778,7 +1089,7 @@ Return intervals covering the largest corresponding filled-leg displacement.
 dust_interior_weights_sum_to_one :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L30)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -792,7 +1103,7 @@ Verify interior bilinear support preserves one complete contribution.
 dust_kick_creates_airborne_particle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L593)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -806,7 +1117,7 @@ Verify authored vertical kick returns grounded dust to airborne authority.
 dust_label_contact_uses_stronger_push :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L457)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -820,7 +1131,7 @@ Verify label contacts reach farther and push harder than ordinary tool contacts.
 dust_label_reveal_contact_covers_text_width :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L412)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -834,7 +1145,7 @@ Verify a revealed UTF-8 label queues a contact across its rendered text width.
 dust_label_reveal_contact_pushes_from_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L431)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -848,7 +1159,7 @@ Verify a label contact pushes grounded dust away from both sides of its text lin
 dust_linear_vector_reconstructs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L202)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -862,7 +1173,7 @@ Verify bilinear reconstruction preserves a linear vector field.
 dust_prepare_clears_previous_solve_region :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L359)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -876,11 +1187,25 @@ Verify preparing a disjoint step removes every prior deposition value.
 dust_pressure_decompresses_boundedly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L316)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Verify one asymmetric overdensity creates finite outward correction.
+
+<a id="symbol-odin-odin-src-particles-procedure-dust-region-nearest-exit"></a>
+
+### `dust_region_nearest_exit`
+
+```odin
+dust_region_nearest_exit :: proc(vertices: []Vector2, point: Vector2) -> (offset: Vector2, inside: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L272)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Return the offset to the nearest outline edge and whether the point lies inside.
 
 <a id="symbol-odin-odin-src-particles-procedure-dust-round-trip-preserves-single-velocity"></a>
 
@@ -890,7 +1215,7 @@ Verify one asymmetric overdensity creates finite outward correction.
 dust_round_trip_preserves_single_velocity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L184)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -904,7 +1229,7 @@ Verify normalization and reconstruction preserve a deposited particle velocity.
 dust_solve_bounds_clamp_to_board :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L396)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -918,7 +1243,7 @@ Verify solve halos clamp to the board at both extreme corners.
 dust_solve_overwrites_current_output :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L335)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -932,7 +1257,7 @@ Verify solving overwrites poisoned output throughout the current solve rectangle
 dust_test_plane_sum :: proc(plane: ^particlemodel.Dust_Field_Scalar) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L20)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -946,7 +1271,7 @@ Sum one complete scalar field plane.
 dust_test_reference_evolve :: proc(field: ^Dust_Field_State, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L240)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -960,7 +1285,7 @@ Evolve a field through the original flat traversal for comparison.
 dust_test_reference_neighbor :: proc(node, offset_x, offset_y: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L233)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -974,7 +1299,7 @@ Resolve one cardinal neighbor with the original flat-index semantics.
 dust_test_seed_uniform :: proc(field: ^Dust_Field_State, density: f32, velocity: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L222)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -988,7 +1313,7 @@ Seed every node with one uniform deposited density and momentum.
 dust_test_weight_sum :: proc(stencil: Dust_Field_Stencil) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L11)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1002,7 +1327,7 @@ Sum all four weights in one vector-dust transfer stencil.
 dust_tool_contact_discard_clears_pending_force :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L579)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1016,7 +1341,7 @@ Verify generation boundaries discard pending field force without applying it.
 dust_tool_contact_does_not_affect_airborne_particle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L550)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1030,7 +1355,7 @@ Verify floor-tool force never changes an airborne particle's ballistic state.
 dust_tool_contact_queue_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L397)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1044,7 +1369,7 @@ Verify queue admission is bounded and records rejected contact intents.
 dust_tool_contacts_can_coalesce :: proc(previous, current: particlemodel.Dust_Tool_Contact) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2745)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1058,7 +1383,7 @@ Report whether one adjacent contact makes its predecessor redundant.
 dust_tool_contacts_coalesce_only_with_matching_semantics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L475)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1072,7 +1397,7 @@ Verify only exact duplicate filled sweeps coalesce within one spawn boundary.
 dust_tool_motion_pushes_exact_center_in_authored_direction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L145)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1086,7 +1411,7 @@ Verify authored sweep motion affects an occupied node exactly under its sample.
 dust_tool_point_adds_density_weighted_momentum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L99)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1100,7 +1425,7 @@ Verify tool force adds density-weighted radial momentum without changing density
 dust_tool_point_respects_support_and_zero_density :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L161)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1114,7 +1439,7 @@ Verify tool force is bounded by occupied support and ignores empty nodes.
 dust_tool_points_accumulate_overlaps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L128)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1128,7 +1453,7 @@ Verify overlapping tool samples accumulate momentum in command order.
 dust_tool_sweep_interval_count :: proc(first, second: Vector3) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2783)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1142,7 +1467,7 @@ Return radius-bounded intervals for one compass span in board-space XY.
 dust_transfer_caches_compact_coordinates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L53)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1156,7 +1481,7 @@ Verify compact transfer coordinates retain slot identity and bilinear position.
 dust_transfers_are_stable_and_grounded_only :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L822)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1170,7 +1495,7 @@ Verify P2G caches grounded particles once in stable slot order.
 dust_uniform_velocity_remains_uniform :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field_test.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin#L282)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1184,7 +1509,7 @@ Verify one solve preserves spatially uniform velocity apart from uniform drag.
 dust_update_affects_only_grounded_particles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L735)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1195,10 +1520,10 @@ Verify grounded particles receive field velocity while airborne particles do not
 ### `emit_circle_dust`
 
 ```odin
-emit_circle_dust :: proc(ps: ^Particle_System, emission: Circle_Dust_Emission) {...}
+emit_circle_dust :: proc(ps: ^Particle_System, emission: Circle_Dust_Emission, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2618)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1209,76 +1534,80 @@ Emit dust samples along a circular/arc sweep between start and finish points.
 ### `emit_curve_polyline_dust`
 
 ```odin
-emit_curve_polyline_dust :: proc(ps: ^Particle_System, vertices: []Vector3, color: Color) {...}
+emit_curve_polyline_dust :: proc(ps: ^Particle_System, vertices: []Vector3, color: Color, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1344)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Emit spatially uniform dust across one explicated ordered curve.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-departure-material-burst"></a>
+
+### `emit_departure_material_burst`
+
+```odin
+emit_departure_material_burst :: proc(ps: ^Particle_System, samples: []Departure_Material_Sample, tint: Color) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1584)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Emit one copied shaped-label material distribution as ordinary loose dust.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-departure-material-burst-preserves-coverage-and-plane"></a>
+
+### `emit_departure_material_burst_preserves_coverage_and_plane`
+
+```odin
+emit_departure_material_burst_preserves_coverage_and_plane :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2047)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify shaped-label coverage attenuates alpha while retaining its world height.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-departure-material-sample"></a>
+
+### `emit_departure_material_sample`
+
+```odin
+emit_departure_material_sample :: proc(ps: ^Particle_System, position: Vector3, coverage: u8, tint: Color, authored_ink := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1571)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Emit one copied material origin with its sampled coverage.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-filled-circle-dust"></a>
 
 ### `emit_filled_circle_dust`
 
 ```odin
-emit_filled_circle_dust :: proc(ps: ^Particle_System, emission: Circle_Dust_Emission) {...}
+emit_filled_circle_dust :: proc(ps: ^Particle_System, emission: Circle_Dust_Emission, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2640)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Emit uniformly distributed dust throughout one rendered circular sector.
-
-<a id="symbol-odin-odin-src-particles-procedure-emit-flicker-particles"></a>
-
-### `emit_flicker_particles`
-
-```odin
-emit_flicker_particles :: proc(ps: ^Particle_System, emission: Particle_Emission, count: int = 1) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L161)
-
-**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
-
-Emit high-layer flicker particles at a 2D origin.
-
-Parameters:
-- ps: Particle system receiving new flicker particles.
-- x: World-space x position for emission.
-- y: World-space y position for emission.
-- color: Flicker color.
-- count: Number of flicker particles to emit.
-
-Returns:
-- none.
-
-<a id="symbol-odin-odin-src-particles-procedure-emit-label-burst"></a>
-
-### `emit_label_burst`
-
-```odin
-emit_label_burst :: proc(ps: ^Particle_System, p: Vector3, col: Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L599)
-
-**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
-
-Emit label burst dust for one position.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-line-dust"></a>
 
 ### `emit_line_dust`
 
 ```odin
-emit_line_dust :: proc(ps: ^Particle_System, a, b: Vector3, col: Color) {...}
+emit_line_dust :: proc(ps: ^Particle_System, a, b: Vector3, col: Color, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2520)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1289,28 +1618,14 @@ Emit dust samples along a line segment between two points.
 ### `emit_point_burst`
 
 ```odin
-emit_point_burst :: proc(ps: ^Particle_System, p: Vector3, col: Color) {...}
+emit_point_burst :: proc(ps: ^Particle_System, p: Vector3, col: Color, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1682)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Emit point burst dust for one position.
-
-<a id="symbol-odin-odin-src-particles-procedure-emit-polygon-fill-dust"></a>
-
-### `emit_polygon_fill_dust`
-
-```odin
-emit_polygon_fill_dust :: proc(ps: ^Particle_System, vertices: ^[12]Vector3, vertex_count: int, col: Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1080)
-
-**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
-
-Emit dust samples inside a polygon with area-scaled density.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-scenario-dust"></a>
 
@@ -1320,7 +1635,7 @@ Emit dust samples inside a polygon with area-scaled density.
 emit_scenario_dust :: proc(ps: ^Particle_System, request: particlemodel.Scenario_Dust_Emission_Request) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L967)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2483)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1334,25 +1649,39 @@ Emit one deterministic diagnostic request without advancing authored-emission RN
 emit_shape_world_arc_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, filled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1303)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Resolve and emit one world arc using its geometry kind's density model.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-cached-polygon-burst"></a>
+
+### `emit_shape_world_cached_polygon_burst`
+
+```odin
+emit_shape_world_cached_polygon_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L401)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Emit bounded samples from the exact interior triangles prepared for rendering.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-circle-region-burst"></a>
 
 ### `emit_shape_world_circle_region_burst`
 
 ```odin
-emit_shape_world_circle_region_burst :: proc(ctx: Shape_World_Burst_Context, geometry: shapemodel.Shape_Circle_Region_Geometry) {...}
+emit_shape_world_circle_region_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Circle_Region_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1329)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
-Emit one analytic two-circle region with bounded uniform disk sampling.
+Emit one two-circle region from the exact triangles used for its visible fill.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-clear-burst"></a>
 
@@ -1362,11 +1691,11 @@ Emit one analytic two-circle region with bounded uniform disk sampling.
 emit_shape_world_clear_burst :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1640)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
-Emit clear dust for every visible label and geometry in one canonical world.
+Preserve the particle-package clear API while requiring prepared label ink.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-clear-burst-skips-hidden-geometry"></a>
 
@@ -1376,7 +1705,7 @@ Emit clear dust for every visible label and geometry in one canonical world.
 emit_shape_world_clear_burst_skips_hidden_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1254)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1390,11 +1719,25 @@ Verify hidden world geometry does not participate in clear particle emission.
 emit_shape_world_clear_burst_spawns_dust_for_direct_line :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1238)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Verify world clear particles resolve direct line entities without child topology.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-clear-geometry-burst"></a>
+
+### `emit_shape_world_clear_geometry_burst`
+
+```odin
+emit_shape_world_clear_geometry_burst :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, projected_scale: f32 = 1) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1604)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Emit clear dust for every visible non-label shape in one canonical world.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-constructed-burst"></a>
 
@@ -1404,7 +1747,7 @@ Verify world clear particles resolve direct line entities without child topology
 emit_shape_world_constructed_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1470)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1418,7 +1761,7 @@ Emit one constructed world geometry through its bounded shape explication.
 emit_shape_world_cycloid_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Cycloid_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1400)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1432,7 +1775,7 @@ Resolve and emit one canonical literal-line cycloid through bounded explication.
 emit_shape_world_geometry_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1499)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1443,14 +1786,15 @@ Emit one direct world geometry using the legacy sampling behavior.
 ### `emit_shape_world_hide_burst`
 
 ```odin
-emit_shape_world_hide_burst :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, kick_dust: bool = true) -> bool {...}
+emit_shape_world_hide_burst :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, options: Hide_Burst_Options = {true, 1, 1}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1545)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Emit clear dust for one visible entity before its presentation is hidden.
+Opacity scales tint alpha so an interrupted formation departs only visible ink.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-hide-geometry-burst"></a>
 
@@ -1460,25 +1804,95 @@ Emit clear dust for one visible entity before its presentation is hidden.
 emit_shape_world_hide_geometry_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, kick_dust: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1526)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Emit visible non-tool geometry after resolving and kicking its clear effect.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-hyperbola-burst"></a>
+
+### `emit_shape_world_hyperbola_burst`
+
+```odin
+emit_shape_world_hyperbola_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1445)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Depart both strokes of one hyperbola without connecting them through the center.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-lune-burst-respects-material-cutout"></a>
+
+### `emit_shape_world_lune_burst_respects_material_cutout`
+
+```odin
+emit_shape_world_lune_burst_respects_material_cutout :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1965)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify circle-region departure excludes the rendered difference cutout.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-parabola-burst"></a>
+
+### `emit_shape_world_parabola_burst`
+
+```odin
+emit_shape_world_parabola_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1426)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Emit clear dust from the exact revealed parabola frontier used by rendering.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-polygon-burst"></a>
 
 ### `emit_shape_world_polygon_burst`
 
 ```odin
-emit_shape_world_polygon_burst :: proc(ctx: Shape_World_Burst_Context, geometry: shapemodel.Shape_Polygon_Geometry) {...}
+emit_shape_world_polygon_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Polygon_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L362)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
-Emit one world polygon through the existing bounded fill sampler.
+Emit one polygon using the current rendered triangulation, never a vertex fan.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-polygon-burst-rejects-stale-draw-generation"></a>
+
+### `emit_shape_world_polygon_burst_rejects_stale_draw_generation`
+
+```odin
+emit_shape_world_polygon_burst_rejects_stale_draw_generation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1935)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify stale cached polygon generations do not release replacement material.
+
+<a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-polygon-burst-uses-rendered-concave-triangles"></a>
+
+### `emit_shape_world_polygon_burst_uses_rendered_concave_triangles`
+
+```odin
+emit_shape_world_polygon_burst_uses_rendered_concave_triangles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1271)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify outgoing samples follow the rendered concave polygon beyond twelve vertices.
 
 <a id="symbol-odin-odin-src-particles-procedure-emit-shape-world-trochoid-burst"></a>
 
@@ -1488,7 +1902,7 @@ Emit one world polygon through the existing bounded fill sampler.
 emit_shape_world_trochoid_burst :: proc(ctx: Shape_World_Burst_Context, entity: shapemodel.Shape_Entity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1379)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1502,22 +1916,11 @@ Resolve and emit one canonical trochoid through shared bounded explication.
 emit_trail_particles :: proc(ps: ^Particle_System, dt: f32, emission: Particle_Emission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L281)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
-Emit Ember particles over time and attach burnout-style/Flicker effects.
-
-Parameters:
-- ps: Particle system receiving emitted particles.
-- dt: Simulation delta time in seconds.
-- tip_x: Tool-tip x position used as emission origin.
-- tip_y: Tool-tip y position used as emission origin.
-- tip_z: Tool-tip z position used as emission origin.
-- tip_color: Base Ember color used for both plain and burnout-style Ember particles.
-
-Returns:
-- none.
+Emit plain pigment, white-hot pigment, and leapers at the tool tip on a fixed cadence.
 
 <a id="symbol-odin-odin-src-particles-procedure-expect-dust-systems-match"></a>
 
@@ -1527,7 +1930,7 @@ Returns:
 expect_dust_systems_match :: proc(t: ^testing.T, actual, expected: ^particlemodel.Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L364)
 
 Assert two particle systems have matching low-particle slots and RNG state.
 
@@ -1539,7 +1942,7 @@ Assert two particle systems have matching low-particle slots and RNG state.
 expect_low_dust_deposit_state_equal :: proc(t: ^testing.T, actual, expected: ^particlemodel.Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L602)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L862)
 
 Verify the fused low-dust pass matches the former stable three-pass sequence.
 
@@ -1551,7 +1954,7 @@ Verify the fused low-dust pass matches the former stable three-pass sequence.
 filled_circle_dust_emission_samples_sector_interior :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L227)
 
 Verify filled arc emission occupies the sector interior instead of only its rim.
 
@@ -1563,9 +1966,883 @@ Verify filled arc emission occupies the sector interior instead of only its rim.
 filled_circle_dust_sample_count :: proc(start_radius, end_radius, sweep_delta: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2605)
 
 Derive one bounded particle count from the rendered sector area.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-accept-native-interval"></a>
+
+### `formation_accept_native_interval`
+
+```odin
+formation_accept_native_interval :: proc(ps: ^Particle_System, generation, step: u64, authored_seconds: f64, reconcile_julia: bool = true) -> Formation_Time_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1918)
+
+Accept native elapsed time once per display interval after the owning batch preflights.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-add-label-particle"></a>
+
+### `formation_add_label_particle`
+
+```odin
+formation_add_label_particle :: proc(ps: ^Particle_System, reveal_index: int, request: particlemodel.Formation_Label_Target_Request, sample: particlemodel.Formation_Label_Ink_Sample, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L932)
+
+Create one label particle jittered inside its glyph coverage cell.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-add-particle"></a>
+
+### `formation_add_particle`
+
+```odin
+formation_add_particle :: proc(ps: ^Particle_System, particle: Formation_Particle) -> (: Formation_Particle_Handle, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2100)
+
+Add one formation particle if a dedicated slot is available and its reveal owner lives.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-add-region-particle"></a>
+
+### `formation_add_region_particle`
+
+```odin
+formation_add_region_particle :: proc(ps: ^Particle_System, reveal_index: int, draw: shapemodel.Shapes_Polygon_Draw, sample: Polygon_Material_Sample, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L712)
+
+Create one bounded region particle with its target and reveal identity.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-add-sweep-particle"></a>
+
+### `formation_add_sweep_particle`
+
+```odin
+formation_add_sweep_particle :: proc(ps: ^Particle_System, reveal: ^Formation_Reveal_Record, reveal_index: int, sector: shapemodel.Shapes_Filled_Circle_Draw, index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L569)
+
+Admit one deterministic particle in a sweep reveal's newly uncovered wedge.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-advance-progress"></a>
+
+### `formation_advance_progress`
+
+```odin
+formation_advance_progress :: proc(ps: ^Particle_System, generation: u64, progress: f64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1854)
+
+Advance formation only to progress accepted with a committed animation batch.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-bucket-sort-depths"></a>
+
+### `formation_bucket_sort_depths`
+
+```odin
+formation_bucket_sort_depths :: proc(draw: ^Formation_Draw_Order, count: int, nearest, farthest: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1148)
+
+Stably counting-sort compacted depths into far-to-near order through fixed buckets.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-bucket-sort-depths-is-stable-far-to-near"></a>
+
+### `formation_bucket_sort_depths_is_stable_far_to_near`
+
+```odin
+formation_bucket_sort_depths_is_stable_far_to_near :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1569)
+
+Verify equal depths keep compaction order and unequal depths sort far to near.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-cancel-owner"></a>
+
+### `formation_cancel_owner`
+
+```odin
+formation_cancel_owner :: proc(ps: ^Particle_System, owner_entity, generation: u64) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2077)
+
+Cancel every active reveal owned by one packed entity and retire its fragments.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-depth-bucket"></a>
+
+### `formation_depth_bucket`
+
+```odin
+formation_depth_bucket :: proc(depth, farthest, scale: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1171)
+
+Map one depth to its far-to-near bucket, clamped against range rounding.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-draw-order-sorts-visible-material-back-to-front"></a>
+
+### `formation_draw_order_sorts_visible_material_back_to_front`
+
+```odin
+formation_draw_order_sorts_visible_material_back_to_front :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1552)
+
+Verify formation draw order covers visible material back to front and stays stable.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-find-reveal"></a>
+
+### `formation_find_reveal`
+
+```odin
+formation_find_reveal :: proc(state: ^particlemodel.Formation_State, kind: Formation_Target_Kind, owner_entity: u64, generation: u64) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2150)
+
+Find an active generation-qualified reveal for one semantic owner.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-kind-policy"></a>
+
+### `formation_kind_policy`
+
+```odin
+formation_kind_policy :: proc(kind: particlemodel.Formation_Target_Kind) -> Formation_Kind_Policy {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L741)
+
+Return one target kind's role cadence, motion and size scale, and crisp fill start.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-ink-at-weight"></a>
+
+### `formation_label_ink_at_weight`
+
+```odin
+formation_label_ink_at_weight :: proc(ink: []particlemodel.Formation_Label_Ink_Sample, target: u64) -> particlemodel.Formation_Label_Ink_Sample {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L918)
+
+Select one ink centroid at its cumulative coverage weight.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-ink-weight"></a>
+
+### `formation_label_ink_weight`
+
+```odin
+formation_label_ink_weight :: proc(ink: []particlemodel.Formation_Label_Ink_Sample) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L897)
+
+Sum one copied ink distribution's coverage weight.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-lifecycle-uses-smaller-budget-policy"></a>
+
+### `formation_label_lifecycle_uses_smaller_budget_policy`
+
+```odin
+formation_label_lifecycle_uses_smaller_budget_policy :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2224)
+
+Verify label lifecycles use the smaller leaper cadence, reach, and size policy.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-opacity"></a>
+
+### `formation_label_opacity`
+
+```odin
+formation_label_opacity :: proc(ps: ^Particle_System, owner_entity: u64) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1063)
+
+Return current authored crisp ink opacity for one packed label identity.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-opacity-follows-independent-durations"></a>
+
+### `formation_label_opacity_follows_independent_durations`
+
+```odin
+formation_label_opacity_follows_independent_durations :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2207)
+
+Verify simultaneous labels keep independent durations and the label fill curve.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-rebuild-and-anchor-refresh-keep-time"></a>
+
+### `formation_label_rebuild_and_anchor_refresh_keep_time`
+
+```odin
+formation_label_rebuild_and_anchor_refresh_keep_time :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2164)
+
+Verify ink rebuilds and anchor moves keep authored reveal time.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-sample-count"></a>
+
+### `formation_label_sample_count`
+
+```odin
+formation_label_sample_count :: proc(total_coverage: u64, font_size: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L907)
+
+Size one label's budget from its full-coverage ink area in logical pixels.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-label-targets-follow-copied-ink-and-budget"></a>
+
+### `formation_label_targets_follow_copied_ink_and_budget`
+
+```odin
+formation_label_targets_follow_copied_ink_and_budget :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2123)
+
+Verify label particles copy coverage-budgeted ink offsets at the label anchor.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-leaper-hops"></a>
+
+### `formation_leaper_hops`
+
+```odin
+formation_leaper_hops :: proc(seed: u64, index: int, policy: Formation_Kind_Policy, lifecycle: ^Formation_Region_Lifecycle) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L790)
+
+Make one leaper a few low decaying hops, or for a rare few, one taller pop.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-leaper-visual"></a>
+
+### `formation_leaper_visual`
+
+```odin
+formation_leaper_visual :: proc(particle: Formation_Particle, local, handoff: f32) -> Formation_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1190)
+
+Launch a leaper large and pale near the surface and shrink it over decaying hops,
+cooling to polygon color midway before it settles into landed pigment.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-leapers-mostly-hop-low"></a>
+
+### `formation_leapers_mostly_hop_low`
+
+```odin
+formation_leapers_mostly_hop_low :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1518)
+
+Verify most leapers make low decaying hops while a hashed few pop once, higher.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-lifecycle"></a>
+
+### `formation_lifecycle`
+
+```odin
+formation_lifecycle :: proc(kind: particlemodel.Formation_Target_Kind, seed: u64, index: int) -> Formation_Region_Lifecycle {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L758)
+
+Resolve one sample's role and hashed lifecycle independently of target coordinates.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-native-interval-candidate"></a>
+
+### `formation_native_interval_candidate`
+
+```odin
+formation_native_interval_candidate :: proc(ps: ^Particle_System, generation, step: u64, authored_seconds: f64, reconcile_julia: bool = true) -> (: f64, : Formation_Time_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1884)
+
+Preflight one unique native fixed-step interval without changing accepted state.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-native-only-time-exceeds-overlap-capacity"></a>
+
+### `formation_native_only_time_exceeds_overlap_capacity`
+
+```odin
+formation_native_only_time_exceeds_overlap_capacity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L98)
+
+Retire native-only coverage while preserving same-step deduplication past capacity.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-native-time-for-step"></a>
+
+### `formation_native_time_for_step`
+
+```odin
+formation_native_time_for_step :: proc(state: ^Formation_State, generation, step: u64) -> f64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1997)
+
+Find accepted native authored time that overlaps one Julia fixed-step interval.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-owner-opacity"></a>
+
+### `formation_owner_opacity`
+
+```odin
+formation_owner_opacity :: proc(ps: ^Particle_System, owner_entity: u64) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1070)
+
+Return the crisp fraction one owner presents, whichever reveal kind it forms under.
+Read this before cancelling so an interrupted departure carries only visible material.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-particle-slots-are-bounded-and-generation-checked"></a>
+
+### `formation_particle_slots_are_bounded_and_generation_checked`
+
+```odin
+formation_particle_slots_are_bounded_and_generation_checked :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1111)
+
+Verify formation slots reject pressure and stale handles without overwriting live slots.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-particle-unit"></a>
+
+### `formation_particle_unit`
+
+```odin
+formation_particle_unit :: proc(seed: u64, index: int, channel: u64) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L817)
+
+Hash one sample index and channel into a deterministic unit interval value.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-particle-visual"></a>
+
+### `formation_particle_visual`
+
+```odin
+formation_particle_visual :: proc(ps: ^Particle_System, index: int) -> Formation_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1078)
+
+Resolve one active formation particle's authored-time position and tint.
+Particles stay hidden before birth; each role then follows its own lifecycle.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-pause-settles-without-authored-time"></a>
+
+### `formation_pause_settles_without_authored_time`
+
+```odin
+formation_pause_settles_without_authored_time :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1014)
+
+Paused construction settles admitted material without spending authored progress.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-paused-sweep-resumes-without-receding-or-skipping-new-material"></a>
+
+### `formation_paused_sweep_resumes_without_receding_or_skipping_new_material`
+
+```odin
+formation_paused_sweep_resumes_without_receding_or_skipping_new_material :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1042)
+
+Paused sweeps settle only committed ink; resumed wedges keep their own formation age.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-pigment-visual"></a>
+
+### `formation_pigment_visual`
+
+```odin
+formation_pigment_visual :: proc(particle: Formation_Particle, local, handoff: f32) -> Formation_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1176)
+
+Fade and grow pigment in while it accelerates down onto its target.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-prepare-draw-order"></a>
+
+### `formation_prepare_draw_order`
+
+```odin
+formation_prepare_draw_order :: proc(ps: ^Particle_System) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1124)
+
+Resolve visible formation visuals and stably order them back to front by view depth.
+Returns the visible count; read `draw_order.order[:count]` as indices into visuals.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-prepare-one-region-target"></a>
+
+### `formation_prepare_one_region_target`
+
+```odin
+formation_prepare_one_region_target :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, reveal_index: int, projected_scale: f32, prepared: ^Formation_Region_Target_Preparation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L641)
+
+Prepare one active region's topology and copied target attachments.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-prepare-region-targets"></a>
+
+### `formation_prepare_region_targets`
+
+```odin
+formation_prepare_region_targets :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, projected_scale: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L491)
+
+Prepare bounded region targets and refresh their current world-space attachments.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-prepare-sweep-targets"></a>
+
+### `formation_prepare_sweep_targets`
+
+```odin
+formation_prepare_sweep_targets :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, projected_scale: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L513)
+
+Seed formation fragments over the sector each swinging compass newly uncovered.
+Fragment birth and flight are authored in seconds, then stored as reveal fractions.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-rebuild-region-samples"></a>
+
+### `formation_rebuild_region_samples`
+
+```odin
+formation_rebuild_region_samples :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, reveal_index: int, request: Formation_Region_Rebuild_Request) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L670)
+
+Replace copied targets after a topology change without restarting authored time.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reclaim-unowned-particles"></a>
+
+### `formation_reclaim_unowned_particles`
+
+```odin
+formation_reclaim_unowned_particles :: proc(ps: ^Particle_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2177)
+
+Reclaim fragments whose generation-qualified reveal no longer exists.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reconcile-julia-intervals"></a>
+
+### `formation_reconcile_julia_intervals`
+
+```odin
+formation_reconcile_julia_intervals :: proc(ps: ^Particle_System, generation: u64, intervals: []Formation_Time_Interval) -> (: f64, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1942)
+
+Reconcile submitted Julia intervals against native time already accepted for those steps.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-refresh-label-targets"></a>
+
+### `formation_refresh_label_targets`
+
+```odin
+formation_refresh_label_targets :: proc(ps: ^Particle_System, anchors: []Vector3, anchor_ready: []bool) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L966)
+
+Reattach every label particle to its owner's current anchor without retiming it.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-refresh-region-targets"></a>
+
+### `formation_refresh_region_targets`
+
+```odin
+formation_refresh_region_targets :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, draws: []shapemodel.Shapes_Polygon_Draw, draw_ready: []bool) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L828)
+
+Recalculate attached region targets from the current prepared geometry.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-density-matches-normalized-polygon-area"></a>
+
+### `formation_region_density_matches_normalized_polygon_area`
+
+```odin
+formation_region_density_matches_normalized_polygon_area :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1468)
+
+Verify normalized catalogue geometry produces thousands of forming fragments.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-handoff"></a>
+
+### `formation_region_handoff`
+
+```odin
+formation_region_handoff :: proc(elapsed: f32) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1210)
+
+Fade landed material over the final handoff interval as the crisp fill completes.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-late-target-publication-catches-up"></a>
+
+### `formation_region_late_target_publication_catches_up`
+
+```odin
+formation_region_late_target_publication_catches_up :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1809)
+
+Verify target publication midway through a reveal catches up without restarting.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-lifecycles-stagger-roles-within-reveal"></a>
+
+### `formation_region_lifecycles_stagger_roles_within_reveal`
+
+```odin
+formation_region_lifecycles_stagger_roles_within_reveal :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1492)
+
+Verify hashed region lifecycles stagger births and keep every role inside its reveal.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-opacity"></a>
+
+### `formation_region_opacity`
+
+```odin
+formation_region_opacity :: proc(ps: ^Particle_System, owner_entity: u64) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1057)
+
+Return current authored fill opacity for one packed region identity.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-role-profile"></a>
+
+### `formation_region_role_profile`
+
+```odin
+formation_region_role_profile :: proc(role: particlemodel.Formation_Particle_Role) -> Formation_Region_Role_Profile {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L805)
+
+Return one role's lifecycle ranges; every birth plus flight ends before the reveal.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-role-visuals-follow-lifecycles"></a>
+
+### `formation_region_role_visuals_follow_lifecycles`
+
+```odin
+formation_region_role_visuals_follow_lifecycles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1539)
+
+Verify pigment and leaper visuals follow their authored lifecycles.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-targets-follow-geometry-and-authored-progress"></a>
+
+### `formation_region_targets_follow_geometry_and_authored_progress`
+
+```odin
+formation_region_targets_follow_geometry_and_authored_progress :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1445)
+
+Verify concave region formation attaches to prepared triangles and completes on time.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-region-visual"></a>
+
+### `formation_region_visual`
+
+```odin
+formation_region_visual :: proc(particle: Formation_Particle, displacement: Vector3, diameter, white, alpha: f32) -> Formation_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1215)
+
+Compose one visual from its target displacement, pale blend, and opacity scale.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-remove-particle"></a>
+
+### `formation_remove_particle`
+
+```odin
+formation_remove_particle :: proc(ps: ^Particle_System, handle: Formation_Particle_Handle) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2133)
+
+Retire one formation particle only when the handle owns its current slot incarnation.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-remove-reveal-particles"></a>
+
+### `formation_remove_reveal_particles`
+
+```odin
+formation_remove_reveal_particles :: proc(ps: ^Particle_System, reveal_index: int, reveal_generation: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L991)
+
+Remove only particles owned by one reveal-record incarnation.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reserve-reveal-slot"></a>
+
+### `formation_reserve_reveal_slot`
+
+```odin
+formation_reserve_reveal_slot :: proc(state: ^particlemodel.Formation_State) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2165)
+
+Reserve a free reveal record without overwriting active animation intent.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reset-generation"></a>
+
+### `formation_reset_generation`
+
+```odin
+formation_reset_generation :: proc(ps: ^Particle_System, generation: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1830)
+
+Start a new animation generation and retire all formation-owned state.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-retire-native-intervals"></a>
+
+### `formation_retire_native_intervals`
+
+```odin
+formation_retire_native_intervals :: proc(ps: ^Particle_System, generation: u64, intervals: []Formation_Time_Interval) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1971)
+
+Retire native coverage only after its matching delayed Julia interval is resolved.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reveal-opacity"></a>
+
+### `formation_reveal_opacity`
+
+```odin
+formation_reveal_opacity :: proc(ps: ^Particle_System, kind: particlemodel.Formation_Target_Kind, owner_entity: u64) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1037)
+
+Return current authored crisp opacity for one packed owner of one target kind.
+The crisp object trails the pigment landing distribution and reaches 1 at the end.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reveal-request-valid"></a>
+
+### `formation_reveal_request_valid`
+
+```odin
+formation_reveal_request_valid :: proc(ps: ^Particle_System, request: particlemodel.Formation_Reveal_Request) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2066)
+
+Validate one reveal request against the current generation and accepted endpoint.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-reveals-follow-only-accepted-animation-progress"></a>
+
+### `formation_reveals_follow_only_accepted_animation_progress`
+
+```odin
+formation_reveals_follow_only_accepted_animation_progress :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L966)
+
+Verify accepted progress, independent durations, supersession, and endpoint retirement.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-settle-paused"></a>
+
+### `formation_settle_paused`
+
+```odin
+formation_settle_paused :: proc(ps: ^Particle_System, dt: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1788)
+
+Finish admitted material during construction pause without advancing authored time.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-spawn-sweep-wedge"></a>
+
+### `formation_spawn_sweep_wedge`
+
+```odin
+formation_spawn_sweep_wedge :: proc(ps: ^Particle_System, reveal: ^Formation_Reveal_Record, reveal_index: int, sector: shapemodel.Shapes_Filled_Circle_Draw, wanted: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L552)
+
+Spawn fragments for one reveal's newly uncovered wedge up to the wanted total.
+Returns the number admitted; spawning stops early when formation storage is full.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-start-reveal"></a>
+
+### `formation_start_reveal`
+
+```odin
+formation_start_reveal :: proc(ps: ^Particle_System, request: particlemodel.Formation_Reveal_Request) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2008)
+
+Replace one owner's reveal interval or record its immediate completion.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-store-label-targets"></a>
+
+### `formation_store_label_targets`
+
+```odin
+formation_store_label_targets :: proc(ps: ^Particle_System, reveal_index: int, request: particlemodel.Formation_Label_Target_Request, ink: []particlemodel.Formation_Label_Ink_Sample) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L868)
+
+Replace one label reveal's copied ink targets without restarting authored time.
+Empty or inkless input records the signature with no material so it is not retried.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-store-region-samples"></a>
+
+### `formation_store_region_samples`
+
+```odin
+formation_store_region_samples :: proc(ps: ^Particle_System, reveal_index: int, draw: shapemodel.Shapes_Polygon_Draw, samples: []Polygon_Material_Sample) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L698)
+
+Store sampled geometry attachments as bounded formation particles.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-store-reveal"></a>
+
+### `formation_store_reveal`
+
+```odin
+formation_store_reveal :: proc(state: ^particlemodel.Formation_State, slot: int, request: particlemodel.Formation_Reveal_Request) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2040)
+
+Store one validated reveal request into its reserved slot incarnation.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-sweep-fill"></a>
+
+### `formation_sweep_fill`
+
+```odin
+formation_sweep_fill :: proc(ps: ^Particle_System, owner_entity: u64, sweep_theta: f32) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L606)
+
+Return the signed crisp sweep one filled sector presents while its reveal forms.
+The crisp sector trails the leg by the fill lag, then catches up once it stops.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-test-fill-particle-slots"></a>
+
+### `formation_test_fill_particle_slots`
+
+```odin
+formation_test_fill_particle_slots :: proc(t: ^testing.T, ps: ^particlemodel.Particle_System, reveal_slot: int, reveal_generation: u64) -> Formation_Particle_Handle {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1150)
+
+Fill every available formation slot and return the first generation-qualified handle.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-time-capacity-and-generation-reset-are-explicit"></a>
+
+### `formation_time_capacity_and_generation_reset_are_explicit`
+
+```odin
+formation_time_capacity_and_generation_reset_are_explicit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L76)
+
+Reject valid native time when bounded overlap storage is exhausted and reset it by epoch.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-time-reconciles-native-overlap-and-retires-coverage"></a>
+
+### `formation_time_reconciles_native_overlap_and_retires_coverage`
+
+```odin
+formation_time_reconciles_native_overlap_and_retires_coverage :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L43)
+
+Reconcile delayed Julia time against exact native interval overlap and mixed rates.
+
+<a id="symbol-odin-odin-src-particles-procedure-formation-view-depth"></a>
+
+### `formation_view_depth`
+
+```odin
+formation_view_depth :: proc(position: Vector3) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1118)
+
+Return the orthographic view depth for the iso camera looking along (1, 1, -1).
+Larger values are farther from the viewer and draw first.
 
 <a id="symbol-odin-odin-src-particles-procedure-integrate-dust-positions"></a>
 
@@ -1575,42 +2852,19 @@ Derive one bounded particle count from the rendered sector area.
 integrate_dust_positions :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1690)
 
 Integrate every live low-layer dust particle using its current velocity.
-
-<a id="symbol-odin-odin-src-particles-procedure-integrate-particle-positions-soa-batch"></a>
-
-### `integrate_particle_positions_soa_batch`
-
-```odin
-integrate_particle_positions_soa_batch :: proc(particles: Particle_Soa_Batch) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L617)
-
-Integrate positions for one SoA particle bucket using velocity.
-
-Parameters:
-- pos_x: SoA x-position slice.
-- pos_y: SoA y-position slice.
-- pos_z: SoA z-position slice.
-- vel_x: SoA x-velocity slice.
-- vel_y: SoA y-velocity slice.
-- vel_z: SoA z-velocity slice.
-
-Returns:
-- none.
 
 <a id="symbol-odin-odin-src-particles-procedure-kick-existing-dust"></a>
 
 ### `kick_existing_dust`
 
 ```odin
-kick_existing_dust :: proc(ps: ^Particle_System) {...}
+kick_existing_dust :: proc(ps: ^Particle_System) -> (kicked: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L337)
 
 Kick currently alive dust particles to create burst-like disturbance and fade.
 
@@ -1618,7 +2872,7 @@ Parameters:
 - ps: Particle system containing dust particles.
 
 Returns:
-- none.
+- kicked: true when at least one live dust particle was disturbed.
 
 <a id="symbol-odin-odin-src-particles-procedure-kick-existing-dust-index"></a>
 
@@ -1628,7 +2882,7 @@ Returns:
 kick_existing_dust_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L310)
 
 Kick currently alive dust particles to create burst-like disturbance and fade.
 
@@ -1646,7 +2900,7 @@ Returns:
 normalize_theta :: proc(theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2576)
 
 Normalize angle to non-negative range by adding one full turn when needed.
 
@@ -1658,9 +2912,37 @@ Normalize angle to non-negative range by adding one full turn when needed.
 normalize_theta_and_sweep_delta_are_stable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L29)
 
 Verify theta normalization and sweep delta wrap correctly across zero.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-disable-clears-all-lifetimes-and-preserves-capacity"></a>
+
+### `particle_disable_clears_all_lifetimes_and_preserves_capacity`
+
+```odin
+particle_disable_clears_all_lifetimes_and_preserves_capacity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1088)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Disabling removes even out-of-capacity slots and never resurrects them when enabled.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-material-quadrant-counts"></a>
+
+### `particle_material_quadrant_counts`
+
+```odin
+particle_material_quadrant_counts :: proc(ps: ^particlemodel.Particle_System) -> [4]int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1864)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Count emitted positions in four equal-area cells of the test square.
 
 <a id="symbol-odin-odin-src-particles-procedure-particle-random-generator"></a>
 
@@ -1670,7 +2952,7 @@ Verify theta normalization and sweep delta wrap correctly across zero.
 particle_random_generator :: proc(ps: ^Particle_System) -> rand.Generator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1719)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1684,35 +2966,415 @@ Return the deterministic random generator owned by one particle system.
 particle_random_ranges_use_independent_seeded_generators :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L651)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Verify two fresh particle systems produce identical seeded random ranges.
 
-<a id="symbol-odin-odin-src-particles-procedure-polygon-fill-triangle-index"></a>
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-create-late-region"></a>
 
-### `polygon_fill_triangle_index`
-
-```odin
-polygon_fill_triangle_index :: proc(ps: ^Particle_System, triangles: Polygon_Fill_Triangles) -> int {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1064)
-
-Select one triangle index using its area as the sampling weight.
-
-<a id="symbol-odin-odin-src-particles-procedure-polygon-fill-triangles"></a>
-
-### `polygon_fill_triangles`
+### `particle_test_create_late_region`
 
 ```odin
-polygon_fill_triangles :: proc(vertices: ^[12]Vector3, vertex_count: int) -> Polygon_Fill_Triangles {...}
+particle_test_create_late_region :: proc(world: ^shapemodel.Shape_World) -> (: shapemodel.Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1838)
 
-Emit dust samples inside a polygon with area-scaled density.
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Create a visible polygon without preparing its draw cache yet.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-draw-order-back-to-front"></a>
+
+### `particle_test_draw_order_back_to_front`
+
+```odin
+particle_test_draw_order_back_to_front :: proc(draw: ^particlemodel.Formation_Draw_Order, count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1584)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Check that each ordered depth is no nearer than one bucket behind its successor.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-expect-equivalent-quadrant-counts"></a>
+
+### `particle_test_expect_equivalent_quadrant_counts`
+
+```odin
+particle_test_expect_equivalent_quadrant_counts :: proc(t: ^testing.T, first, second: ^particlemodel.Particle_System) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1884)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify equivalent polygon triangulations preserve material coverage.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-find-formation-role"></a>
+
+### `particle_test_find_formation_role`
+
+```odin
+particle_test_find_formation_role :: proc(ps: ^particlemodel.Particle_System, role: particlemodel.Formation_Particle_Role, birth_min, birth_max: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1632)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Find the first live particle of one role whose lifecycle starts inside a range.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-attachments-valid"></a>
+
+### `particle_test_formation_attachments_valid`
+
+```odin
+particle_test_formation_attachments_valid :: proc(ps: ^particlemodel.Particle_System) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1733)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Validate copied triangle coordinates for all live formation fragments.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-half-fill"></a>
+
+### `particle_test_formation_half_fill`
+
+```odin
+particle_test_formation_half_fill :: proc(opacity: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1704)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Check the trailing fill opacity at half of a reveal.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-moves-and-completes"></a>
+
+### `particle_test_formation_moves_and_completes`
+
+```odin
+particle_test_formation_moves_and_completes :: proc(ps: ^particlemodel.Particle_System, world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, particle_index: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1783)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify attached targets move with elevated geometry and finish on authored time.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-role-counts"></a>
+
+### `particle_test_formation_role_counts`
+
+```odin
+particle_test_formation_role_counts :: proc(ps: ^particlemodel.Particle_System) -> [particlemodel.Formation_Particle_Role]int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1608)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Count live formation particles by role.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-visible-count"></a>
+
+### `particle_test_formation_visible_count`
+
+```odin
+particle_test_formation_visible_count :: proc(ps: ^particlemodel.Particle_System) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1620)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Count formation particles visible at the current accepted progress.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-formation-visual-at"></a>
+
+### `particle_test_formation_visual_at`
+
+```odin
+particle_test_formation_visual_at :: proc(ps: ^particlemodel.Particle_System, index: int, local: f32) -> Formation_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1646)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Probe one fraction of a particle's flight without retiring the reveal.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-label-half-fill"></a>
+
+### `particle_test_label_half_fill`
+
+```odin
+particle_test_label_half_fill :: proc(opacity: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2200)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Check the label crisp-ink fill at half progress against smoothstep(0.45, 1, t).
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-label-ink"></a>
+
+### `particle_test_label_ink`
+
+```odin
+particle_test_label_ink :: proc(output: []particlemodel.Formation_Label_Ink_Sample, shift: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2111)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Fill one synthetic glyph-coverage grid with full and partial ink.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-leaper-lifecycle"></a>
+
+### `particle_test_leaper_lifecycle`
+
+```odin
+particle_test_leaper_lifecycle :: proc(ps: ^particlemodel.Particle_System) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1677)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify a leaper launches large and pale, shrinks hopping, and lands in polygon color.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-material-samples-inside-square"></a>
+
+### `particle_test_material_samples_inside_square`
+
+```odin
+particle_test_material_samples_inside_square :: proc(samples: []Polygon_Material_Sample) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1352)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Check that every copied target remains inside the test square.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-material-samples-match"></a>
+
+### `particle_test_material_samples_match`
+
+```odin
+particle_test_material_samples_match :: proc(first, second: []Polygon_Material_Sample, count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1338)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Compare deterministic material targets from repeated identical requests.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-pigment-lifecycle"></a>
+
+### `particle_test_pigment_lifecycle`
+
+```odin
+particle_test_pigment_lifecycle :: proc(ps: ^particlemodel.Particle_System) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1655)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Verify pigment stays hidden before birth, falls in its own color, and lands fully.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-prepare-formation-region"></a>
+
+### `particle_test_prepare_formation_region`
+
+```odin
+particle_test_prepare_formation_region :: proc(ps: ^particlemodel.Particle_System, world: ^shapemodel.Shape_World) -> Particle_Test_Formation_Setup {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1709)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Prepare one concave polygon and start its deterministic region reveal.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-rebuild-formation-topology"></a>
+
+### `particle_test_rebuild_formation_topology`
+
+```odin
+particle_test_rebuild_formation_topology :: proc(ps: ^particlemodel.Particle_System, world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, count: int) -> (: int, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1753)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Rebuild a reveal's sampled attachments after a prepared topology revision.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-start-formation-label"></a>
+
+### `particle_test_start_formation_label`
+
+```odin
+particle_test_start_formation_label :: proc(ps: ^particlemodel.Particle_System, owner: u64, duration: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2091)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Start one deterministic label reveal at accepted progress zero.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-start-region-reveal"></a>
+
+### `particle_test_start_region_reveal`
+
+```odin
+particle_test_start_region_reveal :: proc(ps: ^particlemodel.Particle_System, entity: shapemodel.Shape_Entity) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L179)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Begin one deterministic region reveal against the accepted animation timeline.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-visible-polygon"></a>
+
+### `particle_test_visible_polygon`
+
+```odin
+particle_test_visible_polygon :: proc(world: ^shapemodel.Shape_World, positions: []Vector3, vertices: []shapemodel.Shape_Entity) -> (: shapemodel.Shape_Entity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L132)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Create one visible polygon fixture and prepare its rendered draw cache.
+
+<a id="symbol-odin-odin-src-particles-procedure-particle-test-visible-square"></a>
+
+### `particle_test_visible_square`
+
+```odin
+particle_test_visible_square :: proc(world: ^shapemodel.Shape_World, z: f32, vertices: []shapemodel.Shape_Entity) -> Particle_Test_Polygon {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L155)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Create a visible test square and retain its prepared draw record.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-fill-cached-triangles"></a>
+
+### `polygon_fill_cached_triangles`
+
+```odin
+polygon_fill_cached_triangles :: proc(cache: ^shapemodel.Shapes_Draw_Cache, draw: shapemodel.Shapes_Polygon_Draw) -> Polygon_Fill_Triangles {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1259)
+
+Measure every valid triangle in one prepared polygon draw record.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-fill-cached-triangles-skips-degenerate-and-invalid-indices"></a>
+
+### `polygon_fill_cached_triangles_skips_degenerate_and_invalid_indices`
+
+```odin
+polygon_fill_cached_triangles_skips_degenerate_and_invalid_indices :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2007)
+
+Verify invalid and zero-area triangles do not enter area-weighted selection.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-fill-triangle-index-at"></a>
+
+### `polygon_fill_triangle_index_at`
+
+```odin
+polygon_fill_triangle_index_at :: proc(triangles: Polygon_Fill_Triangles, target: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1290)
+
+Locate one triangle using a stratified cumulative-area coordinate.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-material-sample-targets"></a>
+
+### `polygon_material_sample_targets`
+
+```odin
+polygon_material_sample_targets :: proc(cache: ^shapemodel.Shapes_Draw_Cache, material: Polygon_Cached_Material, count: int, seed: u64, output: []Polygon_Material_Sample) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L458)
+
+Copy deterministic stratified samples from cached rendered triangle material.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-material-sampling-is-stable-across-equivalent-triangulations"></a>
+
+### `polygon_material_sampling_is_stable_across_equivalent_triangulations`
+
+```odin
+polygon_material_sampling_is_stable_across_equivalent_triangulations :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1901)
+
+Verify alternate rendered diagonals preserve comparable material coverage.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-material-topology-signature"></a>
+
+### `polygon_material_topology_signature`
+
+```odin
+polygon_material_topology_signature :: proc(cache: ^shapemodel.Shapes_Draw_Cache, draw: shapemodel.Shapes_Polygon_Draw) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1006)
+
+Hash polygon connectivity independently of per-frame vertex positions.
+
+<a id="symbol-odin-odin-src-particles-procedure-polygon-triangle-indices-valid"></a>
+
+### `polygon_triangle_indices_valid`
+
+```odin
+polygon_triangle_indices_valid :: proc(cache: ^shapemodel.Shapes_Draw_Cache, triangle: shapemodel.Shapes_Polygon_Triangle) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1026)
+
+Validate all three absolute indices in one cached triangle.
+
+<a id="symbol-odin-odin-src-particles-procedure-prepare-completed-arrival"></a>
+
+### `prepare_completed_arrival`
+
+```odin
+prepare_completed_arrival :: proc(ps: ^Particle_System, cache: ^shapemodel.Shapes_Draw_Cache) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1813)
+
+Copy bounded polygon pushes after the new figure's draw cache is prepared.
 
 <a id="symbol-odin-odin-src-particles-procedure-queue-dust-label-reveal-contact"></a>
 
@@ -1722,11 +3384,27 @@ Emit dust samples inside a polygon with area-scaled density.
 queue_dust_label_reveal_contact :: proc(ps: ^Particle_System, position: Vector3, text: string, font_size, projection_scale: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2686)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
 Queue one bounded contact spanning the rendered width of a revealed text label.
+
+<a id="symbol-odin-odin-src-particles-procedure-queue-dust-region-push"></a>
+
+### `queue_dust_region_push`
+
+```odin
+queue_dust_region_push :: proc(ps: ^Particle_System, cache: ^shapemodel.Shapes_Draw_Cache, draw: shapemodel.Shapes_Polygon_Draw) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2715)
+
+**Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
+
+Copy one revealed polygon outline so the worker pushes its ground dust aside.
+Returns false only while the queue is full, so the caller retries next frame;
+raised polygons and malformed outlines are consumed without a push.
 
 <a id="symbol-odin-odin-src-particles-procedure-queue-dust-slot-contacts"></a>
 
@@ -1736,7 +3414,7 @@ Queue one bounded contact spanning the rendered width of a revealed text label.
 queue_dust_slot_contacts :: proc(t: ^testing.T, ps: ^particlemodel.Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L374)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1750,7 +3428,7 @@ Queue one point contact at every live low-particle slot.
 queue_dust_tool_contact :: proc(ps: ^Particle_System, contact: particlemodel.Dust_Tool_Contact) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2667)
 
 **Related guides:** [ParticleSystem](Guides-ParticleSystem#contacts-and-rendering), [ParticleSystem](Guides-ParticleSystem#grounded-dust-as-a-field)
 
@@ -1764,7 +3442,7 @@ Queue one ordered tool contact for replay by the particle worker.
 random_f32_range :: proc(ps: ^Particle_System, min_v, max_v: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L667)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1730)
 
 Generate a deterministic float in the half-open [min_v, max_v) range.
 
@@ -1776,24 +3454,9 @@ Generate a deterministic float in the half-open [min_v, max_v) range.
 random_i32_range :: proc(ps: ^Particle_System, min_v, max_v: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L672)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1735)
 
 Generate a deterministic integer in the inclusive [min_v, max_v] range.
-
-<a id="symbol-odin-odin-src-particles-procedure-reserve-dead-high-particle-slot"></a>
-
-### `reserve_dead_high_particle_slot`
-
-```odin
-reserve_dead_high_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L739)
-
-Reserve a high-layer slot using ring-buffer indexing.
-
-Notes:
-- Always returns a slot by advancing next_index modulo MAX_PARTICLES.
 
 <a id="symbol-odin-odin-src-particles-procedure-reserve-dead-low-particle-slot"></a>
 
@@ -1803,7 +3466,7 @@ Notes:
 reserve_dead_low_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2206)
 
 Reserve a low-layer slot for dust particles, preferring dead entries.
 
@@ -1818,7 +3481,7 @@ Notes:
 reserve_dead_low_particle_slot_prefers_dead_then_wraps :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L325)
 
 Verify slot reservation prefers dead slots and wraps at the particle cap.
 
@@ -1830,7 +3493,7 @@ Verify slot reservation prefers dead slots and wraps at the particle cap.
 reserve_dead_low_particle_slot_wraps_when_all_slots_alive :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1190)
 
 Verify slot reservation wraps to index zero when every slot is alive.
 
@@ -1842,7 +3505,7 @@ Verify slot reservation wraps to index zero when every slot is alive.
 reserve_dead_particle_slot :: proc(ps: ^Particle_System) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L760)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2228)
 
 Reserve a mid-layer slot using ring-buffer indexing.
 
@@ -1857,7 +3520,7 @@ Notes:
 reserve_dead_particle_slot_ring_advances :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L352)
 
 Verify the reservation ring index wraps back to zero at the cap.
 
@@ -1869,7 +3532,7 @@ Verify the reservation ring index wraps back to zero at the cap.
 reset_dust_tool_contact_state :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L680)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1743)
 
 Clear queued tool contacts and their lifetime diagnostics.
 
@@ -1881,7 +3544,7 @@ Clear queued tool contacts and their lifetime diagnostics.
 reset_particles :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1752)
 
 Reset particle-system runtime counters and mark all particle slots as dead.
 
@@ -1893,7 +3556,7 @@ Reset particle-system runtime counters and mark all particle slots as dead.
 reset_particles_clears_dust_tool_contact_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1171)
 
 Verify reset_particles clears queued contact state and diagnostics.
 
@@ -1905,21 +3568,69 @@ Verify reset_particles clears queued contact state and diagnostics.
 reset_particles_clears_runtime_state_and_marks_all_slots_dead :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L652)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L938)
 
 Verify reset_particles zeroes runtime state and marks every slot dead.
 
-<a id="symbol-odin-odin-src-particles-procedure-sample-triangle-point"></a>
+<a id="symbol-odin-odin-src-particles-procedure-sample-shape-world-polygon-material"></a>
 
-### `sample_triangle_point`
+### `sample_shape_world_polygon_material`
 
 ```odin
-sample_triangle_point :: proc(ps: ^Particle_System, a, b, c: Vector3) -> Vector3 {...}
+sample_shape_world_polygon_material :: proc(ps: ^Particle_System, world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, request: Polygon_Material_Sampling, output: []Polygon_Material_Sample) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1032)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L423)
 
-Sample one random point in a triangle using barycentric folding.
+Copy bounded, area-weighted samples from the owner-matched rendered triangles.
+
+<a id="symbol-odin-odin-src-particles-procedure-sample-shape-world-polygon-material-copies-bounded-targets"></a>
+
+### `sample_shape_world_polygon_material_copies_bounded_targets`
+
+```odin
+sample_shape_world_polygon_material_copies_bounded_targets :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1308)
+
+Verify region targets are bounded value copies rather than draw-cache aliases.
+
+<a id="symbol-odin-odin-src-particles-procedure-sample-shape-world-polygon-material-is-seed-deterministic"></a>
+
+### `sample_shape_world_polygon_material_is_seed_deterministic`
+
+```odin
+sample_shape_world_polygon_material_is_seed_deterministic :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1415)
+
+Verify an identical seed reproduces the same bounded polygon targets.
+
+<a id="symbol-odin-odin-src-particles-procedure-sample-shape-world-polygon-material-respects-density-and-scale"></a>
+
+### `sample_shape_world_polygon_material_respects_density_and_scale`
+
+```odin
+sample_shape_world_polygon_material_respects_density_and_scale :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1365)
+
+Verify requested density and scale control copied region sample counts.
+
+<a id="symbol-odin-odin-src-particles-procedure-sample-triangle-barycentric"></a>
+
+### `sample_triangle_barycentric`
+
+```odin
+sample_triangle_barycentric :: proc(generator: rand.Generator) -> Vector2 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2551)
+
+Sample folded barycentric coordinates for a uniform triangle point.
 
 <a id="symbol-odin-odin-src-particles-procedure-scenario-dust-contact-and-kick-stream-is-deterministic"></a>
 
@@ -1929,7 +3640,7 @@ Sample one random point in a triangle using barycentric folding.
 scenario_dust_contact_and_kick_stream_is_deterministic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L700)
 
 Verify identical emission, contact, and kick streams remain deterministic.
 
@@ -1941,7 +3652,7 @@ Verify identical emission, contact, and kick streams remain deterministic.
 scenario_dust_emission_is_deterministic_and_rng_isolated :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L667)
 
 Verify scenario emission is deterministic without consuming authored RNG state.
 
@@ -1953,7 +3664,7 @@ Verify scenario emission is deterministic without consuming authored RNG state.
 scenario_dust_origin :: proc(request: particlemodel.Scenario_Dust_Emission_Request, index: int, generator: rand.Generator) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2458)
 
 Return one deterministic scenario-request position inside its selected layout.
 
@@ -1965,9 +3676,21 @@ Return one deterministic scenario-request position inside its selected layout.
 seed_shape_world_particle_line :: proc(world: ^shapemodel.Shape_World, visible: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L1206)
 
 Seed one world line with direct endpoint transforms and configurable visibility.
+
+<a id="symbol-odin-odin-src-particles-procedure-set-effects-enabled"></a>
+
+### `set_effects_enabled`
+
+```odin
+set_effects_enabled :: proc(ps: ^Particle_System, enabled: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1777)
+
+Apply display-owned effect policy after workers have joined; keep capacity intent.
 
 <a id="symbol-odin-odin-src-particles-procedure-shape-world-burst-position"></a>
 
@@ -1977,9 +3700,45 @@ Seed one world line with direct endpoint transforms and configurable visibility.
 shape_world_burst_position :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L350)
 
 Resolve one direct world transform position for particle emission.
+
+<a id="symbol-odin-odin-src-particles-procedure-shape-world-cached-filled-circle-draw"></a>
+
+### `shape_world_cached_filled_circle_draw`
+
+```odin
+shape_world_cached_filled_circle_draw :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> (: shapemodel.Shapes_Filled_Circle_Draw, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L626)
+
+Find one generation-matched filled-circle draw for its owning shape.
+
+<a id="symbol-odin-odin-src-particles-procedure-shape-world-cached-polygon-draw"></a>
+
+### `shape_world_cached_polygon_draw`
+
+```odin
+shape_world_cached_polygon_draw :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> (: shapemodel.Shapes_Polygon_Draw, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L371)
+
+Copy one visible polygon draw record matching the current owner incarnation.
+
+<a id="symbol-odin-odin-src-particles-procedure-shape-world-cached-polygon-material"></a>
+
+### `shape_world_cached_polygon_material`
+
+```odin
+shape_world_cached_polygon_material :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> Polygon_Cached_Material {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1239)
+
+Validate one generation-matched polygon draw and its cached triangle range.
 
 <a id="symbol-odin-odin-src-particles-procedure-solve-test-dust-tool-contacts"></a>
 
@@ -1989,31 +3748,19 @@ Resolve one direct world transform position for particle emission.
 solve_test_dust_tool_contacts :: proc(ps: ^particlemodel.Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L388)
 
 Solve queued tool contacts through the grounded vector-field path.
-
-<a id="symbol-odin-odin-src-particles-procedure-spawn-burnout-ember-particle"></a>
-
-### `spawn_burnout_ember_particle`
-
-```odin
-spawn_burnout_ember_particle :: proc(ps: ^Particle_System, tip_x, tip_y, tip_z: f32, tip_color: Color) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L853)
-
-Spawn one burnout-style ember particle near the provided tool-tip position.
 
 <a id="symbol-odin-odin-src-particles-procedure-spawn-dust-particle"></a>
 
 ### `spawn_dust_particle`
 
 ```odin
-spawn_dust_particle :: proc(ps: ^Particle_System, origin: Vector3, col: Color) {...}
+spawn_dust_particle :: proc(ps: ^Particle_System, origin: Vector3, col: Color, authored_ink := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L989)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2505)
 
 Reserve one low-layer slot and initialize a randomized dust particle.
 
@@ -2025,7 +3772,7 @@ Reserve one low-layer slot and initialize a randomized dust particle.
 spawn_dust_particle_index :: proc(ps: ^Particle_System, i: int, origin: Vector3, col: Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2423)
 
 Spawn one low-layer dust particle around an origin with random kick values.
 
@@ -2037,33 +3784,107 @@ Spawn one low-layer dust particle around an origin with random kick values.
 spawn_dust_particle_index_with_generator :: proc(ps: ^Particle_System, i: int, origin: Vector3, col: Color, generator: rand.Generator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L914)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2430)
 
 Initialize one low-layer dust slot using an explicitly owned random generator.
 
-<a id="symbol-odin-odin-src-particles-procedure-spawn-ember-particle"></a>
+<a id="symbol-odin-odin-src-particles-procedure-spawn-trail-leaper"></a>
 
-### `spawn_ember_particle`
-
-```odin
-spawn_ember_particle :: proc(ps: ^Particle_System, tip_x, tip_y, tip_z: f32, tip_color: Color) -> (: Vector3, : bool) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L778)
-
-Spawn one ember particle near the provided tool-tip position.
-
-<a id="symbol-odin-odin-src-particles-procedure-spawn-flicker-particle"></a>
-
-### `spawn_flicker_particle`
+### `spawn_trail_leaper`
 
 ```odin
-spawn_flicker_particle :: proc(ps: ^Particle_System, origin: Vector3, color: Color) {...}
+spawn_trail_leaper :: proc(ps: ^Particle_System, emission: Particle_Emission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2295)
 
-Spawn one high-layer flicker particle at an origin with random drift.
+Spawn one leaper that makes a few low hops off the stroke, or rarely one tall pop.
+
+<a id="symbol-odin-odin-src-particles-procedure-spawn-trail-pigment"></a>
+
+### `spawn_trail_pigment`
+
+```odin
+spawn_trail_pigment :: proc(ps: ^Particle_System, emission: Particle_Emission, hot: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2250)
+
+Spawn one pigment fragment that drops a short way onto the stroke near the tip.
+Hot pigment lands white and cools to the stroke color over a shorter life.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-compose-visual"></a>
+
+### `trail_compose_visual`
+
+```odin
+trail_compose_visual :: proc(particle: Trail_Particle, displacement: Vector3, diameter, white, alpha: f32) -> Trail_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2383)
+
+Compose one trail visual from its ground displacement, white blend, and opacity.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-emission-spawns-pigment-and-white-leapers"></a>
+
+### `trail_emission_spawns_pigment_and_white_leapers`
+
+```odin
+trail_emission_spawns_pigment_and_white_leapers :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L2245)
+
+Trail emission lays pigment on every tick and starts leapers white over the stroke.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-leaper-visual"></a>
+
+### `trail_leaper_visual`
+
+```odin
+trail_leaper_visual :: proc(particle: Trail_Particle, local: f32) -> Trail_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2363)
+
+Hop a leaper off the stroke over decaying arcs, shrinking and cooling to the stroke
+color midway before it lands and fades.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-particle-visual"></a>
+
+### `trail_particle_visual`
+
+```odin
+trail_particle_visual :: proc(ps: ^Particle_System, index: int) -> (visual: Trail_Particle_Visual) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2329)
+
+Resolve one live trail particle's position, tint, and diameter from its age.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-pigment-life-size"></a>
+
+### `trail_pigment_life_size`
+
+```odin
+trail_pigment_life_size :: proc(ps: ^Particle_System, hot: bool) -> (: f32, : f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2283)
+
+Draw one pigment lifetime and size, from the shorter, larger hot ranges if hot.
+
+<a id="symbol-odin-odin-src-particles-procedure-trail-pigment-visual"></a>
+
+### `trail_pigment_visual`
+
+```odin
+trail_pigment_visual :: proc(particle: Trail_Particle, local: f32) -> Trail_Particle_Visual {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2346)
+
+Drop pigment onto the stroke while it grows and cools, then shrink and fade it there.
 
 <a id="symbol-odin-odin-src-particles-procedure-triangle-area-3d"></a>
 
@@ -2073,9 +3894,21 @@ Spawn one high-layer flicker particle at an origin with random drift.
 triangle_area_3d :: proc(a, b, c: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1019)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2538)
 
 Compute unsigned 3D area for one triangle.
+
+<a id="symbol-odin-odin-src-particles-procedure-triangle-barycentric-position"></a>
+
+### `triangle_barycentric_position`
+
+```odin
+triangle_barycentric_position :: proc(a, b, c: Vector3, coordinates: Vector2) -> Vector3 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2564)
+
+Resolve one triangle point from retained barycentric attachment coordinates.
 
 <a id="symbol-odin-odin-src-particles-procedure-trochoid-dust-emission-scales-with-revealed-length"></a>
 
@@ -2085,7 +3918,7 @@ Compute unsigned 3D area for one triangle.
 trochoid_dust_emission_scales_with_revealed_length :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L256)
 
 Verify longer revealed trochoid intervals produce proportionally more hide dust.
 
@@ -2097,7 +3930,7 @@ Verify longer revealed trochoid intervals produce proportionally more hide dust.
 update_and_deposit_low_dust :: proc(ps: ^Particle_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1702)
 
 Integrate, transition, and deposit live low dust in stable slot order.
 
@@ -2109,33 +3942,9 @@ Integrate, transition, and deposit live low dust in stable slot order.
 update_and_deposit_low_dust_matches_sequential_reference :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L878)
 
 Verify the fused low-dust pass matches the former stable three-pass sequence.
-
-<a id="symbol-odin-odin-src-particles-procedure-update-high-flicker-particle-index"></a>
-
-### `update_high_flicker_particle_index`
-
-```odin
-update_high_flicker_particle_index :: proc(ps: ^Particle_System, i: int, dt: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1423)
-
-Scalar update for one high-layer flicker particle (preserves RNG order).
-
-<a id="symbol-odin-odin-src-particles-procedure-update-mid-ember-particles"></a>
-
-### `update_mid_ember_particles`
-
-```odin
-update_mid_ember_particles :: proc(ps: ^Particle_System, dt: f32) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1401)
-
-Batch update for mid-layer ember particles.
 
 <a id="symbol-odin-odin-src-particles-procedure-update-particle-dust-index"></a>
 
@@ -2145,7 +3954,7 @@ Batch update for mid-layer ember particles.
 update_particle_dust_index :: proc(ps: ^Particle_System, i: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L2908)
 
 Update one low-layer dust particle physics, floor bounce, bounds clamp, and size fade.
 
@@ -2157,7 +3966,7 @@ Update one low-layer dust particle physics, floor bounce, bounds clamp, and size
 update_particle_dust_index_keeps_grounded_particle_at_rest :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L615)
 
 Verify gravity does not create a recurring bounce for grounded dust at rest.
 
@@ -2169,21 +3978,9 @@ Verify gravity does not create a recurring bounce for grounded dust at rest.
 update_particle_dust_index_settles_authored_vertical_launch :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L632)
 
 Verify maximum authored vertical launch converges to grounded rest.
-
-<a id="symbol-odin-odin-src-particles-procedure-update-particle-flicker-high-index"></a>
-
-### `update_particle_flicker_high_index`
-
-```odin
-update_particle_flicker_high_index :: proc(ps: ^Particle_System, i: int) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L1438)
-
-Update one high-layer flicker particle position, drift, and lit-frame state.
 
 <a id="symbol-odin-odin-src-particles-procedure-update-particles"></a>
 
@@ -2193,9 +3990,9 @@ Update one high-layer flicker particle position, drift, and lit-frame state.
 update_particles :: proc(ps: ^Particle_System, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L1654)
 
-Advance particle simulation for dust, Ember, and Flicker layers.
+Advance particle simulation for dust and tool-trail layers.
 
 Parameters:
 - ps: Particle system to update.
@@ -2212,7 +4009,7 @@ Returns:
 update_particles_bypasses_legacy_grounded_authorities :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L800)
 
 Verify the production step performs no legacy grounded solver work.
 
@@ -2224,7 +4021,7 @@ Verify the production step performs no legacy grounded solver work.
 update_particles_deposits_landing_momentum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles_test.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L773)
 
 Verify landing momentum enters the vector field before exact assignment.
 
@@ -2238,18 +4035,114 @@ Verify landing momentum enters the vector field before exact assignment.
 Dust_Field_Tool_Impulse_Node :: struct {node: int, delta_x, delta_y, distance_sq: f32, profile: Dust_Field_Impulse_Profile, direction_length: f32, direction: Vector2, directional: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/field.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin#L42)
 
 Scalar input for one weighted dust-field tool impulse.
+
+<a id="symbol-odin-odin-src-particles-struct-Formation-Kind-Policy"></a>
+
+### `Formation_Kind_Policy`
+
+```odin
+Formation_Kind_Policy :: struct {leaper_interval: int, motion_scale: f32, size_scale: f32, fill_start: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L191)
+
+Scale one target kind's shared role lifecycle to its visual budget.
+
+<a id="symbol-odin-odin-src-particles-struct-Formation-Region-Lifecycle"></a>
+
+### `Formation_Region_Lifecycle`
+
+```odin
+Formation_Region_Lifecycle :: struct {role: particlemodel.Formation_Particle_Role, hops: u8, birth, flight, height, size: f32, offset: Vector2}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L208)
+
+Store one sample's resolved role and authored-time lifecycle before slot assignment.
+
+<a id="symbol-odin-odin-src-particles-struct-Formation-Region-Rebuild-Request"></a>
+
+### `Formation_Region_Rebuild_Request`
+
+```odin
+Formation_Region_Rebuild_Request :: struct {entity: shapemodel.Shape_Entity, draw: shapemodel.Shapes_Polygon_Draw, signature: u64, projected_scale: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L222)
+
+Describe one topology replacement without extending authored reveal timing.
+
+<a id="symbol-odin-odin-src-particles-struct-Formation-Region-Role-Profile"></a>
+
+### `Formation_Region_Role_Profile`
+
+```odin
+Formation_Region_Role_Profile :: struct {birth_min, birth_max: f32, flight_min, flight_max: f32, height_min, height_max: f32, reach_min, reach_max: f32, size_min, size_max: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L199)
+
+Bound one role's hashed lifecycle ranges in reveal fractions and normalized world units.
+
+<a id="symbol-odin-odin-src-particles-struct-Formation-Region-Target-Preparation"></a>
+
+### `Formation_Region_Target_Preparation`
+
+```odin
+Formation_Region_Target_Preparation :: struct {draws: [MAX_FORMATION_REVEALS]shapemodel.Shapes_Polygon_Draw, draw_ready: [MAX_FORMATION_REVEALS]bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L216)
+
+Store one display-frame's prepared region draw identities and readiness.
+
+<a id="symbol-odin-odin-src-particles-struct-Hide-Burst-Options"></a>
+
+### `Hide_Burst_Options`
+
+```odin
+Hide_Burst_Options :: struct {kick_dust: bool, projected_scale: f32, opacity: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L274)
+
+Hide_Burst_Options selects dust kicking, projected density scale, and tint opacity.
+
+<a id="symbol-odin-odin-src-particles-struct-Particle-Test-Formation-Setup"></a>
+
+### `Particle_Test_Formation_Setup`
+
+```odin
+Particle_Test_Formation_Setup :: struct {entity: shapemodel.Shape_Entity, count: int, prepared: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin#L21)
+
+Carry one test fixture's target identity and preparation result.
+
+<a id="symbol-odin-odin-src-particles-struct-Polygon-Material-Sampling"></a>
+
+### `Polygon_Material_Sampling`
+
+```odin
+Polygon_Material_Sampling :: struct {projected_scale: f32, density: f32, minimum_count: int, seed: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L266)
+
+Set bounded density, view scale, and deterministic seed for region sampling.
 
 <a id="symbol-odin-odin-src-particles-struct-Shape-World-Burst-Context"></a>
 
 ### `Shape_World_Burst_Context`
 
 ```odin
-Shape_World_Burst_Context :: struct {particles: ^Particle_System, world: ^shapemodel.Shape_World, color: Color}
+Shape_World_Burst_Context :: struct {particles: ^Particle_System, world: ^shapemodel.Shape_World, color: Color, projected_scale: f32, authored_ink: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/particles.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin#L257)
 
-Group one world-backed clear-burst operation and its render color.
+Group one world-backed clear burst and identify whether its dust is authored ink.

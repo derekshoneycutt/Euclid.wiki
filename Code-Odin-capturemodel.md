@@ -2,13 +2,14 @@
 
 # Odin Package `capturemodel`
 
-Source: [`src/view/capture/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model)
+Source: [`src/view/capture/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model)
 
 ## Source Files
 
-- [`src/view/capture/model/framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/framebuffer.odin)
-- [`src/view/capture/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin)
-- [`src/view/capture/model/status.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/status.odin)
+- [`src/view/capture/model/framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/framebuffer.odin)
+- [`src/view/capture/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin)
+- [`src/view/capture/model/png.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin)
+- [`src/view/capture/model/status.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/status.odin)
 
 ## Enums
 
@@ -20,7 +21,7 @@ Source: [`src/view/capture/model`](https://github.com/derekshoneycutt/Euclid/blo
 Gif_Capture_Phase :: enum {Idle, Armed, Recording, Finalizing, Saved, Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L9)
 
 Gif_Capture_Phase tracks display-owned GIF capture policy.
 
@@ -32,9 +33,21 @@ Gif_Capture_Phase tracks display-owned GIF capture policy.
 Gif_Capture_Timing_Mode :: enum u8 {Animation, Recorded}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L19)
 
 Gif_Capture_Timing_Mode selects authored or observed playback timing.
+
+<a id="symbol-odin-odin-src-view-capture-model-enum-Png-Capture-Phase"></a>
+
+### `Png_Capture_Phase`
+
+```odin
+Png_Capture_Phase :: enum {Idle, Pending, Saved, Error}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin#L4)
+
+Png_Capture_Phase describes one bounded, display-owned current-frame request.
 
 ## Procedures
 
@@ -46,9 +59,33 @@ Gif_Capture_Timing_Mode selects authored or observed playback timing.
 gif_capture_bind_operations :: proc(session: ^Gif_Capture_Session, operations: Gif_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L83)
 
 Bind a complete display-owned streaming encoder capability to one portable session.
+
+<a id="symbol-odin-odin-src-view-capture-model-procedure-gif-capture-locks-playback-rate"></a>
+
+### `gif_capture_locks_playback_rate`
+
+```odin
+gif_capture_locks_playback_rate :: proc(phase: Gif_Capture_Phase, save_requested := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L66)
+
+gif_capture_locks_playback_rate includes arming intent before its next fixed step.
+
+<a id="symbol-odin-odin-src-view-capture-model-procedure-gif-capture-playback-rate"></a>
+
+### `gif_capture_playback_rate`
+
+```odin
+gif_capture_playback_rate :: proc(selected: animationmodel.Playback_Rate, phase: Gif_Capture_Phase, save_requested := false) -> animationmodel.Playback_Rate {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L73)
+
+gif_capture_playback_rate overrides effective time without overwriting session intent.
 
 <a id="symbol-odin-odin-src-view-capture-model-procedure-gif-capture-view"></a>
 
@@ -58,9 +95,45 @@ Bind a complete display-owned streaming encoder capability to one portable sessi
 gif_capture_view :: proc(status: ^Gif_Capture_Status) -> Gif_Capture_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/status.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/status.odin#L28)
 
 Copy capture routing facts without borrowing path buffers or mutable policy storage.
+
+<a id="symbol-odin-odin-src-view-capture-model-procedure-png-capture-available"></a>
+
+### `png_capture_available`
+
+```odin
+png_capture_available :: proc(status: ^Png_Capture_Status, gif: Gif_Capture_View) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin#L22)
+
+png_capture_available excludes pending PNG work and all active GIF capture intent.
+
+<a id="symbol-odin-odin-src-view-capture-model-procedure-png-capture-path"></a>
+
+### `png_capture_path`
+
+```odin
+png_capture_path :: proc(status: ^Png_Capture_Status) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin#L39)
+
+png_capture_path borrows the last successful path until its next publication.
+
+<a id="symbol-odin-odin-src-view-capture-model-procedure-png-capture-request"></a>
+
+### `png_capture_request`
+
+```odin
+png_capture_request :: proc(status: ^Png_Capture_Status, gif: Gif_Capture_View) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin#L29)
+
+png_capture_request admits one frame without changing any playback state.
 
 ## Structs
 
@@ -69,10 +142,10 @@ Copy capture routing facts without borrowing path buffers or mutable policy stor
 ### `Framebuffer_Capture_Operations`
 
 ```odin
-Framebuffer_Capture_Operations :: struct {user_data: rawptr, begin: proc(user_data: rawptr) -> bool, allocate: proc(user_data: rawptr, byte_count: int) -> (: []u8, : runtime.Allocator_Error), load: proc(user_data: rawptr) -> Framebuffer_Pixels, unload: proc(user_data: rawptr, capture: ^Framebuffer_Pixels), reset: proc(user_data: rawptr), export: proc(user_data: rawptr, capture: ^Framebuffer_Pixels, path: cstring) -> bool}
+Framebuffer_Capture_Operations :: struct {user_data: rawptr, begin: proc(user_data: rawptr) -> bool, allocate: proc(user_data: rawptr, byte_count: int) -> (: []u8, : runtime.Allocator_Error), load: proc(user_data: rawptr) -> Framebuffer_Pixels, load_world: proc(user_data: rawptr) -> Framebuffer_Pixels, unload: proc(user_data: rawptr, capture: ^Framebuffer_Pixels), reset: proc(user_data: rawptr), export: proc(user_data: rawptr, capture: ^Framebuffer_Pixels, path: cstring) -> bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/framebuffer.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/framebuffer.odin#L6)
 
 Framebuffer_Capture_Operations supplies native calls used by synchronous capture.
 
@@ -84,7 +157,7 @@ Framebuffer_Capture_Operations supplies native calls used by synchronous capture
 Framebuffer_Pixels :: struct {pixels: []u8, width: int, height: int, pitch_bytes: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/framebuffer.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/framebuffer.odin#L19)
 
 Framebuffer_Pixels owns one synchronous top-left RGBA8 image on the display thread.
 
@@ -96,7 +169,7 @@ Framebuffer_Pixels owns one synchronous top-left RGBA8 image on the display thre
 Gif_Capture_Extents :: struct {logical_width: int, logical_height: int, screen_width: int, screen_height: int, render_width: int, render_height: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/framebuffer.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/framebuffer.odin#L27)
 
 Gif_Capture_Extents supplies logical, screen and render dimensions for crop policy.
 
@@ -108,7 +181,7 @@ Gif_Capture_Extents supplies logical, screen and render dimensions for crop poli
 Gif_Capture_Frame :: struct {pixels: []u8, width: int, height: int, pitch_bytes: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L25)
 
 Gif_Capture_Frame borrows one RGBA8 frame until the encoder stages its own copy.
 
@@ -120,7 +193,7 @@ Gif_Capture_Frame borrows one RGBA8 frame until the encoder stages its own copy.
 Gif_Capture_Operations :: struct {user_data: rawptr, begin: proc(user_data: rawptr, width, height: int) -> bool, stage_frame: proc(user_data: rawptr, frame: Gif_Capture_Frame) -> bool, commit_frame: proc(user_data: rawptr, duration_ms: u64) -> bool, close: proc(user_data: rawptr) -> bool, abort: proc(user_data: rawptr), published_path: proc(user_data: rawptr) -> string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L33)
 
 Gif_Capture_Operations supplies display-owned streaming encoder calls to policy.
 
@@ -132,7 +205,7 @@ Gif_Capture_Operations supplies display-owned streaming encoder calls to policy.
 Gif_Capture_Session :: struct {operations: Gif_Capture_Operations, active: bool, source_width: int, source_height: int, output_width: int, output_height: int, started_at: time.Tick, active_downsample_factor: int, active_frame_step: int, active_timing_mode: Gif_Capture_Timing_Mode, staged: bool, staged_fixed_step: u64, staged_at: time.Tick, last_duration_ms: u64, frame_materialization_ms: f64, materialized_frames: u64, recording_presentations: u64, paused_presentations: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/model.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/model.odin#L44)
 
 Gif_Capture_Session combines portable capture policy and encoder operations.
 
@@ -144,7 +217,7 @@ Gif_Capture_Session combines portable capture policy and encoder operations.
 Gif_Capture_Status :: struct {save_gif_requested: bool, gif_downsample_factor: int, gif_frame_step: int, gif_timing_mode: Gif_Capture_Timing_Mode, gif_capture_phase: Gif_Capture_Phase, gif_capture_frame_counter: int, gif_captured_frames: int, gif_status_note: [260]u8, gif_status_note_len: int, last_gif_path: [GIF_PATH_CAPACITY]u8, last_gif_path_len: int, last_gif_path_revision: u64, last_gif_path_truncated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/status.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/status.odin#L4)
 
 Gif_Capture_Status owns display capture intent, policy progress and bounded feedback.
 
@@ -156,6 +229,18 @@ Gif_Capture_Status owns display capture intent, policy progress and bounded feed
 Gif_Capture_View :: struct {phase: Gif_Capture_Phase, requested: bool, path_available: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/model/status.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/status.odin#L21)
 
 Gif_Capture_View is the small immutable capture projection used by UI routing.
+
+<a id="symbol-odin-odin-src-view-capture-model-struct-Png-Capture-Status"></a>
+
+### `Png_Capture_Status`
+
+```odin
+Png_Capture_Status :: struct {phase: Png_Capture_Phase, last_path: [GIF_PATH_CAPACITY]u8, path_len: int, path_revision: u64, width: int, height: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/model/png.odin#L12)
+
+Png_Capture_Status retains the last published path independently of current work.

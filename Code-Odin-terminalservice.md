@@ -2,16 +2,21 @@
 
 # Odin Package `terminalservice`
 
-Source: [`src/view/terminal/service`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service)
+Source: [`src/view/terminal/service`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service)
 
 ## Source Files
 
-- [`src/view/terminal/service/shell_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin)
-- [`src/view/terminal/service/terminal_graphics_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin)
-- [`src/view/terminal/service/terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin)
-- [`src/view/terminal/service/terminal_service_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin)
-- [`src/view/terminal/service/terminal_ticks.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin)
-- [`src/view/terminal/service/terminal_ticks_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks_test.odin)
+- [`src/view/terminal/service/shell_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin)
+- [`src/view/terminal/service/terminal_graphics_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin)
+- [`src/view/terminal/service/terminal_highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin)
+- [`src/view/terminal/service/terminal_highlighting_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin)
+- [`src/view/terminal/service/terminal_history_explorer.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin)
+- [`src/view/terminal/service/terminal_interactive.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive.odin)
+- [`src/view/terminal/service/terminal_interactive_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive_test.odin)
+- [`src/view/terminal/service/terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin)
+- [`src/view/terminal/service/terminal_service_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin)
+- [`src/view/terminal/service/terminal_ticks.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin)
+- [`src/view/terminal/service/terminal_ticks_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks_test.odin)
 
 ## Procedures
 
@@ -23,7 +28,7 @@ Source: [`src/view/terminal/service`](https://github.com/derekshoneycutt/Euclid/
 shell_service_apply_update :: proc(state: ^core.Euclid_General_State, update: ^termsession.Terminal_Session_Update, runtime: ^input.Input_Runtime = nil) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L101)
 
 Apply bounded shell output and completion from ordinary or closing service work.
 
@@ -35,7 +40,7 @@ Apply bounded shell output and completion from ordinary or closing service work.
 shell_service_begin_generation :: proc(state: ^core.Euclid_General_State, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L55)
 
 Rebind foreground operation identity to one Terminal animation generation.
 
@@ -47,7 +52,7 @@ Rebind foreground operation identity to one Terminal animation generation.
 shell_service_begin_plan :: proc(state: ^core.Euclid_General_State, plan: termsession.Process_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L206)
 
 Admit one frozen process plan and retain its native operation identity.
 
@@ -59,7 +64,7 @@ Admit one frozen process plan and retain its native operation identity.
 shell_service_close_until_settled :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L152)
 
 Finish or transfer an active shell before releasing its application-lived owner.
 
@@ -71,7 +76,7 @@ Finish or transfer an active shell before releasing its application-lived owner.
 shell_service_environment :: proc(state: ^core.Euclid_General_State) -> (: [3]termsession.Environment_Change, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L175)
 
 Build terminal environment changes for one native child.
 
@@ -83,7 +88,7 @@ Build terminal environment changes for one native child.
 shell_service_fail :: proc(state: ^core.Euclid_General_State, message: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L167)
 
 Append a shell failure and restore the editable prompt.
 
@@ -95,7 +100,7 @@ Append a shell failure and restore the editable prompt.
 shell_service_input :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime, frame: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L275)
 
 Encode and deliver one resolved input frame to the active native operation.
 
@@ -107,7 +112,7 @@ Encode and deliver one resolved input frame to the active native operation.
 shell_service_maintenance :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L134)
 
 Advance transferred cleanup and one in-progress bounded close without blocking.
 
@@ -119,7 +124,7 @@ Advance transferred cleanup and one in-progress bounded close without blocking.
 shell_service_resize :: proc(state: ^core.Euclid_General_State, change: terminalview.Terminal_Geometry_Change) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L260)
 
 Publish newer Terminal geometry to the active native operation.
 
@@ -131,7 +136,7 @@ Publish newer Terminal geometry to the active native operation.
 shell_service_resolve_terminfo_directory :: proc(directory: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L16)
 
 Resolve packaged terminfo, falling back to the source tree for development tests.
 
@@ -143,7 +148,7 @@ Resolve packaged terminfo, falling back to the source tree for development tests
 shell_service_runtime_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L90)
 
 Tear down any foreground process before releasing its native backend.
 
@@ -155,7 +160,7 @@ Tear down any foreground process before releasing its native backend.
 shell_service_runtime_init :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L31)
 
 Initialize the display-owned native shell backend and immutable launch context.
 
@@ -167,7 +172,7 @@ Initialize the display-owned native shell backend and immutable launch context.
 shell_service_store_paths :: proc(state: ^core.Euclid_General_State, directory, terminfo: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L73)
 
 Capture the bounded shell cwd and optional packaged terminfo directory.
 
@@ -179,7 +184,7 @@ Capture the bounded shell cwd and optional packaged terminfo directory.
 shell_service_submit :: proc(state: ^core.Euclid_General_State, source: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L228)
 
 Parse and launch one literal shell-mode submission through the native PTY backend.
 
@@ -191,7 +196,7 @@ Parse and launch one literal shell-mode submission through the native PTY backen
 shell_service_update :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime = nil, frame: input.Input_Frame = {}, geometry_change: terminalview.Terminal_Geometry_Change = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/shell_service.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/shell_service.odin#L308)
 
 Drain one native PTY update, forward input, and reconcile final completion.
 
@@ -203,7 +208,7 @@ Drain one native PTY update, forward input, and reconcile final completion.
 terminal_animation_selected :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L28)
 
 Return whether the special Terminal animation owns the committed animation generation.
 
@@ -215,7 +220,7 @@ Return whether the special Terminal animation owns the committed animation gener
 terminal_graphics_bind_generation :: proc(state: ^core.Euclid_General_State, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L59)
 
 Bind one fresh Terminal generation to its parser and attachment store.
 
@@ -227,7 +232,7 @@ Bind one fresh Terminal generation to its parser and attachment store.
 terminal_graphics_bind_native :: proc(state: ^core.Euclid_General_State, platform: ^native.Sdl_Platform, runtime: ^native.Sdl_Draw_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L37)
 
 terminal_graphics_bind_native supplies live SDL texture ownership capabilities.
 
@@ -239,7 +244,7 @@ terminal_graphics_bind_native supplies live SDL texture ownership capabilities.
 terminal_graphics_release_callback :: proc(user_data: rawptr, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L10)
 
 Unbind one Terminal generation through the opaque core lifecycle capability.
 
@@ -251,7 +256,7 @@ Unbind one Terminal generation through the opaque core lifecycle capability.
 terminal_graphics_runtime_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L92)
 
 Stop and release the reusable graphics service before its taskpool owner.
 
@@ -263,7 +268,7 @@ Stop and release the reusable graphics service before its taskpool owner.
 terminal_graphics_runtime_init :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L22)
 
 Allocate the reusable display-owned graphics service.
 
@@ -275,7 +280,7 @@ Allocate the reusable display-owned graphics service.
 terminal_graphics_set_draw_encoder :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L49)
 
 terminal_graphics_set_draw_encoder lends the active frame encoder to raster draws.
 
@@ -287,7 +292,7 @@ terminal_graphics_set_draw_encoder lends the active frame encoder to raster draw
 terminal_graphics_shutdown_callback :: proc(user_data: rawptr, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L16)
 
 Permanently stop terminal graphics through the opaque core lifecycle capability.
 
@@ -299,9 +304,177 @@ Permanently stop terminal graphics through the opaque core lifecycle capability.
 terminal_graphics_update :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_graphics_service.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_graphics_service.odin#L81)
 
 Advance terminal graphics preparation, publication, and playback once per frame.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-highlight-dispatch"></a>
+
+### `terminal_highlight_dispatch`
+
+```odin
+terminal_highlight_dispatch :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin#L15)
+
+Route borrowed outcomes through display validation before bridge storage is returned.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-highlight-record-outcome"></a>
+
+### `terminal_highlight_record_outcome`
+
+```odin
+terminal_highlight_record_outcome :: proc(state: ^core.Euclid_General_State, identity: protocol.Highlight_Identity, kind: trace.Kind, flags: trace.Flags, payload: trace.Event_Payload) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin#L141)
+
+Record display-owned outcomes without source bytes or borrowed transport storage.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-highlight-record-result"></a>
+
+### `terminal_highlight_record_result`
+
+```odin
+terminal_highlight_record_result :: proc(state: ^core.Euclid_General_State, result: protocol.Highlight_Result, accepted, stale: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin#L118)
+
+Distinguish exact accepted source from stale replies and malformed current publications.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-highlight-schedule-source-read"></a>
+
+### `terminal_highlight_schedule_source_read`
+
+```odin
+terminal_highlight_schedule_source_read :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin#L78)
+
+Queue one speculative keyed source lookup after interactive recall admission.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-highlight-service-update"></a>
+
+### `terminal_highlight_service_update`
+
+```odin
+terminal_highlight_service_update :: proc(state: ^core.Euclid_General_State, prepared: uiterminal.Terminal_Prepared_Frame, now: f64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting.odin#L46)
+
+Issue at most one bounded snapshot per visible frame, prioritizing debounced live text.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-interactive-test-publishes-environment"></a>
+
+### `terminal_interactive_test_publishes_environment`
+
+```odin
+terminal_interactive_test_publishes_environment :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive_test.odin#L95)
+
+Publish accepted geometry/capabilities until their exact observations return.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-interactive-test-retains-input-under-pressure"></a>
+
+### `terminal_interactive_test_retains_input_under_pressure`
+
+```odin
+terminal_interactive_test_retains_input_under_pressure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive_test.odin#L58)
+
+Backpressure never consumes bytes before the fixed ingress accepts the packet.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-interactive-test-routes-and-releases-input"></a>
+
+### `terminal_interactive_test_routes_and_releases_input`
+
+```odin
+terminal_interactive_test_routes_and_releases_input :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive_test.odin#L14)
+
+Keys use the existing encoder and fixed ingress without touching the prompt editor.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-accept-explorer-candidate"></a>
+
+### `terminal_service_accept_explorer_candidate`
+
+```odin
+terminal_service_accept_explorer_candidate :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L84)
+
+Accept only a ready current preview and preserve capacity failures for status display.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-activate-uri"></a>
+
+### `terminal_service_activate_uri`
+
+```odin
+terminal_service_activate_uri :: proc(user_data: rawptr, uri: cstring) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L296)
+
+Route validated internal exercise targets separately from operating-system URLs.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-history-boundary"></a>
+
+### `terminal_service_apply_history_boundary`
+
+```odin
+terminal_service_apply_history_boundary :: proc(term: ^viewterminalmodel.Terminal_State, kind: historyruntime.History_Read_Kind) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L616)
+
+Restore the saved draft only when Down reaches the history tail.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-history-record"></a>
+
+### `terminal_service_apply_history_record`
+
+```odin
+terminal_service_apply_history_record :: proc(term: ^viewterminalmodel.Terminal_State, completion: historyruntime.History_Read_Completion) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L595)
+
+Atomically replace the editor source and prompt mode after a bounded read succeeds.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-insert-result"></a>
+
+### `terminal_service_apply_insert_result`
+
+```odin
+terminal_service_apply_insert_result :: proc(term: ^viewterminalmodel.Terminal_State, history: ^historyruntime.History_Runtime, mutation: historyruntime.History_Mutation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L441)
+
+Apply a joined insert result and retire any source that was not retained.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-navigation-read"></a>
+
+### `terminal_service_apply_navigation_read`
+
+```odin
+terminal_service_apply_navigation_read :: proc(term: ^viewterminalmodel.Terminal_State, completion: historyruntime.History_Read_Completion, consumed: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L525)
+
+Apply a joined navigation read only to the matching pending editor operation.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-submission"></a>
 
@@ -311,9 +484,129 @@ Advance terminal graphics preparation, publication, and playback once per frame.
 terminal_service_apply_submission :: proc(state: ^core.Euclid_General_State, submission: terminalview.Terminal_Submission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L314)
 
 Update the selected fixed-panel Terminal before simulation preparation.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-apply-update-result"></a>
+
+### `terminal_service_apply_update_result`
+
+```odin
+terminal_service_apply_update_result :: proc(term: ^viewterminalmodel.Terminal_State, history: ^historyruntime.History_Runtime, mutation: historyruntime.History_Mutation) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L464)
+
+Apply a joined continuation result without retaining a failed newer revision.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-begin-history-query"></a>
+
+### `terminal_service_begin_history_query`
+
+```odin
+terminal_service_begin_history_query :: proc(state: ^core.Euclid_General_State, opening_generation: u64, query_generation: u64) -> (: historyruntime.History_Explorer_Identity, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L251)
+
+Capture the display query lifecycle; ready-prompt opening policy belongs to input.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-completion-retries-drain-pressure"></a>
+
+### `terminal_service_completion_retries_drain_pressure`
+
+```odin
+terminal_service_completion_retries_drain_pressure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L728)
+
+Completion retries borrow existing source storage and keep the original request identity.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-explorer-completions"></a>
+
+### `terminal_service_consume_explorer_completions`
+
+```odin
+terminal_service_consume_explorer_completions :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L104)
+
+Consume independent mailboxes into generation-owned page and exact-source buffers.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-highlight-source"></a>
+
+### `terminal_service_consume_highlight_source`
+
+```odin
+terminal_service_consume_highlight_source :: proc(term: ^viewterminalmodel.Terminal_State, completion: historyruntime.History_Read_Completion, consumed: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L567)
+
+Publish speculative source only when the fetched database revision matches its request.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-history-preview"></a>
+
+### `terminal_service_consume_history_preview`
+
+```odin
+terminal_service_consume_history_preview :: proc(state: ^core.Euclid_General_State, destination: []u8) -> (: historyruntime.History_Preview_Completion, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L302)
+
+Copy a complete preview to its caller, keeping it distinct from recalled source.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-history-read"></a>
+
+### `terminal_service_consume_history_read`
+
+```odin
+terminal_service_consume_history_read :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L486)
+
+Consume one joined recall result and apply it only to its captured editor epoch.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-history-search"></a>
+
+### `terminal_service_consume_history_search`
+
+```odin
+terminal_service_consume_history_search :: proc(state: ^core.Euclid_General_State, rows: []termhiststore.History_Candidate_Summary, summaries: []u8) -> (: historyruntime.History_Search_Completion, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L289)
+
+Copy search output into display-owner storage, never the hidden ordinary editor.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-consume-history-write"></a>
+
+### `terminal_service_consume_history_write`
+
+```odin
+terminal_service_consume_history_write :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L422)
+
+Publish joined write revision outcomes to the currently attached Terminal.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-deliver-interactive-input"></a>
+
+### `terminal_service_deliver_interactive_input`
+
+```odin
+terminal_service_deliver_interactive_input :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive.odin#L34)
+
+Preserve queued bytes under pressure, bound to one evaluation and Terminal generation.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-dispatch-completion"></a>
 
@@ -323,7 +616,7 @@ Update the selected fixed-panel Terminal before simulation preparation.
 terminal_service_dispatch_completion :: proc(state: ^core.Euclid_General_State, result: protocol.Evaluation_Completed) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L139)
 
 Complete only the evaluation owned by the current Terminal generation.
 
@@ -335,7 +628,7 @@ Complete only the evaluation owned by the current Terminal generation.
 terminal_service_dispatch_completion_result :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L172)
 
 Dispatch one borrowed completion value on the display thread.
 
@@ -347,7 +640,7 @@ Dispatch one borrowed completion value on the display thread.
 terminal_service_dispatch_egress :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L284)
 
 Dispatch one borrowed terminal egress value through its display-owned message family.
 
@@ -359,7 +652,7 @@ Dispatch one borrowed terminal egress value through its display-owned message fa
 terminal_service_dispatch_evaluation :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L152)
 
 Dispatch one borrowed evaluation lifecycle value on the display thread.
 
@@ -371,7 +664,7 @@ Dispatch one borrowed evaluation lifecycle value on the display thread.
 terminal_service_dispatch_input :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L211)
 
 Dispatch one borrowed interactive-input lease value on the display thread.
 
@@ -383,7 +676,7 @@ Dispatch one borrowed interactive-input lease value on the display thread.
 terminal_service_dispatch_observation :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L254)
 
 Dispatch one borrowed Terminal observation or lifecycle value on the display thread.
 
@@ -395,7 +688,7 @@ Dispatch one borrowed Terminal observation or lifecycle value on the display thr
 terminal_service_dispatch_output :: proc(state: ^core.Euclid_General_State, output: protocol.Terminal_Output_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L122)
 
 Apply one ordered evaluation output batch to the current display-owned Terminal.
 
@@ -407,9 +700,57 @@ Apply one ordered evaluation output batch to the current display-owned Terminal.
 terminal_service_enter :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L37)
 
 Initialize a fresh Terminal and request its matching Julia session generation.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-evaluation-retries-drain-pressure"></a>
+
+### `terminal_service_evaluation_retries_drain_pressure`
+
+```odin
+terminal_service_evaluation_retries_drain_pressure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L698)
+
+Temporary inbox draining retains the exact evaluation until admission reopens.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-explorer-is-active"></a>
+
+### `terminal_service_explorer_is_active`
+
+```odin
+terminal_service_explorer_is_active :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L61)
+
+Retire a requested close before accepting additional transport results.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-explorer-ready"></a>
+
+### `terminal_service_explorer_ready`
+
+```odin
+terminal_service_explorer_ready :: proc(term: ^terminalviewmodel.Terminal_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L74)
+
+Require the ready prompt and exclusive local input ownership throughout exploration.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-fail-history-navigation"></a>
+
+### `terminal_service_fail_history_navigation`
+
+```odin
+terminal_service_fail_history_navigation :: proc(term: ^viewterminalmodel.Terminal_State, reason: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L634)
+
+Report a failed recall without changing its source, mode, or stable anchor.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-generation-matches"></a>
 
@@ -419,21 +760,213 @@ Initialize a fresh Terminal and request its matching Julia session generation.
 terminal_service_generation_matches :: proc(state: ^core.Euclid_General_State, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L115)
 
 Return whether one result belongs to the active Terminal animation generation.
 
-<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-open-uri"></a>
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-highlight-retries-drain-pressure"></a>
 
-### `terminal_service_open_uri`
+### `terminal_service_highlight_retries_drain_pressure`
 
 ```odin
-terminal_service_open_uri :: proc(_: rawptr, uri: cstring) -> bool {...}
+terminal_service_highlight_retries_drain_pressure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L89)
 
-Open one terminal hyperlink after its URI passed terminal validation.
+Temporary drain pressure reschedules the existing highlight snapshot instead of failing it.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-history-read-destination"></a>
+
+### `terminal_service_history_read_destination`
+
+```odin
+terminal_service_history_read_destination :: proc(term: ^viewterminalmodel.Terminal_State, request: historyruntime.History_Read_Request) -> []u8 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L511)
+
+Select the owner-bounded destination for one interactive or speculative read.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-history-read-request"></a>
+
+### `terminal_service_history_read_request`
+
+```odin
+terminal_service_history_read_request :: proc(term: ^viewterminalmodel.Terminal_State, history: ^historyruntime.History_Runtime) -> historyruntime.History_Read_Request {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L697)
+
+Materialize the oldest direction as a generation- and epoch-correlated store request.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-history-source-has-content"></a>
+
+### `terminal_service_history_source_has_content`
+
+```odin
+terminal_service_history_source_has_content :: proc(source: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L358)
+
+Reject standalone blank input while preserving blank continuation lines.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-interactive-input"></a>
+
+### `terminal_service_interactive_input`
+
+```odin
+terminal_service_interactive_input :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime, frame: input.Input_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive.odin#L54)
+
+Route ordinary encoded terminal keys exclusively to the current Julia input lease.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-notify-persistence-failure"></a>
+
+### `terminal_service_notify_persistence_failure`
+
+```odin
+terminal_service_notify_persistence_failure :: proc(term: ^viewterminalmodel.Terminal_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L556)
+
+Make optional durable-storage failures visible without changing evaluation outcome.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-pop-history-intent"></a>
+
+### `terminal_service_pop_history_intent`
+
+```odin
+terminal_service_pop_history_intent :: proc(term: ^viewterminalmodel.Terminal_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L653)
+
+Remove the completed direction while preserving later ordered navigation intent.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-publish-evaluation"></a>
+
+### `terminal_service_publish_evaluation`
+
+```odin
+terminal_service_publish_evaluation :: proc(state: ^core.Euclid_General_State) -> bridgemodel.Communication_Send_Outcome {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L95)
+
+Retry the existing retained evaluation snapshot without allocating another request.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-publish-interactive-environment"></a>
+
+### `terminal_service_publish_interactive_environment`
+
+```odin
+terminal_service_publish_interactive_environment :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_interactive.odin#L11)
+
+Retry the latest owner-accepted Terminal snapshots until Julia acknowledges them.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-record-continuation"></a>
+
+### `terminal_service_record_continuation`
+
+```odin
+terminal_service_record_continuation :: proc(state: ^core.Euclid_General_State, submission: terminalview.Terminal_Submission) -> historyruntime.History_Runtime_Enqueue_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L370)
+
+Record one continuation against its exact provisional identity and desired revision.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-record-history"></a>
+
+### `terminal_service_record_history`
+
+```odin
+terminal_service_record_history :: proc(state: ^core.Euclid_General_State, submission: terminalview.Terminal_Submission) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L331)
+
+Admit one bounded history mutation without making recording a submission prerequisite.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-record-new-submission"></a>
+
+### `terminal_service_record_new_submission`
+
+```odin
+terminal_service_record_new_submission :: proc(state: ^core.Euclid_General_State, submission: terminalview.Terminal_Submission) -> historyruntime.History_Runtime_Enqueue_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L396)
+
+Assign a fresh launch identity and queue the first immutable source revision.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-report-history-unavailable"></a>
+
+### `terminal_service_report_history_unavailable`
+
+```odin
+terminal_service_report_history_unavailable :: proc(term: ^viewterminalmodel.Terminal_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L641)
+
+Notify once when the retained-history store cannot support Terminal recall.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-request-explorer-preview"></a>
+
+### `terminal_service_request_explorer_preview`
+
+```odin
+terminal_service_request_explorer_preview :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L194)
+
+Fetch the exact source only for the currently selected scope-qualified candidate.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-request-explorer-search"></a>
+
+### `terminal_service_request_explorer_search`
+
+```odin
+terminal_service_request_explorer_search :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L160)
+
+Submit one chronological matching page and retain visible admission failures.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-request-history-preview"></a>
+
+### `terminal_service_request_history_preview`
+
+```odin
+terminal_service_request_history_preview :: proc(state: ^core.Euclid_General_State, request: historyruntime.History_Preview_Request) -> historyruntime.History_Runtime_Enqueue_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L277)
+
+Queue exact candidate source without applying ordinary recall or submitting it.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-request-history-search"></a>
+
+### `terminal_service_request_history_search`
+
+```odin
+terminal_service_request_history_search :: proc(state: ^core.Euclid_General_State, request: historyruntime.History_Search_Request) -> historyruntime.History_Runtime_Enqueue_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L265)
+
+Queue an immutable search without routing it through editor navigation.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-request-session"></a>
 
@@ -443,9 +976,33 @@ Open one terminal hyperlink after its URI passed terminal validation.
 terminal_service_request_session :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L68)
 
 Retry a generation start request after bounded transport pressure.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-retire-history-explorer"></a>
+
+### `terminal_service_retire_history_explorer`
+
+```odin
+terminal_service_retire_history_explorer :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L12)
+
+Close transient state and retire transport when Terminal loses visibility or generation.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-retry-requests"></a>
+
+### `terminal_service_retry_requests`
+
+```odin
+terminal_service_retry_requests :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L760)
+
+Retry domain-owned request snapshots after the Julia inbox reopens admission.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-routed-frame"></a>
 
@@ -455,9 +1012,21 @@ Retry a generation start request after bounded transport pressure.
 terminal_service_routed_frame :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L777)
 
 Add UI-owned effective focus to a frame copy routed to Terminal consumers.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-schedule-history-read"></a>
+
+### `terminal_service_schedule_history_read`
+
+```odin
+terminal_service_schedule_history_read :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L666)
+
+Submit the oldest queued recall intent with its stable anchor and editor epoch.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-send-completion"></a>
 
@@ -467,7 +1036,7 @@ Add UI-owned effective focus to a frame copy routed to Terminal consumers.
 terminal_service_send_completion :: proc(state: ^core.Euclid_General_State, completion: terminalview.Terminal_Completion_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L732)
 
 Send one correlated completion snapshot through the Julia-host ingress link.
 
@@ -479,9 +1048,33 @@ Send one correlated completion snapshot through the Julia-host ingress link.
 terminal_service_session_ready :: proc(state: ^core.Euclid_General_State, ready: protocol.Terminal_Session_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L232)
 
 Dispatch one borrowed Terminal observation or lifecycle value on the display thread.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-set-explorer-admission-failure"></a>
+
+### `terminal_service_set_explorer_admission_failure`
+
+```odin
+terminal_service_set_explorer_admission_failure :: proc(explorer: ^terminalviewmodel.History_Explorer_State, operation: string, outcome: historyruntime.History_Runtime_Enqueue_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L232)
+
+Preserve typed failure states for bounded request-admission errors.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-start-explorer-query"></a>
+
+### `terminal_service_start_explorer_query`
+
+```odin
+terminal_service_start_explorer_query :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L128)
+
+Establish the current generation/query identity before search admission.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-submit-evaluation"></a>
 
@@ -491,7 +1084,7 @@ Dispatch one borrowed Terminal observation or lifecycle value on the display thr
 terminal_service_submit_evaluation :: proc(state: ^core.Euclid_General_State, text: string, mode: protocol.Evaluation_Mode = .Normal) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L81)
 
 Submit one correlated evaluation through the display-owned Julia ingress link.
 
@@ -503,9 +1096,21 @@ Submit one correlated evaluation through the display-owned Julia ingress link.
 terminal_service_test_command_frame :: proc(storage: []input.Input_Event, command: string) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L483)
 
 Build one ordered text-and-Enter frame for a running terminal process.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-common-prefix-tab"></a>
+
+### `terminal_service_test_common_prefix_tab`
+
+```odin
+terminal_service_test_common_prefix_tab :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L865)
+
+Background common prefixes remain previews; explicit Tab commits the same result once.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-completion-candidate-freshness"></a>
 
@@ -515,9 +1120,21 @@ Build one ordered text-and-Enter frame for a running terminal process.
 terminal_service_test_completion_candidate_freshness :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L830)
 
 Verify only a current ambiguous completion may append its candidate table.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-completion-failures"></a>
+
+### `terminal_service_test_completion_failures`
+
+```odin
+terminal_service_test_completion_failures :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L942)
+
+Matching provider and ingress failures retire visibly without changing the draft.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-contains"></a>
 
@@ -527,7 +1144,7 @@ Verify only a current ambiguous completion may append its candidate table.
 terminal_service_test_contains :: proc(state: ^core.Euclid_General_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L458)
 
 Report whether any retained terminal output row contains the requested text.
 
@@ -539,7 +1156,7 @@ Report whether any retained terminal output row contains the requested text.
 terminal_service_test_dispatch_egress :: proc(t: ^testing.T, state: ^core.Euclid_General_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L92)
 
 Drain borrowed terminal messages through the display-owned dispatcher.
 
@@ -551,7 +1168,7 @@ Drain borrowed terminal messages through the display-owned dispatcher.
 terminal_service_test_dispatches_fixed_response_families :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L1006)
 
 Verify display dispatch accepts current fixed responses and rejects stale families.
 
@@ -563,9 +1180,45 @@ Verify display dispatch accepts current fixed responses and rejects stale famili
 terminal_service_test_entry_waits_for_julia_session :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L601)
 
 Verify Terminal entry requests Julia ownership before publishing its ready banner.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-expect-builtin-link-intent"></a>
+
+### `terminal_service_test_expect_builtin_link_intent`
+
+```odin
+terminal_service_test_expect_builtin_link_intent :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L99)
+
+Consume and validate one built-in alias-resolution request from the link owner.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-expect-internal-link-no-submission"></a>
+
+### `terminal_service_test_expect_internal_link_no_submission`
+
+```odin
+terminal_service_test_expect_internal_link_no_submission :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L115)
+
+Verify internal activation did not create an editor, evaluation, or history entry.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-explicit-completion-stale"></a>
+
+### `terminal_service_test_explicit_completion_stale`
+
+```odin
+terminal_service_test_explicit_completion_stale :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L907)
+
+Late explicit results and failures cannot change a newer draft or request.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-generation-reentry-is-pristine"></a>
 
@@ -575,7 +1228,7 @@ Verify Terminal entry requests Julia ownership before publishing its ready banne
 terminal_service_test_generation_reentry_is_pristine :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L633)
 
 Verify animation reset retirement permits pristine entry in the next generation.
 
@@ -587,9 +1240,261 @@ Verify animation reset retirement permits pristine entry in the next generation.
 terminal_service_test_hidden_view_preserves_session_and_output :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L549)
 
 Verify a hidden selected Terminal drains PTY output without resetting its generation.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-failure-preserves-presentation"></a>
+
+### `terminal_service_test_highlight_failure_preserves_presentation`
+
+```odin
+terminal_service_test_highlight_failure_preserves_presentation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L18)
+
+Transport admission failure records an outcome without dropping safe prompt decoration.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-history-during-evaluation"></a>
+
+### `terminal_service_test_highlight_history_during_evaluation`
+
+```odin
+terminal_service_test_highlight_history_during_evaluation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L131)
+
+Visible history is issued even while evaluation hides the live editor.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-outcome"></a>
+
+### `terminal_service_test_highlight_outcome`
+
+```odin
+terminal_service_test_highlight_outcome :: proc(t: ^testing.T, event: trace.Event, outcome: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L279)
+
+Check exact outcome kind and flags so rejection cannot masquerade as accepted source.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-outcome-evidence"></a>
+
+### `terminal_service_test_highlight_outcome_evidence`
+
+```odin
+terminal_service_test_highlight_outcome_evidence :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L243)
+
+Stale, malformed, and failed replies remain distinct from publication in typed evidence.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-publication"></a>
+
+### `terminal_service_test_highlight_publication`
+
+```odin
+terminal_service_test_highlight_publication :: proc(t: ^testing.T, event: trace.Event, identity: protocol.Highlight_Identity) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L119)
+
+Accepted evidence retains the request identity and complete UTF-8 coverage counters.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-source-read-publication"></a>
+
+### `terminal_service_test_highlight_source_read_publication`
+
+```odin
+terminal_service_test_highlight_source_read_publication :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L176)
+
+Joined speculative history reads copy source into the exact revision cache slot.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-highlight-transport-publication"></a>
+
+### `terminal_service_test_highlight_transport_publication`
+
+```odin
+terminal_service_test_highlight_transport_publication :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L50)
+
+Round-trip inbox envelopes and recycle them before reading retained runs.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-apply-and-restore"></a>
+
+### `terminal_service_test_history_apply_and_restore`
+
+```odin
+terminal_service_test_history_apply_and_restore :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L326)
+
+Apply a current result, then restore source, selection, preferred column, and mode.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-browse-newer"></a>
+
+### `terminal_service_test_history_browse_newer`
+
+```odin
+terminal_service_test_history_browse_newer :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L382)
+
+Verify Down returns through newer records and restores the original draft at the tail.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-browse-older"></a>
+
+### `terminal_service_test_history_browse_older`
+
+```odin
+terminal_service_test_history_browse_older :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L345)
+
+Verify Up traverses older records and clamps at the oldest without wrapping.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-failure-does-not-block-evaluation"></a>
+
+### `terminal_service_test_history_failure_does_not_block_evaluation`
+
+```odin
+terminal_service_test_history_failure_does_not_block_evaluation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L757)
+
+Verify history admission failure cannot block or duplicate evaluation acceptance.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-mutations-keep-submission-identity"></a>
+
+### `terminal_service_test_history_mutations_keep_submission_identity`
+
+```odin
+terminal_service_test_history_mutations_keep_submission_identity :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L202)
+
+Verify recording IDs and revision dependencies survive a pending TEMP initialization.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-recall-validates-and-restores-draft"></a>
+
+### `terminal_service_test_history_recall_validates_and_restores_draft`
+
+```odin
+terminal_service_test_history_recall_validates_and_restores_draft :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L237)
+
+Verify delayed recall applies source/mode atomically and Down restores the full draft.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-reject-stale-edit"></a>
+
+### `terminal_service_test_history_reject_stale_edit`
+
+```odin
+terminal_service_test_history_reject_stale_edit :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L295)
+
+Reject a delayed result after editing and retain the new source and prompt mode.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-release-and-complete"></a>
+
+### `terminal_service_test_history_release_and_complete`
+
+```odin
+terminal_service_test_history_release_and_complete :: proc(t: ^testing.T, state: ^core.Euclid_General_State, request: historyruntime.History_Read_Request, key: input.Input_Key, result: Terminal_Service_Test_History_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L408)
+
+Deliver a navigation key's release before its asynchronous read completion.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-request"></a>
+
+### `terminal_service_test_history_request`
+
+```odin
+terminal_service_test_history_request :: proc(t: ^testing.T, state: ^core.Euclid_General_State, key: input.Input_Key, kind: historyruntime.History_Read_Kind, anchor: u64) -> historyruntime.History_Read_Request {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L420)
+
+Issue one key and return the queued request with its expected stable anchor.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-result"></a>
+
+### `terminal_service_test_history_result`
+
+```odin
+terminal_service_test_history_result :: proc(state: ^core.Euclid_General_State, request: historyruntime.History_Read_Request, result: Terminal_Service_Test_History_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L438)
+
+Publish one synthetic joined history result through the runtime-owned result slot.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-history-skips-empty-standalone-input"></a>
+
+### `terminal_service_test_history_skips_empty_standalone_input`
+
+```odin
+terminal_service_test_history_skips_empty_standalone_input :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L37)
+
+Do not retain standalone whitespace submissions or discard blank continuations.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-internal-exercise-link-routes-by-namespace"></a>
+
+### `terminal_service_test_internal_exercise_link_routes_by_namespace`
+
+```odin
+terminal_service_test_internal_exercise_link_routes_by_namespace :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L127)
+
+Route internal OSC 8 targets without submitting Terminal input or history.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-old-history-failure-invalidates-revision"></a>
+
+### `terminal_service_test_old_history_failure_invalidates_revision`
+
+```odin
+terminal_service_test_old_history_failure_invalidates_revision :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L798)
+
+A failed continuation revision invalidates anchors after a newer submit is active.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-persistent-history-recall-restores-mode"></a>
+
+### `terminal_service_test_persistent_history_recall_restores_mode`
+
+```odin
+terminal_service_test_persistent_history_recall_restores_mode :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L254)
+
+Restore the mode and cursor when recalling a durable-only history record.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-real-pty-lifecycle"></a>
 
@@ -599,7 +1504,7 @@ Verify a hidden selected Terminal drains PTY output without resetting its genera
 terminal_service_test_real_pty_lifecycle :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L506)
 
 Verify literal shell submissions use a real PTY and can launch repeatedly.
 
@@ -611,7 +1516,7 @@ Verify literal shell submissions use a real PTY and can launch repeatedly.
 terminal_service_test_rejects_stale_generation_egress :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L974)
 
 Verify late terminal egress cannot mutate a replacement animation generation.
 
@@ -620,10 +1525,10 @@ Verify late terminal egress cannot mutate a replacement animation generation.
 ### `terminal_service_test_route_egress`
 
 ```odin
-terminal_service_test_route_egress :: proc(user_data: rawptr, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
+terminal_service_test_route_egress :: proc(user_data: rawptr, message: ^bridgemodel.Julia_Host_Egress) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L64)
 
 Dispatch one test envelope through the same display-owned Terminal path as production.
 
@@ -635,7 +1540,7 @@ Dispatch one test envelope through the same display-owned Terminal path as produ
 terminal_service_test_runtime_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L83)
 
 Destroy one link-only Julia service after reclaiming all returned envelopes.
 
@@ -647,7 +1552,7 @@ Destroy one link-only Julia service after reclaiming all returned envelopes.
 terminal_service_test_runtime_init :: proc(t: ^testing.T, state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L71)
 
 Initialize one link-only Julia service without starting or entering libjulia.
 
@@ -659,7 +1564,7 @@ Initialize one link-only Julia service without starting or entering libjulia.
 terminal_service_test_selection_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L583)
 
 Verify requested selection cannot activate Terminal before the switch commits.
 
@@ -671,9 +1576,21 @@ Verify requested selection cannot activate Terminal before the switch commits.
 terminal_service_test_send_evaluation_result :: proc(t: ^testing.T, service: ^bridgemodel.Julia_Runtime_Service, request: protocol.Evaluation_Requested) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L165)
 
 Produce two ordered output batches and one completion as the simulated Julia owner.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-set-highlight-read-result"></a>
+
+### `terminal_service_test_set_highlight_read_result`
+
+```odin
+terminal_service_test_set_highlight_read_result :: proc(state: ^core.Euclid_General_State, id, revision: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_highlighting_test.odin#L210)
+
+Prepare one joined result as though the history worker completed a keyed read.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-test-state-init"></a>
 
@@ -683,7 +1600,7 @@ Produce two ordered output batches and one completion as the simulated Julia own
 terminal_service_test_state_init :: proc(t: ^testing.T, state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L188)
 
 Initialize the animation arena and selected Terminal descriptor for service tests.
 
@@ -695,7 +1612,7 @@ Initialize the animation arena and selected Terminal descriptor for service test
 terminal_service_test_typed_evaluation_round_trip :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L658)
 
 Verify typed transport applies ordered output and completion without entering Julia.
 
@@ -707,7 +1624,7 @@ Verify typed transport applies ordered output and completion without entering Ju
 terminal_service_test_wait_for_shell :: proc(state: ^core.Euclid_General_State, runtime: ^input.Input_Runtime = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service_test.odin#L469)
 
 Pump one real native shell command until its PTY output and completion drain.
 
@@ -719,7 +1636,7 @@ Pump one real native shell command until its PTY output and completion drain.
 terminal_service_update :: proc(state: ^core.Euclid_General_State, input_runtime: ^input.Input_Runtime, frame: input.Input_Frame) -> uiterminal.Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L838)
 
 Update the selected fixed-panel Terminal before simulation preparation.
 
@@ -731,9 +1648,21 @@ Update the selected fixed-panel Terminal before simulation preparation.
 terminal_service_update_hidden :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L789)
 
 Continue non-visual Terminal owners while its selected View is hidden.
+
+<a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-update-history-explorer"></a>
+
+### `terminal_service_update_history_explorer`
+
+```odin
+terminal_service_update_history_explorer :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_history_explorer.odin#L26)
+
+Consume explorer completions, admit bounded work, and revalidate recall on the display owner.
 
 <a id="symbol-odin-odin-src-view-terminal-service-procedure-terminal-service-update-visible"></a>
 
@@ -743,7 +1672,7 @@ Continue non-visual Terminal owners while its selected View is hidden.
 terminal_service_update_visible :: proc(state: ^core.Euclid_General_State, input_runtime: ^input.Input_Runtime, frame: input.Input_Frame) -> uiterminal.Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L797)
 
 Prepare and service one visible Terminal panel frame.
 
@@ -755,7 +1684,7 @@ Prepare and service one visible Terminal panel frame.
 terminal_service_write_clipboard :: proc(_: rawptr, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin#L309)
 
 Publish one validated OSC clipboard value through the display-owned OS boundary.
 
@@ -767,7 +1696,7 @@ Publish one validated OSC clipboard value through the display-owned OS boundary.
 terminal_tick_configure :: proc(state: ^core.Euclid_General_State, request: protocol.Tick_Stream_Configure_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L30)
 
 Install one newer stream request for the active Terminal generation.
 
@@ -779,7 +1708,7 @@ Install one newer stream request for the active Terminal generation.
 terminal_tick_configure_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks_test.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks_test.odin#L17)
 
 Verify tick configuration is scoped to the active Terminal generation.
 
@@ -791,7 +1720,7 @@ Verify tick configuration is scoped to the active Terminal generation.
 terminal_tick_default_period_is_one_fixed_step :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks_test.odin#L10)
 
 Verify the public default period maps to one Euclid fixed simulation step.
 
@@ -803,7 +1732,7 @@ Verify the public default period maps to one Euclid fixed simulation step.
 terminal_tick_dispatch_egress :: proc(state: ^core.Euclid_General_State, message: ^bridgemodel.Julia_Host_Egress) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L141)
 
 Dispatch one Julia tick stream control request on the display thread.
 
@@ -815,7 +1744,7 @@ Dispatch one Julia tick stream control request on the display thread.
 terminal_tick_interval_steps :: proc(requested_period_ns: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L14)
 
 Convert a requested period to the slowest matching fixed-step interval.
 
@@ -827,7 +1756,7 @@ Convert a requested period to the slowest matching fixed-step interval.
 terminal_tick_publish :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L120)
 
 Publish pending acknowledgement and pulse traffic without blocking display work.
 
@@ -839,7 +1768,7 @@ Publish pending acknowledgement and pulse traffic without blocking display work.
 terminal_tick_record_step :: proc(publisher: ^viewterminalmodel.Terminal_Tick_Publisher, simulation_tick: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L87)
 
 Record one deterministic update in bounded coalesced publisher state.
 
@@ -851,7 +1780,7 @@ Record one deterministic update in bounded coalesced publisher state.
 terminal_tick_record_step_coalesces_one_pending_pulse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks_test.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks_test.odin#L39)
 
 Verify fixed steps coalesce into one bounded pulse after acknowledgement.
 
@@ -863,7 +1792,7 @@ Verify fixed steps coalesce into one bounded pulse after acknowledgement.
 terminal_tick_stop :: proc(state: ^core.Euclid_General_State, request: protocol.Tick_Stream_Stop_Requested) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks.odin#L61)
 
 Stop one exact stream while retaining its final acknowledgement for Julia.
 
@@ -875,6 +1804,6 @@ Stop one exact stream while retaining its final acknowledgement for Julia.
 terminal_tick_stop_retains_exact_stream_acknowledgement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_ticks_test.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_ticks_test.odin#L61)
 
 Verify stopping requires the exact stream and retains its final acknowledgement.

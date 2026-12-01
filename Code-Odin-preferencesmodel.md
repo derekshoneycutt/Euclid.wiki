@@ -2,11 +2,11 @@
 
 # Odin Package `preferencesmodel`
 
-Source: [`src/view/preferences/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/model)
+Source: [`src/view/preferences/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/preferences/model)
 
 ## Source Files
 
-- [`src/view/preferences/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/model/model.odin)
+- [`src/view/preferences/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/preferences/model/model.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/view/preferences/model`](https://github.com/derekshoneycutt/Euclid
 Settings_Save_Status :: enum u8 {Saved, Pending, Saving, Unavailable, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/model/model.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/preferences/model/model.odin#L29)
 
 Settings_Save_Status is the shared user-data durability state of local edits.
 
@@ -29,10 +29,10 @@ Settings_Save_Status is the shared user-data durability state of local edits.
 ### `Settings_Save_Runtime`
 
 ```odin
-Settings_Save_Runtime :: struct {settings_pending: settings.Change_Set, collections_state: collections.Set, collection_mutations: [collections.MUTATION_CAPACITY]collections.Mutation, collection_mutation_count: int, collection_revision: u64, user_data_revision: u64, user_data_failure_revision: u64, user_data_failure: user_data.Store_Error, user_data_failure_unresolved: bool, settings_store: ^user_data.Store, settings_failure_count: int, settings_retry_frames: int, settings_save_payload: Settings_Save_Task_Payload, settings_save_handle: taskpool.Task_Handle, settings_save_active: bool, settings_save_commit_count: u64, settings_save_failure_count: u64, settings_save_owner_execution_count: u64}
+Settings_Save_Runtime :: struct {settings_pending: settings.Change_Set, collections_state: collections.Set, collection_mutations: [collections.MUTATION_CAPACITY]collections.Mutation, collection_mutation_count: int, collection_revision: u64, user_data_revision: u64, user_data_failure_revision: u64, user_data_failure: user_data.Store_Error, user_data_failure_unresolved: bool, note_request_kind: Collection_Note_Request_Kind, note_identity: collections.Placement_Identity, note_request_id: u64, note_generation: u64, note_revision: u64, note_text_length: int, note_notes_on_top: bool, note_failure_revision: u64, note_failure_unresolved: bool, user_exercise_request_state: user_data.User_Exercise_Request_State, user_exercise_request: user_data.User_Exercise_Task, settings_store: ^user_data.Store, settings_failure_count: int, settings_retry_frames: int, settings_save_payload: Settings_Save_Task_Payload, settings_save_handle: taskpool.Task_Handle, settings_save_active: bool, settings_save_commit_count: u64, settings_save_failure_count: u64, settings_save_owner_execution_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/model/model.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/preferences/model/model.odin#L61)
 
 Settings_Save_Runtime owns bounded persistence work until its worker is joined.
 
@@ -41,9 +41,9 @@ Settings_Save_Runtime owns bounded persistence work until its worker is joined.
 ### `Settings_Save_Task_Payload`
 
 ```odin
-Settings_Save_Task_Payload :: struct {store: ^user_data.Store, changes: settings.Change_Set, mutations: [collections.MUTATION_CAPACITY]collections.Mutation, mutation_count: int, user_data_revision: u64, result: user_data.Commit_Result, owner_thread_id: int, worker_thread_id: int}
+Settings_Save_Task_Payload :: struct {kind: Settings_Save_Task_Kind, store: ^user_data.Store, changes: settings.Change_Set, mutations: [collections.MUTATION_CAPACITY]collections.Mutation, mutation_count: int, user_data_revision: u64, note_identity: collections.Placement_Identity, note_request_id: u64, note_generation: u64, note_revision: u64, note_text: [user_data.COLLECTION_NOTE_MAX_BYTES]u8, note_text_length: int, note_notes_on_top: bool, note_read_result: user_data.Collection_Note_Read_Result, note_failure: user_data.Store_Error, user_exercise: user_data.User_Exercise_Task, result: user_data.Commit_Result, owner_thread_id: int, worker_thread_id: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/preferences/model/model.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/preferences/model/model.odin#L38)
 
 Settings_Save_Task_Payload is immutable from submit until its handle is joined.

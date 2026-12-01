@@ -2,13 +2,27 @@
 
 # Odin Package `viewtelemetry`
 
-Source: [`src/view/telemetry`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry)
+Source: [`src/view/telemetry`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry)
 
 ## Source Files
 
-- [`src/view/telemetry/telemetry.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin)
+- [`src/view/telemetry/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/particles.odin)
+- [`src/view/telemetry/telemetry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin)
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-view-telemetry-procedure-collect-particle-counts"></a>
+
+### `collect_particle_counts`
+
+```odin
+collect_particle_counts :: proc(intervals: ^telemetrymodel.Particle_Count_Intervals, now: u64, counts: telemetrymodel.Particle_Counts) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/particles.odin#L7)
+
+collect_particle_counts holds completed interval peaks until the next boundary.
+Boundary samples belong to the new interval; unsampled completed intervals are zero.
 
 <a id="symbol-odin-odin-src-view-telemetry-procedure-deferred-visual-capabilities"></a>
 
@@ -18,7 +32,7 @@ Source: [`src/view/telemetry`](https://github.com/derekshoneycutt/Euclid/blob/d7
 deferred_visual_capabilities :: proc(state: ^core.Euclid_General_State) -> Deferred_Visual_Capabilities {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L20)
 
 deferred_visual_capabilities reports explicit later rendering boundaries.
 
@@ -30,7 +44,7 @@ deferred_visual_capabilities reports explicit later rendering boundaries.
 fps_accumulate_seconds :: proc(telemetry: ^telemetrymodel.Runtime, frame_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L137)
 
 Accumulate one frame's elapsed time into the rolling FPS buckets.
 
@@ -42,7 +56,7 @@ Accumulate one frame's elapsed time into the rolling FPS buckets.
 fps_advance_bucket_if_full :: proc(telemetry: ^telemetrymodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L116)
 
 Update rolling FPS statistics used for average-FPS overlay display.
 Advance the rolling FPS window by one full bucket when it completes.
@@ -55,7 +69,7 @@ Advance the rolling FPS window by one full bucket when it completes.
 publish_draw_frame_observation :: proc(state: ^core.Euclid_General_State, runtime: ^native.Sdl_Draw_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L64)
 
 publish_draw_frame_observation stores bounded renderer metrics for evidence.
 
@@ -67,7 +81,7 @@ publish_draw_frame_observation stores bounded renderer metrics for evidence.
 report_draw_frame_telemetry :: proc(state: ^core.Euclid_General_State, runtime: ^native.Sdl_Draw_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L32)
 
 report_draw_frame_telemetry logs one representative submitted geometry frame.
 
@@ -79,7 +93,7 @@ report_draw_frame_telemetry logs one representative submitted geometry frame.
 report_draw_runtime_summary :: proc(runtime: ^native.Sdl_Draw_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L80)
 
 report_draw_runtime_summary logs cumulative work and capacity high waters.
 
@@ -91,7 +105,7 @@ report_draw_runtime_summary logs cumulative work and capacity high waters.
 update_average_fps :: proc(state: ^core.Euclid_General_State, frame_dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L156)
 
 Update the rolling-average FPS from one frame's delta time.
 
@@ -105,6 +119,6 @@ Update the rolling-average FPS from one frame's delta time.
 Deferred_Visual_Capabilities :: struct {glyph_text: bool, terminal_rasters: bool, tool_visuals: bool, dust_visuals: bool, scenario_readback: bool, gif_readback: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/telemetry/telemetry.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/telemetry/telemetry.odin#L10)
 
 Deferred_Visual_Capabilities names visuals outside the active geometry path.

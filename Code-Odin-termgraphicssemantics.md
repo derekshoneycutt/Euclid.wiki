@@ -2,13 +2,13 @@
 
 # Odin Package `termgraphicssemantics`
 
-Source: [`src/terminal/graphics/semantics`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics)
+Source: [`src/terminal/graphics/semantics`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics)
 
 ## Source Files
 
-- [`src/terminal/graphics/semantics/iterm2.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin)
-- [`src/terminal/graphics/semantics/semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin)
-- [`src/terminal/graphics/semantics/sixel.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin)
+- [`src/terminal/graphics/semantics/iterm2.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin)
+- [`src/terminal/graphics/semantics/semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin)
+- [`src/terminal/graphics/semantics/sixel.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/terminal/graphics/semantics`](https://github.com/derekshoneycutt/E
 graphics_admit_kitty_raw :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, payload: []u8, bytes_per_pixel: int) -> (: termattachment.Attachment_Id, : gfxprotocol.Kitty_Graphics_Response_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1405)
 
 Copy one validated raw Kitty raster into attachment storage and publish its identity.
 
@@ -46,7 +46,7 @@ Side effects:
 graphics_apply_iterm2_frame :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L460)
 
 Apply one completed iTerm2 frame to original or multipart semantic state.
 
@@ -70,7 +70,7 @@ Side effects:
 graphics_apply_kitty_controls :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> (: gfxprotocol.Kitty_Graphics_Response_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1614)
 
 Dispatch one parsed Kitty command and commit its synchronous semantic effects.
 
@@ -97,7 +97,7 @@ Side effects:
 graphics_apply_kitty_delete_controls :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1474)
 
 Apply one Kitty deletion, deferring animation-frame deletion behind pending work.
 
@@ -109,7 +109,7 @@ Apply one Kitty deletion, deferring animation-frame deletion behind pending work
 graphics_apply_kitty_frame :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) -> (: gfxprotocol.Kitty_Graphics_Response_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1707)
 
 Apply one Kitty frame, assembling producer-correlated continuation chunks as needed.
 
@@ -134,7 +134,7 @@ Side effects:
 graphics_apply_kitty_frame_controls :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> (: gfxprotocol.Kitty_Graphics_Response_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1492)
 
 Apply or retain one Kitty frame upload under exact-generation ordering.
 
@@ -146,9 +146,21 @@ Apply or retain one Kitty frame upload under exact-generation ordering.
 graphics_apply_kitty_non_transmit :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> Kitty_Non_Transmit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1555)
 
 Dispatch one parsed Kitty command and commit its synchronous semantic effects.
+
+<a id="symbol-odin-odin-src-terminal-graphics-semantics-procedure-graphics-apply-kitty-place-controls"></a>
+
+### `graphics_apply_kitty_place_controls`
+
+```odin
+graphics_apply_kitty_place_controls :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1538)
+
+Place one retained Kitty image only when no transfer payload accompanies it.
 
 <a id="symbol-odin-odin-src-terminal-graphics-semantics-procedure-graphics-apply-kitty-raw"></a>
 
@@ -158,7 +170,7 @@ Dispatch one parsed Kitty command and commit its synchronous semantic effects.
 graphics_apply_kitty_raw :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1440)
 
 Admit and apply one validated direct Kitty RGB or RGBA payload.
 
@@ -170,7 +182,7 @@ Admit and apply one validated direct Kitty RGB or RGBA payload.
 graphics_apply_kitty_timeline_controls :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, kind: gfxprotocol.Kitty_Mutation_Kind) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1520)
 
 Apply or retain one Kitty playback-control or composition mutation.
 
@@ -182,7 +194,7 @@ Apply or retain one Kitty playback-control or composition mutation.
 graphics_apply_sixel_frame :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L407)
 
 Queue one validated Sixel decode request and commit synchronous cursor effects.
 
@@ -208,7 +220,7 @@ Side effects:
 graphics_bytes_equal :: proc(bytes: []u8, expected: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L44)
 
 Compare borrowed protocol bytes with one exact ASCII string.
 
@@ -227,7 +239,7 @@ Returns:
 graphics_bytes_has_suffix :: proc(bytes: []u8, suffix: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L64)
 
 Test borrowed protocol bytes for one exact ASCII suffix.
 
@@ -246,7 +258,7 @@ Returns:
 graphics_context_anchor :: proc(semantics_context: ^Context) -> (: Anchor, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L53)
 
 Snapshot the active terminal anchor through the borrowed semantics_context capability.
 
@@ -258,7 +270,7 @@ Snapshot the active terminal anchor through the borrowed semantics_context capab
 graphics_finalize_kitty_animation_controls :: proc(controls: ^gfxprotocol.Kitty_Controls) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L370)
 
 Map overloaded Kitty controls after the order-independent header parse.
 
@@ -270,7 +282,7 @@ Map overloaded Kitty controls after the order-independent header parse.
 graphics_iterm2_abort_multipart :: proc(state: ^gfxprotocol.Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L348)
 
 Abort the active iTerm2 multipart assembly, if any.
 
@@ -289,7 +301,7 @@ Side effects:
 graphics_iterm2_advance_cursor :: proc(semantics_context: ^Context, request: gfxprotocol.Graphics_Decode_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L324)
 
 Advance to the final occupied row of one queued inline iTerm2 placement.
 
@@ -305,7 +317,7 @@ Side effects:
 graphics_iterm2_append_part :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L400)
 
 Append one framed FilePart payload to its matching multipart aggregate.
 
@@ -325,7 +337,7 @@ Side effects:
 graphics_iterm2_begin_multipart :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L369)
 
 Begin one producer-correlated iTerm2 multipart inline image.
 
@@ -346,7 +358,7 @@ Side effects:
 graphics_iterm2_finish_multipart :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, producer: termmodel.Terminal_Producer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L424)
 
 Finish one multipart image after producer and declared-size validation.
 
@@ -367,7 +379,7 @@ Side effects:
 graphics_iterm2_parse_aspect_ratio :: proc(controls: ^Iterm2_Controls, value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L108)
 
 Parse the recognized boolean preserve-aspect-ratio metadata value.
 
@@ -379,7 +391,7 @@ Parse the recognized boolean preserve-aspect-ratio metadata value.
 graphics_iterm2_parse_controls :: proc(header: []u8) -> Iterm2_Controls {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L175)
 
 Parse one complete File or MultipartFile header into bounded scalar metadata.
 
@@ -398,7 +410,7 @@ Returns:
 graphics_iterm2_parse_dimension :: proc(value: []u8, cells, pixels, percent: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L85)
 
 Parse one iTerm2 dimension and publish it to the matching scalar destination.
 
@@ -423,7 +435,7 @@ Side effects:
 graphics_iterm2_parse_token :: proc(controls: ^Iterm2_Controls, token: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L129)
 
 Apply one iTerm2 metadata token while tolerating extension keys.
 
@@ -446,7 +458,7 @@ Side effects:
 graphics_iterm2_queue_request :: proc(state: ^gfxprotocol.Graphics_Parser_State, request: gfxprotocol.Graphics_Decode_Request) -> (: gfxprotocol.Graphics_Decode_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L294)
 
 Inspect and queue one complete iTerm2 encoded image.
 
@@ -462,7 +474,7 @@ Returns:
 graphics_iterm2_queue_static_request :: proc(state: ^gfxprotocol.Graphics_Parser_State, prepared: gfxprotocol.Graphics_Decode_Request, inspection: termgraphicsprepare.Image_Inspection) -> (: gfxprotocol.Graphics_Decode_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L258)
 
 Inspect and queue one complete iTerm2 encoded image.
 
@@ -474,7 +486,7 @@ Inspect and queue one complete iTerm2 encoded image.
 graphics_iterm2_request :: proc(semantics_context: ^Context, frame: gfxprotocol.Graphics_Frame, controls: Iterm2_Controls) -> gfxprotocol.Graphics_Decode_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L207)
 
 Build an encoded-image decode request anchored at the current terminal cursor.
 
@@ -499,7 +511,7 @@ Notes:
 graphics_iterm2_reserve_static_target :: proc(state: ^gfxprotocol.Graphics_Parser_State, inspection: termgraphicsprepare.Image_Inspection) -> Iterm2_Decode_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L245)
 
 Reserve one static iTerm2 target after synchronous non-GIF inspection.
 
@@ -511,7 +523,7 @@ Reserve one static iTerm2 target after synchronous non-GIF inspection.
 graphics_kitty_abort_chunks :: proc(state: ^gfxprotocol.Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1556)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1643)
 
 Abort the active Kitty direct-transfer chunk assembly, if any.
 
@@ -530,7 +542,7 @@ Side effects:
 graphics_kitty_admission_status :: proc(outcome: termattachment.Admission_Outcome) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L903)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L944)
 
 Translate attachment-store admission results to bounded Kitty reply status.
 
@@ -549,7 +561,7 @@ Returns:
 graphics_kitty_advance_cursor :: proc(semantics_context: ^Context, rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L995)
 
 Advance the terminal cursor for a committed graphics placement.
 
@@ -568,7 +580,7 @@ Side effects:
 graphics_kitty_animation_attachment :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> (: termattachment.Attachment_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L425)
 
 Resolve the exact retained image generation required by animation actions.
 
@@ -580,7 +592,7 @@ Resolve the exact retained image generation required by animation actions.
 graphics_kitty_append_chunk :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1666)
 
 Append one completed Kitty frame payload to the active aggregate transfer.
 
@@ -602,7 +614,7 @@ Side effects:
 graphics_kitty_apply_animation_control :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L717)
 
 Apply Kitty timeline controls and retain their display-owned playback effects.
 
@@ -614,7 +626,7 @@ Apply Kitty timeline controls and retain their display-owned playback effects.
 graphics_kitty_apply_composition :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L678)
 
 Apply one checked Kitty frame-to-frame composition transactionally.
 
@@ -626,7 +638,7 @@ Apply one checked Kitty frame-to-frame composition transactionally.
 graphics_kitty_apply_frame :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L528)
 
 Resolve and apply one direct RGB/RGBA Kitty frame transfer.
 
@@ -638,7 +650,7 @@ Resolve and apply one direct RGB/RGBA Kitty frame transfer.
 graphics_kitty_apply_frame_payload :: proc(state: ^gfxprotocol.Graphics_Parser_State, payload: []u8, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L489)
 
 Apply one borrowed RGB/RGBA Kitty frame upload or edit transactionally.
 
@@ -650,7 +662,7 @@ Apply one borrowed RGB/RGBA Kitty frame upload or edit transactionally.
 graphics_kitty_apply_mutation_request :: proc(state: ^gfxprotocol.Graphics_Parser_State, request: gfxprotocol.Kitty_Mutation_Request) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L650)
 
 Apply one ready retained mutation and release all temporary input ownership.
 
@@ -662,7 +674,7 @@ Apply one ready retained mutation and release all temporary input ownership.
 graphics_kitty_complete_chunks :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1675)
 
 Finalize and semantically apply the active Kitty chunk aggregate.
 
@@ -674,7 +686,7 @@ Finalize and semantically apply the active Kitty chunk aggregate.
 graphics_kitty_decode_dimensions :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls, kind: gfxprotocol.Graphics_Decode_Kind) -> (: termattachment.Intrinsic_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1084)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1130)
 
 Resolve declared or encoded Kitty dimensions under attachment limits.
 
@@ -689,7 +701,7 @@ Returns:
 graphics_kitty_decode_kind :: proc(controls: gfxprotocol.Kitty_Controls) -> (: gfxprotocol.Graphics_Decode_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1065)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1111)
 
 Resolve one supported Kitty transfer format to its worker decode kind.
 
@@ -704,7 +716,7 @@ Returns:
 graphics_kitty_decode_request :: proc(semantics_context: ^Context, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls, target: Kitty_Decode_Target) -> gfxprotocol.Graphics_Decode_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1187)
 
 Build one protocol-neutral Kitty decode request from validated command state.
 
@@ -716,7 +728,7 @@ Build one protocol-neutral Kitty decode request from validated command state.
 graphics_kitty_defer_mutation :: proc(state: ^gfxprotocol.Graphics_Parser_State, id: termattachment.Attachment_Id, controls: gfxprotocol.Kitty_Controls, kind: gfxprotocol.Kitty_Mutation_Kind, transfer_id: termattachment.Transfer_Id = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L452)
 
 Retain one ready synchronous mutation behind earlier work for the same image.
 
@@ -728,7 +740,7 @@ Retain one ready synchronous mutation behind earlier work for the same image.
 graphics_kitty_delete :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1337)
 
 Apply one supported Kitty image, placement, position, range, or z-index deletion.
 
@@ -753,7 +765,7 @@ Side effects:
 graphics_kitty_delete_animation_frames :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L748)
 
 Delete selected or all non-root animation frames and retain a display refresh.
 
@@ -765,7 +777,7 @@ Delete selected or all non-root animation frames and retain a display refresh.
 graphics_kitty_delete_identity :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1271)
 
 Apply one Kitty identity-oriented deletion selector.
 
@@ -777,7 +789,7 @@ Apply one Kitty identity-oriented deletion selector.
 graphics_kitty_delete_placement :: proc(state: ^gfxprotocol.Graphics_Parser_State, placement_id: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1258)
 
 Delete one Kitty placement identity and its internal placement generation.
 
@@ -789,7 +801,7 @@ Delete one Kitty placement identity and its internal placement generation.
 graphics_kitty_delete_position :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, screen: termattachment.Screen_Identity, logical_row: i64, column: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1297)
 
 Apply one Kitty position, row, column, or z-index deletion selector.
 
@@ -801,7 +813,7 @@ Apply one Kitty position, row, column, or z-index deletion selector.
 graphics_kitty_execute_mutation_request :: proc(state: ^gfxprotocol.Graphics_Parser_State, request: gfxprotocol.Kitty_Mutation_Request, prepared_payload: termattachment.Payload_View) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L624)
 
 Apply one ready retained mutation and release all temporary input ownership.
 
@@ -813,7 +825,7 @@ Apply one ready retained mutation and release all temporary input ownership.
 graphics_kitty_find_image :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L768)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L809)
 
 Resolve a retained Kitty image by nonzero protocol ID or image number.
 
@@ -832,7 +844,7 @@ Returns:
 graphics_kitty_frame_payload_valid :: proc(payload: []u8, controls: gfxprotocol.Kitty_Controls) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L478)
 
 Validate Kitty frame dimensions and exact RGB/RGBA payload length.
 
@@ -844,7 +856,7 @@ Validate Kitty frame dimensions and exact RGB/RGBA payload length.
 graphics_kitty_geometry :: proc(semantics_context: ^Context, controls: gfxprotocol.Kitty_Controls) -> termattachment.Placement_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L966)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1009)
 
 Snapshot Kitty placement intent at the current stable logical cursor anchor.
 
@@ -863,7 +875,7 @@ Returns:
 graphics_kitty_mutation_pending :: proc(state: ^gfxprotocol.Graphics_Parser_State, id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L440)
 
 Report whether an earlier retained mutation blocks one exact image generation.
 
@@ -875,7 +887,7 @@ Report whether an earlier retained mutation blocks one exact image generation.
 graphics_kitty_mutation_status :: proc(outcome: termattachment.Animation_Mutation_Outcome) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L408)
 
 Translate one attachment mutation outcome into a precise Kitty status class.
 
@@ -887,7 +899,7 @@ Translate one attachment mutation outcome into a precise Kitty status class.
 graphics_kitty_place :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, attachment_id: termattachment.Attachment_Id, dimensions: termattachment.Intrinsic_Metrics) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1009)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1052)
 
 Admit one placement for a resolved Kitty attachment at the current cursor anchor.
 
@@ -914,7 +926,7 @@ Side effects:
 graphics_kitty_queue_animation_command :: proc(state: ^gfxprotocol.Graphics_Parser_State, command: gfxprotocol.Kitty_Animation_Command) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L469)
 
 Retain one display refresh or control only after a timeline mutation commits.
 
@@ -926,7 +938,7 @@ Retain one display refresh or control only after a timeline mutation commits.
 graphics_kitty_queue_encoded_frame :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls, id: termattachment.Attachment_Id) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L577)
 
 Retain one encoded Kitty frame behind an anonymous bounded worker destination.
 
@@ -938,7 +950,7 @@ Retain one encoded Kitty frame behind an anonymous bounded worker destination.
 graphics_kitty_queue_frame_transactions :: proc(state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls, transaction: Kitty_Frame_Transaction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L540)
 
 Retain one encoded Kitty frame behind an anonymous bounded worker destination.
 
@@ -950,7 +962,7 @@ Retain one encoded Kitty frame behind an anonymous bounded worker destination.
 graphics_kitty_release_mutation_request :: proc(state: ^gfxprotocol.Graphics_Parser_State, request: gfxprotocol.Kitty_Mutation_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L611)
 
 Release every direct or temporary input retained by one mutation request.
 
@@ -962,7 +974,7 @@ Release every direct or temporary input retained by one mutation request.
 graphics_kitty_remove_image :: proc(state: ^gfxprotocol.Graphics_Parser_State, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L795)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L836)
 
 Remove one retained Kitty image generation and every placement that references it.
 
@@ -985,7 +997,7 @@ Side effects:
 graphics_kitty_response_allowed :: proc(controls: gfxprotocol.Kitty_Controls, status: gfxprotocol.Kitty_Graphics_Response_Status) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1750)
 
 Decide whether Kitty quiet mode permits one semantic response.
 
@@ -1004,7 +1016,7 @@ Returns:
 graphics_kitty_store_image :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, attachment_id: termattachment.Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L869)
 
 Publish one Kitty image identity, replacing a matching retained generation.
 
@@ -1028,7 +1040,7 @@ Side effects:
 graphics_kitty_store_placement :: proc(state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, placement_id: termattachment.Placement_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L909)
 
 Publish one nonzero Kitty placement ID and its internal placement generation.
 
@@ -1052,7 +1064,7 @@ Side effects:
 graphics_parse_decimal :: proc(bytes: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L123)
 
 Parse an entire nonnegative decimal token into a native signed integer.
 
@@ -1071,7 +1083,7 @@ Returns:
 graphics_parse_i32 :: proc(bytes: []u8) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L144)
 
 Parse an entire signed decimal token into the Kitty z-index range.
 
@@ -1089,7 +1101,7 @@ Returns:
 graphics_parse_kitty_action :: proc(controls: ^gfxprotocol.Kitty_Controls, value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L183)
 
 Parse one Kitty action value into an in-progress command.
 
@@ -1108,7 +1120,7 @@ Returns:
 graphics_parse_kitty_animation_action :: proc(controls: ^gfxprotocol.Kitty_Controls, value: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L160)
 
 Parse one Kitty action value into an in-progress command.
 
@@ -1120,7 +1132,7 @@ Parse one Kitty action value into an in-progress command.
 graphics_parse_kitty_crop_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L234)
 
 Apply one parsed Kitty crop or offset number for a recognized key.
 
@@ -1132,7 +1144,7 @@ Apply one parsed Kitty crop or offset number for a recognized key.
 graphics_parse_kitty_extent_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L214)
 
 Apply one parsed Kitty format or geometry number for a recognized key.
 
@@ -1152,7 +1164,7 @@ Returns:
 graphics_parse_kitty_geometry_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L256)
 
 Apply one parsed Kitty format, extent, crop, or offset number.
 
@@ -1164,7 +1176,7 @@ Apply one parsed Kitty format, extent, crop, or offset number.
 graphics_parse_kitty_identity_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L316)
 
 Apply one parsed Kitty identity, reply, continuation, or cursor number.
 
@@ -1176,7 +1188,7 @@ Apply one parsed Kitty identity, reply, continuation, or cursor number.
 graphics_parse_kitty_mode_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L291)
 
 Apply one parsed Kitty quiet, continuation, or cursor-control number.
 
@@ -1188,7 +1200,7 @@ Apply one parsed Kitty quiet, continuation, or cursor-control number.
 graphics_parse_kitty_raw_controls :: proc(header: []u8) -> gfxprotocol.Kitty_Controls {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L779)
 
 Parse a complete Kitty control header without retaining its backing storage.
 
@@ -1207,7 +1219,7 @@ Returns:
 graphics_parse_kitty_raw_token :: proc(controls: ^gfxprotocol.Kitty_Controls, token: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L334)
 
 Validate and apply one Kitty `key=value` token to a command candidate.
 
@@ -1230,7 +1242,7 @@ Side effects:
 graphics_parse_kitty_u32_number :: proc(controls: ^gfxprotocol.Kitty_Controls, key: u8, value: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L272)
 
 Apply one parsed Kitty identity, reply, continuation, or cursor number.
 
@@ -1251,7 +1263,7 @@ Returns:
 graphics_parse_sixel :: proc(bytes, header: []u8, limits: termattachment.Limits) -> Sixel_Semantics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L289)
 
 Scan one framed Sixel payload into bounded decode metadata.
 
@@ -1276,7 +1288,7 @@ Notes:
 graphics_placement_rows :: proc(semantics_context: ^Context, geometry: termattachment.Placement_Geometry, dimensions: termattachment.Intrinsic_Metrics) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L965)
 
 Resolve explicit or pixel-derived terminal rows for one raster placement.
 
@@ -1293,7 +1305,7 @@ Returns:
 graphics_prepare_kitty_decode_target :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, controls: gfxprotocol.Kitty_Controls, target: Kitty_Decode_Target) -> Kitty_Decode_Target {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1154)
 
 Reserve and optionally identify and place one pending Kitty decode target.
 
@@ -1305,7 +1317,7 @@ Reserve and optionally identify and place one pending Kitty decode target.
 graphics_queue_kitty_decode :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, controls: gfxprotocol.Kitty_Controls) -> gfxprotocol.Kitty_Graphics_Response_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1222)
 
 Queue one supported encoded Kitty payload after synchronous reservation and placement.
 
@@ -1331,7 +1343,7 @@ Side effects:
 graphics_queue_sixel_decode :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame, semantics: Sixel_Semantics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L326)
 
 Reserve, place, and queue one parsed Sixel generation at the current cursor.
 
@@ -1346,7 +1358,7 @@ Returns:
 graphics_reserve_pending_attachment :: proc(state: ^gfxprotocol.Graphics_Parser_State, origin: termattachment.Protocol_Origin, width, height: int, protocol_retained: bool) -> (: termattachment.Attachment_Id, : gfxprotocol.Kitty_Graphics_Response_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1038)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1081)
 
 Reserve one exact pending RGBA attachment under store policy.
 
@@ -1358,7 +1370,7 @@ Reserve one exact pending RGBA attachment under store policy.
 graphics_semantics_abort_assemblies :: proc(state: ^gfxprotocol.Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L82)
 
 Abort every incomplete graphics assembly spanning terminal sequences.
 
@@ -1377,7 +1389,7 @@ Side effects:
 graphics_semantics_apply_frame :: proc(semantics_context: ^Context, state: ^gfxprotocol.Graphics_Parser_State, frame: gfxprotocol.Graphics_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1670)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1757)
 
 Apply one completed graphics frame and report whether decoding retains its transfer.
 
@@ -1389,7 +1401,7 @@ Apply one completed graphics frame and report whether decoding retains its trans
 graphics_semantics_consume_frames :: proc(semantics_context: ^Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1800)
 
 Consume and apply every completed graphics frame in terminal stream order.
 
@@ -1414,7 +1426,7 @@ Notes:
 graphics_semantics_enable :: proc(state: ^gfxprotocol.Graphics_Parser_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L68)
 
 Enable semantic consumption for subsequently completed graphics frames.
 
@@ -1433,7 +1445,7 @@ Side effects:
 graphics_semantics_producer_boundary :: proc(state: ^gfxprotocol.Graphics_Parser_State, producer: termmodel.Terminal_Producer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L100)
 
 Enforce producer correlation at a terminal-output ownership boundary.
 
@@ -1453,7 +1465,7 @@ Side effects:
 graphics_sixel_apply_command :: proc(semantics: ^Sixel_Semantics, bytes: []u8, command: u8, index: ^int, pen: ^Sixel_Pen) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L240)
 
 Apply one Sixel control command and consume any trailing parameters or data.
 
@@ -1479,7 +1491,7 @@ Side effects:
 graphics_sixel_apply_cursor_effects :: proc(ctx: ^Context, rows, pixel_width: int, scrolling_mode, cursor_right_mode: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L359)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L373)
 
 Commit Sixel cursor movement after the decode request has been accepted.
 
@@ -1491,7 +1503,7 @@ Commit Sixel cursor movement after the decode request has been accepted.
 graphics_sixel_apply_data :: proc(semantics: ^Sixel_Semantics, byte: u8, repeat: int, x, y: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L212)
 
 Account for one repeated Sixel data character at the current raster pen.
 
@@ -1515,7 +1527,7 @@ Side effects:
 graphics_sixel_apply_palette :: proc(semantics: ^Sixel_Semantics, parameters: [5]int, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L171)
 
 Validate and apply one Sixel palette selection or color definition.
 
@@ -1539,7 +1551,7 @@ Side effects:
 graphics_sixel_hls :: proc(hue, lightness, saturation: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L128)
 
 Convert one Sixel HLS definition to packed opaque RGBA.
 
@@ -1562,7 +1574,7 @@ Notes:
 graphics_sixel_parse_number :: proc(bytes: []u8, index: ^int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L51)
 
 Parse one nonnegative decimal parameter at a mutable stream position.
 
@@ -1585,7 +1597,7 @@ Side effects:
 graphics_sixel_parse_parameters :: proc(bytes: []u8, index: ^int) -> Sixel_Parameters {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L77)
 
 Parse a bounded semicolon-separated Sixel parameter list.
 
@@ -1607,7 +1619,7 @@ Side effects:
 graphics_sixel_rgb :: proc(red, green, blue: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L105)
 
 Convert one percentage RGB triplet to packed opaque RGBA.
 
@@ -1625,7 +1637,7 @@ Returns:
 graphics_validate_kitty_raw :: proc(controls: gfxprotocol.Kitty_Controls, payload: []u8, found: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L1374)
 
 Validate one direct raw Kitty raster against dimensions, crop, and exact byte count.
 
@@ -1648,7 +1660,7 @@ Returns:
 Anchor :: struct {screen: termattachment.Screen_Identity, logical_row: i64, column: int, sixel_scrolling_mode: bool, sixel_cursor_right_mode: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L9)
 
 Stable terminal anchor borrowed by graphics semantics at each synchronous effect.
 
@@ -1660,7 +1672,7 @@ Stable terminal anchor borrowed by graphics semantics at each synchronous effect
 Context :: struct {state: ^gfxprotocol.Graphics_Parser_State, user_data: rawptr, anchor: proc(user_data: rawptr) -> (: Anchor, : bool), cell_width: proc(user_data: rawptr) -> (: int, : bool), cell_height: proc(user_data: rawptr) -> (: int, : bool), advance_columns: proc(user_data: rawptr, columns: int), advance_rows: proc(user_data: rawptr, rows: int)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L18)
 
 Capabilities required to apply graphics semantics without owning an emulator.
 
@@ -1672,7 +1684,7 @@ Capabilities required to apply graphics semantics without owning an emulator.
 Iterm2_Controls :: struct {declared_byte_count: int, column_span: int, row_span: int, pixel_width: int, pixel_height: int, width_percent: int, height_percent: int, inline_image: bool, preserve_aspect_ratio: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L9)
 
 Parsed, bounded iTerm2 inline-image metadata retained without arbitrary strings.
 
@@ -1684,7 +1696,7 @@ Parsed, bounded iTerm2 inline-image metadata retained without arbitrary strings.
 Iterm2_Decode_Target :: struct {attachment_id: termattachment.Attachment_Id, kind: gfxprotocol.Graphics_Decode_Kind, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/iterm2.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/iterm2.odin#L30)
 
 Exact pending generation and worker kind selected by encoded-image admission.
 
@@ -1696,7 +1708,7 @@ Exact pending generation and worker kind selected by encoded-image admission.
 Kitty_Decode_Target :: struct {attachment_id: termattachment.Attachment_Id, dimensions: termattachment.Intrinsic_Metrics, kind: gfxprotocol.Graphics_Decode_Kind, status: gfxprotocol.Kitty_Graphics_Response_Status, place: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L29)
 
 Prepared attachment and placement state for one queued Kitty decode.
 
@@ -1708,7 +1720,7 @@ Prepared attachment and placement state for one queued Kitty decode.
 Kitty_Frame_Transaction :: struct {id: termattachment.Attachment_Id, temporary_id: termattachment.Attachment_Id, kind: gfxprotocol.Graphics_Decode_Kind, dimensions: termattachment.Intrinsic_Metrics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L38)
 
 Attachment identities and decode metadata for one encoded Kitty frame transaction.
 
@@ -1720,7 +1732,7 @@ Attachment identities and decode metadata for one encoded Kitty frame transactio
 Kitty_Non_Transmit_Result :: struct {status: gfxprotocol.Kitty_Graphics_Response_Status, retained: bool, handled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/semantics.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/semantics.odin#L46)
 
 Synchronous result for a Kitty command handled without payload transmission.
 
@@ -1732,7 +1744,7 @@ Synchronous result for a Kitty command handled without payload transmission.
 Sixel_Parameters :: struct {values: [5]int, count: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L24)
 
 Bounded decimal parameter list parsed from one Sixel command.
 
@@ -1744,7 +1756,7 @@ Bounded decimal parameter list parsed from one Sixel command.
 Sixel_Pen :: struct {x: int, y: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L34)
 
 Mutable raster pen measured in output pixels from the Sixel origin.
 
@@ -1756,6 +1768,6 @@ Mutable raster pen measured in output pixels from the Sixel origin.
 Sixel_Semantics :: struct {width: int, height: int, declared_width: int, declared_height: int, palette: [256]u32, palette_count: int, transparent_background: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/semantics/sixel.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/semantics/sixel.odin#L7)
 
 Bounded Sixel semantics collected without expanding the indexed raster.

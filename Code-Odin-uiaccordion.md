@@ -2,12 +2,12 @@
 
 # Odin Package `uiaccordion`
 
-Source: [`src/view/ui/layout/accordion`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion)
+Source: [`src/view/ui/layout/accordion`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion)
 
 ## Source Files
 
-- [`src/view/ui/layout/accordion/accordion.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin)
-- [`src/view/ui/layout/accordion/presentation_clip.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/presentation_clip.odin)
+- [`src/view/ui/layout/accordion/accordion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin)
+- [`src/view/ui/layout/accordion/presentation_clip.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/presentation_clip.odin)
 
 ## Procedures
 
@@ -16,10 +16,10 @@ Source: [`src/view/ui/layout/accordion`](https://github.com/derekshoneycutt/Eucl
 ### `accordion_content_clip`
 
 ```odin
-accordion_content_clip :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, section: viewmodel.Ui_Accordion_Section) -> geometry.Rectangle {...}
+accordion_content_clip :: proc(layout: ^viewmodel.Ui_Layout_State, section: viewmodel.Ui_Accordion_Section) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L367)
 
 accordion_content_clip exposes only the visible part of a selected child's layout.
 
@@ -28,12 +28,24 @@ accordion_content_clip exposes only the visible part of a selected child's layou
 ### `accordion_content_rect`
 
 ```odin
-accordion_content_rect :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, section: viewmodel.Ui_Accordion_Section) -> geometry.Rectangle {...}
+accordion_content_rect :: proc(layout: ^viewmodel.Ui_Layout_State, section: viewmodel.Ui_Accordion_Section) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L354)
 
 accordion_content_rect returns prepared child geometry, falling back before first frame.
+
+<a id="symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-control-scale"></a>
+
+### `accordion_control_scale`
+
+```odin
+accordion_control_scale :: proc(ctx: Accordion_Context) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L61)
+
+accordion_control_scale shares the global policy used by other controls.
 
 <a id="symbol-odin-odin-src-view-ui-layout-accordion-procedure-accordion-error-indicator-geometry"></a>
 
@@ -43,7 +55,7 @@ accordion_content_rect returns prepared child geometry, falling back before firs
 accordion_error_indicator_geometry :: proc(header: geometry.Rectangle) -> (: geometry.Vector2, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L409)
 
 Place the error dot over the top-left of a header's label without changing layout.
 
@@ -52,10 +64,10 @@ Place the error dot over the top-left of a header's label without changing layou
 ### `accordion_header_params`
 
 ```odin
-accordion_header_params :: proc(ctx: Accordion_Context, descriptor: Accordion_Section_Descriptor, rect: geometry.Rectangle, order: u16) -> uiwidgets.Text_Button_Params {...}
+accordion_header_params :: proc(ctx: Accordion_Context, descriptor: Accordion_Section_Descriptor, rect: geometry.Rectangle, order: u32) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L378)
 
 Build one full-width accordion header button.
 
@@ -67,7 +79,7 @@ Build one full-width accordion header button.
 accordion_landscape_sections :: proc(labels: [3]string = {}) -> Accordion_Section_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L140)
 
 Return landscape descriptors borrowing caller-resolved labels.
 
@@ -76,10 +88,10 @@ Return landscape descriptors borrowing caller-resolved labels.
 ### `accordion_layout`
 
 ```odin
-accordion_layout :: proc(panel: geometry.Rectangle, sections: Accordion_Section_Set, active: viewmodel.Ui_Accordion_Section) -> Accordion_Layout {...}
+accordion_layout :: proc(panel: geometry.Rectangle, sections: Accordion_Section_Set, active: viewmodel.Ui_Accordion_Section, scale := f32(1)) -> Accordion_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L204)
 
 Place ordered headers around one flexible active content rectangle.
 
@@ -91,7 +103,7 @@ Place ordered headers around one flexible active content rectangle.
 accordion_panel_semantic_id :: proc(section: viewmodel.Ui_Accordion_Section) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L75)
 
 accordion_panel_semantic_id returns the stable identity for one section panel.
 
@@ -103,7 +115,7 @@ accordion_panel_semantic_id returns the stable identity for one section panel.
 accordion_portrait_sections :: proc(title: string, labels: [3]string = {}) -> Accordion_Section_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L163)
 
 Return portrait descriptors borrowing the caller-resolved title and labels.
 
@@ -115,7 +127,7 @@ Return portrait descriptors borrowing the caller-resolved title and labels.
 accordion_section_descriptors :: proc(mode: viewmodel.Ui_Layout_Mode, title: string, labels: [3]string = {}) -> Accordion_Section_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L182)
 
 Construct geometry-only or caller-labelled sections without retaining their bytes.
 
@@ -127,7 +139,7 @@ Construct geometry-only or caller-labelled sections without retaining their byte
 accordion_section_index :: proc(sections: Accordion_Section_Set, active: viewmodel.Ui_Accordion_Section) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L192)
 
 Return the active descriptor index, falling back to the first supplied section.
 
@@ -139,7 +151,7 @@ Return the active descriptor index, falling back to the first supplied section.
 accordion_semantic_id :: proc(section: viewmodel.Ui_Accordion_Section) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L66)
 
 accordion_semantic_id returns the stable identity for one section header.
 
@@ -151,7 +163,7 @@ accordion_semantic_id returns the stable identity for one section header.
 accordion_transition_layout :: proc(ctx: Accordion_Context, sections: Accordion_Section_Set, selected: viewmodel.Ui_Accordion_Section) -> Accordion_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L329)
 
 accordion_transition_layout samples before retargeting so interruptions stay continuous.
 
@@ -163,7 +175,7 @@ accordion_transition_layout samples before retargeting so interruptions stay con
 accordion_transition_sample :: proc(transition: ^viewmodel.Ui_Accordion_Transition, now_seconds: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L236)
 
 accordion_transition_sample advances all reveal heights with one shared ease-out.
 
@@ -172,10 +184,10 @@ accordion_transition_sample advances all reveal heights with one shared ease-out
 ### `accordion_transition_settle`
 
 ```odin
-accordion_transition_settle :: proc(transition: ^viewmodel.Ui_Accordion_Transition, panel: geometry.Rectangle, sections: Accordion_Section_Set, selected: viewmodel.Ui_Accordion_Section) {...}
+accordion_transition_settle :: proc(transition: ^viewmodel.Ui_Accordion_Transition, panel: geometry.Rectangle, sections: Accordion_Section_Set, selected: viewmodel.Ui_Accordion_Section, scale := f32(1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L279)
 
 accordion_transition_settle assigns the entire available height without animation.
 
@@ -187,7 +199,7 @@ accordion_transition_settle assigns the entire available height without animatio
 accordion_visual_layout :: proc(panel: geometry.Rectangle, sections: Accordion_Section_Set, transition: ^viewmodel.Ui_Accordion_Transition) -> Accordion_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L296)
 
 accordion_visual_layout separates full-size child layout from bounded reveal clips.
 
@@ -199,7 +211,7 @@ accordion_visual_layout separates full-size child layout from bounded reveal cli
 interface_motion_ease :: proc(start_seconds, now_seconds: f64) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L264)
 
 interface_motion_ease gives bounded cubic ease-out independent of simulation time.
 
@@ -211,7 +223,7 @@ interface_motion_ease gives bounded cubic ease-out independent of simulation tim
 prepare_accordion :: proc(ctx: Accordion_Context, sections: Accordion_Section_Set, active: ^viewmodel.Ui_Accordion_Section) -> Accordion_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L456)
 
 Resolve header interaction and publish exactly one expanded section.
 
@@ -223,7 +235,7 @@ Resolve header interaction and publish exactly one expanded section.
 prepare_accordion_header_interactions :: proc(ctx: Accordion_Context, sections: Accordion_Section_Set, result: ^Accordion_Preparation, selected: viewmodel.Ui_Accordion_Section) -> viewmodel.Ui_Accordion_Section {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L419)
 
 prepare_accordion_header_interactions resolves pointer and keyboard selection.
 
@@ -235,7 +247,7 @@ prepare_accordion_header_interactions resolves pointer and keyboard selection.
 register_accordion_header :: proc(ctx: Accordion_Context, descriptor: Accordion_Section_Descriptor, rect: geometry.Rectangle, active: viewmodel.Ui_Accordion_Section, order: int) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L84)
 
 register_accordion_header publishes one operable header in visual order.
 
@@ -247,7 +259,7 @@ register_accordion_header publishes one operable header in visual order.
 register_accordion_headers :: proc(ctx: Accordion_Context, sections: Accordion_Section_Set, result: ^Accordion_Preparation, selected: viewmodel.Ui_Accordion_Section) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L441)
 
 register_accordion_headers publishes final geometry and pointer focus.
 
@@ -259,7 +271,7 @@ register_accordion_headers publishes final geometry and pointer focus.
 register_accordion_panel :: proc(ctx: Accordion_Context, descriptor: Accordion_Section_Descriptor, rect: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L115)
 
 register_accordion_panel publishes the active controlled content container.
 
@@ -268,10 +280,10 @@ register_accordion_panel publishes the active controlled content container.
 ### `ui_presentation_clip`
 
 ```odin
-ui_presentation_clip :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, panel: geometry.Rectangle) -> geometry.Rectangle {...}
+ui_presentation_clip :: proc(layout: ^viewmodel.Ui_Layout_State, panel: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/presentation_clip.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/presentation_clip.odin#L8)
 
 ui_presentation_clip restricts portrait View without changing its full layout size.
 
@@ -280,10 +292,10 @@ ui_presentation_clip restricts portrait View without changing its full layout si
 ### `ui_reduced_motion`
 
 ```odin
-ui_reduced_motion :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
+ui_reduced_motion :: proc(user_reduce_motion, platform_reduce_motion: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L273)
 
 ui_reduced_motion combines explicit interface intent with independent platform policy.
 
@@ -294,10 +306,10 @@ ui_reduced_motion combines explicit interface intent with independent platform p
 ### `Accordion_Context`
 
 ```odin
-Accordion_Context :: struct {panel: geometry.Rectangle, mouse_input: input.Input_Frame, press_owner: ^viewmodel.Ui_Press_Owner_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, active: viewmodel.Ui_Accordion_Section, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, transition: ^viewmodel.Ui_Accordion_Transition, reduce_motion: bool}
+Accordion_Context :: struct {panel: geometry.Rectangle, mouse_input: input.Input_Frame, press_owner: ^viewmodel.Ui_Press_Owner_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, active: viewmodel.Ui_Accordion_Section, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, transition: ^viewmodel.Ui_Accordion_Transition, reduce_motion: bool, text_size_percent: int, control_size_percent: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L46)
 
 Shared dependencies for preparing and drawing accordion headers.
 
@@ -309,7 +321,7 @@ Shared dependencies for preparing and drawing accordion headers.
 Accordion_Layout :: struct {headers: [ACCORDION_MAX_SECTION_COUNT]geometry.Rectangle, content: geometry.Rectangle, contents: [ACCORDION_MAX_SECTION_COUNT]geometry.Rectangle, clips: [ACCORDION_MAX_SECTION_COUNT]geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L31)
 
 Geometry for all accordion headers and the one expanded content region.
 
@@ -321,7 +333,7 @@ Geometry for all accordion headers and the one expanded content region.
 Accordion_Preparation :: struct {sections: Accordion_Section_Set, layout: Accordion_Layout, headers: [ACCORDION_MAX_SECTION_COUNT]uiwidgets.Text_Button_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L39)
 
 Prepared header interactions paired with their final frame layout.
 
@@ -333,7 +345,7 @@ Prepared header interactions paired with their final frame layout.
 Accordion_Section_Descriptor :: struct {section: viewmodel.Ui_Accordion_Section, label: string, error_indicator: bool, accessible_value: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L17)
 
 One ordered accordion section and its frame-borrowed display label.
 
@@ -345,6 +357,6 @@ One ordered accordion section and its frame-borrowed display label.
 Accordion_Section_Set :: struct {items: [ACCORDION_MAX_SECTION_COUNT]Accordion_Section_Descriptor, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/layout/accordion/accordion.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/accordion/accordion.odin#L25)
 
 Bounded ordered section descriptors for one layout composition.

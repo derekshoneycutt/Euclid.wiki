@@ -2,12 +2,15 @@
 
 # Odin Package `uioverlay`
 
-Source: [`src/view/ui/overlay`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay)
+Source: [`src/view/ui/overlay`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay)
 
 ## Source Files
 
-- [`src/view/ui/overlay/context_menu.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin)
-- [`src/view/ui/overlay/tooltip.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin)
+- [`src/view/ui/overlay/context_menu.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin)
+- [`src/view/ui/overlay/membership.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin)
+- [`src/view/ui/overlay/membership_input.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin)
+- [`src/view/ui/overlay/membership_view.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin)
+- [`src/view/ui/overlay/tooltip.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin)
 
 ## Procedures
 
@@ -16,10 +19,10 @@ Source: [`src/view/ui/overlay`](https://github.com/derekshoneycutt/Euclid/blob/d
 ### `context_menu_activate`
 
 ```odin
-context_menu_activate :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, index: int) {...}
+context_menu_activate :: proc(menu: ^viewmodel.Ui_Context_Menu_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L411)
 
 context_menu_activate retains exactly one validated owner command.
 
@@ -31,7 +34,7 @@ context_menu_activate retains exactly one validated owner command.
 context_menu_append_item :: proc(state: ^core.Euclid_General_State, command: viewmodel.Ui_Context_Command, message: contentdata.Content_Message_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L188)
 
 Admit one command and copy its label into bounded popup-owned storage.
 
@@ -40,12 +43,24 @@ Admit one command and copy its label into bounded popup-owned storage.
 ### `context_menu_close`
 
 ```odin
-context_menu_close :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, restore: bool) {...}
+context_menu_close :: proc(menu: ^viewmodel.Ui_Context_Menu_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, restore: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L60)
 
 context_menu_close releases popup focus without overriding an outside click.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-draw-exercise-label"></a>
+
+### `context_menu_draw_exercise_label`
+
+```odin
+context_menu_draw_exercise_label :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, label: string, row: geometry.Rectangle, enabled: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L737)
+
+Wrap the exercise descriptions without shrinking the user's selected text size.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-draw-label"></a>
 
@@ -55,7 +70,7 @@ context_menu_close releases popup focus without overriding an outside click.
 context_menu_draw_label :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, label: string, row: geometry.Rectangle, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L759)
 
 context_menu_draw_label distinguishes disabled commands without hiding their names.
 
@@ -67,19 +82,31 @@ context_menu_draw_label distinguishes disabled commands without hiding their nam
 context_menu_execute_presentation :: proc(state: ^core.Euclid_General_State, command: viewmodel.Ui_Context_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L688)
 
 context_menu_execute_presentation applies the shared selection representation.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-exercise-size"></a>
+
+### `context_menu_exercise_size`
+
+```odin
+context_menu_exercise_size :: proc(menu: ^viewmodel.Ui_Context_Menu_State, face: view_font.Font_Face, font_size: f32) -> geometry.Vector2 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L237)
+
+Fit both exercise commands into the window without cutting off descriptions.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-focus"></a>
 
 ### `context_menu_focus`
 
 ```odin
-context_menu_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
+context_menu_focus :: proc(menu: ^viewmodel.Ui_Context_Menu_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L50)
 
 context_menu_focus publishes the current enabled item or empty-menu container.
 
@@ -91,7 +118,7 @@ context_menu_focus publishes the current enabled item or empty-menu container.
 context_menu_hit :: proc(menu: ^viewmodel.Ui_Context_Menu_State, point: geometry.Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L105)
 
 context_menu_hit resolves a row without admitting its disabled action.
 
@@ -103,9 +130,21 @@ context_menu_hit resolves a row without admitting its disabled action.
 context_menu_id :: proc(menu: ^viewmodel.Ui_Context_Menu_State, local_id: int = 0) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L39)
 
 context_menu_id qualifies popup nodes by their opening generation.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-is-exercise-target"></a>
+
+### `context_menu_is_exercise_target`
+
+```odin
+context_menu_is_exercise_target :: proc(target: viewmodel.Ui_Node_Id) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L182)
+
+Distinguish the document node from its generation-qualified exercise controls.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-item-rect"></a>
 
@@ -115,7 +154,7 @@ context_menu_id qualifies popup nodes by their opening generation.
 context_menu_item_rect :: proc(menu: ^viewmodel.Ui_Context_Menu_State, index: int) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L94)
 
 context_menu_item_rect returns one row's shared drawing and hit-test geometry.
 
@@ -124,10 +163,10 @@ context_menu_item_rect returns one row's shared drawing and hit-test geometry.
 ### `context_menu_key`
 
 ```odin
-context_menu_key :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, event: input.Input_Event) {...}
+context_menu_key :: proc(menu: ^viewmodel.Ui_Context_Menu_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, event: input.Input_Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L441)
 
 context_menu_key applies popup-only navigation without Terminal key interpretation.
 
@@ -139,7 +178,7 @@ context_menu_key applies popup-only navigation without Terminal key interpretati
 context_menu_keyboard_anchor :: proc(state: ^core.Euclid_General_State) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L344)
 
 context_menu_keyboard_anchor uses current prepared caret geometry or pane fallback.
 
@@ -151,7 +190,7 @@ context_menu_keyboard_anchor uses current prepared caret geometry or pane fallba
 context_menu_move :: proc(menu: ^viewmodel.Ui_Context_Menu_State, direction: int, edge: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L76)
 
 context_menu_move finds one enabled command, wrapping once through bounded storage.
 
@@ -163,7 +202,7 @@ context_menu_move finds one enabled command, wrapping once through bounded stora
 context_menu_navigation_key :: proc(menu: ^viewmodel.Ui_Context_Menu_State, key: input.Input_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L423)
 
 Apply directional keys independently of command activation and dismissal.
 
@@ -175,9 +214,21 @@ Apply directional keys independently of command activation and dismissal.
 context_menu_open :: proc(state: ^core.Euclid_General_State, target: viewmodel.Ui_Node_Id, anchor: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L293)
 
 context_menu_open records an immutable target while preserving selection and cursor.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-open-at-focus"></a>
+
+### `context_menu_open_at_focus`
+
+```odin
+context_menu_open_at_focus :: proc(state: ^core.Euclid_General_State, target: viewmodel.Ui_Node_Id) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L514)
+
+Anchor keyboard and accessibility popup requests to their actual link or pane.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-opening-key"></a>
 
@@ -187,9 +238,21 @@ context_menu_open records an immutable target while preserving selection and cur
 context_menu_opening_key :: proc(event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L478)
 
 context_menu_opening_key recognizes reserved Euclid popup chords.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-padding"></a>
+
+### `context_menu_padding`
+
+```odin
+context_menu_padding :: proc(menu: ^viewmodel.Ui_Context_Menu_State) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L27)
+
+context_menu_padding preserves geometry for popup state initialized by older callers.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-paste-available"></a>
 
@@ -199,7 +262,7 @@ context_menu_opening_key recognizes reserved Euclid popup chords.
 context_menu_paste_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L116)
 
 context_menu_paste_available preserves prompt readiness and foreground ownership.
 
@@ -211,7 +274,7 @@ context_menu_paste_available preserves prompt readiness and foreground ownership
 context_menu_place :: proc(anchor: geometry.Vector2, size: geometry.Vector2, window: viewmodel.Ui_Window_Metrics) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L280)
 
 context_menu_place keeps the popup inside the current logical window.
 
@@ -220,10 +283,10 @@ context_menu_place keeps the popup inside the current logical window.
 ### `context_menu_pointer_items`
 
 ```odin
-context_menu_pointer_items :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, frame: input.Input_Frame, result: input.Input_Frame, captured: input.Input_Mouse_Buttons) {...}
+context_menu_pointer_items :: proc(menu: ^viewmodel.Ui_Context_Menu_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, frame: input.Input_Frame, result: input.Input_Frame, captured: input.Input_Mouse_Buttons) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L536)
 
 Retain all popup presses, activating only a matching left-button release.
 
@@ -235,7 +298,7 @@ Retain all popup presses, activating only a matching left-button release.
 context_menu_pointer_target :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, child_capture: bool) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L377)
 
 context_menu_pointer_target admits content presses without stealing child capture.
 
@@ -247,7 +310,7 @@ context_menu_pointer_target admits content presses without stealing child captur
 context_menu_prepare :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L653)
 
 context_menu_prepare converges native popup requests before semantic publication.
 
@@ -259,7 +322,7 @@ context_menu_prepare converges native popup requests before semantic publication
 context_menu_publish :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L617)
 
 context_menu_publish registers content-free popup nodes in the staged hierarchy.
 
@@ -271,7 +334,7 @@ context_menu_publish registers content-free popup nodes in the staged hierarchy.
 context_menu_refresh :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L154)
 
 context_menu_refresh derives availability without reading clipboard content.
 
@@ -283,7 +346,7 @@ context_menu_refresh derives availability without reading clipboard content.
 context_menu_route :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, storage: []input.Input_Event, child_capture: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L600)
 
 context_menu_route runs before ordinary routing and returns only unowned input.
 
@@ -295,7 +358,7 @@ context_menu_route runs before ordinary routing and returns only unowned input.
 context_menu_route_keyboard :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, claims: ^input.Input_Event_Claim_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L485)
 
 context_menu_route_keyboard claims popup events and their correlated text.
 
@@ -307,9 +370,21 @@ context_menu_route_keyboard claims popup events and their correlated text.
 context_menu_route_pointer :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, child_capture: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L563)
 
 context_menu_route_pointer isolates complete popup pointer transactions.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-row-height"></a>
+
+### `context_menu_row_height`
+
+```odin
+context_menu_row_height :: proc(menu: ^viewmodel.Ui_Context_Menu_State) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L33)
+
+context_menu_row_height preserves geometry for popup state initialized by older callers.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-size"></a>
 
@@ -319,7 +394,7 @@ context_menu_route_pointer isolates complete popup pointer transactions.
 context_menu_size :: proc(state: ^core.Euclid_General_State) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L211)
 
 Measure admitted labels with a conservative minimum width for unprepared fonts.
 
@@ -331,7 +406,7 @@ Measure admitted labels with a conservative minimum width for unprepared fonts.
 context_menu_surface_items :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L263)
 
 Supply surface commands independently of popup navigation and rendering.
 
@@ -343,9 +418,21 @@ Supply surface commands independently of popup navigation and rendering.
 context_menu_target_valid :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L124)
 
 context_menu_target_valid rejects changed content, processes, and hidden geometry.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-context-menu-wrap-advance"></a>
+
+### `context_menu_wrap_advance`
+
+```odin
+context_menu_wrap_advance :: proc(face: view_font.Font_Face, percent: int) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L231)
+
+Use the drawing font's column advance for wrapping, even before glyphs are ready.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-draw-encoded-context-menu"></a>
 
@@ -355,9 +442,21 @@ context_menu_target_valid rejects changed content, processes, and hidden geometr
 draw_encoded_context_menu :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/context_menu.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/context_menu.odin#L704)
 
 draw_encoded_context_menu renders the popup after all ordinary UI passes.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-draw-encoded-membership"></a>
+
+### `draw_encoded_membership`
+
+```odin
+draw_encoded_membership :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin#L113)
+
+Paint the popup after ordinary UI; labels never retain pointers across content reloads.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-draw-encoded-tooltip"></a>
 
@@ -367,19 +466,343 @@ draw_encoded_context_menu renders the popup after all ordinary UI passes.
 draw_encoded_tooltip :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L173)
 
 draw_encoded_tooltip encodes the visible tooltip above all other UI content.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-draw-encoded-tooltip-panel"></a>
+
+### `draw_encoded_tooltip_panel`
+
+```odin
+draw_encoded_tooltip_panel :: proc(encoder: ^native.Draw_Encoder, box: geometry.Rectangle) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L200)
+
+draw_encoded_tooltip_panel places high elevation beneath unchanged box chrome.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-available"></a>
+
+### `membership_available`
+
+```odin
+membership_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L29)
+
+Custom destinations include empty and read-only heads, but never Favorites.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-checkbox"></a>
+
+### `membership_checkbox`
+
+```odin
+membership_checkbox :: proc(state: ^core.Euclid_General_State, index: int, frame: input.Input_Frame) -> uiwidgets.Checkbox_Params {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L89)
+
+Use the standard checkbox press/release widget; its accepted state is never optimistic.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-close"></a>
+
+### `membership_close`
+
+```odin
+membership_close :: proc(state: ^core.Euclid_General_State, restore: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L82)
+
+Discard popup transactions and optionally restore the star-adjacent trigger's focus.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-commands"></a>
+
+### `membership_commands`
+
+```odin
+membership_commands :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin#L12)
+
+Consume UUID/opening-qualified native commands without allowing a stale popup to retarget.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-commit"></a>
+
+### `membership_commit`
+
+```odin
+membership_commit :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L264)
+
+Apply accepted membership before Library borrows projection rows for this frame.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-draw-row"></a>
+
+### `membership_draw_row`
+
+```odin
+membership_draw_row :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, index: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin#L88)
+
+Draw accepted checkboxes and borrowed labels inside a scroll-clipped destination list.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-focus"></a>
+
+### `membership_focus`
+
+```odin
+membership_focus :: proc(state: ^core.Euclid_General_State, id: uuid.Identifier) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L26)
+
+Keyboard and native focus reveal any destination without rebuilding or copying its label.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-id"></a>
+
+### `membership_id`
+
+```odin
+membership_id :: proc(menu: ^viewmodel.Ui_Collection_Membership_State, id: uuid.Identifier = {}) -> viewmodel.Ui_Node_Id {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L40)
+
+Popup identities capture their opening serial; checkboxes additionally capture owner UUIDs.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-key"></a>
+
+### `membership_key`
+
+```odin
+membership_key :: proc(state: ^core.Euclid_General_State, event: input.Input_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L63)
+
+Keep popup keyboard ownership through repeat and release and reject held activation.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-move"></a>
+
+### `membership_move`
+
+```odin
+membership_move :: proc(state: ^core.Euclid_General_State, direction: int, edge: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L46)
+
+Move through current Library order, wrapping only for ordinary arrow and tab navigation.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-new-id"></a>
+
+### `membership_new_id`
+
+```odin
+membership_new_id :: proc(set: ^collections.Set) -> (: uuid.Identifier, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L214)
+
+Generate a fresh collision-checked identity without reviving removed aliases or positions.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-open"></a>
+
+### `membership_open`
+
+```odin
+membership_open :: proc(state: ^core.Euclid_General_State, anchor: geometry.Rectangle) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L103)
+
+Opening captures selection, generation and anchor; no collection data is copied into the popup.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-order"></a>
+
+### `membership_order`
+
+```odin
+membership_order :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L51)
+
+Sort reusable indexes in Library order only when the accepted collection revision changes.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-pending-mutation"></a>
+
+### `membership_pending_mutation`
+
+```odin
+membership_pending_mutation :: proc(state: ^core.Euclid_General_State) -> (: collections.Mutation, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L234)
+
+Resolve pending intent after flushing a destructive target's dirty name in queue order.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-place"></a>
+
+### `membership_place`
+
+```odin
+membership_place :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L172)
+
+Bound the header and scroll viewport to the current world pane.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-pointer"></a>
+
+### `membership_pointer`
+
+```odin
+membership_pointer :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L140)
+
+Capture identity at press and reject a release whose row moved under the pointer.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-prepare"></a>
+
+### `membership_prepare`
+
+```odin
+membership_prepare :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin#L59)
+
+Final geometry validation happens after splitters, layout and selection commits.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-publish-row"></a>
+
+### `membership_publish_row`
+
+```odin
+membership_publish_row :: proc(state: ^core.Euclid_General_State, index: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_view.odin#L33)
+
+Publish real checkbox roles with accepted values and the same clipped geometry as pointer input.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-request"></a>
+
+### `membership_request`
+
+```odin
+membership_request :: proc(state: ^core.Euclid_General_State, id: uuid.Identifier) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L191)
+
+Capture the exact accepted placement at activation so later stale removal cannot retarget.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-route"></a>
+
+### `membership_route`
+
+```odin
+membership_route :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, storage: []input.Input_Event) -> input.Input_Frame {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L191)
+
+Isolate complete popup pointer/key transactions before underlying controls see the frame.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-route-keys"></a>
+
+### `membership_route_keys`
+
+```odin
+membership_route_keys :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, claims: ^input.Input_Event_Claim_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L170)
+
+Claim complete keyboard transactions, including correlated text and post-dismissal key release.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-row"></a>
+
+### `membership_row`
+
+```odin
+membership_row :: proc(menu: ^viewmodel.Ui_Collection_Membership_State, index: int) -> geometry.Rectangle {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L13)
+
+Return the shared unclipped row bounds; all painting and hit testing use this geometry.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-row-height"></a>
+
+### `membership_row_height`
+
+```odin
+membership_row_height :: proc(text_size_percent, control_size_percent: int) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L19)
+
+Keep existing text-required row geometry while independently enlarging its target.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-scroll"></a>
+
+### `membership_scroll`
+
+```odin
+membership_scroll :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) -> uiwidgets.Scroll_Container_Update_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership_input.odin#L118)
+
+Wheel, track and thumb interaction use the same scroll container as other Euclid panels.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-set-initial-focus"></a>
+
+### `membership_set_initial_focus`
+
+```odin
+membership_set_initial_focus :: proc(state: ^core.Euclid_General_State, id: uuid.Identifier) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L141)
+
+Focus the initial collection row without changing the caller's focus origin.
+
+<a id="symbol-odin-odin-src-view-ui-overlay-procedure-membership-valid"></a>
+
+### `membership_valid`
+
+```odin
+membership_valid :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/membership.odin#L149)
+
+Anchor loss, recording, target changes and generation replacement invalidate opening intent.
 
 <a id="symbol-odin-odin-src-view-ui-overlay-procedure-tooltip-control-source"></a>
 
 ### `tooltip_control_source`
 
 ```odin
-tooltip_control_source :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, owner: viewmodel.Ui_Node_Id, control_id: int) -> viewmodel.Ui_Tooltip_Source {...}
+tooltip_control_source :: proc(shared: ^viewmodel.Ui_Shared_Interaction_State, semantic: ^viewmodel.Ui_Semantic_Focus_State, owner: viewmodel.Ui_Node_Id, control_id: int) -> viewmodel.Ui_Tooltip_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L77)
 
 tooltip_control_source reports whether pointer routing or keyboard focus reaches a control.
 
@@ -394,7 +817,7 @@ suppress hover. Keyboard reach matches the visible focus-outline rule.
 tooltip_copy_text :: proc(content: ^viewmodel.Ui_Tooltip_Content, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L43)
 
 tooltip_copy_text copies UTF-8 into bounded storage, truncating at a codepoint boundary.
 
@@ -406,7 +829,7 @@ tooltip_copy_text copies UTF-8 into bounded storage, truncating at a codepoint b
 tooltip_dismiss :: proc(tooltip: ^viewmodel.Ui_Tooltip_State, owner: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L68)
 
 tooltip_dismiss hides one owner's tooltip until a different owner is offered.
 
@@ -418,7 +841,7 @@ tooltip_dismiss hides one owner's tooltip until a different owner is offered.
 tooltip_escape_pressed :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L93)
 
 tooltip_escape_pressed reports whether the frame carries an Escape key press.
 
@@ -430,7 +853,7 @@ tooltip_escape_pressed reports whether the frame carries an Escape key press.
 tooltip_frame_begin :: proc(tooltip: ^viewmodel.Ui_Tooltip_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L38)
 
 tooltip_frame_begin clears the previous frame's offer before controls prepare.
 
@@ -442,7 +865,7 @@ tooltip_frame_begin clears the previous frame's offer before controls prepare.
 tooltip_frame_resolve :: proc(tooltip: ^viewmodel.Ui_Tooltip_State, facts: Tooltip_Frame_Facts) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L122)
 
 tooltip_frame_resolve commits this frame's visible tooltip from its offer and gates.
 
@@ -454,7 +877,7 @@ tooltip_frame_resolve commits this frame's visible tooltip from its offer and ga
 tooltip_offer :: proc(tooltip: ^viewmodel.Ui_Tooltip_State, offer: Tooltip_Offer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L53)
 
 tooltip_offer proposes one tooltip; a pointer offer supersedes a keyboard offer.
 
@@ -466,7 +889,7 @@ tooltip_offer proposes one tooltip; a pointer offer supersedes a keyboard offer.
 tooltip_offer_ready :: proc(tooltip: ^viewmodel.Ui_Tooltip_State, now_seconds: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L106)
 
 tooltip_offer_ready advances hover timing and reports whether the offer may show.
 
@@ -478,13 +901,12 @@ tooltip was visible recently, which lets adjacent controls switch without delay.
 ### `tooltip_place`
 
 ```odin
-tooltip_place :: proc(anchor: geometry.Rectangle, size: geometry.Vector2, window: geometry.Rectangle) -> geometry.Rectangle {...}
+tooltip_place :: proc(anchor: geometry.Rectangle, size: geometry.Vector2, window: geometry.Rectangle, prefer_above: bool = false) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L144)
 
-tooltip_place positions a tooltip below its anchor, flipping above and clamping
-so the result stays inside the window margins whenever it fits.
+tooltip_place positions a tooltip relative to its anchor and clamps to window margins.
 
 ## Structs
 
@@ -496,7 +918,7 @@ so the result stays inside the window margins whenever it fits.
 Tooltip_Frame_Facts :: struct {now_seconds: f64, window_focused: bool, suppressed: bool, dismiss: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L30)
 
 Tooltip_Frame_Facts carries the frame-level inputs that gate tooltip visibility.
 
@@ -505,9 +927,9 @@ Tooltip_Frame_Facts carries the frame-level inputs that gate tooltip visibility.
 ### `Tooltip_Offer`
 
 ```odin
-Tooltip_Offer :: struct {owner: viewmodel.Ui_Node_Id, source: viewmodel.Ui_Tooltip_Source, anchor: geometry.Rectangle, text: string}
+Tooltip_Offer :: struct {owner: viewmodel.Ui_Node_Id, source: viewmodel.Ui_Tooltip_Source, anchor: geometry.Rectangle, prefer_above: bool, text: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/overlay/tooltip.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/tooltip.odin#L21)
 
 Tooltip_Offer borrows one control's tooltip text for the current preparation pass.

@@ -2,14 +2,14 @@
 
 # Odin Package `accessibility`
 
-Source: [`src/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility)
+Source: [`src/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility)
 
 ## Source Files
 
-- [`src/accessibility/native_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin)
-- [`src/accessibility/native_storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin)
-- [`src/accessibility/publication.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin)
-- [`src/accessibility/publication_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin)
+- [`src/accessibility/native_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin)
+- [`src/accessibility/native_storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin)
+- [`src/accessibility/publication.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin)
+- [`src/accessibility/publication_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin)
 
 ## Enums
 
@@ -21,7 +21,7 @@ Source: [`src/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/d7a
 Action_Queue_Status :: enum u8 {Ok, Closing, Full, Invalid_Target, Payload_Overflow}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L73)
 
 Action_Queue_Status identifies one bounded action-ingress outcome.
 
@@ -33,7 +33,7 @@ Action_Queue_Status identifies one bounded action-ingress outcome.
 Identity_Domain :: enum u8 {Synthetic, Ui, Dynview, Presentation, Terminal}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L12)
 
 Identity_Domain distinguishes semantic identity owners in native lookup keys.
 
@@ -45,7 +45,7 @@ Identity_Domain distinguishes semantic identity owners in native lookup keys.
 Publication_Action :: enum u8 {Focus, Activate, Toggle, Increment, Decrement, Set_To_Bound, Set_Value, Replace_Selected_Text, Set_Text_Selection, Select, Expand, Collapse, Scroll, Show_Context_Menu}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L34)
 
 Publication_Action identifies one owner action accepted by a projected node.
 
@@ -57,7 +57,7 @@ Publication_Action identifies one owner action accepted by a projected node.
 Publication_Role :: enum u8 {Label, Text_Run, Button, Checkbox, Slider, Accordion_Header, Panel, Status, Search_Input, Tree, Tree_Item, Menu, Menu_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L17)
 
 Publication_Role identifies the portable native role for the projected child.
 
@@ -69,7 +69,7 @@ Publication_Role identifies the portable native role for the projected child.
 Publication_Status :: enum u8 {Ok, Invalid_Id, Duplicate_Id, Missing_Parent, Cycle, Unreachable_Node, Invalid_Utf8, Invalid_Bounds, Capacity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L191)
 
 Publication_Status identifies one rejected static native-tree fact.
 
@@ -83,7 +83,7 @@ Publication_Status identifies one rejected static native-tree fact.
 action_queue_close :: proc(queue: ^Action_Queue) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L304)
 
 action_queue_close rejects new callbacks while preserving accepted drainable work.
 
@@ -95,7 +95,7 @@ action_queue_close rejects new callbacks while preserving accepted drainable wor
 action_queue_diagnostics_snapshot :: proc(queue: ^Action_Queue) -> Action_Queue_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L314)
 
 action_queue_diagnostics_snapshot returns synchronized queue pressure counters.
 
@@ -107,7 +107,7 @@ action_queue_diagnostics_snapshot returns synchronized queue pressure counters.
 action_queue_is_bounded_and_closeable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L162)
 
 Verify callback ingress is FIFO, bounded, and denied after close.
 
@@ -119,7 +119,7 @@ Verify callback ingress is FIFO, bounded, and denied after close.
 action_queue_pop :: proc(queue: ^Action_Queue, destination: ^Queued_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L286)
 
 action_queue_pop removes one copied request at the display-thread boundary.
 
@@ -131,7 +131,7 @@ action_queue_pop removes one copied request at the display-thread boundary.
 action_queue_push :: proc(queue: ^Action_Queue, request: ^Queued_Action) -> Action_Queue_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L256)
 
 action_queue_push copies one validated pointer-free request into bounded storage.
 
@@ -143,7 +143,7 @@ action_queue_push copies one validated pointer-free request into bounded storage
 action_queue_rejects_invalid_and_overflowing_requests :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L194)
 
 Verify malformed payloads and full queues are rejected without overwrite.
 
@@ -155,21 +155,57 @@ Verify malformed payloads and full queues are rejected without overwrite.
 bounds_are_valid :: proc(bounds: Bounds) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L236)
 
 bounds_are_valid accepts only finite rectangles with nonnegative extents.
 
-<a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-ancestor"></a>
+<a id="symbol-odin-odin-src-accessibility-procedure-control-input-matches-node"></a>
 
-### `control_node_validate_ancestor`
+### `control_input_matches_node`
 
 ```odin
-control_node_validate_ancestor :: proc(value: ^Control_Tree_Publication, start, ancestor: u64, missing, exhausted: Publication_Status) -> Publication_Status {...}
+control_input_matches_node :: proc(value: ^Control_Tree_Publication, node: Control_Publication, source: Control_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L827)
 
-control_node_validate_ancestor walks one bounded parent chain.
+control_input_matches_node compares facts and selections, never backing addresses.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-input-matches-selection"></a>
+
+### `control_input_matches_selection`
+
+```odin
+control_input_matches_selection :: proc(value: ^Control_Tree_Publication, node: Control_Publication, source: Control_Publication_Input) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L858)
+
+Compare byte-addressed selection against the immutable character-width table.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-node-text-ranges-fit"></a>
+
+### `control_node_text_ranges_fit`
+
+```odin
+control_node_text_ranges_fit :: proc(value: ^Control_Tree_Publication, node: Control_Publication) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L310)
+
+control_node_text_ranges_fit rejects negative and overflowing copied-string ranges.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-characters"></a>
+
+### `control_node_validate_characters`
+
+```odin
+control_node_validate_characters :: proc(value: ^Control_Tree_Publication, node: Control_Publication, text_length: int) -> Publication_Status {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L324)
+
+control_node_validate_characters proves copied UTF-8 widths and selection indices.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-content"></a>
 
@@ -179,33 +215,9 @@ control_node_validate_ancestor walks one bounded parent chain.
 control_node_validate_content :: proc(value: ^Control_Tree_Publication, node: Control_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L351)
 
 control_node_validate_content proves one node's geometry, text, and range.
-
-<a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-hierarchy"></a>
-
-### `control_node_validate_hierarchy`
-
-```odin
-control_node_validate_hierarchy :: proc(value: ^Control_Tree_Publication, node: Control_Publication) -> Publication_Status {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L316)
-
-control_node_validate_hierarchy proves parent reachability and descendant facts.
-
-<a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-identity"></a>
-
-### `control_node_validate_identity`
-
-```odin
-control_node_validate_identity :: proc(value: ^Control_Tree_Publication, node: Control_Publication, index: int) -> Publication_Status {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L266)
-
-control_node_validate_identity rejects empty, root, and duplicate native IDs.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-node-validate-relation"></a>
 
@@ -215,7 +227,7 @@ control_node_validate_identity rejects empty, root, and duplicate native IDs.
 control_node_validate_relation :: proc(value: ^Control_Tree_Publication, node: Control_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L297)
 
 control_node_validate_relation rejects controls targets absent from the tree.
 
@@ -227,7 +239,7 @@ control_node_validate_relation rejects controls targets absent from the tree.
 control_publication_from_input :: proc(source: Control_Publication_Input) -> Control_Publication {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L502)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L559)
 
 control_publication_from_input copies non-text facts into owned storage.
 
@@ -236,10 +248,10 @@ control_publication_from_input copies non-text facts into owned storage.
 ### `control_publication_text`
 
 ```odin
-control_publication_text :: proc(value: ^Control_Tree_Publication, offset, length: u16) -> string {...}
+control_publication_text :: proc(value: ^Control_Tree_Publication, offset, length: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L271)
 
 control_publication_text returns one validated copied string slice.
 
@@ -251,9 +263,33 @@ control_publication_text returns one validated copied string slice.
 control_text_boundary :: proc(value: string, offset: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L260)
 
 control_text_boundary reports whether one byte offset starts a UTF-8 character.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-allocate"></a>
+
+### `control_tree_allocate`
+
+```odin
+control_tree_allocate :: proc(value: ^Control_Tree_Publication, input: Tree_Publication_Input) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L683)
+
+control_tree_allocate reserves publication storage on the display owner.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-allocate-relations"></a>
+
+### `control_tree_allocate_relations`
+
+```odin
+control_tree_allocate_relations :: proc(value: ^Control_Tree_Publication, count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L714)
+
+Allocate indexed hierarchy storage in the publication's independently retired domain.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-tree-append"></a>
 
@@ -263,7 +299,7 @@ control_text_boundary reports whether one byte offset starts a UTF-8 character.
 control_tree_append :: proc(candidate: ^Control_Tree_Publication, source: Control_Publication_Input) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L584)
 
 control_tree_append copies one source into the next candidate slot.
 
@@ -272,10 +308,10 @@ control_tree_append copies one source into the next candidate slot.
 ### `control_tree_build`
 
 ```odin
-control_tree_build :: proc(destination: ^Control_Tree_Publication, input: Tree_Publication_Input) -> Publication_Status {...}
+control_tree_build :: proc(destination: ^Control_Tree_Publication, input: Tree_Publication_Input, memory: ^storage.Tlsf_Owner) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L628)
 
 control_tree_build copies one complete validated ordinary-control projection.
 
@@ -287,7 +323,7 @@ control_tree_build copies one complete validated ordinary-control projection.
 control_tree_builds_mixed_ordinary_controls :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L218)
 
 Verify Phase 2 controls retain complete native-ready semantic facts.
 
@@ -299,7 +335,7 @@ Verify Phase 2 controls retain complete native-ready semantic facts.
 control_tree_builds_search_and_tree_hierarchy :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L244)
 
 Verify nested Phase 4 controls retain hierarchy and active descendant identity.
 
@@ -311,9 +347,33 @@ Verify nested Phase 4 controls retain hierarchy and active descendant identity.
 control_tree_builds_utf8_editable_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L312)
 
 Verify editable text copies UTF-8 widths and byte selections as characters.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-candidate"></a>
+
+### `control_tree_candidate`
+
+```odin
+control_tree_candidate :: proc(input: Tree_Publication_Input, memory: ^storage.Tlsf_Owner) -> Control_Tree_Publication {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L611)
+
+control_tree_candidate initializes normalized root facts for a detached generation.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-children"></a>
+
+### `control_tree_children`
+
+```odin
+control_tree_children :: proc(value: ^Control_Tree_Publication) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L755)
+
+control_tree_children groups committed child order without callback scratch.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-tree-copy-character-metadata"></a>
 
@@ -323,7 +383,7 @@ Verify editable text copies UTF-8 widths and byte selections as characters.
 control_tree_copy_character_metadata :: proc(destination: ^Control_Tree_Publication, node: ^Control_Publication, source: Control_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L503)
 
 Copy UTF-8 character widths and word starts into bounded publication storage.
 
@@ -335,7 +395,7 @@ Copy UTF-8 character widths and word starts into bounded publication storage.
 control_tree_copy_characters :: proc(destination: ^Control_Tree_Publication, node: ^Control_Publication, source: Control_Publication_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L542)
 
 control_tree_copy_characters copies UTF-8 widths and selection character indices.
 
@@ -344,12 +404,24 @@ control_tree_copy_characters copies UTF-8 widths and selection character indices
 ### `control_tree_copy_text`
 
 ```odin
-control_tree_copy_text :: proc(destination: ^Control_Tree_Publication, value: string, offset, length: ^u16) -> bool {...}
+control_tree_copy_text :: proc(destination: ^Control_Tree_Publication, value: string, offset, length: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L488)
 
 control_tree_copy_text appends one borrowed string into publication-owned storage.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-destroy"></a>
+
+### `control_tree_destroy`
+
+```odin
+control_tree_destroy :: proc(value: ^Control_Tree_Publication) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L739)
+
+control_tree_destroy reclaims a detached tree exclusively on its display owner.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-tree-find-id"></a>
 
@@ -359,9 +431,45 @@ control_tree_copy_text appends one borrowed string into publication-owned storag
 control_tree_find_id :: proc(value: ^Control_Tree_Publication, native_id: u64) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L285)
 
 control_tree_find_id resolves one projected native ID without allocation.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-matches-input"></a>
+
+### `control_tree_matches_input`
+
+```odin
+control_tree_matches_input :: proc(value: ^Control_Tree_Publication, input: Tree_Publication_Input) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L875)
+
+control_tree_matches_input permits unchanged display updates without allocation.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-measure"></a>
+
+### `control_tree_measure`
+
+```odin
+control_tree_measure :: proc(input: Tree_Publication_Input) -> (: [2]int, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L662)
+
+control_tree_measure checks aggregate lengths before publication allocation.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-parents-exist"></a>
+
+### `control_tree_parents_exist`
+
+```odin
+control_tree_parents_exist :: proc(value: ^Control_Tree_Publication) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L414)
+
+control_tree_parents_exist rejects missing parents before child-list construction.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-tree-rejects-dangling-cycles-and-unrelated-active-descendants"></a>
 
@@ -371,7 +479,7 @@ control_tree_find_id resolves one projected native ID without allocation.
 control_tree_rejects_dangling_cycles_and_unrelated_active_descendants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L375)
 
 Verify malformed Phase 4 hierarchy cannot replace a complete publication.
 
@@ -383,9 +491,21 @@ Verify malformed Phase 4 hierarchy cannot replace a complete publication.
 control_tree_rejects_non_boundary_text_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L351)
 
 Verify editable text rejects selection offsets inside a UTF-8 sequence.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-scales-owned-nodes-text-and-widths"></a>
+
+### `control_tree_scales_owned_nodes_text_and_widths`
+
+```odin
+control_tree_scales_owned_nodes_text_and_widths :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L18)
+
+Verify accepted native projections exceed every former control/text ceiling.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-control-tree-validate"></a>
 
@@ -395,21 +515,45 @@ Verify editable text rejects selection offsets inside a UTF-8 sequence.
 control_tree_validate :: proc(value: ^Control_Tree_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L395)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L376)
 
 control_tree_validate proves IDs, text, bounds, roles, and ranges are complete.
 
-<a id="symbol-odin-odin-src-accessibility-procedure-control-trees-match"></a>
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-validate-graph"></a>
 
-### `control_trees_match`
+### `control_tree_validate_graph`
 
 ```odin
-control_trees_match :: proc(left, right: Control_Tree_Publication) -> bool {...}
+control_tree_validate_graph :: proc(value: ^Control_Tree_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L428)
 
-control_trees_match reports semantic equality while ignoring generation.
+control_tree_validate_graph proves rooted ancestry in linear display-owner work.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-control-tree-walk-root"></a>
+
+### `control_tree_walk_root`
+
+```odin
+control_tree_walk_root :: proc(value: ^Control_Tree_Publication, starts, ends, visited: []int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L464)
+
+control_tree_walk_root computes ancestry intervals without recursive stack growth.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-native-id-admit-slot"></a>
+
+### `native_id_admit_slot`
+
+```odin
+native_id_admit_slot :: proc(registry: ^Native_Id_Registry) -> (: int, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L210)
+
+Reuse retired record backing without ever reusing its numeric native identity.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-native-id-lookup"></a>
 
@@ -419,7 +563,7 @@ control_trees_match reports semantic equality while ignoring generation.
 native_id_lookup :: proc(registry: ^Native_Id_Registry, native_id: u64) -> (: Qualified_Identity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L225)
 
 native_id_lookup resolves one active native ID back to its qualified identity.
 
@@ -431,7 +575,7 @@ native_id_lookup resolves one active native ID back to its qualified identity.
 native_id_registry_accepts_owner_qualified_zero :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L66)
 
 Verify zero local IDs are valid only when qualified by a UI owner domain.
 
@@ -443,9 +587,21 @@ Verify zero local IDs are valid only when qualified by a UI owner domain.
 native_id_registry_accepts_stable_uuid_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L43)
 
 Verify UUID-backed semantic identities do not require an unrelated local ID.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-native-id-registry-allocate"></a>
+
+### `native_id_registry_allocate`
+
+```odin
+native_id_registry_allocate :: proc(registry: ^Native_Id_Registry) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L136)
+
+Reserve mapping tables before publishing the synthetic root mapping.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-native-id-registry-bounds-popup-retirement"></a>
 
@@ -455,19 +611,31 @@ Verify UUID-backed semantic identities do not require an unrelated local ID.
 native_id_registry_bounds_popup_retirement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L124)
 
-Verify repeated popup retirement never reuses IDs and eventually rejects admission.
+Verify repeated popup retirement reuses slots without reusing native IDs.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-native-id-registry-destroy"></a>
+
+### `native_id_registry_destroy`
+
+```odin
+native_id_registry_destroy :: proc(registry: ^Native_Id_Registry) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L157)
+
+native_id_registry_destroy releases display-owned mapping slots after close.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-native-id-registry-init"></a>
 
 ### `native_id_registry_init`
 
 ```odin
-native_id_registry_init :: proc(registry: ^Native_Id_Registry) {...}
+native_id_registry_init :: proc(registry: ^Native_Id_Registry, memory: ^storage.Tlsf_Owner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L103)
 
 native_id_registry_init reserves the synthetic root ID for one window session.
 
@@ -479,7 +647,7 @@ native_id_registry_init reserves the synthetic root ID for one window session.
 native_id_registry_preserves_session_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L8)
 
 Verify native IDs are monotonic, reversible, retired, and never reused.
 
@@ -491,7 +659,7 @@ Verify native IDs are monotonic, reversible, retired, and never reused.
 native_id_registry_rejects_capacity_exhaustion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage_test.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage_test.odin#L92)
 
 Verify the registry rejects exhaustion without wrapping or retargeting IDs.
 
@@ -503,7 +671,7 @@ Verify the registry rejects exhaustion without wrapping or retargeting IDs.
 native_id_resolve :: proc(registry: ^Native_Id_Registry, identity: Qualified_Identity) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L168)
 
 native_id_resolve returns an existing mapping or allocates one monotonically.
 
@@ -515,7 +683,7 @@ native_id_resolve returns an existing mapping or allocates one monotonically.
 native_id_retire :: proc(registry: ^Native_Id_Registry, native_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L237)
 
 native_id_retire invalidates one mapping without making its ID reusable.
 
@@ -527,7 +695,7 @@ native_id_retire invalidates one mapping without making its ID reusable.
 numeric_range_is_valid :: proc(value: Numeric_Range) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L245)
 
 numeric_range_is_valid accepts finite ordered values and one positive step.
 
@@ -539,7 +707,7 @@ numeric_range_is_valid accepts finite ordered values and one positive step.
 phase_two_control_fixture :: proc() -> [6]Control_Publication_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L153)
 
 phase_two_control_fixture returns representative ordinary-control facts.
 
@@ -551,7 +719,7 @@ phase_two_control_fixture returns representative ordinary-control facts.
 protected_button_publication_differences_complete_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L473)
 
 Verify identical button frames are suppressed and removal publishes a root-only tree.
 
@@ -563,9 +731,21 @@ Verify identical button frames are suppressed and removal publishes a root-only 
 protected_close :: proc(protected: ^Protected_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L853)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1205)
 
 protected_close prevents callbacks from observing publication storage as current.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-acquire"></a>
+
+### `protected_control_acquire`
+
+```odin
+protected_control_acquire :: proc(protected: ^Protected_Control_Publication) -> ^Control_Publication_Lease {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L896)
+
+protected_control_acquire borrows immutable storage without callback allocation.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-protected-control-close"></a>
 
@@ -575,9 +755,69 @@ protected_close prevents callbacks from observing publication storage as current
 protected_control_close :: proc(protected: ^Protected_Control_Publication) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L980)
 
 protected_control_close rejects observations before native teardown begins.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-collect"></a>
+
+### `protected_control_collect`
+
+```odin
+protected_control_collect :: proc(protected: ^Protected_Control_Publication) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L942)
+
+protected_control_collect reclaims retired generations at a display boundary.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-commit"></a>
+
+### `protected_control_commit`
+
+```odin
+protected_control_commit :: proc(protected: ^Protected_Control_Publication, slot: ^Control_Publication_Lease, candidate: Control_Tree_Publication) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L814)
+
+protected_control_commit swaps complete generations while preserving leased predecessors.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-growth-failure-preserves-predecessor"></a>
+
+### `protected_control_growth_failure_preserves_predecessor`
+
+```odin
+protected_control_growth_failure_preserves_predecessor :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L108)
+
+Verify allocation failure preserves predecessor leases and unchanged reuse allocates nothing.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-leases-retire-only-on-display-collection"></a>
+
+### `protected_control_leases_retire_only_on_display_collection`
+
+```odin
+protected_control_leases_retire_only_on_display_collection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L64)
+
+Verify overlapping immutable readers survive replacement and close until collection.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-release"></a>
+
+### `protected_control_release`
+
+```odin
+protected_control_release :: proc(protected: ^Protected_Control_Publication, lease: ^Control_Publication_Lease) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L913)
+
+protected_control_release relinquishes a lease; only display collection frees it.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-protected-control-snapshot"></a>
 
@@ -587,9 +827,9 @@ protected_control_close rejects observations before native teardown begins.
 protected_control_snapshot :: proc(protected: ^Protected_Control_Publication, destination: ^Control_Tree_Publication) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L964)
 
-protected_control_snapshot copies one immutable complete callback view.
+protected_control_snapshot borrows a descriptor for display-owner-only inspection.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-protected-control-tree-suppresses-and-preserves"></a>
 
@@ -599,9 +839,21 @@ protected_control_snapshot copies one immutable complete callback view.
 protected_control_tree_suppresses_and_preserves :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L422)
 
 Verify identical trees suppress generations and invalid ranges preserve state.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-protected-control-wait-drained"></a>
+
+### `protected_control_wait_drained`
+
+```odin
+protected_control_wait_drained :: proc(protected: ^Protected_Control_Publication) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L929)
+
+protected_control_wait_drained joins accepted readers after native callbacks stop.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-protected-publication-preserves-last-good-value"></a>
 
@@ -611,7 +863,7 @@ Verify identical trees suppress generations and invalid ranges preserve state.
 protected_publication_preserves_last_good_value :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L571)
 
 Verify invalid replacement preserves the last good protected generation.
 
@@ -623,7 +875,7 @@ Verify invalid replacement preserves the last good protected generation.
 protected_publication_tracks_bounds_and_host_focus :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L593)
 
 Verify meaningful host bounds and focus changes advance publication generations.
 
@@ -635,7 +887,7 @@ Verify meaningful host bounds and focus changes advance publication generations.
 protected_publish :: proc(protected: ^Protected_Publication, width, height: f64, focused: bool) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L816)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1168)
 
 protected_publish atomically replaces the last good publication.
 
@@ -647,7 +899,7 @@ protected_publish atomically replaces the last good publication.
 protected_publish_button :: proc(protected: ^Protected_Publication, input: Button_Publication_Input) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1133)
 
 protected_publish_button atomically publishes one changed button or root-only tree.
 
@@ -659,7 +911,7 @@ protected_publish_button atomically publishes one changed button or root-only tr
 protected_publish_controls :: proc(protected: ^Protected_Control_Publication, input: Tree_Publication_Input) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L779)
 
 protected_publish_controls atomically retains one changed complete tree.
 
@@ -671,7 +923,7 @@ protected_publish_controls atomically retains one changed complete tree.
 protected_snapshot :: proc(protected: ^Protected_Publication, destination: ^Static_Publication) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L837)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1189)
 
 protected_snapshot copies one immutable callback view while admission remains open.
 
@@ -683,7 +935,7 @@ protected_snapshot copies one immutable callback view while admission remains op
 publication_build :: proc(destination: ^Static_Publication, width, height: f64, focused: bool) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1040)
 
 publication_build creates one complete Phase 1 root and static child.
 
@@ -695,7 +947,7 @@ publication_build creates one complete Phase 1 root and static child.
 publication_build_button :: proc(destination: ^Static_Publication, input: Button_Publication_Input) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1069)
 
 publication_build_button creates one complete root and real button projection.
 
@@ -707,7 +959,7 @@ publication_build_button creates one complete root and real button projection.
 publication_build_root :: proc(destination: ^Static_Publication, bounds: Bounds, focused: bool) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1104)
 
 publication_build_root creates a root-only tree after the projected button leaves.
 
@@ -719,7 +971,7 @@ publication_build_root creates a root-only tree after the projected button leave
 publication_builds_real_button :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L504)
 
 Verify the Phase 2 fixture retains exact real-button role, state, and actions.
 
@@ -731,9 +983,21 @@ Verify the Phase 2 fixture retains exact real-button role, state, and actions.
 publication_builds_static_root_and_child :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L458)
 
 Verify the Phase 1 fixture is complete, stable, and snapshot-owned.
+
+<a id="symbol-odin-odin-src-accessibility-procedure-publication-fail-allocate"></a>
+
+### `publication_fail_allocate`
+
+```odin
+publication_fail_allocate :: proc(data: rawptr, mode: runtime.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : runtime.Allocator_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L8)
+
+publication_fail_allocate denies growth without touching existing TLSF pools.
 
 <a id="symbol-odin-odin-src-accessibility-procedure-publication-rejects-malformed-tree-facts"></a>
 
@@ -743,7 +1007,7 @@ Verify the Phase 1 fixture is complete, stable, and snapshot-owned.
 publication_rejects_malformed_tree_facts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication_test.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication_test.odin#L531)
 
 Verify each malformed static-tree class is rejected before native translation.
 
@@ -755,7 +1019,7 @@ Verify each malformed static-tree class is rejected before native translation.
 publication_validate :: proc(value: ^Static_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1026)
 
 publication_validate proves the complete rooted-tree contract.
 
@@ -767,7 +1031,7 @@ publication_validate proves the complete rooted-tree contract.
 publication_validate_child :: proc(value: ^Static_Publication) -> Publication_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L996)
 
 publication_validate_child proves the projected child's complete tree contract.
 
@@ -779,7 +1043,7 @@ publication_validate_child proves the projected child's complete tree contract.
 publications_match :: proc(left, right: Static_Publication) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L1124)
 
 publications_match reports semantic equality while ignoring generation counters.
 
@@ -793,7 +1057,7 @@ publications_match reports semantic equality while ignoring generation counters.
 Action_Queue :: struct {mutex: sync.Mutex, entries: [ACTION_QUEUE_CAPACITY]Queued_Action, read_index: int, write_index: int, count: int, closing: bool, diagnostics: Action_Queue_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L92)
 
 Action_Queue owns synchronized fixed-capacity callback ingress storage.
 
@@ -805,7 +1069,7 @@ Action_Queue owns synchronized fixed-capacity callback ingress storage.
 Action_Queue_Diagnostics :: struct {accepted: u64, drained: u64, closing_rejections: u64, overflows: u64, invalid_requests: u64, peak_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L82)
 
 Action_Queue_Diagnostics records accepted and rejected ingress pressure.
 
@@ -817,7 +1081,7 @@ Action_Queue_Diagnostics records accepted and rejected ingress pressure.
 Bounds :: struct {x0, y0, x1, y1: f64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L204)
 
 Bounds stores one finite non-inverted rectangle in logical window coordinates.
 
@@ -829,7 +1093,7 @@ Bounds stores one finite non-inverted rectangle in logical window coordinates.
 Button_Publication_Input :: struct {present: bool, child_id: u64, root_bounds: Bounds, child_bounds: Bounds, label: string, window_focused: bool, child_enabled: bool, child_focusable: bool, child_focused: bool, child_supports_focus: bool, child_supports_activate: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L176)
 
 Button_Publication_Input groups one complete display-owned button projection.
 
@@ -838,10 +1102,10 @@ Button_Publication_Input groups one complete display-owned button projection.
 ### `Control_Publication`
 
 ```odin
-Control_Publication :: struct {native_id: u64, parent_native_id: u64, active_descendant_native_id: u64, controls_native_id: u64, role: Publication_Role, bounds: Bounds, label_offset: u16, label_length: u16, value_offset: u16, value_length: u16, placeholder_offset: u16, placeholder_length: u16, character_offset: u16, character_count: u16, cursor_character: u16, anchor_character: u16, word_start_offset: u16, word_start_count: u16, actions: Publication_Action_Set, range: Numeric_Range, enabled: bool, focusable: bool, focused: bool, checked: bool, selected: bool, expanded: bool, busy: bool, text_present: bool, level: u16, position_in_set: u16, set_size: u16}
+Control_Publication :: struct {native_id: u64, parent_native_id: u64, active_descendant_native_id: u64, controls_native_id: u64, role: Publication_Role, bounds: Bounds, label_offset: int, label_length: int, value_offset: int, value_length: int, placeholder_offset: int, placeholder_length: int, character_offset: int, character_count: int, cursor_character: int, anchor_character: int, word_start_offset: int, word_start_count: int, actions: Publication_Action_Set, range: Numeric_Range, enabled: bool, focusable: bool, focused: bool, checked: bool, selected: bool, expanded: bool, busy: bool, text_present: bool, level: u32, position_in_set: u32, set_size: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L100)
 
 Control_Publication owns one copied native-ready ordinary control record.
 
@@ -850,22 +1114,34 @@ Control_Publication owns one copied native-ready ordinary control record.
 ### `Control_Publication_Input`
 
 ```odin
-Control_Publication_Input :: struct {native_id: u64, parent_native_id: u64, active_descendant_native_id: u64, controls_native_id: u64, role: Publication_Role, bounds: Bounds, label: string, value: string, placeholder: string, actions: Publication_Action_Set, range: Numeric_Range, enabled: bool, focusable: bool, focused: bool, checked: bool, selected: bool, expanded: bool, busy: bool, text_present: bool, text_cursor_byte: int, text_anchor_byte: int, level: u16, position_in_set: u16, set_size: u16}
+Control_Publication_Input :: struct {native_id: u64, parent_native_id: u64, active_descendant_native_id: u64, controls_native_id: u64, role: Publication_Role, bounds: Bounds, label: string, value: string, placeholder: string, actions: Publication_Action_Set, range: Numeric_Range, enabled: bool, focusable: bool, focused: bool, checked: bool, selected: bool, expanded: bool, busy: bool, text_present: bool, text_cursor_byte: int, text_anchor_byte: int, level: u32, position_in_set: u32, set_size: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L64)
 
 Control_Publication_Input borrows one complete semantic control for one copy.
+
+<a id="symbol-odin-odin-src-accessibility-struct-Control-Publication-Lease"></a>
+
+### `Control_Publication_Lease`
+
+```odin
+Control_Publication_Lease :: struct {value: Control_Tree_Publication, readers: int, next: ^Control_Publication_Lease}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L169)
+
+Control_Publication_Lease pins immutable storage until the callback releases it.
 
 <a id="symbol-odin-odin-src-accessibility-struct-Control-Tree-Publication"></a>
 
 ### `Control_Tree_Publication`
 
 ```odin
-Control_Tree_Publication :: struct {generation: u64, root_id: u64, root_bounds: Bounds, bounds_scale: f64, window_focused: bool, controls: [CONTROL_NODE_CAPACITY]Control_Publication, text: [CONTROL_TEXT_CAPACITY]u8, character_lengths: [CONTROL_CHARACTER_CAPACITY]u8, word_starts: [CONTROL_CHARACTER_CAPACITY]u8, control_count: int, text_count: int, character_count: int, word_start_count: int}
+Control_Tree_Publication :: struct {generation: u64, root_id: u64, root_bounds: Bounds, bounds_scale: f64, window_focused: bool, memory: ^storage.Tlsf_Owner, controls: []Control_Publication, text: []u8, character_lengths: []u8, word_starts: []u8, children: []u64, child_offsets: []int, child_counts: []int, index: map[u64]int, control_count: int, text_count: int, character_count: int, word_start_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L135)
 
 Control_Tree_Publication owns a complete rooted ordinary-control tree.
 
@@ -877,19 +1153,19 @@ Control_Tree_Publication owns a complete rooted ordinary-control tree.
 Native_Id_Diagnostics :: struct {allocated: u64, retired: u64, peak_active: int, exhaustion: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L38)
 
-Native_Id_Diagnostics records bounded allocation and retirement pressure.
+Native_Id_Diagnostics records live mapping and monotonic-ID retirement pressure.
 
 <a id="symbol-odin-odin-src-accessibility-struct-Native-Id-Entry"></a>
 
 ### `Native_Id_Entry`
 
 ```odin
-Native_Id_Entry :: struct {identity: Qualified_Identity, native_id: u64, active: bool}
+Native_Id_Entry :: struct {identity: Qualified_Identity, native_id: u64, active: bool, free_next: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L30)
 
 Native_Id_Entry retains one live or retired session-local mapping.
 
@@ -898,12 +1174,12 @@ Native_Id_Entry retains one live or retired session-local mapping.
 ### `Native_Id_Registry`
 
 ```odin
-Native_Id_Registry :: struct {entries: [NATIVE_ID_CAPACITY]Native_Id_Entry, count: int, active_count: int, next_id: u64, diagnostics: Native_Id_Diagnostics}
+Native_Id_Registry :: struct {memory: ^storage.Tlsf_Owner, entries: [dynamic]Native_Id_Entry, identities: map[Qualified_Identity]int, native_ids: map[u64]int, count: int, active_count: int, next_id: u64, free_head: int, diagnostics: Native_Id_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L46)
 
-Native_Id_Registry owns monotonic mappings for one native window session.
+Native_Id_Registry owns indexed mappings and reusable slots for one native session.
 
 <a id="symbol-odin-odin-src-accessibility-struct-Numeric-Range"></a>
 
@@ -913,7 +1189,7 @@ Native_Id_Registry owns monotonic mappings for one native window session.
 Numeric_Range :: struct {minimum: f64, maximum: f64, current: f64, step: f64, vertical: bool, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L54)
 
 Numeric_Range stores one validated native-ready ranged-control value.
 
@@ -922,10 +1198,10 @@ Numeric_Range stores one validated native-ready ranged-control value.
 ### `Protected_Control_Publication`
 
 ```odin
-Protected_Control_Publication :: struct {mutex: sync.Mutex, current: Control_Tree_Publication, closing: bool}
+Protected_Control_Publication :: struct {mutex: sync.Mutex, drained: sync.Cond, readers: int, memory: ^storage.Tlsf_Owner, current: Control_Tree_Publication, active: ^Control_Publication_Lease, retired: ^Control_Publication_Lease, closing: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L157)
 
 Protected_Control_Publication serializes complete tree snapshots for callbacks.
 
@@ -937,7 +1213,7 @@ Protected_Control_Publication serializes complete tree snapshots for callbacks.
 Protected_Publication :: struct {mutex: sync.Mutex, current: Static_Publication, closing: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L229)
 
 Protected_Publication serializes callback snapshots with display-owned updates.
 
@@ -949,7 +1225,7 @@ Protected_Publication serializes callback snapshots with display-owned updates.
 Qualified_Identity :: struct {domain: Identity_Domain, owner_domain: u16, local_id: u64, stable_uuid: [16]u8, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L21)
 
 Qualified_Identity preserves every fact required to reject stale native targets.
 
@@ -961,7 +1237,7 @@ Qualified_Identity preserves every fact required to reject stale native targets.
 Queued_Action :: struct {kind: u16, target_native_id: u64, publication_generation: u64, numeric_value: f64, has_numeric_value: bool, replace_entire_text: bool, payload: [ACTION_PAYLOAD_CAPACITY]u8, payload_length: int, selection_anchor: u16, selection_focus: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/native_storage.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/native_storage.odin#L59)
 
 Queued_Action stores one callback-copied request without native pointers.
 
@@ -973,7 +1249,7 @@ Queued_Action stores one callback-copied request without native pointers.
 Static_Publication :: struct {generation: u64, root_id: u64, child_present: bool, child_id: u64, child_parent_id: u64, child_role: Publication_Role, root_bounds: Bounds, child_bounds: Bounds, label: [STATIC_LABEL_CAPACITY]u8, label_length: int, window_focused: bool, child_enabled: bool, child_focusable: bool, child_focused: bool, child_supports_focus: bool, child_supports_activate: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L209)
 
 Static_Publication owns every fact exposed by the Phase 1 native tree.
 
@@ -985,6 +1261,6 @@ Static_Publication owns every fact exposed by the Phase 1 native tree.
 Tree_Publication_Input :: struct {root_bounds: Bounds, bounds_scale: f64, window_focused: bool, controls: []Control_Publication_Input}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/publication.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/publication.odin#L92)
 
 Tree_Publication_Input borrows one complete flat ordinary-control projection.

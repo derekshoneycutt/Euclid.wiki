@@ -2,26 +2,43 @@
 
 # Odin Package `uiwidgets`
 
-Source: [`src/view/ui/widgets`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets)
+Source: [`src/view/ui/widgets`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets)
 
 ## Source Files
 
-- [`src/view/ui/widgets/button.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin)
-- [`src/view/ui/widgets/checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin)
-- [`src/view/ui/widgets/container.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/container.odin)
-- [`src/view/ui/widgets/disclosure.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/disclosure.odin)
-- [`src/view/ui/widgets/icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin)
-- [`src/view/ui/widgets/input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin)
-- [`src/view/ui/widgets/input_box_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin)
-- [`src/view/ui/widgets/input_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_geometry.odin)
-- [`src/view/ui/widgets/list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/list_item.odin)
-- [`src/view/ui/widgets/range.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin)
-- [`src/view/ui/widgets/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin)
-- [`src/view/ui/widgets/sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin)
-- [`src/view/ui/widgets/text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin)
-- [`src/view/ui/widgets/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_panel.odin)
+- [`src/view/ui/widgets/button.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin)
+- [`src/view/ui/widgets/checkbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin)
+- [`src/view/ui/widgets/checkbox_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox_geometry.odin)
+- [`src/view/ui/widgets/container.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/container.odin)
+- [`src/view/ui/widgets/disclosure.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/disclosure.odin)
+- [`src/view/ui/widgets/focus.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/focus.odin)
+- [`src/view/ui/widgets/icon_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin)
+- [`src/view/ui/widgets/input_box.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin)
+- [`src/view/ui/widgets/input_box_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin)
+- [`src/view/ui/widgets/input_geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_geometry.odin)
+- [`src/view/ui/widgets/list_item.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/list_item.odin)
+- [`src/view/ui/widgets/range.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin)
+- [`src/view/ui/widgets/scroll.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin)
+- [`src/view/ui/widgets/sliders.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin)
+- [`src/view/ui/widgets/surface_shadow.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/surface_shadow.odin)
+- [`src/view/ui/widgets/text_button.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin)
+- [`src/view/ui/widgets/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_panel.odin)
+- [`src/view/ui/widgets/unicode_completion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin)
+- [`src/view/ui/widgets/unicode_completion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin)
 
 ## Enums
+
+<a id="symbol-odin-odin-src-view-ui-widgets-enum-Input-Box-Padding"></a>
+
+### `Input_Box_Padding`
+
+```odin
+Input_Box_Padding :: enum {Default, Compact}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L19)
+
+Input_Box_Padding selects the shared text inset for an input box.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-enum-Input-Box-Run-Kind"></a>
 
@@ -31,7 +48,7 @@ Source: [`src/view/ui/widgets`](https://github.com/derekshoneycutt/Euclid/blob/d
 Input_Box_Run_Kind :: enum {Word, Whitespace, Punctuation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L25)
 
 Input_Box_Run_Kind defines the three homogeneous double-click selection classes.
 
@@ -42,10 +59,10 @@ Input_Box_Run_Kind defines the three homogeneous double-click selection classes.
 ### `build_slider_knob`
 
 ```odin
-build_slider_knob :: proc(slider_track: geometry.Rectangle, ratio: f32) -> (: f32, : geometry.Rectangle) {...}
+build_slider_knob :: proc(slider_track: geometry.Rectangle, ratio: f32, scale := f32(1)) -> (: f32, : geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L80)
 
 Build knob geometry from track bounds and normalized ratio.
 
@@ -57,7 +74,7 @@ Build knob geometry from track bounds and normalized ratio.
 build_vertical_scrollbar :: proc(input: Vertical_Scrollbar_Input, scrollbar_width: f32, thumb_min_height: f32) -> Vertical_Scrollbar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L420)
 
 Build scrollbar track/thumb geometry for current scroll state.
 
@@ -69,7 +86,7 @@ Build scrollbar track/thumb geometry for current scroll state.
 button_publish_semantics :: proc(input: Button_Action_Input) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L49)
 
 button_publish_semantics registers one prepared button and pointer focus.
 
@@ -81,7 +98,7 @@ button_publish_semantics registers one prepared button and pointer focus.
 button_resolve_action :: proc(input: Button_Action_Input) -> Button_Action_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L69)
 
 button_resolve_action publishes semantics and converges pointer and addressed input.
 
@@ -93,7 +110,7 @@ button_resolve_action publishes semantics and converges pointer and addressed in
 button_semantic_states :: proc(enabled: bool) -> viewmodel.Ui_Node_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L39)
 
 button_semantic_states returns ordinary focusable button state.
 
@@ -105,7 +122,7 @@ button_semantic_states returns ordinary focusable button state.
 checkbox_apply_semantics :: proc(params: Checkbox_Params, press_owner: ^viewmodel.Ui_Press_Owner_State, result: ^Checkbox_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L192)
 
 checkbox_apply_semantics publishes state and consumes one addressed toggle.
 
@@ -117,7 +134,7 @@ checkbox_apply_semantics publishes state and consumes one addressed toggle.
 checkbox_box_drawn_rect :: proc(rect: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L144)
 
 Build square checkbox box centered inside caller-provided rect.
 
@@ -129,7 +146,7 @@ Build square checkbox box centered inside caller-provided rect.
 checkbox_draw_result :: proc(params: Checkbox_Params) -> Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L226)
 
 checkbox_draw_result builds immutable control geometry without actions or publication.
 
@@ -141,7 +158,7 @@ checkbox_draw_result builds immutable control geometry without actions or public
 checkbox_label_layout :: proc(params: Checkbox_Params, box_rect: geometry.Rectangle, hit_rect: geometry.Rectangle) -> (: geometry.Rectangle, : geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L43)
 
 Measure and place the optional checkbox label, returning its rect and merged hit rect.
 
@@ -153,7 +170,7 @@ Measure and place the optional checkbox label, returning its rect and merged hit
 checkbox_local_mouse :: proc(mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L133)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -165,7 +182,7 @@ Convert screen-space mouse position into local interaction space.
 checkbox_owns_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L63)
 
 Resolve whether this checkbox currently owns the shared press state.
 
@@ -177,7 +194,7 @@ Resolve whether this checkbox currently owns the shared press state.
 checkbox_release_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, params: Checkbox_Params, can_interact: bool, hovered_item: bool, owns_press: ^bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L92)
 
 Release shared press ownership and resolve checkbox toggle output.
 
@@ -189,7 +206,7 @@ Release shared press ownership and resolve checkbox toggle output.
 checkbox_resolve_interaction :: proc(params: Checkbox_Params, press_owner: ^viewmodel.Ui_Press_Owner_State, local_mouse: geometry.Vector2, hit_rect: geometry.Rectangle, out: ^Checkbox_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L162)
 
 Resolve hover capture and release for one checkbox, writing toggle state.
 
@@ -201,7 +218,7 @@ Resolve hover capture and release for one checkbox, writing toggle state.
 checkbox_try_capture_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, params: Checkbox_Params, hovered: bool, can_interact: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L73)
 
 Capture shared press ownership for a checkbox when it is newly pressed.
 
@@ -213,7 +230,7 @@ Capture shared press ownership for a checkbox when it is newly pressed.
 checkbox_union_rect :: proc(a, b: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L117)
 
 Return the smallest rectangle that contains both a and b.
 
@@ -225,7 +242,7 @@ Return the smallest rectangle that contains both a and b.
 clamp_scroll_position :: proc(scroll_y: ^f32, max_scroll: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L382)
 
 Clamp scroll offset to [0, max_scroll] range.
 
@@ -237,21 +254,45 @@ Clamp scroll offset to [0, max_scroll] range.
 container_geometry :: proc(rect: geometry.Rectangle, border_thickness: f32) -> Container_Draw_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/container.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/container.odin#L11)
 
 Return clamped outer and inner geometry without drawing the container.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-checkbox-geometry"></a>
+
+### `draw_encoded_checkbox_geometry`
+
+```odin
+draw_encoded_checkbox_geometry :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, checked: bool, scale := f32(1)) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox_geometry.odin#L8)
+
+Draw the shared square checkbox without retaining or rendering its borrowed label.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-disclosure"></a>
 
 ### `draw_encoded_disclosure`
 
 ```odin
-draw_encoded_disclosure :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, expanded: bool) {...}
+draw_encoded_disclosure :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, expanded: bool, tint: color.Color_RGBA8 = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/disclosure.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/disclosure.odin#L9)
 
 draw_encoded_disclosure encodes one collapsed or expanded accordion chevron.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-focus-ring"></a>
+
+### `draw_encoded_focus_ring`
+
+```odin
+draw_encoded_focus_ring :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, scale := f32(1)) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/focus.odin#L8)
+
+draw_encoded_focus_ring keeps keyboard focus visible on both dark and selected fills.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box"></a>
 
@@ -261,9 +302,81 @@ draw_encoded_disclosure encodes one collapsed or expanded accordion chevron.
 draw_encoded_input_box :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L658)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1393)
 
-draw_encoded_input_box renders one prepared read-only field inside its clip.
+draw_encoded_input_box renders prepared text, selection, caret, and completion.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-caret"></a>
+
+### `draw_encoded_input_box_caret`
+
+```odin
+draw_encoded_input_box_caret :: proc(encoder: ^native.Draw_Encoder, prepared: Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1636)
+
+draw_encoded_input_box_caret contrasts each caret fragment with its selected or plain backing.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-completion"></a>
+
+### `draw_encoded_input_box_completion`
+
+```odin
+draw_encoded_input_box_completion :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1652)
+
+draw_encoded_input_box_completion borrows the regular text path for the inline hint.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-multiline-line"></a>
+
+### `draw_encoded_input_box_multiline_line`
+
+```odin
+draw_encoded_input_box_multiline_line :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, row: Input_Box_Visual_Line, bounds: geometry.Rectangle) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1591)
+
+draw_encoded_input_box_multiline_line paints one clipped visual row and selection.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-multiline-text"></a>
+
+### `draw_encoded_input_box_multiline_text`
+
+```odin
+draw_encoded_input_box_multiline_text :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1558)
+
+draw_encoded_input_box_multiline_text renders wrapped rows and selection in place.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-preedit"></a>
+
+### `draw_encoded_input_box_preedit`
+
+```odin
+draw_encoded_input_box_preedit :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1422)
+
+draw_encoded_input_box_preedit presents composition without committing its bytes.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-input-box-text"></a>
+
+### `draw_encoded_input_box_text`
+
+```odin
+draw_encoded_input_box_text :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1518)
+
+draw_encoded_input_box_text clips full shaped runs so selection never changes glyph layout.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-draw-encoded-scrollbar"></a>
 
@@ -273,7 +386,7 @@ draw_encoded_input_box renders one prepared read-only field inside its clip.
 draw_encoded_scrollbar :: proc(encoder: ^native.Draw_Encoder, scrollbar: Vertical_Scrollbar_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L107)
 
 Draw the prepared track and thumb above content using the shared UI palette.
 
@@ -285,7 +398,7 @@ Draw the prepared track and thumb above content using the shared UI palette.
 icon_button_complete_result :: proc(params: Icon_Button_Params, press_owner: ^viewmodel.Ui_Press_Owner_State, slot_rect: geometry.Rectangle, result: ^Icon_Button_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L125)
 
 icon_button_complete_result attaches authoritative geometry and action state.
 
@@ -297,7 +410,7 @@ icon_button_complete_result attaches authoritative geometry and action state.
 icon_button_icon_draw_rect :: proc(rect: geometry.Rectangle, inset_scale: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L100)
 
 Resolve icon draw rectangle centered in slot using min-dimension sizing.
 
@@ -309,7 +422,7 @@ Resolve icon draw rectangle centered in slot using min-dimension sizing.
 icon_button_local_mouse :: proc(mouse: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L91)
 
 Resolve local mouse position from screen-space plus scroll offset.
 
@@ -321,7 +434,7 @@ Resolve local mouse position from screen-space plus scroll offset.
 icon_button_owns_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L47)
 
 Return whether this icon button owns the shared press state.
 
@@ -333,7 +446,7 @@ Return whether this icon button owns the shared press state.
 icon_button_release_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, owns_press: ^bool, mouse: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L75)
 
 Release shared press ownership for an icon button when the mouse hold ends.
 
@@ -345,19 +458,67 @@ Release shared press ownership for an icon button when the mouse hold ends.
 icon_button_try_capture_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, params: Icon_Button_Params, hovered: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L57)
 
 Capture shared press ownership for an icon button on initial click.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-accept-completion"></a>
+
+### `input_box_accept_completion`
+
+```odin
+input_box_accept_completion :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, candidate: Unicode_Completion, result: ^Input_Box_Update) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L107)
+
+input_box_accept_completion checks complete capacity before replacing the suffix.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-accept-end-suggestion"></a>
+
+### `input_box_accept_end_suggestion`
+
+```odin
+input_box_accept_end_suggestion :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, policy: Input_Box_Edit_Policy, result: ^Input_Box_Update) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L118)
+
+input_box_accept_end_suggestion rejects stale frame-borrowed spelling corrections.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-apply-commit-event"></a>
+
+### `input_box_apply_commit_event`
+
+```odin
+input_box_apply_commit_event :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, result: ^Input_Box_Update, multiline: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L638)
+
+input_box_apply_commit_event replaces the active selection atomically.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-apply-completion-event"></a>
+
+### `input_box_apply_completion_event`
+
+```odin
+input_box_apply_completion_event :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, policy: Input_Box_Edit_Policy, result: ^Input_Box_Update) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L77)
+
+input_box_apply_completion_event consumes completion before ordinary key editing.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-apply-edit-control"></a>
 
 ### `input_box_apply_edit_control`
 
 ```odin
-input_box_apply_edit_control :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, clipboard_text: string, result: ^Input_Box_Update) -> bool {...}
+input_box_apply_edit_control :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, result: ^Input_Box_Update, options: Input_Box_Edit_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L566)
 
 input_box_apply_edit_control handles one supported control-key edit chord.
 
@@ -366,10 +527,10 @@ input_box_apply_edit_control handles one supported control-key edit chord.
 ### `input_box_apply_edit_event`
 
 ```odin
-input_box_apply_edit_event :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, clipboard_text: string, result: ^Input_Box_Update) {...}
+input_box_apply_edit_event :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, result: ^Input_Box_Update, options: Input_Box_Edit_Options) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L601)
 
 input_box_apply_edit_event applies one text or keyboard event to bounded storage.
 
@@ -378,10 +539,10 @@ input_box_apply_edit_event applies one text or keyboard event to bounded storage
 ### `input_box_apply_edit_keyboard`
 
 ```odin
-input_box_apply_edit_keyboard :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, frame: input.Input_Frame, clipboard_text: string = "") -> Input_Box_Update {...}
+input_box_apply_edit_keyboard :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, frame: input.Input_Frame, options: Input_Box_Edit_Options = {}) -> Input_Box_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L796)
 
 input_box_apply_edit_keyboard mutates caller-owned text from one ordered frame.
 
@@ -393,9 +554,21 @@ input_box_apply_edit_keyboard mutates caller-owned text from one ordered frame.
 input_box_apply_focused_input :: proc(params: Input_Box_Params, resolved: ^Input_Box_Params) -> Input_Box_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L830)
 
 input_box_apply_focused_input resolves editable or read-only keyboard policy.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-apply-key-edit"></a>
+
+### `input_box_apply_key_edit`
+
+```odin
+input_box_apply_key_edit :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event, result: ^Input_Box_Update, options: Input_Box_Edit_Options) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L680)
+
+input_box_apply_key_edit applies one ordinary editable keyboard event.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-apply-keyboard"></a>
 
@@ -405,7 +578,7 @@ input_box_apply_focused_input resolves editable or read-only keyboard policy.
 input_box_apply_keyboard :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, frame: input.Input_Frame) -> Input_Box_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L389)
 
 input_box_apply_keyboard updates read-only navigation and reports copy intent.
 
@@ -414,10 +587,10 @@ input_box_apply_keyboard updates read-only navigation and reports copy intent.
 ### `input_box_apply_semantic_text`
 
 ```odin
-input_box_apply_semantic_text :: proc(params: Input_Box_Params, resolved: ^Input_Box_Params) -> bool {...}
+input_box_apply_semantic_text :: proc(params: Input_Box_Params, resolved: ^Input_Box_Params, update: ^Input_Box_Update) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L910)
 
 input_box_apply_semantic_text consumes copied native edits through owner storage.
 
@@ -429,7 +602,7 @@ input_box_apply_semantic_text consumes copied native edits through owner storage
 input_box_begin_selection :: proc(params: Input_Box_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1026)
 
 input_box_begin_selection resolves an admitted click without changing single-hit rounding.
 
@@ -441,9 +614,9 @@ input_box_begin_selection resolves an admitted click without changing single-hit
 input_box_byte_column :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L162)
 
-input_box_byte_column returns the codepoint column for one byte boundary.
+input_box_byte_column returns the display-cell column at one byte boundary.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-capture-selection"></a>
 
@@ -453,7 +626,7 @@ input_box_byte_column returns the codepoint column for one byte boundary.
 input_box_capture_selection :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, result: ^Input_Box_Update) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L553)
 
 input_box_capture_selection copies the current selected bytes into an update.
 
@@ -465,9 +638,21 @@ input_box_capture_selection copies the current selected bytes into an update.
 input_box_clamp_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L147)
 
-input_box_clamp_boundary clamps one byte offset to a UTF-8 codepoint boundary.
+input_box_clamp_boundary clamps one byte offset to a complete grapheme boundary.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-clear-preedit"></a>
+
+### `input_box_clear_preedit`
+
+```odin
+input_box_clear_preedit :: proc(state: ^viewmodel.Ui_Input_Box_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L736)
+
+input_box_clear_preedit discards composition without changing committed text.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-column-boundary"></a>
 
@@ -477,9 +662,69 @@ input_box_clamp_boundary clamps one byte offset to a UTF-8 codepoint boundary.
 input_box_column_boundary :: proc(text: string, column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L167)
 
-input_box_column_boundary returns the byte boundary nearest one codepoint column.
+input_box_column_boundary maps a display-cell column to the nearest cluster edge.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-commit-cursor"></a>
+
+### `input_box_commit_cursor`
+
+```odin
+input_box_commit_cursor :: proc(state: ^viewmodel.Ui_Input_Box_State, destination: int, extend: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L256)
+
+Commit a navigation destination while preserving an extended selection anchor.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-commit-replacement"></a>
+
+### `input_box_commit_replacement`
+
+```odin
+input_box_commit_replacement :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, range: Input_Box_Edit_Range, replacement: string, final_length: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L473)
+
+input_box_commit_replacement applies one admitted bounded edit and updates selection.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-compact-padding-aligns-utf8-pointer-selection"></a>
+
+### `input_box_compact_padding_aligns_utf8_pointer_selection`
+
+```odin
+input_box_compact_padding_aligns_utf8_pointer_selection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L617)
+
+Verify compact padding aligns click mapping, Unicode selection, and caret geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-compact-padding-maps-double-click-run"></a>
+
+### `input_box_compact_padding_maps_double_click_run`
+
+```odin
+input_box_compact_padding_maps_double_click_run :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L683)
+
+Verify compact double-click hit testing selects the intended UTF-8 run.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-compact-padding-reveals-caret-with-compact-inset"></a>
+
+### `input_box_compact_padding_reveals_caret_with_compact_inset`
+
+```odin
+input_box_compact_padding_reveals_caret_with_compact_inset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L661)
+
+Verify compact padding keeps a narrow field's end caret inside its reveal range.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-content-revision-reconciles-to-end"></a>
 
@@ -489,21 +734,45 @@ input_box_column_boundary returns the byte boundary nearest one codepoint column
 input_box_content_revision_reconciles_to_end :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L65)
 
 Verify content publication resets selection to the UTF-8 text end exactly once.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-copy-focused-selection"></a>
+
+### `input_box_copy_focused_selection`
+
+```odin
+input_box_copy_focused_selection :: proc(params: Input_Box_Params, update: ^Input_Box_Update) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L880)
+
+input_box_copy_focused_selection publishes one bounded copy result.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-default-padding-preserves-existing-inset"></a>
+
+### `input_box_default_padding_preserves_existing_inset`
+
+```odin
+input_box_default_padding_preserves_existing_inset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L715)
+
+Verify default padding preserves the existing Library and GIF inset geometry.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-delete-selection"></a>
 
 ### `input_box_delete_selection`
 
 ```odin
-input_box_delete_selection :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, backwards: bool) -> bool {...}
+input_box_delete_selection :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, backwards: bool, result: ^Input_Box_Update) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L527)
 
-input_box_delete_selection removes a selection or one adjacent codepoint.
+input_box_delete_selection removes a selection or one adjacent grapheme.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-descriptor-projects-utf8-selection-geometry"></a>
 
@@ -513,7 +782,7 @@ input_box_delete_selection removes a selection or one adjacent codepoint.
 input_box_descriptor_projects_utf8_selection_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L743)
 
 Verify prepared descriptors expose UTF-8 byte boundaries and codepoint columns.
 
@@ -525,7 +794,7 @@ Verify prepared descriptors expose UTF-8 byte boundaries and codepoint columns.
 input_box_descriptor_rejects_read_only_mutation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L872)
 
 Verify read-only descriptor policy wins even when mutable storage is supplied.
 
@@ -537,7 +806,7 @@ Verify read-only descriptor policy wins even when mutable storage is supplied.
 input_box_double_click_accounts_for_scroll :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L980)
 
 Verify scrolling maps a double click to the visible UTF-8 word without allocation.
 
@@ -549,7 +818,7 @@ Verify scrolling maps a double click to the visible UTF-8 word without allocatio
 input_box_double_click_hits_character_cells :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L961)
 
 Verify double-click cell hits do not round the right half into the next run.
 
@@ -561,9 +830,21 @@ Verify double-click cell hits do not round the right half into the next run.
 input_box_double_click_selects_utf8_runs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L937)
 
 Verify double-click runs distinguish identifiers, Unicode, spaces, and punctuation.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-draw-preedit-selection"></a>
+
+### `input_box_draw_preedit_selection`
+
+```odin
+input_box_draw_preedit_selection :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result, preedit: string, x: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1481)
+
+input_box_draw_preedit_selection highlights SDL's selected preedit segment.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-draw-result"></a>
 
@@ -573,9 +854,33 @@ Verify double-click runs distinguish identifiers, Unicode, spaces, and punctuati
 input_box_draw_result :: proc(params: Input_Box_Params, hovered: bool) -> Input_Box_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1234)
 
 input_box_draw_result derives clipped selection and caret rectangles.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-edit-contains-line-break"></a>
+
+### `input_box_edit_contains_line_break`
+
+```odin
+input_box_edit_contains_line_break :: proc(text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L494)
+
+input_box_edit_contains_line_break rejects single-line field replacements.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-edit-is-admissible"></a>
+
+### `input_box_edit_is_admissible`
+
+```odin
+input_box_edit_is_admissible :: proc(text: string, range: Input_Box_Edit_Range, replacement: string, multiline := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L451)
+
+input_box_edit_is_admissible validates source, range, UTF-8, and field policy.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-edit-keyboard-preserves-utf8-boundaries"></a>
 
@@ -585,7 +890,7 @@ input_box_draw_result derives clipped selection and caret rectangles.
 input_box_edit_keyboard_preserves_utf8_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L153)
 
 Verify editable input replaces UTF-8 selections and applies bounded deletion.
 
@@ -597,9 +902,45 @@ Verify editable input replaces UTF-8 selections and applies bounded deletion.
 input_box_edit_keyboard_reports_cut_paste_and_submit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L436)
 
-Verify editable input cuts selections, bounds paste, and reports submission.
+Verify paste rejection is atomic while prior cut and later submission remain ordered.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-edit-rejection-preserves-state"></a>
+
+### `input_box_edit_rejection_preserves_state`
+
+```odin
+input_box_edit_rejection_preserves_state :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L476)
+
+Verify rejected bounded edits preserve source and selection and reject line breaks.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-edit-rejects-partial-grapheme-selection"></a>
+
+### `input_box_edit_rejects_partial_grapheme_selection`
+
+```odin
+input_box_edit_rejects_partial_grapheme_selection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L505)
+
+Verify selection replacement rejects a range inside a grapheme without clamping it.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-frame-moves-caret"></a>
+
+### `input_box_frame_moves_caret`
+
+```odin
+input_box_frame_moves_caret :: proc(frame: input.Input_Frame) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1139)
+
+input_box_frame_moves_caret identifies keyboard events that need caret reveal.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-frame-requests-paste"></a>
 
@@ -609,7 +950,7 @@ Verify editable input cuts selections, bounds paste, and reports submission.
 input_box_frame_requests_paste :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L819)
 
 input_box_frame_requests_paste reports whether one frame contains Ctrl+V.
 
@@ -621,9 +962,33 @@ input_box_frame_requests_paste reports whether one frame contains Ctrl+V.
 input_box_hit_boundary :: proc(params: Input_Box_Params, x: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L951)
 
 input_box_hit_boundary maps one screen x coordinate to a borrowed-text boundary.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-ime-preedit-and-commit-are-atomic"></a>
+
+### `input_box_ime_preedit_and_commit_are_atomic`
+
+```odin
+input_box_ime_preedit_and_commit_are_atomic :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L320)
+
+Verify preedit remains transient and whole commits replace the captured selection.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-ime-target-retirement-and-blur"></a>
+
+### `input_box_ime_target_retirement_and_blur`
+
+```odin
+input_box_ime_target_retirement_and_blur :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L388)
+
+Verify blur retires composition and commits from another target are ignored.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-keyboard-collapses-selection"></a>
 
@@ -633,7 +998,7 @@ input_box_hit_boundary maps one screen x coordinate to a borrowed-text boundary.
 input_box_keyboard_collapses_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L527)
 
 Verify an ordinary arrow collapses a selection before further navigation.
 
@@ -645,7 +1010,7 @@ Verify an ordinary arrow collapses a selection before further navigation.
 input_box_keyboard_navigation_is_utf8_safe :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L78)
 
 Verify navigation advances by UTF-8 codepoints and Shift preserves its anchor.
 
@@ -657,7 +1022,7 @@ Verify navigation advances by UTF-8 codepoints and Shift preserves its anchor.
 input_box_keyboard_rejects_mutation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L126)
 
 Verify text and mutation events cannot alter read-only input-box state.
 
@@ -669,19 +1034,43 @@ Verify text and mutation events cannot alter read-only input-box state.
 input_box_keyboard_select_all_and_copy :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L102)
 
 Verify select-all and copy report an ordered borrowed-text range without mutation.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-line-bounds"></a>
+
+### `input_box_line_bounds`
+
+```odin
+input_box_line_bounds :: proc(text: string, offset: int) -> (: int, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L348)
+
+input_box_line_bounds returns the hard-line range containing one grapheme boundary.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-merge-focused-update"></a>
+
+### `input_box_merge_focused_update`
+
+```odin
+input_box_merge_focused_update :: proc(update: ^Input_Box_Update, focused: Input_Box_Update) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L893)
+
+input_box_merge_focused_update combines ordered keyboard results with semantic edits.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-move-cursor"></a>
 
 ### `input_box_move_cursor`
 
 ```odin
-input_box_move_cursor :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, key: input.Input_Key, extend: bool) {...}
+input_box_move_cursor :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, key: input.Input_Key, extend: bool, layout: Input_Box_Text_Layout = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L217)
 
 input_box_move_cursor applies one read-only navigation key and selection policy.
 
@@ -693,7 +1082,7 @@ input_box_move_cursor applies one read-only navigation key and selection policy.
 input_box_multi_click_preserves_selection_until_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L997)
 
 Verify multi-click selections stay fixed across movement and focus-loss release.
 
@@ -705,7 +1094,7 @@ Verify multi-click selections stay fixed across movement and focus-loss release.
 input_box_multi_click_publishes_semantic_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1193)
 
 Verify multi-click ranges reach the existing accessibility selection publication.
 
@@ -717,7 +1106,7 @@ Verify multi-click ranges reach the existing accessibility selection publication
 input_box_multi_click_respects_pointer_admission :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1081)
 
 Verify multi-click presses cannot bypass routing, bounds, or another press owner.
 
@@ -729,9 +1118,117 @@ Verify multi-click presses cannot bypass routing, bounds, or another press owner
 input_box_multi_click_selection_supports_edits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1126)
 
 Verify editing and deletion consume the UTF-8 range selected by a double click.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-bytes-are-valid"></a>
+
+### `input_box_multiline_bytes_are_valid`
+
+```odin
+input_box_multiline_bytes_are_valid :: proc(text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L463)
+
+input_box_multiline_bytes_are_valid rejects non-normalized line breaks and NUL.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-capacity-rejects-enter-atomically"></a>
+
+### `input_box_multiline_capacity_rejects_enter_atomically`
+
+```odin
+input_box_multiline_capacity_rejects_enter_atomically :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L282)
+
+Verify note-capacity rejection preserves both text and caret.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-columns"></a>
+
+### `input_box_multiline_columns`
+
+```odin
+input_box_multiline_columns :: proc(params: Input_Box_Params) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L172)
+
+input_box_multiline_columns derives a bounded visual wrap width from prepared geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-hit-boundary"></a>
+
+### `input_box_multiline_hit_boundary`
+
+```odin
+input_box_multiline_hit_boundary :: proc(params: Input_Box_Params, x, y: f32) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L966)
+
+input_box_multiline_hit_boundary maps one pointer sample to a wrapped text boundary.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-insert-and-clipboard-normalize-lines"></a>
+
+### `input_box_multiline_insert_and_clipboard_normalize_lines`
+
+```odin
+input_box_multiline_insert_and_clipboard_normalize_lines :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L180)
+
+Verify multiline insertion normalizes clipboard line endings without partial edits.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-navigation-tracks-hard-lines"></a>
+
+### `input_box_multiline_navigation_tracks_hard_lines`
+
+```odin
+input_box_multiline_navigation_tracks_hard_lines :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L227)
+
+Verify multiline Home/End and vertical movement preserve grapheme-safe columns.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-scroll-max"></a>
+
+### `input_box_multiline_scroll_max`
+
+```odin
+input_box_multiline_scroll_max :: proc(params: Input_Box_Params, visible_rows, columns: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1132)
+
+input_box_multiline_scroll_max bounds scrolling to the prepared text extent.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-text-geometry"></a>
+
+### `input_box_multiline_text_geometry`
+
+```odin
+input_box_multiline_text_geometry :: proc(params: Input_Box_Params, inner: geometry.Rectangle, descriptor: viewmodel.Ui_Editable_Text_Descriptor, line_height: f32) -> viewmodel.Ui_Editable_Text_Geometry {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1308)
+
+input_box_multiline_text_geometry projects the active caret and same-line selection.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-multiline-wrapping-maps-visual-positions"></a>
+
+### `input_box_multiline_wrapping_maps_visual_positions`
+
+```odin
+input_box_multiline_wrapping_maps_visual_positions :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L309)
+
+Verify wrapped display coordinates map consistently between bytes and visual rows.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-next-boundary"></a>
 
@@ -741,9 +1238,21 @@ Verify editing and deletion consume the UTF-8 range selected by a double click.
 input_box_next_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L157)
 
-input_box_next_boundary returns the codepoint boundary after one offset.
+input_box_next_boundary returns the grapheme boundary after one offset.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-normalize-line-endings"></a>
+
+### `input_box_normalize_line_endings`
+
+```odin
+input_box_normalize_line_endings :: proc(source: string, destination: []u8) -> (: string, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L712)
+
+input_box_normalize_line_endings converts CR and CRLF to LF in bounded storage.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-pointer-drag-selects-borrowed-text"></a>
 
@@ -753,9 +1262,33 @@ input_box_next_boundary returns the codepoint boundary after one offset.
 input_box_pointer_drag_selects_borrowed_text :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L545)
 
 Verify pointer capture creates an ordered selection across a drag.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-preedit-byte-offset"></a>
+
+### `input_box_preedit_byte_offset`
+
+```odin
+input_box_preedit_byte_offset :: proc(text: string, codepoints: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L745)
+
+input_box_preedit_byte_offset maps an SDL codepoint offset into UTF-8 storage.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-preedit-x"></a>
+
+### `input_box_preedit_x`
+
+```odin
+input_box_preedit_x :: proc(encoder: ^native.Draw_Encoder, params: Input_Box_Params, prepared: Input_Box_Result) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1453)
+
+input_box_preedit_x masks the captured replacement and returns its display x.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-prepare"></a>
 
@@ -765,9 +1298,21 @@ Verify pointer capture creates an ordered selection across a drag.
 input_box_prepare :: proc(params: Input_Box_Params, owner: ^viewmodel.Ui_Press_Owner_State) -> Input_Box_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L529)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1153)
 
-input_box_prepare updates one read-only field and builds its draw geometry.
+input_box_prepare applies routed edits and publishes current text and draw geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-prepare-result"></a>
+
+### `input_box_prepare_result`
+
+```odin
+input_box_prepare_result :: proc(resolved: Input_Box_Params, owner: ^viewmodel.Ui_Press_Owner_State, hovered: bool, update: Input_Box_Update, semantic_changed: bool) -> Input_Box_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1185)
+
+Publish geometry, edit feedback, and final semantics from the resolved text state.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-previous-boundary"></a>
 
@@ -777,9 +1322,21 @@ input_box_prepare updates one read-only field and builds its draw geometry.
 input_box_previous_boundary :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L152)
 
-input_box_previous_boundary returns the codepoint boundary before one offset.
+input_box_previous_boundary returns the grapheme boundary before one offset.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-publish-prepared-semantics"></a>
+
+### `input_box_publish_prepared_semantics`
+
+```odin
+input_box_publish_prepared_semantics :: proc(params: Input_Box_Params, owner: ^viewmodel.Ui_Press_Owner_State, result: ^Input_Box_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1216)
+
+input_box_publish_prepared_semantics publishes a control after its parent nodes exist.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-publish-semantics"></a>
 
@@ -789,7 +1346,7 @@ input_box_previous_boundary returns the codepoint boundary before one offset.
 input_box_publish_semantics :: proc(params: Input_Box_Params, owner: ^viewmodel.Ui_Press_Owner_State, result: ^Input_Box_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L626)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1357)
 
 input_box_publish_semantics registers prepared text state and pointer focus.
 
@@ -801,7 +1358,7 @@ input_box_publish_semantics registers prepared text state and pointer focus.
 input_box_publish_text_run :: proc(params: Input_Box_Params, descriptor: viewmodel.Ui_Editable_Text_Descriptor, result: Input_Box_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1336)
 
 Publish one semantic text-run child beneath its editable input control.
 
@@ -813,7 +1370,7 @@ Publish one semantic text-run child beneath its editable input control.
 input_box_read_only_double_click_supports_copy_navigation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1162)
 
 Verify read-only word selection permits copy/navigation but rejects text mutation.
 
@@ -825,21 +1382,33 @@ Verify read-only word selection permits copy/navigation but rejects text mutatio
 input_box_reconcile_content :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, revision: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L196)
 
 input_box_reconcile_content resets interaction to newly published borrowed text.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-replace-range"></a>
+
+### `input_box_replace_range`
+
+```odin
+input_box_replace_range :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, edit: Input_Box_Replacement, result: ^Input_Box_Update = nil) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L417)
+
+input_box_replace_range admits a complete UTF-8 replacement under its line policy.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-replace-selection"></a>
 
 ### `input_box_replace_selection`
 
 ```odin
-input_box_replace_selection :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, replacement: string) -> bool {...}
+input_box_replace_selection :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, replacement: string, result: ^Input_Box_Update = nil, multiline := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L504)
 
-input_box_replace_selection replaces the selected bytes without splitting UTF-8.
+input_box_replace_selection replaces the selected grapheme range atomically.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-result-descriptor"></a>
 
@@ -849,7 +1418,7 @@ input_box_replace_selection replaces the selected bytes without splitting UTF-8.
 input_box_result_descriptor :: proc(params: Input_Box_Params) -> viewmodel.Ui_Editable_Text_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L560)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1223)
 
 input_box_result_descriptor projects current bounded selection into the descriptor.
 
@@ -861,9 +1430,21 @@ input_box_result_descriptor projects current bounded selection into the descript
 input_box_reveal_cursor :: proc(params: Input_Box_Params, align_end: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1087)
 
 input_box_reveal_cursor clamps horizontal scrolling around the active caret.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-reveal-multiline-cursor"></a>
+
+### `input_box_reveal_multiline_cursor`
+
+```odin
+input_box_reveal_multiline_cursor :: proc(params: Input_Box_Params) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1115)
+
+input_box_reveal_multiline_cursor keeps the active visual row inside the editor.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-revision-clears-multi-click-state"></a>
 
@@ -873,9 +1454,21 @@ input_box_reveal_cursor clamps horizontal scrolling around the active caret.
 input_box_revision_clears_multi_click_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1110)
 
 Verify content publication clears a captured multi-click gesture's interaction state.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-routed-text-events"></a>
+
+### `input_box_routed_text_events`
+
+```odin
+input_box_routed_text_events :: proc(params: Input_Box_Params, filtered_events: []input.Input_Event) -> []input.Input_Event {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L857)
+
+Filter text deliveries to this input box using caller-owned frame scratch.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-run-kind"></a>
 
@@ -885,7 +1478,7 @@ Verify content publication clears a captured multi-click gesture's interaction s
 input_box_run_kind :: proc(text: string, offset: int) -> Input_Box_Run_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L982)
 
 input_box_run_kind classifies a codepoint into a word, space, or punctuation run.
 
@@ -897,7 +1490,7 @@ input_box_run_kind classifies a codepoint into a word, space, or punctuation run
 input_box_scroll_tracks_caret_navigation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L584)
 
 Verify new content aligns to the end and Home reveals the beginning.
 
@@ -909,7 +1502,7 @@ Verify new content aligns to the end and Home reveals the beginning.
 input_box_select_run :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, offset: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L996)
 
 input_box_select_run selects the homogeneous UTF-8 run containing one codepoint.
 
@@ -921,7 +1514,7 @@ input_box_select_run selects the homogeneous UTF-8 run containing one codepoint.
 input_box_semantic_full_text_action_replaces_all :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L829)
 
 Verify native full-text replacement ignores the owner's current selection.
 
@@ -933,7 +1526,7 @@ Verify native full-text replacement ignores the owner's current selection.
 input_box_semantic_text_actions_preserve_utf8_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L778)
 
 Verify copied native selection and replacement commands use ordinary edit storage.
 
@@ -945,7 +1538,7 @@ Verify copied native selection and replacement commands use ordinary edit storag
 input_box_semantics_use_owner_control_relation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L11)
 
 Verify reusable input boxes publish only their caller-supplied control relation.
 
@@ -957,7 +1550,7 @@ Verify reusable input boxes publish only their caller-supplied control relation.
 input_box_single_click_metadata_preserves_dragging :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1057)
 
 Verify absent/single-click metadata preserves caret rounding and character dragging.
 
@@ -969,7 +1562,7 @@ Verify absent/single-click metadata preserves caret rounding and character dragg
 input_box_test_frame :: proc(events: []input.Input_Event) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L57)
 
 input_box_test_frame creates one ordered keyboard frame for pure widget tests.
 
@@ -981,9 +1574,33 @@ input_box_test_frame creates one ordered keyboard frame for pure widget tests.
 input_box_test_pointer_params :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, clicks: u8, x: f32) -> Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L908)
 
 input_box_test_pointer_params borrows text and state for isolated gesture tests.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-text-geometry"></a>
+
+### `input_box_text_geometry`
+
+```odin
+input_box_text_geometry :: proc(params: Input_Box_Params, inner: geometry.Rectangle, descriptor: viewmodel.Ui_Editable_Text_Descriptor) -> viewmodel.Ui_Editable_Text_Geometry {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1275)
+
+input_box_text_geometry projects one UTF-8 selection into scrolled cell geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-text-inset"></a>
+
+### `input_box_text_inset`
+
+```odin
+input_box_text_inset :: proc(params: Input_Box_Params) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L138)
+
+input_box_text_inset resolves the horizontal inset used by every input surface.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-triple-click-selects-complete-content"></a>
 
@@ -993,7 +1610,7 @@ input_box_test_pointer_params borrows text and state for isolated gesture tests.
 input_box_triple_click_selects_complete_content :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1032)
 
 Verify all-text gestures include hidden content in editable and read-only fields.
 
@@ -1005,9 +1622,45 @@ Verify all-text gestures include hidden content in editable and read-only fields
 input_box_triple_click_supports_cut_paste :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box_test.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box_test.odin#L1219)
 
 Verify cutting and pasting consume a triple-click selection through bounded storage.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-unicode-candidate"></a>
+
+### `input_box_unicode_candidate`
+
+```odin
+input_box_unicode_candidate :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string) -> Unicode_Completion {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L54)
+
+input_box_unicode_candidate excludes selection, navigation, and dismissed input.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-unicode-enabled"></a>
+
+### `input_box_unicode_enabled`
+
+```odin
+input_box_unicode_enabled :: proc(params: Input_Box_Params) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L64)
+
+input_box_unicode_enabled admits hints only when the clipped field can show them.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-update-multiline-scroll"></a>
+
+### `input_box_update_multiline_scroll`
+
+```odin
+input_box_update_multiline_scroll :: proc(params: Input_Box_Params, hovered: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1202)
+
+Clamp wheel scrolling to the bounded visual rows without changing the caret.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-update-pointer"></a>
 
@@ -1017,9 +1670,93 @@ Verify cutting and pasting consume a triple-click selection through bounded stor
 input_box_update_pointer :: proc(params: Input_Box_Params, hovered: bool, owner: ^viewmodel.Ui_Press_Owner_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L1056)
 
 input_box_update_pointer captures character drags or fixed multi-click selections.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-update-preedit"></a>
+
+### `input_box_update_preedit`
+
+```odin
+input_box_update_preedit :: proc(state: ^viewmodel.Ui_Input_Box_State, target: Input_Box_Edit_Target, event: input.Input_Event) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L759)
+
+input_box_update_preedit retains one bounded composition snapshot separately.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-vertical-boundary"></a>
+
+### `input_box_vertical_boundary`
+
+```odin
+input_box_vertical_boundary :: proc(text: string, line_start, line_end, column: int, up: bool) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L361)
+
+input_box_vertical_boundary retains a display column while moving between hard lines.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-vertical-destination"></a>
+
+### `input_box_vertical_destination`
+
+```odin
+input_box_vertical_destination :: proc(state: ^viewmodel.Ui_Input_Box_State, text: string, destination: int, key: input.Input_Key, line_columns: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L265)
+
+Move between multiline rows while retaining the user's preferred cell column.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-visual-boundary"></a>
+
+### `input_box_visual_boundary`
+
+```odin
+input_box_visual_boundary :: proc(text: string, target_row, column, columns: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L327)
+
+input_box_visual_boundary maps a wrapped display row and cell back to UTF-8 bytes.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-visual-line-range"></a>
+
+### `input_box_visual_line_range`
+
+```odin
+input_box_visual_line_range :: proc(text: string, start, columns: int) -> (: int, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L290)
+
+input_box_visual_line_range wraps one hard line at the available cell count.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-visual-position"></a>
+
+### `input_box_visual_position`
+
+```odin
+input_box_visual_position :: proc(text: string, offset, columns: int) -> Input_Box_Visual_Position {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L305)
+
+input_box_visual_position resolves the wrapped row and cell of a text boundary.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-box-visual-row-count"></a>
+
+### `input_box_visual_row_count`
+
+```odin
+input_box_visual_row_count :: proc(text: string, columns: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L182)
+
+input_box_visual_row_count counts wrapped rows without allocating a line index.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-input-frame-left-down"></a>
 
@@ -1029,7 +1766,7 @@ input_box_update_pointer captures character drags or fixed multi-click selection
 input_frame_left_down :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_geometry.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_geometry.odin#L18)
 
 Report whether the primary pointer button remains down this frame.
 
@@ -1041,7 +1778,7 @@ Report whether the primary pointer button remains down this frame.
 input_frame_left_pressed :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_geometry.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_geometry.odin#L13)
 
 Report whether the primary pointer button was pressed this frame.
 
@@ -1053,7 +1790,7 @@ Report whether the primary pointer button was pressed this frame.
 input_frame_left_released :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_geometry.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_geometry.odin#L23)
 
 Report whether the primary pointer button was released this frame.
 
@@ -1065,7 +1802,7 @@ Report whether the primary pointer button was released this frame.
 input_frame_mouse_position :: proc(frame: input.Input_Frame) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_geometry.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_geometry.odin#L7)
 
 Convert one portable screen position for UI geometry operations.
 
@@ -1077,7 +1814,7 @@ Convert one portable screen position for UI geometry operations.
 list_item_local_mouse :: proc(mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/list_item.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/list_item.odin#L24)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -1089,7 +1826,7 @@ Convert screen-space mouse position into local interaction space.
 list_item_run_press :: proc(params: List_Item_Params, press_owner: ^viewmodel.Ui_Press_Owner_State, hovered, hovered_item: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/list_item.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/list_item.odin#L56)
 
 Run the press acquire/release lifecycle for one list item; returns clicked.
 
@@ -1101,7 +1838,7 @@ Run the press acquire/release lifecycle for one list item; returns clicked.
 prepare_checkbox :: proc(params: Checkbox_Params, owner: ^viewmodel.Ui_Press_Owner_State, interactive: bool) -> Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L261)
 
 prepare_checkbox omits all interaction and semantic effects for visual-only panels.
 
@@ -1113,7 +1850,7 @@ prepare_checkbox omits all interaction and semantic effects for visual-only pane
 prepare_integer_slider :: proc(params: Integer_Slider_Params, interactive: bool) -> Integer_Slider_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L362)
 
 prepare_integer_slider preserves full-size geometry without mutating visual-only panels.
 
@@ -1125,7 +1862,7 @@ prepare_integer_slider preserves full-size geometry without mutating visual-only
 prepare_text_button :: proc(params: Text_Button_Params, owner: ^viewmodel.Ui_Press_Owner_State, interactive: bool) -> Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L36)
 
 prepare_text_button omits actions and semantic publication for visual-only panels.
 
@@ -1137,7 +1874,7 @@ prepare_text_button omits actions and semantic publication for visual-only panel
 range_action_source :: proc(changed: bool, source: viewmodel.Ui_Control_Action_Source_Flag) -> viewmodel.Ui_Control_Action_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L98)
 
 range_action_source records one changed ranged-control input route.
 
@@ -1149,7 +1886,7 @@ range_action_source records one changed ranged-control input route.
 range_float_clamp :: proc(value: f32, spec: Float_Range_Spec) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L79)
 
 range_float_clamp confines one finite value to a validated float range.
 
@@ -1161,7 +1898,7 @@ range_float_clamp confines one finite value to a validated float range.
 range_float_spec :: proc(minimum, maximum, step, page_step: f32) -> (: Float_Range_Spec, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L66)
 
 range_float_spec validates finite float bounds and positive step sizes.
 
@@ -1173,7 +1910,7 @@ range_float_spec validates finite float bounds and positive step sizes.
 range_float_step :: proc(value, amount: f32, spec: Float_Range_Spec, page: bool = false) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L87)
 
 range_float_step applies a signed number of ordinary or page steps.
 
@@ -1185,7 +1922,7 @@ range_float_step applies a signed number of ordinary or page steps.
 range_integer_clamp :: proc(value: int, spec: Integer_Range_Spec) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L31)
 
 range_integer_clamp confines one value to a normalized integer range.
 
@@ -1197,7 +1934,7 @@ range_integer_clamp confines one value to a normalized integer range.
 range_integer_from_normalized :: proc(position: f32, spec: Integer_Range_Spec) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L57)
 
 range_integer_from_normalized maps a unit position to the nearest integer value.
 
@@ -1209,7 +1946,7 @@ range_integer_from_normalized maps a unit position to the nearest integer value.
 range_integer_normalized :: proc(value: int, spec: Integer_Range_Spec) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L48)
 
 range_integer_normalized maps one integer value into the unit interval.
 
@@ -1221,7 +1958,7 @@ range_integer_normalized maps one integer value into the unit interval.
 range_integer_spec :: proc(minimum, maximum, step, page_step: int) -> Integer_Range_Spec {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L23)
 
 range_integer_spec normalizes an integer range and positive step sizes.
 
@@ -1233,7 +1970,7 @@ range_integer_spec normalizes an integer range and positive step sizes.
 range_integer_step :: proc(value: int, amount: int, spec: Integer_Range_Spec, page: bool = false) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L37)
 
 range_integer_step applies a signed number of ordinary or page steps.
 
@@ -1245,7 +1982,7 @@ range_integer_step applies a signed number of ordinary or page steps.
 scroll_container_apply_semantic :: proc(params: Scroll_Container_Update_Params, max_scroll: f32, scroll_y: ^f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L119)
 
 scroll_container_apply_semantic resolves page commands for its composite owner.
 
@@ -1257,7 +1994,7 @@ scroll_container_apply_semantic resolves page commands for its composite owner.
 scroll_container_in_interaction_space :: proc(local_mouse: geometry.Vector2, interaction_space_rect: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L327)
 
 Return whether local pointer input is inside the active interaction space.
 
@@ -1269,7 +2006,7 @@ Return whether local pointer input is inside the active interaction space.
 scroll_container_local_mouse :: proc(mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L316)
 
 Convert screen-space pointer position to local interaction space.
 
@@ -1281,7 +2018,7 @@ Convert screen-space pointer position to local interaction space.
 scroll_container_owns_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L335)
 
 Return whether the shared press owner currently belongs to this scrollbar.
 
@@ -1293,7 +2030,7 @@ Return whether the shared press owner currently belongs to this scrollbar.
 scroll_container_refresh_semantic_geometry :: proc(params: Scroll_Container_Update_Params, before_semantic, scroll_y: f32, interaction: ^Scroll_Container_Interaction_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L142)
 
 scroll_container_refresh_semantic_geometry rebuilds a semantically moved thumb.
 
@@ -1305,7 +2042,7 @@ scroll_container_refresh_semantic_geometry rebuilds a semantically moved thumb.
 scroll_container_release_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int, is_dragging_thumb: ^bool, drag_offset_y: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L365)
 
 Release shared press ownership when a scrollbar thumb drag ends.
 
@@ -1317,9 +2054,21 @@ Release shared press ownership when a scrollbar thumb drag ends.
 scroll_container_result :: proc(params: Scroll_Container_Update_Params, input: Scroll_Container_Result_Input) -> Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L221)
 
 Build one authoritative scroll-container result after interaction resolves.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-scroll-container-scale"></a>
+
+### `scroll_container_scale`
+
+```odin
+scroll_container_scale :: proc(params: Scroll_Container_Update_Params) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L101)
+
+scroll_container_scale matches scrollbar targets to the active UI geometry scale.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-scroll-container-try-capture-press"></a>
 
@@ -1329,7 +2078,7 @@ Build one authoritative scroll-container result after interaction resolves.
 scroll_container_try_capture_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int, input: Scrollbar_Capture_Input, is_dragging_thumb: ^bool, drag_offset_y: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L345)
 
 Capture shared press ownership for a scrollbar thumb when available.
 
@@ -1341,7 +2090,7 @@ Capture shared press ownership for a scrollbar thumb when available.
 scroll_container_update :: proc(params: Scroll_Container_Update_Params) -> Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L251)
 
 Resolve one scrollbar's wheel, capture, drag, and release before drawing.
 
@@ -1353,7 +2102,7 @@ Resolve one scrollbar's wheel, capture, drag, and release before drawing.
 scroll_container_update_interaction :: proc(input: Scroll_Container_Interaction_Input, scroll_y: ^f32) -> Scroll_Container_Interaction_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L191)
 
 Advance capture, drag, and release state against prepared scrollbar geometry.
 
@@ -1365,7 +2114,7 @@ Advance capture, drag, and release state against prepared scrollbar geometry.
 scroll_container_update_thumb_drag :: proc(input: Scroll_Container_Interaction_Input, state: Scroll_Container_State, scroll_y: ^f32) -> Vertical_Scrollbar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L171)
 
 Apply a captured thumb drag to the scroll position and rebuild its geometry.
 
@@ -1377,7 +2126,7 @@ Apply a captured thumb drag to the scroll position and rebuild its geometry.
 scroll_container_update_wheel :: proc(params: Scroll_Container_Update_Params, hovered_view: bool, max_scroll: f32, scroll_y: ^f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L156)
 
 Apply one eligible wheel delta and report whether it was consumed.
 
@@ -1386,10 +2135,10 @@ Apply one eligible wheel delta and report whether it was consumed.
 ### `scroll_container_visual`
 
 ```odin
-scroll_container_visual :: proc(rect: geometry.Rectangle, content_height, retained_scroll, step: f32) -> Scroll_Container_Update_Result {...}
+scroll_container_visual :: proc(rect: geometry.Rectangle, content_height, retained_scroll, step: f32, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L288)
 
 scroll_container_visual builds a draw-only scroll result without ownership or commands.
 
@@ -1401,7 +2150,7 @@ scroll_container_visual builds a draw-only scroll result without ownership or co
 scrollbar_thumb_height :: proc(panel_height: f32, content_h: f32, thumb_min_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L392)
 
 Compute scrollbar thumb height from content-to-panel ratio.
 
@@ -1413,7 +2162,7 @@ Compute scrollbar thumb height from content-to-panel ratio.
 scrollbar_thumb_y :: proc(panel_y, panel_height, thumb_h, scroll_y, max_scroll: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L406)
 
 Compute scrollbar thumb y-position from scroll offset.
 
@@ -1425,7 +2174,7 @@ Compute scrollbar thumb y-position from scroll offset.
 slider_apply_drag_value :: proc(clamped: ^int, input: Slider_Drag_Input, owns_press: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L200)
 
 Apply drag position to compute slider value while this slider owns press.
 
@@ -1437,7 +2186,7 @@ Apply drag position to compute slider value while this slider owns press.
 slider_apply_semantic_commands :: proc(params: Integer_Slider_Params, id: viewmodel.Ui_Node_Id, value: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L252)
 
 slider_apply_semantic_commands applies bounded keyboard adjustments.
 
@@ -1446,10 +2195,10 @@ slider_apply_semantic_commands applies bounded keyboard adjustments.
 ### `slider_apply_wheel_step`
 
 ```odin
-slider_apply_wheel_step :: proc(clamped: ^int, min_value, max_value: int, mouse_input: input.Input_Frame, hit: geometry.Rectangle) {...}
+slider_apply_wheel_step :: proc(clamped: ^int, params: Integer_Slider_Params, step: int, hit: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L133)
 
 Apply one wheel-step value change when the pointer is over the slider hit area.
 
@@ -1458,10 +2207,10 @@ Apply one wheel-step value change when the pointer is over the slider hit area.
 ### `slider_hit_rect`
 
 ```odin
-slider_hit_rect :: proc(track: geometry.Rectangle) -> geometry.Rectangle {...}
+slider_hit_rect :: proc(track: geometry.Rectangle, scale := f32(1)) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L120)
 
 Build the expanded hit area around a slider track.
 
@@ -1470,10 +2219,10 @@ Build the expanded hit area around a slider track.
 ### `slider_owns_press`
 
 ```odin
-slider_owns_press :: proc(ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, press_id: int) -> bool {...}
+slider_owns_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, press_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L155)
 
 Return whether this slider currently owns the shared global press state.
 
@@ -1482,10 +2231,10 @@ Return whether this slider currently owns the shared global press state.
 ### `slider_release_if_needed`
 
 ```odin
-slider_release_if_needed :: proc(ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse_input: input.Input_Frame, owns_press: ^bool) {...}
+slider_release_if_needed :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, mouse_input: input.Input_Frame, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L184)
 
 Release shared press ownership when the current mouse hold ends.
 
@@ -1497,7 +2246,7 @@ Release shared press ownership when the current mouse hold ends.
 slider_resolve_value :: proc(params: Integer_Slider_Params, track: geometry.Rectangle, hit: geometry.Rectangle) -> Slider_Value_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L223)
 
 Compute the clamped slider value after wheel/press/drag interaction.
 
@@ -1513,33 +2262,81 @@ Returns:
 slider_result :: proc(params: Integer_Slider_Params, track, hit: geometry.Rectangle, value: int, sources: viewmodel.Ui_Control_Action_Source) -> Integer_Slider_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L287)
 
 Build authoritative slider hit, clip, track, and knob geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-slider-snap-value"></a>
+
+### `slider_snap_value`
+
+```odin
+slider_snap_value :: proc(value, minimum, maximum, step: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L72)
+
+slider_snap_value aligns a value to the nearest step from the minimum bound.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-slider-step"></a>
+
+### `slider_step`
+
+```odin
+slider_step :: proc(params: Integer_Slider_Params) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L67)
+
+slider_step returns the configured positive increment or the existing unit default.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-slider-track-rect"></a>
 
 ### `slider_track_rect`
 
 ```odin
-slider_track_rect :: proc(panel: geometry.Rectangle, row_y: f32) -> geometry.Rectangle {...}
+slider_track_rect :: proc(panel: geometry.Rectangle, row_y: f32, text_size_percent := 100, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L105)
 
 Build the slider track rectangle for one settings row.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-slider-track-top-offset"></a>
+
+### `slider_track_top_offset`
+
+```odin
+slider_track_top_offset :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L96)
+
+Resolve the vertical gap needed to keep a slider below its row label.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-slider-try-capture-press"></a>
 
 ### `slider_try_capture_press`
 
 ```odin
-slider_try_capture_press :: proc(ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, mouse_input: input.Input_Frame, press_id: int, hovered_hit: bool, owns_press: ^bool) {...}
+slider_try_capture_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, mouse_input: input.Input_Frame, press_id: int, hovered_hit: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L165)
 
 Capture shared press ownership for this slider if no control currently owns it.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-surface-shadow-draw"></a>
+
+### `surface_shadow_draw`
+
+```odin
+surface_shadow_draw :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, elevation: theme.Ui_Elevation) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/surface_shadow.odin#L8)
+
+surface_shadow_draw maps UI elevation policy to the native colored mesh.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-text-button-local-mouse"></a>
 
@@ -1549,7 +2346,7 @@ Capture shared press ownership for this slider if no control currently owns it.
 text_button_local_mouse :: proc(mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L102)
 
 Convert screen-space mouse position into local interaction space.
 
@@ -1561,7 +2358,7 @@ Convert screen-space mouse position into local interaction space.
 text_button_owns_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L53)
 
 Resolve whether this text button currently owns the shared press state.
 
@@ -1573,7 +2370,7 @@ Resolve whether this text button currently owns the shared press state.
 text_button_release_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, mouse: input.Input_Frame, can_interact: bool, hovered_item: bool, owns_press: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L82)
 
 Release shared press ownership and resolve whether the button was clicked.
 
@@ -1585,7 +2382,7 @@ Release shared press ownership and resolve whether the button was clicked.
 text_button_try_capture_press :: proc(press_owner: ^viewmodel.Ui_Press_Owner_State, params: Text_Button_Params, hovered: bool, can_interact: bool, owns_press: ^bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L63)
 
 Capture shared press ownership for a text button when it is newly pressed.
 
@@ -1597,9 +2394,141 @@ Capture shared press ownership for a text button when it is newly pressed.
 text_content_panel :: proc(panel: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_panel.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_panel.odin#L6)
 
 Compute the shared bordered viewport used by text and Terminal presentations.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-disabled-params"></a>
+
+### `unicode_completion_disabled_params`
+
+```odin
+unicode_completion_disabled_params :: proc(params: Input_Box_Params, index: int) -> Input_Box_Params {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L240)
+
+Configure one completion-hint eligibility boundary while retaining editable storage.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-dismissal-tracks-text-changes"></a>
+
+### `unicode_completion_dismissal_tracks_text_changes`
+
+```odin
+unicode_completion_dismissal_tracks_text_changes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L187)
+
+Verify dismissal survives unchanged caret/focus state and resets only after edits.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-hint-and-scroll-are-bounded"></a>
+
+### `unicode_completion_hint_and_scroll_are_bounded`
+
+```odin
+unicode_completion_hint_and_scroll_are_bounded :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L262)
+
+Verify hint eligibility respects editing, focus, selection, and fully visible bounds.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-preserves-event-order"></a>
+
+### `unicode_completion_preserves_event_order`
+
+```odin
+unicode_completion_preserves_event_order :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L88)
+
+Verify completion uses event-time text and never applies a stale spelling proposal.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-preserves-ordinary-keys"></a>
+
+### `unicode_completion_preserves_ordinary_keys`
+
+```odin
+unicode_completion_preserves_ordinary_keys :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L297)
+
+Verify modifiers, repeat, selection, mid-field navigation, and other keys stay literal.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-rejects-stale-spelling-after-edit"></a>
+
+### `unicode_completion_rejects_stale_spelling_after_edit`
+
+```odin
+unicode_completion_rejects_stale_spelling_after_edit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L395)
+
+Verify earlier edits invalidate a borrowed correction even when no Unicode match remains.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-replacement-is-atomic"></a>
+
+### `unicode_completion_replacement_is_atomic`
+
+```odin
+unicode_completion_replacement_is_atomic :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L366)
+
+Verify exact-capacity edits are complete and rejected growth never deletes a command.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-replaces-suffix-before-spelling"></a>
+
+### `unicode_completion_replaces_suffix_before_spelling`
+
+```odin
+unicode_completion_replaces_suffix_before_spelling :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L54)
+
+Verify replacement is a normal edit and consumes Right before spelling correction.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-resolves-exact-symbols"></a>
+
+### `unicode_completion_resolves_exact_symbols`
+
+```odin
+unicode_completion_resolves_exact_symbols :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L9)
+
+Verify completion reuses exact native TeX meanings and preserves preceding bytes.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-completion-suffix"></a>
+
+### `unicode_completion_suffix`
+
+```odin
+unicode_completion_suffix :: proc(text: string) -> Unicode_Completion {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L22)
+
+unicode_completion_suffix resolves alphabetic, unescaped, single-symbol TeX names.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-procedure-unicode-test-params"></a>
+
+### `unicode_test_params`
+
+```odin
+unicode_test_params :: proc(state: ^viewmodel.Ui_Input_Box_State, bytes: []u8, length: ^int) -> Input_Box_Params {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion_test.odin#L32)
+
+unicode_test_params borrows bounded editable storage with completion opted in.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-procedure-update-checkbox"></a>
 
@@ -1609,7 +2538,7 @@ Compute the shared bordered viewport used by text and Terminal presentations.
 update_checkbox :: proc(params: Checkbox_Params, press_owner: ^viewmodel.Ui_Press_Owner_State) -> Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/checkbox.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/checkbox.odin#L247)
 
 Resolve one checkbox interaction without issuing drawing commands.
 
@@ -1621,7 +2550,7 @@ Resolve one checkbox interaction without issuing drawing commands.
 update_icon_button :: proc(params: Icon_Button_Params, press_owner: ^viewmodel.Ui_Press_Owner_State) -> Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/icon_button.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/icon_button.odin#L140)
 
 Resolve one icon button interaction without issuing drawing commands.
 
@@ -1633,7 +2562,7 @@ Resolve one icon button interaction without issuing drawing commands.
 update_list_item :: proc(params: List_Item_Params, press_owner: ^viewmodel.Ui_Press_Owner_State) -> List_Item_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/list_item.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/list_item.odin#L35)
 
 Resolve one list-row interaction without issuing drawing commands.
 
@@ -1645,7 +2574,7 @@ Resolve one list-row interaction without issuing drawing commands.
 update_settings_integer_slider :: proc(params: Integer_Slider_Params) -> Integer_Slider_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L315)
 
 Resolve one integer slider update without issuing drawing commands.
 
@@ -1657,7 +2586,7 @@ Resolve one integer slider update without issuing drawing commands.
 update_text_button :: proc(params: Text_Button_Params, press_owner: ^viewmodel.Ui_Press_Owner_State) -> Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/text_button.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/text_button.odin#L113)
 
 Resolve one text button interaction without issuing drawing commands.
 
@@ -1671,7 +2600,7 @@ Resolve one text button interaction without issuing drawing commands.
 Button_Action_Input :: struct {semantics: Button_Semantics, bounds: geometry.Rectangle, press_owner: ^viewmodel.Ui_Press_Owner_State, press_kind: viewmodel.Ui_Press_Owner_Kind, press_id: int, pointer_activated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L29)
 
 Button_Action_Input groups semantic publication and pointer activation facts.
 
@@ -1683,7 +2612,7 @@ Button_Action_Input groups semantic publication and pointer activation facts.
 Button_Action_Result :: struct {activated: bool, sources: viewmodel.Ui_Control_Action_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L23)
 
 Button_Action_Result reports one activation after all admitted routes converge.
 
@@ -1692,10 +2621,10 @@ Button_Action_Result reports one activation after all admitted routes converge.
 ### `Button_Semantics`
 
 ```odin
-Button_Semantics :: struct {publish: bool, focus: ^viewmodel.Ui_Semantic_Focus_State, id: viewmodel.Ui_Node_Id, parent: viewmodel.Ui_Node_Id, role: viewmodel.Ui_Node_Role, states: viewmodel.Ui_Node_State, region: viewmodel.Ui_Focus_Region, traversal_order: u16, clip_bounds: geometry.Rectangle, label: string, value: string}
+Button_Semantics :: struct {publish: bool, focus: ^viewmodel.Ui_Semantic_Focus_State, id: viewmodel.Ui_Node_Id, parent: viewmodel.Ui_Node_Id, role: viewmodel.Ui_Node_Role, states: viewmodel.Ui_Node_State, region: viewmodel.Ui_Focus_Region, traversal_order: u32, clip_bounds: geometry.Rectangle, label: string, value: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/button.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/button.odin#L8)
 
 Button_Semantics describes optional semantic publication for one button.
 
@@ -1707,9 +2636,45 @@ Button_Semantics describes optional semantic publication for one button.
 Float_Range_Spec :: struct {minimum: f32, maximum: f32, step: f32, page_step: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L15)
 
 Float_Range_Spec describes one bounded finite control domain.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Edit-Options"></a>
+
+### `Input_Box_Edit_Options`
+
+```odin
+Input_Box_Edit_Options :: struct {clipboard_text: string, policy: Input_Box_Edit_Policy, layout: Input_Box_Text_Layout}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L89)
+
+Input_Box_Edit_Options borrows clipboard text for one frame's edit dispatch.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Edit-Policy"></a>
+
+### `Input_Box_Edit_Policy`
+
+```odin
+Input_Box_Edit_Policy :: struct {unicode_completion: bool, end_suggestion: string}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L16)
+
+Input_Box_Edit_Policy opts callers into native completion and end-caret correction.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Edit-Range"></a>
+
+### `Input_Box_Edit_Range`
+
+```odin
+Input_Box_Edit_Range :: struct {first: int, last: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L77)
+
+Input_Box_Edit_Range describes one half-open UTF-8 byte interval.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Edit-Target"></a>
 
@@ -1719,7 +2684,7 @@ Float_Range_Spec describes one bounded finite control domain.
 Input_Box_Edit_Target :: struct {bytes: []u8, length: ^int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L71)
 
 Input_Box_Edit_Target supplies caller-owned bounded text storage.
 
@@ -1728,36 +2693,84 @@ Input_Box_Edit_Target supplies caller-owned bounded text storage.
 ### `Input_Box_Params`
 
 ```odin
-Input_Box_Params :: struct {rect: geometry.Rectangle, clip_rect: geometry.Rectangle, descriptor: viewmodel.Ui_Editable_Text_Descriptor, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, controls: viewmodel.Ui_Node_Id, state: ^viewmodel.Ui_Input_Box_State, frame: input.Input_Frame, focused: bool, pointer_routed: bool, column_advance: f32, font: view_font.Font_Face, resolver: view_font.Font_Resolver, edit_target: Input_Box_Edit_Target}
+Input_Box_Params :: struct {rect: geometry.Rectangle, clip_rect: geometry.Rectangle, descriptor: viewmodel.Ui_Editable_Text_Descriptor, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, controls: viewmodel.Ui_Node_Id, state: ^viewmodel.Ui_Input_Box_State, frame: input.Input_Frame, text_input_id: int, focused: bool, pointer_routed: bool, defer_semantics: bool, padding: Input_Box_Padding, control_scale: f32, column_advance: f32, font_size: f32, font: view_font.Font_Face, resolver: view_font.Font_Resolver, edit_target: Input_Box_Edit_Target, edit_policy: Input_Box_Edit_Policy, multiline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L32)
 
 Input_Box_Params groups borrowed content, geometry, and routed frame interaction.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Replacement"></a>
+
+### `Input_Box_Replacement`
+
+```odin
+Input_Box_Replacement :: struct {range: Input_Box_Edit_Range, text: string, multiline: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L96)
+
+Input_Box_Replacement borrows replacement bytes for one atomic range admission.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Result"></a>
 
 ### `Input_Box_Result`
 
 ```odin
-Input_Box_Result :: struct {hovered: bool, focused: bool, control_geometry: viewmodel.Ui_Control_Geometry, descriptor: viewmodel.Ui_Editable_Text_Descriptor, text_geometry: viewmodel.Ui_Editable_Text_Geometry, inner: geometry.Rectangle, text_x: f32, selection: geometry.Rectangle, caret: geometry.Rectangle, changed: bool, submit_requested: bool, tab_requested: bool}
+Input_Box_Result :: struct {hovered: bool, focused: bool, control_geometry: viewmodel.Ui_Control_Geometry, descriptor: viewmodel.Ui_Editable_Text_Descriptor, text_geometry: viewmodel.Ui_Editable_Text_Geometry, inner: geometry.Rectangle, text_x: f32, selection: geometry.Rectangle, caret: geometry.Rectangle, changed: bool, edit_rejected: bool, submit_requested: bool, tab_requested: bool, suggestion_accepted: bool, unicode_completion: Unicode_Completion, unicode_hint: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L118)
 
 Input_Box_Result carries prepared interaction and clipped draw geometry.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Text-Layout"></a>
+
+### `Input_Box_Text_Layout`
+
+```odin
+Input_Box_Text_Layout :: struct {multiline: bool, line_columns: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L83)
+
+Input_Box_Text_Layout supplies the visual-row policy shared by caret navigation.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Update"></a>
 
 ### `Input_Box_Update`
 
 ```odin
-Input_Box_Update :: struct {copy_start: int, copy_end: int, copy_requested: bool, changed: bool, submit_requested: bool, tab_requested: bool, copied_length: int, copied_bytes: [viewmodel.LIBRARY_SEARCH_QUERY_BYTE_CAPACITY]u8}
+Input_Box_Update :: struct {copy_start: int, copy_end: int, copy_requested: bool, changed: bool, submit_requested: bool, tab_requested: bool, copied_length: int, copied_bytes: [viewmodel.LIBRARY_SEARCH_QUERY_BYTE_CAPACITY]u8, suggestion_accepted: bool, edit_rejected: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/input_box.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L57)
 
 Input_Box_Update reports the selected copy range produced by one update.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Visual-Line"></a>
+
+### `Input_Box_Visual_Line`
+
+```odin
+Input_Box_Visual_Line :: struct {text: string, start: int, selection: Input_Box_Edit_Range}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L103)
+
+Input_Box_Visual_Line borrows one wrapped row and its intersected byte selection.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Input-Box-Visual-Position"></a>
+
+### `Input_Box_Visual_Position`
+
+```odin
+Input_Box_Visual_Position :: struct {row: int, column: int, line_start: int, line_end: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/input_box.odin#L110)
+
+Input_Box_Visual_Position maps a grapheme boundary to one wrapped display row.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-struct-Integer-Range-Spec"></a>
 
@@ -1767,7 +2780,7 @@ Input_Box_Update reports the selected copy range produced by one update.
 Integer_Range_Spec :: struct {minimum: int, maximum: int, step: int, page_step: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/range.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/range.odin#L7)
 
 Integer_Range_Spec describes one bounded integral control domain.
 
@@ -1776,10 +2789,10 @@ Integer_Range_Spec describes one bounded integral control domain.
 ### `Integer_Slider_Params`
 
 ```odin
-Integer_Slider_Params :: struct {panel: geometry.Rectangle, row_y: f32, mouse_input: input.Input_Frame, ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, press_id: int, label: string, value: int, min_value: int, max_value: int, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, semantic_domain: viewmodel.Ui_Node_Domain, semantic_order: u16}
+Integer_Slider_Params :: struct {panel: geometry.Rectangle, row_y: f32, mouse_input: input.Input_Frame, press_owner: ^viewmodel.Ui_Press_Owner_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, press_id: int, label: string, value: int, min_value: int, max_value: int, step: int, value_suffix: string, text_size_percent: int, control_size_percent: int, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, semantic_domain: viewmodel.Ui_Node_Domain, semantic_order: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L14)
 
 Inputs for one reusable integer slider control: placement, pointer input,
 shared UI/press state, label, value cell, and the allowed range, grouped so
@@ -1793,7 +2806,7 @@ the draw call passes one coherent value.
 Integer_Slider_Result :: struct {value: int, minimum: int, maximum: int, step: int, changed: bool, sources: viewmodel.Ui_Control_Action_Source, orientation: viewmodel.Ui_Range_Orientation, control_geometry: viewmodel.Ui_Control_Geometry, track: geometry.Rectangle, knob: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L36)
 
 Prepared interaction and geometry for one integer slider draw.
 
@@ -1805,7 +2818,7 @@ Prepared interaction and geometry for one integer slider draw.
 Scroll_Container_Interaction_Input :: struct {params: Scroll_Container_Update_Params, local_mouse: geometry.Vector2, hovered_thumb: bool, max_scroll: f32, initial: Vertical_Scrollbar_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L41)
 
 Geometry and range inputs used while advancing scrollbar interaction.
 
@@ -1817,7 +2830,7 @@ Geometry and range inputs used while advancing scrollbar interaction.
 Scroll_Container_Interaction_Result :: struct {state: Scroll_Container_State, scrollbar: Vertical_Scrollbar_Geometry, owned_for_frame: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L34)
 
 Mutable scrollbar interaction values returned to the frame preparation owner.
 
@@ -1829,7 +2842,7 @@ Mutable scrollbar interaction values returned to the frame preparation owner.
 Scroll_Container_Result_Input :: struct {view_rect: geometry.Rectangle, scroll_y: f32, interaction: Scroll_Container_Interaction_Result, wheel_consumed: bool, initial_scroll: f32, max_scroll: f32, sources: viewmodel.Ui_Control_Action_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L50)
 
 Scroll_Container_Result_Input groups converged values for result assembly.
 
@@ -1838,10 +2851,10 @@ Scroll_Container_Result_Input groups converged values for result assembly.
 ### `Scroll_Container_Update_Params`
 
 ```odin
-Scroll_Container_Update_Params :: struct {id: int, rect: geometry.Rectangle, scroll_y_in: f32, content_height: f32, mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2, interaction_space_rect: geometry.Rectangle, wheel_step: f32, press_owner: ^viewmodel.Ui_Press_Owner_State, state_in: Scroll_Container_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, semantic_id: viewmodel.Ui_Node_Id}
+Scroll_Container_Update_Params :: struct {id: int, rect: geometry.Rectangle, scroll_y_in: f32, content_height: f32, mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2, interaction_space_rect: geometry.Rectangle, wheel_step: f32, control_size_percent: int, press_owner: ^viewmodel.Ui_Press_Owner_State, state_in: Scroll_Container_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, semantic_id: viewmodel.Ui_Node_Id}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L84)
 
 Inputs for resolving scrolling and capture before rendering.
 
@@ -1853,7 +2866,7 @@ Inputs for resolving scrolling and capture before rendering.
 Scroll_Container_Update_Result :: struct {view_rect: geometry.Rectangle, control_geometry: viewmodel.Ui_Control_Geometry, scroll_y_out: f32, minimum: f32, maximum: f32, step: f32, changed: bool, sources: viewmodel.Ui_Control_Action_Source, orientation: viewmodel.Ui_Range_Orientation, state_out: Scroll_Container_State, scrollbar: Vertical_Scrollbar_Geometry, pointer_reserved: bool, wheel_consumed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L17)
 
 Complete scroll state prepared before rendering for one container frame.
 
@@ -1865,7 +2878,7 @@ Complete scroll state prepared before rendering for one container frame.
 Scrollbar_Capture_Input :: struct {mouse_input: input.Input_Frame, hovered_thumb: bool, local_mouse: geometry.Vector2, thumb_rect: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L68)
 
 Pointer/drag inputs for one scrollbar thumb capture attempt.
 
@@ -1874,10 +2887,10 @@ Pointer/drag inputs for one scrollbar thumb capture attempt.
 ### `Slider_Drag_Input`
 
 ```odin
-Slider_Drag_Input :: struct {min_value: int, max_value: int, denom: int, mouse_input: input.Input_Frame, track: geometry.Rectangle}
+Slider_Drag_Input :: struct {min_value: int, max_value: int, denom: int, step: int, mouse_input: input.Input_Frame, track: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L50)
 
 Value range and drag inputs for one slider drag update.
 
@@ -1889,9 +2902,21 @@ Value range and drag inputs for one slider drag update.
 Slider_Value_Result :: struct {value: int, owns_press: bool, changed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/sliders.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/sliders.odin#L60)
 
 Slider_Value_Result carries resolved pointer value and capture state.
+
+<a id="symbol-odin-odin-src-view-ui-widgets-struct-Unicode-Completion"></a>
+
+### `Unicode_Completion`
+
+```odin
+Unicode_Completion :: struct {start: int, text: string}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/unicode_completion.odin#L10)
+
+Unicode_Completion borrows one exact trailing command's atomic replacement.
 
 <a id="symbol-odin-odin-src-view-ui-widgets-struct-Vertical-Scrollbar-Input"></a>
 
@@ -1901,6 +2926,6 @@ Slider_Value_Result carries resolved pointer value and capture state.
 Vertical_Scrollbar_Input :: struct {panel: geometry.Rectangle, content_h: f32, scroll_y: f32, max_scroll: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/scroll.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/scroll.odin#L76)
 
 Panel geometry and scroll range for one vertical scrollbar.

@@ -86,15 +86,24 @@ display state.
 
 The bridge uses two typed tagged unions:
 
-- [`Julia_Host_Ingress`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin) carries
+- [`Julia_Host_Ingress`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin) carries
   display-produced requests to the Julia owner.
-- [`Julia_Host_Egress`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin) carries Julia-produced
+- [`Julia_Host_Egress`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin) carries Julia-produced
   results and events back to the display.
 
-Each direction has a bounded communication link with a producer-owned envelope pool.
-The consumer borrows a message, interprets or copies its contents, then returns it to
-the link that allocated it. This makes memory ownership travel with the message; the
-receiver does not free memory from the other thread's pool.
+Each direction has a consumer-owned bounded mailbox. Publishing copies the complete
+envelope and payload; payloads retained after dispatch must use destination-owned
+storage. Consumers drain the accepted FIFO outside the mailbox lock.
+
+Capacity pressure pauses admission until the consumer drains. Mailbox outcomes
+remain distinct for count pressure, byte pressure, allocation failure, and closure.
+Display dispatch must not wait for Julia while Julia may need to publish in the
+display inbox. Startup and shutdown waits retain their matched completion while
+draining the rest of the accepted batch.
+
+Idle Julia waits for mailbox notification rather than actor notifications or native
+mirrors of Julia state. Runnable managed work or newly admitted host work requires
+no idle wait.
 
 The unions carry several message families. Their differences are part of the design,
 not implementation trivia:
@@ -104,35 +113,35 @@ not implementation trivia:
 | Runtime startup and shutdown | `Runtime_Initialize_Requested`, `Runtime_Content_Initialize_Requested`, `Runtime_Shutdown_Requested` | `Runtime_Initialized`, `Runtime_Content_Initialized`, `Runtime_Shutdown_Completed` | Correlated control message and completion |
 | Animation tick | `Animation_Tick_Requested` with slot identity | `Animation_Tick_Completed` with the same slot identity | Small message; immutable query and scene batch stay in checked service-owned slot |
 | Animation selection, reset, reload | `Animation_Lifecycle_Requested` with transaction identity | `Animation_Lifecycle_Completed` | Checked lifecycle slot plus correlated completion |
-| Terminal session and evaluation | `Terminal_Session_Started`, `Evaluation_Requested`, `Terminal_Interactive_Input`, and other typed Terminal requests | `Terminal_Session_Ready`, `Terminal_Output_Batch`, `Evaluation_Completed`, and other typed results | Pooled typed messages carrying request/session identity |
+| Terminal session and evaluation | `Terminal_Session_Started`, `Evaluation_Requested`, `Terminal_Interactive_Input`, and other typed Terminal requests | `Terminal_Session_Ready`, `Terminal_Output_Batch`, `Evaluation_Completed`, and other typed results | Copied typed messages carrying request/session identity |
 | Completion and shell interaction | `Completion_Requested` and shell/session requests | `Completion_Result`, `Completion_Failed`, and correlated policy results | Bounded typed request and response |
-| Presentation content | Produced directly by Julia as `View_Content_Ready` | Not an actor conversation | Producer-owned MIME bytes in an egress envelope; display stages a pointer-free snapshot |
+| Presentation content | Produced directly by Julia as `View_Content_Ready` | Not an actor conversation | Display-inbox MIME bytes copied into display-owned source slots; display stages a pointer-free snapshot |
 | Terminal tick stream | `Tick_Pulse` and stream acknowledgements/configuration | `Tick_Stream_Configure_Requested`, `Tick_Stream_Stop_Requested` | Typed control and pulse messages, correlated to a Terminal generation |
 
 Message names above are representative, not the complete union. The exhaustive current
 variants are defined beside the union in
-[`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin) and the
-Terminal protocol in [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/). The bridge
+[`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin) and the
+Terminal protocol in [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/). The bridge
 worker dispatches known variants; it is not a generic callback queue.
 
 ```mermaid
 sequenceDiagram
     participant D as Display owner
-    participant I as Ingress link
+    participant I as Julia inbox
     participant J as Julia owner loop
     participant A as Julia actor runtime
-    participant E as Egress link
+    participant E as Display inbox
     participant C as Display subsystem
 
-    D->>I: typed request and correlation
+    D->>I: copy typed request and correlation
     I->>J: owner receives borrowed envelope
     J->>A: route policy request when actor-owned
     A-->>J: typed policy outcome
-    J->>E: typed result or completion
+    J->>I: recycle exhausted batch locally
+    J->>E: copy typed result or completion
     E-->>D: display routes and validates result
     D->>C: commit to owning display subsystem
-    D-->>I: return consumed ingress envelope
-    D-->>E: return consumed egress envelope
+    D->>E: recycle exhausted batch locally
 ```
 
 ### When a message is not the payload
@@ -144,14 +153,14 @@ request. In those cases the message carries a handle to an explicitly owned slot
   bounded scene-command batch.
 - Lifecycle requests identify a slot containing the frozen selection/reset/reload
   intent.
-- Presentation messages carry source bytes through the producer's bounded pool; after
+- Presentation messages copy source bytes through the display's bounded inbox; after
   parsing and validation, the display publishes pointer-free semantic records into a
   snapshot slot.
 
 Handles include reservation or generation identity where reuse could make an old
 completion look current. The consumer checks that identity before commit and is the
 owner that releases or recycles the slot. The exact slot layout and state transitions
-live in [`runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin).
+live in [`runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin).
 
 ## Synchronous Ticks, Asynchronous Work
 
@@ -178,12 +187,27 @@ sequenceDiagram
     Note over D,S: Display commits it before constraints on a later fixed step
 ```
 
-In code, [`run_deterministic_fixed_step`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin)
+In code, [`run_deterministic_fixed_step`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/simulation/simulation_timing.odin)
 first attempts to publish an available tick result, then submits a new tick if policy is
 not paused, and runs the native simulation work. The result is validated and committed
 before constraints can consume it. A result that finishes after a boundary waits for a
 later one; stale generations or sequences are rejected. Under overload, elapsed work is
 coalesced rather than growing an unbounded backlog.
+
+Transport construction Pause is distinct from policy suspension and full simulation
+freeze. Lifecycle servicing continues while construction ticks are held, and paused
+elapsed time is discarded rather than coalesced into Resume. A distinct
+`ANIMATION_OPERATION_SHOW_COMPLETED` operation reuses the bounded query/result slot,
+sequence checks and transactional scene publication, without advancing authored time
+or invoking the global tick loop. It has separate completion evidence, not an ordinary
+tick or watched-cycle event. Selection, reset and reload invalidate stale results.
+Completed-first withholds initial geometry/tools until publication; failure never
+falls back to autoplay.
+
+Scene batches reserve 256 commands so dense completed figures can publish atomically.
+The independent immutable-state write bound remains 64. Tool-contact admission retains
+its own 64-entry bound and is preflighted from the batch's actual contact-producing
+commands; increasing geometry capacity does not permit contact-queue overflow.
 
 This preserves a synchronous **commit contract** without making Julia execution
 synchronous with every frame. Rendering never calls Julia and never waits for a tick
@@ -201,8 +225,8 @@ There are deliberate exceptions:
 | View/Dynview content | Replaceable asynchronous publication, then native parse/compile work | Content can supersede older content without being a scene mutation |
 | Shutdown | Cooperative owner-thread sequence, then join | Julia cannot be safely unwound from an unrelated thread |
 
-The exact frame ordering is in [`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/frame.odin) and
-[`simulation_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/simulation_timing.odin). This
+The exact frame ordering is in [`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/frame.odin) and
+[`simulation_timing.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/simulation/simulation_timing.odin). This
 guide describes the boundaries; those functions are the authority for call order.
 
 ## Actors Organize Julia Policy
@@ -259,6 +283,12 @@ The Odin bridge decides how requests and results cross threads, and display-owne
 subsystems decide whether published results are still valid and when they affect
 visible state.
 
+Basic native animation helpers use native explicit-time modifier markers in the ordinary
+animation scene batch. Julia keeps phase-local elapsed time and helper call policy;
+Odin evaluates the marker, expands it to ordinary shape, tool, effect, or reveal
+commands, validates the complete batch, and then commits it once at the fixed-step
+boundary. The marker carries no native clock and creates no persistent motion slot.
+
 ## Memory And Lifetime Boundaries
 
 There are two memory stories here, and they should not be conflated: native
@@ -297,10 +327,10 @@ borrowers, reset the arena once, then publish the new generation to both stores.
 stores must not retain pointers into the prior generation across that reset. Tick
 callbacks do not borrow this mutable canonical arena for arbitrary reads: the display
 packs values into the immutable tick snapshot, and Julia writes are staged for
-validation and commit. See [`memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/memory.odin),
-[`value_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/value_store.odin),
-[`document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/core/document_store.odin), and the shared
-orchestration in [`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animation_storage.odin).
+validation and commit. See [`memory.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/animation/memory.odin),
+[`value_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/animation/value_store.odin),
+[`document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin), and the shared
+orchestration in [`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage.odin).
 
 ### Julia GC roots have a defined window
 
@@ -317,23 +347,23 @@ the exact period native code relies on them:
   continues to root the active generation until the candidate is committed or rolled
   back.
 - Julia-to-Odin byte transfers use explicit preserved Julia values while native code
-  copies them into producer-owned bridge storage. The receiver does not retain Julia
+  copies them into consumer-owned native inbox storage. The receiver does not retain Julia
   heap pointers.
 
 This is a bounded rooting window, not a global pause of Julia GC: ordinary Julia
 collection remains part of Julia execution. When investigating a stale Julia handle,
 start with the worker-lifetime frame and teardown in
-[`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin), then inspect
+[`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin), then inspect
 per-call roots and reload staging in
-[`animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animations.odin) and
-[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/bootstrap.odin). Julia-side byte preservation is
-visible in [`presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl).
+[`animation_reload.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/animation_reload.odin) and
+[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/bootstrap.odin). Julia-side byte preservation is
+visible in [`presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl).
 
 The bridge links, tick slots, lifecycle slot, and view snapshot slots have their own
 bounded storage and lifetimes; they do not allocate from the shared animation arena.
 Their definitions and ownership transitions are in
-[`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin) and the
-transport helpers in [`communication_link.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/communication_link.odin).
+[`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin) and the
+transport helpers in [`consumer_mailbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin).
 
 ## Follow The Main Workflows
 
@@ -367,14 +397,26 @@ Ingress/egress variants include evaluation requests and output batches, completi
 requests/results, session start/stop, interactive input, input ownership, geometry and
 capability observations, process requests, and tick-stream messages. Rather than
 duplicating all Terminal protocol fields here, follow
-[`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/) and
-[`src/view/terminal/service/terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin).
+[`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/) and
+[`src/view/terminal/service/terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin).
 For Terminal behavior and lifecycle, see [Terminal Architecture](Guides-TerminalArchitecture).
 
 Each Terminal session generation has a fresh Julia module, REPL runtime, and
 generation-scoped actors. Evaluation output can be emitted in bounded batches; Odin
 validates the generation before changing its grid. Native process ownership stays on
 the Odin side even when Julia shell policy participates.
+
+Point, line, and circle REPL jobs, rigid group transforms, and pen/compass highlights
+submit one copied native operation and wait for its generation-qualified terminal
+outcome before advancing the Julia FIFO. Group starts and analytic orientation are
+captured at activation; Odin expands each group sample into one atomic scene
+transaction, while highlight phase selection and endpoint retirement are native.
+Accepted elapsed time crosses back as a small immutable isbits ingress value; Julia
+matches the request, Terminal session, runtime, and animation generations before
+updating status. The request-ID source belongs to the persistent Julia host runtime,
+so replacing a Terminal session cannot collide with outcomes retained by Odin.
+Built-in Terminal ticks have no reloadable content-runtime generation, so their
+current animation generation supplies that identity field for native operations.
 
 ### Animation: snapshot in, transaction out
 
@@ -390,6 +432,26 @@ completion. Odin validates the completed slot and commits its whole batch at a
 fixed-step boundary. Stale, malformed, or overflowing results are not partially
 applied.
 
+Playback speed is display-owned session intent, not a worker read of mutable UI
+state. Each checked slot freezes selected-animation authored delta separately from
+unscaled global-maintenance delta. Coalescing and submission rollback retain both
+intervals; a later rate change never rescales an earlier backlog. Both deltas retain
+the bounded 0.25-second admission cap. Under saturation this cap may reduce achieved
+speed rather than permitting unbounded catch-up.
+
+The existing actor payload receives the frozen authored delta; its ABI does not
+change. Only an accepted scene batch advances canonical animation progress by that
+authored interval, keeping animation-owned formation timing coherent while native
+particle physics retains its ordinary fixed step. Global Julia maintenance and reset
+cooldown remain unscaled.
+
+GIF arming overrides new admissions to 1x without replacing the retained rate.
+An accelerated-work marker follows coalesced time, reserved slots, and the most recent
+accepted publication. Capture consumes but does not start on a boundary while that
+work remains; a clean, normal-speed cycle is required before Recording. The override
+also covers pending save intent and Finalizing, and ends on every inactive capture
+outcome without a save/restore transaction.
+
 ### Invocation Content Query
 
 Animation code can query the content specification selected for its current callback,
@@ -401,17 +463,18 @@ This is why an old `Exit` and a replacement `Enter` can each see the correct
 generation-specific value during a lifecycle transition.
 
 Follow
-[`content_specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/content_specification.odin) and
-[`content_specification.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/content_specification.jl).
+[`content_specification.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/content_specification.odin) and
+[`content_specification.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/content_specification.jl).
 The callback-scoping contract is also used by [Localization And Editions](Guides-Localization)
 and the [Architecture Summary](Guides-ArchitectureSummary).
 
-Start at [`animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animations.odin) for request
+Start at [`tick_slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/tick_slots.odin) for request
 submission, validation, and fixed-step publication; then follow
-[`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/scene_commands.odin) for transactional
-mutation and [`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/animation_supervisor.jl)
+[`scene_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin) and
+[`scene_application.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin) for transactional
+mutation and [`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/animation_supervisor.jl)
 for Julia policy. The query and command data structures are in
-[`src/bridge/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin).
+[`src/bridge/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin).
 
 ### Selection, reset, and reload: an explicit barrier
 
@@ -429,9 +492,9 @@ Reload builds and validates a candidate runtime generation before publication. I
 loading or candidate activation fails, it retires the candidate and restores the prior
 active generation. This is intentionally a narrow synchronous barrier; it is not the
 ordinary communication model for ticks, Terminal requests, or presentation updates.
-Follow [`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/runtime_session.odin),
-[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/bootstrap.odin), and
-[`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/animation_supervisor.jl).
+Follow [`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/runtime_session.odin),
+[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/bootstrap.odin), and
+[`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/animation_supervisor.jl).
 
 ### Presentation: a replaceable value, not an actor conversation
 
@@ -442,32 +505,34 @@ needed, validates it, and publishes immutable pointer-free semantics into a snap
 Compilation, shaping, and layout then produce display-readable derived caches.
 
 This path can supersede older content while parsing or compilation is underway. The
-display retains a producer-owned envelope until native parsing joins, returns the
-envelope to the Julia link, and publishes only a complete current-generation snapshot.
-Begin at [`presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/bridge/presentation.jl),
-[`abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/abi-presentation.odin), and
-[`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin);
-continue into [`dynview_native_tex.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/dynview_native_tex.odin)
-and [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/).
+display copies into one of two fixed source slots before inbox dispatch ends, retains
+the active slot until native parsing joins, and publishes only a complete
+current-generation snapshot. Producer retries and startup/lifecycle-deferred content
+also use owner-local fixed records rather than retaining mailbox batches.
+Begin at [`presentation.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/bridge/presentation.jl),
+[`abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/abi/host_presentation.odin), and
+[`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin);
+continue into [`dynview_native_tex.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/importer/native_tex.odin)
+and [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/).
 
 ## Code Map
 
 | Question | Start here | Continue into |
 | --- | --- | --- |
-| How are Julia requests and events transported? | [`communication_link.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/communication_link.odin), [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin) | [`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin) |
-| Where is request dispatch and owner-thread enforcement? | [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin) | [`runtime_host.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/runtime_host.jl), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/host/) |
-| How is the Julia runtime initialized and stopped? | [`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/bootstrap.odin) | [`src/julia/sysimage_core.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/sysimage_core.jl), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/host/) |
-| Where is actor creation and pump policy? | [`host.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/host.jl) | [`src/julia/policy/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/) |
-| How is Terminal work submitted and committed? | [`terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/service/terminal_service.odin) | [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/), [`src/julia/policy/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/) |
-| How are animation requests and batches handled? | [`animations.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animations.odin), [`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/scene_commands.odin) | [`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/animation_supervisor.jl), [`animation_protocol.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/policy/animation_protocol.jl) |
-| How is presentation content published? | [`abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/abi-presentation.odin) | [`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/) |
-| Where are bridge payload types defined? | [`src/bridge/model/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/) | [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/) |
-| Where are focused tests? | [`communication_link_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/communication_link_test.odin) | [`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animations_test.odin), [`src/julia/test/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/test/) |
+| How are Julia requests and events transported? | [`consumer_mailbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin), [`mailbox_copy.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin) | [`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin), [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin) |
+| Where is request dispatch and owner-thread enforcement? | [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin) | [`runtime_host.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/runtime_host.jl), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/host/) |
+| How is the Julia runtime initialized and stopped? | [`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/bootstrap.odin) | [`src/julia/sysimage_core.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/sysimage_core.jl), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/host/) |
+| Where is actor creation and pump policy? | [`host.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/host.jl) | [`src/julia/policy/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/) |
+| How is Terminal work submitted and committed? | [`terminal_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/service/terminal_service.odin) | [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/), [`src/julia/policy/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/) |
+| How are animation requests and batches handled? | [`tick_slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/tick_slots.odin), [`scene_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin), [`scene_application.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin) | [`animation_supervisor.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/animation_supervisor.jl), [`animation_protocol.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/policy/animation_protocol.jl) |
+| How is presentation content published? | [`abi-presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/abi/host_presentation.odin) | [`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/) |
+| Where are bridge payload types defined? | [`src/bridge/model/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/) | [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/) |
+| Where are focused tests? | [`consumer_mailbox_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin), [`mailbox_protocol_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/mailbox_protocol_test.odin) | [`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/animations_test.odin), [`src/julia/test/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/test/) |
 
 The display frame coordinator that interleaves egress routing, presentation, fixed
-steps, and drawing is [`view.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/view.odin) and
-[`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/frame.odin). The dedicated Julia thread and runtime
-service are implemented in [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin).
+steps, and drawing is [`view.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/view.odin) and
+[`frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/frame.odin). The dedicated Julia thread and runtime
+service are implemented in [`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin).
 
 ## Failure, Lifecycle, And Verification
 
@@ -475,18 +540,19 @@ service are implemented in [`runtime_service.odin`](https://github.com/derekshon
 
 The bridge reports queue saturation, allocation failure, stale identity, invalid
 payloads, and actor failure as explicit outcomes. Display-side submission is bounded
-and nonblocking; a failed send leaves the caller responsible for handling the request
-or releasing its reserved slot. Egress may apply bounded backpressure if the display
-stops draining it. Counters and diagnostics are available in the bridge runtime
-service.
+and nonblocking on capacity; a failed send leaves the caller responsible for handling
+the request or releasing its reserved slot. Egress may apply bounded backpressure if
+the display stops draining it. Counters and diagnostics are available in the bridge
+runtime service.
 
 Shutdown is cooperative because Julia is thread-affine and an arbitrary C API call
 cannot safely be killed from another thread. The display requests shutdown, the owner
 retires animation and Terminal actors in dependency order, Julia performs its own
 teardown, and only after the completion does the display join the thread and destroy
-links and owned storage. Startup and shutdown details are in
-[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/bootstrap.odin) and
-[`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin).
+mailboxes and owned storage. Admission closes and wakes waiters only after the shutdown
+request can be consumed and its completion published. Startup and shutdown details are in
+[`bootstrap.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/bootstrap.odin) and
+[`runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin).
 
 ### Current boundaries and tradeoffs
 
@@ -511,8 +577,9 @@ policy:
 
 - Only the Julia owner thread enters the Julia C API.
 - Julia actors organize policy but never mutate visible display-owned state.
-- A transport envelope stays owned by its producer and returns to that producer after
-  consumption; large or long-lived work uses an explicitly owned slot or snapshot.
+- Successful publication leaves a complete receiver-owned envelope; no sender payload
+  obligation remains. Dispatch borrows end before local batch recycling. Large or
+  long-lived work still uses an explicitly owned slot or snapshot.
 - Animation queries read an immutable submission snapshot; scene changes publish as a
   complete validated batch before constraints.
 - Generation, sequence, and reservation identity are checked before a delayed result is
@@ -524,11 +591,12 @@ policy:
 ### Verification
 
 The bridge and actor behavior have Odin and Julia test coverage. For a focused entry,
-start with [`communication_link_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/communication_link_test.odin),
-[`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/animations_test.odin), and
-[`src/julia/test/animation_actor_tests.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/test/animation_actor_tests.jl);
+start with [`consumer_mailbox_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin),
+[`mailbox_protocol_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/mailbox_protocol_test.odin),
+[`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/animations_test.odin), and
+[`src/julia/test/animation_actor_tests.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/test/animation_actor_tests.jl);
 Terminal, runtime-host, and publication tests are grouped under
-[`src/julia/test/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/test/) and their owning Odin packages.
+[`src/julia/test/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/test/) and their owning Odin packages.
 
 Use the repository's documented commands rather than ad hoc language invocations:
 

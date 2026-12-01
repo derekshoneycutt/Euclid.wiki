@@ -2,12 +2,15 @@
 
 # Odin Package `viewpresentation`
 
-Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation)
+Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation)
 
 ## Source Files
 
-- [`src/view/presentation/presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin)
-- [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin)
+- [`src/view/presentation/collection_composition.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin)
+- [`src/view/presentation/collection_composition_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin)
+- [`src/view/presentation/presentation_reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin)
+- [`src/view/presentation/presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin)
+- [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin)
 
 ## Procedures
 
@@ -19,7 +22,7 @@ Source: [`src/view/presentation`](https://github.com/derekshoneycutt/Euclid/blob
 create_presentation_runtime :: proc() -> ^Presentation_Runtime {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L130)
 
 Allocate durable parser output storage that remains valid across display frames.
 
@@ -31,7 +34,7 @@ Allocate durable parser output storage that remains valid across display frames.
 destroy_presentation_runtime :: proc(runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L151)
 
 Release an idle presentation runtime after all shared-pool work has joined.
 
@@ -43,21 +46,58 @@ Release an idle presentation runtime after all shared-pool work has joined.
 presentation_admission_is_bounded_and_clears_visible_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L153)
 
 Verify admission retains only the newest message and clears published aliases.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-admission-starts-bounded-departure"></a>
+
+### `presentation_admission_starts_bounded_departure`
+
+```odin
+presentation_admission_starts_bounded_departure :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L179)
+
+Verify accepted replacement copies the last presented samples into owned dust.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-admit"></a>
 
 ### `presentation_admit`
 
 ```odin
-presentation_admit :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, message: ^bridgemodel.Julia_Host_Egress, content: bridgemodel.View_Content_Ready) {...}
+presentation_admit :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L300)
 
 Retain only the newest current presentation and cancel superseded active work.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-arrival-style"></a>
+
+### `presentation_arrival_style`
+
+```odin
+presentation_arrival_style :: proc(runtime: ^Presentation_Runtime) -> uidust.Ui_Dust_Arrival_Style {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L559)
+
+presentation_arrival_style returns the style the next accepted document uses.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-arrival-style-override-cancels-active-arrival"></a>
+
+### `presentation_arrival_style_override_cancels_active_arrival`
+
+```odin
+presentation_arrival_style_override_cancels_active_arrival :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L378)
+
+Verify the arrival override defaults to the product style, cancels an active
+arrival without disturbing departure dust, and is reported by observation.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-cancel-active"></a>
 
@@ -67,7 +107,7 @@ Retain only the newest current presentation and cancel superseded active work.
 presentation_cancel_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L881)
 
 Request cancellation exactly once while preserving ownership through join.
 
@@ -79,9 +119,153 @@ Request cancellation exactly once while preserving ownership through join.
 presentation_cancel_stale_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L871)
 
 Cooperatively cancel active work once a newer or invalid generation exists.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-authoring-keeps-original-preview"></a>
+
+### `presentation_collection_note_authoring_keeps_original_preview`
+
+```odin
+presentation_collection_note_authoring_keeps_original_preview :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L201)
+
+Typing and changing reading order do not replace the original-only authoring preview.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-composition-capacity-covers-both-inputs"></a>
+
+### `presentation_collection_note_composition_capacity_covers_both_inputs`
+
+```odin
+presentation_collection_note_composition_capacity_covers_both_inputs :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L178)
+
+Maximum legal body inputs fit native composition bytes without widening producer limits.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-materialization-restores-producer"></a>
+
+### `presentation_collection_note_materialization_restores_producer`
+
+```odin
+presentation_collection_note_materialization_restores_producer :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L299)
+
+A preserved producer completion restores retained source after lifecycle retirement.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-maximum-bodies-publish"></a>
+
+### `presentation_collection_note_maximum_bodies_publish`
+
+```odin
+presentation_collection_note_maximum_bodies_publish :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L217)
+
+Literal bodies at both input ceilings fit a fully validated native snapshot.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-observation-after-detachment"></a>
+
+### `presentation_collection_note_observation_after_detachment`
+
+```odin
+presentation_collection_note_observation_after_detachment :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L291)
+
+Evidence collection remains safe after the Julia interface is detached at shutdown.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-order-invalidates-without-producer-event"></a>
+
+### `presentation_collection_note_order_invalidates_without_producer_event`
+
+```odin
+presentation_collection_note_order_invalidates_without_producer_event :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L155)
+
+Reading-order changes replace a composition even when the note source is unchanged.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-overflow-keeps-previous-snapshot"></a>
+
+### `presentation_collection_note_overflow_keeps_previous_snapshot`
+
+```odin
+presentation_collection_note_overflow_keeps_previous_snapshot :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L260)
+
+Aggregate record overflow cannot expose a partial body or retire the last valid snapshot.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-parse-borrows-immutable-owner-bytes"></a>
+
+### `presentation_collection_note_parse_borrows_immutable_owner_bytes`
+
+```odin
+presentation_collection_note_parse_borrows_immutable_owner_bytes :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L138)
+
+Editor input changes cannot mutate the snapshot retained by a running composition parse.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-note-rejection-keeps-producer-math"></a>
+
+### `presentation_collection_note_rejection_keeps_producer_math`
+
+```odin
+presentation_collection_note_rejection_keeps_producer_math :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L326)
+
+Malformed note syntax falls back without preventing the producer's valid math import.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-notes-are-ordered-semantic-bodies"></a>
+
+### `presentation_collection_notes_are_ordered_semantic_bodies`
+
+```odin
+presentation_collection_notes_are_ordered_semantic_bodies :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L58)
+
+Notes render semantic math in either order, including without a producer event.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-notes-isolate-literal-and-rejected-bodies"></a>
+
+### `presentation_collection_notes_isolate_literal_and_rejected_bodies`
+
+```odin
+presentation_collection_notes_isolate_literal_and_rejected_bodies :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L106)
+
+Plain producer syntax remains literal and rejected TeX cannot erase a valid note.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-collection-notes-publish-without-animation-text"></a>
+
+### `presentation_collection_notes_publish_without_animation_text`
+
+```odin
+presentation_collection_notes_publish_without_animation_text :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L93)
+
+A note-only placement publishes through Dynview without requiring animation text.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-commit-joined"></a>
 
@@ -91,9 +275,165 @@ Cooperatively cancel active work once a newer or invalid generation exists.
 presentation_commit_joined :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L477)
 
 Commit one current joined result and publish semantics or the exact literal source.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-completed-form-preserves-departure-dust"></a>
+
+### `presentation_completed_form_preserves_departure_dust`
+
+```odin
+presentation_completed_form_preserves_departure_dust :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L407)
+
+Completion resolves incoming text immediately without cancelling outgoing dust.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-accept"></a>
+
+### `presentation_composition_accept`
+
+```odin
+presentation_composition_accept :: proc(runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L65)
+
+Copy accepted producer input before its transport envelope or visible slot is released.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-append"></a>
+
+### `presentation_composition_append`
+
+```odin
+presentation_composition_append :: proc(work: ^Presentation_Composition_Work, source: string, mime: presentation_model.Presentation_Mime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L182)
+
+Append exact body bytes with a copy separator, keeping TeX interpretations independent.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-commit"></a>
+
+### `presentation_composition_commit`
+
+```odin
+presentation_composition_commit :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, bodies: []bridge.Presentation_Snapshot_Body) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L323)
+
+Commit source and semantics together and retain producer event provenance separately.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-is-pending"></a>
+
+### `presentation_composition_is_pending`
+
+```odin
+presentation_composition_is_pending :: proc(runtime: ^Presentation_Runtime) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L110)
+
+Observe unpublished owner work and note changes, rather than only Julia request completion.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-note-text"></a>
+
+### `presentation_composition_note_text`
+
+```odin
+presentation_composition_note_text :: proc(state: ^core.Euclid_General_State) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L55)
+
+Reading borrows only the current placement's note; authoring keeps the original-only pane.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-poll"></a>
+
+### `presentation_composition_poll`
+
+```odin
+presentation_composition_poll :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L253)
+
+Join and commit only a current composition; stale task storage is reused after join.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-prepare"></a>
+
+### `presentation_composition_prepare`
+
+```odin
+presentation_composition_prepare :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L149)
+
+Snapshot both ordered bodies into owner-bound storage before any asynchronous parse.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-publish"></a>
+
+### `presentation_composition_publish`
+
+```odin
+presentation_composition_publish :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L291)
+
+Publish all bodies through one bounded native snapshot, with visible per-body parse fallback.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-quiesce"></a>
+
+### `presentation_composition_quiesce`
+
+```odin
+presentation_composition_quiesce :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L362)
+
+Join composition work before presentation storage or its shared pool is destroyed.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-retire"></a>
+
+### `presentation_composition_retire`
+
+```odin
+presentation_composition_retire :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L81)
+
+Retire native input identity without reclaiming a still-running worker's immutable bytes.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-schedule"></a>
+
+### `presentation_composition_schedule`
+
+```odin
+presentation_composition_schedule :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L204)
+
+Resolve cached bodies first; submit at most one task for all missing body parses.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-composition-task"></a>
+
+### `presentation_composition_task`
+
+```odin
+presentation_composition_task :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L232)
+
+Parse missing independent bodies without entering Julia or mutating the document store.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-content-is-current"></a>
 
@@ -103,7 +443,7 @@ Commit one current joined result and publish semantics or the exact literal sour
 presentation_content_is_current :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, content: bridgemodel.View_Content_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L859)
 
 Require the newest presentation and a quiescent current runtime generation.
 
@@ -115,9 +455,208 @@ Require the newest presentation and a quiescent current runtime generation.
 presentation_content_matches :: proc(state: ^core.Euclid_General_State, content: bridgemodel.View_Content_Ready) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L838)
 
 Match producer identities against the current display-owned runtime selection.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-context-change-precedes-reclamation"></a>
+
+### `presentation_context_change_precedes_reclamation`
+
+```odin
+presentation_context_change_precedes_reclamation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin#L75)
+
+Verify invalidation happens before transfer, not after sources have been claimed.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-departure-survives-blank-frame-and-scroll-reset"></a>
+
+### `presentation_departure_survives_blank_frame_and_scroll_reset`
+
+```odin
+presentation_departure_survives_blank_frame_and_scroll_reset :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L219)
+
+Verify outgoing dust remains active while replacement content is blank.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-document-arrival"></a>
+
+### `presentation_document_arrival`
+
+```odin
+presentation_document_arrival :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, generation: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L537)
+
+presentation_document_arrival preserves semantic publication independently of surface navigation.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-document-effects-visible"></a>
+
+### `presentation_document_effects_visible`
+
+```odin
+presentation_document_effects_visible :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L530)
+
+presentation_document_effects_visible prevents hidden documents consuming another surface's ink.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-adopt-context"></a>
+
+### `presentation_effects_adopt_context`
+
+```odin
+presentation_effects_adopt_context :: proc(runtime: ^Presentation_Runtime, visual: ^uidust.Ui_Dust_Visual_Context, switched: bool, pending: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L749)
+
+presentation_effects_adopt_context preserves source geometry until the destination is prepared.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-begin-departure"></a>
+
+### `presentation_effects_begin_departure`
+
+```odin
+presentation_effects_begin_departure :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, generation: u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L649)
+
+presentation_effects_begin_departure breaks the last drawn ink into dust.
+Samples are evenly strided across the bounded snapshot and then consumed so the
+same ink never departs twice; without samples, any dust already falling
+continues and only the incoming fade is cancelled.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-begin-formation"></a>
+
+### `presentation_effects_begin_formation`
+
+```odin
+presentation_effects_begin_formation :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L687)
+
+presentation_effects_begin_formation seeds falling ink or draw-in from the first
+presented frame of newly published content. Draw-in bins every sample into its
+reveal rows before emitting sparse accents. The retained ink stays published for
+a later departure; content without visible ink degrades to the fade.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-context"></a>
+
+### `presentation_effects_context`
+
+```odin
+presentation_effects_context :: proc(state: ^core.Euclid_General_State, presentation: uipresentation.Presentation_Preparation, terminal: uiterminal.Terminal_Prepared_Frame, signature: u64) -> (: viewfont.Font_Ink_Surface, : uidust.Ui_Dust_Visual_Context) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L769)
+
+presentation_effects_context uses the destination's prepared clip and scroll origin.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-observe"></a>
+
+### `presentation_effects_observe`
+
+```odin
+presentation_effects_observe :: proc(runtime: ^Presentation_Runtime) -> observe.Presentation_Effects {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L580)
+
+presentation_effects_observe copies pointer-free dust facts for display evidence.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-observe-phases"></a>
+
+### `presentation_effects_observe_phases`
+
+```odin
+presentation_effects_observe_phases :: proc(dust: ^uidust.Ui_Dust_System, result: ^observe.Presentation_Effects) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L614)
+
+Count initialized particle phases without exposing dust storage in evidence.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-retire"></a>
+
+### `presentation_effects_retire`
+
+```odin
+presentation_effects_retire :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L281)
+
+presentation_effects_retire drops dust, the incoming fade, and retained ink so the
+next admitted replacement appears without breaking stale text.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-sync-surface"></a>
+
+### `presentation_effects_sync_surface`
+
+```odin
+presentation_effects_sync_surface :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, surface: viewfont.Font_Ink_Surface) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L802)
+
+presentation_effects_sync_surface starts one visual transfer without delaying input or services.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-effects-update"></a>
+
+### `presentation_effects_update`
+
+```odin
+presentation_effects_update :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, delta_seconds: f32, frame: Presentation_Effects_Frame) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L717)
+
+presentation_effects_update advances visual effects under the effective motion policy.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-formation-draws-in-first-new-ink"></a>
+
+### `presentation_formation_draws_in_first_new_ink`
+
+```odin
+presentation_formation_draws_in_first_new_ink :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L307)
+
+Verify draw-in bins new ink into reveal rows and emits contact accents.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-formation-targets-first-new-ink"></a>
+
+### `presentation_formation_targets_first_new_ink`
+
+```odin
+presentation_formation_targets_first_new_ink :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L266)
+
+Verify falling ink waits for new samples, targets them, and retains ink.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-formation-without-ink-uses-fade"></a>
+
+### `presentation_formation_without_ink_uses_fade`
+
+```odin
+presentation_formation_without_ink_uses_fade :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L345)
+
+Verify content without visible ink degrades falling ink to the fade.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-lifecycle-change-cancels-stale-parse"></a>
 
@@ -127,9 +666,23 @@ Match producer identities against the current display-owned runtime selection.
 presentation_lifecycle_change_cancels_stale_parse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L622)
 
 Verify a lifecycle generation change clears content and retires stale parse work.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-lifecycle-effects"></a>
+
+### `presentation_lifecycle_effects`
+
+```odin
+presentation_lifecycle_effects :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L265)
+
+presentation_lifecycle_effects records a lifecycle commit and applies its dust policy.
+Selection and reset break the last drawn text into dust; runtime reload retires
+every effect and the retained ink, and suppresses the next admitted replacement.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-literal-staging-preserves-exact-bytes"></a>
 
@@ -139,7 +692,7 @@ Verify a lifecycle generation change clears content and retires stale parse work
 presentation_literal_staging_preserves_exact_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L131)
 
 Verify literal staging preserves embedded zero bytes for visible text.
 
@@ -151,19 +704,31 @@ Verify literal staging preserves embedded zero bytes for visible text.
 presentation_materialize :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, request: bridge.Presentation_Snapshot_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L502)
 
 Publish one current semantic document or exact literal fallback.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-note-revision"></a>
+
+### `presentation_note_revision`
+
+```odin
+presentation_note_revision :: proc(state: ^core.Euclid_General_State) -> Presentation_Note_Revision {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L99)
+
+Identify presentation inputs independently of save acknowledgments and input geometry.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-parse-key"></a>
 
 ### `presentation_parse_key`
 
 ```odin
-presentation_parse_key :: proc(content: presentation_model.Presented_Text, generation: u64) -> Presentation_Parse_Request {...}
+presentation_parse_key :: proc(content: presentation_model.Presented_Text, generation: u64, document_body := false) -> Presentation_Parse_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L165)
 
 Derive the parser key while retaining exact envelope bytes separately.
 
@@ -175,7 +740,7 @@ Derive the parser key while retaining exact envelope bytes separately.
 presentation_parse_miss_then_cache_hit_publishes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L558)
 
 Verify a miss publishes after poll/join and its exact repeat uses the cache.
 
@@ -187,9 +752,21 @@ Verify a miss publishes after poll/join and its exact repeat uses the cache.
 presentation_parse_task :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L433)
 
 Build one parser result without touching display-owned document-store state.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-particle-policy-clears-without-resurrection"></a>
+
+### `presentation_particle_policy_clears_without_resurrection`
+
+```odin
+presentation_particle_policy_clears_without_resurrection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L437)
+
+Particle disablement clears both text populations and re-enabling replays neither.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-pending-matches-current"></a>
 
@@ -199,9 +776,21 @@ Build one parser result without touching display-owned document-store state.
 presentation_pending_matches_current :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L289)
 
 Report whether pre-completion lifecycle content became current at generation commit.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-pending-reset-preserves-ink-and-effects"></a>
+
+### `presentation_pending_reset_preserves_ink_and_effects`
+
+```odin
+presentation_pending_reset_preserves_ink_and_effects :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L512)
+
+Verify a pending refresh keeps ink and advances effects, unlike runtime reload.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-poll-active"></a>
 
@@ -211,9 +800,21 @@ Report whether pre-completion lifecycle content became current at generation com
 presentation_poll_active :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L450)
 
 Join one ready operation, then commit and publish only if it is still current.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-reclaims-only-new-published-ink"></a>
+
+### `presentation_reclaims_only_new_published_ink`
+
+```odin
+presentation_reclaims_only_new_published_ink :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin#L26)
+
+Verify the first-new-ink gate transfers live dust only after a valid target frame.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-record-event"></a>
 
@@ -223,7 +824,7 @@ Join one ready operation, then commit and publish only if it is still current.
 presentation_record_event :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind, animation_generation: u64, presentation_generation: u64, origin: evidence_trace.Identity = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L78)
 
 Record one required display-owned presentation lifecycle transition.
 
@@ -235,9 +836,21 @@ Record one required display-owned presentation lifecycle transition.
 presentation_record_semantic_published :: proc(state: ^core.Euclid_General_State, content: bridgemodel.View_Content_Ready) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L106)
 
 Record successful semantic publication under its originating action identity.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-reduced-motion-enabled"></a>
+
+### `presentation_reduced_motion_enabled`
+
+```odin
+presentation_reduced_motion_enabled :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L829)
+
+presentation_reduced_motion_enabled combines the user and platform policies.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-rejected-tex-publishes-exact-literal"></a>
 
@@ -247,9 +860,21 @@ Record successful semantic publication under its originating action identity.
 presentation_rejected_tex_publishes_exact_literal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L590)
 
 Verify a current rejected document publishes its exact source as visible text.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-release-content"></a>
+
+### `presentation_release_content`
+
+```odin
+presentation_release_content :: proc(runtime: ^Presentation_Runtime, message: ^bridgemodel.Julia_Host_Egress) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L917)
+
+Reclaim a display-owned source slot only after its parse/materialization borrows end.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-release-pending"></a>
 
@@ -259,9 +884,33 @@ Verify a current rejected document publishes its exact source as visible text.
 presentation_release_pending :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L396)
 
 Return the pending envelope after all source borrows and materialization end.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-replacement-does-not-double-masked-ink"></a>
+
+### `presentation_replacement_does_not_double_masked_ink`
+
+```odin
+presentation_replacement_does_not_double_masked_ink :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin#L102)
+
+Verify interruption samples only revealed crisp ink, complementing released particles.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-replacement-without-ink-preserves-forming-material"></a>
+
+### `presentation_replacement_without_ink_preserves_forming_material`
+
+```odin
+presentation_replacement_without_ink_preserves_forming_material :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin#L129)
+
+Verify blank snapshots cannot erase a visible arrival and hidden panes retire it.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-resolve-cached"></a>
 
@@ -271,9 +920,59 @@ Return the pending envelope after all source borrows and materialization end.
 presentation_resolve_cached :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, request: bridge.Presentation_Snapshot_Request, parse: Presentation_Parse_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L371)
 
 Materialize a positive or negative cache hit and report a true cache decision.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-sample-ink-style"></a>
+
+### `presentation_sample_ink_style`
+
+```odin
+presentation_sample_ink_style :: proc(sample: viewfont.Font_Ink_Sample) -> uidust.Ui_Dust_Ink {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L631)
+
+presentation_sample_ink_style caches both policies from original authored samples, never resolved pixels.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-selection-and-reset-depart-reload-settles"></a>
+
+### `presentation_selection_and_reset_depart_reload_settles`
+
+```odin
+presentation_selection_and_reset_depart_reload_settles :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L475)
+
+Verify selection and reset consume drawn ink once while runtime reload settles it.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-service-composition"></a>
+
+### `presentation_service_composition`
+
+```odin
+presentation_service_composition :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L121)
+
+Observe note-only changes and join immutable parses before scheduling newest composition.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-set-arrival-style"></a>
+
+### `presentation_set_arrival_style`
+
+```odin
+presentation_set_arrival_style :: proc(runtime: ^Presentation_Runtime, style: uidust.Ui_Dust_Arrival_Style) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L570)
+
+presentation_set_arrival_style overrides the arrival style for later documents.
+Any active arrival is cancelled so its content appears whole immediately; the
+current document is not replayed and outgoing dust continues undisturbed.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-start-pending"></a>
 
@@ -283,7 +982,7 @@ Materialize a positive or negative cache hit and report a true cache decision.
 presentation_start_pending :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L338)
 
 Start the newest pending value through a cache hit or one shared-pool task.
 
@@ -295,7 +994,7 @@ Start the newest pending value through a cache hit or one shared-pool task.
 presentation_submit_parse :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime, message: ^bridgemodel.Julia_Host_Egress, parse: Presentation_Parse_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L404)
 
 Submit one parser operation while preserving its envelope and exact source borrow.
 
@@ -307,7 +1006,7 @@ Submit one parser operation while preserving its envelope and exact source borro
 presentation_sync_lifecycle :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L229)
 
 Cancel stale work and clear visible content after an accepted lifecycle transition.
 
@@ -319,9 +1018,33 @@ Cancel stale work and clear visible content after an accepted lifecycle transiti
 presentation_test_bytes_equal :: proc(left, right: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L104)
 
 Compare exact bytes without treating embedded zero as a terminator.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-composition-wait"></a>
+
+### `presentation_test_composition_wait`
+
+```odin
+presentation_test_composition_wait :: proc(t: ^testing.T, fixture: Presentation_Test_Fixture) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L30)
+
+Bound the wait for one local composition, including its owner-side parse commit.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-document-source"></a>
+
+### `presentation_test_document_source`
+
+```odin
+presentation_test_document_source :: proc(t: ^testing.T, fixture: Presentation_Test_Fixture, index: int, source: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L44)
+
+Check exact source order in the authoritative, pointer-free composed document.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-fixture-create"></a>
 
@@ -331,7 +1054,7 @@ Compare exact bytes without treating embedded zero as a terminator.
 presentation_test_fixture_create :: proc(t: ^testing.T) -> Presentation_Test_Fixture {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L28)
 
 Allocate the minimal typed state needed to exercise presentation admission.
 
@@ -343,7 +1066,7 @@ Allocate the minimal typed state needed to exercise presentation admission.
 presentation_test_fixture_destroy :: proc(fixture: Presentation_Test_Fixture) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L67)
 
 Release all test-owned transport and runtime storage after returned envelopes drain.
 
@@ -352,12 +1075,48 @@ Release all test-owned transport and runtime storage after returned envelopes dr
 ### `presentation_test_message`
 
 ```odin
-presentation_test_message :: proc(state: ^core.Euclid_General_State, generation: u64, bytes: []u8) -> ^bridgemodel.Julia_Host_Egress {...}
+presentation_test_message :: proc(state: ^core.Euclid_General_State, generation: u64, bytes: []u8) -> bridgemodel.View_Content_Ready {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L87)
 
 Allocate one test envelope whose source bytes outlive presentation admission.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-note"></a>
+
+### `presentation_test_note`
+
+```odin
+presentation_test_note :: proc(t: ^testing.T, fixture: Presentation_Test_Fixture, source: string, on_top: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition_test.odin#L13)
+
+Install a generation-owned active-placement source without involving persistence.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-publish-ink"></a>
+
+### `presentation_test_publish_ink`
+
+```odin
+presentation_test_publish_ink :: proc(state: ^core.Euclid_General_State, positions: []geometry.Vector2, surface: viewfont.Font_Ink_Surface = .Dynview) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L252)
+
+Publish one drawn ink frame so the visible-ink serial advances.
+
+<a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-reclaim-init"></a>
+
+### `presentation_test_reclaim_init`
+
+```odin
+presentation_test_reclaim_init :: proc(t: ^testing.T, state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin#L11)
+
+Initialize one display-owned ink cache and valid visible reclaim viewport.
 
 <a id="symbol-odin-odin-src-view-presentation-procedure-presentation-test-wait-for-idle"></a>
 
@@ -367,7 +1126,7 @@ Allocate one test envelope whose source bytes outlive presentation admission.
 presentation_test_wait_for_idle :: proc(state: ^core.Euclid_General_State, presentation: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L117)
 
 Advance nonblocking polls until one test operation joins or the bound expires.
 
@@ -379,7 +1138,7 @@ Advance nonblocking polls until one test operation joins or the bound expires.
 quiesce_presentation_runtime :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L892)
 
 Cancel and join all parser work before its shared pool or producer is destroyed.
 
@@ -391,33 +1150,81 @@ Cancel and join all parser work before its shared pool or producer is destroyed.
 service_presentation_runtime :: proc(state: ^core.Euclid_General_State, runtime: ^Presentation_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L203)
 
 Drain Julia egress and advance presentation work without blocking a frame.
 
 ## Structs
+
+<a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Composition"></a>
+
+### `Presentation_Composition`
+
+```odin
+Presentation_Composition :: struct {producer_bytes: [presentation_model.PRESENTATION_MAX_SOURCE_BYTES]u8, producer_count: int, producer: bridgemodel.View_Content_Ready, producer_present, producer_ready: bool, semantic_event_pending: bool, departure_pending: bool, note_revision: Presentation_Note_Revision, revision: u64, dirty: bool, work: Presentation_Composition_Work}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L41)
+
+Native presentation owner retains producer bytes after the Julia envelope is returned.
+
+<a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Composition-Work"></a>
+
+### `Presentation_Composition_Work`
+
+```odin
+Presentation_Composition_Work :: struct {bytes: [presentation_model.PRESENTATION_MAX_COMPOSED_SOURCE_BYTES]u8, count: int, sources: [2]string, parses: [2]Presentation_Parse_Request, statuses: [2]dyncore.Dynview_Document_Status, results: [2]dyncore.Dynview_Parse_Result, body_count: int, has_notes: bool, revision, store_generation: u64, content: bridgemodel.View_Content_Ready, handle: taskpool.Task_Handle, submitted: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L25)
+
+Immutable bounded body bytes and parser outputs outlive their shared-pool operation.
+
+<a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Effects-Frame"></a>
+
+### `Presentation_Effects_Frame`
+
+```odin
+Presentation_Effects_Frame :: struct {presentation: uipresentation.Presentation_Preparation, terminal: uiterminal.Terminal_Prepared_Frame, visual_signature: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L63)
+
+Presentation_Effects_Frame borrows the display frame's prepared surfaces and geometry identity.
+
+<a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Note-Revision"></a>
+
+### `Presentation_Note_Revision`
+
+```odin
+Presentation_Note_Revision :: struct {request_id, revision, generation: u64, ready, editing, on_top: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/collection_composition.odin#L19)
+
+Display-owned note identity excludes save acknowledgments and transient input geometry.
 
 <a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Operation"></a>
 
 ### `Presentation_Operation`
 
 ```odin
-Presentation_Operation :: struct {message: ^bridgemodel.Julia_Host_Egress, handle: taskpool.Task_Handle, key: dyncore.Dynview_Document_Key, parse_source: string, mode: bridge.Presentation_Source_Mode, result: ^dyncore.Dynview_Parse_Result, store_generation: u64, submitted: bool, cancellation_requested: bool}
+Presentation_Operation :: struct {message: ^bridgemodel.Julia_Host_Egress, handle: taskpool.Task_Handle, key: dyncore.Dynview_Document_Key, parse_source: string, mode: presentation_source.Presentation_Source_Mode, result: ^dyncore.Dynview_Parse_Result, store_generation: u64, submitted: bool, cancellation_requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L25)
 
-Presentation_Operation retains one producer envelope through parse task join.
+Presentation_Operation borrows display-owned source storage through parse task join.
 
 <a id="symbol-odin-odin-src-view-presentation-struct-Presentation-Parse-Request"></a>
 
 ### `Presentation_Parse_Request`
 
 ```odin
-Presentation_Parse_Request :: struct {source: string, key: dyncore.Dynview_Document_Key, mode: bridge.Presentation_Source_Mode, valid: bool}
+Presentation_Parse_Request :: struct {source: string, key: dyncore.Dynview_Document_Key, mode: presentation_source.Presentation_Source_Mode, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L70)
 
 Presentation_Parse_Request retains one classified exact parse operation.
 
@@ -426,10 +1233,10 @@ Presentation_Parse_Request retains one classified exact parse operation.
 ### `Presentation_Runtime`
 
 ```odin
-Presentation_Runtime :: struct {state: ^core.Euclid_General_State, active: Presentation_Operation, pending: ^bridgemodel.Julia_Host_Egress, newest_generation: u64, observed_runtime_generation: u64, observed_animation_generation: u64, lifecycle_observed: bool, staging: ^dynviewmodel.Dynview_System}
+Presentation_Runtime :: struct {state: ^core.Euclid_General_State, active: Presentation_Operation, pending: ^bridgemodel.Julia_Host_Egress, content_storage: [2]bridgemodel.Owned_View_Content, newest_generation: u64, observed_runtime_generation: u64, observed_animation_generation: u64, lifecycle_observed: bool, suppress_next_departure: bool, staging: ^dynviewmodel.Dynview_System, dust: uidust.Ui_Dust_System, arrival_ink_serial: u64, arrival_style: Maybe(uidust.Ui_Dust_Arrival_Style), surface: viewfont.Font_Ink_Surface, surface_observed: bool, surface_arrival: bool, surface_switch_count: u64, surface_context_pending: bool, composition: Presentation_Composition}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin#L38)
 
 Presentation_Runtime owns one active parse and one newest bounded replacement.
 
@@ -441,6 +1248,6 @@ Presentation_Runtime owns one active parse and one newest bounded replacement.
 Presentation_Test_Fixture :: struct {state: ^core.Euclid_General_State, service: ^bridgemodel.Julia_Runtime_Service, presentation: ^Presentation_Runtime}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/presentation/presentation_runtime_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin#L21)
 
 Presentation_Test_Fixture owns the heap-backed state used by Phase 4 tests.

@@ -2,11 +2,11 @@
 
 # Odin Package `treeviewmodel`
 
-Source: [`src/view/ui/widgets/treeview/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model)
+Source: [`src/view/ui/widgets/treeview/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model)
 
 ## Source Files
 
-- [`src/view/ui/widgets/treeview/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin)
+- [`src/view/ui/widgets/treeview/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/widgets/treeview/model`](https://github.com/derekshoneycut
 Item_Key :: uuid.Identifier
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin#L10)
 
 Item_Key is opaque to the widget and stable across frame-local topology indices.
 
@@ -32,7 +32,7 @@ Item_Key is opaque to the widget and stable across frame-local topology indices.
 Reveal_Reason :: enum {Programmatic, Navigation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin#L13)
 
 Reveal_Reason distinguishes navigation from caller-requested topology replacement.
 
@@ -46,7 +46,7 @@ Reveal_Reason distinguishes navigation from caller-requested topology replacemen
 Branch_Motion :: struct {key: Item_Key, expanded: bool, running: bool, start_seconds: f64, start_height: f32, height: f32, full_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin#L19)
 
 Branch_Motion retains sampled descendant geometry without borrowed node storage.
 
@@ -58,7 +58,7 @@ Branch_Motion retains sampled descendant geometry without borrowed node storage.
 Motion :: struct {initialized: bool, generation: u64, topology_revision: u64, panel: geometry.Rectangle, count: int, visual_height: f32, branches: [NODE_CAPACITY]Branch_Motion, anchor_key: Item_Key, anchor_view_y: f32, anchored: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin#L30)
 
 Motion owns bounded branch transitions and one stable-key scroll anchor.
 
@@ -70,6 +70,6 @@ Motion owns bounded branch transitions and one stable-key scroll anchor.
 State :: struct {active_key: Item_Key, scroll_y: f32, dragging_thumb: bool, drag_offset_y: f32, reveal_pending: bool, reveal_key: Item_Key, reveal_reason: Reveal_Reason, motion: Motion}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/widgets/treeview/model/model.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/widgets/treeview/model/model.odin#L44)
 
 State is per-instance interaction storage; it never retains node or label borrows.

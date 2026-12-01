@@ -2,18 +2,50 @@
 
 # Odin Package `userdata`
 
-Source: [`src/userdata`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata)
+Source: [`src/persistence/userdata`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata)
 
 ## Source Files
 
-- [`src/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin)
-- [`src/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin)
-- [`src/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/model.odin)
-- [`src/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin)
+- [`src/persistence/userdata/collection_exchange.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin)
+- [`src/persistence/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin)
+- [`src/persistence/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin)
+- [`src/persistence/userdata/exercises.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin)
+- [`src/persistence/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin)
+- [`src/persistence/userdata/notes.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin)
+- [`src/persistence/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin)
+- [`src/persistence/userdata/settings.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin)
+- [`src/persistence/userdata/statements.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin)
+- [`src/persistence/userdata/transactions.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin)
+
+## Enums
+
+<a id="symbol-odin-odin-src-persistence-userdata-enum-User-Exercise-Operation"></a>
+
+### `User_Exercise_Operation`
+
+```odin
+User_Exercise_Operation :: enum u8 {None, Create, List, Read_Identity, Read_Reference, Update, Delete}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L246)
+
+User_Exercise_Operation identifies one worker-owned store operation.
+
+<a id="symbol-odin-odin-src-persistence-userdata-enum-User-Exercise-Request-State"></a>
+
+### `User_Exercise_Request_State`
+
+```odin
+User_Exercise_Request_State :: enum u8 {None, Pending, In_Flight, Complete}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L278)
+
+User_Exercise_Request_State keeps one operation in the existing save lane.
 
 ## Procedures
 
-<a id="symbol-odin-odin-src-userdata-procedure-default-database-path"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-default-database-path"></a>
 
 ### `default_database_path`
 
@@ -21,11 +53,11 @@ Source: [`src/userdata`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0
 default_database_path :: proc(allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin#L9)
 
 Return an allocator-owned durable path; the caller must delete it with allocator.
 
-<a id="symbol-odin-odin-src-userdata-procedure-resolve-database-path"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-resolve-database-path"></a>
 
 ### `resolve_database_path`
 
@@ -33,11 +65,11 @@ Return an allocator-owned durable path; the caller must delete it with allocator
 resolve_database_path :: proc(filename: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin#L24)
 
 Return an allocator-owned absolute path, including for already absolute input.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-abort-open"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-abort-open"></a>
 
 ### `store_abort_open`
 
@@ -45,35 +77,35 @@ Return an allocator-owned absolute path, including for already absolute input.
 store_abort_open :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L506)
 
 Close a rejected open path and preserve both admission and cleanup failures.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-admit-database"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-admit-database"></a>
 
 ### `store_admit_database`
 
 ```odin
-store_admit_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool) -> Store_Error {...}
+store_admit_database :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L174)
 
 Admit an empty database or verify the stable identity of an existing store.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-admit-existing-database"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-admit-existing-database"></a>
 
 ### `store_admit_existing_database`
 
 ```odin
-store_admit_existing_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
+store_admit_existing_database :: proc(store: ^Store, read_only: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L204)
 
-Admit a known store, applying a transactional migration when the schema is v1.
+Admit only the current v2 schema without rewriting the existing database.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-apply-batch-changes"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-apply-batch-changes"></a>
 
 ### `store_apply_batch_changes`
 
@@ -81,11 +113,11 @@ Admit a known store, applying a transactional migration when the schema is v1.
 store_apply_batch_changes :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Batch_Apply_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L413)
 
 Apply each bounded change and preserve the first failing setting identity.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-apply-change"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-apply-change"></a>
 
 ### `store_apply_change`
 
@@ -93,23 +125,23 @@ Apply each bounded change and preserve the first failing setting identity.
 store_apply_change :: proc(store: ^Store, change: settings.Change) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L438)
 
 Apply one prepared Set or Reset operation inside the active transaction.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-apply-collection-mutations"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-apply-collection-mutations"></a>
 
 ### `store_apply_collection_mutations`
 
 ```odin
-store_apply_collection_mutations :: proc(store: ^Store, mutations: []collections.Mutation) -> sqlite.Error {...}
+store_apply_collection_mutations :: proc(store: ^Store, mutations: []collections.Mutation) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L92)
 
 Replay an immutable operation batch and persist its final topology in a caller transaction.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-apply-collection-snapshot"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-apply-collection-snapshot"></a>
 
 ### `store_apply_collection_snapshot`
 
@@ -117,11 +149,59 @@ Replay an immutable operation batch and persist its final topology in a caller t
 store_apply_collection_snapshot :: proc(store: ^Store, snapshot: ^collections.Set) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L445)
 
 Apply a complete snapshot, deferring parent foreign keys until commit.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-bind-setting-value"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-bind-collection-entry-identity"></a>
+
+### `store_bind_collection_entry_identity`
+
+```odin
+store_bind_collection_entry_identity :: proc(statement: ^sqlite.Statement, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L517)
+
+Bind collection and parent identities plus sibling order for one entry row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-bind-collection-entry-values"></a>
+
+### `store_bind_collection_entry_values`
+
+```odin
+store_bind_collection_entry_values :: proc(statement: ^sqlite.Statement, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L536)
+
+Bind entry kind, optional animation identity, and optional custom name.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-bind-nullable-entry-name"></a>
+
+### `store_bind_nullable_entry_name`
+
+```odin
+store_bind_nullable_entry_name :: proc(statement: ^sqlite.Statement, column: int, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L565)
+
+Bind one optional placement name, preserving absence as SQL NULL.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-bind-nullable-entry-uuid"></a>
+
+### `store_bind_nullable_entry_uuid`
+
+```odin
+store_bind_nullable_entry_uuid :: proc(statement: ^sqlite.Statement, column: int, value: uuid.Identifier, failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L551)
+
+Bind one nullable entry UUID to a prepared statement column.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-bind-setting-value"></a>
 
 ### `store_bind_setting_value`
 
@@ -129,11 +209,11 @@ Apply a complete snapshot, deferring parent foreign keys until commit.
 store_bind_setting_value :: proc(statement: ^sqlite.Statement, kind: settings.Setting_Storage_Kind, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L978)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L505)
 
 Bind both value columns according to the catalog's scalar storage kind.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-can-open"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-can-open"></a>
 
 ### `store_can_open`
 
@@ -141,11 +221,11 @@ Bind both value columns according to the catalog's scalar storage kind.
 store_can_open :: proc(store: ^Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L86)
 
 Validate that no native resources remain before opening another database.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-close"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-close"></a>
 
 ### `store_close`
 
@@ -153,11 +233,11 @@ Validate that no native resources remain before opening another database.
 store_close :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L448)
 
 Close all prepared statements and the connection, preserving first cleanup error.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-collect-known-settings"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-collect-known-settings"></a>
 
 ### `store_collect_known_settings`
 
@@ -165,11 +245,35 @@ Close all prepared statements and the connection, preserving first cleanup error
 store_collect_known_settings :: proc(store: ^Store, staged: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L47)
 
 Read every catalog key into a staged preference snapshot.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-collection-read-failure"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-collection-note-write-preflight"></a>
+
+### `store_collection_note_write_preflight`
+
+```odin
+store_collection_note_write_preflight :: proc(store: ^Store, text: string) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L94)
+
+Reject invalid stores and payloads before opening a write transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-collection-read-append-failure"></a>
+
+### `store_collection_read_append_failure`
+
+```odin
+store_collection_read_append_failure :: proc(statement: ^sqlite.Statement, failure: collections.Policy_Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L599)
+
+Reset the active query while preserving an owned-record allocation failure.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-collection-read-failure"></a>
 
 ### `store_collection_read_failure`
 
@@ -177,11 +281,11 @@ Read every catalog key into a staged preference snapshot.
 store_collection_read_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L589)
 
 Preserve an operation error while resetting the reusable read statement.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-collection-read-reset"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-collection-read-reset"></a>
 
 ### `store_collection_read_reset`
 
@@ -189,11 +293,11 @@ Preserve an operation error while resetting the reusable read statement.
 store_collection_read_reset :: proc(statement: ^sqlite.Statement) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L620)
 
 Reset one completed collection query and surface finalization-state errors.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-column-read-failure"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-column-read-failure"></a>
 
 ### `store_column_read_failure`
 
@@ -201,11 +305,11 @@ Reset one completed collection query and surface finalization-state errors.
 store_column_read_failure :: proc(failure: sqlite.Error) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L333)
 
 Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-batch"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-batch"></a>
 
 ### `store_commit_batch`
 
@@ -213,11 +317,11 @@ Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 store_commit_batch :: proc(store: ^Store, changes: settings.Change_Set) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L7)
 
 Commit a coalesced settings batch in one transaction.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-batch-internal"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-batch-internal"></a>
 
 ### `store_commit_batch_internal`
 
@@ -225,23 +329,23 @@ Commit a coalesced settings batch in one transaction.
 store_commit_batch_internal :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L816)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L12)
 
 Commit a batch with a deterministic write failure point available to tests.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-rollback-result"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-rollback-result"></a>
 
 ### `store_commit_rollback_result`
 
 ```odin
-store_commit_rollback_result :: proc(store: ^Store, failure: sqlite.Error, id: settings.Setting_Id, has_id: bool) -> Commit_Result {...}
+store_commit_rollback_result :: proc(store: ^Store, failure: Store_Error, id: settings.Setting_Id, has_id: bool) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1033)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L126)
 
 Preserve the failed write result and report a rollback failure as unusable.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-transaction"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-transaction"></a>
 
 ### `store_commit_transaction`
 
@@ -249,11 +353,11 @@ Preserve the failed write result and report a rollback failure as unusable.
 store_commit_transaction :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L83)
 
 Apply and commit one nonempty transaction, rolling back every failed outcome.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-user-data"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-user-data"></a>
 
 ### `store_commit_user_data`
 
@@ -261,11 +365,11 @@ Apply and commit one nonempty transaction, rolling back every failed outcome.
 store_commit_user_data :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L21)
 
 Commit settings and ordered collection mutations on the same store transaction.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-commit-user-data-internal"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-commit-user-data-internal"></a>
 
 ### `store_commit_user_data_internal`
 
@@ -273,11 +377,11 @@ Commit settings and ordered collection mutations on the same store transaction.
 store_commit_user_data_internal :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/transactions.odin#L29)
 
 Validate and commit one bounded immutable user-data task payload.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-configure-writable"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-configure-writable"></a>
 
 ### `store_configure_writable`
 
@@ -285,47 +389,71 @@ Validate and commit one bounded immutable user-data task payload.
 store_configure_writable :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L364)
 
 Apply per-connection zero-wait, rollback-journal, and full-sync policy.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-collection"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-create-schema-tables"></a>
+
+### `store_create_schema_tables`
+
+```odin
+store_create_schema_tables :: proc(store: ^Store) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L404)
+
+Create the complete current schema in one initialization transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection"></a>
 
 ### `store_decode_collection`
 
 ```odin
-store_decode_collection :: proc(statement: ^sqlite.Statement) -> Collection_Decode_Result {...}
+store_decode_collection :: proc(statement: ^sqlite.Statement, name_buffer: []u8) -> Collection_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L195)
 
 Decode a collection row using exact SQLite types and bounded copied text.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-collection-entry"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-entry"></a>
 
 ### `store_decode_collection_entry`
 
 ```odin
-store_decode_collection_entry :: proc(statement: ^sqlite.Statement) -> Collection_Entry_Decode_Result {...}
+store_decode_collection_entry :: proc(statement: ^sqlite.Statement, name_buffer: []u8) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L305)
 
 Decode one placement row and reject malformed nullable UUID columns.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-collection-role"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-note"></a>
+
+### `store_decode_collection_note`
+
+```odin
+store_decode_collection_note :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L196)
+
+Reject malformed or oversized note rows without publishing partial text.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-role"></a>
 
 ### `store_decode_collection_role`
 
 ```odin
-store_decode_collection_role :: proc(statement: ^sqlite.Statement, value: ^collections.Collection) -> (: bool, : sqlite.Error) {...}
+store_decode_collection_role :: proc(statement: ^sqlite.Statement, value: ^collections.Collection, name_buffer: []u8) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L229)
 
 Decode Favorites role versus a named user collection without label inference.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-entry-links"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-entry-links"></a>
 
 ### `store_decode_entry_links`
 
@@ -333,11 +461,11 @@ Decode Favorites role versus a named user collection without label inference.
 store_decode_entry_links :: proc(statement: ^sqlite.Statement) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L367)
 
 Decode placement, collection, and nullable parent UUID fields.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-enum-text"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-enum-text"></a>
 
 ### `store_decode_enum_text`
 
@@ -345,11 +473,23 @@ Decode placement, collection, and nullable parent UUID fields.
 store_decode_enum_text :: proc(id: settings.Setting_Id, value: string) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L377)
 
 Decode one persisted spelling for the application's closed text enums.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-decode-setting-row"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-nullable-entry-name"></a>
+
+### `store_decode_nullable_entry_name`
+
+```odin
+store_decode_nullable_entry_name :: proc(statement: ^sqlite.Statement, column: int, value: ^collections.Entry, name_buffer: []u8) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L336)
+
+Decode a nullable optional entry name and reject malformed stored text.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-decode-setting-row"></a>
 
 ### `store_decode_setting_row`
 
@@ -357,11 +497,11 @@ Decode one persisted spelling for the application's closed text enums.
 store_decode_setting_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L617)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L157)
 
 Decode generic columns into a known setting type, copying text before reset.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-delete-setting"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-delete-setting"></a>
 
 ### `store_delete_setting`
 
@@ -369,11 +509,11 @@ Decode generic columns into a known setting type, copying text before reset.
 store_delete_setting :: proc(store: ^Store, definition: settings.Setting_Definition) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L926)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L453)
 
 Delete one known preference so its current application default applies.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-enable-foreign-keys"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-enable-foreign-keys"></a>
 
 ### `store_enable_foreign_keys`
 
@@ -381,11 +521,11 @@ Delete one known preference so its current application default applies.
 store_enable_foreign_keys :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L273)
 
 Enable and verify referential checks on this exclusively owned connection.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-ensure-parent-directory"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-ensure-parent-directory"></a>
 
 ### `store_ensure_parent_directory`
 
@@ -393,11 +533,11 @@ Enable and verify referential checks on this exclusively owned connection.
 store_ensure_parent_directory :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L167)
 
 Create the containing directory only after ordinary database admission fails.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-enum-text"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-enum-text"></a>
 
 ### `store_enum_text`
 
@@ -405,11 +545,11 @@ Create the containing directory only after ordinary database admission fails.
 store_enum_text :: proc(value: settings.Setting_Value) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1011)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L538)
 
 Serialize one closed application enum to its stable durable spelling.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-error-is-clear"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-error-is-clear"></a>
 
 ### `store_error_is_clear`
 
@@ -417,11 +557,23 @@ Serialize one closed application enum to its stable durable spelling.
 store_error_is_clear :: proc(failure: Store_Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L523)
 
 Distinguish a successful store operation from a structured store failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-exec"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-exchange-text-valid"></a>
+
+### `store_exchange_text_valid`
+
+```odin
+store_exchange_text_valid :: proc(value: string, max_bytes: int, allow_empty: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L804)
+
+Validate UTF-8 bytes and the exact database text bounds without truncation.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-exec"></a>
 
 ### `store_exec`
 
@@ -429,11 +581,11 @@ Distinguish a successful store operation from a structured store failure.
 store_exec :: proc(store: ^Store, sql: string) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L424)
 
 Execute fixed store-owned SQL and return its structured SQLite failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-execute-prepared"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-execute-prepared"></a>
 
 ### `store_execute_prepared`
 
@@ -441,11 +593,263 @@ Execute fixed store-owned SQL and return its structured SQLite failure.
 store_execute_prepared :: proc(statement: ^sqlite.Statement) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L579)
 
 Execute one store-owned parameterless statement and return its first failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-fetch-known-row"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-abort"></a>
+
+### `store_export_abort`
+
+```odin
+store_export_abort :: proc(cursor: ^Collection_Export_Cursor, failure: Store_Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L535)
+
+Abort the snapshot after any cursor failure while preserving cleanup errors.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-begin"></a>
+
+### `store_export_begin`
+
+```odin
+store_export_begin :: proc(store: ^Store, collection_ids: []uuid.Identifier, cursor: ^Collection_Export_Cursor) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L83)
+
+Open one read snapshot and validate every selected user collection without buffering rows.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-begin-valid"></a>
+
+### `store_export_begin_valid`
+
+```odin
+store_export_begin_valid :: proc(store: ^Store, collection_ids: []uuid.Identifier, cursor: ^Collection_Export_Cursor) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L114)
+
+Reject invalid ownership, selection, and cursor state before starting a transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-entry"></a>
+
+### `store_export_decode_entry`
+
+```odin
+store_export_decode_entry :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L395)
+
+Decode a streamed entry row without truncating names or note text.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-metadata"></a>
+
+### `store_export_decode_metadata`
+
+```odin
+store_export_decode_metadata :: proc(statement: ^sqlite.Statement) -> (: Collection_Export_Metadata, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L344)
+
+Decode a user collection's exact name and nonnegative export counts.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-note"></a>
+
+### `store_export_decode_note`
+
+```odin
+store_export_decode_note :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L449)
+
+Decode an optional note row and its stored reading order exactly.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-note-values"></a>
+
+### `store_export_decode_note_values`
+
+```odin
+store_export_decode_note_values :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L468)
+
+Copy note content and reading order from an existing note row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-optional-name"></a>
+
+### `store_export_decode_optional_name`
+
+```odin
+store_export_decode_optional_name :: proc(statement: ^sqlite.Statement, column: int, row: ^Collection_Export_Row) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L424)
+
+Copy an optional custom name while preserving NULL as an empty format name.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-end"></a>
+
+### `store_export_end`
+
+```odin
+store_export_end :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L506)
+
+Finalize cursor statements and commit the completed read snapshot.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-entries-done"></a>
+
+### `store_export_entries_done`
+
+```odin
+store_export_entries_done :: proc(cursor: ^Collection_Export_Cursor) -> (: bool, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L264)
+
+Reset a finished tree query and verify its rows match the collection count.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-finalize-statements"></a>
+
+### `store_export_finalize_statements`
+
+```odin
+store_export_finalize_statements :: proc(cursor: ^Collection_Export_Cursor) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L564)
+
+Finalize both cursor-owned statements while retaining the first cleanup failure.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-integer"></a>
+
+### `store_export_integer`
+
+```odin
+store_export_integer :: proc(statement: ^sqlite.Statement, column: int) -> (: int, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L379)
+
+Read one nonnegative SQLite integer used in collection export metadata.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-metadata"></a>
+
+### `store_export_metadata`
+
+```odin
+store_export_metadata :: proc(cursor: ^Collection_Export_Cursor, collection_id: uuid.Identifier) -> (: Collection_Export_Metadata, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L285)
+
+Read collection metadata into bounded storage and reject unsupported stored nodes.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-metadata-failure"></a>
+
+### `store_export_metadata_failure`
+
+```odin
+store_export_metadata_failure :: proc(failure: sqlite.Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L332)
+
+Convert a missing or ineligible export selection into a public batch error.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-metadata-row"></a>
+
+### `store_export_metadata_row`
+
+```odin
+store_export_metadata_row :: proc(statement: ^sqlite.Statement) -> (: Collection_Export_Metadata, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L315)
+
+Decode metadata, require exactly one row, and retain the original SQLite failure.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-next"></a>
+
+### `store_export_next`
+
+```odin
+store_export_next :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L172)
+
+Pull the next collection or depth-first entry row from the stable read snapshot.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-collection"></a>
+
+### `store_export_next_collection`
+
+```odin
+store_export_next_collection :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L199)
+
+Fetch one collection record, then prime its entry query for subsequent calls.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-entry"></a>
+
+### `store_export_next_entry`
+
+```odin
+store_export_next_entry :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L232)
+
+Fetch and exactly decode one entry row, including optional placement notes.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-prepare"></a>
+
+### `store_export_prepare`
+
+```odin
+store_export_prepare :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L125)
+
+Prepare both reusable row queries owned by the export cursor.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-statement-failure"></a>
+
+### `store_export_statement_failure`
+
+```odin
+store_export_statement_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L497)
+
+Reset a failed metadata statement while preserving the original SQLite error.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-export-validate-selection"></a>
+
+### `store_export_validate_selection`
+
+```odin
+store_export_validate_selection :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L148)
+
+Validate all selected IDs and reject Favorites before exposing any export row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-fetch-known-row"></a>
 
 ### `store_fetch_known_row`
 
@@ -453,11 +857,23 @@ Execute one store-owned parameterless statement and return its first failure.
 store_fetch_known_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L110)
 
 Decode one result row and verify the query returns no duplicate match.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-finalize-owned"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-finalize-exercise-statements"></a>
+
+### `store_finalize_exercise_statements`
+
+```odin
+store_finalize_exercise_statements :: proc(store: ^Store, failure: ^Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L487)
+
+Finalize every exercise statement while preserving the first cleanup failure.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-finalize-owned"></a>
 
 ### `store_finalize_owned`
 
@@ -465,11 +881,11 @@ Decode one result row and verify the query returns no duplicate match.
 store_finalize_owned :: proc(store: ^Store, statement: ^sqlite.Statement, failure: ^Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L228)
 
 Finalize one owned statement and retain its first teardown error.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-finalize-preserving"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-finalize-preserving"></a>
 
 ### `store_finalize_preserving`
 
@@ -477,35 +893,167 @@ Finalize one owned statement and retain its first teardown error.
 store_finalize_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L217)
 
 Finalize a temporary statement while retaining its query failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-finish-open"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-finish-open"></a>
 
 ### `store_finish_open`
 
 ```odin
-store_finish_open :: proc(store: ^Store, read_only, fail_migration_after_schema: bool) -> Store_Error {...}
+store_finish_open :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L67)
 
-Complete schema, statement, and collection admission before publishing the store.
+Complete schema, statement, collection, and exercise admission before publishing.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-initialize-empty-database"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-collections"></a>
+
+### `store_import_collections`
+
+```odin
+store_import_collections :: proc(store: ^Store, plan: ^Collection_Import_Plan) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L580)
+
+Validate and atomically insert an immutable staged collection plan.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-collections-internal"></a>
+
+### `store_import_collections_internal`
+
+```odin
+store_import_collections_internal :: proc(store: ^Store, plan: ^Collection_Import_Plan, fail_after_inserts: int) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L586)
+
+Commit a plan with a deterministic failure point available to rollback tests.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-entry-valid"></a>
+
+### `store_import_entry_valid`
+
+```odin
+store_import_entry_valid :: proc(plan: ^Collection_Import_Plan, index: int, entry: Import_Plan_Entry) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L665)
+
+Check one entry's collection, parent, identity, sibling order, and content.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-injected-failure"></a>
+
+### `store_import_injected_failure`
+
+```odin
+store_import_injected_failure :: proc(insert_count, fail_after_inserts: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L798)
+
+Match the injected failure count after a completed insert, never before one.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-collection"></a>
+
+### `store_import_insert_collection`
+
+```odin
+store_import_insert_collection :: proc(store: ^Store, value: Import_Plan_Collection, order: i64) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L726)
+
+Insert one imported user collection with a caller-provided identity and order.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-entries"></a>
+
+### `store_import_insert_entries`
+
+```odin
+store_import_insert_entries :: proc(store: ^Store, plan: ^Collection_Import_Plan, insert_count: ^int, fail_after_inserts: int) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L741)
+
+Insert every plan entry and optional note, including parent links by plan index.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-entry"></a>
+
+### `store_import_insert_entry`
+
+```odin
+store_import_insert_entry :: proc(store: ^Store, plan: ^Collection_Import_Plan, value: Import_Plan_Entry) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L775)
+
+Translate a plan entry to the existing transient-binding SQLite insertion path.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-plan"></a>
+
+### `store_import_insert_plan`
+
+```odin
+store_import_insert_plan :: proc(store: ^Store, plan: ^Collection_Import_Plan, next_order: i64, fail_after_inserts: int) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L704)
+
+Insert collections, entries, and notes in one transaction without mutation-batch limits.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-next-order"></a>
+
+### `store_import_next_order`
+
+```odin
+store_import_next_order :: proc(store: ^Store) -> (: i64, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L691)
+
+Read the next durable user-collection order inside the write transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-plan-valid"></a>
+
+### `store_import_plan_valid`
+
+```odin
+store_import_plan_valid :: proc(plan: ^Collection_Import_Plan) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L647)
+
+Check every plan reference, identity, order, and stored-text bound.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-import-preflight"></a>
+
+### `store_import_preflight`
+
+```odin
+store_import_preflight :: proc(store: ^Store, plan: ^Collection_Import_Plan) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L620)
+
+Validate plan ownership and bounded text before acquiring the write lock.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-initialize-empty-database"></a>
 
 ### `store_initialize_empty_database`
 
 ```odin
-store_initialize_empty_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
+store_initialize_empty_database :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L225)
 
 Initialize only a completely empty writable database.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-initialize-schema"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-initialize-schema"></a>
 
 ### `store_initialize_schema`
 
@@ -513,11 +1061,11 @@ Initialize only a completely empty writable database.
 store_initialize_schema :: proc(store: ^Store, fail_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L375)
 
-Initialize schema and identity atomically for a genuinely empty database.
+Construct schema and identity atomically for a genuinely empty database.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-insert-collection"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-insert-collection"></a>
 
 ### `store_insert_collection`
 
@@ -525,11 +1073,11 @@ Initialize schema and identity atomically for a genuinely empty database.
 store_insert_collection :: proc(statement: ^sqlite.Statement, value: ^collections.Collection) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L472)
 
 Bind and insert one collection row using transient SQLite-owned copies.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-insert-collection-entry"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-insert-collection-entry"></a>
 
 ### `store_insert_collection_entry`
 
@@ -537,11 +1085,11 @@ Bind and insert one collection row using transient SQLite-owned copies.
 store_insert_collection_entry :: proc(statement: ^sqlite.Statement, value: ^collections.Entry) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L504)
 
 Bind and insert one hierarchical entry, including nullable identity links.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-load-collections"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-load-collections"></a>
 
 ### `store_load_collections`
 
@@ -549,11 +1097,11 @@ Bind and insert one hierarchical entry, including nullable identity links.
 store_load_collections :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L14)
 
 Load collection and entry rows from one validated SQLite snapshot.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-load-settings"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-load-settings"></a>
 
 ### `store_load_settings`
 
@@ -561,23 +1109,35 @@ Load collection and entry rows from one validated SQLite snapshot.
 store_load_settings :: proc(store: ^Store, preferences: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L7)
 
 Load the bounded known settings from one consistent SQLite read snapshot.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-migrate-v1-to-v2"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-note-text-has-nul"></a>
 
-### `store_migrate_v1_to_v2`
+### `store_note_text_has_nul`
 
 ```odin
-store_migrate_v1_to_v2 :: proc(store: ^Store, fail_after_schema: bool) -> Store_Error {...}
+store_note_text_has_nul :: proc(text: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L263)
 
-Upgrade settings-only schema v1 atomically without rewriting user preferences.
+Detect embedded NUL without relying on SQLite's text terminator behavior.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-open"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-note-text-is-valid"></a>
+
+### `store_note_text_is_valid`
+
+```odin
+store_note_text_is_valid :: proc(text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L257)
+
+Validate note bytes before any database transaction or mutation begins.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-open"></a>
 
 ### `store_open`
 
@@ -585,11 +1145,11 @@ Upgrade settings-only schema v1 atomically without rewriting user preferences.
 store_open :: proc(store: ^Store, path: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L18)
 
 Open or safely admit one database at an explicit durable path.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-open-connection"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-open-connection"></a>
 
 ### `store_open_connection`
 
@@ -597,23 +1157,35 @@ Open or safely admit one database at an explicit durable path.
 store_open_connection :: proc(store: ^Store, path: string, force_read_only: bool) -> (: Store_Error, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L130)
 
 Select read/write access, falling back to read-only only for an existing file.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-open-internal"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-open-internal"></a>
 
 ### `store_open_internal`
 
 ```odin
-store_open_internal :: proc(store: ^Store, path: string, fail_migration_after_schema: bool, force_read_only: bool) -> Store_Error {...}
+store_open_internal :: proc(store: ^Store, path: string, fail_initialization_after_schema: bool, force_read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L23)
 
 Open a store with deterministic admission options used only by substrate tests.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-prepare-collection-write-statements"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-open-read-only-connection"></a>
+
+### `store_open_read_only_connection`
+
+```odin
+store_open_read_only_connection :: proc(store: ^Store, path: string) -> (: Store_Error, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L116)
+
+Open an explicitly read-only connection and retain the native failure details.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-collection-write-statements"></a>
 
 ### `store_prepare_collection_write_statements`
 
@@ -621,11 +1193,35 @@ Open a store with deterministic admission options used only by substrate tests.
 store_prepare_collection_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L170)
 
 Prepare collection snapshot mutations for one writable connection.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-prepare-setting-write-statements"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-note-write-statements"></a>
+
+### `store_prepare_note_write_statements`
+
+```odin
+store_prepare_note_write_statements :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L148)
+
+Prepare placement-note writes and orphan cleanup for the writable connection.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-read-statements"></a>
+
+### `store_prepare_read_statements`
+
+```odin
+store_prepare_read_statements :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L45)
+
+Prepare all statements required for reads and schema admission.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-setting-write-statements"></a>
 
 ### `store_prepare_setting_write_statements`
 
@@ -633,11 +1229,11 @@ Prepare collection snapshot mutations for one writable connection.
 store_prepare_setting_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L160)
 
 Prepare the settings mutation statements for one writable connection.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-prepare-statement"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-statement"></a>
 
 ### `store_prepare_statement`
 
@@ -645,11 +1241,11 @@ Prepare the settings mutation statements for one writable connection.
 store_prepare_statement :: proc(store: ^Store, statement: ^sqlite.Statement, sql: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L191)
 
 Prepare one bounded static query and map schema failures consistently.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-prepare-statements"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-statements"></a>
 
 ### `store_prepare_statements`
 
@@ -657,11 +1253,47 @@ Prepare one bounded static query and map schema failures consistently.
 store_prepare_statements :: proc(store: ^Store, read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L35)
 
 Prepare only the known-key statements needed by admitted stores.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-boolean"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-user-exercise-read-statements"></a>
+
+### `store_prepare_user_exercise_read_statements`
+
+```odin
+store_prepare_user_exercise_read_statements :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L90)
+
+Prepare exercise lookup and schema-admission statements on either connection.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-user-exercise-write-statements"></a>
+
+### `store_prepare_user_exercise_write_statements`
+
+```odin
+store_prepare_user_exercise_write_statements :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L123)
+
+Prepare transactional exercise changes on writable connections only.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-prepare-write-statements"></a>
+
+### `store_prepare_write_statements`
+
+```odin
+store_prepare_write_statements :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L73)
+
+Prepare all mutation statements for a writable admitted connection.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-boolean"></a>
 
 ### `store_read_boolean`
 
@@ -669,11 +1301,11 @@ Prepare only the known-key statements needed by admitted stores.
 store_read_boolean :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L274)
 
 Require an exact boolean integer and a NULL text column.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-collection-entry-rows"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-entry-rows"></a>
 
 ### `store_read_collection_entry_rows`
 
@@ -681,11 +1313,47 @@ Require an exact boolean integer and a NULL text column.
 store_read_collection_entry_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L266)
 
 Read all entry rows and preserve their UUID parent and animation links.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-collection-rows"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-note"></a>
+
+### `store_read_collection_note`
+
+```odin
+store_read_collection_note :: proc(store: ^Store, identity: collections.Placement_Identity, destination: []u8) -> (: Collection_Note_Read_Result, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L11)
+
+Read one eligible user-collection animation note in a consistent snapshot.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-note-finish"></a>
+
+### `store_read_collection_note_finish`
+
+```odin
+store_read_collection_note_finish :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L180)
+
+Decode the sole row and reset the reusable statement after enforcing uniqueness.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-note-row"></a>
+
+### `store_read_collection_note_row`
+
+```odin
+store_read_collection_note_row :: proc(store: ^Store, identity: collections.Placement_Identity, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L147)
+
+Read and exactly decode one placement's stored note row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-rows"></a>
 
 ### `store_read_collection_rows`
 
@@ -693,11 +1361,23 @@ Read all entry rows and preserve their UUID parent and animation links.
 store_read_collection_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L156)
 
 Read bounded collection rows without retaining SQLite-owned memory.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-entry-kind"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-collection-snapshot"></a>
+
+### `store_read_collection_snapshot`
+
+```odin
+store_read_collection_snapshot :: proc(store: ^Store, snapshot: ^collections.Set) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L140)
+
+Reuse replay storage to decode and validate rows inside the caller's transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-entry-kind"></a>
 
 ### `store_read_entry_kind`
 
@@ -705,11 +1385,11 @@ Read bounded collection rows without retaining SQLite-owned memory.
 store_read_entry_kind :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Kind_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L392)
 
 Decode only the two persisted collection entry kinds.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-enum-text"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-enum-text"></a>
 
 ### `store_read_enum_text`
 
@@ -717,11 +1397,11 @@ Decode only the two persisted collection entry kinds.
 store_read_enum_text :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L761)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L344)
 
 Require a bounded text enum and a NULL integer column.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-header"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-header"></a>
 
 ### `store_read_header`
 
@@ -729,11 +1409,11 @@ Require a bounded text enum and a NULL integer column.
 store_read_header :: proc(store: ^Store) -> Store_Header {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L290)
 
 Read and validate the database identity, version, and initial emptiness.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-integer"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-integer"></a>
 
 ### `store_read_integer`
 
@@ -741,11 +1421,11 @@ Read and validate the database identity, version, and initial emptiness.
 store_read_integer :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L303)
 
 Require an exact integer value and a NULL text column.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-integer-query"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-integer-query"></a>
 
 ### `store_read_integer_query`
 
@@ -753,11 +1433,11 @@ Require an exact integer value and a NULL text column.
 store_read_integer_query :: proc(connection: ^sqlite.Connection, sql: string) -> (: i64, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L330)
 
 Query exactly one integer row and finalize the temporary statement.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-known-setting"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-known-setting"></a>
 
 ### `store_read_known_setting`
 
@@ -765,11 +1445,11 @@ Query exactly one integer row and finalize the temporary statement.
 store_read_known_setting :: proc(store: ^Store, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L554)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L80)
 
 Find one known row and decode its value without retaining SQLite column memory.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-nullable-uuid"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-nullable-uuid"></a>
 
 ### `store_read_nullable_uuid`
 
@@ -777,11 +1457,11 @@ Find one known row and decode its value without retaining SQLite column memory.
 store_read_nullable_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L433)
 
 Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-stored-value"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-stored-value"></a>
 
 ### `store_read_stored_value`
 
@@ -789,11 +1469,11 @@ Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 store_read_stored_value :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id, kind: settings.Setting_Storage_Kind) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L255)
 
 Read the exact scalar columns required by a setting's storage definition.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-type-name"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-type-name"></a>
 
 ### `store_read_type_name`
 
@@ -801,11 +1481,11 @@ Read the exact scalar columns required by a setting's storage definition.
 store_read_type_name :: proc(statement: ^sqlite.Statement) -> Setting_Storage_Type_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L190)
 
 Read the bounded discriminator string from its statement-owned column.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-read-uuid"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-read-uuid"></a>
 
 ### `store_read_uuid`
 
@@ -813,11 +1493,11 @@ Read the bounded discriminator string from its statement-owned column.
 store_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L416)
 
 Copy an exact 16-byte UUID BLOB from a result row.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-replace-collections"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-replace-collections"></a>
 
 ### `store_replace_collections`
 
@@ -825,11 +1505,11 @@ Copy an exact 16-byte UUID BLOB from a result row.
 store_replace_collections :: proc(store: ^Store, snapshot: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L52)
 
 Persist a complete validated collection snapshot atomically.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-reset-preserving"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-reset-preserving"></a>
 
 ### `store_reset_preserving`
 
@@ -837,11 +1517,11 @@ Persist a complete validated collection snapshot atomically.
 store_reset_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1052)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/statements.odin#L206)
 
 Reset a reusable statement while preserving the first operation failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-rollback-failure"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-rollback-failure"></a>
 
 ### `store_rollback_failure`
 
@@ -849,11 +1529,11 @@ Reset a reusable statement while preserving the first operation failure.
 store_rollback_failure :: proc(store: ^Store, kind: Store_Error_Kind, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1080)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L430)
 
 Roll back one failed transaction and mark the connection unusable on rollback failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-set-busy-timeout"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-set-busy-timeout"></a>
 
 ### `store_set_busy_timeout`
 
@@ -861,11 +1541,11 @@ Roll back one failed transaction and mark the connection unusable on rollback fa
 store_set_busy_timeout :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L370)
 
 Set zero busy timeout on either admitted connection.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-sqlite-error-is-clear"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-sqlite-error-is-clear"></a>
 
 ### `store_sqlite_error_is_clear`
 
@@ -873,23 +1553,11 @@ Set zero busy timeout on either admitted connection.
 store_sqlite_error_is_clear :: proc(failure: sqlite.Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L1147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L517)
 
 Distinguish a successful zero-valued SQLite error from a native failure.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-upgrade-legacy-database"></a>
-
-### `store_upgrade_legacy_database`
-
-```odin
-store_upgrade_legacy_database :: proc(store: ^Store, read_only, fail_migration_after_schema: bool, header: Store_Header) -> Store_Error {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L216)
-
-Upgrade only schema v1, rejecting read-only legacy stores without mutation.
-
-<a id="symbol-odin-odin-src-userdata-procedure-store-upsert-setting"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-upsert-setting"></a>
 
 ### `store_upsert_setting`
 
@@ -897,11 +1565,815 @@ Upgrade only schema v1, rejecting read-only legacy stores without mutation.
 store_upsert_setting :: proc(store: ^Store, definition: settings.Setting_Definition, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L948)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L475)
 
 Upsert one validated typed setting with exact scalar storage columns.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-validate-database-identity"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-admission-failure"></a>
+
+### `store_user_exercise_admission_failure`
+
+```odin
+store_user_exercise_admission_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1148)
+
+Reset an admission scan and report any schema-level decoding failure.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-admission-reset"></a>
+
+### `store_user_exercise_admission_reset`
+
+```odin
+store_user_exercise_admission_reset :: proc(statement: ^sqlite.Statement) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1158)
+
+Reset a successful admission scan before publishing it.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-admit-active-rows"></a>
+
+### `store_user_exercise_admit_active_rows`
+
+```odin
+store_user_exercise_admit_active_rows :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1072)
+
+Validate active rows without retaining SQLite memory or allocating a catalogue.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-admit-retired-rows"></a>
+
+### `store_user_exercise_admit_retired_rows`
+
+```odin
+store_user_exercise_admit_retired_rows :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1097)
+
+Validate each retired alias and prove its identity/alias cannot be live.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-alias-changed"></a>
+
+### `store_user_exercise_alias_changed`
+
+```odin
+store_user_exercise_alias_changed :: proc(previous, updated: User_Exercise_Record) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1183)
+
+Compare exact alias bytes before retiring a reference on update.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-begin"></a>
+
+### `store_user_exercise_begin`
+
+```odin
+store_user_exercise_begin :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L476)
+
+Start an immediate transaction before checking alias or identity uniqueness.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-bind-blob"></a>
+
+### `store_user_exercise_bind_blob`
+
+```odin
+store_user_exercise_bind_blob :: proc(statement: ^sqlite.Statement, index: int, value: []u8, prior_failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L970)
+
+Bind a BLOB only while preserving the first failed bind.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-bind-record"></a>
+
+### `store_user_exercise_bind_record`
+
+```odin
+store_user_exercise_bind_record :: proc(statement: ^sqlite.Statement, record: User_Exercise_Record, prior_failure: sqlite.Error, inserting: bool) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L942)
+
+Bind all five insert values, or four update fields plus the stable identity.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-bind-text"></a>
+
+### `store_user_exercise_bind_text`
+
+```odin
+store_user_exercise_bind_text :: proc(statement: ^sqlite.Statement, index: int, value: string, prior_failure: sqlite.Error) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L980)
+
+Bind TEXT only while preserving the first failed bind.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-commit"></a>
+
+### `store_user_exercise_commit`
+
+```odin
+store_user_exercise_commit :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L488)
+
+Commit a complete exercise operation and surface commit failures.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-create"></a>
+
+### `store_user_exercise_create`
+
+```odin
+store_user_exercise_create :: proc(store: ^Store, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L10)
+
+Create one exercise with an internally generated permanent identity.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-decode"></a>
+
+### `store_user_exercise_decode`
+
+```odin
+store_user_exercise_decode :: proc(statement: ^sqlite.Statement) -> User_Exercise_Decode_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L729)
+
+Decode an exercise row into caller-owned fixed buffers and revalidate its text.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-decode-instructions"></a>
+
+### `store_user_exercise_decode_instructions`
+
+```odin
+store_user_exercise_decode_instructions :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L801)
+
+Copy and validate the bounded exercise instructions.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-decode-reference"></a>
+
+### `store_user_exercise_decode_reference`
+
+```odin
+store_user_exercise_decode_reference :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L779)
+
+Copy and validate the bounded stable exercise alias.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-decode-title"></a>
+
+### `store_user_exercise_decode_title`
+
+```odin
+store_user_exercise_decode_title :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L790)
+
+Copy and validate the bounded exercise title.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-delete"></a>
+
+### `store_user_exercise_delete`
+
+```odin
+store_user_exercise_delete :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L350)
+
+Delete one exercise and permanently retire its UUID and every historical alias.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-delete-row"></a>
+
+### `store_user_exercise_delete_row`
+
+```odin
+store_user_exercise_delete_row :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1030)
+
+Delete the active row after its current alias has been reserved.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-draft-is-valid"></a>
+
+### `store_user_exercise_draft_is_valid`
+
+```odin
+store_user_exercise_draft_is_valid :: proc(draft: User_Exercise_Draft) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L438)
+
+Validate the required animation identity and each exact UTF-8 byte limit.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-execute"></a>
+
+### `store_user_exercise_execute`
+
+```odin
+store_user_exercise_execute :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1042)
+
+Require one successful DML statement and reset it for symmetric reuse.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-existing-row-failure"></a>
+
+### `store_user_exercise_existing_row_failure`
+
+```odin
+store_user_exercise_existing_row_failure :: proc(found: bool, failure: sqlite.Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L866)
+
+Distinguish SQL failures from absent identities for atomic mutations.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-identity-is-taken"></a>
+
+### `store_user_exercise_identity_is_taken`
+
+```odin
+store_user_exercise_identity_is_taken :: proc(store: ^Store, identity: uuid.Identifier) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L608)
+
+Reserve UUIDs that are active or permanently represented by retirement rows.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-insert"></a>
+
+### `store_user_exercise_insert`
+
+```odin
+store_user_exercise_insert :: proc(store: ^Store, record: User_Exercise_Record) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L933)
+
+Persist one complete generated-identity record using bound values.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list"></a>
+
+### `store_user_exercise_list`
+
+```odin
+store_user_exercise_list :: proc(store: ^Store, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16) -> (: User_Exercise_Page, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L98)
+
+Read one deterministic page of exercises attached to an exact animation UUID.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-count"></a>
+
+### `store_user_exercise_list_count`
+
+```odin
+store_user_exercise_list_count :: proc(store: ^Store, animation_id: uuid.Identifier) -> (: u32, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L130)
+
+Count all stored exercises for one animation before selecting a page.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-count-read"></a>
+
+### `store_user_exercise_list_count_read`
+
+```odin
+store_user_exercise_list_count_read :: proc(statement: ^sqlite.Statement) -> (: u32, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L152)
+
+Decode the count row, require statement completion, and restore prepared state.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-row"></a>
+
+### `store_user_exercise_list_row`
+
+```odin
+store_user_exercise_list_row :: proc(statement: ^sqlite.Statement, summary: ^User_Exercise_Summary) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L262)
+
+Validate and copy one exercise identity, animation, alias, and title.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-rows"></a>
+
+### `store_user_exercise_list_rows`
+
+```odin
+store_user_exercise_list_rows :: proc(store: ^Store, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16, page: ^User_Exercise_Page) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L186)
+
+Copy one bounded, title-ordered window without loading instruction bodies.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-rows-bind"></a>
+
+### `store_user_exercise_list_rows_bind`
+
+```odin
+store_user_exercise_list_rows_bind :: proc(statement: ^sqlite.Statement, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L203)
+
+Bind all bounded paging parameters before stepping the prepared page query.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-list-rows-copy"></a>
+
+### `store_user_exercise_list_rows_copy`
+
+```odin
+store_user_exercise_list_rows_copy :: proc(statement: ^sqlite.Statement, page: ^User_Exercise_Page, page_limit: u16) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L225)
+
+Decode each selected row and reset the page statement on every exit.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-make-new-record"></a>
+
+### `store_user_exercise_make_new_record`
+
+```odin
+store_user_exercise_make_new_record :: proc(store: ^Store, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L582)
+
+Generate an unused UUID and copy the validated draft into an owned record.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-after-bind"></a>
+
+### `store_user_exercise_read_after_bind`
+
+```odin
+store_user_exercise_read_after_bind :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> User_Exercise_Read_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L669)
+
+Decode one unique result row, copy all columns, and reset its statement.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-blob"></a>
+
+### `store_user_exercise_read_blob`
+
+```odin
+store_user_exercise_read_blob :: proc(statement: ^sqlite.Statement, identity: []u8) -> User_Exercise_Read_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L647)
+
+Read and validate a single row selected by a bound BLOB identity.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-by-identity"></a>
+
+### `store_user_exercise_read_by_identity`
+
+```odin
+store_user_exercise_read_by_identity :: proc(store: ^Store, identity: uuid.Identifier) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L42)
+
+Read one exercise by stable identity without exposing SQLite-owned column bytes.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-by-reference"></a>
+
+### `store_user_exercise_read_by_reference`
+
+```odin
+store_user_exercise_read_by_reference :: proc(store: ^Store, reference: string) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L62)
+
+Read one exercise by alias and explicitly report permanently retired aliases.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-finish"></a>
+
+### `store_user_exercise_read_finish`
+
+```odin
+store_user_exercise_read_finish :: proc(statement: ^sqlite.Statement, decoded: User_Exercise_Decode_Result) -> User_Exercise_Read_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L700)
+
+Reset a decoded row and reject duplicate rows or invalid stored fields.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-instruction-column"></a>
+
+### `store_user_exercise_read_instruction_column`
+
+```odin
+store_user_exercise_read_instruction_column :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: u32, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L838)
+
+Copy a 32 KiB instruction field into the owned record buffer.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-preflight"></a>
+
+### `store_user_exercise_read_preflight`
+
+```odin
+store_user_exercise_read_preflight :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L423)
+
+Require a readable admitted store for one exercise lookup.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-result"></a>
+
+### `store_user_exercise_read_result`
+
+```odin
+store_user_exercise_read_result :: proc(record: User_Exercise_Record, found: bool, failure: sqlite.Error) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L848)
+
+Map a successful unique-row lookup or its explicit absence.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-text"></a>
+
+### `store_user_exercise_read_text`
+
+```odin
+store_user_exercise_read_text :: proc(statement: ^sqlite.Statement, reference: string) -> User_Exercise_Read_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L658)
+
+Read and validate a single row selected by a bound TEXT alias.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-text-column"></a>
+
+### `store_user_exercise_read_text_column`
+
+```odin
+store_user_exercise_read_text_column :: proc(statement: ^sqlite.Statement, column: int, destination: []u8) -> (: u16, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L827)
+
+Copy one bounded text column and require its byte length to fit its destination.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-read-uuid"></a>
+
+### `store_user_exercise_read_uuid`
+
+```odin
+store_user_exercise_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> User_Exercise_Uuid_Result {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L813)
+
+Copy one nonzero UUID BLOB from the active SQLite row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-record-make"></a>
+
+### `store_user_exercise_record_make`
+
+```odin
+store_user_exercise_record_make :: proc(identity: uuid.Identifier, draft: User_Exercise_Draft) -> User_Exercise_Record {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L631)
+
+Build the bounded record value while its input strings are still borrowed.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-reference-available"></a>
+
+### `store_user_exercise_reference_available`
+
+```odin
+store_user_exercise_reference_available :: proc(store: ^Store, reference: string) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L514)
+
+Check active and retired aliases while holding the transaction's write lock.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-reference-is-valid"></a>
+
+### `store_user_exercise_reference_is_valid`
+
+```odin
+store_user_exercise_reference_is_valid :: proc(reference: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L448)
+
+Accept the stable lowercase ASCII alias grammar.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-reference-retired"></a>
+
+### `store_user_exercise_reference_retired`
+
+```odin
+store_user_exercise_reference_retired :: proc(store: ^Store, reference: string) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L883)
+
+Determine whether an alias has already been retired.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-reference-state"></a>
+
+### `store_user_exercise_reference_state`
+
+```odin
+store_user_exercise_reference_state :: proc(statement: ^sqlite.Statement, status: sqlite.Step_Status) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L549)
+
+Decode and reset the one active-or-retired alias state row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-retire-alias"></a>
+
+### `store_user_exercise_retire_alias`
+
+```odin
+store_user_exercise_retire_alias :: proc(store: ^Store, reference: []u8, identity: uuid.Identifier, identity_retired: bool) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L999)
+
+Insert a permanent alias tombstone with an explicit identity-retirement bit.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-retire-identity"></a>
+
+### `store_user_exercise_retire_identity`
+
+```odin
+store_user_exercise_retire_identity :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1018)
+
+Permanently retire all old aliases when an exercise identity is deleted.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-retired-read-finish"></a>
+
+### `store_user_exercise_retired_read_finish`
+
+```odin
+store_user_exercise_retired_read_finish :: proc(statement: ^sqlite.Statement, status: sqlite.Step_Status) -> (: bool, : sqlite.Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L901)
+
+Validate and reset one retired-alias lookup.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-retired-row-valid"></a>
+
+### `store_user_exercise_retired_row_valid`
+
+```odin
+store_user_exercise_retired_row_valid :: proc(statement: ^sqlite.Statement) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1122)
+
+Check all tombstone column types, identity state, and permanent alias exclusion.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-rollback"></a>
+
+### `store_user_exercise_rollback`
+
+```odin
+store_user_exercise_rollback :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L501)
+
+Roll back failed work while retaining both the operation and cleanup errors.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-create"></a>
+
+### `store_user_exercise_task_create`
+
+```odin
+store_user_exercise_task_create :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1290)
+
+Create from the immutable request and retain the generated record for join.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-draft"></a>
+
+### `store_user_exercise_task_draft`
+
+```odin
+store_user_exercise_task_draft :: proc(task: ^User_Exercise_Task) -> User_Exercise_Draft {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1278)
+
+Copy task-owned draft bytes into a short-lived typed persistence input.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-execute"></a>
+
+### `store_user_exercise_task_execute`
+
+```odin
+store_user_exercise_task_execute :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1238)
+
+Execute one copied request on the settings-save worker's admitted connection.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-is-read-only"></a>
+
+### `store_user_exercise_task_is_read_only`
+
+```odin
+store_user_exercise_task_is_read_only :: proc(task: User_Exercise_Task) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1227)
+
+Identify read-only operations so an unavailable preference writer cannot block browsing.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-is-valid"></a>
+
+### `store_user_exercise_task_is_valid`
+
+```odin
+store_user_exercise_task_is_valid :: proc(task: User_Exercise_Task) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1193)
+
+Verify the fixed request buffers before they cross to the worker.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-list"></a>
+
+### `store_user_exercise_task_list`
+
+```odin
+store_user_exercise_task_list :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1270)
+
+Execute one list page and retain its bounded result for joined copy-out.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-read-identity"></a>
+
+### `store_user_exercise_task_read_identity`
+
+```odin
+store_user_exercise_task_read_identity :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1300)
+
+Read by stable identity and retain the copied result for join.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-read-reference"></a>
+
+### `store_user_exercise_task_read_reference`
+
+```odin
+store_user_exercise_task_read_reference :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1309)
+
+Read by alias and retain the copied result for join.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-task-update"></a>
+
+### `store_user_exercise_task_update`
+
+```odin
+store_user_exercise_task_update :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1319)
+
+Update mutable fields while keeping the request's stable identity.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-text-is-valid"></a>
+
+### `store_user_exercise_text_is_valid`
+
+```odin
+store_user_exercise_text_is_valid :: proc(value: string, capacity: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L462)
+
+Require nonblank valid UTF-8 without NUL and within the byte capacity.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-update"></a>
+
+### `store_user_exercise_update`
+
+```odin
+store_user_exercise_update :: proc(store: ^Store, identity: uuid.Identifier, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L294)
+
+Replace mutable exercise fields while retaining its stable UUID.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-update-commit"></a>
+
+### `store_user_exercise_update_commit`
+
+```odin
+store_user_exercise_update_commit :: proc(store: ^Store, previous, updated: User_Exercise_Record) -> (: User_Exercise_Record, : Store_Error) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L328)
+
+Update the row, retire a changed alias, and commit as one transaction.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-update-reference-check"></a>
+
+### `store_user_exercise_update_reference_check`
+
+```odin
+store_user_exercise_update_reference_check :: proc(store: ^Store, previous: User_Exercise_Record, draft: User_Exercise_Draft) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1171)
+
+Check whether the candidate alias differs from the active value before lookup.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-update-row"></a>
+
+### `store_user_exercise_update_row`
+
+```odin
+store_user_exercise_update_row :: proc(store: ^Store, record: User_Exercise_Record) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L990)
+
+Update a stable exercise record without changing its UUID.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-write-preflight"></a>
+
+### `store_user_exercise_write_preflight`
+
+```odin
+store_user_exercise_write_preflight :: proc(store: ^Store, draft: User_Exercise_Draft) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L388)
+
+Require a usable writable store and valid bounded exercise text.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-user-exercise-write-state"></a>
+
+### `store_user_exercise_write_state`
+
+```odin
+store_user_exercise_write_state :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L403)
+
+Reject store states before preparing or changing any exercise row.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-validate-database-identity"></a>
 
 ### `store_validate_database_identity`
 
@@ -909,23 +2381,23 @@ Upsert one validated typed setting with exact scalar storage columns.
 store_validate_database_identity :: proc(header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/database.odin#L247)
 
 Reject database ownership and schema versions without altering the file.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-validate-pre-migration-identity"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-validate-note-placement"></a>
 
-### `store_validate_pre_migration_identity`
+### `store_validate_note_placement`
 
 ```odin
-store_validate_pre_migration_identity :: proc(header: Store_Header) -> Store_Error {...}
+store_validate_note_placement :: proc(snapshot: ^collections.Set, identity: collections.Placement_Identity, writing: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L120)
 
-Reject unrelated and unsupported schemas before changing connection policy.
+Verify user ownership, animation kind, placement identity, and write policy.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-value-type-name"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-value-type-name"></a>
 
 ### `store_value_type_name`
 
@@ -933,11 +2405,11 @@ Reject unrelated and unsupported schemas before changing connection policy.
 store_value_type_name :: proc(kind: settings.Setting_Storage_Kind) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/database.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/settings.odin#L242)
 
 Map one storage discriminator to its canonical database spelling.
 
-<a id="symbol-odin-odin-src-userdata-procedure-store-verify-collection-admission"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-verify-collection-admission"></a>
 
 ### `store_verify_collection_admission`
 
@@ -945,11 +2417,47 @@ Map one storage discriminator to its canonical database spelling.
 store_verify_collection_admission :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/collections.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collections.odin#L9)
 
 Admit the persisted collection topology before a store becomes available.
 
-<a id="symbol-odin-odin-src-userdata-procedure-userdata-owned-path-validate"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-verify-user-exercise-admission"></a>
+
+### `store_verify_user_exercise_admission`
+
+```odin
+store_verify_user_exercise_admission :: proc(store: ^Store) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/exercises.odin#L1063)
+
+Read all persisted exercise rows and reject malformed stored values at admission.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-write-collection-note"></a>
+
+### `store_write_collection_note`
+
+```odin
+store_write_collection_note :: proc(store: ^Store, identity: collections.Placement_Identity, text: string, notes_on_top: bool) -> Store_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L56)
+
+Persist one bounded note only while its placement remains writable and eligible.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-store-write-collection-note-row"></a>
+
+### `store_write_collection_note_row`
+
+```odin
+store_write_collection_note_row :: proc(store: ^Store, identity: collections.Placement_Identity, text: string, notes_on_top: bool) -> sqlite.Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/notes.odin#L229)
+
+Upsert note text and reading order using transient, SQLite-owned copies.
+
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-userdata-owned-path-validate"></a>
 
 ### `userdata_owned_path_validate`
 
@@ -957,11 +2465,11 @@ Admit the persisted collection topology before a store becomes available.
 userdata_owned_path_validate :: proc(path: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin#L49)
 
 Release an owned path on validation failure instead of discarding its allocation.
 
-<a id="symbol-odin-odin-src-userdata-procedure-userdata-path-is-valid"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-userdata-path-is-valid"></a>
 
 ### `userdata_path_is_valid`
 
@@ -969,11 +2477,11 @@ Release an owned path on validation failure instead of discarding its allocation
 userdata_path_is_valid :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin#L70)
 
 Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 
-<a id="symbol-odin-odin-src-userdata-procedure-userdata-path-validate"></a>
+<a id="symbol-odin-odin-src-persistence-userdata-procedure-userdata-path-validate"></a>
 
 ### `userdata_path_validate`
 
@@ -981,6 +2489,152 @@ Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 userdata_path_validate :: proc(path: string) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/paths.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/paths.odin#L59)
 
 Validate the stable bounded UTF-8 path contract before filesystem or SQLite use.
+
+## Structs
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-Collection-Export-Cursor"></a>
+
+### `Collection_Export_Cursor`
+
+```odin
+Collection_Export_Cursor :: struct {store: ^Store, collection_ids: []uuid.Identifier, metadata_statement: sqlite.Statement, entries_statement: sqlite.Statement, collection_index: int, active_entry_count: int, active_entry_rows: int, active_collection_id: uuid.Identifier, active_entries: bool, in_transaction: bool, ended: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L38)
+
+Collection_Export_Cursor borrows selected IDs and owns its SQLite snapshot statements.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-Collection-Export-Row"></a>
+
+### `Collection_Export_Row`
+
+```odin
+Collection_Export_Row :: struct {kind: Collection_Export_Row_Kind, animation_id: uuid.Identifier, depth: int, name: [COLLECTION_EXPORT_NAME_CAPACITY]u8, name_length: int, note: [COLLECTION_EXPORT_NOTE_CAPACITY]u8, note_length: int, has_note: bool, notes_on_top: bool, entry_count: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L24)
+
+Collection_Export_Row is a fixed-buffer persistence row independent of the codec.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-Collection-Import-Plan"></a>
+
+### `Collection_Import_Plan`
+
+```odin
+Collection_Import_Plan :: struct {collections: []Import_Plan_Collection, entries: []Import_Plan_Entry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L53)
+
+A Collection_Import_Plan borrows names and notes from the staged arena.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-Import-Plan-Entry"></a>
+
+### `Import_Plan_Entry`
+
+```odin
+Import_Plan_Entry :: struct {collection: int, parent: int, id: uuid.Identifier, animation_id: uuid.Identifier, sibling_order: int, name: string, note: string, has_note: bool, notes_on_top: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/collection_exchange.odin#L64)
+
+Import_Plan_Entry carries identity and a prior depth-first plan-local parent index.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Decode-Result"></a>
+
+### `User_Exercise_Decode_Result`
+
+```odin
+User_Exercise_Decode_Result :: struct {record: User_Exercise_Record, valid: bool, failure: sqlite.Error}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L232)
+
+User_Exercise_Decode_Result reports row validity without a long return tuple.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Draft"></a>
+
+### `User_Exercise_Draft`
+
+```odin
+User_Exercise_Draft :: struct {animation_id: uuid.Identifier, reference: string, title: string, instructions: string}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L186)
+
+User_Exercise_Draft contains caller-owned text for one validated write.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Page"></a>
+
+### `User_Exercise_Page`
+
+```odin
+User_Exercise_Page :: struct {result_offset: u32, total_count: u32, returned_count: u16, more_available: bool, exercises: [USER_EXERCISE_LIST_PAGE_CAPACITY]User_Exercise_Summary}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L216)
+
+User_Exercise_Page owns one ordered, animation-scoped result window.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Read-Result"></a>
+
+### `User_Exercise_Read_Result`
+
+```odin
+User_Exercise_Read_Result :: struct {record: User_Exercise_Record, found: bool, failure: sqlite.Error}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L225)
+
+User_Exercise_Read_Result owns one decoded row and its SQLite read status.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Record"></a>
+
+### `User_Exercise_Record`
+
+```odin
+User_Exercise_Record :: struct {id: uuid.Identifier, animation_id: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, title_length: u16, instructions: [USER_EXERCISE_INSTRUCTIONS_MAX_BYTES]u8, instructions_length: u32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L194)
+
+User_Exercise_Record owns bounded copies of every persisted field.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Summary"></a>
+
+### `User_Exercise_Summary`
+
+```odin
+User_Exercise_Summary :: struct {id: uuid.Identifier, animation_id: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, title_length: u16}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L206)
+
+User_Exercise_Summary omits instructions from bounded browsing results.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Task"></a>
+
+### `User_Exercise_Task`
+
+```odin
+User_Exercise_Task :: struct {request_id: u64, operation: User_Exercise_Operation, identity: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, draft_animation_id: uuid.Identifier, draft_reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, draft_reference_length: u8, draft_title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, draft_title_length: u16, draft_instructions: [USER_EXERCISE_INSTRUCTIONS_MAX_BYTES]u8, draft_instructions_length: u32, result_offset: u32, page_limit: u16, result: User_Exercise_Record, page: User_Exercise_Page, failure: Store_Error}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L257)
+
+User_Exercise_Task owns inputs and the joined result for one SQLite task.
+
+<a id="symbol-odin-odin-src-persistence-userdata-struct-User-Exercise-Uuid-Result"></a>
+
+### `User_Exercise_Uuid_Result`
+
+```odin
+User_Exercise_Uuid_Result :: struct {identity: uuid.Identifier, valid: bool, failure: sqlite.Error}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/model.odin#L239)
+
+User_Exercise_Uuid_Result owns one copied UUID and its validation status.

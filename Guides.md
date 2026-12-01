@@ -14,6 +14,9 @@
 - [Coding Standards](Guides-CodingStandards)
   Mandatory Odin, Julia, testing, and maintainability conventions.
 
+- [Memory Architecture](Guides-MemoryArchitecture)
+  Normative allocator ownership, storage lifetime, reuse, and reclamation policy.
+
 - [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
   Embedded Julia ownership, command flow, and thread lifecycle.
 
@@ -22,6 +25,9 @@
 
 - [SQLite Architecture](Guides-Sqlite3)
   Immutable catalogue database, FTS5 and spellfix schema, ownership, and query flow.
+
+- [Export Collections File Format](Guides-ExportCollectionsFileFormat)
+  Normative record syntax, schema, compatibility, and requirements for Euclid collection exchange files.
 
 - [Localization And Editions](Guides-Localization)
   Authoring localized messages, names, and editions; native consumers, callback queries, and extension workflows.
@@ -40,6 +46,9 @@
 
 - [Terminal Architecture](Guides-TerminalArchitecture)
   Interactive Terminal ownership, session actors, native process integration, and EuclidRepl lifecycle.
+
+- [Terminal Animation Commands](Guides-TerminalAnimationCommands)
+  Julia prompt commands and examples for drawing, moving, and managing Terminal designs.
 
 - [Testing Strategy](Guides-TestingStrategy)
   Semantic trace, deterministic harness execution, scenario testing, and E2E direction.

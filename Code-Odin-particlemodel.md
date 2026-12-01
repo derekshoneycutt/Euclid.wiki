@@ -2,11 +2,11 @@
 
 # Odin Package `particlemodel`
 
-Source: [`src/particles/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model)
+Source: [`src/particles/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model)
 
 ## Source Files
 
-- [`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin)
+- [`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin)
 
 ## Constants
 
@@ -18,9 +18,21 @@ Source: [`src/particles/model`](https://github.com/derekshoneycutt/Euclid/blob/d
 Dust_Field_Scalar :: [DUST_FIELD_NODE_COUNT]f32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L29)
 
 Store one fixed scalar plane over the global dust-field topology.
+
+<a id="symbol-odin-odin-src-particles-model-constant-FORMATION-DEPTH-BUCKETS"></a>
+
+### `FORMATION_DEPTH_BUCKETS`
+
+```odin
+FORMATION_DEPTH_BUCKETS :: 1024
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L15)
+
+Quantized view-depth bins for the per-frame formation draw-order counting sort.
 
 ## Enums
 
@@ -32,7 +44,7 @@ Store one fixed scalar plane over the global dust-field topology.
 Dust_Emission_Distribution :: enum u8 {Point, Disc, Grid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L63)
 
 Spatial layout for one deterministic diagnostic dust emission.
 
@@ -44,11 +56,71 @@ Spatial layout for one deterministic diagnostic dust emission.
 Dust_Tool_Contact_Source :: enum u8 {Point, Compass_Filled_Sweep, Scenario, Label}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L86)
 
 Identify the owner semantics used to coalesce adjacent tool contacts.
 
+<a id="symbol-odin-odin-src-particles-model-enum-Formation-Particle-Role"></a>
+
+### `Formation_Particle_Role`
+
+```odin
+Formation_Particle_Role :: enum u8 {Pigment, Leaper}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L176)
+
+Select the authored lifecycle one settling fragment follows within its reveal.
+
+<a id="symbol-odin-odin-src-particles-model-enum-Formation-Target-Kind"></a>
+
+### `Formation_Target_Kind`
+
+```odin
+Formation_Target_Kind :: enum u8 {Label, Region, Sweep}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L162)
+
+Distinguish authored reveal target types without coupling particle storage to bridge.
+
+<a id="symbol-odin-odin-src-particles-model-enum-Formation-Time-Status"></a>
+
+### `Formation_Time_Status`
+
+```odin
+Formation_Time_Status :: enum {Accepted, Already_Accepted, Invalid, Full}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L316)
+
+Formation_Time_Status describes bounded native interval admission.
+
+<a id="symbol-odin-odin-src-particles-model-enum-Trail-Particle-Role"></a>
+
+### `Trail_Particle_Role`
+
+```odin
+Trail_Particle_Role :: enum u8 {Pigment, Leaper}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L130)
+
+Select how one tool-trail particle moves over its simulated life.
+
 ## Structs
+
+<a id="symbol-odin-odin-src-particles-model-struct-Departure-Material-Sample"></a>
+
+### `Departure_Material_Sample`
+
+```odin
+Departure_Material_Sample :: struct {position: geometry.Vector3, coverage: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L251)
+
+Copy one bounded material origin and its effective alpha before owner retirement.
 
 <a id="symbol-odin-odin-src-particles-model-struct-Dust-Emission-Request-Queue"></a>
 
@@ -58,7 +130,7 @@ Identify the owner semantics used to coalesce adjacent tool contacts.
 Dust_Emission_Request_Queue :: struct {items: [SCENARIO_DUST_EMISSION_REQUEST_CAP]Scenario_Dust_Emission_Request, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L80)
 
 Fixed display-to-particle handoff storage for scenario dust requests.
 
@@ -70,7 +142,7 @@ Fixed display-to-particle handoff storage for scenario dust requests.
 Dust_Field_Bounds :: struct {min_x, min_y: i32, max_x, max_y: i32, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L45)
 
 Describe one inclusive rectangular region of the vector-dust field.
 
@@ -82,7 +154,7 @@ Describe one inclusive rectangular region of the vector-dust field.
 Dust_Field_State :: struct {density: Dust_Field_Scalar, momentum_x: Dust_Field_Scalar, momentum_y: Dust_Field_Scalar, solved_velocity_x: Dust_Field_Scalar, solved_velocity_y: Dust_Field_Scalar, support_bounds: Dust_Field_Bounds, previous_solve_bounds: Dust_Field_Bounds}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L52)
 
 Own the fixed physics planes for the field-only grounded-dust experiment.
 
@@ -94,9 +166,21 @@ Own the fixed physics planes for the field-only grounded-dust experiment.
 Dust_Field_Stencil :: struct {indices: [DUST_FIELD_STENCIL_CAP]i32, weights: [DUST_FIELD_STENCIL_CAP]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L32)
 
 Describe the four field nodes influencing one board-space position.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Dust-Region-Push"></a>
+
+### `Dust_Region_Push`
+
+```odin
+Dust_Region_Push :: struct {vertices: [DUST_REGION_PUSH_VERTEX_CAP]geometry.Vector2, vertex_count: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L106)
+
+Copy one revealed floor polygon outline for the worker to clear its ground dust.
 
 <a id="symbol-odin-odin-src-particles-model-struct-Dust-Tool-Contact"></a>
 
@@ -106,7 +190,7 @@ Describe the four field nodes influencing one board-space position.
 Dust_Tool_Contact :: struct {endpoint: geometry.Vector3, previous_segment_first: geometry.Vector3, previous_segment_second: geometry.Vector3, segment_first: geometry.Vector3, segment_second: geometry.Vector3, max_spawn_sequence: u64, has_sweep: bool, source: Dust_Tool_Contact_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L94)
 
 Describe one ordered point push or compound filled-compass sweep.
 
@@ -118,33 +202,170 @@ Describe one ordered point push or compound filled-compass sweep.
 Dust_Transfer :: struct {particle_index: i32, base_node: i32, fraction_x, fraction_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L38)
 
 Cache one grounded particle's compact bilinear transfer coordinates.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Draw-Order"></a>
+
+### `Formation_Draw_Order`
+
+```odin
+Formation_Draw_Order :: struct {visuals: [MAX_FORMATION_PARTICLES]Formation_Particle_Visual, depths: [MAX_FORMATION_PARTICLES]f32, order: [MAX_FORMATION_PARTICLES]u16, buckets: [FORMATION_DEPTH_BUCKETS + 1]u32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L281)
+
+Own one display frame's compacted visible formation visuals and back-to-front order.
+Only the display thread writes this scratch while encoding the formation pass.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Label-Ink-Sample"></a>
+
+### `Formation_Label_Ink_Sample`
+
+```odin
+Formation_Label_Ink_Sample :: struct {offset: geometry.Vector2, coverage: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L237)
+
+Copy one shaped-glyph coverage centroid relative to its projected label anchor.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Label-Target-Request"></a>
+
+### `Formation_Label_Target_Request`
+
+```odin
+Formation_Label_Target_Request :: struct {anchor: geometry.Vector3, color: color.Color_RGBA8, font_size: f32, signature: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L243)
+
+Describe one label's freshly copied ink and the current draw identity it belongs to.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Particle"></a>
+
+### `Formation_Particle`
+
+```odin
+Formation_Particle :: struct {target_x, target_y, target_z: f32, offset_x, offset_y, height: f32, ink_x, ink_y: f32, birth, flight, size: f32, barycentric_u, barycentric_v: f32, triangle_offset: i32, role: Formation_Particle_Role, hops: u8, color: color.Color_RGBA8, reveal_slot: i32, reveal_generation: u64, slot_generation: u64, alive: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L187)
+
+Store one particle that belongs only to the authored formation layer.
+Birth and flight are fractions of the owning reveal's authored duration; offsets
+and height are normalized world distances from the attached target. Label ink
+offsets are screen-facing logical pixels from the projected label anchor.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Particle-Handle"></a>
+
+### `Formation_Particle_Handle`
+
+```odin
+Formation_Particle_Handle :: struct {slot: i32, generation: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L170)
+
+Identify one reserved formation particle slot incarnation.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Particle-Visual"></a>
+
+### `Formation_Particle_Visual`
+
+```odin
+Formation_Particle_Visual :: struct {position: geometry.Vector3, screen_offset: geometry.Vector2, color: Particle_Color, authored_color: Particle_Color, white_mix: f32, diameter: f32, visible: bool, light: f32, lift: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L266)
+
+Describe one formation particle's resolved position, authored tint, highlight mix, and size.
+Screen offsets are added after projection so label ink stays screen-facing.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Reveal-Record"></a>
+
+### `Formation_Reveal_Record`
+
+```odin
+Formation_Reveal_Record :: struct {kind: Formation_Target_Kind, owner_entity: u64, animation_generation: u64, slot_generation: u64, start_progress: f64, pause_elapsed: f64, duration: f32, seed: u64, material_count: int, topology_signature: u64, covered_sweep, sweep_speed: f32, last_growth: f64, growth_pause_elapsed: f64, settled_sweep: f32, dust_pushed: bool, active: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L204)
+
+Track one animation-owned interval independently of ordinary particle time.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Reveal-Request"></a>
+
+### `Formation_Reveal_Request`
+
+```odin
+Formation_Reveal_Request :: struct {kind: Formation_Target_Kind, owner_entity: u64, animation_generation: u64, progress: f64, duration: f32, seed: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L227)
+
+Describe one transaction-approved reveal interval before assigning a native slot.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-State"></a>
+
+### `Formation_State`
+
+```odin
+Formation_State :: struct {particles: #soa[MAX_FORMATION_PARTICLES]Formation_Particle, draw_order: Formation_Draw_Order, reveals: [MAX_FORMATION_REVEALS]Formation_Reveal_Record, particle_count: int, reveal_count: int, next_particle_slot: int, next_reveal_slot: int, next_particle_generation: u64, next_reveal_generation: u64, animation_generation: u64, accepted_progress: f64, native_time_intervals: [FORMATION_TIME_INTERVAL_CAPACITY]Formation_Time_Interval, native_time_interval_count: int, native_last_interval: Formation_Time_Interval, native_last_interval_set: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L289)
+
+Own bounded formation records and the dedicated, non-dust particle population.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Formation-Time-Interval"></a>
+
+### `Formation_Time_Interval`
+
+```odin
+Formation_Time_Interval :: struct {step: u64, generation: u64, authored_seconds: f64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L309)
+
+Formation_Time_Interval identifies authored time belonging to one display step.
 
 <a id="symbol-odin-odin-src-particles-model-struct-Particle"></a>
 
 ### `Particle`
 
 ```odin
-Particle :: struct {pos_x: f32, pos_y: f32, pos_z: f32, vel_x: f32, vel_y: f32, vel_z: f32, age: f32, life: f32, size: f32, ember_size_start: f32, ember_size_end: f32, ember_white_at_birth: f32, color: color.Color_RGBA8, dust_sprite_index: u8, alive: bool, lit_frames: i16}
+Particle :: struct {pos_x: f32, pos_y: f32, pos_z: f32, vel_x: f32, vel_y: f32, vel_z: f32, age: f32, life: f32, size: f32, color: color.Color_RGBA8, dust_sprite_index: u8, authored_ink: bool, alive: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L112)
 
-Store one particle's simulation and rendering state.
+Store one particle's simulation and rendering state; authored_ink excludes environmental dust.
 
 <a id="symbol-odin-odin-src-particles-model-struct-Particle-System"></a>
 
 ### `Particle_System`
 
 ```odin
-Particle_System :: struct {low_particles: #soa[MAX_LOW_PARTICLES]Particle, low_particle_screens: [MAX_LOW_PARTICLES]geometry.Vector2, particles: #soa[MAX_PARTICLES]Particle, high_particles: #soa[MAX_PARTICLES]Particle, dust_tool_contacts: [DUST_TOOL_CONTACT_CAP]Dust_Tool_Contact, dust_tool_contact_count: int, dust_tool_contact_overflow_count: int, dust_tool_contact_coalesced_count: u64, dust_tool_contact_sample_count: u64, dust_tool_contact_field_node_visit_count: u64, dust_slot_spawn_sequences: [MAX_LOW_PARTICLES]u64, dust_spawn_sequence: u64, dust_floor_rest_count: int, dust_field: Dust_Field_State, dust_transfers: [MAX_LOW_PARTICLES]Dust_Transfer, dust_transfer_count: int, dust_grounded_count: int, dust_peak_speed_sq: f32, dust_kinetic_measure: f32, next_index: int, spawn_timer: f32, rng_state: rand.Xoshiro256_Random_State, last_render_low: int, last_render_mid: int, last_render_high: int, use_max_dust_particles: int}
+Particle_System :: struct {effects_disabled: bool, completed_arrival_pending: bool, completed_arrival_cursor: int, low_particles: #soa[MAX_LOW_PARTICLES]Particle, low_particle_screens: [MAX_LOW_PARTICLES]geometry.Vector2, particles: #soa[MAX_PARTICLES]Trail_Particle, formation: Formation_State, departure_capture_failures: u64, dust_tool_contacts: [DUST_TOOL_CONTACT_CAP]Dust_Tool_Contact, dust_tool_contact_count: int, dust_tool_contact_overflow_count: int, dust_tool_contact_coalesced_count: u64, dust_tool_contact_sample_count: u64, dust_tool_contact_field_node_visit_count: u64, dust_region_pushes: [DUST_REGION_PUSH_CAP]Dust_Region_Push, dust_region_push_count: int, dust_slot_spawn_sequences: [MAX_LOW_PARTICLES]u64, dust_spawn_sequence: u64, dust_floor_rest_count: int, dust_field: Dust_Field_State, dust_transfers: [MAX_LOW_PARTICLES]Dust_Transfer, dust_transfer_count: int, dust_grounded_count: int, dust_peak_speed_sq: f32, dust_kinetic_measure: f32, next_index: int, spawn_timer: f32, rng_state: rand.Xoshiro256_Random_State, last_render_low: int, last_render_mid: int, use_max_dust_particles: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L324)
 
-Own the bounded three-layer particle simulation storage and deterministic random state.
+Own bounded dust, tool-trail, and formation storage and deterministic random state.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Polygon-Material-Sample"></a>
+
+### `Polygon_Material_Sample`
+
+```odin
+Polygon_Material_Sample :: struct {position: geometry.Vector3, coverage: u8, triangle_offset: i32, barycentric_u, barycentric_v: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L257)
+
+Preserve one sampled rendered-triangle attachment for moving region targets.
 
 <a id="symbol-odin-odin-src-particles-model-struct-Scenario-Dust-Emission-Request"></a>
 
@@ -154,6 +375,32 @@ Own the bounded three-layer particle simulation storage and deterministic random
 Scenario_Dust_Emission_Request :: struct {distribution: Dust_Emission_Distribution, count: u32, x, y, radius: f32, seed: u64, correlation: u64, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/model/model.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L70)
 
 Describe one bounded worker-owned diagnostic dust emission request.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Trail-Particle"></a>
+
+### `Trail_Particle`
+
+```odin
+Trail_Particle :: struct {ground_x, ground_y, ground_z: f32, offset_x, offset_y, height: f32, age, life, size, hot: f32, role: Trail_Particle_Role, hops: u8, color: color.Color_RGBA8, alive: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L140)
+
+Store one tool-trail particle. Its look is a pure function of age over life:
+ground is where it settles, offset is its sideways reach, height its lift, and hot
+the white a pigment starts with before cooling to its color.
+
+<a id="symbol-odin-odin-src-particles-model-struct-Trail-Particle-Visual"></a>
+
+### `Trail_Particle_Visual`
+
+```odin
+Trail_Particle_Visual :: struct {position: geometry.Vector3, color: color.Color_RGBA8, diameter: f32, visible: bool, light: f32, lift: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin#L151)
+
+Describe one trail particle's resolved world position, tint, and screen diameter.

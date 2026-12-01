@@ -2,15 +2,17 @@
 
 # Odin Package `protocol`
 
-Source: [`src/core/protocol`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol)
+Source: [`src/core/protocol`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol)
 
 Package protocol defines the typed messages exchanged between the display and
-Julia worker threads. Dynamic strings belong to the producing communication
-link and remain borrowed by the consumer until it returns the message envelope.
+Julia worker threads. Publication copies dynamic strings into consumer-owned
+inbox storage. Dispatch borrows end before recycling; retained data must be copied.
 
 ## Source Files
 
-- [`src/core/protocol/protocol.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin)
+- [`src/core/protocol/highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin)
+- [`src/core/protocol/highlighting_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting_test.odin)
+- [`src/core/protocol/protocol.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin)
 
 ## Constants
 
@@ -22,7 +24,7 @@ link and remain borrowed by the consumer until it returns the message envelope.
 Request_Id :: distinct u64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L9)
 
 Correlates one request with every intermediate and final result it produces.
 Zero means no active request; request owners issue monotonically increasing IDs.
@@ -35,7 +37,7 @@ Zero means no active request; request owners issue monotonically increasing IDs.
 TERMINAL_CAPABILITY_VERSION :: u16(3)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L55)
 
 Version of the stable terminal capability snapshot understood by both hosts.
 
@@ -47,7 +49,7 @@ Version of the stable terminal capability snapshot understood by both hosts.
 TERMINAL_INTERACTIVE_INPUT_MAX_BYTES :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L185)
 
 Maximum terminal-control and complete UTF-8 bytes delivered in one input batch.
 
@@ -59,7 +61,7 @@ Maximum terminal-control and complete UTF-8 bytes delivered in one input batch.
 TERMINAL_RETAINED_TEXT_MAX_BYTES :: 64 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L58)
 
 Maximum source bytes retained for evaluation and completion correlation.
 
@@ -73,7 +75,7 @@ Maximum source bytes retained for evaluation and completion correlation.
 Completion_Failure_Reason :: enum i32 {Mailbox_Full = 1, Actor_Stopped = 2, Runtime_Stopped = 3, Internal_Failure = 4, Duplicate_Request = 5}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L281)
 
 Stable reason one correlated completion request could not produce a result.
 
@@ -85,9 +87,57 @@ Stable reason one correlated completion request could not produce a result.
 Evaluation_Mode :: enum {Normal, Help, Pkg, Shell}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L177)
 
 Prompt language selected for one evaluation and its history entry.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-Highlight-Color-Kind"></a>
+
+### `Highlight_Color_Kind`
+
+```odin
+Highlight_Color_Kind :: enum u8 {Default, Ansi, Rgb}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L34)
+
+Native interpretation of default, display-palette, and exact RGB colors.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-Highlight-Failure-Reason"></a>
+
+### `Highlight_Failure_Reason`
+
+```odin
+Highlight_Failure_Reason :: enum i32 {Mailbox_Full = 1, Actor_Stopped, Runtime_Stopped, Internal_Failure, Duplicate_Request, Invalid_Request, Transport_Capacity}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L65)
+
+Stable terminal failures mirrored by Julia; no partial success is published.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-Highlight-Target"></a>
+
+### `Highlight_Target`
+
+```odin
+Highlight_Target :: enum i32 {Live_Input, History_Entry, Persistent_History_Entry}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L10)
+
+Stable source surface identity, independent of completion and evaluation.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-Highlight-Weight"></a>
+
+### `Highlight_Weight`
+
+```odin
+Highlight_Weight :: enum u8 {Normal, Bold, Dim}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L37)
+
+Supported native weight and underline vocabularies, mirrored by Julia.
 
 <a id="symbol-odin-odin-src-core-protocol-enum-Hotkey-Key"></a>
 
@@ -97,7 +147,7 @@ Prompt language selected for one evaluation and its history entry.
 Hotkey_Key :: enum i32 {A = 1, B, C, D, E, F, G, H, I, J, K, L, M, N, O, P, Q, R, S, T, U, V, W, X, Y, Z, F1, F2, F3, F4, F5, F6, F7, F8, F9, F10, F11, F12}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L115)
 
 Portable physical keys accepted in Julia-registered semantic chords.
 
@@ -109,7 +159,7 @@ Portable physical keys accepted in Julia-registered semantic chords.
 Hotkey_Registry_Reason :: enum i32 {None = 0, Invalid_Generation, Invalid_Count, Invalid_Index, Duplicate_Index, Duplicate_Chord, Unknown_Action, Unknown_Key, Invalid_Modifiers, Invalid_Scope, Builtin_Conflict, Incomplete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L128)
 
 Stable whole-snapshot validation result.
 
@@ -121,7 +171,7 @@ Stable whole-snapshot validation result.
 Hotkey_Scope :: enum i32 {Application = 1, Reserved_Global = 2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L122)
 
 Routing scope selected by Julia and validated by the display owner.
 
@@ -133,7 +183,7 @@ Routing scope selected by Julia and validated by the display owner.
 Logical_Action :: enum i32 {Toggle_Terminal = 1}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L110)
 
 User intent interpreted by Julia policy rather than directly by display code.
 
@@ -145,7 +195,7 @@ User intent interpreted by Julia policy rather than directly by display code.
 Terminal_Capability_Feature :: enum u32 {Alternate_Screen, Bracketed_Paste, Focus_Events, Sgr_Mouse, Query_Modify_Other_Keys, Query_Kitty_Keyboard, Query_Primary_Device_Attributes, Hyperlinks, Clipboard_Writes, Synchronized_Output, Query_Secondary_Device_Attributes, Query_Device_Status, Query_Cursor_Position, Query_Private_Mode_Status, Query_Window_Pixels, Query_Cell_Pixels, Query_Text_Area_Size, Kitty_Graphics, Sixel_Graphics, Iterm2_Inline_Images}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L76)
 
 Stable terminal feature bits independent of negotiated active modes.
 
@@ -157,7 +207,7 @@ Stable terminal feature bits independent of negotiated active modes.
 Terminal_Color_Level :: enum u8 {Unknown, None, Ansi16, Indexed256, Truecolor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L67)
 
 Highest color model implemented by the display-owned terminal surface.
 
@@ -169,9 +219,131 @@ Highest color model implemented by the display-owned terminal surface.
 Terminal_Text_Encoding :: enum u8 {Unknown, Utf8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L61)
 
 Text encoding implemented by the display-owned terminal surface.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-User-Data-Connection-Admission-Phase"></a>
+
+### `User_Data_Connection_Admission_Phase`
+
+```odin
+User_Data_Connection_Admission_Phase :: enum u8 {Idle, Claimed, Submitted}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L20)
+
+User_Data_Connection_Admission_Phase tracks a borrow through task submission.
+
+<a id="symbol-odin-odin-src-core-protocol-enum-User-Data-Connection-Client"></a>
+
+### `User_Data_Connection_Client`
+
+```odin
+User_Data_Connection_Client :: enum u8 {None, Settings_Save, Terminal_History, Collection_Exchange}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L12)
+
+User_Data_Connection_Client names one display-owned SQLite connection borrower.
+
+## Procedures
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-color-valid"></a>
+
+### `highlight_color_valid`
+
+```odin
+highlight_color_valid :: proc(kind: Highlight_Color_Kind, value: u32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L95)
+
+Validate one native color without admitting unknown kinds or oversized values.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-protocol-rejects-partial-or-invalid-results"></a>
+
+### `highlight_protocol_rejects_partial_or_invalid_results`
+
+```odin
+highlight_protocol_rejects_partial_or_invalid_results :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting_test.odin#L29)
+
+Verify complete coverage, color bounds, UTF-8 alignment, and explicit modes.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-protocol-validates-identity-and-style-vocabulary"></a>
+
+### `highlight_protocol_validates_identity_and_style_vocabulary`
+
+```odin
+highlight_protocol_validates_identity_and_style_vocabulary :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting_test.odin#L76)
+
+Verify malformed targets and unsupported native style values cannot be published.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-request-valid"></a>
+
+### `highlight_request_valid`
+
+```odin
+highlight_request_valid :: proc(request: Highlight_Requested) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L82)
+
+Validate source identity and Normal mode at the typed request boundary.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-result-valid"></a>
+
+### `highlight_result_valid`
+
+```odin
+highlight_result_valid :: proc(result: Highlight_Result) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L118)
+
+Reject partial coverage, split codepoints, malformed values, or oversized results.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-run-style-valid"></a>
+
+### `highlight_run_style_valid`
+
+```odin
+highlight_run_style_valid :: proc(run: Highlight_Run) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L108)
+
+Validate bounded appearance values independently of the renderer's capabilities.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-test-identity"></a>
+
+### `highlight_test_identity`
+
+```odin
+highlight_test_identity :: proc() -> Highlight_Identity {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting_test.odin#L6)
+
+Build a complete live-input identity for bounded protocol fixtures.
+
+<a id="symbol-odin-odin-src-core-protocol-procedure-highlight-transport-layout-matches-julia"></a>
+
+### `highlight_transport_layout_matches_julia`
+
+```odin
+highlight_transport_layout_matches_julia :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting_test.odin#L17)
+
+Verify pointer-free layouts agree with Julia's isbits transport records.
 
 ## Structs
 
@@ -183,7 +355,7 @@ Text encoding implemented by the display-owned terminal surface.
 Completion_Failed :: struct {request_id: Request_Id, animation_generation: u64, reason: Completion_Failure_Reason}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L290)
 
 Terminal failure for one correlated completion request.
 
@@ -195,7 +367,7 @@ Terminal failure for one correlated completion request.
 Completion_Requested :: struct {request_id: Request_Id, animation_generation: u64, code: string, cursor_byte: int, show_candidates: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L196)
 
 Completion ranges use UTF-8 byte offsets into an immutable source snapshot.
 
@@ -207,9 +379,9 @@ Completion ranges use UTF-8 byte offsets into an immutable source snapshot.
 Completion_Result :: struct {request_id: Request_Id, animation_generation: u64, found: bool, replacement_start: int, replacement_end: int, insertion: string, show_candidates: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L270)
 
-Correlated completion replacement borrowed from the worker-owned envelope.
+Correlated completion replacement borrowed from the display-inbox envelope.
 
 <a id="symbol-odin-odin-src-core-protocol-struct-Evaluation-Completed"></a>
 
@@ -219,7 +391,7 @@ Correlated completion replacement borrowed from the worker-owned envelope.
 Evaluation_Completed :: struct {request_id: Request_Id, animation_generation: u64, succeeded: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L263)
 
 Reports the terminal outcome of one correlated evaluation.
 
@@ -231,7 +403,7 @@ Reports the terminal outcome of one correlated evaluation.
 Evaluation_Incomplete :: struct {request_id: Request_Id, animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L257)
 
 Reports that an evaluation needs more source before execution can complete.
 
@@ -243,7 +415,7 @@ Reports that an evaluation needs more source before execution can complete.
 Evaluation_Requested :: struct {request_id: Request_Id, animation_generation: u64, code: string, mode: Evaluation_Mode}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L188)
 
 Correlated source submission for one animation-owned Terminal session.
 
@@ -255,13 +427,73 @@ Correlated source submission for one animation-owned Terminal session.
 Heartbeat_Requested :: struct {}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L347)
 
 Display-to-worker telemetry, evaluation, and interaction requests.
 
-Request IDs correlate asynchronous results. Dynamic source strings are owned
-by the display link and borrowed by the worker until envelope return.
+Request IDs correlate asynchronous results. Dynamic source strings are copied
+into Julia-inbox storage and borrowed by the worker until local release.
 Empty telemetry probe requesting confirmation that the worker remains responsive.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-Highlight-Failed"></a>
+
+### `Highlight_Failed`
+
+```odin
+Highlight_Failed :: struct {identity: Highlight_Identity, reason: Highlight_Failure_Reason}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L76)
+
+Rejection retains the original identity, never the host's current generation.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-Highlight-Identity"></a>
+
+### `Highlight_Identity`
+
+```odin
+Highlight_Identity :: struct {request_id: Request_Id, animation_generation: u64, target_id: u64, source_revision: u64, face_generation: u64, target_kind: Highlight_Target, mode: i32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L17)
+
+Pointer-free identity mirrored by Julia's HighlightIdentity, including rejected modes.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-Highlight-Requested"></a>
+
+### `Highlight_Requested`
+
+```odin
+Highlight_Requested :: struct {identity: Highlight_Identity, source: string}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L28)
+
+Source snapshot borrowed until its display-produced ingress envelope returns.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-Highlight-Result"></a>
+
+### `Highlight_Result`
+
+```odin
+Highlight_Result :: struct {identity: Highlight_Identity, source: string, runs: []Highlight_Run}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L58)
+
+Complete source and runs borrowed until their Julia-produced envelope returns.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-Highlight-Run"></a>
+
+### `Highlight_Run`
+
+```odin
+Highlight_Run :: struct {start_byte: u32, end_byte: u32, foreground: u32, background: u32, underline_color: u32, foreground_kind: Highlight_Color_Kind, background_kind: Highlight_Color_Kind, underline_color_kind: Highlight_Color_Kind, weight: Highlight_Weight, italic: u8, underline: Highlight_Underline, strikethrough: u8, inverse: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/highlighting.odin#L41)
+
+Pointer-free 28-byte run layout; offsets are zero-based, half-open UTF-8 bytes.
 
 <a id="symbol-odin-odin-src-core-protocol-struct-Hotkey-Registry-Begin"></a>
 
@@ -271,7 +503,7 @@ Empty telemetry probe requesting confirmation that the worker remains responsive
 Hotkey_Registry_Begin :: struct {generation: u64, expected_count: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L144)
 
 Opens staging for one complete hotkey registry generation.
 
@@ -283,7 +515,7 @@ Opens staging for one complete hotkey registry generation.
 Hotkey_Registry_Commit :: struct {generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L163)
 
 Requests atomic validation and activation of one staged generation.
 
@@ -295,7 +527,7 @@ Requests atomic validation and activation of one staged generation.
 Hotkey_Registry_Entry :: struct {generation: u64, index: i32, action: Logical_Action, key: Hotkey_Key, modifiers: u8, scope: Hotkey_Scope}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L150)
 
 Defines one indexed semantic binding in the staged registry generation.
 
@@ -307,7 +539,7 @@ Defines one indexed semantic binding in the staged registry generation.
 Hotkey_Registry_Result :: struct {generation: u64, accepted: bool, reason: Hotkey_Registry_Reason, offending_index: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L166)
 
 Reports the whole-snapshot outcome for one committed generation.
 
@@ -319,7 +551,7 @@ Reports the whole-snapshot outcome for one committed generation.
 Hotkey_Triggered :: struct {action: Logical_Action, current_terminal_visibility: bool, decision_id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L350)
 
 Semantic hotkey action paired with the display state observed at dispatch.
 
@@ -331,7 +563,7 @@ Semantic hotkey action paired with the display state observed at dispatch.
 Terminal_Capabilities :: struct {version: u16, encoding: Terminal_Text_Encoding, color: Terminal_Color_Level, modify_other_keys_level: u8, kitty_keyboard_flags: u8, features: bit_set[Terminal_Capability_Feature]}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L100)
 
 Immutable host capability snapshot independent of dynamic terminal geometry.
 
@@ -343,7 +575,7 @@ Immutable host capability snapshot independent of dynamic terminal geometry.
 Terminal_Capabilities_Accepted :: struct {animation_generation: u64, capabilities: Terminal_Capabilities}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L243)
 
 Publishes the immutable display capability snapshot for one Terminal generation.
 
@@ -355,7 +587,7 @@ Publishes the immutable display capability snapshot for one Terminal generation.
 Terminal_Capabilities_Observed :: struct {animation_generation: u64, capabilities: Terminal_Capabilities}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L315)
 
 Confirms Julia observed the exact immutable capability snapshot.
 
@@ -367,7 +599,7 @@ Confirms Julia observed the exact immutable capability snapshot.
 Terminal_Dimension_Limits :: struct {minimum: Terminal_Dimensions, maximum: Terminal_Dimensions}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L41)
 
 Inclusive policy bounds for accepted terminal dimensions.
 
@@ -379,7 +611,7 @@ Inclusive policy bounds for accepted terminal dimensions.
 Terminal_Dimensions :: struct {columns: u16, rows: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L35)
 
 Positive terminal viewport size measured in character cells.
 
@@ -391,7 +623,7 @@ Positive terminal viewport size measured in character cells.
 Terminal_Geometry :: struct {dimensions: Terminal_Dimensions, generation: u64, column_width: f32, line_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L47)
 
 Odin-owned accepted terminal geometry and its monotonic change generation.
 
@@ -403,7 +635,7 @@ Odin-owned accepted terminal geometry and its monotonic change generation.
 Terminal_Geometry_Accepted :: struct {animation_generation: u64, geometry: Terminal_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L237)
 
 Publishes accepted display geometry in monotonic generation order.
 
@@ -415,7 +647,7 @@ Publishes accepted display geometry in monotonic generation order.
 Terminal_Geometry_Observed :: struct {animation_generation: u64, geometry: Terminal_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L309)
 
 Confirms Julia observed the exact accepted display geometry.
 
@@ -427,7 +659,7 @@ Confirms Julia observed the exact accepted display geometry.
 Terminal_Input_Acquired :: struct {request_id: Request_Id, animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L297)
 
 Grants terminal bytes to one Julia interactive-input request.
 
@@ -439,7 +671,7 @@ Grants terminal bytes to one Julia interactive-input request.
 Terminal_Input_Released :: struct {request_id: Request_Id, animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L303)
 
 Releases one Julia interactive-input request from terminal routing.
 
@@ -451,7 +683,7 @@ Releases one Julia interactive-input request from terminal routing.
 Terminal_Interactive_Input :: struct {request_id: Request_Id, animation_generation: u64, bytes: [TERMINAL_INTERACTIVE_INPUT_MAX_BYTES]u8, byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L205)
 
 Bounded keyboard-byte chunk for Julia's active interactive-input request.
 
@@ -463,9 +695,9 @@ Bounded keyboard-byte chunk for Julia's active interactive-input request.
 Terminal_Output_Batch :: struct {request_id: Request_Id, animation_generation: u64, bytes: string, truncated_bytes: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L249)
 
-Ordered worker-owned output borrowed by the display until envelope return.
+Ordered display-inbox output borrowed until the receiver releases the envelope.
 
 <a id="symbol-odin-odin-src-core-protocol-struct-Terminal-Session-Closed"></a>
 
@@ -475,7 +707,7 @@ Ordered worker-owned output borrowed by the display until envelope return.
 Terminal_Session_Closed :: struct {animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L216)
 
 Retires one display-owned Terminal animation generation from the Julia owner.
 
@@ -487,7 +719,7 @@ Retires one display-owned Terminal animation generation from the Julia owner.
 Terminal_Session_Ready :: struct {animation_generation: u64, banner: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L321)
 
 Confirms Julia installed one Terminal generation and carries its startup banner.
 
@@ -499,7 +731,7 @@ Confirms Julia installed one Terminal generation and carries its startup banner.
 Terminal_Session_Started :: struct {animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L213)
 
 Announces one display-owned Terminal animation generation to the Julia owner.
 
@@ -511,7 +743,7 @@ Announces one display-owned Terminal animation generation to the Julia owner.
 Terminal_Session_Stopped :: struct {animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L327)
 
 Confirms Julia retired one Terminal animation generation.
 
@@ -523,7 +755,7 @@ Confirms Julia retired one Terminal animation generation.
 Tick_Pulse :: struct {animation_generation: u64, stream_generation: u64, sequence: u64, first_simulation_tick: u64, last_simulation_tick: u64, step_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L227)
 
 Publishes one contiguous range of display-owned fixed simulation updates.
 
@@ -535,7 +767,7 @@ Publishes one contiguous range of display-owned fixed simulation updates.
 Tick_Stream_Configuration_Acknowledged :: struct {animation_generation: u64, stream_generation: u64, interval_steps: u64, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L219)
 
 Confirms installation or shutdown of one generation-scoped Terminal tick stream.
 
@@ -547,7 +779,7 @@ Confirms installation or shutdown of one generation-scoped Terminal tick stream.
 Tick_Stream_Configure_Requested :: struct {animation_generation: u64, stream_generation: u64, requested_period_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L330)
 
 Requests one demand-driven fixed-update stream for a Terminal generation.
 
@@ -559,6 +791,18 @@ Requests one demand-driven fixed-update stream for a Terminal generation.
 Tick_Stream_Stop_Requested :: struct {animation_generation: u64, stream_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/protocol.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L337)
 
 Requests idempotent shutdown of one exact Terminal tick stream.
+
+<a id="symbol-odin-odin-src-core-protocol-struct-User-Data-Connection-Admission"></a>
+
+### `User_Data_Connection_Admission`
+
+```odin
+User_Data_Connection_Admission :: struct {owner: User_Data_Connection_Client, phase: User_Data_Connection_Admission_Phase, next_turn: User_Data_Connection_Client, draining: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/protocol.odin#L27)
+
+User_Data_Connection_Admission serializes nonconcurrent connection tasks.

@@ -2,11 +2,12 @@
 
 # Odin Package `termhist`
 
-Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history)
+Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history)
 
 ## Source Files
 
-- [`src/terminal/history/termhist.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin)
+- [`src/terminal/history/termhist.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin)
+- [`src/terminal/history/undo.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin)
 
 ## Enums
 
@@ -18,7 +19,7 @@ Source: [`src/terminal/history`](https://github.com/derekshoneycutt/Euclid/blob/
 Termhist_Font_Weight :: enum {Regular, Light, Medium, Semi_Bold, Bold, Extra_Bold, Black}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L11)
 
 Termhist_Font_Weight selects a supplied JuliaMono weight for one text run.
 
@@ -29,17 +30,16 @@ Termhist_Font_Weight selects a supplied JuliaMono weight for one text run.
 ### `termhist_accept_current`
 
 ```odin
-termhist_accept_current :: proc(state: ^Termhist_State, tag: int = 0, replace_latest: bool = false) -> bool {...}
+termhist_accept_current :: proc(state: ^Termhist_State, preserve_undo: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L889)
 
-Accept the current line into committed history and clear the editor.
+Clear the accepted editor line, retaining draft undo only when requested.
 
 Parameters:
 - state: The active term history state.
-- tag: Opaque caller metadata recorded with the committed entry.
-- replace_latest: Replace the newest provisional entry instead of appending.
+- preserve_undo: Suspend draft undo until evaluation reports completion or continuation.
 
 Returns:
 - true if a non-empty line was committed.
@@ -49,33 +49,57 @@ Returns:
 ### `termhist_allocate_storage`
 
 ```odin
-termhist_allocate_storage :: proc(state: ^Termhist_State, text_capacity, history_capacity: int) -> bool {...}
+termhist_allocate_storage :: proc(state: ^Termhist_State, text_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L80)
 
-Allocate every slice required by one history state.
+Allocate every slice required by one editor state.
 
 Returns:
 - True after all slices are assigned; false after the first allocation failure.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-anchor"></a>
+
+### `termhist_anchor`
+
+```odin
+termhist_anchor :: proc(state: ^Termhist_State) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L178)
+
+Return the live draft's selection anchor byte offset.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-backspace"></a>
 
 ### `termhist_backspace`
 
 ```odin
-termhist_backspace :: proc(state: ^Termhist_State) -> bool {...}
+termhist_backspace :: proc(state: ^Termhist_State, align_indent: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L430)
 
-Delete the UTF-8 codepoint before the cursor.
+Delete the grapheme before the cursor.
 
 Parameters:
 - state: The active term history state.
 
 Returns:
 - true if anything was deleted.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-backspace-indent-range"></a>
+
+### `termhist_backspace_indent_range`
+
+```odin
+termhist_backspace_indent_range :: proc(source: string, cursor: int) -> (: int, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L457)
+
+Align leading ASCII spaces to four-column stops, adjusting the remaining indentation.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-backup-current"></a>
 
@@ -85,7 +109,7 @@ Returns:
 termhist_backup_current :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L904)
 
 Preserve the current line so browsing back to history can restore it later.
 
@@ -95,6 +119,18 @@ Parameters:
 Returns:
 - true if the draft was copied into backup storage.
 
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-capture-undo"></a>
+
+### `termhist_capture_undo`
+
+```odin
+termhist_capture_undo :: proc(state: ^Termhist_State, advance: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L68)
+
+Copy one draft into reserved storage, truncating redo only after preparation.
+
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-clear"></a>
 
 ### `termhist_clear`
@@ -103,7 +139,7 @@ Returns:
 termhist_clear :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L287)
 
 Clear the active line without modifying history.
 
@@ -113,25 +149,53 @@ Parameters:
 Side effects:
 - Clears the live buffer and resets the cursor.
 
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-clone-text"></a>
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-clear-draft"></a>
 
-### `termhist_clone_text`
+### `termhist_clear_draft`
 
 ```odin
-termhist_clone_text :: proc(allocator: mem.Allocator, text: string) -> (: []u8, : bool) {...}
+termhist_clear_draft :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L638)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L293)
 
-Clone UTF-8 text into allocator-backed persistent storage.
+Clear visible draft state without discarding a provisionally submitted timeline.
 
-Parameters:
-- allocator: Free-capable allocator that owns the cloned bytes.
-- text: UTF-8 bytes to duplicate.
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-clear-preedit"></a>
 
-Returns:
-- A fresh byte slice and true on success.
-- nil and false on allocation failure.
+### `termhist_clear_preedit`
+
+```odin
+termhist_clear_preedit :: proc(state: ^Termhist_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L194)
+
+termhist_clear_preedit discards uncommitted IME text without editing the draft.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-commit-text"></a>
+
+### `termhist_commit_text`
+
+```odin
+termhist_commit_text :: proc(state: ^Termhist_State, text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L252)
+
+termhist_commit_text atomically replaces the captured preedit anchor or live cursor.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-contains-carriage-return"></a>
+
+### `termhist_contains_carriage_return`
+
+```odin
+termhist_contains_carriage_return :: proc(text: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L345)
+
+Report whether input needs line-ending normalization.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-content-revision"></a>
 
@@ -141,9 +205,33 @@ Returns:
 termhist_content_revision :: proc(state: ^Termhist_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L186)
 
 termhist_content_revision returns the live input's monotonic content generation.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-continue-draft"></a>
+
+### `termhist_continue_draft`
+
+```odin
+termhist_continue_draft :: proc(state: ^Termhist_State, indent: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L169)
+
+Append an incomplete prompt's newline and indentation as one atomic undoable edit.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-copy-normalized-newlines"></a>
+
+### `termhist_copy_normalized_newlines`
+
+```odin
+termhist_copy_normalized_newlines :: proc(destination: []u8, text: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L374)
+
+Copy text into caller-owned storage while normalizing terminal line endings.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-current-text"></a>
 
@@ -153,7 +241,7 @@ termhist_content_revision returns the live input's monotonic content generation.
 termhist_current_text :: proc(state: ^Termhist_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L162)
 
 Return the current editable line as a UTF-8 string view.
 
@@ -171,7 +259,7 @@ Returns:
 termhist_cursor :: proc(state: ^Termhist_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L173)
 
 Return the active UTF-8 cursor byte offset.
 
@@ -179,7 +267,7 @@ Parameters:
 - state: The active term history state.
 
 Returns:
-- The cursor position on a codepoint boundary.
+- The cursor position on an extended-grapheme boundary.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-delete-forward"></a>
 
@@ -189,15 +277,39 @@ Returns:
 termhist_delete_forward :: proc(state: ^Termhist_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L488)
 
-Delete the UTF-8 codepoint at the cursor.
+Delete the grapheme at the cursor.
 
 Parameters:
 - state: The active term history state.
 
 Returns:
 - true if anything was deleted.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-delete-to-line-edge"></a>
+
+### `termhist_delete_to_line_edge`
+
+```odin
+termhist_delete_to_line_edge :: proc(state: ^Termhist_State, right: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L862)
+
+Delete from the cursor to the current logical line start or end.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-delete-word"></a>
+
+### `termhist_delete_word`
+
+```odin
+termhist_delete_word :: proc(state: ^Termhist_State, left: bool) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L731)
+
+Delete from the cursor to its whitespace-delimited word boundary.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-destroy"></a>
 
@@ -207,7 +319,7 @@ Returns:
 termhist_destroy :: proc(state: ^Termhist_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L143)
 
 Release all persistent storage owned by a term history state.
 
@@ -215,41 +327,8 @@ Parameters:
 - state: Caller-owned state initialized by termhist_init.
 
 Side effects:
-- Releases every owned entry and backing slice, then clears the state.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-end-history-browse"></a>
-
-### `termhist_end_history_browse`
-
-```odin
-termhist_end_history_browse :: proc(state: ^Termhist_State) {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L433)
-
-Return the editor to browsing mode after mutation.
-
-Parameters:
-- state: The active term history state.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-ensure-history-capacity"></a>
-
-### `termhist_ensure_history_capacity`
-
-```odin
-termhist_ensure_history_capacity :: proc(state: ^Termhist_State, needed: int) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L568)
-
-Grow the history entry slice when another committed line is appended.
-
-Parameters:
-- state: The active term history state.
-- needed: The minimum number of committed entries required.
-
-Returns:
-- true if storage was already large enough or could be grown.
+- Issues release calls for editor and undo backing slices, then clears state.
+  The borrowed allocator determines when backing memory is reclaimed.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-ensure-u8-capacity"></a>
 
@@ -259,7 +338,7 @@ Returns:
 termhist_ensure_u8_capacity :: proc(state: ^Termhist_State, buffer: ^[]u8, needed, copy_len: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L1037)
 
 Grow a mutable UTF-8 byte buffer while preserving the requested prefix.
 
@@ -272,79 +351,45 @@ Parameters:
 Returns:
 - true if the buffer was already large enough or could be grown.
 
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-history-next"></a>
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-finish-accept"></a>
 
-### `termhist_history_next`
-
-```odin
-termhist_history_next :: proc(state: ^Termhist_State) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L411)
-
-Step to the next committed entry or return to the preserved draft.
-
-Parameters:
-- state: The active term history state.
-
-Returns:
-- true if the editor contents changed.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-history-prev"></a>
-
-### `termhist_history_prev`
+### `termhist_finish_accept`
 
 ```odin
-termhist_history_prev :: proc(state: ^Termhist_State) -> bool {...}
+termhist_finish_accept :: proc(state: ^Termhist_State, preserve_undo: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L142)
 
-Step to the previous committed entry and load it into the editor.
+Finish acceptance with either a fresh prompt or a suspended edit timeline.
 
-Parameters:
-- state: The active term history state.
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-grapheme-is-space"></a>
 
-Returns:
-- true if a previous entry was loaded.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-history-push"></a>
-
-### `termhist_history_push`
+### `termhist_grapheme_is_space`
 
 ```odin
-termhist_history_push :: proc(state: ^Termhist_State, text: string, tag: int = 0) -> bool {...}
+termhist_grapheme_is_space :: proc(text: string, start, end: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L742)
 
-Append a committed UTF-8 snapshot to the growing history store.
-
-Parameters:
-- state: The active term history state.
-- text: UTF-8 bytes to clone into persistent history storage.
-- tag: Opaque caller metadata recorded with the entry.
-
-Returns:
-- true if the snapshot was cloned and recorded.
+Return the first rune of a grapheme's whitespace classification.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-init-with-allocator"></a>
 
 ### `termhist_init_with_allocator`
 
 ```odin
-termhist_init_with_allocator :: proc(state: ^Termhist_State, initial_text_capacity, initial_history_capacity: int, allocator: mem.Allocator) -> bool {...}
+termhist_init_with_allocator :: proc(state: ^Termhist_State, initial_text_capacity: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L106)
 
 Initialize caller-owned UTF-8 editing state with explicit storage ownership.
 
 Parameters:
 - state: Zero-valued destination owned by the caller.
 - initial_text_capacity: Initial byte capacity reserved for the live line.
-- initial_history_capacity: Initial entry capacity reserved for committed history.
-
 Returns:
 - True after initialization; false for nil state or allocation failure.
 
@@ -359,7 +404,7 @@ Side effects:
 termhist_insert_text :: proc(state: ^Termhist_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L311)
 
 Insert UTF-8 text at the cursor.
 
@@ -378,7 +423,7 @@ Returns:
 termhist_load_entry :: proc(state: ^Termhist_State, text: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L944)
 
 Load a UTF-8 byte slice into the live editor buffer.
 
@@ -389,15 +434,39 @@ Parameters:
 Returns:
 - true if the live buffer was resized and updated.
 
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-move-buffer-end"></a>
+
+### `termhist_move_buffer_end`
+
+```odin
+termhist_move_buffer_end :: proc(state: ^Termhist_State, extend := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L653)
+
+Move to the end of the entire draft.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-move-buffer-home"></a>
+
+### `termhist_move_buffer_home`
+
+```odin
+termhist_move_buffer_home :: proc(state: ^Termhist_State, extend := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L646)
+
+Move to the start of the entire draft.
+
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-move-end"></a>
 
 ### `termhist_move_end`
 
 ```odin
-termhist_move_end :: proc(state: ^Termhist_State) -> bool {...}
+termhist_move_end :: proc(state: ^Termhist_State, extend := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L605)
 
 Move the cursor to the end of the active line.
 
@@ -412,10 +481,10 @@ Returns:
 ### `termhist_move_home`
 
 ```odin
-termhist_move_home :: proc(state: ^Termhist_State) -> bool {...}
+termhist_move_home :: proc(state: ^Termhist_State, extend := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L580)
 
 Move the cursor to the start of the active line.
 
@@ -430,12 +499,12 @@ Returns:
 ### `termhist_move_left`
 
 ```odin
-termhist_move_left :: proc(state: ^Termhist_State) -> bool {...}
+termhist_move_left :: proc(state: ^Termhist_State, extend := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L514)
 
-Move the cursor one UTF-8 codepoint to the left.
+Move the cursor one grapheme to the left.
 
 Parameters:
 - state: The active term history state.
@@ -448,18 +517,90 @@ Returns:
 ### `termhist_move_right`
 
 ```odin
-termhist_move_right :: proc(state: ^Termhist_State) -> bool {...}
+termhist_move_right :: proc(state: ^Termhist_State, extend := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L547)
 
-Move the cursor one UTF-8 codepoint to the right.
+Move the cursor one grapheme to the right.
 
 Parameters:
 - state: The active term history state.
 
 Returns:
 - true if the cursor moved.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-move-vertical"></a>
+
+### `termhist_move_vertical`
+
+```odin
+termhist_move_vertical :: proc(state: ^Termhist_State, direction, columns: int, extend := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L751)
+
+Move to the previous or next displayed draft row, retaining the preferred column.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-move-word"></a>
+
+### `termhist_move_word`
+
+```odin
+termhist_move_word :: proc(state: ^Termhist_State, left: bool, extend := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L718)
+
+Move by a whitespace-delimited word, extending selection when requested.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-normalized-newline-length"></a>
+
+### `termhist_normalized_newline_length`
+
+```odin
+termhist_normalized_newline_length :: proc(text: string) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L355)
+
+Count bytes after converting CRLF and CR newline forms to LF.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-preedit-byte-offset"></a>
+
+### `termhist_preedit_byte_offset`
+
+```odin
+termhist_preedit_byte_offset :: proc(text: string, codepoints: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L203)
+
+termhist_preedit_byte_offset maps a codepoint offset into bounded UTF-8 text.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-prepare-undo"></a>
+
+### `termhist_prepare_undo`
+
+```odin
+termhist_prepare_undo :: proc(state: ^Termhist_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L62)
+
+Reserve a snapshot of the current draft before any text or timeline mutation.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-redo"></a>
+
+### `termhist_redo`
+
+```odin
+termhist_redo :: proc(state: ^Termhist_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L127)
+
+Redo only during an uninterrupted undo/redo sequence with a retained endpoint.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-replace-input-range"></a>
 
@@ -469,18 +610,30 @@ Returns:
 termhist_replace_input_range :: proc(state: ^Termhist_State, start, end: int, replacement: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L403)
 
-Replace an explicit UTF-8 codepoint-aligned byte range in the live input.
+Replace an explicit grapheme-aligned byte range in the live input.
 
 Parameters:
 - state: The active term history state.
-- start: Inclusive byte offset at a UTF-8 codepoint boundary.
-- end: Exclusive byte offset at a UTF-8 codepoint boundary.
+- start: Inclusive byte offset at a grapheme boundary.
+- end: Exclusive byte offset at a grapheme boundary.
 - replacement: UTF-8 text to insert.
 
 Returns:
 - true if the aligned range was replaced and the cursor now follows it.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-replace-normalized-range"></a>
+
+### `termhist_replace_normalized_range`
+
+```odin
+termhist_replace_normalized_range :: proc(state: ^Termhist_State, start, end: int, replacement: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L326)
+
+termhist_replace_normalized_range atomically replaces after normalizing CR line endings.
 
 <a id="symbol-odin-odin-src-terminal-history-procedure-termhist-replace-range"></a>
 
@@ -490,7 +643,7 @@ Returns:
 termhist_replace_range :: proc(state: ^Termhist_State, start, end: int, replacement: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L974)
 
 Replace a byte range in the live line with new UTF-8 bytes.
 
@@ -503,97 +656,240 @@ Parameters:
 Returns:
 - true if the replacement succeeded.
 
-<a id="symbol-odin-odin-src-terminal-history-procedure-utf8-is-continuation"></a>
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-reserve-undo"></a>
 
-### `utf8_is_continuation`
-
-```odin
-utf8_is_continuation :: proc(b: u8) -> bool {...}
-```
-
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L699)
-
-Report whether a byte is a UTF-8 continuation byte.
-
-Parameters:
-- b: The byte to classify.
-
-Returns:
-- true when the byte has UTF-8 continuation-bit form.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-utf8-next-boundary"></a>
-
-### `utf8_next_boundary`
+### `termhist_reserve_undo`
 
 ```odin
-utf8_next_boundary :: proc(text: []u8, index, limit: int) -> int {...}
+termhist_reserve_undo :: proc(state: ^Termhist_State, count, bytes: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L31)
 
-Step right to the next UTF-8 codepoint boundary.
+Reserve both snapshot stores without publishing changes to the logical timeline.
 
-Parameters:
-- text: The UTF-8 byte slice being edited.
-- index: Current byte offset.
-- limit: Upper byte bound for the active buffer.
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-reset-revision"></a>
 
-Returns:
-- The next UTF-8 boundary, clamped to the provided limit.
-
-<a id="symbol-odin-odin-src-terminal-history-procedure-utf8-prev-boundary"></a>
-
-### `utf8_prev_boundary`
+### `termhist_reset_revision`
 
 ```odin
-utf8_prev_boundary :: proc(text: []u8, index: int) -> int {...}
+termhist_reset_revision :: proc(state: ^Termhist_State) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L273)
 
-Step left to the previous UTF-8 codepoint boundary.
+Identify whole-buffer resets independently of ordinary range edits.
 
-Parameters:
-- text: The UTF-8 byte slice being edited.
-- index: Current byte offset.
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-reset-undo"></a>
 
-Returns:
-- The preceding UTF-8 boundary, clamped to the buffer start.
+### `termhist_reset_undo`
+
+```odin
+termhist_reset_undo :: proc(state: ^Termhist_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L23)
+
+Reset logical edit history while retaining backing capacity for the next prompt.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-restore-backup"></a>
+
+### `termhist_restore_backup`
+
+```odin
+termhist_restore_backup :: proc(state: ^Termhist_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L922)
+
+Restore the explicit draft captured before asynchronous history navigation.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-restore-undo"></a>
+
+### `termhist_restore_undo`
+
+```odin
+termhist_restore_undo :: proc(state: ^Termhist_State, position: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L88)
+
+Restore a reserved snapshot without recursively recording edits or old revisions.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-resume-draft"></a>
+
+### `termhist_resume_draft`
+
+```odin
+termhist_resume_draft :: proc(state: ^Termhist_State, source: string, snapshot: Termhist_Snapshot) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L151)
+
+Recover a provisionally accepted draft without recording temporary rebuild states.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-selection-range"></a>
+
+### `termhist_selection_range`
+
+```odin
+termhist_selection_range :: proc(state: ^Termhist_State) -> (: int, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L624)
+
+Return the ordered byte range currently selected in the editable draft.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-set-cursor"></a>
+
+### `termhist_set_cursor`
+
+```odin
+termhist_set_cursor :: proc(state: ^Termhist_State, cursor: int, extend := false) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L629)
+
+Set the cursor to a grapheme boundary, optionally extending the current selection.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-shift-replacement-tail"></a>
+
+### `termhist_shift_replacement_tail`
+
+```odin
+termhist_shift_replacement_tail :: proc(state: ^Termhist_State, start, end, insert_len, delete_len: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L1011)
+
+Shift the retained input tail to make room for one replacement.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-undo"></a>
+
+### `termhist_undo`
+
+```odin
+termhist_undo :: proc(state: ^Termhist_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L106)
+
+Undo one operation, saving the current endpoint only outside an undo/redo sequence.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-undo-prefix"></a>
+
+### `termhist_undo_prefix`
+
+```odin
+termhist_undo_prefix :: proc(state: ^Termhist_State) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L53)
+
+Return the packed prefix retained when the current redo branch is replaced.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-update-preedit"></a>
+
+### `termhist_update_preedit`
+
+```odin
+termhist_update_preedit :: proc(state: ^Termhist_State, text: string, selection_start, selection_length: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L217)
+
+termhist_update_preedit retains a bounded composition snapshot at the live cursor.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-visual-cursor-row"></a>
+
+### `termhist_visual_cursor_row`
+
+```odin
+termhist_visual_cursor_row :: proc(text: string, cursor, columns: int) -> (: int, : int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L781)
+
+Find the visual row and display column containing a grapheme cursor boundary.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-visual-row-bounds"></a>
+
+### `termhist_visual_row_bounds`
+
+```odin
+termhist_visual_row_bounds :: proc(text: string, target_row, columns: int) -> Termhist_Visual_Row_Bounds {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L813)
+
+Find the byte bounds of a visual draft row, including soft wrapping.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-word-boundary"></a>
+
+### `termhist_word_boundary`
+
+```odin
+termhist_word_boundary :: proc(text: string, cursor: int, left: bool) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L660)
+
+Resolve a whitespace-delimited grapheme boundary in the requested direction.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-word-boundary-left"></a>
+
+### `termhist_word_boundary_left`
+
+```odin
+termhist_word_boundary_left :: proc(text: string, cursor: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L666)
+
+Resolve the start of the whitespace-delimited word before the cursor.
+
+<a id="symbol-odin-odin-src-terminal-history-procedure-termhist-word-boundary-right"></a>
+
+### `termhist_word_boundary_right`
+
+```odin
+termhist_word_boundary_right :: proc(text: string, cursor: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L692)
+
+Resolve the end of the whitespace-delimited word after the cursor.
 
 ## Structs
 
-<a id="symbol-odin-odin-src-terminal-history-struct-Termhist-Entry"></a>
+<a id="symbol-odin-odin-src-terminal-history-struct-Termhist-Snapshot"></a>
 
-### `Termhist_Entry`
+### `Termhist_Snapshot`
 
 ```odin
-Termhist_Entry :: struct {text: []u8, tag: int}
+Termhist_Snapshot :: struct {offset: int, length: int, cursor: int, anchor: int, preferred_column: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L4)
 
-Termhist_Entry stores one committed UTF-8 line snapshot.
-
-Notes:
-- `tag` is opaque caller metadata (e.g. which input mode produced the
-  entry) restored verbatim when browsing back to this entry.
+Termhist_Snapshot locates packed text and retains the draft's editing position.
 
 <a id="symbol-odin-odin-src-terminal-history-struct-Termhist-State"></a>
 
 ### `Termhist_State`
 
 ```odin
-Termhist_State :: struct {allocator: mem.Allocator, text: []u8, text_len: int, backup: []u8, backup_len: int, history: []Termhist_Entry, history_len: int, history_index: int, cursor: int, content_revision: u64}
+Termhist_State :: struct {borrowed_allocator: mem.Allocator, undo: Termhist_Undo, allocation_failed: bool, text: []u8, text_len: int, backup: []u8, backup_len: int, backup_cursor: int, backup_anchor: int, backup_preferred_column: int, cursor: int, anchor: int, preferred_column: int, content_revision: u64, reset_revision: u64, preedit: [32]u8, preedit_length: int, preedit_selection_start: int, preedit_selection_end: int, preedit_replace_cursor: int, preedit_replace_anchor: int, preedit_content_revision: u64, preedit_active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L43)
 
-Termhist_State stores the current editable line plus committed history.
+Termhist_State owns the editable draft and draft undo state.
 
 Notes:
-- Retains one free-capable allocator for all long-lived text storage.
+- Manages editor buffers and retained history through a borrowed allocation domain.
 - Treats the active line as UTF-8 bytes with its cursor measured in byte
-  offsets on codepoint boundaries.
+  offsets on extended-grapheme boundaries.
 
 <a id="symbol-odin-odin-src-terminal-history-struct-Termhist-Text-Style"></a>
 
@@ -603,6 +899,30 @@ Notes:
 Termhist_Text_Style :: struct {color_rgba: u32, font_weight: Termhist_Font_Weight, is_bold: bool, is_italic: bool, is_underline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/history/termhist.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L22)
 
 Termhist_Text_Style stores render style metadata for one output run.
+
+<a id="symbol-odin-odin-src-terminal-history-struct-Termhist-Undo"></a>
+
+### `Termhist_Undo`
+
+```odin
+Termhist_Undo :: struct {snapshots: []Termhist_Snapshot, bytes: []u8, count: int, used: int, position: int, sequence: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/undo.odin#L13)
+
+Termhist_Undo reuses generation-owned backing through prompt and branch resets.
+
+<a id="symbol-odin-odin-src-terminal-history-struct-Termhist-Visual-Row-Bounds"></a>
+
+### `Termhist_Visual_Row_Bounds`
+
+```odin
+Termhist_Visual_Row_Bounds :: struct {start: int, end: int, found: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/termhist.odin#L31)
+
+Termhist_Visual_Row_Bounds stores one row's byte interval and lookup status.

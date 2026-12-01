@@ -44,10 +44,10 @@ Choose a path based on what you need to understand:
 
 | If you are trying to... | Start with |
 | --- | --- |
-| Understand one ordinary display frame | [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/frame.odin), then [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/view.odin) |
-| Trace process startup or shutdown | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/main.odin), [`src/app/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/), [`src/view/window_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/window_session.odin) |
-| Follow a Julia request across the language boundary | [`JuliaThreadArchitecture.md`](Guides-JuliaThreadArchitecture), [`src/bridge/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin) |
-| Find a UI control or panel | [`UiSystem.md`](Guides-UiSystem), [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/) |
+| Understand one ordinary display frame | [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/frame.odin), then [`src/view/view.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/view.odin) |
+| Trace process startup or shutdown | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/main.odin), [`src/app/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/), [`src/view/window_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/window_session.odin) |
+| Follow a Julia request across the language boundary | [`JuliaThreadArchitecture.md`](Guides-JuliaThreadArchitecture), [`src/bridge/host/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin) |
+| Find a UI control or panel | [`UiSystem.md`](Guides-UiSystem), [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/) |
 | Change geometry, particles, text, or persistent data | Use the [guide map](#architecture-guide-map) to find that subsystem's entry point |
 | Change style, animation content, localization, or tests | [`CodingStandards.md`](Guides-CodingStandards), [`AnimationsStyle.md`](Guides-AnimationsStyle), [`Localization.md`](Guides-Localization), [`TestingStrategy.md`](Guides-TestingStrategy) |
 
@@ -65,49 +65,100 @@ tables group code by the architectural question a contributor is likely to ask.
 
 | Area | Responsibility | Start in |
 | --- | --- | --- |
-| Process and app setup | Arguments, startup composition, resolved settings, user-store lifetime | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/main.odin), [`src/app/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/) |
-| Application composition | Whole-app state and run settings; does not own every reachable model | [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/core.odin) |
-| Display coordinator | Frame order, UI preparation, simulation, presentation, drawing | [`src/view/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/) |
-| Julia host and bridge | Julia lifetime, typed transport, ABI exports, request/result routing | [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/host/) |
-| Native backend | SDL3 window, input, GPU, audio, and platform-affine work | [`src/view/native/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/) |
+| Process and app setup | Arguments, startup composition, resolved settings, user-store lifetime | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/main.odin), [`src/app/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/) |
+| Application composition | Whole-app state and run settings; its stable heap root contains same-lifetime fixed children but does not own every reachable model | [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/core.odin), [`src/view/runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/runtime_session.odin) |
+| Display coordinator | Frame order, UI preparation, simulation, presentation, drawing | [`src/view/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/) |
+| Julia host and bridge | Julia lifetime, typed transport, ABI exports, request/result routing | [`src/bridge/host/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/), [`src/julia/host/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/host/) |
+| Native backend | SDL3 window, input, GPU, audio, and platform-affine work | [`src/view/native/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/native/) |
 
 ### Reusable models and runtime systems
 
 | Area | Responsibility | Start in |
 | --- | --- | --- |
-| Core substrate | Bounded storage, animation-generation memory, protocols, portable values | [`src/core/storage/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/), [`src/core/animation/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/animation/), [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/) |
-| Geometry and constraints | Shape world, curves, tools, constraints, render preparation | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/) |
-| Particles | Dust and particle state, field physics, worker updates | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/) |
-| UI and interaction | Regions, widgets, panels, focus, accessibility semantics | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/) |
-| Terminal | Display-owned terminal surface and services, connected to Julia session policy | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/) |
-| Dynview | Native semantic text model, compilation, math measurement, and layout | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/) |
-| Fonts | Face loading, shaping support, worker preparation, display publication | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/) |
-| Simulation and capture | Fixed-step execution, task joins, screenshots and GIF policy | [`src/view/simulation/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/simulation/), [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/capture/) |
+| Core substrate | Bounded storage, animation-generation memory, protocols, portable values, shared grapheme text mechanics | [`src/core/storage/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/storage/), [`src/core/animation/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/animation/), [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/), [`src/core/text/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/text/) |
+| Geometry and constraints | Shape world, curves, tools, constraints, render preparation | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/) |
+| Particles | Loose dust/field physics plus bounded authored formation on accepted Julia/native scene commits; a display-owned monotonic endpoint reconciles overlapping producer intervals, while region targets attach to prepared triangles and label targets to crisp label ink in a dedicated pass above tools | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/) |
+| UI and interaction | Regions, widgets, panels, focus, accessibility semantics | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/) |
+| Terminal | Display-owned terminal surface and services, connected to Julia session policy | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/) |
+| Dynview | Native semantic text model, compilation, math measurement, and layout | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/) |
+| Fonts | Face loading, shaping support, worker preparation, display publication | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/) |
+| Simulation and capture | Fixed-step execution, task joins, screenshots and GIF policy | [`src/view/simulation/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/simulation/), [`src/view/capture/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/) |
+
+Analytic shape hosts carry an optional current/previous unit `quaternion128`
+plane orientation; defining transforms remain the sole position authority.
+Julia queues world-space rigid motion, and the bridge validates final positions
+and orientations together before native publication. Intrinsic analytic angles
+and domains remain unchanged. Rendering poses native samples before surface
+splitting, projection, and run reduction; both depth halves are retained.
+See [Shape System](Guides-ShapeSystem) and
+[Terminal Architecture](Guides-TerminalArchitecture).
 
 ### Content, persistence, and evidence
 
 | Area | Responsibility | Start in |
 | --- | --- | --- |
-| Content catalogue and search | Packaged catalogue admission, generations, search service | [`src/core/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/content/), [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/) |
-| User preferences | Typed settings plus separate durable user-data storage | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/settings/), [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/) |
-| User collections | Bounded placement model, serialized Favorites mutations, a boxed animation-control toggle, and a display-owned Library projection that resolves canonical targets | [`src/collections/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/collections/), [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/), [`src/view/ui/animation/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/animation/), [`src/view/ui/library/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/library/) |
-| SQLite boundary | Native bindings and owned database/query policy | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/sqlite/) |
-| Julia runtime policy | Sysimage host, actor runtime, animation and Terminal policy | [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/) |
-| Authored content | Animation modules and their content-facing helpers | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/content/) |
-| Evidence and diagnostics | Typed behavioral evidence, scenarios, profiles, and operational logs | [`src/evidence/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/), [`src/diagnostics/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/diagnostics/) |
-| Build and analysis | Build orchestration, tests, static analysis, assets, and wiki | [`tools/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/) |
+| Content catalogue and search | Native models, persistence admission/search, and worker service | [`src/core/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/content/), [`src/persistence/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/content/), [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/content/) |
+| User preferences | Typed settings plus separate durable user-data storage | [`src/settings/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/settings/), [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/) |
+| User collections | TLSF-owned records, collection-qualified membership and notes, serialized mutations and exchange tasks, guarded deletion, stable UUID-indexed projection, and placement-scoped note authoring/reading; SQLite replay uses a separate owned `Set`, while only active note text occupies animation memory | [`src/collections/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/), [`src/sharing/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sharing/), [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/), [`src/view/sharing/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/sharing/), [`src/view/ui/animation/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/animation/), [`src/view/ui/library/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/library/), [`src/view/ui/presentation/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/presentation/), [`src/view/ui/overlay/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/overlay/) |
+| SQLite boundary | Schema-agnostic mechanics; concrete runtime SQL and native adaptation | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/), [`src/persistence/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/) |
+| Julia runtime policy | Sysimage host, actor runtime, animation and Terminal policy | [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/) |
+| Authored content | Animation modules and their content-facing helpers | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/content/) |
+| Evidence and diagnostics | Typed behavioral evidence, scenarios, profiles, and operational logs | [`src/evidence/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/), [`src/diagnostics/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/diagnostics/) |
+| Build and analysis | Build orchestration, tests, static analysis, assets, and wiki | [`tools/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/) |
+
+`EuclidAnimations` remains one base-sysimage module. Its
+[`entry point`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/animations.jl) includes logical motion,
+drawing, transformation, completion, and existing REPL-adapter files under
+[`animations/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/animations/). The build fingerprints that
+directory recursively, so changing an included helper invalidates the sysimage
+cache. Reloadable content generations borrow this same module; they do not
+reinclude or redefine the helpers.
+
+Each authored curve, like other construction content, owns its complete
+lifecycle and explicit phase loop in its own leaf file. Shared helpers execute
+parameter-driven apparatus motion and drawing, not content lifecycles or phase
+transitions. See [Animations Style](Guides-AnimationsStyle#motion-conventions).
 
 The [Architecture Guide Map](#architecture-guide-map) provides the next step for each
 subsystem. For dependency ownership and normative code rules, see
 [Coding Standards](Guides-CodingStandards).
 
-The user-data database schema is version 2. It migrates writable settings from earlier
-versioned stores transactionally, preserving existing settings, then creates general
-collection and placement tables with 16-byte UUID identities and foreign-key enforcement.
-Settings and collection mutations share one worker-only transaction queue and one
-durability status in Settings.
+Settings, collections, notes, and user exercises share a worker-owned SQLite
+transaction queue and one durability status in Settings. Julia requests pass through
+the display owner; Julia never accesses SQLite directly. Loaded exercise text is a
+display-owned snapshot, independent of later record edits.
+
+Collection notes belong to individual placements. Save barriers preserve their
+animation-generation storage until pending writes finish. The native presentation
+owner combines notes with retained animation content, so note edits do not require
+Julia to republish. Dynview exercise links can open Builder or Terminal through the
+shared exercise-link lifecycle. See [SQLite Storage](Guides-Sqlite3) for schema and
+persistence details.
+
+Runtime queries, bindings, and row decoding have two discoverable homes:
+content reading in `src/persistence/content/` and user data in
+`src/persistence/userdata/`, with specialized history storage beneath it.
+Feature coordinators retain scheduling, connection admission, and publication;
+the content-writing tool remains independent. There is no root persistence facade.
 
 ## Execution And Ownership Model
+
+### SDL callback scheduling and live resizing
+
+The desktop entry in [`src/app/desktop.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin)
+uses SDL callbacks for events, frame scheduling, live resizing, and shutdown.
+Event callbacks queue input; only the display owner changes visible state or
+native resources.
+
+Startup advances through asset, Julia, and display initialization without blocking
+the event loop. Resizing uses the normal frame pipeline and preserves animation,
+simulation, pause, and FPS policies. Render targets are replaced transactionally;
+temporary presentation loss does not stop owner updates.
+
+The callback session remains alive through shutdown, joining outstanding work before
+releasing its resources.
+See [native resize acceptance](Guides-TestingStrategy#native-live-resize-acceptance)
+for the platform-specific verification boundary.
 
 Euclid's main runtime roles are distinct owners, not interchangeable worker threads:
 
@@ -147,20 +198,20 @@ the authority for current behavior.
 
 | Task or subsystem | Guide | Code entry |
 | --- | --- | --- |
-| Understand the UI, widgets, layout, and input | [UI System](Guides-UiSystem) | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/) |
-| Understand Julia ownership, actors, messages, and ticks | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) | [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/) |
-| Work on the Terminal surface and runtime | [Terminal Architecture](Guides-TerminalArchitecture) | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/) |
-| Change shapes, curves, or constraints | [Shape System](Guides-ShapeSystem) | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/) |
-| Change particles or dust-field behavior | [Particle System](Guides-ParticleSystem) | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/) |
-| Trace glyph preparation and rendering | [Font Rasterization](Guides-FontRasterization) | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/) |
-| Work on semantic access and platform adapters | [Accessibility](Guides-Accessibility) | [`src/accessibility/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/accessibility/), [`src/view/native/accessibility/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/native/accessibility/) |
-| Work on packaged content, user settings, or SQLite | [SQLite Architecture](Guides-Sqlite3) | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/sqlite/), [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/), [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/) |
-| Work on native tool visuals | [Tool Rendering](Guides-ToolRendering) | [`src/view/world/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/) |
-| Author animation behavior | [Animations Style](Guides-AnimationsStyle) | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/content/) |
-| Author or modify mathematical presentation | [LaTeX Support](Guides-LaTeXSupport) | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/) |
-| Change localized application/content messages | [Localization](Guides-Localization) | [`src/view/messages/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/messages/), [`src/julia/localized_content.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/localized_content.jl) |
-| Decide how to validate a behavior change | [Testing Strategy](Guides-TestingStrategy) | [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/scenarios/), owning subsystem tests |
-| Change repository rules | [Coding Standards](Guides-CodingStandards) | [`tools/analysis_settings.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/tools/analysis_settings.jl) |
+| Understand the UI, widgets, layout, and input | [UI System](Guides-UiSystem) | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/) |
+| Understand Julia ownership, actors, messages, and ticks | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) | [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/) |
+| Work on the Terminal surface and runtime | [Terminal Architecture](Guides-TerminalArchitecture) | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/) |
+| Change shapes, curves, or constraints | [Shape System](Guides-ShapeSystem) | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/) |
+| Change particles or dust-field behavior | [Particle System](Guides-ParticleSystem) | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/) |
+| Trace glyph preparation and rendering | [Font Rasterization](Guides-FontRasterization) | [`src/view/font/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/) |
+| Work on semantic access and platform adapters | [Accessibility](Guides-Accessibility) | [`src/accessibility/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/accessibility/), [`src/view/native/accessibility/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/native/accessibility/) |
+| Work on packaged content, user settings, or SQLite | [SQLite Architecture](Guides-Sqlite3) | [`src/sqlite/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/), [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/content/), [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/) |
+| Work on native tool visuals | [Tool Rendering](Guides-ToolRendering) | [`src/view/world/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/) |
+| Author animation behavior | [Animations Style](Guides-AnimationsStyle) | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/content/) |
+| Author or modify mathematical presentation | [LaTeX Support](Guides-LaTeXSupport) | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/) |
+| Change localized application/content messages | [Localization](Guides-Localization) | [`src/view/messages/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/messages/), [`src/julia/localized_content.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/localized_content.jl) |
+| Decide how to validate a behavior change | [Testing Strategy](Guides-TestingStrategy) | [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/), owning subsystem tests |
+| Change repository rules | [Coding Standards](Guides-CodingStandards) | [`tools/analysis_settings.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/analysis_settings.jl) |
 
 `WikiComposition.md` documents a narrow wiki-generation convention rather than a
 runtime subsystem.
@@ -173,9 +224,9 @@ whole-application wiring, and runtime orchestration.
 
 | Layer | Role | Typical homes |
 | --- | --- | --- |
-| **Reusable substrate** | Owns domain models, algorithms, storage, and protocols. It should work without knowing which complete application composes it. | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/), [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/), [`src/core/storage/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/storage/), [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/protocol/) |
-| **Application composition** | Defines the small set of whole-application state and run settings, then wires the participating systems together. It is the composition root, not a general home for every model reachable from app state. | [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/core/core.odin) |
-| **Coordinating systems** | Own executable behavior and orchestration: receive input or requests, order work, call the relevant substrate, and publish results at the correct owner boundary. | [`src/view/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/), [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/) |
+| **Reusable substrate** | Owns domain models, algorithms, storage, and protocols. It should work without knowing which complete application composes it. | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/), [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/), [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/), [`src/core/storage/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/storage/), [`src/core/protocol/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/protocol/) |
+| **Application composition** | Defines the small set of whole-application state and run settings, then wires the participating systems together. It is the composition root, not a general home for every model reachable from app state. | [`src/core/core.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/core/core.odin) |
+| **Coordinating systems** | Own executable behavior and orchestration: receive input or requests, order work, call the relevant substrate, and publish results at the correct owner boundary. | [`src/view/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/), [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/) |
 
 The aspiration is that dependencies point toward reusable capabilities: substrate
 does not import the application composition root, and these layers do not form cycles.
@@ -212,17 +263,27 @@ ownership, messaging, evaluation, rendering, and lifecycle.
 
 ## Odin-Julia Bridge: How the Boundary Works
 
-The bridge is a closed typed contract, not a generic callback queue. Small requests and
-results use producer-owned bounded messages; animation work and other long-lived
-payloads use checked slots or immutable snapshots. Odin validates and publishes
-results to the owner of visible state. Keep Odin exports, Julia wrappers, message
-identity, and failure handling symmetric.
+The bridge is a closed typed contract, not a generic callback queue. Odin owns ABI
+adapters, bounded transport, native storage, and result publication; Julia owns
+runtime policy and typed wrappers. Start with
+[`src/bridge/model/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/),
+[`src/bridge/host/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/runtime_service.odin),
+and [`src/julia/odin-julia-bridge.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/odin-julia-bridge.jl).
 
-Start at [`src/bridge/model/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/),
-[`src/bridge/runtime_service.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/runtime_service.odin), and
-[`src/julia/odin-julia-bridge.jl`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/odin-julia-bridge.jl). Follow
-[Julia Thread Architecture](Guides-JuliaThreadArchitecture) for the transport and
-publication patterns.
+Use [`abi/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/abi/) for C adapters,
+[`host/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/host/) for the Julia owner,
+[`transport/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/) for mailboxes,
+[`animation/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/) for animation registry and generations,
+[`exercise/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/exercise/) for exercise operations, and
+[`scene/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/) for scene transactions. Consumers import
+their owning package directly.
+
+Requests and outcomes use bounded mailboxes or immutable checked-slot payloads.
+Keep exports, wrappers, identities, ownership, and failure handling symmetric.
+Native modifiers carry explicit-time recipes and resolved native identities; Julia
+selects authored timing and transitions, while Odin validates and commits the
+resulting scene. Follow [Julia Thread Architecture](Guides-JuliaThreadArchitecture)
+for transport and publication patterns.
 
 ## Testing Strategy
 
@@ -240,11 +301,14 @@ questions.
 
 ## Allocation Strategy: Init-First with Explicit Exceptions
 
-Allocation policy is normative in [Coding Standards](Guides-CodingStandards#allocation-and-lifetime).
-In brief, choose storage by owner and lifetime, reuse bounded storage in steady-state
-paths, and detach borrowers before resetting arenas. The shared animation allocator is
-available for native data that should live for one animation generation; temporary
-scratch and Julia GC roots follow separate lifetimes.
+Allocation policy is normative in
+[Memory Architecture](Guides-MemoryArchitecture#allocation-and-lifetime-standard).
+In brief, same-lifetime fixed application state belongs in the primary application
+root, independently lived work belongs in a matching owner domain, and scratch must
+not escape its operation or frame reset. Use explicit allocation sites, match release
+to the owning domain, and detach borrowers before resetting arenas. The shared
+animation allocator is available for native data that should live for one animation
+generation; Julia GC roots follow their separate lifetime.
 
 ## Build And Packaging
 
@@ -255,21 +319,33 @@ verification procedures in the [Coding Standards](Guides-CodingStandards) and
 [Testing Strategy](Guides-TestingStrategy) guides, rather than duplicating command matrices
 here.
 
+SQLite validation preserves the dependency direction: the standalone analyzer owns
+the versioned process protocol, snapshots and evidence reconciliation; Euclid owns
+the [native runner](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/sqlite_validator/) and its exact-provider build
+through [build configuration](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/build_config.jl). The analyzer neither
+builds the runner nor selects a SQLite provider. Each configured case runs in a
+fresh in-memory child process, separate from application database ownership.
+Euclid's [analysis adapter](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/analyze.jl) prepares and publishes that
+runner before checks using production settings. Those settings require successful
+coverage of every discovered first-party SQL file through the
+[typed case manifest](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/sqlite_cases.jl). Standalone analyzer consumers,
+custom settings, help and statistics commands do not inherit this provider policy.
+
 ## Practical Contributor Guide
 
 Choose the owner first, then follow its focused guide and tests:
 
 | Change | First code route | Read next |
 | --- | --- | --- |
-| Process lifecycle or frame ordering | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/main.odin), [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/frame.odin) | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) if Julia work is involved |
-| UI control, panel, or focus behavior | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/) | [UI System](Guides-UiSystem) |
-| Shape or constraint behavior | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/) | [Shape System](Guides-ShapeSystem) |
-| Dust or particle behavior | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/particles/) | [Particle System](Guides-ParticleSystem) |
-| Terminal feature | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/terminal/) | [Terminal Architecture](Guides-TerminalArchitecture) |
-| Julia bridge or animation policy | [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/julia/) | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) |
-| Authored animation | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/content/) | [Animations Style](Guides-AnimationsStyle) |
-| Presentation parsing or rendering | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/dynview/) | [LaTeX Support](Guides-LaTeXSupport), [Font Rasterization](Guides-FontRasterization) |
-| Content database or saved preferences | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/content/), [`src/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/userdata/) | [SQLite Architecture](Guides-Sqlite3) |
+| Process lifecycle or frame ordering | [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/main.odin), [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/frame.odin) | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) if Julia work is involved |
+| UI control, panel, or focus behavior | [`src/view/ui/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/) | [UI System](Guides-UiSystem) |
+| Shape or constraint behavior | [`src/shapes/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/) | [Shape System](Guides-ShapeSystem) |
+| Dust or particle behavior | [`src/particles/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/) | [Particle System](Guides-ParticleSystem) |
+| Terminal feature | [`src/view/terminal/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/terminal/) | [Terminal Architecture](Guides-TerminalArchitecture) |
+| Julia bridge or animation policy | [`src/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/), [`src/julia/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/julia/) | [Julia Thread Architecture](Guides-JuliaThreadArchitecture) |
+| Authored animation | [`src/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/content/) | [Animations Style](Guides-AnimationsStyle) |
+| Presentation parsing or rendering | [`src/dynview/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/) | [LaTeX Support](Guides-LaTeXSupport), [Font Rasterization](Guides-FontRasterization) |
+| Content database or saved preferences | [`src/view/content/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/content/), [`src/persistence/userdata/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/persistence/userdata/) | [SQLite Architecture](Guides-Sqlite3) |
 
 For a new animation, add its Julia implementation under `src/content/`, follow the
 `animation_entry` and view-content contracts in [Animations Style](Guides-AnimationsStyle),
@@ -324,6 +400,17 @@ native task pool for finite parallel work. The owner thread established a single
 for Julia C API access and enabled more asynchronous workflows while keeping display
 state under Odin ownership.
 
+Initially, the separate Julia thread communicated with the display thread, and vice versa,
+via standard Odin `chan` messages with sender-owned TLSF ran buffers for message content.
+A slot mechanism was created for large world-update and lifecycle data updates
+inappropriate for the buffered channels. This required such tasks as notifying the sender
+when it was safe to destroy content packets in these buffers. To overcome this and achieve
+a more comfortable architecture overall, this was migrated instead to a new consumer-owned
+mailboxes backed by growing arena storage. This fits tighter with the actor model used
+within the Julia code, although it does not try to implement a full actor model on the
+Odin side. World-update and lifecycle slots remain separate data pipelines for their
+larger data.
+
 ### Content, tools, and native preparation expanded
 
 Proclus and then Hilbert broadened the authored animation catalogue; later content
@@ -336,6 +423,10 @@ The particle system moved to a structure-of-arrays layout and SIMD-capable opera
 then to a PIC-style grounded dust model: particles deposit into a vector field, field
 physics run there, and results return to particles. These changes reflect a shift from
 individual per-particle behavior toward explicit data-oriented simulation stages.
+
+A native Odin animation system was constructed once the core was completed. This moved
+some prior Julia helpers into a dedicated Odin system of modifiers, native timed
+operations, and primitive initial scheduling capabilities.
 
 ### Julia host and interactive session matured
 

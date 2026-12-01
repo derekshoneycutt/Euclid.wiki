@@ -2,12 +2,12 @@
 
 # Odin Package `main`
 
-Source: [`src/harness`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness)
+Source: [`src/harness`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness)
 
 ## Source Files
 
-- [`src/harness/content_notice.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/content_notice.odin)
-- [`src/harness/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin)
+- [`src/harness/content_notice.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/content_notice.odin)
+- [`src/harness/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/harness`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0f
 HARNESS_OPTIONS :: []Harness_Option{{"--asset-root=", set_asset_root_option}, {"--animation-id=", set_animation_id_option}, {"--trace-output=", set_trace_output_option}, {"--scenario=", set_scenario_option}, {"--steps=", set_steps_option}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L37)
 
 All recognized harness options, matched by prefix.
 
@@ -33,7 +33,7 @@ All recognized harness options, matched by prefix.
 copy_animation_notice_observation :: proc(state: ^core.Euclid_General_State, destination: ^u8, capacity: i64) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/content_notice.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/content_notice.odin#L57)
 
 Test-only synchronous copy-out; nil/zero sizes first, invalid input reports failure.
 
@@ -47,7 +47,7 @@ Test-only synchronous copy-out; nil/zero sizes first, invalid input reports fail
 Harness_Option_Setter :: proc(options: ^Harness_Options, value: string) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L61)
 
 Set one string-valued harness option field from a parsed --name=value pair.
 
@@ -59,7 +59,7 @@ Set one string-valued harness option field from a parsed --name=value pair.
 apply_harness_arg :: proc(options: ^Harness_Options, arg: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L98)
 
 Apply one argument to the options block, returning false when unrecognized.
 
@@ -71,7 +71,7 @@ Apply one argument to the options block, returning false when unrecognized.
 content_notice_observation_append :: proc(destination: []u8, count: ^int, source: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/content_notice.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/content_notice.odin#L13)
 
 Append one observed byte range, or count it during the sizing query.
 
@@ -83,7 +83,7 @@ Append one observed byte range, or count it during the sizing query.
 content_notice_observation_bytes :: proc(pointer: ^$T) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/content_notice.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/content_notice.odin#L7)
 
 Expose exact bytes of stable owner storage only to the synchronous headless test.
 
@@ -95,7 +95,7 @@ Expose exact bytes of stable owner storage only to the synchronous headless test
 content_notice_observation_copy :: proc(state: ^core.Euclid_General_State, destination: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/content_notice.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/content_notice.odin#L22)
 
 Copy simulation, RNG, geometry, particles, pause, policy payloads, and presentation.
 
@@ -107,7 +107,7 @@ Copy simulation, RNG, geometry, particles, pause, policy payloads, and presentat
 execute_harness_case :: proc(session: view.Euclid_Runtime_Session, options: Harness_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L189)
 
 Select and execute one configured harness case on an initialized session.
 
@@ -119,7 +119,7 @@ Select and execute one configured harness case on an initialized session.
 harness_runtime_settings :: proc(options: Harness_Options) -> core.Euclid_Run_Settings {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L138)
 
 Build the fixed headless runtime settings used by every harness scenario.
 
@@ -131,7 +131,7 @@ Build the fixed headless runtime settings used by every harness scenario.
 initialize_harness_assets :: proc(asset_root_config: ^files.Asset_Root_Config) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L158)
 
 Refresh packaged assets using the root supplied by the harness invocation.
 
@@ -143,7 +143,7 @@ Refresh packaged assets using the root supplied by the harness invocation.
 invoke_configured_harness_scenario :: proc(session: view.Euclid_Runtime_Session, scenario_name: string, steps: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L221)
 
 Invoke one harness-only Julia scenario when the bridge export is compiled.
 
@@ -155,7 +155,7 @@ Invoke one harness-only Julia scenario when the bridge export is compiled.
 main :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L125)
 
 Run one deterministic headless harness scenario.
 
@@ -167,7 +167,7 @@ Run one deterministic headless harness scenario.
 parse_args :: proc() -> (: Harness_Options, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L112)
 
 Parse harness arguments into a validated options block.
 
@@ -179,7 +179,7 @@ Parse harness arguments into a validated options block.
 parse_option_value :: proc(arg: string, prefix: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L53)
 
 Parse one `--name=value` argument into its value payload.
 
@@ -191,7 +191,7 @@ Parse one `--name=value` argument into its value payload.
 print_usage :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L46)
 
 Print the supported headless harness options.
 
@@ -203,7 +203,7 @@ Print the supported headless harness options.
 run_harness :: proc(options: Harness_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L168)
 
 Initialize one runtime session and execute the configured harness scenario.
 
@@ -215,9 +215,9 @@ Initialize one runtime session and execute the configured harness scenario.
 run_harness_fixed_steps :: proc(session: view.Euclid_Runtime_Session, steps: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L246)
 
-Run N deterministic fixed steps, returning false on the first failure.
+Run N fixed steps with joined animation commits, returning false on the first failure.
 
 <a id="symbol-odin-odin-src-harness-procedure-set-animation-id-option"></a>
 
@@ -227,7 +227,7 @@ Run N deterministic fixed steps, returning false on the first failure.
 set_animation_id_option :: proc(options: ^Harness_Options, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L70)
 
 Store the animation id option.
 
@@ -239,7 +239,7 @@ Store the animation id option.
 set_asset_root_option :: proc(options: ^Harness_Options, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L64)
 
 Store the asset root option.
 
@@ -251,7 +251,7 @@ Store the asset root option.
 set_scenario_option :: proc(options: ^Harness_Options, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L82)
 
 Store the scenario name option.
 
@@ -263,7 +263,7 @@ Store the scenario name option.
 set_steps_option :: proc(options: ^Harness_Options, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L88)
 
 Parse and store the positive step-count option.
 
@@ -275,9 +275,21 @@ Parse and store the positive step-count option.
 set_trace_output_option :: proc(options: ^Harness_Options, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L76)
 
 Store the trace output option.
+
+<a id="symbol-odin-odin-src-harness-procedure-wait-harness-animation-tick"></a>
+
+### `wait_harness_animation_tick`
+
+```odin
+wait_harness_animation_tick :: proc(session: view.Euclid_Runtime_Session) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L232)
+
+Wait for the scheduled scene batch to commit before the next deterministic harness step.
 
 ## Structs
 
@@ -289,6 +301,6 @@ Store the trace output option.
 Harness_Option :: struct {prefix: string, set: Harness_Option_Setter}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/harness/main.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/harness/main.odin#L31)
 
 One `--name=value` harness option mapped to its setter.

@@ -2,11 +2,13 @@
 
 # Odin Package `app`
 
-Source: [`src/app`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app)
+Source: [`src/app`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app)
 
 ## Source Files
 
-- [`src/app/launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin)
+- [`src/app/desktop.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin)
+- [`src/app/desktop_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop_test.odin)
+- [`src/app/launch.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin)
 
 ## Procedures
 
@@ -18,9 +20,117 @@ Source: [`src/app`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1
 default_window_parse_state :: proc() -> Launch_Parse_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L364)
 
 Keep argument-only sizing precedence separate from persistent preference data.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-callback-entry-owner-handoff"></a>
+
+### `desktop_callback_entry_owner_handoff`
+
+```odin
+desktop_callback_entry_owner_handoff :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop_test.odin#L8)
+
+Verify the argv prefix retains its owner without replacing valid C argument strings.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-callback-result-mapping"></a>
+
+### `desktop_callback_result_mapping`
+
+```odin
+desktop_callback_result_mapping :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop_test.odin#L24)
+
+Verify close/scenario success and startup/runtime failure map to distinct SDL outcomes.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-event"></a>
+
+### `desktop_event`
+
+```odin
+desktop_event :: proc(appstate: rawptr, event: ^sdl.Event) -> sdl.AppResult {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L104)
+
+desktop_event copies bounded input only; SDL may invoke it on a non-display thread.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-init"></a>
+
+### `desktop_init`
+
+```odin
+desktop_init :: proc(appstate: ^rawptr, _: c.int, argv: [^]cstring) -> sdl.AppResult {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L53)
+
+desktop_init restores the process context before admitting callback-owned display resources.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-iterate"></a>
+
+### `desktop_iterate`
+
+```odin
+desktop_iterate :: proc(appstate: rawptr) -> sdl.AppResult {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L77)
+
+desktop_iterate enters one guarded startup or ready-state iteration on the display owner.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-quit"></a>
+
+### `desktop_quit`
+
+```odin
+desktop_quit :: proc(appstate: rawptr, result: sdl.AppResult) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L113)
+
+desktop_quit closes event admission and releases native owners before SDL's final global quit.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-result"></a>
+
+### `desktop_result`
+
+```odin
+desktop_result :: proc(running, succeeded: bool) -> sdl.AppResult {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L69)
+
+desktop_result converts owner step outcomes without losing runtime failures.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-sdl-main"></a>
+
+### `desktop_sdl_main`
+
+```odin
+desktop_sdl_main :: proc(argc: c.int, argv: [^]cstring) -> c.int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L47)
+
+desktop_sdl_main hands the caller-owned entry directly to SDL's desktop callback runner.
+
+<a id="symbol-odin-odin-src-app-procedure-desktop-update-pacing"></a>
+
+### `desktop_update_pacing`
+
+```odin
+desktop_update_pacing :: proc(owner: ^Desktop_Application, limited: bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L92)
+
+desktop_update_pacing asks SDL to pace callbacks; the display deadline also covers ignored hints.
 
 <a id="symbol-odin-odin-src-app-procedure-enable-semantic-evidence"></a>
 
@@ -30,7 +140,7 @@ Keep argument-only sizing precedence separate from persistent preference data.
 enable_semantic_evidence :: proc(config: ^evidence_session.Config) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L700)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L707)
 
  Enable evidence recording and select stdout when no destination is configured.
 
@@ -42,7 +152,7 @@ enable_semantic_evidence :: proc(config: ^evidence_session.Config) {...}
 launch_apply_overrides :: proc(preferences: ^setting_model.Preferences, state: Launch_Parse_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L301)
 
 Apply only explicitly supplied values after saved settings have been loaded.
 
@@ -54,7 +164,7 @@ Apply only explicitly supplied values after saved settings have been loaded.
 launch_apply_preferences :: proc(run: ^core.Euclid_Run_Settings, preferences: setting_model.Preferences) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L325)
 
 Copy resolved user preferences into the native run configuration.
 
@@ -66,7 +176,7 @@ Copy resolved user preferences into the native run configuration.
 launch_commit_overrides :: proc(store: ^user_data.Store, state: Launch_Parse_State, store_opened: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L241)
 
 Commit only the validated explicit preference values for this invocation.
 
@@ -78,7 +188,7 @@ Commit only the validated explicit preference values for this invocation.
 launch_has_overrides :: proc(state: Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L262)
 
 Report whether any preference was explicitly supplied on this invocation.
 
@@ -90,7 +200,7 @@ Report whether any preference was explicitly supplied on this invocation.
 launch_load_collections :: proc(store: ^user_data.Store, state: Launch_Parse_State, preferences: ^setting_model.Preferences, collection_state: ^collections.Set, store_opened: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L191)
 
 Load saved collection topology, falling back only for an unavailable default store.
 
@@ -102,7 +212,7 @@ Load saved collection topology, falling back only for an unavailable default sto
 launch_load_preferences :: proc(store: ^user_data.Store, state: Launch_Parse_State, preferences: ^setting_model.Preferences, store_opened: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L216)
 
 Load saved rows, falling back only for an unavailable default store.
 
@@ -114,7 +224,7 @@ Load saved rows, falling back only for an unavailable default store.
 launch_open_store :: proc(store: ^user_data.Store, state: Launch_Parse_State, opened: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L272)
 
 Open the selected store while preserving explicit-path versus default policy.
 
@@ -126,7 +236,7 @@ Open the selected store while preserving explicit-path versus default policy.
 launch_options_valid :: proc(state: Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L146)
 
 Validate launch-only conflicts before any durable path or database work.
 
@@ -138,7 +248,7 @@ Validate launch-only conflicts before any durable path or database work.
 launch_override_batch :: proc(state: Launch_Parse_State) -> setting_model.Change_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L313)
 
 Build the bounded transaction from explicit preference arguments only.
 
@@ -150,7 +260,7 @@ Build the bounded transaction from explicit preference arguments only.
 launch_prepare_preferences :: proc(launch: Launch_Configuration, preferences: ^setting_model.Preferences, store: ^user_data.Store, store_opened: ^bool, collection_state: ^collections.Set = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L154)
 
 Resolve saved values, explicit overrides, and optional transactional persistence.
 
@@ -162,7 +272,7 @@ Resolve saved values, explicit overrides, and optional transactional persistence
 launch_record_boolean_overrides :: proc(arg: string, run: core.Euclid_Run_Settings, state: ^Launch_Parse_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L510)
 
 Record every recognized boolean CLI preference after applying its argument.
 
@@ -174,7 +284,7 @@ Record every recognized boolean CLI preference after applying its argument.
 launch_record_override :: proc(state: ^Launch_Parse_State, id: setting_model.Setting_Id, value: setting_model.Setting_Value) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L492)
 
 Record one final explicit value without changing its persistent identity.
 
@@ -186,7 +296,7 @@ Record one final explicit value without changing its persistent identity.
 launch_record_window_size_override :: proc(state: ^Launch_Parse_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L502)
 
 Record both dimensions as one explicit result of a preset or custom size.
 
@@ -198,7 +308,7 @@ Record both dimensions as one explicit result of a preset or custom size.
 launch_run_session :: proc(launch: Launch_Configuration, settings: ^core.Euclid_Run_Settings) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L100)
 
 Keep the resolved database alive until the view session has shut down.
 
@@ -207,10 +317,10 @@ Keep the resolved database alive until the view session has shut down.
 ### `launch_run_view`
 
 ```odin
-launch_run_view :: proc(settings: ^core.Euclid_Run_Settings, preferences: setting_model.Preferences, collection_state: collections.Set, store: ^user_data.Store, store_opened: ^bool) -> int {...}
+launch_run_view :: proc(settings: ^core.Euclid_Run_Settings, preferences: setting_model.Preferences, collection_state: ^collections.Set, store: ^user_data.Store, store_opened: ^bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L119)
 
 Run the view with resolved inputs and close the borrowed store afterward.
 
@@ -222,7 +332,7 @@ Run the view with resolved inputs and close the borrowed store afterward.
 parse_command_line :: proc(args: []string) -> Launch_Configuration {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L866)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L873)
 
  Parse supplied arguments into settings and explicit launch intent.
 
@@ -234,7 +344,7 @@ parse_command_line :: proc(args: []string) -> Launch_Configuration {...}
 parse_command_line_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings, state: ^Launch_Parse_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L819)
 
  Parse a single command line argument, updating settings accordingly.
 
@@ -246,7 +356,7 @@ parse_command_line_param :: proc(arg: string, settings: ^core.Euclid_Run_Setting
 parse_command_line_path :: proc(arg: string, prefix: string, invalid_message: string, destination: ^string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L568)
 
  Parse one bounded nonempty path option without replacing a prior valid value.
 
@@ -258,7 +368,7 @@ parse_command_line_path :: proc(arg: string, prefix: string, invalid_message: st
 parse_dust_particle_max_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L338)
 
  Parse one bounded dust-capacity option and report whether it matched.
 
@@ -270,7 +380,7 @@ parse_dust_particle_max_param :: proc(arg: string, settings: ^core.Euclid_Run_Se
 parse_launch_control_argument :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L794)
 
 Parse persistence-control options without touching any filesystem path.
 
@@ -282,7 +392,7 @@ Parse persistence-control options without touching any filesystem path.
 parse_layout_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L450)
 
  Apply one automatic or forced layout preference option.
 
@@ -294,7 +404,7 @@ parse_layout_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...
 parse_runtime_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L614)
 
  Apply one runtime-performance flag and report whether it matched.
 
@@ -306,7 +416,7 @@ parse_runtime_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> 
 parse_runtime_value_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L584)
 
  Apply one runtime option carrying a string value.
 
@@ -318,7 +428,7 @@ parse_runtime_value_flag :: proc(arg: string, settings: ^core.Euclid_Run_Setting
 parse_semantic_trace_argument :: proc(arg: string, config: ^evidence_session.Config) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L715)
 
  Parse one retained semantic-trace CLI option into typed evidence policy.
 
@@ -330,7 +440,7 @@ parse_semantic_trace_argument :: proc(arg: string, config: ^evidence_session.Con
 parse_short_disable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L658)
 
  Apply one uppercase short flag that disables an application setting.
 
@@ -342,7 +452,7 @@ parse_short_disable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings
 parse_short_enable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L638)
 
  Apply one lowercase short flag that enables an application setting.
 
@@ -354,7 +464,7 @@ parse_short_enable_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings)
 parse_short_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L678)
 
  Apply one short flag, including the non-setting help flag.
 
@@ -366,7 +476,7 @@ parse_short_flag :: proc(flag: rune, settings: ^core.Euclid_Run_Settings) -> boo
 parse_short_flags_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L692)
 
  Parse one combined short-option argument such as -vasg.
 
@@ -378,7 +488,7 @@ parse_short_flags_param :: proc(arg: string, settings: ^core.Euclid_Run_Settings
 parse_window_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L551)
 
  Apply one window-configuration flag and report whether it matched.
 
@@ -390,7 +500,7 @@ parse_window_flag :: proc(arg: string, settings: ^core.Euclid_Run_Settings) -> b
 parse_window_mode_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L426)
 
  Apply one fixed or resizable window policy option.
 
@@ -402,7 +512,7 @@ parse_window_mode_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool
 parse_window_policy_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L477)
 
  Apply one typed startup-window option and report whether it matched.
 
@@ -414,7 +524,7 @@ parse_window_policy_param :: proc(arg: string, state: ^Launch_Parse_State) -> bo
 parse_window_preset_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L373)
 
  Apply one semantic window-size preset without overriding a custom size.
 
@@ -426,7 +536,7 @@ parse_window_preset_param :: proc(arg: string, state: ^Launch_Parse_State) -> bo
 parse_window_size_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L399)
 
  Apply one custom WIDTHxHEIGHT option transactionally.
 
@@ -438,7 +548,7 @@ parse_window_size_param :: proc(arg: string, state: ^Launch_Parse_State) -> bool
 print_command_line_help :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L748)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L755)
 
  Print supported application options and their defaults.
 
@@ -450,7 +560,7 @@ print_command_line_help :: proc() {...}
 print_startup_settings :: proc(settings: ^core.Euclid_Run_Settings) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L855)
 
  Report the resolved application startup settings before opening the window.
 
@@ -462,7 +572,7 @@ print_startup_settings :: proc(settings: ^core.Euclid_Run_Settings) {...}
 print_user_database_help :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L485)
 
 Print the database-selection and preference-persistence options.
 
@@ -474,7 +584,7 @@ Print the database-selection and preference-persistence options.
 print_window_policy_help :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L747)
 
  Print startup-window options and their default policy.
 
@@ -486,9 +596,21 @@ print_window_policy_help :: proc() {...}
 run_application :: proc(log_level: log.Level, process_allocations: ^evidence_allocation.Domain = nil) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L53)
 
 Run the app coordinator from argument parsing through store teardown.
+
+<a id="symbol-odin-odin-src-app-procedure-run-desktop-application"></a>
+
+### `run_desktop_application`
+
+```odin
+run_desktop_application :: proc(settings: ^core.Euclid_Run_Settings, startup: ^view.Session_Startup_Inputs) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L27)
+
+run_desktop_application keeps borrowed launch/store inputs alive until SDL has fully shut down.
 
 <a id="symbol-odin-odin-src-app-procedure-run-resolved-application"></a>
 
@@ -498,7 +620,7 @@ Run the app coordinator from argument parsing through store teardown.
 run_resolved_application :: proc(launch: Launch_Configuration, log_level: log.Level, process_allocations: ^evidence_allocation.Domain) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L64)
 
 Resolve saved settings and explicit overrides before creating the native window.
 
@@ -510,6 +632,33 @@ Resolve saved settings and explicit overrides before creating the native window.
 rune_to_flag :: proc(flag: rune) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/app/launch.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/launch.odin#L543)
 
 Translate one short-option rune to the ordinary flag path for override capture.
+
+## Structs
+
+<a id="symbol-odin-odin-src-app-struct-Desktop-Application"></a>
+
+### `Desktop_Application`
+
+```odin
+Desktop_Application :: struct {window: view.Window_Session, callback_context: runtime.Context, cleanup_result: int, callback_limit: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L12)
+
+Desktop_Application outlives every SDL callback, including events concurrent with AppQuit.
+
+<a id="symbol-odin-odin-src-app-struct-Desktop-Entry"></a>
+
+### `Desktop_Entry`
+
+```odin
+Desktop_Entry :: struct {arguments: [2]cstring, application: ^Desktop_Application}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/app/desktop.odin#L21)
+
+Desktop_Entry owns a valid argv prefix and its private owner handoff through AppInit.
+The callback entry forwards this exact argv address without copying it.

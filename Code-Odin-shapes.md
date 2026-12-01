@@ -2,17 +2,20 @@
 
 # Odin Package `shapes`
 
-Source: [`src/shapes`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes)
+Source: [`src/shapes`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes)
 
 ## Source Files
 
-- [`src/shapes/draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin)
-- [`src/shapes/world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin)
-- [`src/shapes/world_constraints_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin)
-- [`src/shapes/world_constructors.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin)
-- [`src/shapes/world_constructors_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin)
-- [`src/shapes/world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin)
-- [`src/shapes/world_render_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin)
+- [`src/shapes/conic_world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin)
+- [`src/shapes/draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin)
+- [`src/shapes/plane_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin)
+- [`src/shapes/plane_render_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render_test.odin)
+- [`src/shapes/world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin)
+- [`src/shapes/world_constraints_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin)
+- [`src/shapes/world_constructors.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin)
+- [`src/shapes/world_constructors_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin)
+- [`src/shapes/world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin)
+- [`src/shapes/world_render_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin)
 
 ## Procedures
 
@@ -24,7 +27,7 @@ Source: [`src/shapes`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0fe
 build_shape_world_draw_cache :: proc(world: ^shapemodel.Shape_World, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L874)
 
 Build one pointer-free render packet from visible world component membership.
 
@@ -36,7 +39,7 @@ Build one pointer-free render packet from visible world component membership.
 cross2_xy :: proc(a, b, c: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L451)
 
 Compute signed XY cross product of edges AB and AC.
 
@@ -48,7 +51,7 @@ Compute signed XY cross product of edges AB and AC.
 draw_cache_circle_depth_and_flatness :: proc(circle: Shapes_Circle_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L143)
 
 Return representative depth and flatness for one cached circle item.
 
@@ -60,7 +63,7 @@ Return representative depth and flatness for one cached circle item.
 draw_cache_compass_depth_and_flatness :: proc(compass: Shapes_Compass_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L165)
 
 Return representative depth and flatness for one cached compass item.
 
@@ -72,7 +75,7 @@ Return representative depth and flatness for one cached compass item.
 draw_cache_coord_is_flat :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L77)
 
 Return true when one z coordinate should count as on-surface for cache sorting.
 
@@ -84,7 +87,7 @@ Return true when one z coordinate should count as on-surface for cache sorting.
 draw_cache_curve_centroid_and_flatness :: proc(cache: ^shapemodel.Shapes_Draw_Cache, curve: ^Shapes_Curve_Draw) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L117)
 
 Compute one curve centroid and whether all explicated vertices are flat.
 
@@ -96,7 +99,7 @@ Compute one curve centroid and whether all explicated vertices are flat.
 draw_cache_cycloid_tool_depth_and_flatness :: proc(tool: Shapes_Cycloid_Tool_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L184)
 
 Return representative depth and flatness for one literal-line cycloid guide.
 
@@ -108,7 +111,7 @@ Return representative depth and flatness for one literal-line cycloid guide.
 draw_cache_filledcircle_depth_and_flatness :: proc(circle: Shapes_Filled_Circle_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L150)
 
 Return representative depth and flatness for one cached filled-circle item.
 
@@ -120,9 +123,21 @@ Return representative depth and flatness for one cached filled-circle item.
 draw_cache_finalize_curve_vertices_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, first, reserved_count, initialized_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L381)
 
 Commit only the initialized aligned prefix of the most recent curve reservation.
+
+<a id="symbol-odin-odin-src-shapes-procedure-draw-cache-hyperbola-tool-depth-and-flatness"></a>
+
+### `draw_cache_hyperbola_tool_depth_and_flatness`
+
+```odin
+draw_cache_hyperbola_tool_depth_and_flatness :: proc(tool: Shapes_Hyperbola_Tool_Draw) -> (: f32, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L203)
+
+Return representative depth for one paired hyperbola instrument packet.
 
 <a id="symbol-odin-odin-src-shapes-procedure-draw-cache-instrument-depth-and-flatness"></a>
 
@@ -132,7 +147,7 @@ Commit only the initialized aligned prefix of the most recent curve reservation.
 draw_cache_instrument_depth_and_flatness :: proc(item: ^Shapes_Draw_Cache_Item) -> Draw_Cache_Depth_Classification {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L212)
 
 Return representative depth and flatness for one cached instrument item.
 
@@ -144,7 +159,7 @@ Return representative depth and flatness for one cached instrument item.
 draw_cache_item_depth_and_flatness :: proc(cache: ^shapemodel.Shapes_Draw_Cache, item: ^Shapes_Draw_Cache_Item) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L246)
 
 Return representative depth and flatness for one cached low-geometry item.
 
@@ -160,7 +175,7 @@ Notes:
 draw_cache_item_should_precede :: proc(lhs_depth: f32, lhs_flat: bool, rhs_depth: f32, rhs_flat: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L286)
 
 Return true when lhs should be drawn earlier than rhs in the low-cache pass.
 
@@ -176,7 +191,7 @@ Notes:
 draw_cache_line_depth_and_flatness :: proc(line: Shapes_Line_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L135)
 
 Return representative depth and flatness for one cached line item.
 
@@ -188,9 +203,21 @@ Return representative depth and flatness for one cached line item.
 draw_cache_next_item_slot_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache) -> (: ^Shapes_Draw_Cache_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L355)
 
 Reserve the next item slot in one derived packet.
+
+<a id="symbol-odin-odin-src-shapes-procedure-draw-cache-parabola-tool-depth-and-flatness"></a>
+
+### `draw_cache_parabola_tool_depth_and_flatness`
+
+```odin
+draw_cache_parabola_tool_depth_and_flatness :: proc(tool: Shapes_Parabola_Tool_Draw) -> (: f32, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L194)
+
+Return representative depth for one articulated parabola instrument packet.
 
 <a id="symbol-odin-odin-src-shapes-procedure-draw-cache-pen-depth-and-flatness"></a>
 
@@ -200,7 +227,7 @@ Reserve the next item slot in one derived packet.
 draw_cache_pen_depth_and_flatness :: proc(pen: Shapes_Pen_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L157)
 
 Return representative depth and flatness for one cached pen item.
 
@@ -212,7 +239,7 @@ Return representative depth and flatness for one cached pen item.
 draw_cache_point_is_flat :: proc(point: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L82)
 
 Return true when one cached point lies on the drawing surface within epsilon.
 
@@ -224,7 +251,7 @@ Return true when one cached point lies on the drawing surface within epsilon.
 draw_cache_polygon_centroid_and_flatness :: proc(cache: ^shapemodel.Shapes_Draw_Cache, poly: ^Shapes_Polygon_Draw) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L92)
 
 Compute one polygon centroid and whether all cached polygon vertices are flat.
 
@@ -236,7 +263,7 @@ Compute one polygon centroid and whether all cached polygon vertices are flat.
 draw_cache_reserve_curve_vertices_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L368)
 
 Reserve one contiguous aligned frame-local curve point and kind span.
 
@@ -248,7 +275,7 @@ Reserve one contiguous aligned frame-local curve point and kind span.
 draw_cache_reserve_polygon_triangles_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L415)
 
 Reserve a contiguous polygon triangle range in one derived packet.
 
@@ -260,7 +287,7 @@ Reserve a contiguous polygon triangle range in one derived packet.
 draw_cache_reserve_polygon_vertices_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L397)
 
 Reserve a contiguous polygon vertex range in one derived packet.
 
@@ -272,7 +299,7 @@ Reserve a contiguous polygon vertex range in one derived packet.
 draw_cache_reset_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L61)
 
 Reset one derived packet before rebuilding it from any canonical source.
 
@@ -284,7 +311,7 @@ Reset one derived packet before rebuilding it from any canonical source.
 draw_cache_rollback_curve_vertices_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, first, initialized_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L390)
 
 Release the most recent initialized point and kind span after packet failure.
 
@@ -296,7 +323,7 @@ Release the most recent initialized point and kind span after packet failure.
 draw_cache_trochoid_tool_depth_and_flatness :: proc(tool: Shapes_Trochoid_Tool_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L175)
 
 Return representative depth and flatness for one planar trochoid guide.
 
@@ -308,7 +335,7 @@ Return representative depth and flatness for one planar trochoid guide.
 draw_cache_visual_depth :: proc(point: Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L87)
 
 Compute one visual depth scalar matching the isometric layering heuristic.
 
@@ -320,7 +347,7 @@ Compute one visual depth scalar matching the isometric layering heuristic.
 emit_polygon_fallback_fan :: proc(triangulation: Polygon_Triangulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L562)
 
 Emit fallback fan triangulation for degenerate/non-ear-clippable polygons.
 
@@ -332,7 +359,7 @@ Emit fallback fan triangulation for degenerate/non-ear-clippable polygons.
 emit_polygon_last_ring_triangle :: proc(triangulation: Polygon_Triangulation, node: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L538)
 
 Emit the final triangle from the remaining active 3-node ring.
 
@@ -344,7 +371,7 @@ Emit the final triangle from the remaining active 3-node ring.
 emit_polygon_triangle :: proc(triangulation: Polygon_Triangulation, a, b, c: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L471)
 
 Append one triangle into the cached polygon triangle index pool.
 
@@ -356,7 +383,7 @@ Append one triangle into the cached polygon triangle index pool.
 finalize_polygon_triangle_reservation_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, first_triangle: int, triangle_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L711)
 
 Shrink one packet triangle reservation to its emitted count.
 
@@ -368,7 +395,7 @@ Shrink one packet triangle reservation to its emitted count.
 init_polygon_ring_nodes :: proc(ring: []Shapes_Polygon_Ring_Node, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L486)
 
 Initialize an active doubly-linked ring over count polygon vertices.
 
@@ -380,9 +407,45 @@ Initialize an active doubly-linked ring over count polygon vertices.
 is_polygon_ear_node :: proc(triangulation: Polygon_Triangulation, node, prev, next: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L506)
 
 Return true when node is a valid ear candidate under current winding.
+
+<a id="symbol-odin-odin-src-shapes-procedure-plane-render-analytic-geometry-is-rigid-equivariant"></a>
+
+### `plane_render_analytic_geometry_is_rigid_equivariant`
+
+```odin
+plane_render_analytic_geometry_is_rigid_equivariant :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render_test.odin#L65)
+
+Verify all cached analytic samples commute with an off-origin world rigid motion.
+
+<a id="symbol-odin-odin-src-shapes-procedure-plane-render-orientation-interpolation-and-endpoint-basis"></a>
+
+### `plane_render_orientation_interpolation_and_endpoint_basis`
+
+```odin
+plane_render_orientation_interpolation_and_endpoint_basis :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render_test.odin#L104)
+
+Verify identity initialization and sign-equivalent interpolation survive fixed steps.
+
+<a id="symbol-odin-odin-src-shapes-procedure-plane-test-populate"></a>
+
+### `plane_test_populate`
+
+```odin
+plane_test_populate :: proc(t: ^testing.T, world: ^shapemodel.Shape_World) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render_test.odin#L9)
+
+Populate each analytic evaluator and filled region with a visible complete frontier.
 
 <a id="symbol-odin-odin-src-shapes-procedure-point-in-triangle-xy"></a>
 
@@ -392,7 +455,7 @@ Return true when node is a valid ear candidate under current winding.
 point_in_triangle_xy :: proc(p, a, b, c: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L460)
 
 Test whether p lies inside or on the boundary of triangle ABC in XY.
 
@@ -404,7 +467,7 @@ Test whether p lies inside or on the boundary of triangle ABC in XY.
 polygon_signed_area_xy :: proc(vertices: []Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L433)
 
 Compute signed polygon area on the XY plane.
 
@@ -416,7 +479,7 @@ Compute signed polygon area on the XY plane.
 reserve_polygon_cache_ranges_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, vertex_count: int) -> Polygon_Cache_Range_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L674)
 
 Reserve all packet ranges required by one polygon.
 
@@ -428,7 +491,7 @@ Reserve all packet ranges required by one polygon.
 rollback_polygon_cache_ranges_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, vertex_count: int, reserved_triangle_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L701)
 
 Roll back one failed polygon reservation in a derived packet.
 
@@ -440,7 +503,7 @@ Roll back one failed polygon reservation in a derived packet.
 rotate_around_axis :: proc(vec, axis: Vector3, angle: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L72)
 
 Rotate one vector around an axis using Rodrigues' formula.
 
@@ -452,7 +515,7 @@ Rotate one vector around an axis using Rodrigues' formula.
 shape_world_draw_label_source :: proc(world: ^shapemodel.Shape_World, draw: Shapes_Label_Draw) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L223)
 
 Resolve one world label packet item while its joined canonical generation is live.
 
@@ -464,9 +527,33 @@ Resolve one world label packet item while its joined canonical generation is liv
 shape_world_lerped_position :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L151)
 
 Resolve one live transform and interpolate its previous and current positions.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-conic-tool-values"></a>
+
+### `shape_world_update_previous_conic_tool_values`
+
+```odin
+shape_world_update_previous_conic_tool_values :: proc(world: ^shapemodel.Shape_World) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L30)
+
+Snapshot instrument parameters together so interpolation recomputes coherent joints.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-conic-values"></a>
+
+### `shape_world_update_previous_conic_values`
+
+```odin
+shape_world_update_previous_conic_values :: proc(world: ^shapemodel.Shape_World) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L9)
+
+Snapshot analytic curve parameters at the fixed-step boundary before mutation.
 
 <a id="symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-cycloid-values"></a>
 
@@ -476,9 +563,21 @@ Resolve one live transform and interpolate its previous and current positions.
 shape_world_update_previous_cycloid_values :: proc(world: ^shapemodel.Shape_World) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L83)
 
 Snapshot Cycloid scalar state before the next fixed-step mutation.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-trochoid-values"></a>
+
+### `shape_world_update_previous_trochoid_values`
+
+```odin
+shape_world_update_previous_trochoid_values :: proc(world: ^shapemodel.Shape_World) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L128)
+
+Snapshot trochoid curves and their construction guides at the same fixed-step boundary.
 
 <a id="symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-values"></a>
 
@@ -488,9 +587,57 @@ Snapshot Cycloid scalar state before the next fixed-step mutation.
 shape_world_update_previous_values :: proc(world: ^shapemodel.Shape_World) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L104)
 
 Snapshot every interpolated shape value before the next fixed-step mutation.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-hyperbola-branch-selection-is-bounded"></a>
+
+### `shapes_test_hyperbola_branch_selection_is_bounded`
+
+```odin
+shapes_test_hyperbola_branch_selection_is_bounded :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L640)
+
+Verify selection is construction metadata and never requires another host.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-hyperbola-uses-one-remaining-host"></a>
+
+### `shapes_test_hyperbola_uses_one_remaining_host`
+
+```odin
+shapes_test_hyperbola_uses_one_remaining_host :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L609)
+
+Verify one hyperbola fits in the final host slot and exhaustion is transactional.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-conic-constructors-reject-invalid-geometry-transactionally"></a>
+
+### `shapes_test_world_conic_constructors_reject_invalid_geometry_transactionally`
+
+```odin
+shapes_test_world_conic_constructors_reject_invalid_geometry_transactionally :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L675)
+
+Verify invalid conic constructors reject input before publishing world components.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-conic-tools-survive-animation-rewind"></a>
+
+### `shapes_test_world_conic_tools_survive_animation_rewind`
+
+```odin
+shapes_test_world_conic_tools_survive_animation_rewind :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L559)
+
+Verify permanent conic tools survive animation-suffix rewind with stable handles.
 
 <a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-constructor-capacity-failure-is-transactional"></a>
 
@@ -500,7 +647,7 @@ Snapshot every interpolated shape value before the next fixed-step mutation.
 shapes_test_world_constructor_capacity_failure_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L463)
 
 Verify capacity rejection occurs before any world frontier changes.
 
@@ -512,7 +659,7 @@ Verify capacity rejection occurs before any world frontier changes.
 shapes_test_world_creates_arc_variants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L123)
 
 Verify outlined and filled arcs retain one direct signed-sweep component each.
 
@@ -524,7 +671,7 @@ Verify outlined and filled arcs retain one direct signed-sweep component each.
 shapes_test_world_creates_circle_region_variants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L162)
 
 Verify Lens and directional Lune constructors publish one shared region topology.
 
@@ -536,7 +683,7 @@ Verify Lens and directional Lune constructors publish one shared region topology
 shapes_test_world_creates_compass_with_direct_constraints :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L509)
 
 Verify compass construction names each limb and pivot without child offsets.
 
@@ -548,7 +695,7 @@ Verify compass construction names each limb and pivot without child offsets.
 shapes_test_world_creates_cycloid_and_guide :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L268)
 
 Verify cycloid curve and guide retain independent literal endpoint identities.
 
@@ -560,7 +707,7 @@ Verify cycloid curve and guide retain independent literal endpoint identities.
 shapes_test_world_creates_pen_with_direct_constraints :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L483)
 
 Verify pen construction publishes direct geometry and its five ordered constraints.
 
@@ -572,7 +719,7 @@ Verify pen construction publishes direct geometry and its five ordered constrain
 shapes_test_world_creates_point_and_line_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L19)
 
 Verify point and line constructors publish only their meaningful components.
 
@@ -584,7 +731,7 @@ Verify point and line constructors publish only their meaningful components.
 shapes_test_world_creates_triangle_and_square :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L358)
 
 Verify triangle and square conveniences publish the expected polygon spans.
 
@@ -596,7 +743,7 @@ Verify triangle and square conveniences publish the expected polygon spans.
 shapes_test_world_creates_trochoid_and_guide :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L207)
 
 Verify trochoid curve and guide constructors publish independent analytic hosts.
 
@@ -608,7 +755,7 @@ Verify trochoid curve and guide constructors publish independent analytic hosts.
 shapes_test_world_creates_unicode_label :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L377)
 
 Verify label creation publishes bytes and components as one successful operation.
 
@@ -620,7 +767,7 @@ Verify label creation publishes bytes and components as one successful operation
 shapes_test_world_label_capacity_failure_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L397)
 
 Verify label pool exhaustion rejects before publishing any entity or component.
 
@@ -632,7 +779,7 @@ Verify label pool exhaustion rejects before publishing any entity or component.
 shapes_test_world_polygon_conveniences_preserve_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L333)
 
 Verify polygon conveniences preserve authored vertex order in the reference pool.
 
@@ -644,7 +791,7 @@ Verify polygon conveniences preserve authored vertex order in the reference pool
 shapes_test_world_rejects_invalid_cycloid_transactionally :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L310)
 
 Verify invalid rail travel leaves every world frontier unchanged.
 
@@ -656,7 +803,7 @@ Verify invalid rail travel leaves every world frontier unchanged.
 shapes_test_world_rejects_invalid_trochoid_transactionally :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L245)
 
 Verify invalid trochoid construction leaves every world frontier unchanged.
 
@@ -668,9 +815,33 @@ Verify invalid trochoid construction leaves every world frontier unchanged.
 shapes_test_world_rejects_nonproper_circle_region :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L190)
 
 Verify unsupported circle topology is rejected without partial publication.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-removes-owned-arc-suffix-transactionally"></a>
+
+### `shapes_test_world_removes_owned_arc_suffix_transactionally`
+
+```odin
+shapes_test_world_removes_owned_arc_suffix_transactionally :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L75)
+
+Retire a circle arc only when its entity and every owned component are the suffix.
+
+<a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-removes-owned-line-suffix-transactionally"></a>
+
+### `shapes_test_world_removes_owned_line_suffix_transactionally`
+
+```odin
+shapes_test_world_removes_owned_line_suffix_transactionally :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L41)
+
+Retire a line group only when its host and endpoint transforms are the world suffix.
 
 <a id="symbol-odin-odin-src-shapes-procedure-shapes-test-world-rewinds-polygon-and-label-storage"></a>
 
@@ -680,7 +851,7 @@ Verify unsupported circle topology is rejected without partial publication.
 shapes_test_world_rewinds_polygon_and_label_storage :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L420)
 
 Verify animation retirement rewinds topology and label source with their components.
 
@@ -692,7 +863,7 @@ Verify animation retirement rewinds topology and label source with their compone
 shapes_test_world_tool_constraint_capacity_failure_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L536)
 
 Verify complete tool capacity is checked before any world frontier advances.
 
@@ -704,7 +875,7 @@ Verify complete tool capacity is checked before any world frontier advances.
 sort_draw_cache_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L311)
 
 Stable-sort one derived packet by representative visual depth.
 
@@ -721,9 +892,21 @@ Notes:
 triangulate_polygon_ear_clip_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, base_vertex: int, vertices: []Vector3, triangle_start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L614)
 
 Triangulate one polygon into cache-owned workspace and triangle storage.
+
+<a id="symbol-odin-odin-src-shapes-procedure-triangulate-polygon-ear-clip-xy-storage"></a>
+
+### `triangulate_polygon_ear_clip_xy_storage`
+
+```odin
+triangulate_polygon_ear_clip_xy_storage :: proc(cache: ^shapemodel.Shapes_Draw_Cache, base_vertex: int, vertices: []Vector3, triangle_start: int) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L643)
+
+Triangulate a plane-projected ring while retaining original world-vertex indices.
 
 <a id="symbol-odin-odin-src-shapes-procedure-triangulate-polygon-ear-loop"></a>
 
@@ -733,7 +916,7 @@ Triangulate one polygon into cache-owned workspace and triangle storage.
 triangulate_polygon_ear_loop :: proc(triangulation: Polygon_Triangulation) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L575)
 
 Run the main ear-removal loop and return remaining active ring node count.
 
@@ -745,7 +928,7 @@ Run the main ear-removal loop and return remaining active ring node count.
 world_angle_constraint_error :: proc(world: ^shapemodel.Shape_World, kind: shapemodel.Shape_Constraint_Kind, payload: shapemodel.Shape_Angle_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L371)
 
 Compute error outside one direct minimum or maximum angle bound.
 
@@ -757,7 +940,7 @@ Compute error outside one direct minimum or maximum angle bound.
 world_angle_constraint_limbs :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Angle_Constraint) -> (: World_Angle_Constraint_Limbs, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L349)
 
 Resolve pivot-relative vectors and included angle for one direct angle payload.
 
@@ -769,7 +952,7 @@ Resolve pivot-relative vectors and included angle for one direct angle payload.
 world_append_compass_constraints :: proc(world: ^shapemodel.Shape_World, joint1, pivot, joint2: shapemodel.Shape_Entity, limb_length: f32) -> [8]u16 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L1000)
 
 Append the eight direct-target constraints owned by one preflighted compass.
 
@@ -781,7 +964,7 @@ Append the eight direct-target constraints owned by one preflighted compass.
 world_append_pen_constraints :: proc(world: ^shapemodel.Shape_World, joint1, joint2: shapemodel.Shape_Entity, length: f32) -> [5]u16 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L922)
 
 Append the five direct-target constraints owned by one preflighted pen.
 
@@ -793,7 +976,7 @@ Append the five direct-target constraints owned by one preflighted pen.
 world_apply_all_constraints :: proc(world: ^shapemodel.Shape_World) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L266)
 
 Apply every active constraint in stable forward insertion order.
 
@@ -805,7 +988,7 @@ Apply every active constraint in stable forward insertion order.
 world_apply_all_constraints_reverse :: proc(world: ^shapemodel.Shape_World) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L276)
 
 Apply every active constraint in stable reverse insertion order.
 
@@ -817,7 +1000,7 @@ Apply every active constraint in stable reverse insertion order.
 world_apply_all_constraints_to_error :: proc(world: ^shapemodel.Shape_World, allowed_error: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L286)
 
 Alternate solve passes until convergence or the fixed frame-work budget.
 
@@ -829,7 +1012,7 @@ Alternate solve passes until convergence or the fixed frame-work budget.
 world_apply_angle_constraint :: proc(world: ^shapemodel.Shape_World, kind: shapemodel.Shape_Constraint_Kind, payload: shapemodel.Shape_Angle_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L475)
 
 Apply one direct angle correction according to its movement policy.
 
@@ -841,7 +1024,7 @@ Apply one direct angle correction according to its movement policy.
 world_apply_center_pivot_constraint :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Center_Pivot_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L501)
 
 Apply planar centering or the upper equal-limb hinge to one pivot target.
 
@@ -853,7 +1036,7 @@ Apply planar centering or the upper equal-limb hinge to one pivot target.
 world_apply_constraint :: proc(world: ^shapemodel.Shape_World, constraint: ^shapemodel.Shape_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L242)
 
 Apply one direct-target constraint after revalidating all required transforms.
 
@@ -865,7 +1048,7 @@ Apply one direct-target constraint after revalidating all required transforms.
 world_apply_distance_constraint :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Distance_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L452)
 
 Apply one direct distance correction according to its movement policy.
 
@@ -877,7 +1060,7 @@ Apply one direct distance correction according to its movement policy.
 world_apply_floor_constraint :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Floor_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L419)
 
 Apply one floor response to its direct transform target.
 
@@ -889,7 +1072,7 @@ Apply one floor response to its direct transform target.
 world_apply_snap_point_constraint :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Snap_Point_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L442)
 
 Apply one fixed-position snap to its direct transform target.
 
@@ -901,9 +1084,21 @@ Apply one fixed-position snap to its direct transform target.
 world_apply_snap_to_floor_constraint :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Snap_To_Floor_Constraint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L431)
 
 Apply one floor snap outside its allowed tolerance.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-append-hyperbola-branch"></a>
+
+### `world_cache_append_hyperbola_branch`
+
+```odin
+world_cache_append_hyperbola_branch :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, lerped: World_Lerped_Hyperbola, branch: i32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L143)
+
+Append one derived branch packet; the caller owns two-branch rollback.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-cache-commit-circle-region"></a>
 
@@ -913,9 +1108,21 @@ Apply one floor snap outside its allowed tolerance.
 world_cache_commit_circle_region :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, region: World_Lerped_Circle_Region, reservation: Polygon_Cache_Range_Reservation, triangle_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L383)
 
 Finalize one circle-region packet after its boundary has been triangulated.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-commit-curve"></a>
+
+### `world_cache_commit_curve`
+
+```odin
+world_cache_commit_curve :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, first, capacity: int, result: curve.Curve_Explication_Result) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L501)
+
+Finalize reserved curve storage and publish its packet, rolling back rejected output.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-cache-polygon-vertices"></a>
 
@@ -925,9 +1132,21 @@ Finalize one circle-region packet after its boundary has been triangulated.
 world_cache_polygon_vertices :: proc(world: ^shapemodel.Shape_World, entities: []shapemodel.Shape_Entity, alpha: f32, vertices: []Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L696)
 
 Resolve ordered polygon entities into one reserved packet vertex span.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-analytic-curve"></a>
+
+### `world_cache_push_analytic_curve`
+
+```odin
+world_cache_push_analytic_curve :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Geometry, alpha: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L822)
+
+Prepare analytic curve packets while preserving each family's frontier policy.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-arc"></a>
 
@@ -937,7 +1156,7 @@ Resolve ordered polygon entities into one reserved packet vertex span.
 world_cache_push_arc :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Arc_Geometry, kind: shapemodel.Shape_Geometry_Kind, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L290)
 
 Push one visible outlined or filled arc into the world packet.
 
@@ -949,7 +1168,7 @@ Push one visible outlined or filled arc into the world packet.
 world_cache_push_circle_region :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Circle_Region_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L405)
 
 Push one analytic circle region through shared polygon packet triangulation.
 
@@ -961,7 +1180,7 @@ Push one analytic circle region through shared polygon packet triangulation.
 world_cache_push_compass :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Compass_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L773)
 
 Push one visible compass using its three direct joint references.
 
@@ -973,7 +1192,7 @@ Push one visible compass using its three direct joint references.
 world_cache_push_cycloid :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Cycloid_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L610)
 
 Push one visible cycloid as a bounded frame-local curve packet.
 
@@ -985,7 +1204,7 @@ Push one visible cycloid as a bounded frame-local curve packet.
 world_cache_push_cycloid_tool :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Cycloid_Tool_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L669)
 
 Push the permanent cycloid guide as one resolved high-layer tool packet.
 
@@ -997,9 +1216,33 @@ Push the permanent cycloid guide as one resolved high-layer tool packet.
 world_cache_push_geometry :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L845)
 
 Dispatch one visible direct geometry payload into the existing draw union.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-hyperbola"></a>
+
+### `world_cache_push_hyperbola`
+
+```odin
+world_cache_push_hyperbola :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L177)
+
+Publish all selected strokes from one host, or roll back the whole preparation.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-hyperbola-tool"></a>
+
+### `world_cache_push_hyperbola_tool`
+
+```odin
+world_cache_push_hyperbola_tool :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L296)
+
+Cache the asymptote X, pivot rail, minimum-radius ticks, and paired carriages.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-instrument"></a>
 
@@ -1009,7 +1252,7 @@ Dispatch one visible direct geometry payload into the existing draw union.
 world_cache_push_instrument :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Geometry, alpha: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L730)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L795)
 
 Push one visible instrument geometry and report whether it was handled.
 
@@ -1021,7 +1264,7 @@ Push one visible instrument geometry and report whether it was handled.
 world_cache_push_label :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, label: shapemodel.Shape_Label, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L200)
 
 Push one visible label with immutable canonical source metadata.
 
@@ -1033,9 +1276,33 @@ Push one visible label with immutable canonical source metadata.
 world_cache_push_line :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Line_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L254)
 
 Push one visible line after resolving both direct endpoint transforms.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-parabola"></a>
+
+### `world_cache_push_parabola`
+
+```odin
+world_cache_push_parabola :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L104)
+
+Cache one parabola as an open bounded curve with an exact frontier vertex.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-parabola-tool"></a>
+
+### `world_cache_push_parabola_tool`
+
+```odin
+world_cache_push_parabola_tool :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L227)
+
+Cache the parabola's directrix rail, diamond, single guide, and tracing nib.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-cache-push-pen"></a>
 
@@ -1045,7 +1312,7 @@ Push one visible line after resolving both direct endpoint transforms.
 world_cache_push_pen :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Pen_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L752)
 
 Push one visible pen using its direct joint references.
 
@@ -1057,7 +1324,7 @@ Push one visible pen using its direct joint references.
 world_cache_push_point :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L239)
 
 Push one visible transform-backed point into the world packet.
 
@@ -1069,7 +1336,7 @@ Push one visible transform-backed point into the world packet.
 world_cache_push_polygon :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, geometry: shapemodel.Shape_Polygon_Geometry, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L650)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L715)
 
 Push one visible polygon through the shared packet ear-clipping workspace.
 
@@ -1081,7 +1348,7 @@ Push one visible polygon through the shared packet ear-clipping workspace.
 world_cache_push_trochoid :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L476)
 
 Push one visible trochoid as a bounded frame-local curve packet.
 
@@ -1093,7 +1360,7 @@ Push one visible trochoid as a bounded frame-local curve packet.
 world_cache_push_trochoid_tool :: proc(world: ^shapemodel.Shape_World, source: World_Draw_Source, alpha: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L552)
 
 Push the permanent guide as one resolved high-layer tool packet.
 
@@ -1105,7 +1372,7 @@ Push the permanent guide as one resolved high-layer tool packet.
 world_center_pivot_constraint_error :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Center_Pivot_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L404)
 
 Compute pivot displacement from its direct center-pivot target.
 
@@ -1117,7 +1384,7 @@ Compute pivot displacement from its direct center-pivot target.
 world_center_pivot_target :: proc(first, pivot, second: Vector3, limb_length: f32) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L389)
 
 Compute the target for planar centering or an upper equal-limb compass hinge.
 
@@ -1129,7 +1396,7 @@ Compute the target for planar centering or an upper equal-limb compass hinge.
 world_circle_region_input_is_valid :: proc(input: Circle_Region_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L377)
 
 Return whether two coplanar circles have exactly two distinct intersections.
 
@@ -1141,7 +1408,7 @@ Return whether two coplanar circles have exactly two distinct intersections.
 world_constraint_error :: proc(world: ^shapemodel.Shape_World, constraint: ^shapemodel.Shape_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L202)
 
 Compute one direct-target constraint's current scalar error.
 
@@ -1153,7 +1420,7 @@ Compute one direct-target constraint's current scalar error.
 world_constraint_test_distance_parity_case :: proc(t: ^testing.T, movement: shapemodel.Shape_Constraint_Movement_Policy, expected_first, expected_second: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L29)
 
 Verify one world distance correction against its expected endpoint positions.
 
@@ -1165,7 +1432,7 @@ Verify one world distance correction against its expected endpoint positions.
 world_constraint_test_point :: proc(world: ^shapemodel.Shape_World, position: Vector3) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L10)
 
 Create one transform-bearing world point for constraint tests.
 
@@ -1177,7 +1444,7 @@ Create one transform-bearing world point for constraint tests.
 world_constraint_test_position :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L19)
 
 Resolve one tested transform position after checked world construction.
 
@@ -1189,7 +1456,7 @@ Resolve one tested transform position after checked world construction.
 world_constraint_transform :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> (: ^shapemodel.Shape_Transform, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L192)
 
 Resolve one mutable transform only after entity generation and membership checks.
 
@@ -1201,7 +1468,7 @@ Resolve one mutable transform only after entity generation and membership checks
 world_constraints_compass_locks_keep_hinge_above_floor :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L197)
 
 Verify locked compass tips converge to a hinge above the drawing plane.
 
@@ -1213,7 +1480,7 @@ Verify locked compass tips converge to a hinge above the drawing plane.
 world_constraints_distance_solver_matches_legacy :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L55)
 
 Verify explicit movement policies produce deterministic distance correction.
 
@@ -1225,7 +1492,7 @@ Verify explicit movement policies produce deterministic distance correction.
 world_constraints_nonconvergent_solve_is_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L173)
 
 Verify contradictory constraints exhaust bounded work instead of blocking a frame.
 
@@ -1237,7 +1504,7 @@ Verify contradictory constraints exhaust bounded work instead of blocking a fram
 world_constraints_preserve_forward_and_reverse_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L125)
 
 Verify stable insertion order is preserved in both traversal directions.
 
@@ -1249,7 +1516,7 @@ Verify stable insertion order is preserved in both traversal directions.
 world_constraints_reject_invalid_targets_without_append :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L63)
 
 Verify constraint creation rejects stale and non-transform targets transactionally.
 
@@ -1261,7 +1528,7 @@ Verify constraint creation rejects stale and non-transform targets transactional
 world_constraints_reject_non_angle_kind_for_angle_payload :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L237)
 
 Verify only angle kinds can consume the statically three-target angle input.
 
@@ -1273,7 +1540,7 @@ Verify only angle kinds can consume the statically three-target angle input.
 world_constraints_rewind_to_baseline_frontier :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L257)
 
 Verify animation rewind restores the frozen ordered constraint prefix.
 
@@ -1285,7 +1552,7 @@ Verify animation rewind restores the frozen ordered constraint prefix.
 world_constraints_solve_to_allowed_error :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L152)
 
 Verify alternating solve passes converge a direct floor snap to zero error.
 
@@ -1297,7 +1564,7 @@ Verify alternating solve passes converge a direct floor snap to zero error.
 world_constraints_stale_target_is_safe_at_solve_time :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints_test.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints_test.odin#L95)
 
 Verify a retained constraint value cannot mutate a reused target slot.
 
@@ -1309,7 +1576,7 @@ Verify a retained constraint value cannot mutate a reused target slot.
 world_create_angle_constraint :: proc(world: ^shapemodel.Shape_World, kind: shapemodel.Shape_Constraint_Kind, input: World_Angle_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L153)
 
 Append one angle-bound constraint with direct limb and pivot targets.
 
@@ -1321,7 +1588,7 @@ Append one angle-bound constraint with direct limb and pivot targets.
 world_create_arc :: proc(world: ^shapemodel.Shape_World, input: Arc_Input) -> (: shapemodel.Shape_Arc_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L363)
 
 Create one outlined arc with direct transform references.
 
@@ -1333,7 +1600,7 @@ Create one outlined arc with direct transform references.
 world_create_arc_kind :: proc(world: ^shapemodel.Shape_World, input: Arc_Input, kind: shapemodel.Shape_Geometry_Kind) -> (: shapemodel.Shape_Arc_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L320)
 
 Create one arc variant whose host transform is its center.
 
@@ -1345,7 +1612,7 @@ Create one arc variant whose host transform is its center.
 world_create_center_pivot_constraint :: proc(world: ^shapemodel.Shape_World, input: World_Center_Pivot_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L175)
 
 Append one center-pivot constraint with three direct transform targets.
 
@@ -1357,7 +1624,7 @@ Append one center-pivot constraint with three direct transform targets.
 world_create_circle_region :: proc(world: ^shapemodel.Shape_World, input: Circle_Region_Input) -> (: shapemodel.Shape_Circle_Region_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L398)
 
 Create one analytic two-circle filled region after complete capacity preflight.
 
@@ -1369,7 +1636,7 @@ Create one analytic two-circle filled region after complete capacity preflight.
 world_create_compass :: proc(world: ^shapemodel.Shape_World, input: World_Compass_Input) -> (: shapemodel.Shape_Compass_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L1045)
 
 Create one compass whose geometry and constraints name all joints directly.
 
@@ -1381,7 +1648,7 @@ Create one compass whose geometry and constraints name all joints directly.
 world_create_constraint :: proc(world: ^shapemodel.Shape_World, constraint: shapemodel.Shape_Constraint) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L80)
 
 Append one generic direct-target constraint after complete validation.
 
@@ -1393,7 +1660,7 @@ Append one generic direct-target constraint after complete validation.
 world_create_cycloid :: proc(world: ^shapemodel.Shape_World, input: Cycloid_Input) -> (: shapemodel.Shape_Cycloid_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L547)
 
 Create one cycloid host with two authoritative endpoint transforms.
 
@@ -1405,7 +1672,7 @@ Create one cycloid host with two authoritative endpoint transforms.
 world_create_cycloid_tool :: proc(world: ^shapemodel.Shape_World, input: Cycloid_Tool_Input) -> (: shapemodel.Shape_Cycloid_Tool_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L762)
 
 Create the permanent cycloid guide with its own endpoint transforms.
 
@@ -1417,7 +1684,7 @@ Create the permanent cycloid guide with its own endpoint transforms.
 world_create_distance_constraint :: proc(world: ^shapemodel.Shape_World, input: World_Distance_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L136)
 
 Append one distance constraint with direct endpoint targets.
 
@@ -1429,7 +1696,7 @@ Append one distance constraint with direct endpoint targets.
 world_create_filled_arc :: proc(world: ^shapemodel.Shape_World, input: Arc_Input) -> (: shapemodel.Shape_Arc_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L370)
 
 Create one filled arc with direct transform references.
 
@@ -1441,9 +1708,33 @@ Create one filled arc with direct transform references.
 world_create_floor_constraint :: proc(world: ^shapemodel.Shape_World, input: World_Floor_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L89)
 
 Append one floor constraint with a direct transform target.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-create-hyperbola"></a>
+
+### `world_create_hyperbola`
+
+```odin
+world_create_hyperbola :: proc(world: ^shapemodel.Shape_World, input: Hyperbola_Input) -> (: shapemodel.Shape_Entity, : shapemodel.Shape_World_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L639)
+
+Create one host owning both disconnected branches of an analytic hyperbola.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-create-hyperbola-tool"></a>
+
+### `world_create_hyperbola_tool`
+
+```odin
+world_create_hyperbola_tool :: proc(world: ^shapemodel.Shape_World, input: Hyperbola_Tool_Input) -> (: shapemodel.Shape_Entity, : shapemodel.Shape_World_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L719)
+
+Create the fixed-lifetime native hyperbola instrument before baseline freeze.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-create-label"></a>
 
@@ -1453,7 +1744,7 @@ Append one floor constraint with a direct transform target.
 world_create_label :: proc(world: ^shapemodel.Shape_World, input: World_Label_Input) -> (: shapemodel.Shape_Label_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L234)
 
 Create one immutable single-line label after validating and preflighting its source.
 
@@ -1465,7 +1756,7 @@ Create one immutable single-line label after validating and preflighting its sou
 world_create_lens :: proc(world: ^shapemodel.Shape_World, input: Circle_Region_Input) -> (: shapemodel.Shape_Circle_Region_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L439)
 
 Create the intersection of two properly overlapping circles.
 
@@ -1477,7 +1768,7 @@ Create the intersection of two properly overlapping circles.
 world_create_line :: proc(world: ^shapemodel.Shape_World, first_position, second_position: Vector3, style: Shape_Style) -> (: shapemodel.Shape_Line_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L285)
 
 Create one line host with direct endpoint references.
 
@@ -1489,9 +1780,33 @@ Create one line host with direct endpoint references.
 world_create_lune :: proc(world: ^shapemodel.Shape_World, input: Circle_Region_Input) -> (: shapemodel.Shape_Circle_Region_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L449)
 
 Create the directional difference of the first circle minus the second.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-create-parabola"></a>
+
+### `world_create_parabola`
+
+```odin
+world_create_parabola :: proc(world: ^shapemodel.Shape_World, input: Parabola_Input) -> (: shapemodel.Shape_Entity, : shapemodel.Shape_World_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L602)
+
+Create one independently rendered analytic parabola entity.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-create-parabola-tool"></a>
+
+### `world_create_parabola_tool`
+
+```odin
+world_create_parabola_tool :: proc(world: ^shapemodel.Shape_World, input: Parabola_Tool_Input) -> (: shapemodel.Shape_Entity, : shapemodel.Shape_World_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L679)
+
+Create the fixed-lifetime native parabola instrument before baseline freeze.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-create-pen"></a>
 
@@ -1501,7 +1816,7 @@ Create the directional difference of the first circle minus the second.
 world_create_pen :: proc(world: ^shapemodel.Shape_World, input: World_Pen_Input) -> (: shapemodel.Shape_Pen_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L577)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L954)
 
 Create one pen whose geometry and constraints name both joints directly.
 
@@ -1513,7 +1828,7 @@ Create one pen whose geometry and constraints name both joints directly.
 world_create_pentagon :: proc(world: ^shapemodel.Shape_World, positions: [5]Vector3, style: Shape_Style) -> (: shapemodel.Shape_Pentagon_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L903)
 
 Create one pentagon as a typed five-vertex polygon convenience.
 
@@ -1525,7 +1840,7 @@ Create one pentagon as a typed five-vertex polygon convenience.
 world_create_point :: proc(world: ^shapemodel.Shape_World, position: Vector3, style: Shape_Style) -> (: shapemodel.Shape_Point_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L209)
 
 Create one standalone drawable point with no topology.
 
@@ -1537,7 +1852,7 @@ Create one standalone drawable point with no topology.
 world_create_polygon_into :: proc(world: ^shapemodel.Shape_World, positions: []Vector3, style: Shape_Style, vertices: []shapemodel.Shape_Entity) -> (: shapemodel.Shape_Polygon_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L827)
 
 Create one polygon and return its ordered vertex entities in caller storage.
 
@@ -1549,7 +1864,7 @@ Create one polygon and return its ordered vertex entities in caller storage.
 world_create_snap_point_constraint :: proc(world: ^shapemodel.Shape_World, input: World_Snap_Point_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L121)
 
 Append one snap-point constraint with a direct transform target.
 
@@ -1561,7 +1876,7 @@ Append one snap-point constraint with a direct transform target.
 world_create_snap_to_floor_constraint :: proc(world: ^shapemodel.Shape_World, input: World_Snap_To_Floor_Constraint_Input) -> (: u16, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L105)
 
 Append one snap-to-floor constraint with a direct transform target.
 
@@ -1573,7 +1888,7 @@ Append one snap-to-floor constraint with a direct transform target.
 world_create_square :: proc(world: ^shapemodel.Shape_World, positions: [4]Vector3, style: Shape_Style) -> (: shapemodel.Shape_Square_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L525)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L884)
 
 Create one square as a typed four-vertex polygon convenience.
 
@@ -1585,7 +1900,7 @@ Create one square as a typed four-vertex polygon convenience.
 world_create_triangle :: proc(world: ^shapemodel.Shape_World, positions: [3]Vector3, style: Shape_Style) -> (: shapemodel.Shape_Triangle_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L863)
 
 Create one triangle as a typed three-vertex polygon convenience.
 
@@ -1597,7 +1912,7 @@ Create one triangle as a typed three-vertex polygon convenience.
 world_create_trochoid :: proc(world: ^shapemodel.Shape_World, input: Trochoid_Input) -> (: shapemodel.Shape_Trochoid_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L459)
 
 Create one outlined trochoid whose host transform is its fixed center.
 
@@ -1609,7 +1924,7 @@ Create one outlined trochoid whose host transform is its fixed center.
 world_create_trochoid_tool :: proc(world: ^shapemodel.Shape_World, input: Trochoid_Tool_Input) -> (: shapemodel.Shape_Trochoid_Tool_Handle, : shapemodel.Shape_World_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L367)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L506)
 
 Create one two-ring guide whose host transform is its fixed center.
 
@@ -1621,7 +1936,7 @@ Create one two-ring guide whose host transform is its fixed center.
 world_distance_constraint_error :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Distance_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L337)
 
 Compute absolute direct-endpoint distance error.
 
@@ -1633,9 +1948,21 @@ Compute absolute direct-endpoint distance error.
 world_draw_source :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, style: shapemodel.Shape_Render_Style) -> World_Draw_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L182)
 
 Resolve optional active-feature state for one visible renderable entity.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-endpoint-plane-basis"></a>
+
+### `world_endpoint_plane_basis`
+
+```odin
+world_endpoint_plane_basis :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32, first, second: Vector3) -> World_Endpoint_Plane_Basis {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin#L37)
+
+Resolve an endpoint-driven display frame without replacing its defining positions.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-floor-constraint-error"></a>
 
@@ -1645,7 +1972,7 @@ Resolve optional active-feature state for one visible renderable entity.
 world_floor_constraint_error :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Floor_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L304)
 
 Compute error below one direct floor height.
 
@@ -1657,7 +1984,7 @@ Compute error below one direct floor height.
 world_lerped_arc :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Arc, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L271)
 
 Resolve and interpolate one host's center and mutable arc parameters.
 
@@ -1669,7 +1996,7 @@ Resolve and interpolate one host's center and mutable arc parameters.
 world_lerped_circle_region :: proc(world: ^shapemodel.Shape_World, geometry: shapemodel.Shape_Circle_Region_Geometry, alpha: f32) -> (: World_Lerped_Circle_Region, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L317)
 
 Resolve one region's direct centers and immutable operation and radii.
 
@@ -1681,7 +2008,7 @@ Resolve one region's direct centers and immutable operation and radii.
 world_lerped_cycloid :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Cycloid_Geometry, alpha: f32) -> (: World_Lerped_Cycloid, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L577)
 
 Resolve and interpolate one literal-line cycloid description.
 
@@ -1693,9 +2020,69 @@ Resolve and interpolate one literal-line cycloid description.
 world_lerped_cycloid_tool :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, geometry: shapemodel.Shape_Cycloid_Tool_Geometry, alpha: f32) -> (: World_Lerped_Cycloid_Tool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L640)
 
 Resolve and interpolate the permanent literal-line cycloid guide.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-lerped-hyperbola"></a>
+
+### `world_lerped_hyperbola`
+
+```odin
+world_lerped_hyperbola :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Hyperbola, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L78)
+
+Interpolate the common parameters of both hyperbola branches once.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-lerped-hyperbola-tool"></a>
+
+### `world_lerped_hyperbola_tool`
+
+```odin
+world_lerped_hyperbola_tool :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Hyperbola_Tool, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L270)
+
+Interpolate the permanent hyperbola guide from the shared paired-tracer parameter.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-lerped-orientation"></a>
+
+### `world_lerped_orientation`
+
+```odin
+world_lerped_orientation :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> quaternion128 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin#L14)
+
+Resolve a host's plane rotation; tool-only or manually assembled packets remain XY.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-lerped-parabola"></a>
+
+### `world_lerped_parabola`
+
+```odin
+world_lerped_parabola :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Parabola, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L53)
+
+Interpolate every parabola parameter from one fixed-step sample.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-lerped-parabola-tool"></a>
+
+### `world_lerped_parabola_tool`
+
+```odin
+world_lerped_parabola_tool :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Parabola_Tool, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/conic_world_render.odin#L201)
+
+Interpolate the permanent parabola tool from its analytic parameter.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-lerped-trochoid"></a>
 
@@ -1705,7 +2092,7 @@ Resolve and interpolate the permanent literal-line cycloid guide.
 world_lerped_trochoid :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Trochoid, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L444)
 
 Resolve and interpolate one host's trochoid description.
 
@@ -1717,7 +2104,7 @@ Resolve and interpolate one host's trochoid description.
 world_lerped_trochoid_tool :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32) -> (: World_Lerped_Trochoid_Tool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L527)
 
 Resolve and interpolate the permanent trochoid guide description.
 
@@ -1729,9 +2116,33 @@ Resolve and interpolate the permanent trochoid guide description.
 world_make_draw_base :: proc(source: World_Draw_Source, kind: Shapes_Point_Type) -> Shapes_Draw_Base {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L165)
 
 Convert canonical world presentation into the existing draw-union base.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-pose-curve-vertices"></a>
+
+### `world_pose_curve_vertices`
+
+```odin
+world_pose_curve_vertices :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32, anchor: Vector3, vertices: []Vector3) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin#L27)
+
+Map already sampled intrinsic geometry around its authoritative world anchor.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-pose-endpoint-vertices"></a>
+
+### `world_pose_endpoint_vertices`
+
+```odin
+world_pose_endpoint_vertices :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, alpha: f32, endpoints: [2]Vector3, vertices: []Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin#L60)
+
+Map local endpoint-defined geometry into its interpolated plane.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-render-builds-direct-line-and-arc-items"></a>
 
@@ -1741,7 +2152,7 @@ Convert canonical world presentation into the existing draw-union base.
 world_render_builds_direct_line_and_arc_items :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L95)
 
 Verify fixed-arity geometry resolves direct entities into the existing draw union.
 
@@ -1753,7 +2164,7 @@ Verify fixed-arity geometry resolves direct entities into the existing draw unio
 world_render_builds_filled_arc_pen_and_compass_items :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L284)
 
 Verify filled arcs and direct-reference tools publish existing draw variants and flags.
 
@@ -1765,7 +2176,7 @@ Verify filled arcs and direct-reference tools publish existing draw variants and
 world_render_builds_trochoid_curve_packet :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L166)
 
 Verify a revealed trochoid compiles once into the dedicated curve vertex pool.
 
@@ -1777,9 +2188,21 @@ Verify a revealed trochoid compiles once into the dedicated curve vertex pool.
 world_render_builds_trochoid_tool_packet :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L255)
 
 Verify the guide packet derives its rolling center and inward orientation handle.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-curve-publication-is-transactional"></a>
+
+### `world_render_curve_publication_is_transactional`
+
+```odin
+world_render_curve_publication_is_transactional :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L203)
+
+Verify shared curve publication preserves prior storage on invalid or full output.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-render-curve-storage-rollback-preserves-alignment"></a>
 
@@ -1789,9 +2212,93 @@ Verify the guide packet derives its rolling center and inward orientation handle
 world_render_curve_storage_rollback_preserves_alignment :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L240)
 
 Verify curve storage rollback leaves one aligned frontier for points and kinds.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-empty-arcs-reveal-without-completed-sweep-history"></a>
+
+### `world_render_empty_arcs_reveal_without_completed_sweep_history`
+
+```odin
+world_render_empty_arcs_reveal_without_completed_sweep_history :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L57)
+
+Verify empty reservations reveal only the first draw increment at every render alpha.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-hyperbola-capacity-failure-keeps-prior-packets"></a>
+
+### `world_render_hyperbola_capacity_failure_keeps_prior_packets`
+
+```odin
+world_render_hyperbola_capacity_failure_keeps_prior_packets :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L624)
+
+Verify a failed second branch reservation rolls back both packets and vertices.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-hyperbola-interpolates-one-shared-pose"></a>
+
+### `world_render_hyperbola_interpolates_one_shared_pose`
+
+```odin
+world_render_hyperbola_interpolates_one_shared_pose :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L659)
+
+Verify both branch frontiers use the same interpolated center and geometry.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-hyperbola-selected-rotated-reverse-frontier"></a>
+
+### `world_render_hyperbola_selected_rotated_reverse_frontier`
+
+```odin
+world_render_hyperbola_selected_rotated_reverse_frontier :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L574)
+
+Check partial reverse-domain ink uses the selected local sign after rotation.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-hyperbola-selection-uses-one-packet"></a>
+
+### `world_render_hyperbola_selection_uses_one_packet`
+
+```odin
+world_render_hyperbola_selection_uses_one_packet :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L540)
+
+Verify one-sided ink needs one slot while retaining the same shared host pose.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-interpolates-parabola-frontier-and-tool-together"></a>
+
+### `world_render_interpolates_parabola_frontier_and_tool_together`
+
+```odin
+world_render_interpolates_parabola_frontier_and_tool_together :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L467)
+
+Verify the interpolated parabola nib and curve frontier remain analytically coincident.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-keeps-hyperbola-branch-packets-separate"></a>
+
+### `world_render_keeps_hyperbola_branch_packets_separate`
+
+```odin
+world_render_keeps_hyperbola_branch_packets_separate :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L512)
+
+Verify one hyperbola host produces two disconnected packets with one identity.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-render-packet-does-not-survive-animation-rewind"></a>
 
@@ -1801,9 +2308,21 @@ Verify curve storage rollback leaves one aligned frontier for points and kinds.
 world_render_packet_does_not_survive_animation_rewind :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L441)
 
 Verify canonical suffix rewind invalidates all packet-owned derived state first.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-parabola-guide-contains-analytic-nib"></a>
+
+### `world_render_parabola_guide_contains_analytic_nib`
+
+```odin
+world_render_parabola_guide_contains_analytic_nib :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L739)
+
+Verify the parabola slot extends the diamond diagonal rather than the directrix contact.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-render-resolves-unicode-label-source-metadata"></a>
 
@@ -1813,7 +2332,7 @@ Verify canonical suffix rewind invalidates all packet-owned derived state first.
 world_render_resolves_unicode_label_source_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L391)
 
 Verify Unicode label metadata resolves immutable source while the packet is live.
 
@@ -1825,7 +2344,7 @@ Verify Unicode label metadata resolves immutable source while the packet is live
 world_render_snapshots_dense_transforms_for_interpolation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L33)
 
 Verify dense transform snapshots feed packet interpolation without topology scans.
 
@@ -1837,9 +2356,21 @@ Verify dense transform snapshots feed packet interpolation without topology scan
 world_render_sorts_nonflat_items_by_visual_depth :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L420)
 
 Verify world packet sorting retains the existing representative-depth strategy.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-test-assert-separate-branches"></a>
+
+### `world_render_test_assert_separate_branches`
+
+```odin
+world_render_test_assert_separate_branches :: proc(t: ^testing.T, cache: ^shapemodel.Shapes_Draw_Cache) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L704)
+
+Assert each cached hyperbola packet stays on one side and both sides are represented.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-render-test-show"></a>
 
@@ -1849,7 +2380,7 @@ Verify world packet sorting retains the existing representative-depth strategy.
 world_render_test_show :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L12)
 
 Mark one constructed entity visible in the canonical render-style set.
 
@@ -1861,7 +2392,7 @@ Mark one constructed entity visible in the canonical render-style set.
 world_render_test_transform :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity) -> ^shapemodel.Shape_Transform {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L22)
 
 Resolve one mutable transform used by render interpolation tests.
 
@@ -1873,7 +2404,7 @@ Resolve one mutable transform used by render interpolation tests.
 world_render_triangulates_circle_regions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L354)
 
 Verify Lens and Lune analytic boundaries compile into triangulated polygon packets.
 
@@ -1885,9 +2416,21 @@ Verify Lens and Lune analytic boundaries compile into triangulated polygon packe
 world_render_triangulates_ordered_polygon_references :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render_test.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L334)
 
 Verify ordered world polygon references feed shared packet triangulation storage.
+
+<a id="symbol-odin-odin-src-shapes-procedure-world-render-trochoids-begin-at-the-reserved-start-parameter"></a>
+
+### `world_render_trochoids_begin_at_the_reserved_start_parameter`
+
+```odin
+world_render_trochoids_begin_at_the_reserved_start_parameter :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render_test.odin#L132)
+
+Verify both rolling modes interpolate the first frontier from an undrawn domain.
 
 <a id="symbol-odin-odin-src-shapes-procedure-world-sample-circle-region"></a>
 
@@ -1897,7 +2440,7 @@ Verify ordered world polygon references feed shared packet triangulation storage
 world_sample_circle_region :: proc(region: World_Lerped_Circle_Region, vertices: []Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L345)
 
 Explicate one proper two-circle region into a closed ordered boundary ring.
 
@@ -1909,7 +2452,7 @@ Explicate one proper two-circle region into a closed ordered boundary ring.
 world_sample_region_arc :: proc(vertices: []Vector3, center: Vector3, radius, start, sweep: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L332)
 
 Write one directed circle arc without duplicating its terminal endpoint.
 
@@ -1921,7 +2464,7 @@ Write one directed circle arc without duplicating its terminal endpoint.
 world_shape_append_entity :: proc(world: ^shapemodel.Shape_World) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L156)
 
 Append one entity after its complete construction has passed capacity preflight.
 
@@ -1933,7 +2476,7 @@ Append one entity after its complete construction has passed capacity preflight.
 world_shape_append_transform :: proc(world: ^shapemodel.Shape_World, position: Vector3) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L165)
 
 Append one transform-bearing entity after capacity preflight.
 
@@ -1945,7 +2488,7 @@ Append one transform-bearing entity after capacity preflight.
 world_shape_append_vertices :: proc(world: ^shapemodel.Shape_World, positions: []Vector3, entities: []shapemodel.Shape_Entity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L816)
 
 Append ordered transform entities for one preflighted polygon.
 
@@ -1957,7 +2500,7 @@ Append ordered transform entities for one preflighted polygon.
 world_shape_publish_host :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, style: Shape_Style, geometry: shapemodel.Shape_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L180)
 
 Publish presentation and immutable geometry for one preflighted host entity.
 
@@ -1969,7 +2512,7 @@ Publish presentation and immutable geometry for one preflighted host entity.
 world_shape_publish_style :: proc(world: ^shapemodel.Shape_World, entity: shapemodel.Shape_Entity, style: Shape_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L270)
 
 Publish presentation for one preflighted entity without geometry.
 
@@ -1981,7 +2524,7 @@ Publish presentation for one preflighted entity without geometry.
 world_shape_test_style :: proc() -> Shape_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors_test.odin#L10)
 
 Return one visible test style with stable scalar values.
 
@@ -1993,7 +2536,7 @@ Return one visible test style with stable scalar values.
 world_snap_point_constraint_error :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Snap_Point_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L326)
 
 Compute distance from one transform to its fixed snap position.
 
@@ -2005,7 +2548,7 @@ Compute distance from one transform to its fixed snap position.
 world_snap_to_floor_constraint_error :: proc(world: ^shapemodel.Shape_World, payload: shapemodel.Shape_Snap_To_Floor_Constraint) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L315)
 
 Compute error outside one floor snapping allowance.
 
@@ -2017,7 +2560,7 @@ Compute error outside one floor snapping allowance.
 world_total_constraint_error :: proc(world: ^shapemodel.Shape_World) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L230)
 
 Compute total error in stable constraint insertion order.
 
@@ -2031,7 +2574,7 @@ Compute total error in stable constraint insertion order.
 Arc_Input :: struct {center: Vector3, radius, start_theta, sweep_theta: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L15)
 
 Supply canonical arc geometry and presentation values.
 
@@ -2043,7 +2586,7 @@ Supply canonical arc geometry and presentation values.
 Circle_Region_Input :: struct {first_center, second_center: Vector3, first_radius, second_radius: f32, operation: shapemodel.Shape_Circle_Region_Operation, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L22)
 
 Supply two circles and the Boolean operation for one filled region.
 
@@ -2055,7 +2598,7 @@ Supply two circles and the Boolean operation for one filled region.
 Cycloid_Input :: struct {first: Vector3, second: Vector3, rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L57)
 
 Supply literal rail, scalar geometry, and presentation for one cycloid.
 
@@ -2067,7 +2610,7 @@ Supply literal rail, scalar geometry, and presentation for one cycloid.
 Cycloid_Tool_Input :: struct {first: Vector3, second: Vector3, rolling_radius: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, orientation_phase: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L70)
 
 Supply literal rail and rolling-circle values for the permanent guide.
 
@@ -2079,9 +2622,57 @@ Supply literal rail and rolling-circle values for the permanent guide.
 Draw_Cache_Depth_Classification :: struct {depth: f32, flat: bool, handled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/draw_cache.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/draw_cache.odin#L36)
 
 Hold an optional instrument depth classification.
+
+<a id="symbol-odin-odin-src-shapes-struct-Hyperbola-Input"></a>
+
+### `Hyperbola_Input`
+
+```odin
+Hyperbola_Input :: struct {branches: shapemodel.Hyperbola_Branches, center: Vector3, semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, style: Shape_Style}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L93)
+
+Supply one complete analytic hyperbola and presentation values.
+
+<a id="symbol-odin-odin-src-shapes-struct-Hyperbola-Tool-Input"></a>
+
+### `Hyperbola_Tool_Input`
+
+```odin
+Hyperbola_Tool_Input :: struct {center: Vector3, semimajor: f32, semiminor: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, rail_half_length: f32, style: Shape_Style}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L118)
+
+Supply geometry and initial parameter for the permanent hyperbola instrument.
+
+<a id="symbol-odin-odin-src-shapes-struct-Parabola-Input"></a>
+
+### `Parabola_Input`
+
+```odin
+Parabola_Input :: struct {vertex: Vector3, focal_distance: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, style: Shape_Style}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L82)
+
+Supply canonical analytic parabola geometry and presentation values.
+
+<a id="symbol-odin-odin-src-shapes-struct-Parabola-Tool-Input"></a>
+
+### `Parabola_Tool_Input`
+
+```odin
+Parabola_Tool_Input :: struct {vertex: Vector3, focal_distance: f32, link_length: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, parameter: f32, style: Shape_Style}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L106)
+
+Supply geometry and initial parameter for the permanent parabola instrument.
 
 <a id="symbol-odin-odin-src-shapes-struct-Shape-Style"></a>
 
@@ -2091,7 +2682,7 @@ Hold an optional instrument depth classification.
 Shape_Style :: struct {color: color.Color_RGBA8, brush_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L9)
 
 Supply presentation values shared by canonical shape constructors.
 
@@ -2103,7 +2694,7 @@ Supply presentation values shared by canonical shape constructors.
 Trochoid_Input :: struct {center: Vector3, mode: shapemodel.Shape_Trochoid_Mode, fixed_radius: f32, rolling_radius: f32, tracer_distance: f32, tracer_phase: f32, rotation: f32, parameter_start: f32, parameter_finish: f32, draw_parameter: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L30)
 
 Supply canonical trochoid geometry and presentation values.
 
@@ -2115,7 +2706,7 @@ Supply canonical trochoid geometry and presentation values.
 Trochoid_Tool_Input :: struct {center: Vector3, mode: shapemodel.Shape_Trochoid_Mode, fixed_radius: f32, rolling_radius: f32, parameter: f32, rotation: f32, orientation_phase: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L45)
 
 Supply canonical geometry and presentation values for the permanent guide tool.
 
@@ -2127,7 +2718,7 @@ Supply canonical geometry and presentation values for the permanent guide tool.
 World_Angle_Constraint_Input :: struct {first: shapemodel.Shape_Entity, pivot: shapemodel.Shape_Entity, second: shapemodel.Shape_Entity, limit: f32, movement: shapemodel.Shape_Constraint_Movement_Policy, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L44)
 
 Supply three direct angle targets and correction policy.
 
@@ -2139,7 +2730,7 @@ Supply three direct angle targets and correction policy.
 World_Angle_Constraint_Limbs :: struct {pivot: Vector3, first: Vector3, second: Vector3, axis: Vector3, theta: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L63)
 
 Hold resolved pivot-relative vectors for one direct angle constraint.
 
@@ -2151,7 +2742,7 @@ Hold resolved pivot-relative vectors for one direct angle constraint.
 World_Center_Pivot_Constraint_Input :: struct {first: shapemodel.Shape_Entity, pivot: shapemodel.Shape_Entity, second: shapemodel.Shape_Entity, limb_length: f32, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L54)
 
 Supply three direct targets and optional equal compass-limb length.
 
@@ -2163,7 +2754,7 @@ Supply three direct targets and optional equal compass-limb length.
 World_Compass_Input :: struct {joint1: Vector3, pivot: Vector3, joint2: Vector3, limb_length: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L147)
 
 Supply fixed compass geometry, presentation, and limb policy.
 
@@ -2175,7 +2766,7 @@ Supply fixed compass geometry, presentation, and limb policy.
 World_Distance_Constraint_Input :: struct {first: shapemodel.Shape_Entity, second: shapemodel.Shape_Entity, length: f32, movement: shapemodel.Shape_Constraint_Movement_Policy, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L35)
 
 Supply both direct endpoints and distance correction policy.
 
@@ -2187,9 +2778,21 @@ Supply both direct endpoints and distance correction policy.
 World_Draw_Source :: struct {entity: shapemodel.Shape_Entity, style: shapemodel.Shape_Render_Style, active_child: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L11)
 
 Group one world renderable's identity, style, and optional active feature.
+
+<a id="symbol-odin-odin-src-shapes-struct-World-Endpoint-Plane-Basis"></a>
+
+### `World_Endpoint_Plane_Basis`
+
+```odin
+World_Endpoint_Plane_Basis :: struct {tangent, transverse: Vector3, valid: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/plane_render.odin#L8)
+
+Hold an orthonormal endpoint frame without duplicating canonical point authority.
 
 <a id="symbol-odin-odin-src-shapes-struct-World-Floor-Constraint-Input"></a>
 
@@ -2199,7 +2802,7 @@ Group one world renderable's identity, style, and optional active feature.
 World_Floor_Constraint_Input :: struct {point: shapemodel.Shape_Entity, height: f32, bounce: f32, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L12)
 
 Supply one direct point target and floor response parameters.
 
@@ -2211,7 +2814,7 @@ Supply one direct point target and floor response parameters.
 World_Label_Input :: struct {source: string, mime: shapemodel.Shape_Text_Mime, position: Vector3, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L131)
 
 Supply canonical source and presentation values for one world label.
 
@@ -2223,7 +2826,7 @@ Supply canonical source and presentation values for one world label.
 World_Lerped_Arc :: struct {center: Vector3, arc: shapemodel.Shape_Arc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L18)
 
 Hold one interpolated arc center and its mutable geometry.
 
@@ -2235,7 +2838,7 @@ Hold one interpolated arc center and its mutable geometry.
 World_Lerped_Circle_Region :: struct {first_center, second_center: Vector3, value: shapemodel.Shape_Circle_Region}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L24)
 
 Hold two interpolated circle centers and their immutable region description.
 
@@ -2247,7 +2850,7 @@ Hold two interpolated circle centers and their immutable region description.
 World_Lerped_Cycloid :: struct {first: Vector3, second: Vector3, value: shapemodel.Shape_Cycloid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L45)
 
 Hold one interpolated cycloid rail and mutable analytic description.
 
@@ -2259,9 +2862,57 @@ Hold one interpolated cycloid rail and mutable analytic description.
 World_Lerped_Cycloid_Tool :: struct {first: Vector3, second: Vector3, value: shapemodel.Shape_Cycloid_Tool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L52)
 
 Hold one interpolated cycloid-guide rail and mutable analytic description.
+
+<a id="symbol-odin-odin-src-shapes-struct-World-Lerped-Hyperbola"></a>
+
+### `World_Lerped_Hyperbola`
+
+```odin
+World_Lerped_Hyperbola :: struct {center: Vector3, value: shapemodel.Shape_Hyperbola}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L65)
+
+Hold one interpolated hyperbola center and common analytic description.
+
+<a id="symbol-odin-odin-src-shapes-struct-World-Lerped-Hyperbola-Tool"></a>
+
+### `World_Lerped_Hyperbola_Tool`
+
+```odin
+World_Lerped_Hyperbola_Tool :: struct {center: Vector3, value: shapemodel.Shape_Hyperbola_Tool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L77)
+
+Hold the interpolated hyperbola tool center and finite guide description.
+
+<a id="symbol-odin-odin-src-shapes-struct-World-Lerped-Parabola"></a>
+
+### `World_Lerped_Parabola`
+
+```odin
+World_Lerped_Parabola :: struct {vertex: Vector3, value: shapemodel.Shape_Parabola}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L59)
+
+Hold an interpolated parabola center and its analytic scalar state.
+
+<a id="symbol-odin-odin-src-shapes-struct-World-Lerped-Parabola-Tool"></a>
+
+### `World_Lerped_Parabola_Tool`
+
+```odin
+World_Lerped_Parabola_Tool :: struct {vertex: Vector3, value: shapemodel.Shape_Parabola_Tool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L71)
+
+Hold the interpolated parabola tool center and mutable assembly description.
 
 <a id="symbol-odin-odin-src-shapes-struct-World-Lerped-Trochoid"></a>
 
@@ -2271,7 +2922,7 @@ Hold one interpolated cycloid-guide rail and mutable analytic description.
 World_Lerped_Trochoid :: struct {center: Vector3, value: shapemodel.Shape_Trochoid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L33)
 
 Hold one interpolated trochoid center and its mutable analytic description.
 
@@ -2283,7 +2934,7 @@ Hold one interpolated trochoid center and its mutable analytic description.
 World_Lerped_Trochoid_Tool :: struct {center: Vector3, value: shapemodel.Shape_Trochoid_Tool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_render.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_render.odin#L39)
 
 Hold one interpolated guide center and mutable analytic description.
 
@@ -2295,7 +2946,7 @@ Hold one interpolated guide center and mutable analytic description.
 World_Pen_Input :: struct {joint1: Vector3, joint2: Vector3, length: f32, style: Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constructors.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constructors.odin#L139)
 
 Supply fixed pen geometry, presentation, and length policy.
 
@@ -2307,7 +2958,7 @@ Supply fixed pen geometry, presentation, and length policy.
 World_Snap_Point_Constraint_Input :: struct {point: shapemodel.Shape_Entity, position: Vector3, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L28)
 
 Supply one direct point target and fixed world position.
 
@@ -2319,6 +2970,6 @@ Supply one direct point target and fixed world position.
 World_Snap_To_Floor_Constraint_Input :: struct {point: shapemodel.Shape_Entity, height: f32, allowance: f32, enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/shapes/world_constraints.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/shapes/world_constraints.odin#L20)
 
 Supply one direct point target and floor snapping parameters.

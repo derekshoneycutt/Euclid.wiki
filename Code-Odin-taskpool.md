@@ -2,11 +2,11 @@
 
 # Odin Package `taskpool`
 
-Source: [`src/taskpool`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool)
+Source: [`src/taskpool`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool)
 
 ## Source Files
 
-- [`src/taskpool/taskpool.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin)
+- [`src/taskpool/taskpool.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/taskpool`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0
 TASK_POOL_TASKS_PER_WORKER :: 4
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L12)
 
 Default occupancy reserves four finite task slots per worker.
 
@@ -30,12 +30,13 @@ Default occupancy reserves four finite task slots per worker.
 Task_Procedure :: #type proc(payload: rawptr, token: Task_Cancellation_Token) -> Task_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L79)
 
 Worker entry point for finite work over caller-owned payload storage.
 The payload and every writable object reachable from it must remain exclusively
 task-owned from successful submission through join. The token may be polled at
 bounded interruption points but does not shorten payload ownership.
+Temporary allocations expire when the procedure returns, before join.
 
 ## Enums
 
@@ -47,7 +48,7 @@ bounded interruption points but does not shorten payload ownership.
 Task_Cancel_Outcome :: enum {Requested, Already_Requested, Stale_Handle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L42)
 
 Result of requesting cancellation for one live task generation.
 
@@ -59,7 +60,7 @@ Result of requesting cancellation for one live task generation.
 Task_Execution_Policy :: enum u8 {Helpable, Worker_Only}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L49)
 
 Limits which executor may claim one accepted task generation.
 
@@ -71,7 +72,7 @@ Limits which executor may claim one accepted task generation.
 Task_Join_Outcome :: enum {Joined, Stale_Handle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L36)
 
 Result of consuming one task's terminal state.
 
@@ -83,7 +84,7 @@ Result of consuming one task's terminal state.
 Task_Poll_Outcome :: enum {Pending, Ready, Stale_Handle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L29)
 
 Non-consuming observation of a generational task handle.
 
@@ -95,7 +96,7 @@ Non-consuming observation of a generational task handle.
 Task_Pool_State :: enum {Uninitialized, Running, Stopping, Stopped}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L62)
 
 Admission and teardown lifecycle of the task-pool service.
 
@@ -107,7 +108,7 @@ Admission and teardown lifecycle of the task-pool service.
 Task_Result :: enum {Succeeded, Failed, Cancelled}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L15)
 
 Terminal result written by a task procedure and consumed exactly once at join.
 
@@ -119,7 +120,7 @@ Terminal result written by a task procedure and consumed exactly once at join.
 Task_Slot_State :: enum {Available, Queued, Completed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L55)
 
 Owner-visible lifecycle of one reusable task slot.
 
@@ -131,7 +132,7 @@ Owner-visible lifecycle of one reusable task slot.
 Task_Submit_Outcome :: enum {Queued, Queue_Full, Pool_Stopped}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L22)
 
 Result of attempting to acquire a bounded task slot.
 
@@ -145,7 +146,7 @@ Result of attempting to acquire a bounded task slot.
 task_cancellation_requested :: proc(token: Task_Cancellation_Token) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L512)
 
 Report whether cancellation has been requested for the executing task.
 
@@ -163,7 +164,7 @@ Returns:
 task_fence_begin :: proc(pool: ^Task_Pool) -> (: Task_Fence, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L750)
 
 Allocate owner-side handle storage for one deterministic task group.
 
@@ -187,7 +188,7 @@ Side effects:
 task_fence_submit :: proc(pool: ^Task_Pool, fence: ^Task_Fence, procedure: Task_Procedure, payload: rawptr, execution := Task_Execution_Policy.Helpable) -> Task_Submit_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L777)
 
 Submit one task and retain its handle in deterministic fence order.
 
@@ -211,7 +212,7 @@ Side effects:
 task_fence_wait :: proc(pool: ^Task_Pool, fence: ^Task_Fence) -> Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L803)
 
 Join every fenced task in submission order and release fence storage.
 
@@ -233,7 +234,7 @@ Side effects:
 task_pool_allocator_capacity :: proc(worker_count, task_capacity: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L206)
 
 Calculate fixed storage for owned workers, queues, slots, and one maximal fence.
 
@@ -255,7 +256,7 @@ Returns:
 task_pool_budget_allocation :: proc(budget: ^int, count, size, alignment: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L190)
 
 Add one allocation class and TLSF metadata to a backing-store budget.
 
@@ -276,7 +277,7 @@ Side effects:
 task_pool_cancel :: proc(pool: ^Task_Pool, handle: Task_Handle) -> Task_Cancel_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L623)
 
 Request cooperative cancellation for one live task generation.
 
@@ -298,7 +299,7 @@ Side effects:
 task_pool_collect_completed :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L524)
 
 Publish synchronized completions into owner-visible slot state.
 
@@ -316,7 +317,7 @@ Side effects:
 task_pool_default_capacity :: proc(worker_count: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L176)
 
 Derive default bounded task capacity from worker count.
 
@@ -334,7 +335,7 @@ Returns:
 task_pool_default_worker_count :: proc() -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L164)
 
 Derive a worker count while reserving processors for display and Julia work.
 
@@ -349,7 +350,7 @@ Returns:
 task_pool_destroy :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L842)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L863)
 
 Stop the pool, abandon unjoined handles, and release every owned resource.
 
@@ -372,7 +373,7 @@ Side effects:
 task_pool_execute_slot :: proc(pool: ^Task_Pool, index: int) -> Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L445)
 
 Execute one task procedure with the pool's restricted allocation context.
 
@@ -391,7 +392,7 @@ Returns:
 task_pool_help_once :: proc(pool: ^Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L672)
 
 Execute one Helpable task on the owner when available.
 
@@ -412,7 +413,7 @@ Side effects:
 task_pool_init :: proc(pool: ^Task_Pool, worker_count := 0, task_capacity := 0) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L401)
 
 Initialize the fixed allocator, slots, queues, and worker threads transactionally.
 
@@ -435,7 +436,7 @@ Side effects:
 task_pool_init_backend :: proc(pool: ^Task_Pool, task_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L252)
 
 Allocate slots and fully reserve policy/completion queues before workers start.
 
@@ -457,7 +458,7 @@ Side effects:
 task_pool_poll :: proc(pool: ^Task_Pool, handle: Task_Handle) -> Task_Poll_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L652)
 
 Check task readiness without consuming its terminal result.
 
@@ -479,7 +480,7 @@ Side effects:
 task_pool_publish_completion :: proc(pool: ^Task_Pool, index: int, result: Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L471)
 
 Publish one terminal result and wake owner waiters and worker drainers.
 
@@ -491,7 +492,7 @@ Publish one terminal result and wake owner waiters and worker drainers.
 task_pool_queue_pop :: proc(queue: ^Task_Index_Queue) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L293)
 
 Remove the oldest slot identity from a nonempty bounded ring queue.
 
@@ -503,7 +504,7 @@ Remove the oldest slot identity from a nonempty bounded ring queue.
 task_pool_queue_push :: proc(queue: ^Task_Index_Queue, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L286)
 
 Insert one slot identity into a bounded ring queue.
 
@@ -515,7 +516,7 @@ Insert one slot identity into a bounded ring queue.
 task_pool_release_allocator :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L232)
 
 Release the pool-owned allocator after every allocation user has stopped.
 
@@ -533,7 +534,7 @@ Side effects:
 task_pool_release_backend_storage :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L333)
 
 Free fixed dispatcher storage after every worker has stopped.
 
@@ -545,7 +546,7 @@ Free fixed dispatcher storage after every worker has stopped.
 task_pool_resolve_capacities :: proc(worker_count, task_capacity: int) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L318)
 
 Resolve optional worker and task capacities to valid production values.
 
@@ -557,7 +558,7 @@ Resolve optional worker and task capacities to valid production values.
 task_pool_shutdown :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L828)
 
 Stop admission, drain accepted procedures, and then join pool workers.
 
@@ -576,7 +577,7 @@ Side effects:
 task_pool_slot :: proc(pool: ^Task_Pool, handle: Task_Handle) -> (: ^Task_Slot, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L544)
 
 Resolve one generational handle to its current live slot.
 
@@ -595,7 +596,7 @@ Returns:
 task_pool_start_workers :: proc(pool: ^Task_Pool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L365)
 
 Start pool-owned worker threads, rolling back every partial startup.
 
@@ -607,7 +608,7 @@ Start pool-owned worker threads, rolling back every partial startup.
 task_pool_stop_workers :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L350)
 
 Stop and join every worker already started during initialization or shutdown.
 
@@ -619,7 +620,7 @@ Stop and join every worker already started during initialization or shutdown.
 task_pool_submit :: proc(pool: ^Task_Pool, procedure: Task_Procedure, payload: rawptr, execution := Task_Execution_Policy.Helpable) -> (: Task_Handle, : Task_Submit_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L574)
 
 Submit finite work with explicit owner-help eligibility.
 
@@ -648,7 +649,7 @@ Side effects:
 task_pool_wait :: proc(pool: ^Task_Pool, handle: Task_Handle) -> (: Task_Result, : Task_Join_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L711)
 
 Wait for and consume one task's exactly-once terminal result.
 
@@ -674,7 +675,7 @@ Side effects:
 task_pool_wait_for_progress :: proc(pool: ^Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L688)
 
 Wait for a queue or completion change without missing a concurrent signal.
 
@@ -686,7 +687,7 @@ Wait for a queue or completion change without missing a concurrent signal.
 task_pool_worker :: proc(worker: ^thread.Thread) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L482)
 
 Run claimed procedures until shutdown has drained accepted work.
 
@@ -698,7 +699,7 @@ Run claimed procedures until shutdown has drained accepted work.
 task_pool_worker_queue :: proc(pool: ^Task_Pool) -> ^Task_Index_Queue {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L301)
 
 Select a worker queue, alternating classes whenever both contain ready work.
 
@@ -712,7 +713,7 @@ Select a worker queue, alternating classes whenever both contain ready work.
 Task_Cancellation_Token :: struct {requested: ^bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L70)
 
 Read-only cooperative cancellation capability valid only during task execution.
 
@@ -724,7 +725,7 @@ Read-only cooperative cancellation capability valid only during task execution.
 Task_Fence :: struct {handles: []Task_Handle, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L115)
 
 Owner-side group of handles joined in deterministic submission order.
 Handle storage comes from the pool allocator and is released by `task_fence_wait`.
@@ -737,7 +738,7 @@ Handle storage comes from the pool allocator and is released by `task_fence_wait
 Task_Handle :: struct {index: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L84)
 
 Generational capability identifying one live slot lifetime.
 Reuse keeps the index but increments generation so old handles become stale.
@@ -750,7 +751,7 @@ Reuse keeps the index but increments generation so old handles become stale.
 Task_Index_Queue :: struct {items: []int, head: int, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L102)
 
 Fixed-capacity ring storing slot indices, never task-owned payloads.
 
@@ -762,7 +763,7 @@ Fixed-capacity ring storing slot indices, never task-owned payloads.
 Task_Pool :: struct {workers: []^thread.Thread, worker_data: []Task_Worker_Data, slots: []Task_Slot, helpable_ready: Task_Index_Queue, worker_only_ready: Task_Index_Queue, completions: Task_Index_Queue, scheduler_mutex: sync.Mutex, scheduler_changed: sync.Cond, worker_exit: bool, worker_started_count: int, executing_count: int, next_worker_policy: Task_Execution_Policy, backing: []byte, tlsf_allocator: tlsf.Allocator, synchronized_allocator: mem.Mutex_Allocator, allocator_capacity: int, state: Task_Pool_State, worker_count: int, outstanding_count: int, helping_execution_count: u64, abandoned_terminal_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L126)
 
 Fixed-capacity task service owned and coordinated by one application thread.
 
@@ -779,7 +780,7 @@ before startup. Scheduler state is protected independently from slot lifecycle.
 Task_Slot :: struct {generation: u64, state: Task_Slot_State, procedure: Task_Procedure, payload: rawptr, result: Task_Result, execution_policy: Task_Execution_Policy, cancellation_requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L91)
 
 Internal storage shared across the owner/worker handoff.
 Workers access procedure, payload, policy, and result only while owning dispatch.
@@ -792,6 +793,6 @@ Workers access procedure, payload, policy, and result only while owning dispatch
 Task_Worker_Data :: struct {pool: ^Task_Pool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/taskpool/taskpool.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/taskpool/taskpool.odin#L109)
 
 Per-thread stable entry context for one repository-owned worker.

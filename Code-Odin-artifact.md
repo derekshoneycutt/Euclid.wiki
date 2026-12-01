@@ -2,13 +2,14 @@
 
 # Odin Package `artifact`
 
-Source: [`src/evidence/artifact`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact)
+Source: [`src/evidence/artifact`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact)
 
 Package artifact writes completed scenario evidence without runtime authority.
 
 ## Source Files
 
-- [`src/evidence/artifact/artifact.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin)
+- [`src/evidence/artifact/artifact.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin)
+- [`src/evidence/artifact/library_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/library_storage.odin)
 
 ## Enums
 
@@ -20,7 +21,7 @@ Package artifact writes completed scenario evidence without runtime authority.
 Reason :: enum u8 {None, Wait_Timeout, Assertion_Failed, Required_Evidence_Lost, Capture_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L28)
 
 Stable explanation for a failed or inconclusive scenario outcome.
 
@@ -35,7 +36,7 @@ failure from missing evidence so consumers do not infer success from process exi
 Result :: enum u8 {Passed, Failed, Inconclusive}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L18)
 
 Stable scenario outcome serialized into the canonical manifest.
 
@@ -49,7 +50,7 @@ Stable scenario outcome serialized into the canonical manifest.
 artifact_accordion_state_json :: proc(state: observe.Display) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L340)
 
 artifact_accordion_state_json exposes pointer-free transition and effective motion facts.
 
@@ -61,7 +62,7 @@ artifact_accordion_state_json exposes pointer-free transition and effective moti
 artifact_allocations_json :: proc(bundle: Bundle) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L107)
 
 Serialize aggregate tracking counters and all retained arena assertions.
 
@@ -73,7 +74,7 @@ Serialize aggregate tracking counters and all retained arena assertions.
 artifact_arena_baseline_json :: proc(baselines: allocation_evidence.Arena_Baselines, kind: allocation_evidence.Arena_Domain_Kind) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L79)
 
 Serialize one retained arena checkpoint and its final assertion sample.
 
@@ -85,7 +86,7 @@ Serialize one retained arena checkpoint and its final assertion sample.
 artifact_colored_draw_state_json :: proc(state: observe.Display) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L224)
 
 artifact_colored_draw_state_json serializes bounded stroke-reduction evidence.
 
@@ -97,7 +98,7 @@ artifact_colored_draw_state_json serializes bounded stroke-reduction evidence.
 artifact_dust_state_json :: proc(state: observe.Display) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L142)
 
 Serialize particle settling diagnostics as an embeddable JSON object body.
 
@@ -109,7 +110,7 @@ Serialize particle settling diagnostics as an embeddable JSON object body.
 artifact_encode_event :: proc(destination: []u8, event: trace.Event) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L443)
 
 Encode one fixed event without relying on native layout or endianness.
 
@@ -121,7 +122,7 @@ Encode one fixed event without relying on native layout or endianness.
 artifact_encode_payload :: proc(destination: []u8, kind: trace.Kind, payload: trace.Event_Payload) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L405)
 
 Encode the kind-selected payload variant field by field.
 
@@ -133,9 +134,21 @@ Encode the kind-selected payload variant field by field.
 artifact_julia_host_state_json :: proc(host: observe.Julia_Host) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L331)
 
 Serialize synchronized host lifecycle and trace health without changing top-level keys.
+
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-library-storage-json"></a>
+
+### `artifact_library_storage_json`
+
+```odin
+artifact_library_storage_json :: proc(sample: observe.Library_Storage) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/library_storage.odin#L19)
+
+Keep display, replay, preparation, semantic, and native lifetimes distinguishable.
 
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-manifest-json"></a>
 
@@ -145,7 +158,7 @@ Serialize synchronized host lifecycle and trace health without changing top-leve
 artifact_manifest_json :: proc(manifest: Manifest) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L129)
 
 Serialize canonical scenario outcome metadata.
 
@@ -157,7 +170,7 @@ Serialize canonical scenario outcome metadata.
 artifact_path_safe :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L590)
 
 Return whether a bundle path is relative and contains no parent segment.
 
@@ -170,6 +183,30 @@ Returns:
 Notes:
 - Both slash forms delimit segments so the same check protects cross-platform runs.
 
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-playback-state-json"></a>
+
+### `artifact_playback_state_json`
+
+```odin
+artifact_playback_state_json :: proc(state: observe.Display) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L235)
+
+Serialize session playback choices and effective capture timing at the snapshot root.
+
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-presentation-effects-state-json"></a>
+
+### `artifact_presentation_effects_state_json`
+
+```odin
+artifact_presentation_effects_state_json :: proc(effects: observe.Presentation_Effects) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L288)
+
+Serialize pane-local surface identity, dust counts, and arrival styles.
+
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-put-u16"></a>
 
 ### `artifact_put_u16`
@@ -178,7 +215,7 @@ Notes:
 artifact_put_u16 :: proc(destination: []u8, offset: int, value: u16) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L385)
 
 Encode one unsigned 16-bit value in canonical little-endian order.
 
@@ -190,7 +227,7 @@ Encode one unsigned 16-bit value in canonical little-endian order.
 artifact_put_u32 :: proc(destination: []u8, offset: int, value: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L391)
 
 Encode one unsigned 32-bit value in canonical little-endian order.
 
@@ -202,7 +239,7 @@ Encode one unsigned 32-bit value in canonical little-endian order.
 artifact_put_u64 :: proc(destination: []u8, offset: int, value: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L398)
 
 Encode one unsigned 64-bit value in canonical little-endian order.
 
@@ -214,7 +251,7 @@ Encode one unsigned 64-bit value in canonical little-endian order.
 artifact_reason_name :: proc(reason: Reason) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L642)
 
 Return the stable serialized spelling of one failure reason.
 
@@ -224,6 +261,18 @@ Parameters:
 Returns:
 - A static lowercase snake-case name; unknown backing values map to "none".
 
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-reclamation-state-json"></a>
+
+### `artifact_reclamation_state_json`
+
+```odin
+artifact_reclamation_state_json :: proc(effects: observe.Presentation_Effects) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L302)
+
+Serialize bounded material populations and retained formation outcomes.
+
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-result-name"></a>
 
 ### `artifact_result_name`
@@ -232,7 +281,7 @@ Returns:
 artifact_result_name :: proc(result: Result) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L623)
 
 Return the stable serialized spelling of one run result.
 
@@ -251,7 +300,7 @@ Returns:
 artifact_settings_state_json :: proc(state: observe.Display) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L351)
 
 Serialize pointer-free preference intent alongside terminal save and executor facts.
 
@@ -263,7 +312,7 @@ Serialize pointer-free preference intent alongside terminal save and executor fa
 artifact_simulation_state_json :: proc(state: observe.Simulation) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L174)
 
 Serialize the joined simulation worker observations as an embeddable object body.
 
@@ -275,7 +324,7 @@ Serialize the joined simulation worker observations as an embeddable object body
 artifact_state_json :: proc(state: observe.Display, julia_host: observe.Julia_Host, simulation: observe.Simulation) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L250)
 
 Serialize the synchronized display, host, and simulation observation snapshot.
 
@@ -289,6 +338,18 @@ artifact_terminal_graphics_state_json :: proc(state: observe.Display) -> string 
 
 Serialize terminal graphics counters as an embeddable JSON object body.
 
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-tlsf-json"></a>
+
+### `artifact_tlsf_json`
+
+```odin
+artifact_tlsf_json :: proc(sample: storage.Tlsf_Owner_Diagnostics) -> string {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/library_storage.odin#L8)
+
+Serialize typed TLSF pressure without presenting retained backing as arena reservation.
+
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-trace-bytes"></a>
 
 ### `artifact_trace_bytes`
@@ -297,11 +358,11 @@ Serialize terminal graphics counters as an embeddable JSON object body.
 artifact_trace_bytes :: proc(events: []trace.Event) -> (: []byte, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L462)
 
 Allocate and explicitly encode the schema header and trace records.
 
-The caller owns and must delete the returned bytes when successful.
+The caller owns and must delete the returned bytes with the temporary allocator.
 
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-trace-state-json"></a>
 
@@ -311,7 +372,7 @@ The caller owns and must delete the returned bytes when successful.
 artifact_trace_state_json :: proc(state: observe.Trace_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L165)
 
 Serialize one synchronized producer-ring summary as an embeddable JSON object.
 
@@ -323,9 +384,33 @@ Serialize one synchronized producer-ring summary as an embeddable JSON object.
 artifact_tree_state_json :: proc(state: observe.Display) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L318)
 
 Serialize current tree motion count and fractional visual scroll geometry.
+
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-write-bundle-files"></a>
+
+### `artifact_write_bundle_files`
+
+```odin
+artifact_write_bundle_files :: proc(directory, manifest_json, state_json, allocations_json: string, events: []trace.Event) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L554)
+
+Write each canonical artifact after bundle validation and serialization succeed.
+
+<a id="symbol-odin-odin-src-evidence-artifact-procedure-artifact-write-named-file"></a>
+
+### `artifact_write_named_file`
+
+```odin
+artifact_write_named_file :: proc(directory, filename, contents: string) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L498)
+
+Write one named artifact using the temporary allocator for its path.
 
 <a id="symbol-odin-odin-src-evidence-artifact-procedure-write-bundle"></a>
 
@@ -335,7 +420,7 @@ Serialize current tree motion count and fractional visual scroll geometry.
 write_bundle :: proc(directory: string, bundle: Bundle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L526)
 
 Write one canonical bounded evidence bundle beneath a caller-selected directory.
 
@@ -349,7 +434,8 @@ Returns:
 Side effects:
 - Creates the destination directory and writes the manifest, trace, state,
   allocation artifacts in canonical filenames.
-- Temporarily allocates the complete binary trace buffer from the context allocator.
+- Uses the temporary allocator for path strings and the complete binary trace
+  buffer; each is released after its corresponding write.
 
 Notes:
 - The directory must be a safe relative path, and bounded inputs are rejected before
@@ -365,7 +451,7 @@ Notes:
 write_trace :: proc(path: string, events: []trace.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L484)
 
 Write borrowed events using the canonical binary trace encoding.
 
@@ -379,10 +465,10 @@ remain caller-owned and are bounded by the artifact retention capacity.
 ### `Bundle`
 
 ```odin
-Bundle :: struct {manifest: Manifest, events: []trace.Event, state: observe.Display, julia_host: observe.Julia_Host, simulation: observe.Simulation, allocations: allocation_evidence.Snapshot, arena_baselines: allocation_evidence.Arena_Baselines}
+Bundle :: struct {manifest: Manifest, events: []trace.Event, state: observe.Display, julia_host: observe.Julia_Host, simulation: observe.Simulation, allocations: allocation_evidence.Snapshot, arena_baselines: allocation_evidence.Arena_Baselines, library_storage: observe.Library_Storage}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L67)
 
 Borrowed and scalar evidence required to write one canonical bundle.
 
@@ -394,7 +480,7 @@ Borrowed and scalar evidence required to write one canonical bundle.
 Manifest :: struct {result: Result, reason: Reason, failed_step: int, trace_complete: bool, last_trace_sequence: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L55)
 
 Canonical scenario result and trace-completeness summary.
 
@@ -409,7 +495,7 @@ artifact writer serializes it but does not reinterpret or authorize the outcome.
 Trace_Header :: struct {magic: [4]u8, schema_version: u16, event_size: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/artifact/artifact.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/artifact/artifact.odin#L40)
 
 Fixed prefix identifying and describing the binary trace payload.
 

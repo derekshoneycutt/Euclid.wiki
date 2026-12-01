@@ -2,14 +2,26 @@
 
 # Odin Package `fontmodel`
 
-Source: [`src/view/font/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model)
+Source: [`src/view/font/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model)
 
 ## Source Files
 
-- [`src/view/font/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin)
-- [`src/view/font/model/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin)
+- [`src/view/font/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin)
+- [`src/view/font/model/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin)
 
 ## Constants
+
+<a id="symbol-odin-odin-src-view-font-model-constant-FONT-CANONICAL-GLYPH-METADATA-BYTE-BUDGET"></a>
+
+### `FONT_CANONICAL_GLYPH_METADATA_BYTE_BUDGET`
+
+```odin
+FONT_CANONICAL_GLYPH_METADATA_BYTE_BUDGET :: u64((FONT_KEY_COUNT + 1) * FONT_RASTER_GLYPH_RECORD_CAPACITY * size_of(Font_Glyph_Record))
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L339)
+
+Canonical metadata budget includes every resident face and one replacement candidate.
 
 <a id="symbol-odin-odin-src-view-font-model-constant-FONT-CANONICAL-RASTER-SLOT-INCARNATION"></a>
 
@@ -19,9 +31,21 @@ Source: [`src/view/font/model`](https://github.com/derekshoneycutt/Euclid/blob/d
 FONT_CANONICAL_RASTER_SLOT_INCARNATION :: 1
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L18)
 
 Stable slot identity for each face's pinned canonical raster.
+
+<a id="symbol-odin-odin-src-view-font-model-constant-FONT-GLYPH-COVERAGE-SAMPLE-CAPACITY"></a>
+
+### `FONT_GLYPH_COVERAGE_SAMPLE_CAPACITY`
+
+```odin
+FONT_GLYPH_COVERAGE_SAMPLE_CAPACITY :: 16
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L51)
+
+Maximum deterministic coverage samples retained for one prepared glyph.
 
 <a id="symbol-odin-odin-src-view-font-model-constant-FONT-GLYPH-PAGE-CAPACITY"></a>
 
@@ -31,7 +55,7 @@ Stable slot identity for each face's pinned canonical raster.
 FONT_GLYPH_PAGE_CAPACITY :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L36)
 
 Maximum concurrently resident glyph-atlas pages per font generation.
 
@@ -43,7 +67,7 @@ Maximum concurrently resident glyph-atlas pages per font generation.
 FONT_KEY_COUNT :: int(Font_Key.Math_Regular) + 1
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L11)
 
 Number of indexed font variants through the final `Font_Key` value.
 
@@ -55,7 +79,7 @@ Number of indexed font variants through the final `Font_Key` value.
 FONT_OPTIONAL_GLYPH_METADATA_BYTE_BUDGET :: 64 * 1024 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L30)
 
 Reusable metadata capacity shared by all cache-owned optional raster instances.
 
@@ -67,7 +91,7 @@ Reusable metadata capacity shared by all cache-owned optional raster instances.
 FONT_OPTIONAL_RASTER_INSTANCE_CAPACITY :: 16
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L39)
 
 Maximum optional physical-size raster instances resident across the cache.
 
@@ -79,7 +103,7 @@ Maximum optional physical-size raster instances resident across the cache.
 FONT_RASTER_DEMAND_AGE_TICKS :: 60
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L33)
 
 Visible optional raster demand ages into priority after this many cache services.
 
@@ -91,7 +115,7 @@ Visible optional raster demand ages into priority after this many cache services
 FONT_RASTER_GLYPH_RECORD_CAPACITY :: 65535
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L27)
 
 Maximum face glyph records admitted to one raster instance.
 
@@ -103,7 +127,7 @@ Maximum face glyph records admitted to one raster instance.
 FONT_RASTER_MIN_PIXEL_HEIGHT :: 4
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L14)
 
 Inclusive physical pixel-height limits for on-demand font raster selection.
 
@@ -115,7 +139,7 @@ Inclusive physical pixel-height limits for on-demand font raster selection.
 FONT_RASTER_PAGE_RESERVATION_RGBA_BYTES :: 64 * 1024 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L24)
 
 Maximum RGBA charge reserved for one optional atlas before CPU pixel allocation.
 
@@ -127,7 +151,7 @@ Maximum RGBA charge reserved for one optional atlas before CPU pixel allocation.
 FONT_RASTER_RGBA_BYTE_BUDGET :: 128 * 1024 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L42)
 
 Logical RGBA atlas budget, including candidates and application-owned retirement.
 
@@ -139,7 +163,7 @@ Logical RGBA atlas budget, including candidates and application-owned retirement
 FONT_SEED_CODEPOINT_CAPACITY :: 512
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L45)
 
 Maximum runes in either required startup seed policy.
 
@@ -151,7 +175,7 @@ Maximum runes in either required startup seed policy.
 FONT_SHAPED_GLYPH_CAPACITY :: 4096
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L48)
 
 Maximum glyphs retained by one bounded shaping workspace.
 
@@ -163,9 +187,33 @@ Maximum glyphs retained by one bounded shaping workspace.
 FONT_SOURCE_PATH_CAPACITY :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L21)
 
 Maximum bytes retained for one display-owned font source path.
+
+<a id="symbol-odin-odin-src-view-font-model-constant-FONT-VISIBLE-INK-METADATA-BYTE-BUDGET"></a>
+
+### `FONT_VISIBLE_INK_METADATA_BYTE_BUDGET`
+
+```odin
+FONT_VISIBLE_INK_METADATA_BYTE_BUDGET :: u64(2 * FONT_VISIBLE_INK_SAMPLE_CAPACITY * size_of(Font_Ink_Sample))
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L344)
+
+Ink storage retains one published and one in-progress sample buffer.
+
+<a id="symbol-odin-odin-src-view-font-model-constant-FONT-VISIBLE-INK-SAMPLE-CAPACITY"></a>
+
+### `FONT_VISIBLE_INK_SAMPLE_CAPACITY`
+
+```odin
+FONT_VISIBLE_INK_SAMPLE_CAPACITY :: 8192
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L54)
+
+Maximum independent ink samples retained from one presented document.
 
 <a id="symbol-odin-odin-src-view-font-model-constant-FONT-WEIGHT-FLAG-ORDER"></a>
 
@@ -175,7 +223,7 @@ Maximum bytes retained for one display-owned font source path.
 FONT_WEIGHT_FLAG_ORDER :: []Font_Variant_Flags{.Light, .Regular, .Medium, .Semibold, .Bold, .Extrabold, .Black}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L15)
 
 Weight bits in canonical order; used to pick the heaviest requested weight.
 
@@ -187,7 +235,7 @@ Weight bits in canonical order; used to pick the heaviest requested weight.
 FONT_WEIGHT_ORDER :: []Font_Weight{.Light, .Regular, .Medium, .Semibold, .Bold, .Extrabold, .Black}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L20)
 
 Weight value matched one-to-one with FONT_WEIGHT_FLAG_ORDER entries.
 
@@ -199,7 +247,7 @@ Weight value matched one-to-one with FONT_WEIGHT_FLAG_ORDER entries.
 FONT_WEIGHT_RANKS :: [Font_Weight]int{.Light = 1, .Regular = 2, .Medium = 3, .Semibold = 4, .Bold = 5, .Extrabold = 6, .Black = 7}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L4)
 
 Canonical weight ordering ranks for heaviest-flag resolution.
 
@@ -211,9 +259,23 @@ Canonical weight ordering ranks for heaviest-flag resolution.
 Font_Texture_Create_Handler :: #type proc(user_data: rawptr, width, height: u32) -> Font_Texture
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L377)
 
 Font texture operations keep native creation and release display-owner injected.
+
+## Enums
+
+<a id="symbol-odin-odin-src-view-font-model-enum-Font-Ink-Surface"></a>
+
+### `Font_Ink_Surface`
+
+```odin
+Font_Ink_Surface :: enum u8 {Dynview, Terminal, History}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L324)
+
+Font_Ink_Surface identifies the content that supplied a presented ink snapshot.
 
 ## Procedures
 
@@ -225,7 +287,7 @@ Font texture operations keep native creation and release display-owner injected.
 font_has_flag :: proc(flags, flag: Font_Variant_Flags) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L31)
 
 Return true when one requested variant-flag bit is present.
 
@@ -237,7 +299,7 @@ Return true when one requested variant-flag bit is present.
 font_key_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L58)
 
 Convert canonical weight and italic flags to one indexed JuliaMono cache key.
 
@@ -249,7 +311,7 @@ Convert canonical weight and italic flags to one indexed JuliaMono cache key.
 font_resolve_weight_from_flags :: proc(flags: Font_Variant_Flags) -> Font_Weight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L36)
 
 Resolve one weight from possibly multiple weight bits by choosing the heaviest bit set.
 
@@ -261,7 +323,7 @@ Resolve one weight from possibly multiple weight bits by choosing the heaviest b
 font_weight_rank :: proc(weight: Font_Weight) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/styles.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/styles.odin#L25)
 
 Return canonical weight ordering rank for heaviest-flag resolution.
 
@@ -275,9 +337,45 @@ Return canonical weight ordering rank for heaviest-flag resolution.
 Font_Face :: struct {base_size: i32, glyph_count: i32, glyph_padding: i32, space_advance: i32, texture: Font_Texture}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L368)
 
 Font_Face retains generation metrics independently of any native font facade.
+
+<a id="symbol-odin-odin-src-view-font-model-struct-Font-Glyph-Coverage-Cell"></a>
+
+### `Font_Glyph_Coverage_Cell`
+
+```odin
+Font_Glyph_Coverage_Cell :: struct {x0, x1, y0, y1: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L348)
+
+Font_Glyph_Coverage_Cell bounds one deterministic raster-sampling region.
+
+<a id="symbol-odin-odin-src-view-font-model-struct-Font-Glyph-Coverage-Sample"></a>
+
+### `Font_Glyph_Coverage_Sample`
+
+```odin
+Font_Glyph_Coverage_Sample :: struct {x: u16, y: u16, coverage: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L300)
+
+Font_Glyph_Coverage_Sample is one coverage-weighted glyph-local ink point.
+
+<a id="symbol-odin-odin-src-view-font-model-struct-Font-Ink-Sample"></a>
+
+### `Font_Ink_Sample`
+
+```odin
+Font_Ink_Sample :: struct {position: geometry.Vector2, color: [4]u8, coverage: u8, authored: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L331)
+
+Font_Ink_Sample owns a logical-space coverage point without retaining glyph storage.
 
 <a id="symbol-odin-odin-src-view-font-model-struct-Font-Math-Constants"></a>
 
@@ -287,7 +385,7 @@ Font_Face retains generation metrics independently of any native font facade.
 Font_Math_Constants :: struct {valid: bool, generation: u64, base_pixel_size: f32, values: [FONT_MATH_CONSTANT_COUNT]i32, text_match_scale: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L126)
 
 Font_Math_Constants is one immutable generation's complete OpenType MATH table.
 
@@ -299,7 +397,7 @@ Font_Math_Constants is one immutable generation's complete OpenType MATH table.
 Font_Texture :: struct {handle: rawptr, width: u32, height: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L361)
 
 Font_Texture is one opaque display-owned sampled atlas with portable dimensions.
 
@@ -311,7 +409,7 @@ Font_Texture is one opaque display-owned sampled atlas with portable dimensions.
 Font_Texture_Operations :: struct {user_data: rawptr, create: Font_Texture_Create_Handler, upload: Font_Texture_Upload_Handler, release: Font_Texture_Release_Handler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L398)
 
 Font_Texture_Operations supplies the native atlas lifecycle to the font cache.
 
@@ -323,6 +421,6 @@ Font_Texture_Operations supplies the native atlas lifecycle to the font cache.
 Font_Texture_Upload_Request :: struct {texture: Font_Texture, pixels: []u8, identity: u64, generation: u64, completion: Font_Texture_Completion_Handler, completion_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/font/model/model.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/font/model/model.odin#L383)
 
 Font_Texture_Upload_Request describes one immutable atlas publication.

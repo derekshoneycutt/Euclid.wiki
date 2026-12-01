@@ -2,14 +2,26 @@
 
 # Odin Package `viewtext`
 
-Source: [`src/view/ui/text`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text)
+Source: [`src/view/ui/text`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text)
 
 ## Source Files
 
-- [`src/view/ui/text/labels.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/labels.odin)
-- [`src/view/ui/text/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin)
+- [`src/view/ui/text/labels.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/labels.odin)
+- [`src/view/ui/text/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin)
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-view-ui-text-procedure-draw-encoded-colored-label"></a>
+
+### `draw_encoded_colored_label`
+
+```odin
+draw_encoded_colored_label :: proc(cache: ^view_font.Font_Cache, encoder: ^native.Draw_Encoder, text: string, position: geometry.Vector2, draw_color: color.Color_RGBA8) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/labels.odin#L18)
+
+draw_encoded_colored_label shapes a regular UI label with an explicit position and color.
 
 <a id="symbol-odin-odin-src-view-ui-text-procedure-draw-encoded-label"></a>
 
@@ -19,7 +31,7 @@ Source: [`src/view/ui/text`](https://github.com/derekshoneycutt/Euclid/blob/d7a6
 draw_encoded_label :: proc(cache: ^view_font.Font_Cache, encoder: ^native.Draw_Encoder, text: string, x, y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/labels.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/labels.odin#L10)
 
 draw_encoded_label emits one regular UI label through the portable font cache.
 
@@ -31,7 +43,7 @@ draw_encoded_label emits one regular UI label through the portable font cache.
 draw_wrapped_text_content :: proc(text: string, params: Wrapped_Text_Content_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L835)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L992)
 
 Draw wrapped text rows clipped to the visible panel area.
 
@@ -43,9 +55,21 @@ Draw wrapped text rows clipped to the visible panel area.
 draw_wrapped_text_row :: proc(text: string, row_y: f32, params: Wrapped_Text_Content_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L814)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L971)
 
 Draw one visible wrapped row through the configured font path.
+
+<a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-append-glyph-ink-samples"></a>
+
+### `ui_text_append_glyph_ink_samples`
+
+```odin
+ui_text_append_glyph_ink_samples :: proc(request: Shaped_Text_Draw, glyph: view_font.Shaped_Glyph, resolved: view_font.Resolved_Glyph, output: []Ui_Text_Ink_Sample, count: int) -> (: int, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L908)
+
+Append one glyph's cached coverage centroids at their rendered placement.
 
 <a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-cached-glyph-placement"></a>
 
@@ -55,7 +79,7 @@ Draw one visible wrapped row through the configured font path.
 ui_text_cached_glyph_placement :: proc(glyph: view_font.Shaped_Glyph, pen_x, top_y, font_size, base_pixel_size: f32) -> Cached_Glyph_Placement {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L388)
 
 Convert one cached 26.6 glyph position and advance to pixel coordinates.
 
@@ -67,7 +91,7 @@ Convert one cached 26.6 glyph position and advance to pixel coordinates.
 ui_text_cached_monospace_glyph_placement :: proc(request: Cached_Monospace_Run_Draw, glyph: view_font.Shaped_Glyph) -> (: geometry.Vector2, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L403)
 
 Place one shaped JuliaMono glyph on its authoritative source-codepoint column.
 
@@ -79,7 +103,7 @@ Place one shaped JuliaMono glyph on its authoritative source-codepoint column.
 ui_text_cached_monospace_preflight :: proc(request: Cached_Monospace_Run_Draw) -> Cached_Monospace_Preflight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L498)
 
 Validate the run and pin one raster containing every cached monospace glyph.
 
@@ -91,7 +115,7 @@ Validate the run and pin one raster containing every cached monospace glyph.
 ui_text_cached_monospace_run :: proc(request: Cached_Monospace_Run_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L471)
 
 Draw one sealed JuliaMono run on the source-column grid used by the terminal.
 
@@ -103,7 +127,7 @@ Draw one sealed JuliaMono run on the source-column grid used by the terminal.
 ui_text_cached_run_line_top :: proc(ink_top, ink_ascent, raster_ascent, font_size, base_pixel_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L422)
 
 Convert a measured ink-top position to the resident font's stable line top.
 
@@ -115,7 +139,7 @@ Convert a measured ink-top position to the resident font's stable line top.
 ui_text_cached_shaped_run :: proc(request: Cached_Shaped_Run_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L434)
 
 Draw one sealed shaped run without reshaping or reconstructing its advances.
 
@@ -130,7 +154,7 @@ Returns:
 ui_text_cluster_column :: proc(text: string, cluster: u32) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L209)
 
 Map one valid UTF-8 byte cluster to its source codepoint column.
 
@@ -142,9 +166,21 @@ Map one valid UTF-8 byte cluster to its source codepoint column.
 ui_text_cluster_is_valid :: proc(text: string, cluster: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L199)
 
 Report whether one byte offset begins a complete UTF-8 codepoint.
+
+<a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-collect-shaped-ink-samples"></a>
+
+### `ui_text_collect_shaped_ink_samples`
+
+```odin
+ui_text_collect_shaped_ink_samples :: proc(request: Shaped_Text_Draw, output: []Ui_Text_Ink_Sample) -> (: int, : Ui_Text_Ink_Sample_Status) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L869)
+
+Copy the resident shaped glyph coverage used by the crisp label draw path.
 
 <a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-column-advance"></a>
 
@@ -154,9 +190,21 @@ Report whether one byte offset begins a complete UTF-8 codepoint.
 ui_text_column_advance :: proc(atlas: view_font.Font_Face, font_size: f32) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L217)
 
 Resolve Euclid's scaled monospace column width from the finalized atlas.
+
+<a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-draw-glyph-ink"></a>
+
+### `ui_text_draw_glyph_ink`
+
+```odin
+ui_text_draw_glyph_ink :: proc(encoder: ^native.Draw_Encoder, resolved: view_font.Resolved_Glyph, quad: Resolved_Glyph_Quad, tint: color.Color_RGBA8, scale: f32) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L279)
+
+ui_text_draw_glyph_ink shares coverage placement and ink-only visibility across glyph paths.
 
 <a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-draw-resolved-glyph"></a>
 
@@ -166,7 +214,7 @@ Resolve Euclid's scaled monospace column width from the finalized atlas.
 ui_text_draw_resolved_glyph :: proc(draw: Resolved_Glyph_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L265)
 
 Draw one normalized resident glyph with optional HarfBuzz offsets.
 
@@ -178,7 +226,7 @@ Draw one normalized resident glyph with optional HarfBuzz offsets.
 ui_text_draw_shaped_run :: proc(request: Shaped_Text_Draw, glyphs: []view_font.Shaped_Glyph, column_advance: f32, raster_request: view_font.Font_Raster_Request, selection: view_font.Font_Raster_Selection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L650)
 
 Draw one fully validated shaped run on Euclid's fixed source-column grid.
 
@@ -190,7 +238,7 @@ Draw one fully validated shaped run on Euclid's fixed source-column grid.
 ui_text_draw_unshaped :: proc(request: Shaped_Text_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L624)
 
 Draw one shaped request through page-aware unshaped glyph resolution.
 
@@ -202,7 +250,7 @@ Draw one shaped request through page-aware unshaped glyph resolution.
 ui_text_draw_unshaped_glyphs :: proc(request: Unshaped_Text_Draw, raster_request: view_font.Font_Raster_Request, selection: view_font.Font_Raster_Selection, glyph_ids: []u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L597)
 
 Resolve and emit every glyph from the preselected raster instance.
 
@@ -211,12 +259,24 @@ Resolve and emit every glyph from the preselected raster instance.
 ### `ui_text_font`
 
 ```odin
-ui_text_font :: proc(font: view_font.Font_Face) -> Ui_Text_Font {...}
+ui_text_font :: proc(font: view_font.Font_Face, text_size_percent := 100) -> Ui_Text_Font {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L181)
 
-Wrap a font with the default UI text size.
+Wrap a font with the active or explicitly supplied UI text size.
+
+<a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-glyph-ink-placement"></a>
+
+### `ui_text_glyph_ink_placement`
+
+```odin
+ui_text_glyph_ink_placement :: proc(request: Shaped_Text_Draw, glyph: view_font.Shaped_Glyph, resolved: view_font.Resolved_Glyph, column_advance: f32) -> Ui_Text_Glyph_Ink_Placement {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L942)
+
+Place copied ink at the same snapped baseline and shaped column as its glyph.
 
 <a id="symbol-odin-odin-src-view-ui-text-procedure-ui-text-glyph-matches-selection"></a>
 
@@ -226,7 +286,7 @@ Wrap a font with the default UI text size.
 ui_text_glyph_matches_selection :: proc(glyph: view_font.Resolved_Glyph, selection: view_font.Font_Raster_Selection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L764)
 
 Confirm one resolved glyph belongs to the selected raster instance.
 
@@ -238,7 +298,7 @@ Confirm one resolved glyph belongs to the selected raster instance.
 ui_text_glyphs_share_raster :: proc(first, next: view_font.Resolved_Glyph) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L744)
 
 Compare the exact raster identity of two resolved glyphs.
 
@@ -250,7 +310,7 @@ Compare the exact raster identity of two resolved glyphs.
 ui_text_measure_monospace :: proc(text: string, atlas: view_font.Font_Face, font_size, spacing: f32) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L227)
 
 ui_text_measure_monospace returns one UTF-8 run width under fixed spacing.
 
@@ -262,7 +322,7 @@ ui_text_measure_monospace returns one UTF-8 run width under fixed spacing.
 ui_text_raster_request :: proc(resolver: view_font.Font_Resolver, key: view_font.Font_Key, font_size: f32, encoder: ^native.Draw_Encoder) -> (: view_font.Font_Raster_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L154)
 
 Bind logical font size and actual encoder scale to the cache's face generation.
 
@@ -274,7 +334,7 @@ Bind logical font size and actual encoder scale to the cache's face generation.
 ui_text_raster_selection :: proc(glyph: view_font.Resolved_Glyph) -> view_font.Font_Raster_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L700)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L753)
 
 Convert one resolved glyph's identity to a reusable run selection.
 
@@ -286,7 +346,7 @@ Convert one resolved glyph's identity to a reusable run selection.
 ui_text_resolve_codepoint :: proc(resolver: view_font.Font_Resolver, key: view_font.Font_Key, codepoint: rune, raster_request: view_font.Font_Raster_Request) -> Codepoint_Resolution {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L518)
 
 Resolve one codepoint or the resident replacement glyph while recording demand.
 
@@ -298,7 +358,7 @@ Resolve one codepoint or the resident replacement glyph while recording demand.
 ui_text_resolve_selected_glyph :: proc(resolver: view_font.Font_Resolver, key: view_font.Font_Key, glyph_id: u32, raster_request: view_font.Font_Raster_Request, selection: view_font.Font_Raster_Selection) -> (: view_font.Resolved_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L729)
 
 Resolve one glyph and enforce the selected run identity.
 
@@ -310,7 +370,7 @@ Resolve one glyph and enforce the selected run identity.
 ui_text_resolved_glyph_destination :: proc(draw: Resolved_Glyph_Draw) -> (: geometry.Rectangle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L325)
 
 Convert canonical bitmap metrics and shaping offsets into a snapped quad origin.
 
@@ -322,7 +382,7 @@ Convert canonical bitmap metrics and shaping offsets into a snapped quad origin.
 ui_text_resolved_glyph_quad :: proc(draw: Resolved_Glyph_Draw) -> Resolved_Glyph_Quad {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L298)
 
 Build the destination and atlas coordinates for a normalized resident glyph.
 
@@ -334,7 +394,7 @@ Build the destination and atlas coordinates for a normalized resident glyph.
 ui_text_resolved_raster_scale :: proc(draw: Resolved_Glyph_Draw) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L365)
 
 Convert one resolved raster texel to logical units for the current draw size.
 
@@ -346,7 +406,7 @@ Convert one resolved raster texel to logical units for the current draw size.
 ui_text_select_glyph_ids :: proc(resolver: view_font.Font_Resolver, key: view_font.Font_Key, glyph_ids: []u32, raster_request: view_font.Font_Raster_Request) -> (: view_font.Font_Raster_Selection, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L699)
 
 Select one raster containing the complete glyph-ID sequence.
 
@@ -358,7 +418,7 @@ Select one raster containing the complete glyph-ID sequence.
 ui_text_shape_clusters_are_valid :: proc(text: string, glyphs: []view_font.Shaped_Glyph) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L637)
 
 Validate every output cluster before any shaped glyph reaches the screen.
 
@@ -370,7 +430,7 @@ Validate every output cluster before any shaped glyph reaches the screen.
 ui_text_shape_fallback :: proc(resolver: view_font.Font_Resolver, reason: view_font.Shape_Fallback_Reason) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L190)
 
 Record one shaped-text fallback without retaining source content.
 
@@ -382,7 +442,7 @@ Record one shaped-text fallback without retaining source content.
 ui_text_shape_glyphs_are_resident :: proc(resolver: view_font.Font_Resolver, key: view_font.Font_Key, glyphs: []view_font.Shaped_Glyph, raster_request: view_font.Font_Raster_Request) -> (: view_font.Font_Raster_Selection, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L678)
 
 Resolve every shaped glyph before drawing to preserve whole-run fallback.
 
@@ -394,7 +454,7 @@ Resolve every shaped glyph before drawing to preserve whole-run fallback.
 ui_text_shape_is_valid :: proc(text: string, glyphs: []view_font.Shaped_Glyph, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L242)
 
 Validate a complete horizontal monospace shape result before drawing.
 
@@ -406,7 +466,7 @@ Validate a complete horizontal monospace shape result before drawing.
 ui_text_shaped :: proc(request: Shaped_Text_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L862)
 
 Integer-coordinate shaped counterpart to `ui_text`.
 
@@ -418,7 +478,7 @@ Integer-coordinate shaped counterpart to `ui_text`.
 ui_text_shaped_f32 :: proc(request: Shaped_Text_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L843)
 
 Shape and draw one UTF-8 run, falling back atomically to ordinary text encoding.
 
@@ -430,7 +490,7 @@ Shape and draw one UTF-8 run, falling back atomically to ordinary text encoding.
 ui_text_shaped_fallback :: proc(request: Shaped_Text_Draw, reason: view_font.Shape_Fallback_Reason) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L721)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L774)
 
 Record one rejection and draw the complete run through the fallback path.
 
@@ -442,7 +502,7 @@ Record one rejection and draw the complete run through the fallback path.
 ui_text_shaped_geometry_preflight :: proc(request: Shaped_Text_Draw) -> Shaped_Run_Preflight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L730)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L783)
 
 Validate shaped output and preserve its canonical glyph slice and advance.
 
@@ -454,7 +514,7 @@ Validate shaped output and preserve its canonical glyph slice and advance.
 ui_text_shaped_preflight :: proc(request: Shaped_Text_Draw) -> Shaped_Run_Preflight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L817)
 
 Select one resident raster that contains every validated shaped glyph.
 
@@ -466,7 +526,7 @@ Select one resident raster that contains every validated shaped glyph.
 ui_text_snap_glyph_origin :: proc(encoder: ^native.Draw_Encoder, position: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L371)
 
 Align a glyph bitmap origin to the physical pixel grid without changing layout.
 
@@ -478,7 +538,7 @@ Align a glyph bitmap origin to the physical pixel grid without changing layout.
 ui_text_unshaped_paged :: proc(request: Unshaped_Text_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L547)
 
 Draw UTF-8 without shaping while resolving every rune through glyph pages.
 
@@ -490,7 +550,7 @@ Draw UTF-8 without shaping while resolving every rune through glyph pages.
 ui_text_unshaped_preflight :: proc(request: Unshaped_Text_Draw, raster_request: view_font.Font_Raster_Request, glyph_ids: ^[UI_TEXT_GLYPH_SELECTION_CAPACITY]u32) -> Unshaped_Glyph_Preflight {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L568)
 
 Collect drawable glyphs and select one raster containing the complete run.
 
@@ -504,7 +564,7 @@ Collect drawable glyphs and select one raster containing the complete run.
 Cached_Glyph_Placement :: struct {position: geometry.Vector2, next_pen_x: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L98)
 
 Pixel placement and next pen position for one cached shaped glyph.
 
@@ -516,7 +576,7 @@ Pixel placement and next pen position for one cached shaped glyph.
 Cached_Monospace_Preflight :: struct {raster_request: view_font.Font_Raster_Request, selection: view_font.Font_Raster_Selection, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L129)
 
 Prepared raster and complete selection for one cached monospace run.
 
@@ -528,7 +588,7 @@ Prepared raster and complete selection for one cached monospace run.
 Cached_Monospace_Run_Draw :: struct {shaped: Cached_Shaped_Run_Draw, text: string, column_advance: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L91)
 
 Immutable cached monospace run plus its source text and cell pitch.
 
@@ -540,7 +600,7 @@ Immutable cached monospace run plus its source text and cell pitch.
 Cached_Shaped_Run_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: view_font.Font_Resolver, key: view_font.Font_Key, glyphs: []view_font.Shaped_Glyph, position: geometry.Vector2, color: color.Color_RGBA8, font_size: f32, base_pixel_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L79)
 
 One immutable cached shaped run ready for proportional glyph drawing.
 
@@ -552,7 +612,7 @@ One immutable cached shaped run ready for proportional glyph drawing.
 Codepoint_Resolution :: struct {glyph: view_font.Resolved_Glyph, status: view_font.Font_Glyph_Resolve_Status, drawable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L122)
 
 Resolved codepoint draw data plus original residency and drawability state.
 
@@ -564,7 +624,7 @@ Resolved codepoint draw data plus original residency and drawability state.
 Resolved_Glyph_Draw :: struct {encoder: ^native.Draw_Encoder, resolved: view_font.Resolved_Glyph, position: geometry.Vector2, font_size: f32, color: color.Color_RGBA8, x_offset: i32, y_offset: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L104)
 
 Complete inputs for one normalized resolved-glyph draw.
 
@@ -576,7 +636,7 @@ Complete inputs for one normalized resolved-glyph draw.
 Resolved_Glyph_Quad :: struct {destination: geometry.Rectangle, uv: geometry.Rectangle, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L115)
 
 Atlas and destination rectangles validated for one resolved glyph.
 
@@ -588,7 +648,7 @@ Atlas and destination rectangles validated for one resolved glyph.
 Shaped_Run_Preflight :: struct {glyphs: []view_font.Shaped_Glyph, column_advance: f32, raster_request: view_font.Font_Raster_Request, selection: view_font.Font_Raster_Selection, reason: view_font.Shape_Fallback_Reason, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L144)
 
 Validated shaped-run inputs ready for coherent glyph resolution.
 
@@ -600,7 +660,7 @@ Validated shaped-run inputs ready for coherent glyph resolution.
 Shaped_Text_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: view_font.Font_Resolver, key: view_font.Font_Key, text: string, position: geometry.Vector2, color: color.Color_RGBA8, font: Ui_Text_Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L36)
 
 Complete inputs for one atomic shaped-or-unshaped text draw.
 
@@ -612,9 +672,21 @@ Complete inputs for one atomic shaped-or-unshaped text draw.
 Ui_Text_Font :: struct {font: view_font.Font_Face, font_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L30)
 
 Font and size pair for UI text draw calls.
+
+<a id="symbol-odin-odin-src-view-ui-text-struct-Ui-Text-Ink-Sample"></a>
+
+### `Ui_Text_Ink_Sample`
+
+```odin
+Ui_Text_Ink_Sample :: struct {position: geometry.Vector2, coverage: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L47)
+
+Copy one coverage-weighted glyph ink point in logical screen coordinates.
 
 <a id="symbol-odin-odin-src-view-ui-text-struct-Unshaped-Glyph-Preflight"></a>
 
@@ -624,7 +696,7 @@ Font and size pair for UI text draw calls.
 Unshaped_Glyph_Preflight :: struct {glyph_count: int, all_resident: bool, selection: view_font.Font_Raster_Selection, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L136)
 
 Prepared bounded glyph IDs and one complete raster for unshaped text.
 
@@ -636,7 +708,7 @@ Prepared bounded glyph IDs and one complete raster for unshaped text.
 Unshaped_Text_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: view_font.Font_Resolver, key: view_font.Font_Key, text: string, position: geometry.Vector2, color: color.Color_RGBA8, font: Ui_Text_Font}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L66)
 
 Complete inputs for one page-aware unshaped text draw.
 
@@ -648,7 +720,7 @@ Complete inputs for one page-aware unshaped text draw.
 Wrapped_Text_Content_Params :: struct {encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, scroll_y: f32, font: view_font.Font_Face, text_padding: f32, text_row_height: f32, text_color: color.Color_RGBA8, wrap_advance: f32, font_size: f32, font_cache: ^view_font.Font_Cache, font_key: view_font.Font_Key}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/ui/text/text.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/text/text.odin#L14)
 
 Draw environment for wrapped text content: the clipping panel, scroll
 offset, font, and typography metrics, grouped so the draw call passes one

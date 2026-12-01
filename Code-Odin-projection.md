@@ -2,14 +2,98 @@
 
 # Odin Package `projection`
 
-Source: [`src/view/world/projection`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection)
+Source: [`src/view/world/projection`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection)
 
 ## Source Files
 
-- [`src/view/world/projection/projection.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin)
-- [`src/view/world/projection/projection_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin)
+- [`src/view/world/projection/projection.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin)
+- [`src/view/world/projection/projection_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin)
 
 ## Procedures
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-cartesian-to-iso-board"></a>
+
+### `cartesian_to_iso_board`
+
+```odin
+cartesian_to_iso_board :: proc(screen: geometry.Vector2, scale: worldmodel.Iso_Scale, shake_enabled := false) -> (: geometry.Vector3, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L328)
+
+Invert the board-plane projection for one screen-space sample.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-cartesian-to-iso-board-round-trips-projection"></a>
+
+### `cartesian_to_iso_board_round_trips_projection`
+
+```odin
+cartesian_to_iso_board_round_trips_projection :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L206)
+
+Verify board coordinates round-trip through the current fitted projection.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-cartesian-to-iso-board-round-trips-screen-shake"></a>
+
+### `cartesian_to_iso_board_round_trips_screen_shake`
+
+```odin
+cartesian_to_iso_board_round_trips_screen_shake :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L224)
+
+Verify screen shake is removed before inverting a displayed board position.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-effective-ink-size"></a>
+
+### `effective_ink_size`
+
+```odin
+effective_ink_size :: proc(authored_size: f32, scale: worldmodel.Iso_Scale, user_scale_percent := 100) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L179)
+
+effective_ink_size applies viewport fit and the saved animation scale to ink.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-effective-ink-size-applies-user-multiplier"></a>
+
+### `effective_ink_size_applies_user_multiplier`
+
+```odin
+effective_ink_size_applies_user_multiplier :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L167)
+
+Verify the saved animation multiplier composes with the viewport fit.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-effective-ink-size-ignores-projection-translation"></a>
+
+### `effective_ink_size_ignores_projection_translation`
+
+```odin
+effective_ink_size_ignores_projection_translation :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L183)
+
+Verify projection translation does not affect a reference ink size.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-effective-ink-size-tracks-reference-viewport-fit"></a>
+
+### `effective_ink_size_tracks_reference_viewport_fit`
+
+```odin
+effective_ink_size_tracks_reference_viewport_fit :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L151)
+
+Verify authored ink sizes follow the fitted projection uniformly.
 
 <a id="symbol-odin-odin-src-view-world-projection-procedure-expect-vec2-close"></a>
 
@@ -19,7 +103,7 @@ Source: [`src/view/world/projection`](https://github.com/derekshoneycutt/Euclid/
 expect_vec2_close :: proc(t: ^testing.T, actual, expected: geometry.Vector2, msg: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L11)
 
 Assert that two Vector2 values match component-wise within TEST_EPSILON.
 
@@ -31,7 +115,7 @@ Assert that two Vector2 values match component-wise within TEST_EPSILON.
 fit_iso_scale_to_viewport :: proc(scale: ^worldmodel.Iso_Scale, viewport_width, viewport_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L160)
 
 Uniformly fit the baseline isometric projection into one viewport extent.
 
@@ -43,7 +127,7 @@ Uniformly fit the baseline isometric projection into one viewport extent.
 fit_iso_scale_to_viewport_preserves_baseline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L121)
 
 Verify viewport fitting preserves baseline projection values.
 
@@ -55,7 +139,7 @@ Verify viewport fitting preserves baseline projection values.
 fit_iso_scale_to_viewport_uses_limiting_axis :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L135)
 
 Verify viewport fitting uses the limiting axis and proportional anchors.
 
@@ -67,7 +151,7 @@ Verify viewport fitting uses the limiting axis and proportional anchors.
 iso_to_cartesian :: proc(coord: geometry.Vector3, scale: worldmodel.Iso_Scale) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L367)
 
 Project an isometric 3D coordinate into 2D screen space.
 
@@ -86,7 +170,7 @@ Returns:
 iso_to_cartesian_components_batch :: proc(xs, ys, zs: []f32, out: []geometry.Vector2, scale: worldmodel.Iso_Scale) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L214)
 
 Batch-project decomposed x/y/z arrays into screen-space points.
 
@@ -108,7 +192,7 @@ Returns:
 iso_to_cartesian_components_batch_respects_shortest_input_length :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L260)
 
 Verify the batch projection stops at the shortest input slice length.
 
@@ -120,7 +204,7 @@ Verify the batch projection stops at the shortest input slice length.
 iso_to_cartesian_components_batch_selected :: proc(batch: Iso_Batch_Projection, use_simd_projection: bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L302)
 
 Select the configured scalar or SIMD batch projection strategy.
 
@@ -132,7 +216,7 @@ Select the configured scalar or SIMD batch projection strategy.
 iso_to_cartesian_components_batch_selected_scalar_path_matches_batch :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L281)
 
 Verify the scalar selected projection path matches the batch projection.
 
@@ -144,7 +228,7 @@ Verify the scalar selected projection path matches the batch projection.
 iso_to_cartesian_components_batch_simd :: proc(xs, ys, zs: []f32, out: []geometry.Vector2, scale: worldmodel.Iso_Scale) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L255)
 
 Batch-project decomposed arrays using core:simd f32x4 operations.
 
@@ -161,7 +245,7 @@ Notes:
 iso_to_cartesian_components_inline :: proc(x, y, z: f32, scale: worldmodel.Iso_Scale) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L194)
 
 Fast force-inlined projection helper using precomputed coefficients.
 
@@ -180,7 +264,7 @@ Returns:
 iso_to_cartesian_components_inline_matches_projection_formula :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L195)
 
 Verify the inline component projection matches the isometric formula.
 
@@ -192,7 +276,7 @@ Verify the inline component projection matches the isometric formula.
 iso_to_cartesian_inline :: proc(coord: geometry.Vector3, scale: worldmodel.Iso_Scale) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L321)
 
 Fast force-inlined projection helper using precomputed coefficients.
 
@@ -211,7 +295,7 @@ Returns:
 iso_to_cartesian_variants_match_each_other :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L243)
 
 Verify the coordinate, inline, and component projection variants agree.
 
@@ -223,7 +307,7 @@ Verify the coordinate, inline, and component projection variants agree.
 make_iso_scale :: proc(scale, x_offset, y_offset: f32) -> worldmodel.Iso_Scale {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L22)
 
 Build an Iso_Scale with the given scale and offsets, precomputing coefficients.
 
@@ -235,7 +319,7 @@ Build an Iso_Scale with the given scale and offsets, precomputing coefficients.
 recompute_iso_scale_precompute :: proc(scale: ^worldmodel.Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L154)
 
 Recompute cached scalar coefficients used by isometric projection.
 
@@ -253,7 +337,7 @@ Returns:
 recompute_iso_scale_precompute_sets_cached_coefficients :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L108)
 
 Verify recompute_iso_scale_precompute sets the cached half/quarter coefficients.
 
@@ -265,9 +349,46 @@ Verify recompute_iso_scale_precompute sets the cached half/quarter coefficients.
 screenshake_add_trauma :: proc(scale: ^worldmodel.Iso_Scale, impulse: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L75)
 
 Add trauma, clamp, and restart deterministic shake window.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-apply-origin"></a>
+
+### `screenshake_apply_origin`
+
+```odin
+screenshake_apply_origin :: proc(scale: ^worldmodel.Iso_Scale, enabled: bool) -> geometry.Vector2 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L129)
+
+Shift the projection origin by the current viewport-fitted shake and return the
+unshaken origin, which the caller must pass to screenshake_restore_origin.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-apply-origin-disabled-keeps-origin"></a>
+
+### `screenshake_apply_origin_disabled_keeps_origin`
+
+```odin
+screenshake_apply_origin_disabled_keeps_origin :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L96)
+
+Verify a disabled shake leaves the origin untouched despite active trauma.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-apply-origin-shifts-and-restores-fitted-origin"></a>
+
+### `screenshake_apply_origin_shifts_and_restores_fitted_origin`
+
+```odin
+screenshake_apply_origin_shifts_and_restores_fitted_origin :: proc(t: ^testing.T) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L75)
+
+Verify an enabled shake shifts the fitted origin and restore returns it exactly.
 
 <a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-clear"></a>
 
@@ -277,7 +398,7 @@ Add trauma, clamp, and restart deterministic shake window.
 screenshake_clear :: proc(scale: ^worldmodel.Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L49)
 
 Reset shake state to a fully at-rest condition.
 
@@ -289,7 +410,7 @@ Reset shake state to a fully at-rest condition.
 screenshake_normalize_theta :: proc(theta: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L35)
 
 Wrap one angle to [0, 2π).
 
@@ -301,7 +422,7 @@ Wrap one angle to [0, 2π).
 screenshake_on_dust_kick :: proc(scale: ^worldmodel.Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L58)
 
 Add one single dust-kick trauma impulse.
 
@@ -313,7 +434,7 @@ Add one single dust-kick trauma impulse.
 screenshake_on_dust_kick_adds_trauma :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L34)
 
 Verify a single dust kick adds trauma and resets the screenshake clock.
 
@@ -325,7 +446,7 @@ Verify a single dust kick adds trauma and resets the screenshake clock.
 screenshake_on_dust_kick_batch :: proc(scale: ^worldmodel.Iso_Scale, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L63)
 
 Add one aggregated trauma impulse for batched dust-kick events.
 
@@ -337,9 +458,21 @@ Add one aggregated trauma impulse for batched dust-kick events.
 screenshake_on_dust_kick_batch_uses_stronger_aggregated_impulse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L45)
 
 Verify a batched dust kick produces a stronger aggregated impulse.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-restore-origin"></a>
+
+### `screenshake_restore_origin`
+
+```odin
+screenshake_restore_origin :: proc(scale: ^worldmodel.Iso_Scale, base: geometry.Vector2) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L141)
+
+Restore the projection origin captured by screenshake_apply_origin.
 
 <a id="symbol-odin-odin-src-view-world-projection-procedure-screenshake-set-offsets-from-trauma"></a>
 
@@ -349,7 +482,7 @@ Verify a batched dust kick produces a stronger aggregated impulse.
 screenshake_set_offsets_from_trauma :: proc(scale: ^worldmodel.Iso_Scale) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L94)
 
 Rebuild current shake offsets from trauma and phase without advancing time.
 
@@ -361,7 +494,7 @@ Rebuild current shake offsets from trauma and phase without advancing time.
 screenshake_update :: proc(scale: ^worldmodel.Iso_Scale, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L104)
 
 Advance trauma envelope and synthesize per-frame x/y shake offsets.
 
@@ -373,7 +506,7 @@ Advance trauma envelope and synthesize per-frame x/y shake offsets.
 screenshake_update_decays_and_clears_deterministically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection_test.odin#L57)
 
 Verify screenshake decay clears all state at the bounded duration.
 
@@ -385,7 +518,7 @@ Verify screenshake decay clears all state at the bounded duration.
 simd_batch_projection_available :: proc() -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L30)
 
 Report whether the configured build can execute hardware SIMD projection.
 
@@ -397,6 +530,18 @@ Report whether the configured build can execute hardware SIMD projection.
 store_simd_projection :: proc(out: []geometry.Vector2, index: int, screen_x, screen_y: simd.f32x4) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/view/world/projection/projection.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L236)
 
 Batch-project decomposed arrays using core:simd f32x4 operations.
+
+<a id="symbol-odin-odin-src-view-world-projection-procedure-viewport-scale-factor"></a>
+
+### `viewport_scale_factor`
+
+```odin
+viewport_scale_factor :: proc(scale: worldmodel.Iso_Scale) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/projection/projection.odin#L174)
+
+viewport_scale_factor reports the uniform fit relative to the reference view.

@@ -2,12 +2,12 @@
 
 # Odin Package `termgraphicsprepare`
 
-Source: [`src/terminal/graphics/prepare`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare)
+Source: [`src/terminal/graphics/prepare`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare)
 
 ## Source Files
 
-- [`src/terminal/graphics/prepare/gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin)
-- [`src/terminal/graphics/prepare/prepare.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin)
+- [`src/terminal/graphics/prepare/gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin)
+- [`src/terminal/graphics/prepare/prepare.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/terminal/graphics/prepare`](https://github.com/derekshoneycutt/Euc
 Encoded_Image_Format :: enum u8 {Unknown, Png, Jpeg, Gif}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L11)
 
 Encoded image formats admitted by static terminal graphics protocols.
 
@@ -31,7 +31,7 @@ Encoded image formats admitted by static terminal graphics protocols.
 Prepare_Kind :: enum u8 {Encoded_Image, Animated_Gif, Zlib_Rgb, Zlib_Rgba, Sixel}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L19)
 
 Finite CPU preparation selected after synchronous protocol validation.
 
@@ -45,7 +45,7 @@ Finite CPU preparation selected after synchronous protocol validation.
 decode_gif_animation :: proc(bytes: []u8, limits: Gif_Animation_Limits, destination: Gif_Decode_Destination, attachment_limits: termattachment.Limits, token: taskpool.Task_Cancellation_Token = {}) -> (: Gif_Animation_Inspection, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L511)
 
 Inspect and decode a GIF for callers that do not already own preflight metadata.
 
@@ -57,7 +57,7 @@ Inspect and decode a GIF for callers that do not already own preflight metadata.
 decode_preflighted_gif_animation :: proc(bytes: []u8, request: Gif_Preflighted_Decode_Request, token: taskpool.Task_Cancellation_Token = {}) -> (: Gif_Animation_Inspection, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L481)
 
 Decode one preflighted GIF into exact caller-owned pixels and frame descriptors.
 
@@ -72,7 +72,7 @@ Returns:
 decode_zlib_exact :: proc(input, output: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L280)
 
 Decode one complete zlib stream into an exact borrowed destination without growth.
 
@@ -84,7 +84,7 @@ Decode one complete zlib stream into an exact borrowed destination without growt
 encoded_image_dimensions :: proc(bytes: []u8, format: Encoded_Image_Format) -> Image_Dimensions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L135)
 
 Read dimensions from one canonical PNG, JPEG, or GIF header.
 
@@ -96,7 +96,7 @@ Read dimensions from one canonical PNG, JPEG, or GIF header.
 encoded_image_format :: proc(bytes: []u8) -> Encoded_Image_Format {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L169)
 
 Classify one supported encoded image from its canonical signature.
 
@@ -111,7 +111,7 @@ Returns:
 gif_animation_limits :: proc(limits: termattachment.Limits) -> Gif_Animation_Limits {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L71)
 
 Convert attachment policy into the complete bounded GIF decode policy.
 
@@ -127,7 +127,7 @@ Returns:
 gif_decode_cancelled :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L472)
 
 Poll one task-pool cancellation token through the native decoder boundary.
 
@@ -139,7 +139,7 @@ Poll one task-pool cancellation token through the native decoder boundary.
 gif_preflight_matches_decode :: proc(bytes: []u8, limits: Gif_Animation_Limits, inspection: Gif_Animation_Inspection, destination: Gif_Decode_Destination) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L388)
 
 Validate scalar preflight metadata against immutable input and exact destinations.
 
@@ -151,7 +151,7 @@ Validate scalar preflight metadata against immutable input and exact destination
 gif_skip_color_table :: proc(bytes: []u8, index: ^int, packed: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L121)
 
 Skip a global or local color table selected by one packed descriptor byte.
 
@@ -163,7 +163,7 @@ Skip a global or local color table selected by one packed descriptor byte.
 gif_skip_sub_blocks :: proc(bytes: []u8, index: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L103)
 
 Skip one complete GIF data sub-block chain.
 
@@ -175,7 +175,7 @@ Skip one complete GIF data sub-block chain.
 gif_stream_metadata_matches :: proc(actual, preflight: Gif_Animation_Inspection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L423)
 
 Compare metadata produced by the complete authoritative stream walk.
 
@@ -187,7 +187,7 @@ Compare metadata produced by the complete authoritative stream walk.
 gif_walk :: proc(bytes: []u8, limits: Gif_Animation_Limits, token: taskpool.Task_Cancellation_Token = {}) -> Gif_Animation_Inspection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L314)
 
 Walk a complete GIF stream and validate authoritative animation metadata.
 
@@ -199,7 +199,7 @@ Walk a complete GIF stream and validate authoritative animation metadata.
 gif_walk_application :: proc(bytes: []u8, state: ^Gif_Walk_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L179)
 
 Consume one application extension and recover a Netscape-style loop count.
 
@@ -211,7 +211,7 @@ Consume one application extension and recover a Netscape-style loop count.
 gif_walk_application_blocks :: proc(bytes: []u8, state: ^Gif_Walk_State, is_loop: bool, found_loop: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L149)
 
 Walk application sub-blocks and retain a recognized loop-count record.
 
@@ -223,7 +223,7 @@ Walk application sub-blocks and retain a recognized loop-count record.
 gif_walk_extension :: proc(bytes: []u8, state: ^Gif_Walk_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L200)
 
 Consume one extension block while retaining animation metadata when relevant.
 
@@ -235,7 +235,7 @@ Consume one extension block while retaining animation metadata when relevant.
 gif_walk_finish :: proc(result: ^Gif_Animation_Inspection, state: Gif_Walk_State, limits: Gif_Animation_Limits, expected_frame_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L232)
 
 Finalize loop metadata and validate bounded finite playback duration.
 
@@ -247,7 +247,7 @@ Finalize loop metadata and validate bounded finite playback duration.
 gif_walk_frame_table :: proc(bytes: []u8, request: Gif_Preflighted_Decode_Request, token: taskpool.Task_Cancellation_Token) -> Gif_Animation_Inspection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L435)
 
 Walk one complete GIF and build authoritative caller-owned frame descriptors.
 
@@ -259,7 +259,7 @@ Walk one complete GIF and build authoritative caller-owned frame descriptors.
 gif_walk_graphic_control :: proc(bytes: []u8, state: ^Gif_Walk_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L134)
 
 Consume one Graphic Control Extension and retain its delay for the next frame.
 
@@ -271,7 +271,7 @@ Consume one Graphic Control Extension and retain its delay for the next frame.
 gif_walk_image :: proc(bytes: []u8, state: ^Gif_Walk_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L217)
 
 Consume one image descriptor and its complete compressed-data block chain.
 
@@ -283,7 +283,7 @@ Consume one image descriptor and its complete compressed-data block chain.
 gif_walk_marker :: proc(bytes: []u8, request: Gif_Walk_Marker_Request, state: ^Gif_Walk_State, result: ^Gif_Animation_Inspection) -> (finished, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L292)
 
 Walk a complete GIF stream and optionally copy one delay per image descriptor.
 
@@ -295,7 +295,7 @@ Walk a complete GIF stream and optionally copy one delay per image descriptor.
 gif_walk_record_frame :: proc(result: ^Gif_Animation_Inspection, state: ^Gif_Walk_State, request: Gif_Walk_Marker_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L253)
 
 Record and normalize one frame delay after its complete image block is valid.
 
@@ -307,7 +307,7 @@ Record and normalize one frame delay after its complete image block is valid.
 gif_walk_request_valid :: proc(bytes: []u8, limits: Gif_Animation_Limits, token: taskpool.Task_Cancellation_Token) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L278)
 
 Report whether one GIF walk request is valid before reading stream metadata.
 
@@ -319,7 +319,7 @@ Report whether one GIF walk request is valid before reading stream metadata.
 gif_word :: proc(bytes: []u8, index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L98)
 
 Read one little-endian GIF word from a previously bounds-checked offset.
 
@@ -331,7 +331,7 @@ Read one little-endian GIF word from a previously bounds-checked offset.
 inspect_gif_animation :: proc(bytes: []u8, limits: Gif_Animation_Limits, token: taskpool.Task_Cancellation_Token = {}) -> Gif_Animation_Inspection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L358)
 
 Inspect one complete GIF without allocating or interpreting compressed pixels.
 
@@ -343,7 +343,7 @@ Inspect one complete GIF without allocating or interpreting compressed pixels.
 inspect_image :: proc(bytes: []u8, limits: termattachment.Limits) -> Image_Inspection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L195)
 
 Inspect encoded dimensions synchronously under attachment policy.
 
@@ -363,7 +363,7 @@ Returns:
 jpeg_dimensions :: proc(bytes: []u8) -> Image_Dimensions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L99)
 
 Read dimensions from one bounded JPEG marker stream before scan data begins.
 
@@ -375,7 +375,7 @@ Read dimensions from one bounded JPEG marker stream before scan data begins.
 jpeg_frame_dimensions :: proc(bytes: []u8, index, segment_length: int) -> Image_Dimensions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L88)
 
 Read dimensions from one validated JPEG start-of-frame segment.
 
@@ -387,7 +387,7 @@ Read dimensions from one validated JPEG start-of-frame segment.
 jpeg_is_start_of_frame :: proc(marker: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L82)
 
 Return whether one JPEG marker carries frame dimensions.
 
@@ -399,7 +399,7 @@ Return whether one JPEG marker carries frame dimensions.
 prepare :: proc(request: ^Prepare_Request, token: taskpool.Task_Cancellation_Token = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L531)
 
 Perform one finite CPU raster preparation without calling display APIs.
 
@@ -414,7 +414,7 @@ Returns:
 prepare_animated_gif :: proc(request: ^Prepare_Request, token: taskpool.Task_Cancellation_Token = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L259)
 
 Decode one admitted animated GIF into reserved canvases and descriptors.
 
@@ -430,7 +430,7 @@ Returns:
 prepare_encoded_image :: proc(request: ^Prepare_Request, token: taskpool.Task_Cancellation_Token = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L217)
 
 Decode one inspected PNG, JPEG, or GIF first frame into exact RGBA storage.
 
@@ -442,7 +442,7 @@ Decode one inspected PNG, JPEG, or GIF first frame into exact RGBA storage.
 prepare_sixel :: proc(request: ^Prepare_Request, token: taskpool.Task_Cancellation_Token = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L499)
 
 Expand one validated Sixel stream into exact RGBA storage.
 
@@ -454,7 +454,7 @@ Expand one validated Sixel stream into exact RGBA storage.
 prepare_zlib :: proc(request: ^Prepare_Request, bytes_per_pixel: int, token: taskpool.Task_Cancellation_Token = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L294)
 
 Expand one zlib stream into an exact raw RGB or RGBA destination.
 
@@ -466,7 +466,7 @@ Expand one zlib stream into an exact raw RGB or RGBA destination.
 read_u16_be :: proc(bytes: []u8, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L71)
 
 Read one big-endian 16-bit value from a validated byte offset.
 
@@ -478,7 +478,7 @@ Read one big-endian 16-bit value from a validated byte offset.
 read_u32_be :: proc(bytes: []u8, offset: int) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L76)
 
 Read one big-endian 32-bit value from a validated byte offset.
 
@@ -490,7 +490,7 @@ Read one big-endian 32-bit value from a validated byte offset.
 sixel_apply_command :: proc(request: ^Prepare_Request, state: ^Sixel_State, index: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L466)
 
 Apply one Sixel data or control byte at the mutable input position.
 
@@ -502,7 +502,7 @@ Apply one Sixel data or control byte at the mutable input position.
 sixel_hls :: proc(hue, lightness, saturation: int) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L374)
 
 Convert one Sixel HLS definition to packed opaque RGBA.
 
@@ -517,7 +517,7 @@ Returns:
 sixel_number :: proc(bytes: []u8, index: ^int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L328)
 
 Parse one decimal Sixel parameter at a mutable byte offset.
 
@@ -529,7 +529,7 @@ Parse one decimal Sixel parameter at a mutable byte offset.
 sixel_paint :: proc(request: ^Prepare_Request, state: ^Sixel_State, byte: u8, repeat: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L406)
 
 Paint one repeated Sixel data byte within the exact output extent.
 
@@ -541,7 +541,7 @@ Paint one repeated Sixel data byte within the exact output extent.
 sixel_palette :: proc(state: ^Sixel_State, values: [5]int, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L432)
 
 Apply one Sixel palette selection or RGB/HLS definition.
 
@@ -553,7 +553,7 @@ Apply one Sixel palette selection or RGB/HLS definition.
 sixel_parameters :: proc(bytes: []u8, index: ^int) -> (: [5]int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L343)
 
 Parse up to five semicolon-delimited Sixel command values.
 
@@ -565,7 +565,7 @@ Parse up to five semicolon-delimited Sixel command values.
 sixel_write_color :: proc(output: []u8, pixel: int, color: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L362)
 
 Store one packed Sixel color into an RGBA output pixel.
 
@@ -579,7 +579,7 @@ Store one packed Sixel color into an RGBA output pixel.
 Gif_Animation_Inspection :: struct {width: int, height: int, frame_count: int, decoded_byte_count: int, temporary_decode_byte_count: int, peak_byte_count: int, total_duration_ns: u64, repeat_count: int, has_loop_extension: bool, infinite: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L21)
 
 Allocation-free metadata and exact decoded size for one admitted animated GIF.
 
@@ -591,7 +591,7 @@ Allocation-free metadata and exact decoded size for one admitted animated GIF.
 Gif_Animation_Limits :: struct {encoded_byte_limit: int, dimension_limit: int, image_pixel_limit: int, frame_limit: int, decoded_byte_limit: int, peak_byte_limit: int, min_frame_duration_ns: u64, max_frame_duration_ns: u64, duration_ns_limit: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L8)
 
 Explicit limits applied before an animated GIF decoder may allocate.
 
@@ -603,7 +603,7 @@ Explicit limits applied before an animated GIF decoder may allocate.
 Gif_Decode_Destination :: struct {frame_bytes: []u8, frames: []termattachment.Animation_Frame}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L36)
 
 Caller-owned exact destinations for one animated GIF decode.
 
@@ -615,7 +615,7 @@ Caller-owned exact destinations for one animated GIF decode.
 Gif_Preflighted_Decode_Request :: struct {limits: Gif_Animation_Limits, inspection: Gif_Animation_Inspection, destination: Gif_Decode_Destination, attachment_limits: termattachment.Limits}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L42)
 
 Complete limits, metadata, and destinations for one preflighted GIF decode.
 
@@ -627,7 +627,7 @@ Complete limits, metadata, and destinations for one preflighted GIF decode.
 Gif_Walk_Marker_Request :: struct {limits: Gif_Animation_Limits, frames: []termattachment.Animation_Frame, attachment_limits: termattachment.Limits, canvas_byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L59)
 
 Immutable policy and optional frame storage for one GIF marker transaction.
 
@@ -639,7 +639,7 @@ Immutable policy and optional frame storage for one GIF marker transaction.
 Gif_Walk_State :: struct {index: int, pending_delay_ms: int, repeat_count: int, has_loop_extension: bool, infinite: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/gif.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/gif.odin#L50)
 
 Mutable state for one allocation-free GIF block walk.
 
@@ -651,7 +651,7 @@ Mutable state for one allocation-free GIF block walk.
 Image_Dimensions :: struct {width: int, height: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L36)
 
 Bounded dimensions extracted without allocating decoder state.
 
@@ -663,7 +663,7 @@ Bounded dimensions extracted without allocating decoder state.
 Image_Inspection :: struct {format: Encoded_Image_Format, width: int, height: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L28)
 
 Bounded scalar result of inspecting an encoded image header.
 
@@ -675,7 +675,7 @@ Bounded scalar result of inspecting an encoded image header.
 Prepare_Request :: struct {kind: Prepare_Kind, input: []u8, width: int, height: int, output: []u8, animation_frames: []termattachment.Animation_Frame, attachment_limits: termattachment.Limits, gif_inspection: Gif_Animation_Inspection, palette: [256]u32, palette_count: int, transparent_background: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L43)
 
 Complete borrowed input and exclusive output for one finite preparation.
 
@@ -687,6 +687,6 @@ Complete borrowed input and exclusive output for one finite preparation.
 Sixel_State :: struct {x: int, y: int, selected_color: int, palette: [256]u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/terminal/graphics/prepare/prepare.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/prepare/prepare.odin#L63)
 
 Mutable Sixel raster state used only during one worker preparation.

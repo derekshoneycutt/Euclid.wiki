@@ -2,13 +2,13 @@
 
 # Odin Package `allocation`
 
-Source: [`src/evidence/allocation`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation)
+Source: [`src/evidence/allocation`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation)
 
 Package allocation records selected Odin allocator-domain evidence.
 
 ## Source Files
 
-- [`src/evidence/allocation/allocation.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin)
+- [`src/evidence/allocation/allocation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin)
 
 ## Enums
 
@@ -17,10 +17,10 @@ Package allocation records selected Odin allocator-domain evidence.
 ### `Arena_Domain_Kind`
 
 ```odin
-Arena_Domain_Kind :: enum u8 {Animation, Snapshot_Slots, Display_Cache}
+Arena_Domain_Kind :: enum u8 {Animation, Snapshot_Slots, Display_Cache, Sharing_Exchange}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L14)
 
 Stable allocation ownership domains accepted by scenario checkpoints.
 
@@ -34,7 +34,7 @@ Stable allocation ownership domains accepted by scenario checkpoints.
 arena_checkpoint :: proc(baselines: ^Arena_Baselines, kind: Arena_Domain_Kind, snapshot: Arena_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L300)
 
 Store one owner-sampled arena baseline without allocating.
 
@@ -46,7 +46,7 @@ Store one owner-sampled arena baseline without allocating.
 arena_domain_kind :: proc(name: string) -> (: Arena_Domain_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L285)
 
 Resolve one stable scenario allocation-domain name.
 
@@ -58,7 +58,7 @@ Resolve one stable scenario allocation-domain name.
 arena_matches_baseline :: proc(baselines: ^Arena_Baselines, kind: Arena_Domain_Kind, snapshot: Arena_Snapshot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L313)
 
 Compare stable usage and lifetime pressure while permitting expected resets.
 
@@ -70,7 +70,7 @@ Compare stable usage and lifetime pressure while permitting expected resets.
 baseline_name :: proc(baseline: ^Baseline) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L280)
 
 Return a borrowed name from fixed baseline storage.
 
@@ -91,7 +91,7 @@ Notes:
 domain_allocator :: proc(domain: ^Domain) -> mem.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L140)
 
 Return the allocator to pass into one explicitly instrumented ownership domain.
 
@@ -109,7 +109,7 @@ Returns:
 domain_checkpoint :: proc(domain: ^Domain, name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L209)
 
 Store or replace a named baseline using fixed domain-owned metadata.
 
@@ -131,7 +131,7 @@ Side effects:
 domain_destroy :: proc(domain: ^Domain) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L125)
 
 Release only tracking metadata; live backing allocations remain caller errors.
 
@@ -152,7 +152,7 @@ Notes:
 domain_has_no_bad_frees :: proc(domain: ^Domain) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L265)
 
 Return whether no invalid free was observed in this domain lifetime.
 
@@ -170,7 +170,7 @@ Returns:
 domain_init :: proc(domain: ^Domain, backing, internals: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L102)
 
 Initialize one explicit tracked allocator domain with separate metadata storage.
 
@@ -196,7 +196,7 @@ Notes:
 domain_matches_baseline :: proc(domain: ^Domain, name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L243)
 
 Test whether current live allocation, byte, and bad-free state matches a baseline.
 
@@ -219,7 +219,7 @@ Notes:
 domain_report :: proc(domain: ^Domain) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L177)
 
 Print final process allocation evidence after the tracked allocator is detached.
 
@@ -234,7 +234,7 @@ Notes:
 domain_snapshot :: proc(domain: ^Domain) -> Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L158)
 
 Copy current counters without logging or allocating.
 
@@ -258,7 +258,7 @@ Notes:
 Arena_Baselines :: struct {snapshots: [ARENA_DOMAIN_COUNT]Arena_Snapshot, observed: [ARENA_DOMAIN_COUNT]Arena_Snapshot, present: [ARENA_DOMAIN_COUNT]bool, observed_present: [ARENA_DOMAIN_COUNT]bool, matched: [ARENA_DOMAIN_COUNT]bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L34)
 
 Fixed baseline state for every scenario-visible arena ownership domain.
 
@@ -270,7 +270,7 @@ Fixed baseline state for every scenario-visible arena ownership domain.
 Arena_Snapshot :: struct {current_used: uint, current_reserved: uint, current_committed: uint, peak_used: uint, peak_reserved: uint, peak_committed: uint, reset_count: u64, initialized_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L22)
 
 Scalar arena usage sampled at an owner-controlled synchronization point.
 
@@ -282,7 +282,7 @@ Scalar arena usage sampled at an owner-controlled synchronization point.
 Baseline :: struct {name: [ALLOCATION_BASELINE_NAME_CAPACITY]u8, name_count: int, snapshot: Snapshot}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L62)
 
 Fixed domain-owned checkpoint used for later allocation-state comparisons.
 
@@ -297,7 +297,7 @@ allocation to the domain being measured.
 Domain :: struct {tracker: mem.Tracking_Allocator, baselines: [ALLOCATION_BASELINE_CAPACITY]Baseline, baseline_count: int, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L75)
 
 Explicit allocator domain with tracking metadata and bounded named baselines.
 
@@ -312,7 +312,7 @@ domain value itself and remain valid until replacement or destruction.
 Snapshot :: struct {live_allocations: int, current_bytes: i64, peak_bytes: i64, total_allocations: i64, bad_frees: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/evidence/allocation/allocation.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/allocation/allocation.odin#L47)
 
 Point-in-time allocation counters copied from one tracked domain.
 

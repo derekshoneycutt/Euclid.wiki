@@ -2,14 +2,28 @@
 
 # Odin Package `bridgemodel`
 
-Source: [`src/bridge/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model)
+Source: [`src/bridge/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model)
 
 ## Source Files
 
-- [`src/bridge/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin)
-- [`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin)
+- [`src/bridge/model/mailbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/mailbox.odin)
+- [`src/bridge/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin)
+- [`src/bridge/model/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin)
+- [`src/bridge/model/status.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/status.odin)
 
 ## Constants
+
+<a id="symbol-odin-odin-src-bridge-model-constant-BRIDGE-STATUS-OK"></a>
+
+### `BRIDGE_STATUS_OK`
+
+```odin
+BRIDGE_STATUS_OK :: 0
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/status.odin#L4)
+
+Stable status values shared by native bridge adapters and their callers.
 
 <a id="symbol-odin-odin-src-bridge-model-constant-Bridge-Color"></a>
 
@@ -19,7 +33,7 @@ Source: [`src/bridge/model`](https://github.com/derekshoneycutt/Euclid/blob/d7a6
 Bridge_Color :: color.Color_RGBA8
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L32)
 
 Bridge_Color preserves the fixed-width RGBA bridge contract.
 
@@ -28,24 +42,25 @@ Bridge_Color preserves the fixed-width RGBA bridge contract.
 ### `Julia_Egress_Dispatch_Proc`
 
 ```odin
-Julia_Egress_Dispatch_Proc :: #type proc(user_data: rawptr, message: ^Julia_Host_Egress) -> bool
+Julia_Egress_Dispatch_Proc :: #type proc(user_data: rawptr, message: ^Julia_Host_Egress)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L408)
 
-Julia_Egress_Dispatch_Proc routes one non-event envelope on the display thread.
+Julia_Egress_Dispatch_Proc borrows one non-event only through display dispatch.
+Destinations must copy anything retained; the router always releases the batch borrow.
 
 <a id="symbol-odin-odin-src-bridge-model-constant-SCENE-COMMAND-BATCH-CAPACITY"></a>
 
 ### `SCENE_COMMAND_BATCH_CAPACITY`
 
 ```odin
-SCENE_COMMAND_BATCH_CAPACITY :: animationmodel.ANIMATION_VALUE_PENDING_WRITE_CAPACITY
+SCENE_COMMAND_BATCH_CAPACITY :: 256
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L22)
 
-SCENE_COMMAND_BATCH_CAPACITY bounds one transactional animation command batch.
+Bound dense completed figures independently of immutable-state write capacity.
 
 <a id="symbol-odin-odin-src-bridge-model-constant-VIEW-SNAPSHOT-SLOT-COUNT"></a>
 
@@ -55,7 +70,7 @@ SCENE_COMMAND_BATCH_CAPACITY bounds one transactional animation command batch.
 VIEW_SNAPSHOT_SLOT_COUNT :: 2
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L27)
 
 View snapshot storage is double-buffered and bounded independently of channel traffic.
 
@@ -69,7 +84,7 @@ View snapshot storage is double-buffered and bounded independently of channel tr
 Animation_Lifecycle_Outcome :: enum u8 {None, Committed, Rolled_Back}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L126)
 
 Animation_Lifecycle_Outcome records transactional lifecycle completion.
 
@@ -81,7 +96,7 @@ Animation_Lifecycle_Outcome records transactional lifecycle completion.
 Animation_Lifecycle_Slot_State :: enum u8 {Free, Pending, Complete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L119)
 
 Animation_Lifecycle_Slot_State tracks ownership of the lifecycle slot.
 
@@ -90,10 +105,10 @@ Animation_Lifecycle_Slot_State tracks ownership of the lifecycle slot.
 ### `Animation_Node_Kind`
 
 ```odin
-Animation_Node_Kind :: enum i32 {Animation = 1, Terminal = 2}
+Animation_Node_Kind :: enum i32 {Animation = 1, Terminal = 2, Builder = 3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L221)
 
 Animation_Node_Kind identifies one node's role in the Julia animation tree.
 
@@ -102,12 +117,24 @@ Animation_Node_Kind identifies one node's role in the Julia animation tree.
 ### `Animation_Operation`
 
 ```odin
-Animation_Operation :: enum i32 {Enter = 1, Tick = 2, Exit = 3, Presentation_Selection_Changed = 4}
+Animation_Operation :: enum i32 {Enter = 1, Tick = 2, Exit = 3, Presentation_Selection_Changed = 4, Show_Completed = 5}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L228)
 
 Animation_Operation identifies a lifecycle operation sent to animation policy.
+
+<a id="symbol-odin-odin-src-bridge-model-enum-Animation-Reveal-Kind"></a>
+
+### `Animation_Reveal_Kind`
+
+```odin
+Animation_Reveal_Kind :: enum u8 {Label, Region, Sweep}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L79)
+
+Animation_Reveal_Kind names one authored target without guessing from geometry.
 
 <a id="symbol-odin-odin-src-bridge-model-enum-Animation-Tick-Slot-State"></a>
 
@@ -117,7 +144,7 @@ Animation_Operation identifies a lifecycle operation sent to animation policy.
 Animation_Tick_Slot_State :: enum u8 {Free, Pending, Complete, Accepted}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L51)
 
 Animation_Tick_Slot_State tracks ownership of one bounded tick slot.
 
@@ -126,12 +153,25 @@ Animation_Tick_Slot_State tracks ownership of one bounded tick slot.
 ### `Communication_Send_Outcome`
 
 ```odin
-Communication_Send_Outcome :: enum u8 {Sent, Queue_Full, Allocation_Failed, Runtime_Stopping, Channel_Closed}
+Communication_Send_Outcome :: enum u8 {Sent, Queue_Full, Allocation_Failed, Runtime_Stopping, Channel_Closed, Storage_Full}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L344)
 
 Communication_Send_Outcome distinguishes pressure, allocation, and closure failures.
+Queue_Full also reports temporarily paused admission during a mailbox drain.
+
+<a id="symbol-odin-odin-src-bridge-model-enum-Exercise-Operation-State"></a>
+
+### `Exercise_Operation_State`
+
+```odin
+Exercise_Operation_State :: enum u8 {Idle, Queued, Admitted, Waiting, Ready}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L272)
+
+Exercise_Operation_State separates admission, worker ownership, and completed copy-out.
 
 <a id="symbol-odin-odin-src-bridge-model-enum-Julia-Event-Kind"></a>
 
@@ -141,7 +181,7 @@ Communication_Send_Outcome distinguishes pressure, allocation, and closure failu
 Julia_Event_Kind :: enum {Initialized, Invoke_Complete, Animation_Tick_Complete, Shutdown_Complete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L43)
 
 Julia_Event_Kind identifies legacy owner-to-display completion events.
 
@@ -153,7 +193,7 @@ Julia_Event_Kind identifies legacy owner-to-display completion events.
 Julia_Lifecycle_State :: enum {Not_Started, Starting, Ready, Shutdown_Requested, Failed, Stopped}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L80)
 
 Julia_Lifecycle_State tracks the embedded runtime service lifecycle.
 
@@ -165,7 +205,7 @@ Julia_Lifecycle_State tracks the embedded runtime service lifecycle.
 Julia_Reload_Failure_Injection :: enum u8 {None, Candidate_Load, Animation_Enter}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L100)
 
 Julia_Reload_Failure_Injection selects one scenario-only reload failure site.
 
@@ -177,7 +217,7 @@ Julia_Reload_Failure_Injection selects one scenario-only reload failure site.
 Julia_Reload_State :: enum {Idle, Quiescing, Including, Registering, Publishing, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L90)
 
 Julia_Reload_State tracks one transactional runtime reload.
 
@@ -189,7 +229,7 @@ Julia_Reload_State tracks one transactional runtime reload.
 Julia_Request_Kind :: enum {Initialize, Invoke, Animation_Tick, Shutdown}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L35)
 
 Julia_Request_Kind identifies legacy display-to-owner control requests.
 
@@ -198,12 +238,48 @@ Julia_Request_Kind identifies legacy display-to-owner control requests.
 ### `Scene_Command_Kind`
 
 ```odin
-Scene_Command_Kind :: enum u8 {Set_Shape_Position, Set_Shape_Color, Set_Shape_Active_Color, Set_Shape_Brush, Set_Shape_Arc, Set_Shape_Trochoid, Set_Shape_Trochoid_Frontier, Set_Trochoid_Tool, Set_Trochoid_Tool_Parameter, Set_Shape_Cycloid, Set_Shape_Cycloid_Frontier, Set_Cycloid_Tool_Line, Set_Cycloid_Tool, Set_Cycloid_Tool_Parameter, Set_Shape_Visible, Set_Shape_Active_Feature, Set_Tool_Position, Set_Tool_Lock, Emit_Trailing_Particle, Emit_Flicker_Particle, Notify_Animation_Cycle_Boundary}
+Scene_Command_Kind :: enum u8 {Set_Shape_Position, Set_Shape_Color, Set_Shape_Active_Color, Set_Shape_Brush, Set_Shape_Arc, Set_Shape_Trochoid, Set_Shape_Trochoid_Frontier, Set_Trochoid_Tool, Set_Trochoid_Tool_Parameter, Set_Shape_Cycloid, Set_Shape_Cycloid_Frontier, Set_Cycloid_Tool_Line, Set_Cycloid_Tool, Set_Cycloid_Tool_Parameter, Set_Shape_Visible, Reveal_Label, Reveal_Region, Reveal_Sweep, Set_Shape_Active_Feature, Set_Tool_Position, Set_Tool_Lock, Emit_Trailing_Particle, Notify_Animation_Cycle_Boundary, Set_Shape_Parabola, Set_Shape_Parabola_Frontier, Set_Shape_Hyperbola, Set_Shape_Hyperbola_Frontier, Set_Parabola_Tool_Geometry, Set_Parabola_Tool_Parameter, Set_Parabola_Tool_Active, Set_Hyperbola_Tool_Geometry, Set_Hyperbola_Tool_Parameter, Set_Hyperbola_Tool_Active, Set_Shape_Orientation, Apply_Native_Modifier, Submit_Active_Operation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L39)
 
 Scene_Command_Kind identifies one display-owned scene mutation request.
+
+<a id="symbol-odin-odin-src-bridge-model-enum-Scene-Producer-Kind"></a>
+
+### `Scene_Producer_Kind`
+
+```odin
+Scene_Producer_Kind :: enum u8 {Julia, Native}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L117)
+
+Scene_Command_Batch owns one animation tick's transactional scene mutations.
+
+<a id="symbol-odin-odin-src-bridge-model-enum-User-Exercise-Operation-State"></a>
+
+### `User_Exercise_Operation_State`
+
+```odin
+User_Exercise_Operation_State :: enum u8 {Idle, Queued, Waiting, Ready}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L300)
+
+User_Exercise_Operation_State separates egress admission and joined completion.
+
+<a id="symbol-odin-odin-src-bridge-model-enum-User-Exercise-Result-Status"></a>
+
+### `User_Exercise_Result_Status`
+
+```odin
+User_Exercise_Result_Status :: enum u8 {Unavailable, Ready, Invalid_Request, Not_Found, Retired, Database_Failed, Missing_Animation, Busy, Reference_Collision, Identity_Collision, Read_Only, Superseded}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L308)
+
+User_Exercise_Result_Status keeps store, alias, and owner failures distinguishable.
 
 <a id="symbol-odin-odin-src-bridge-model-enum-View-Snapshot-Slot-State"></a>
 
@@ -213,11 +289,109 @@ Scene_Command_Kind identifies one display-owned scene mutation request.
 View_Snapshot_Slot_State :: enum u8 {Free, Reserved, Pending, Complete, Published}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L163)
 
 View_Snapshot_Slot_State tracks one snapshot through staging and publication.
 
+## Procedures
+
+<a id="symbol-odin-odin-src-bridge-model-procedure-animation-capture-rate-ready"></a>
+
+### `animation_capture_rate_ready`
+
+```odin
+animation_capture_rate_ready :: proc(service: ^Julia_Runtime_Service) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L524)
+
+animation_capture_rate_ready excludes accelerated work from a new recording cycle.
+
+<a id="symbol-odin-odin-src-bridge-model-procedure-exercise-header-invalidate-requests"></a>
+
+### `exercise_header_invalidate_requests`
+
+```odin
+exercise_header_invalidate_requests :: proc(sequence: ^Exercise_Header_Request_Sequence, last_applied: ^u64) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L516)
+
+Invalidate producer requests issued before a display-owned hide or navigation.
+
+<a id="symbol-odin-odin-src-bridge-model-procedure-exercise-header-request-latest"></a>
+
+### `exercise_header_request_latest`
+
+```odin
+exercise_header_request_latest :: proc(sequence: ^Exercise_Header_Request_Sequence) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L508)
+
+Snapshot the latest issued request before a lifecycle transition begins.
+
+<a id="symbol-odin-odin-src-bridge-model-procedure-exercise-header-request-next"></a>
+
+### `exercise_header_request_next`
+
+```odin
+exercise_header_request_next :: proc(sequence: ^Exercise_Header_Request_Sequence) -> u64 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L497)
+
+Reserve an exercise-header request identity on its producer thread.
+
 ## Structs
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Active-Operation-Batch-Submission"></a>
+
+### `Active_Operation_Batch_Submission`
+
+```odin
+Active_Operation_Batch_Submission :: struct {request: operations.Active_Operation_Submission_Request, reservation: operations.Active_Operation_Reservation, reserved: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L147)
+
+Active_Operation_Batch_Submission ties a captured marker to display admission.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Active-Operation-Outcome-Acknowledged"></a>
+
+### `Active_Operation_Outcome_Acknowledged`
+
+```odin
+Active_Operation_Outcome_Acknowledged :: struct {identity: operations.Active_Operation_Outcome_Identity}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L201)
+
+Active_Operation_Outcome_Acknowledged returns consumer receipt to display ownership.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Active-Operation-Outcome-Ready"></a>
+
+### `Active_Operation_Outcome_Ready`
+
+```odin
+Active_Operation_Outcome_Ready :: struct {request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64, outcome_generation: u64, state: u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L181)
+
+Active_Operation_Outcome_Ready owns one correlated terminal operation result.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Active-Operation-Progress-Ready"></a>
+
+### `Active_Operation_Progress_Ready`
+
+```odin
+Active_Operation_Progress_Ready :: struct {request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64, elapsed: f64, duration: f64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L191)
+
+Active_Operation_Progress_Ready carries one immutable accepted-time observation.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-Animation-Lifecycle-Slot"></a>
 
@@ -227,7 +401,7 @@ View_Snapshot_Slot_State tracks one snapshot through staging and publication.
 Animation_Lifecycle_Slot :: struct {state: Animation_Lifecycle_Slot_State, outcome: Animation_Lifecycle_Outcome, request_id: u64, reservation_generation: u64, runtime_generation: u64, animation_generation: u64, selected_stable_id: uuid.Identifier, reset_requested: bool, reload_requested: bool, host_state: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L133)
 
 Animation_Lifecycle_Slot owns one checked lifecycle transaction.
 
@@ -239,7 +413,7 @@ Animation_Lifecycle_Slot owns one checked lifecycle transaction.
 Animation_Lifecycle_Slot_Handle :: struct {index: i32, reservation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L113)
 
 Animation_Lifecycle_Slot_Handle identifies one lifecycle reservation generation.
 
@@ -251,19 +425,31 @@ Animation_Lifecycle_Slot_Handle identifies one lifecycle reservation generation.
 Animation_Query_Snapshot :: struct {content_specification: contentmodel.Animation_Content_Specification, animation_generation: u64, shapes: shapemodel.Shape_Query_Snapshot, animation_values_valid: bool, animation_values: animationmodel.Animation_Value_Snapshot}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L154)
 
 Animation_Query_Snapshot is the immutable native state visible to one animation tick.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Animation-Reveal-Descriptor"></a>
+
+### `Animation_Reveal_Descriptor`
+
+```odin
+Animation_Reveal_Descriptor :: struct {kind: Animation_Reveal_Kind, owner_entity: u64, duration: f32}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L86)
+
+Animation_Reveal_Descriptor owns one bounded reveal request in a tick batch.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-Animation-Tick-Slot"></a>
 
 ### `Animation_Tick_Slot`
 
 ```odin
-Animation_Tick_Slot :: struct {state: Animation_Tick_Slot_State, request_id: u64, reservation_generation: u64, generation: u64, sequence: u64, host_state: rawptr, animation: ^Euclid_Julia_Animation_Interface, dt: f32, submitted_at: time.Tick, query_snapshot: Animation_Query_Snapshot, scene_batch: Scene_Command_Batch}
+Animation_Tick_Slot :: struct {state: Animation_Tick_Slot_State, request_id: u64, reservation_generation: u64, generation: u64, sequence: u64, host_state: rawptr, animation: ^Euclid_Julia_Animation_Interface, dt: f32, maintenance_dt: f32, accelerated: bool, show_completed: bool, effective_progress: f64, formation_intervals: [FORMATION_TIME_INTERVAL_CAPACITY]Formation_Time_Interval, formation_interval_count: int, submitted_at: time.Tick, query_snapshot: Animation_Query_Snapshot, scene_batch: Scene_Command_Batch}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L59)
 
 Animation_Tick_Slot owns one immutable query and transactional result batch.
 
@@ -275,21 +461,34 @@ Animation_Tick_Slot owns one immutable query and transactional result batch.
 Animation_Tick_Slot_Handle :: struct {index: i32, reservation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L107)
 
 Animation_Tick_Slot_Handle identifies one reservation generation.
 
-<a id="symbol-odin-odin-src-bridge-model-struct-Communication-Link"></a>
+<a id="symbol-odin-odin-src-bridge-model-struct-Consumer-Mailbox"></a>
 
-### `Communication_Link`
+### `Consumer_Mailbox`
 
 ```odin
-Communication_Link :: struct ($T: typeid) {outbound: chan.Chan(^T), returns: chan.Chan(^T), pool: tlsf.Allocator, backing: []byte, backing_allocator: mem.Allocator}
+Consumer_Mailbox :: struct ($T: typeid) {mutex: sync.Mutex, changed: sync.Cond, arena: vmem.Arena, first: ^Mailbox_Node(T), last: ^Mailbox_Node(T), borrowed: ^Mailbox_Node(T), accepted_bytes: int, byte_limit: int, outstanding: int, count_limit: int, peak_outstanding: int, peak_bytes: int, publication_count: u64, publication_time: time.Duration, lock_wait_time: time.Duration, copy_time: time.Duration, draining: bool, closed: bool, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/mailbox.odin#L16)
 
-Communication_Link owns bounded channels and producer-side envelope storage.
+Consumer_Mailbox pauses admission while its sole consumer drains and resets the arena.
+The initialized arena stays at a stable address; dispatch never holds the mutex.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Consumer-Mailbox-Diagnostics"></a>
+
+### `Consumer_Mailbox_Diagnostics`
+
+```odin
+Consumer_Mailbox_Diagnostics :: struct {accepted_bytes: int, byte_limit: int, outstanding: int, peak_outstanding: int, peak_bytes: int, publication_count: u64, publication_time: time.Duration, lock_wait_time: time.Duration, copy_time: time.Duration}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/mailbox.odin#L46)
+
+Consumer_Mailbox_Diagnostics reports logical admission pressure, not physical backing.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-Euclid-Julia-Animation-Interface"></a>
 
@@ -299,7 +498,7 @@ Communication_Link owns bounded channels and producer-side envelope storage.
 Euclid_Julia_Animation_Interface :: struct {entry: ^julialib.jl_value_t, name: string, stable_id: uuid.Identifier, node_kind: Animation_Node_Kind, sibling_order: i32, catalog_order: i32, implementation_path: string, is_expanded: bool, is_selected: bool, first_child: ^Euclid_Julia_Animation_Interface, last_child: ^Euclid_Julia_Animation_Interface, parent: ^Euclid_Julia_Animation_Interface, next_sibling: ^Euclid_Julia_Animation_Interface, prev_sibling: ^Euclid_Julia_Animation_Interface, next_in_registry: ^Euclid_Julia_Animation_Interface, prev_in_registry: ^Euclid_Julia_Animation_Interface}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L237)
 
 Euclid_Julia_Animation_Interface retains one Julia animation entry and tree links.
 
@@ -311,7 +510,7 @@ Euclid_Julia_Animation_Interface retains one Julia animation entry and tree link
 Euclid_Julia_Animation_Iterator :: struct {current: ^Euclid_Julia_Animation_Interface}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L266)
 
 Euclid_Julia_Animation_Iterator tracks traversal through the animation registry.
 
@@ -323,7 +522,7 @@ Euclid_Julia_Animation_Iterator tracks traversal through the animation registry.
 Euclid_Julia_Animation_Lookup_Entry :: struct {is_occupied: bool, stable_id: uuid.Identifier, animation: ^Euclid_Julia_Animation_Interface}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L259)
 
 Euclid_Julia_Animation_Lookup_Entry stores one bounded registry lookup slot.
 
@@ -335,9 +534,57 @@ Euclid_Julia_Animation_Lookup_Entry stores one bounded registry lookup slot.
 Euclid_Julia_Interface :: struct {invoke_with_exception_diagnostics: ^julialib.jl_value_t, init_scripts: ^julialib.jl_value_t, global_loop: ^julialib.jl_value_t, asset_package_identity: [32]byte, asset_package_identity_valid: bool, content_generation: u64, null_animation: Euclid_Julia_Animation_Interface, current_animation: ^Euclid_Julia_Animation_Interface, selected_animation: ^Euclid_Julia_Animation_Interface, pending_animation_reset: bool, animation_reset_cooldown_remaining: f32, animation_head: ^Euclid_Julia_Animation_Interface, animation_tail: ^Euclid_Julia_Animation_Interface, animation_count: int, animation_lookup_entries: []Euclid_Julia_Animation_Lookup_Entry, animation_lookup_capacity: int, animation_lookup_count: int, animation_registry_arena: vmem.Arena, animation_registry_allocator: runtime.Allocator, animation_registry_arena_initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L271)
 
 Euclid_Julia_Interface owns one generation's Julia handles and animation registry.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Exercise-Header-Request-Sequence"></a>
+
+### `Exercise_Header_Request_Sequence`
+
+```odin
+Exercise_Header_Request_Sequence :: struct {mutex: sync.Mutex, last_issued: u64}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L337)
+
+Exercise_Header_Request_Sequence synchronizes request ordering across owners.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Exercise-Header-Update"></a>
+
+### `Exercise_Header_Update`
+
+```odin
+Exercise_Header_Update :: struct {animation_generation: u64, request_id: u64, visible: bool, text: []u8}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L255)
+
+Exercise_Header_Update carries bounded text to the display-owned header state.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Exercise-Operation"></a>
+
+### `Exercise_Operation`
+
+```odin
+Exercise_Operation :: struct {mutex: sync.Mutex, next_token: u64, inflight_token: u64, state: Exercise_Operation_State, intent: Exercise_Query_Intent, index_generation: u64, result: contentmodel.Exercise_Query_Result}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L281)
+
+Exercise_Operation is one bounded reply slot, guarded across Julia and display owners.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Exercise-Query-Intent"></a>
+
+### `Exercise_Query_Intent`
+
+```odin
+Exercise_Query_Intent :: struct {token: u64, animation_generation: u64, header_request_id: u64, load: bool, query: contentmodel.Exercise_Query_Request}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L263)
+
+Exercise_Query_Intent crosses the existing Julia egress with no borrowed storage.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-Julia-Completion"></a>
 
@@ -347,7 +594,7 @@ Euclid_Julia_Interface owns one generation's Julia handles and animation registr
 Julia_Completion :: struct {request_id: u64, succeeded: bool, evidence: [JULIA_EVIDENCE_HANDOFF_CAPACITY]evidence_trace.Event, evidence_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L208)
 
 Julia_Completion carries bounded evidence with one owner-thread completion.
 
@@ -359,7 +606,7 @@ Julia_Completion carries bounded evidence with one owner-thread completion.
 Julia_Event :: struct {kind: Julia_Event_Kind, request_kind: Julia_Request_Kind, request_id: u64, slot_index: i32, succeeded: bool, evidence: [JULIA_EVIDENCE_HANDOFF_CAPACITY]evidence_trace.Event, evidence_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L233)
 
 Julia_Event is the scalar legacy event representation used by diagnostics and tests.
 
@@ -368,12 +615,37 @@ Julia_Event is the scalar legacy event representation used by diagnostics and te
 ### `Julia_Runtime_Service`
 
 ```odin
-Julia_Runtime_Service :: struct {active_content_specification: contentmodel.Animation_Content_Specification, pending_content_specification: contentmodel.Animation_Content_Specification, evidence_ring: evidence_trace.Ring, evidence_session: ^evidence_session.Session, profile: evidence_profile.State, asset_root_override: string, runtime_host: ^julialib.jl_value_t, worker: ^thread.Thread, request_link: Communication_Link(Julia_Host_Ingress), event_link: Communication_Link(Julia_Host_Egress), pending_view_content: ^Julia_Host_Egress, display_egress_dispatch: Julia_Egress_Dispatch_Proc, display_egress_user_data: rawptr, display_pending_view_content: ^Julia_Host_Egress, presentation_generation: u64, presentation_animation_generation_override: u64, presentation_animation_override: ^Euclid_Julia_Animation_Interface, next_request_id: u64, owner_thread_id: int, lifecycle: Julia_Lifecycle_State, active_request_id: u64, active_request_kind: Julia_Request_Kind, failed_request_count: u64, last_failed_request_id: u64, last_failed_request_kind: Julia_Request_Kind, request_saturation_count: u64, reload_state: Julia_Reload_State, reload_requested: bool, reload_failure_injection: Julia_Reload_Failure_Injection, runtime_generation: u64, reload_failed_package_identity: [32]byte, reload_failed_package_identity_valid: bool, view_snapshots: [VIEW_SNAPSHOT_SLOT_COUNT]View_Snapshot, view_snapshot_generation: u64, published_view_snapshot_index: int, animation_tick_slots: [ANIMATION_TICK_SLOT_COUNT]Animation_Tick_Slot, animation_lifecycle_slot: Animation_Lifecycle_Slot, animation_generation: u64, animation_tick_sequence: u64, animation_last_committed_sequence: u64, animation_tick_pending: bool, animation_accumulated_dt: f32, animation_ticks_submitted: u64, animation_ticks_committed: u64, animation_ticks_coalesced: u64, animation_ticks_stale: u64, animation_ticks_dropped: u64, animation_queue_high_water: u64, animation_last_latency_ms: f64, animation_max_latency_ms: f64}
+Julia_Runtime_Service :: struct {bootstrap_allocator: mem.Allocator, asset_root_override: string, profile: evidence_profile.State, evidence_ring: evidence_trace.Ring, evidence_session: ^evidence_session.Session, runtime_host: ^julialib.jl_value_t, worker: ^thread.Thread, owner_thread_id: int, lifecycle: Julia_Lifecycle_State, runtime_generation: u64, julia_inbox: Consumer_Mailbox(Julia_Host_Ingress), display_inbox: Consumer_Mailbox(Julia_Host_Egress), pending_view_content: ^Julia_Host_Egress, pending_view_storage: Owned_View_Content, display_egress_dispatch: Julia_Egress_Dispatch_Proc, display_egress_user_data: rawptr, display_pending_view_content: ^Julia_Host_Egress, display_pending_view_storage: Owned_View_Content, next_request_id: u64, exercise_header_request_sequence: Exercise_Header_Request_Sequence, exercise_operation: Exercise_Operation, user_exercise_operation: User_Exercise_Operation, active_request_id: u64, active_request_kind: Julia_Request_Kind, failed_request_count: u64, last_failed_request_id: u64, last_failed_request_kind: Julia_Request_Kind, request_saturation_count: u64, reload_state: Julia_Reload_State, reload_requested: bool, reload_failure_injection: Julia_Reload_Failure_Injection, reload_failed_package_identity: [32]byte, reload_failed_package_identity_valid: bool, active_content_specification: contentmodel.Animation_Content_Specification, pending_content_specification: contentmodel.Animation_Content_Specification, presentation_generation: u64, presentation_animation_generation_override: u64, presentation_animation_override: ^Euclid_Julia_Animation_Interface, host_exercise_header_animation_generation: u64, view_snapshots: [VIEW_SNAPSHOT_SLOT_COUNT]View_Snapshot, view_snapshot_generation: u64, published_view_snapshot_index: int, animation_tick_slots: [ANIMATION_TICK_SLOT_COUNT]Animation_Tick_Slot, animation_lifecycle_slot: Animation_Lifecycle_Slot, animation_generation: u64, animation_tick_sequence: u64, animation_last_committed_sequence: u64, animation_tick_pending: bool, animation_accumulated_dt: f32, animation_accumulated_authored_dt: f32, animation_accumulated_accelerated: bool, animation_accumulated_intervals: [FORMATION_TIME_INTERVAL_CAPACITY]Formation_Time_Interval, animation_accumulated_interval_count: int, animation_time_backpressured: bool, animation_last_commit_accelerated: bool, animation_progress: f64, animation_ticks_submitted: u64, animation_ticks_committed: u64, animation_ticks_coalesced: u64, animation_ticks_stale: u64, animation_ticks_dropped: u64, animation_queue_high_water: u64, animation_last_latency_ms: f64, animation_max_latency_ms: f64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L413)
 
-Julia_Runtime_Service owns bridge queues, checked slots, and lifecycle bookkeeping.
+Julia_Runtime_Service owns bridge resources and coordinates worker, presentation,
+request, reload, and animation state for the embedded Julia runtime.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Mailbox-Node"></a>
+
+### `Mailbox_Node`
+
+```odin
+Mailbox_Node :: struct ($T: typeid) {value: T, next: ^Mailbox_Node(T)}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/mailbox.odin#L9)
+
+Mailbox_Node contains an immutable envelope and its FIFO successor.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-Owned-View-Content"></a>
+
+### `Owned_View_Content`
+
+```odin
+Owned_View_Content :: struct {message: Julia_Host_Egress, bytes: [presentation_model.PRESENTATION_MAX_SOURCE_BYTES]u8, present: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/mailbox.odin#L39)
+
+Owned_View_Content retains exact presentation bytes outside any transport batch.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-Scenario-View-Content-Requested"></a>
 
@@ -383,7 +655,7 @@ Julia_Runtime_Service owns bridge queues, checked slots, and lifecycle bookkeepi
 Scenario_View_Content_Requested :: struct {origin: evidence_trace.Identity, request_id: u64, runtime_generation: u64, animation_generation: u64, animation: ^Euclid_Julia_Animation_Interface, mime: presentationmodel.Presentation_Mime, source: []u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L170)
 
 Scenario_View_Content_Requested carries display-owned source to the Julia owner.
 
@@ -392,24 +664,36 @@ Scenario_View_Content_Requested carries display-owned source to the Julia owner.
 ### `Scene_Command`
 
 ```odin
-Scene_Command :: struct {kind: Scene_Command_Kind, entity: u64, position: geometry.Vector3, second_position: geometry.Vector3, arc: shapemodel.Shape_Arc, trochoid: shapemodel.Shape_Trochoid, trochoid_tool: shapemodel.Shape_Trochoid_Tool, cycloid: shapemodel.Shape_Cycloid, cycloid_tool: shapemodel.Shape_Cycloid_Tool, color: Bridge_Color, scalar: f32, integer: int, flag: bool}
+Scene_Command :: struct {kind: Scene_Command_Kind, entity: u64, position: geometry.Vector3, modifier: modifier.Modifier_Request, orientation: quaternion128, second_position: geometry.Vector3, arc: shapemodel.Shape_Arc, trochoid: shapemodel.Shape_Trochoid, trochoid_tool: shapemodel.Shape_Trochoid_Tool, cycloid: shapemodel.Shape_Cycloid, cycloid_tool: shapemodel.Shape_Cycloid_Tool, parabola: shapemodel.Shape_Parabola, hyperbola: shapemodel.Shape_Hyperbola, parabola_tool: shapemodel.Shape_Parabola_Tool, hyperbola_tool: shapemodel.Shape_Hyperbola_Tool, color: Bridge_Color, scalar: f32, integer: int, flag: bool, reveal: Animation_Reveal_Descriptor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L93)
 
 Scene_Command carries one bounded semantic mutation across the host boundary.
 
-<a id="symbol-odin-odin-src-bridge-model-struct-Scene-Command-Batch"></a>
+<a id="symbol-odin-odin-src-bridge-model-struct-User-Exercise-Intent"></a>
 
-### `Scene_Command_Batch`
+### `User_Exercise_Intent`
 
 ```odin
-Scene_Command_Batch :: struct {animation: ^Euclid_Julia_Animation_Interface, command_count: int, overflowed: bool, animation_value_writes: animationmodel.Animation_Value_Pending_Writes, commands: [SCENE_COMMAND_BATCH_CAPACITY]Scene_Command}
+User_Exercise_Intent :: struct {request_id: u64, animation_generation: u64, header_request_id: u64, load: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L292)
 
-Scene_Command_Batch owns one animation tick's transactional scene mutations.
+User_Exercise_Intent crosses Julia egress with one fully copied user-store task.
+
+<a id="symbol-odin-odin-src-bridge-model-struct-User-Exercise-Operation"></a>
+
+### `User_Exercise_Operation`
+
+```odin
+User_Exercise_Operation :: struct {mutex: sync.Mutex, next_request_id: u64, state: User_Exercise_Operation_State, intent: User_Exercise_Intent, task: userdata.User_Exercise_Task, status: User_Exercise_Result_Status, result: userdata.User_Exercise_Task, animation_available: bool, page_animation_available: [userdata.USER_EXERCISE_LIST_PAGE_CAPACITY]bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L324)
+
+User_Exercise_Operation owns the one bounded reply slot for user exercises.
 
 <a id="symbol-odin-odin-src-bridge-model-struct-View-Content-Ready"></a>
 
@@ -419,7 +703,7 @@ Scene_Command_Batch owns one animation tick's transactional scene mutations.
 View_Content_Ready :: struct {origin: evidence_trace.Identity, request_id: u64, runtime_generation: u64, animation_generation: u64, presentation_generation: u64, animation: ^Euclid_Julia_Animation_Interface, content: presentationmodel.Presented_Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L244)
 
 View_Content_Ready carries independently replaceable presentation source.
 
@@ -431,7 +715,7 @@ View_Content_Ready carries independently replaceable presentation source.
 View_Snapshot :: struct {state: View_Snapshot_Slot_State, candidate_committed: bool, origin: evidence_trace.Identity, request_id: u64, generation: u64, runtime_generation: u64, animation_generation: u64, animation: ^Euclid_Julia_Animation_Interface, presentation_mime: presentationmodel.Presentation_Mime, arena: storage.Arena_Owner, presentation_builder: storage.Bounded_Byte_Builder, command_text_builder: storage.Bounded_Byte_Builder, command_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Command), math_program_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Math_Program), math_table_descriptor_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Math_Table_Descriptor), math_command_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Command), math_node_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Math_Node), document_text_builder: storage.Bounded_Byte_Builder, document_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document), document_block_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Block), document_inline_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Inline), document_display_row_builder: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Document_Display_Row), presentation_bytes: []u8, command_text: []u8, command_revision: u64, stream_has_error: bool, stream_open_block: bool, stream_open_block_id: i32, commands: []dynviewmodel.Dynview_Command, math_programs: []dynviewmodel.Dynview_Math_Program, math_table_descriptors: []dynviewmodel.Dynview_Math_Table_Descriptor, math_commands: []dynviewmodel.Dynview_Command, math_nodes: []dynviewmodel.Dynview_Math_Node, document_text: []u8, documents: []dynviewmodel.Dynview_Document, document_blocks: []dynviewmodel.Dynview_Document_Block, document_inlines: []dynviewmodel.Dynview_Document_Inline, document_display_rows: []dynviewmodel.Dynview_Document_Display_Row}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/model.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/model.odin#L172)
 
 View_Snapshot owns all bounded source and semantic records for one publication slot.
 
@@ -442,10 +726,10 @@ View_Snapshot owns all bounded source and semantic records for one publication s
 ### `Julia_Host_Egress`
 
 ```odin
-Julia_Host_Egress :: union {Runtime_Initialized, Runtime_Content_Initialized, Animation_Tick_Completed, Animation_Lifecycle_Completed, Harness_Scenario_Completed, Runtime_Shutdown_Completed, View_Content_Ready, protocol.Terminal_Output_Batch, protocol.Evaluation_Incomplete, protocol.Evaluation_Completed, protocol.Completion_Result, protocol.Completion_Failed, protocol.Terminal_Input_Acquired, protocol.Terminal_Input_Released, protocol.Terminal_Geometry_Observed, protocol.Terminal_Capabilities_Observed, protocol.Terminal_Session_Ready, protocol.Terminal_Session_Stopped, protocol.Tick_Stream_Configure_Requested, protocol.Tick_Stream_Stop_Requested}
+Julia_Host_Egress :: union {Runtime_Initialized, Runtime_Content_Initialized, Animation_Tick_Completed, Animation_Lifecycle_Completed, Harness_Scenario_Completed, Runtime_Shutdown_Completed, View_Content_Ready, Exercise_Header_Update, Exercise_Query_Intent, User_Exercise_Intent, Active_Operation_Outcome_Acknowledged, protocol.Terminal_Output_Batch, protocol.Evaluation_Incomplete, protocol.Evaluation_Completed, protocol.Completion_Result, protocol.Completion_Failed, protocol.Highlight_Result, protocol.Highlight_Failed, protocol.Terminal_Input_Acquired, protocol.Terminal_Input_Released, protocol.Terminal_Geometry_Observed, protocol.Terminal_Capabilities_Observed, protocol.Terminal_Session_Ready, protocol.Terminal_Session_Stopped, protocol.Tick_Stream_Configure_Requested, protocol.Tick_Stream_Stop_Requested}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L377)
 
 Julia_Host_Egress contains Julia-produced messages borrowed by the display owner.
 
@@ -454,9 +738,9 @@ Julia_Host_Egress contains Julia-produced messages borrowed by the display owner
 ### `Julia_Host_Ingress`
 
 ```odin
-Julia_Host_Ingress :: union {Runtime_Initialize_Requested, Runtime_Content_Initialize_Requested, Animation_Tick_Requested, Animation_Lifecycle_Requested, Harness_Scenario_Requested, Scenario_View_Content_Requested, Runtime_Shutdown_Requested, protocol.Terminal_Session_Started, protocol.Terminal_Session_Closed, protocol.Evaluation_Requested, protocol.Completion_Requested, protocol.Terminal_Interactive_Input, protocol.Terminal_Geometry_Accepted, protocol.Terminal_Capabilities_Accepted, protocol.Tick_Stream_Configuration_Acknowledged, protocol.Tick_Pulse}
+Julia_Host_Ingress :: union {Runtime_Initialize_Requested, Runtime_Content_Initialize_Requested, Animation_Tick_Requested, Animation_Lifecycle_Requested, Harness_Scenario_Requested, Scenario_View_Content_Requested, Runtime_Shutdown_Requested, protocol.Terminal_Session_Started, protocol.Terminal_Session_Closed, protocol.Evaluation_Requested, protocol.Completion_Requested, protocol.Highlight_Requested, protocol.Terminal_Interactive_Input, protocol.Terminal_Geometry_Accepted, protocol.Terminal_Capabilities_Accepted, protocol.Tick_Stream_Configuration_Acknowledged, protocol.Tick_Pulse, Active_Operation_Progress_Ready, Active_Operation_Outcome_Ready}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/d7a6e0a0febe1b059e06a9c11934db1f803c5473/src/bridge/model/runtime.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/model/runtime.odin#L354)
 
 Julia_Host_Ingress contains display-produced messages borrowed by the Julia owner.
