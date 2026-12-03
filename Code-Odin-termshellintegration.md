@@ -2,11 +2,11 @@
 
 # Odin Package `termshellintegration`
 
-Source: [`src/terminal/shell_integration`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration)
+Source: [`src/terminal/shell_integration`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration)
 
 ## Source Files
 
-- [`src/terminal/shell_integration/shell_integration.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin)
+- [`src/terminal/shell_integration/shell_integration.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/shell_integration`](https://github.com/derekshoneycutt/Eu
 shell_command_admit_marker :: proc(state: ^Shell_Integration_State, admission: Shell_Marker_Admission, position: termmodel.Terminal_Semantic_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L187)
 
 Assemble one validated primary-screen marker into the bounded lifecycle index.
 
@@ -30,7 +30,7 @@ Assemble one validated primary-screen marker into the bounded lifecycle index.
 shell_command_apply_marker :: proc(block: ^termmodel.Command_Block, admission: Shell_Marker_Admission, position: termmodel.Terminal_Semantic_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L162)
 
 Apply one forward lifecycle marker to the current active candidate.
 
@@ -42,7 +42,7 @@ Apply one forward lifecycle marker to the current active candidate.
 shell_command_block :: proc(state: ^Shell_Integration_State, index: int) -> (: termmodel.Command_Block, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L84)
 
 Return one retained block in chronological order, including the active newest block.
 
@@ -54,7 +54,7 @@ Return one retained block in chronological order, including the active newest bl
 shell_command_block_count :: proc(state: ^Shell_Integration_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L101)
 
 Return the number of closed and active blocks currently available for navigation.
 
@@ -66,7 +66,7 @@ Return the number of closed and active blocks currently available for navigation
 shell_command_close_active :: proc(state: ^Shell_Integration_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L118)
 
 Append the active candidate to the bounded chronological ring and clear it.
 
@@ -78,7 +78,7 @@ Append the active candidate to the bounded chronological ring and clear it.
 shell_command_evict_through :: proc(state: ^Shell_Integration_State, logical_line_id: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L218)
 
 Remove blocks after their last semantic position leaves retained scrollback.
 
@@ -90,7 +90,7 @@ Remove blocks after their last semantic position leaves retained scrollback.
 shell_command_first_position :: proc(block: ^termmodel.Command_Block) -> termmodel.Terminal_Semantic_Position {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L268)
 
 Return the earliest semantic endpoint present in one command block.
 
@@ -102,7 +102,7 @@ Return the earliest semantic endpoint present in one command block.
 shell_command_generation_retained :: proc(state: ^Shell_Integration_State, generation: u32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L252)
 
 Report whether a command generation remains in the closed ring or active candidate.
 
@@ -114,7 +114,7 @@ Report whether a command generation remains in the closed ring or active candida
 shell_command_last_position :: proc(block: ^termmodel.Command_Block) -> termmodel.Terminal_Semantic_Position {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L283)
 
 Return the latest semantic endpoint present in one command block.
 
@@ -126,7 +126,7 @@ Return the latest semantic endpoint present in one command block.
 shell_command_marker_malformed :: proc(block: ^termmodel.Command_Block, kind: termmodel.Shell_Marker_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L180)
 
 Report whether one marker repeats or regresses the active lifecycle.
 
@@ -138,7 +138,7 @@ Report whether one marker repeats or regresses the active lifecycle.
 shell_command_next_generation :: proc(state: ^Shell_Integration_State) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L109)
 
 Produce the next nonzero lifecycle generation.
 
@@ -150,7 +150,7 @@ Produce the next nonzero lifecycle generation.
 shell_command_start :: proc(state: ^Shell_Integration_State, kind: termmodel.Shell_Marker_Kind, position: termmodel.Terminal_Semantic_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L141)
 
 Start one partial lifecycle candidate at a validated semantic marker.
 
@@ -162,7 +162,7 @@ Start one partial lifecycle candidate at a validated semantic marker.
 shell_integration_admit_cwd :: proc(state: ^Shell_Integration_State, uri: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L330)
 
 Commit one validated local file URI as display-observed working-directory state.
 
@@ -174,7 +174,7 @@ Commit one validated local file URI as display-observed working-directory state.
 shell_integration_destroy :: proc(state: ^Shell_Integration_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L75)
 
 Release command-block storage and clear all shell integration state.
 
@@ -186,7 +186,7 @@ Release command-block storage and clear all shell integration state.
 shell_integration_init :: proc(state: ^Shell_Integration_State, capacity: int, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L57)
 
 Allocate one fixed-capacity command-block ring for a terminal lifetime.
 
@@ -198,7 +198,7 @@ Allocate one fixed-capacity command-block ring for a terminal lifetime.
 shell_integration_parse_marker :: proc(payload: []u8) -> Shell_Marker_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L370)
 
 Parse one exact OSC 133 marker payload without mutating retained state.
 
@@ -210,7 +210,7 @@ Parse one exact OSC 133 marker payload without mutating retained state.
 shell_integration_parse_status :: proc(bytes: []u8) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L352)
 
 Parse one optional nonnegative decimal command status without partial results.
 
@@ -222,7 +222,7 @@ Parse one optional nonnegative decimal command status without partial results.
 shell_markers_delete_columns :: proc(markers: ^termmodel.Shell_Row_Markers, start, amount, columns: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L314)
 
 Shift markers after a deleted range left and drop markers inside that range.
 
@@ -234,7 +234,7 @@ Shift markers after a deleted range left and drop markers inside that range.
 shell_markers_insert_columns :: proc(markers: ^termmodel.Shell_Row_Markers, start, amount, columns: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L298)
 
 Shift markers at or after an insertion point, dropping those past the row edge.
 
@@ -248,7 +248,7 @@ Shift markers at or after an insertion point, dropping those past the row edge.
 Shell_Integration_State :: struct {allocator: mem.Allocator, command_blocks: []termmodel.Command_Block, command_first: int, command_count: int, active_command: termmodel.Command_Block, active_command_present: bool, next_generation: u32, search_query: [SHELL_COMMAND_SEARCH_QUERY_BYTE_CAPACITY]u8, search_query_byte_count: int, search_editing: bool, search_match_generation: u32, search_match_byte_offset: int, observed_cwd_uri: [SHELL_CWD_URI_BYTE_CAPACITY]u8, observed_cwd_uri_byte_count: int, candidate: [SHELL_CWD_URI_BYTE_CAPACITY]u8, candidate_byte_count: int, candidate_invalid: bool, cwd_acceptance_count: u64, cwd_rejection_count: u64, marker_acceptance_count: u64, marker_rejection_count: u64, lifecycle_malformed_count: u64, command_eviction_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L21)
 
 Terminal-owned OSC 7/133 state with bounded transaction storage and telemetry.
 
@@ -260,6 +260,6 @@ Terminal-owned OSC 7/133 state with bounded transaction storage and telemetry.
 Shell_Marker_Admission :: struct {kind: termmodel.Shell_Marker_Kind, status: i32, status_present: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/shell_integration/shell_integration.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell_integration/shell_integration.odin#L13)
 
 Parsed OSC 133 marker data committed only after complete validation.

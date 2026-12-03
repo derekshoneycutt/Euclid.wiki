@@ -2,11 +2,11 @@
 
 # Odin Package `termgraphicsnative`
 
-Source: [`src/terminal/graphics/native`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native)
+Source: [`src/terminal/graphics/native`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native)
 
 ## Source Files
 
-- [`src/terminal/graphics/native/sdl_image.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin)
+- [`src/terminal/graphics/native/sdl_image.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/graphics/native`](https://github.com/derekshoneycutt/Eucl
 Static_Image_Format :: enum u8 {Png, Jpeg, Gif}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L9)
 
 Static_Image_Format identifies one already-admitted SDL_image decoder.
 
@@ -32,7 +32,7 @@ Static_Image_Format identifies one already-admitted SDL_image decoder.
 animated_gif_decode_cancelled :: proc(request: ^Animated_Gif_Decode_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L80)
 
 animated_gif_decode_cancelled polls one optional worker cancellation source.
 
@@ -44,7 +44,7 @@ animated_gif_decode_cancelled polls one optional worker cancellation source.
 animated_gif_decode_frame :: proc(decoder: ^image.AnimationDecoder, destination: []u8, width, height: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L100)
 
 animated_gif_decode_frame copies and destroys one decoder-owned surface.
 
@@ -56,7 +56,7 @@ animated_gif_decode_frame copies and destroys one decoder-owned surface.
 animated_gif_decode_frames :: proc(request: ^Animated_Gif_Decode_Request, decoder: ^image.AnimationDecoder, result: ^Animated_Gif_Decode_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L132)
 
 Decode every admitted GIF frame into its assigned caller-owned output region.
 
@@ -68,7 +68,7 @@ Decode every admitted GIF frame into its assigned caller-owned output region.
 animated_gif_decode_request_valid :: proc(request: ^Animated_Gif_Decode_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L86)
 
 animated_gif_decode_request_valid validates exact bounded destinations.
 
@@ -80,7 +80,7 @@ animated_gif_decode_request_valid validates exact bounded destinations.
 animated_gif_decoder_has_exact_frame_count :: proc(decoder: ^image.AnimationDecoder) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L117)
 
 Reject an animated decoder that exposes more frames than preflight admitted.
 
@@ -92,7 +92,7 @@ Reject an animated decoder that exposes more frames than preflight admitted.
 decode_animated_gif :: proc(request: ^Animated_Gif_Decode_Request) -> Animated_Gif_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L152)
 
 Decode_Animated_Gif streams composited GIF frames into caller-owned RGBA32 storage.
 
@@ -104,7 +104,7 @@ Decode_Animated_Gif streams composited GIF frames into caller-owned RGBA32 stora
 decode_static_image :: proc(bytes: []u8, output: []u8, width, height: int, format: Static_Image_Format) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L46)
 
 Decode_Static_Image decodes one borrowed image into exact caller-owned RGBA8 storage.
 
@@ -116,7 +116,7 @@ Decode_Static_Image decodes one borrowed image into exact caller-owned RGBA8 sto
 static_image_type :: proc(format: Static_Image_Format) -> cstring {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L33)
 
 static_image_type returns the explicit SDL_image type for one admitted format.
 
@@ -130,7 +130,7 @@ static_image_type returns the explicit SDL_image type for one admitted format.
 Animated_Gif_Decode_Request :: struct {bytes: []u8, frame_bytes: []u8, width: int, height: int, frame_count: int, cancellation_user_data: rawptr, cancellation_requested: proc(user_data: rawptr) -> bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L16)
 
 Animated_Gif_Decode_Request supplies exact caller-owned streaming destinations.
 
@@ -142,6 +142,6 @@ Animated_Gif_Decode_Request supplies exact caller-owned streaming destinations.
 Animated_Gif_Decode_Result :: struct {frame_count: int, complete: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/graphics/native/sdl_image.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/graphics/native/sdl_image.odin#L27)
 
 Animated_Gif_Decode_Result reports complete production decoder output.

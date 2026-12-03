@@ -2,12 +2,12 @@
 
 # Odin Package `capturebackend`
 
-Source: [`src/view/capture/backend`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend)
+Source: [`src/view/capture/backend`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend)
 
 ## Source Files
 
-- [`src/view/capture/backend/sdl_framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin)
-- [`src/view/capture/backend/sdl_gif_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin)
+- [`src/view/capture/backend/sdl_framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin)
+- [`src/view/capture/backend/sdl_gif_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/capture/backend`](https://github.com/derekshoneycutt/Euclid/b
 bind_sdl_framebuffer_capture :: proc(owner: ^Sdl_Framebuffer_Context) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L141)
 
 bind_sdl_framebuffer_capture admits display-owned capture storage.
 
@@ -31,7 +31,7 @@ bind_sdl_framebuffer_capture admits display-owned capture storage.
 bind_sdl_gif_capture :: proc(owner: ^Sdl_Gif_Capture_Context, session: ^capturemodel.Gif_Capture_Session) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L145)
 
 bind_sdl_gif_capture admits one display-lifetime GIF encoder owner.
 
@@ -43,7 +43,7 @@ bind_sdl_gif_capture admits one display-lifetime GIF encoder owner.
 sdl_framebuffer_allocate :: proc(user_data: rawptr, byte_count: int) -> (: []u8, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L31)
 
 sdl_framebuffer_allocate reserves pixels in the display-owned capture domain.
 
@@ -55,7 +55,7 @@ sdl_framebuffer_allocate reserves pixels in the display-owned capture domain.
 sdl_framebuffer_begin :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L21)
 
 sdl_framebuffer_begin admits one non-overlapping synchronous capture chain.
 
@@ -67,7 +67,7 @@ sdl_framebuffer_begin admits one non-overlapping synchronous capture chain.
 sdl_framebuffer_export :: proc(_: rawptr, capture: ^capturemodel.Framebuffer_Pixels, path: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L113)
 
 sdl_framebuffer_export persists one borrowed capture through SDL core PNG support.
 
@@ -79,7 +79,7 @@ sdl_framebuffer_export persists one borrowed capture through SDL core PNG suppor
 sdl_framebuffer_load :: proc(user_data: rawptr) -> capturemodel.Framebuffer_Pixels {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L42)
 
 sdl_framebuffer_load downloads the owned scene target into capture storage.
 
@@ -91,7 +91,7 @@ sdl_framebuffer_load downloads the owned scene target into capture storage.
 sdl_framebuffer_load_source :: proc(owner: ^Sdl_Framebuffer_Context, platform: ^native.Sdl_Platform) -> capturemodel.Framebuffer_Pixels {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L63)
 
 Download one explicit scene source into the active operation-owned arena.
 
@@ -103,7 +103,7 @@ Download one explicit scene source into the active operation-owned arena.
 sdl_framebuffer_load_world :: proc(user_data: rawptr) -> capturemodel.Framebuffer_Pixels {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L51)
 
 Read the isolated animation source while borrowing the ordinary capture storage domain.
 
@@ -115,7 +115,7 @@ Read the isolated animation source while borrowing the ordinary capture storage 
 sdl_framebuffer_operations :: proc(owner: ^Sdl_Framebuffer_Context) -> capturemodel.Framebuffer_Capture_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L123)
 
 sdl_framebuffer_operations exposes readback and persistence through one display owner.
 
@@ -127,7 +127,7 @@ sdl_framebuffer_operations exposes readback and persistence through one display 
 sdl_framebuffer_reset :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L104)
 
 sdl_framebuffer_reset releases all storage for one completed capture chain.
 
@@ -139,7 +139,7 @@ sdl_framebuffer_reset releases all storage for one completed capture chain.
 sdl_framebuffer_unload :: proc(_: rawptr, capture: ^capturemodel.Framebuffer_Pixels) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L96)
 
 sdl_framebuffer_unload retires one image before capture-domain reset.
 
@@ -151,7 +151,7 @@ sdl_framebuffer_unload retires one image before capture-domain reset.
 sdl_gif_capture_abort :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L18)
 
 sdl_gif_capture_abort closes native state and removes unpublished output.
 
@@ -163,7 +163,7 @@ sdl_gif_capture_abort closes native state and removes unpublished output.
 sdl_gif_capture_begin :: proc(user_data: rawptr, width, height: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L30)
 
 sdl_gif_capture_begin reserves output and opens one native GIF stream.
 
@@ -175,7 +175,7 @@ sdl_gif_capture_begin reserves output and opens one native GIF stream.
 sdl_gif_capture_begin_transaction :: proc(owner: ^Sdl_Gif_Capture_Context, transaction: files.Gif_Output_Transaction, width, height: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L47)
 
 Open a previously reserved transaction using this capture's storage domain.
 
@@ -187,7 +187,7 @@ Open a previously reserved transaction using this capture's storage domain.
 sdl_gif_capture_close :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L101)
 
 sdl_gif_capture_close closes and atomically publishes one completed stream.
 
@@ -199,7 +199,7 @@ sdl_gif_capture_close closes and atomically publishes one completed stream.
 sdl_gif_capture_commit_frame :: proc(user_data: rawptr, duration_ms: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L92)
 
 sdl_gif_capture_commit_frame submits the staged frame with its resolved duration.
 
@@ -211,7 +211,7 @@ sdl_gif_capture_commit_frame submits the staged frame with its resolved duration
 sdl_gif_capture_operations :: proc(owner: ^Sdl_Gif_Capture_Context) -> capturemodel.Gif_Capture_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L128)
 
 sdl_gif_capture_operations exposes the display-owned encoder to capture policy.
 
@@ -223,7 +223,7 @@ sdl_gif_capture_operations exposes the display-owned encoder to capture policy.
 sdl_gif_capture_published_path :: proc(user_data: rawptr) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L119)
 
 Borrow the published path; capture policy must copy it before the next reset/unbind.
 
@@ -235,7 +235,7 @@ Borrow the published path; capture policy must copy it before the next reset/unb
 sdl_gif_capture_stage_frame :: proc(user_data: rawptr, frame: capturemodel.Gif_Capture_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L77)
 
 sdl_gif_capture_stage_frame copies one borrowed frame into native staging.
 
@@ -247,7 +247,7 @@ sdl_gif_capture_stage_frame copies one borrowed frame into native staging.
 unbind_sdl_framebuffer_capture :: proc(owner: ^Sdl_Framebuffer_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L149)
 
 unbind_sdl_framebuffer_capture reports telemetry and releases capture storage.
 
@@ -259,7 +259,7 @@ unbind_sdl_framebuffer_capture reports telemetry and releases capture storage.
 unbind_sdl_gif_capture :: proc(owner: ^Sdl_Gif_Capture_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L165)
 
 unbind_sdl_gif_capture releases any retained native or path state.
 
@@ -273,7 +273,7 @@ unbind_sdl_gif_capture releases any retained native or path state.
 Sdl_Framebuffer_Context :: struct {platform: ^native.Sdl_Platform, storage: storage.Arena_Owner, capture_active: bool, readback_count: u64, fence_wait_ns: u64, map_copy_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_framebuffer.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_framebuffer.odin#L11)
 
 Sdl_Framebuffer_Context borrows the active display platform for CPU readback.
 
@@ -285,6 +285,6 @@ Sdl_Framebuffer_Context borrows the active display platform for CPU readback.
 Sdl_Gif_Capture_Context :: struct {encoder: native.Sdl_Gif_Encoder, transaction: files.Gif_Output_Transaction, storage: storage.Arena_Owner}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/capture/backend/sdl_gif_capture.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/capture/backend/sdl_gif_capture.odin#L11)
 
 Sdl_Gif_Capture_Context owns one arena spanning encoding and published-path use.

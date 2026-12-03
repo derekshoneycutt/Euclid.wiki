@@ -2,26 +2,26 @@
 
 # Odin Package `modifier`
 
-Source: [`src/animation`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation)
+Source: [`src/animation`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation)
 
 ## Source Files
 
-- [`src/animation/conic_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin)
-- [`src/animation/conic_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin)
-- [`src/animation/construction_recipes.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin)
-- [`src/animation/construction_recipes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin)
-- [`src/animation/highlight_sequence.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin)
-- [`src/animation/modifier.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin)
-- [`src/animation/modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier_test.odin)
-- [`src/animation/orientation_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/orientation_motion.odin)
-- [`src/animation/orientation_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/orientation_motion_test.odin)
-- [`src/animation/polygon_trace.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace.odin)
-- [`src/animation/polygon_trace_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace_test.odin)
-- [`src/animation/rolling_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin)
-- [`src/animation/rolling_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin)
-- [`src/animation/stroke_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin)
-- [`src/animation/tool_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin)
-- [`src/animation/tool_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin)
+- [`src/animation/conic_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin)
+- [`src/animation/conic_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin)
+- [`src/animation/construction_recipes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin)
+- [`src/animation/construction_recipes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin)
+- [`src/animation/highlight_sequence.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin)
+- [`src/animation/modifier.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin)
+- [`src/animation/modifier_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier_test.odin)
+- [`src/animation/orientation_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/orientation_motion.odin)
+- [`src/animation/orientation_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/orientation_motion_test.odin)
+- [`src/animation/polygon_trace.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace.odin)
+- [`src/animation/polygon_trace_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace_test.odin)
+- [`src/animation/rolling_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin)
+- [`src/animation/rolling_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin)
+- [`src/animation/stroke_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin)
+- [`src/animation/tool_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin)
+- [`src/animation/tool_motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin)
 
 ## Procedures
 
@@ -33,7 +33,7 @@ Source: [`src/animation`](https://github.com/derekshoneycutt/Euclid/blob/08a447f
 append_conic_contact_trail :: proc(output: ^Modifier_Output_Buffer, position: geometry.Vector3, color: u32) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L25)
 
 Pair tracer ink with ordinary floor-contact intent at the same canonical nib position.
 
@@ -45,7 +45,7 @@ Pair tracer ink with ordinary floor-contact intent at the same canonical nib pos
 append_conic_effects :: proc(request: Modifier_Request, sample: Conic_Sample, output: ^Modifier_Output_Buffer, hyperbola: bool) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L235)
 
 Preserve inactive travel, descent visibility, exact ink frontiers and paired trails.
 
@@ -57,7 +57,7 @@ Preserve inactive travel, descent visibility, exact ink frontiers and paired tra
 append_conic_trails :: proc(request: Modifier_Request, parameter: f32, output: ^Modifier_Output_Buffer, hyperbola: bool) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L201)
 
 Emit canonical rotated tracer positions only for the selected ink branches.
 
@@ -69,7 +69,7 @@ Emit canonical rotated tracer positions only for the selected ink branches.
 append_highlight_retirement :: proc(entity: u64, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L93)
 
 Hide a completed highlight instrument in the same terminal scene sample.
 
@@ -81,7 +81,7 @@ Hide a completed highlight instrument in the same terminal scene sample.
 append_rolling_compass :: proc(output: ^Modifier_Output_Buffer, center, tracer: geometry.Vector3) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L208)
 
 Emit both compass locks with sweep disabled for rolling-curve contact.
 
@@ -93,7 +93,7 @@ Emit both compass locks with sweep disabled for rolling-curve contact.
 append_rolling_effects :: proc(request: Modifier_Request, sample: Rolling_Sample, tracer: geometry.Vector3, output: ^Modifier_Output_Buffer, cycloid: bool) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L267)
 
 Preserve descent visibility, drawing contact, rise inactivity, and ordinary trails.
 
@@ -105,7 +105,7 @@ Preserve descent visibility, drawing contact, rise inactivity, and ordinary trai
 append_rolling_ink :: proc(request: Modifier_Request, sample: Rolling_Sample, output: ^Modifier_Output_Buffer, cycloid: bool) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L229)
 
 Publish curve style and exact frontier without touching its analytic orientation.
 
@@ -117,7 +117,7 @@ Publish curve style and exact frontier without touching its analytic orientation
 append_tool_style :: proc(output: ^Modifier_Output_Buffer, entity: u64, color: u32, active: int) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L31)
 
 Append visible tool material and the current contact feature.
 
@@ -129,7 +129,7 @@ Append visible tool material and the current contact feature.
 append_trail :: proc(output: ^Modifier_Output_Buffer, position: geometry.Vector3, color: u32) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L44)
 
 Append a bounded ordinary trail at one sampled position.
 
@@ -141,7 +141,7 @@ Append a bounded ordinary trail at one sampled position.
 append_visible_point_style :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L480)
 
 Append the shared brush, color, and visibility of established point-backed ink.
 
@@ -153,7 +153,7 @@ Append the shared brush, color, and visibility of established point-backed ink.
 compass_detour :: proc(position: ^geometry.Vector3, path, other_path: [2]geometry.Vector3, progress: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L149)
 
 Route the outside joint around the inside path with the legacy bounded bow.
 
@@ -165,7 +165,7 @@ Route the outside joint around the inside path with the legacy bounded bow.
 compass_highlight_endpoint :: proc(request: Modifier_Request) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L161)
 
 Find the authored endpoint for the highlight's reverse compass sweep.
 
@@ -177,7 +177,7 @@ Find the authored endpoint for the highlight's reverse compass sweep.
 compass_highlight_pass_request :: proc(request: Modifier_Request, elapsed, duration: f32, start: geometry.Vector3, angle: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L130)
 
 Build one native compass highlight pass from a directed start point and angle.
 
@@ -189,7 +189,7 @@ Build one native compass highlight pass from a directed start point and angle.
 compass_highlight_phase_request :: proc(request: Modifier_Request) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L103)
 
 Resolve compass descent, two directed sweeps, or rise for one sample.
 
@@ -201,7 +201,7 @@ Resolve compass descent, two directed sweeps, or rise for one sample.
 compass_highlight_vertical_request :: proc(request: Modifier_Request, kind: Modifier_Kind, elapsed, duration: f32, descending: bool) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L143)
 
 Build the bounded native compass descent or rise subrequest.
 
@@ -213,7 +213,7 @@ Build the bounded native compass descent or rise subrequest.
 compass_transfer_positions :: proc(request: Modifier_Request) -> (: geometry.Vector3, : geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L169)
 
 Preserve crossing-path detours and the original start-height transfer semantics.
 
@@ -225,7 +225,7 @@ Preserve crossing-path detours and the original start-height transfer semantics.
 conic_draws_have_exact_frontiers_and_selected_rotated_trails :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L25)
 
 Verify selected trails use canonical intrinsic axes at intermediate and exact endpoints.
 
@@ -237,7 +237,7 @@ Verify selected trails use canonical intrinsic axes at intermediate and exact en
 conic_immediate_completion_uses_the_exact_requested_frontier :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L142)
 
 Zero-duration completion snaps to the requested endpoint without extrapolation.
 
@@ -249,7 +249,7 @@ Zero-duration completion snaps to the requested endpoint without extrapolation.
 conic_invalid_requests_leave_no_outputs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L119)
 
 Reject malformed scales, branch selections and time before publishing partial output.
 
@@ -261,7 +261,7 @@ Reject malformed scales, branch selections and time before publishing partial ou
 conic_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L39)
 
 Reject invalid drawing scales and branch selections before analytic evaluation.
 
@@ -273,7 +273,7 @@ Reject invalid drawing scales and branch selections before analytic evaluation.
 conic_sample :: proc(request: Modifier_Request) -> Conic_Sample {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L174)
 
 Resolve explicit phase time without retaining a native clock or apparatus state.
 
@@ -285,7 +285,7 @@ Resolve explicit phase time without retaining a native clock or apparatus state.
 conic_sequence_append :: proc(samples: ^Conic_Sequence_Samples, request: Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L159)
 
 Append one bounded explicit-time phase request.
 
@@ -297,7 +297,7 @@ Append one bounded explicit-time phase request.
 conic_sequence_kind :: proc(kind: Modifier_Kind, drawing, rising: bool) -> Modifier_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L138)
 
 Select one conic phase kind while preserving its apparatus family.
 
@@ -309,7 +309,7 @@ Select one conic phase kind while preserving its apparatus family.
 conic_sequence_phase_request :: proc(template: Modifier_Request, elapsed: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L113)
 
 Resolve one full-duration clock value to the corresponding explicit-time phase.
 
@@ -321,7 +321,7 @@ Resolve one full-duration clock value to the corresponding explicit-time phase.
 conic_sequence_samples :: proc(template: Modifier_Request, previous_elapsed, current_elapsed: f32) -> Conic_Sequence_Samples {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L87)
 
 Expand skipped conic phases in order, preserving an exact boundary sample.
 
@@ -333,7 +333,7 @@ Expand skipped conic phases in order, preserving an exact boundary sample.
 conic_sequence_test_request :: proc(kind: Modifier_Kind) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L153)
 
 Build one full-duration conic recipe with a directed, partial frontier.
 
@@ -345,7 +345,7 @@ Build one full-duration conic recipe with a directed, partial frontier.
 conic_sequences_expand_skipped_phases_and_selected_tracer_contacts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L169)
 
 Expand accelerated conic steps in phase order and retain exact boundary ink.
 
@@ -357,7 +357,7 @@ Expand accelerated conic steps in phase order and retain exact boundary ink.
 conic_sequences_reject_invalid_domain_and_duration :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L194)
 
 Reject malformed full-duration domains before a native sequence is admitted.
 
@@ -369,7 +369,7 @@ Reject malformed full-duration domains before a native sequence is admitted.
 conic_test_request :: proc(kind: Modifier_Kind) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L7)
 
 Characterize a rotated, reversed, partially drawn conic with explicit local time.
 
@@ -381,7 +381,7 @@ Characterize a rotated, reversed, partially drawn conic with explicit local time
 conic_travel_keeps_authored_visibility_and_inactive_contacts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L89)
 
 Placement leaves contact alone; travel is inactive and only descent changes visibility.
 
@@ -393,7 +393,7 @@ Placement leaves contact alone; travel is inactive and only descent changes visi
 construction_recipe_kind :: proc(kind: Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L48)
 
 Identify recipe modifiers that own a full REPL construction lifecycle.
 
@@ -405,7 +405,7 @@ Identify recipe modifiers that own a full REPL construction lifecycle.
 construction_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L229)
 
 Validate the host, endpoint, and tool-length fields shared by construction kinds.
 
@@ -417,7 +417,7 @@ Validate the host, endpoint, and tool-length fields shared by construction kinds
 construction_transition_flags :: proc(kind: Modifier_Kind, previous, current, duration: f64) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L32)
 
 Mark phase crossings only after the preceding sample committed successfully.
 
@@ -429,7 +429,7 @@ Mark phase crossings only after the preceding sample committed successfully.
 evaluate_circle :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L715)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L715)
 
 Compose one sampled circle or filled-sector transaction.
 
@@ -441,7 +441,7 @@ Compose one sampled circle or filled-sector transaction.
 evaluate_circle_draw :: proc(request: Modifier_Request, elapsed, duration: f32, draw_entry: bool, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L286)
 
 Convert one sampled circle phase into the existing native circle modifier.
 
@@ -453,7 +453,7 @@ Convert one sampled circle phase into the existing native circle modifier.
 evaluate_circle_effects :: proc(request: Modifier_Request, end_point: geometry.Vector3, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L678)
 
 Emit a circle's ordinary trail, radial highlight, or once-only sweep reveal.
 
@@ -465,7 +465,7 @@ Emit a circle's ordinary trail, radial highlight, or once-only sweep reveal.
 evaluate_circle_geometry :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L324)
 
 Establish the completed arc or sector without repeating drawing effects.
 
@@ -477,7 +477,7 @@ Establish the completed arc or sector without repeating drawing effects.
 evaluate_circle_outputs :: proc(request: Modifier_Request, start_theta: f32, sweep: f32, end_point: geometry.Vector3, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L630)
 
 Publish sampled circle geometry, brush, visibility, trail, and reveal.
 
@@ -489,7 +489,7 @@ Publish sampled circle geometry, brush, visibility, trail, and reveal.
 evaluate_circle_recipe :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L248)
 
 Evaluate compass descent, circle geometry, and rise for a circle or sector.
 
@@ -501,7 +501,7 @@ Evaluate compass descent, circle geometry, and rise for a circle or sector.
 evaluate_circle_tools :: proc(request: Modifier_Request, end_point: geometry.Vector3, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L594)
 
 Evaluate circle or filled-sector mechanics and optional sweep reveal.
 
@@ -513,7 +513,7 @@ Evaluate circle or filled-sector mechanics and optional sweep reveal.
 evaluate_compass_highlight :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L215)
 
 Evaluate marker-free compass highlights with ordinary or jittered radial trails.
 
@@ -525,7 +525,7 @@ Evaluate marker-free compass highlights with ordinary or jittered radial trails.
 evaluate_compass_highlight_sequence :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L82)
 
 Evaluate one compass highlight phase from the full-operation elapsed time.
 
@@ -537,7 +537,7 @@ Evaluate one compass highlight phase from the full-operation elapsed time.
 evaluate_compass_transfer :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L197)
 
 Emit both compass locks, visible inactive material, and optional paired strikes.
 
@@ -549,7 +549,7 @@ Emit both compass locks, visible inactive material, and optional paired strikes.
 evaluate_compass_vertical :: proc(request: Modifier_Request, kind: Modifier_Kind, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L358)
 
 Compose one compass vertical phase with its pivot and tracer endpoints.
 
@@ -561,7 +561,7 @@ Compose one compass vertical phase with its pivot and tracer endpoints.
 evaluate_complete_point :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L464)
 
 Establish one completed point directly without tools or particles.
 
@@ -573,7 +573,7 @@ Establish one completed point directly without tools or particles.
 evaluate_conic_motion :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L274)
 
 Move the configured native apparatus and its analytic frontier in one transaction.
 
@@ -585,7 +585,7 @@ Move the configured native apparatus and its analytic frontier in one transactio
 evaluate_conic_sequence_sample :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L167)
 
 Evaluate one full-duration sequence at the caller-provided elapsed time.
 
@@ -597,7 +597,7 @@ Evaluate one full-duration sequence at the caller-provided elapsed time.
 evaluate_construction :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L743)
 
 Dispatch construction mechanics by operation kind.
 
@@ -609,7 +609,7 @@ Dispatch construction mechanics by operation kind.
 evaluate_construction_recipe :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L56)
 
 Recipe requests use entity for the host, positions for geometry, and second/
 third entities for line endpoints or the compass joints used by circle recipes.
@@ -623,7 +623,7 @@ Dispatch one native point, line, or circle construction sample.
 evaluate_cycloid_motion :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L308)
 
 Evaluate the literal rail and tracer through canonical native Cycloid geometry.
 
@@ -635,7 +635,7 @@ Evaluate the literal rail and tracer through canonical native Cycloid geometry.
 evaluate_draw_point :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L510)
 
 Establish sampled point color, brush, visibility, and optional trail output.
 
@@ -647,7 +647,7 @@ Establish sampled point color, brush, visibility, and optional trail output.
 evaluate_line :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L550)
 
 Establish point/line endpoints, brush, visibility, and optional trail.
 
@@ -659,7 +659,7 @@ Establish point/line endpoints, brush, visibility, and optional trail.
 evaluate_line_contact :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L231)
 
 Commit line geometry and pen drag in one ordered sample.
 
@@ -671,7 +671,7 @@ Commit line geometry and pen drag in one ordered sample.
 evaluate_line_geometry :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L314)
 
 Establish the completed line geometry without repeating drawing effects.
 
@@ -683,7 +683,7 @@ Establish the completed line geometry without repeating drawing effects.
 evaluate_line_recipe :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L162)
 
 Evaluate REPL descent, nested pen drag, and rise for one line primitive.
 
@@ -695,7 +695,7 @@ Evaluate REPL descent, nested pen drag, and rise for one line primitive.
 evaluate_line_segment :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L246)
 
 Set a segment's sampled endpoints and style without introducing a second trail.
 
@@ -707,7 +707,7 @@ Set a segment's sampled endpoints and style without introducing a second trail.
 evaluate_line_stroke :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L195)
 
 Evaluate nested tilt, drag, and tilt samples for a native line.
 
@@ -719,7 +719,7 @@ Evaluate nested tilt, drag, and tilt samples for a native line.
 evaluate_modifier :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L764)
 
 Evaluate one bounded explicit-time native modifier without retained state.
 
@@ -731,7 +731,7 @@ Evaluate one bounded explicit-time native modifier without retained state.
 evaluate_pen_cone :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L409)
 
 Compose one cone-contact sample using the request's pen length.
 
@@ -743,7 +743,7 @@ Compose one cone-contact sample using the request's pen length.
 evaluate_pen_drag :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L427)
 
 Compose one pen-drag sample along the recipe's directed line segment.
 
@@ -755,7 +755,7 @@ Compose one pen-drag sample along the recipe's directed line segment.
 evaluate_pen_highlight_sequence :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L11)
 
 Evaluate one pen highlight phase from the full-operation elapsed time.
 
@@ -767,7 +767,7 @@ Evaluate one pen highlight phase from the full-operation elapsed time.
 evaluate_pen_motion :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L80)
 
 Evaluate pen travel, tilt, cone, and drag without a native clock.
 
@@ -779,7 +779,7 @@ Evaluate pen travel, tilt, cone, and drag without a native clock.
 evaluate_pen_pose :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L376)
 
 Evaluate the pen's fixed-length upper joint around its locked base.
 
@@ -791,7 +791,7 @@ Evaluate the pen's fixed-length upper joint around its locked base.
 evaluate_pen_stroke :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L53)
 
 Evaluate highlight, trail-only stroke, or extension with legacy duplicate trails.
 
@@ -803,7 +803,7 @@ Evaluate highlight, trail-only stroke, or extension with legacy duplicate trails
 evaluate_pen_tilt :: proc(request: Modifier_Request, tilt: Construction_Pen_Tilt, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L390)
 
 Compose one pen tilt at an explicit base position and azimuth.
 
@@ -815,7 +815,7 @@ Compose one pen tilt at an explicit base position and azimuth.
 evaluate_pen_vertical :: proc(request: Modifier_Request, kind: Modifier_Kind, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L334)
 
 Compose one fixed-length pen vertical phase from the REPL recipe input.
 
@@ -827,7 +827,7 @@ Compose one fixed-length pen vertical phase from the REPL recipe input.
 evaluate_point_contact :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L145)
 
 Commit point geometry and tool contact during the nested cone phase.
 
@@ -839,7 +839,7 @@ Commit point geometry and tool contact during the nested cone phase.
 evaluate_point_geometry :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L304)
 
 Establish the completed point geometry without repeating drawing effects.
 
@@ -851,7 +851,7 @@ Establish the completed point geometry without repeating drawing effects.
 evaluate_point_position :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L277)
 
 Evaluate a direct or translated point sample.
 
@@ -863,7 +863,7 @@ Evaluate a direct or translated point sample.
 evaluate_point_recipe :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L83)
 
 Evaluate REPL descent, nested pen stroke, and rise for one point primitive.
 
@@ -875,7 +875,7 @@ Evaluate REPL descent, nested pen stroke, and rise for one point primitive.
 evaluate_point_reflection :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L320)
 
 Select positive or negative Z lift independently of the directed XY axis.
 
@@ -887,7 +887,7 @@ Select positive or negative Z lift independently of the directed XY axis.
 evaluate_point_rotation :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L292)
 
 Evaluate arbitrary-axis rotation.
 
@@ -899,7 +899,7 @@ Evaluate arbitrary-axis rotation.
 evaluate_point_stroke :: proc(request: Modifier_Request, elapsed, duration: f32, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L112)
 
 Evaluate nested straight-to-cone point contact within the REPL draw phase.
 
@@ -911,7 +911,7 @@ Evaluate nested straight-to-cone point contact within the REPL draw phase.
 evaluate_point_transform :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L362)
 
 Dispatch transform evaluation by operation kind.
 
@@ -923,7 +923,7 @@ Dispatch transform evaluation by operation kind.
 evaluate_reflected_angle_marker :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L284)
 
 Preserve projected interior ordering throughout a reflected filled-angle sample.
 
@@ -935,7 +935,7 @@ Preserve projected interior ordering throughout a reflected filled-angle sample.
 evaluate_rolling_sequence_sample :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L201)
 
 Evaluate one sequence request at its current phase for direct modifier callers.
 
@@ -947,7 +947,7 @@ Evaluate one sequence request at its current phase for direct modifier callers.
 evaluate_shape_orientation :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/orientation_motion.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/orientation_motion.odin#L17)
 
 Compose the authored world rotation on the left without retaining sampled state.
 
@@ -959,7 +959,7 @@ Compose the authored world rotation on the left without retaining sampled state.
 evaluate_tool_position :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L441)
 
 Evaluate explicit-time descent and rise, retaining the pen's free upper joint.
 
@@ -971,7 +971,7 @@ Evaluate explicit-time descent and rise, retaining the pen's free upper joint.
 evaluate_tool_vertical_outputs :: proc(request: Modifier_Request, first_position, second_position: geometry.Vector3, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L404)
 
 Emit tool joints and inactive visible material for a vertical motion sample.
 
@@ -983,7 +983,7 @@ Emit tool joints and inactive visible material for a vertical motion sample.
 evaluate_trochoid_motion :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L346)
 
 Evaluate rolling rings and tracer through canonical native Trochoid geometry.
 
@@ -995,7 +995,7 @@ Evaluate rolling rings and tracer through canonical native Trochoid geometry.
 evaluate_two_segment_stroke :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L136)
 
 Expand each host separately; the first marker exclusively emits the shared pen.
 
@@ -1007,7 +1007,7 @@ Expand each host separately; the first marker exclusively emits the shared pen.
 evaluate_valid_modifier :: proc(request: Modifier_Request, output: ^Modifier_Output_Buffer) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L778)
 
 Dispatch one validated explicit-time sample through a single flat switch.
 
@@ -1019,7 +1019,7 @@ Dispatch one validated explicit-time sample through a single flat switch.
 expect_conic_trails :: proc(t: ^testing.T, request: Modifier_Request, parameter: f32, output: ^Modifier_Output_Buffer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion_test.odin#L47)
 
 Check compact expansion counts and exact tracer positions without a Julia setter mock.
 
@@ -1031,7 +1031,7 @@ Check compact expansion counts and exact tracer positions without a Julia setter
 expect_cycloid_sequence_samples :: proc(t: ^testing.T, samples: Rolling_Sequence_Samples) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L140)
 
 Check the ordered Cycloid phase endpoints and exact terminal frontier.
 
@@ -1043,7 +1043,7 @@ Check the ordered Cycloid phase endpoints and exact terminal frontier.
 expect_motion_position :: proc(t: ^testing.T, actual, expected: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L8)
 
 Compare a sampled vector at the bridge's Float32 precision.
 
@@ -1055,7 +1055,7 @@ Compare a sampled vector at the bridge's Float32 precision.
 expect_rolling_position :: proc(t: ^testing.T, actual, expected: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L26)
 
 Require a finite native position to agree with independently characterized math.
 
@@ -1067,7 +1067,7 @@ Require a finite native position to agree with independently characterized math.
 expect_rolling_trochoid_sample :: proc(t: ^testing.T, request: Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L95)
 
 Compare one native ring sample against independent material-angle geometry.
 
@@ -1079,7 +1079,7 @@ Compare one native ring sample against independent material-angle geometry.
 expect_trochoid_sequence_samples :: proc(t: ^testing.T, request: Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L156)
 
 Check Trochoid phase crossings and hold the exact draw endpoint before rise.
 
@@ -1091,7 +1091,7 @@ Check Trochoid phase crossings and hold the exact draw endpoint before rise.
 highlight_pose_request :: proc(request: Modifier_Request) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L41)
 
 Resolve point-highlight cone timing without resetting its active contact.
 
@@ -1103,7 +1103,7 @@ Resolve point-highlight cone timing without resetting its active contact.
 marker_ccw_sweep :: proc(center, start, end: geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L258)
 
 Return the CCW projected sweep, including collapsed projected boundaries.
 
@@ -1115,7 +1115,7 @@ Return the CCW projected sweep, including collapsed projected boundaries.
 modifier_analytic_request_valid :: proc(request: Modifier_Request) -> (handled, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L204)
 
 Route analytic curve requests to their bounded family validators.
 
@@ -1127,7 +1127,7 @@ Route analytic curve requests to their bounded family validators.
 modifier_fields_finite :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L9)
 
 Reject nonfinite geometry before expansion can publish invalid native state.
 
@@ -1139,7 +1139,7 @@ Reject nonfinite geometry before expansion can publish invalid native state.
 modifier_highlight_sequence_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L220)
 
 Validate the extra fields required only by complete tool highlight sequences.
 
@@ -1151,7 +1151,7 @@ Validate the extra fields required only by complete tool highlight sequences.
 modifier_identity_and_position_samples :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier_test.odin#L9)
 
 Verify explicit-time native modifier identity and position evaluation.
 
@@ -1163,7 +1163,7 @@ Verify explicit-time native modifier identity and position evaluation.
 modifier_output_append :: proc(output: ^Modifier_Output_Buffer, value: Modifier_Output) -> Modifier_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L256)
 
 Append one bounded modifier output and report overflow explicitly.
 
@@ -1175,7 +1175,7 @@ Append one bounded modifier output and report overflow explicitly.
 modifier_progress :: proc(elapsed: f32, duration: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L269)
 
 Return explicit progress clamped to the operation domain.
 
@@ -1187,7 +1187,7 @@ Return explicit progress clamped to the operation domain.
 modifier_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L166)
 
 Return whether one explicit-time modifier request is finite and well formed.
 
@@ -1199,7 +1199,7 @@ Return whether one explicit-time modifier request is finite and well formed.
 modifier_rotation_sample :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier_test.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier_test.odin#L99)
 
 Verify native arbitrary-axis rotation parity.
 
@@ -1211,7 +1211,7 @@ Verify native arbitrary-axis rotation parity.
 modifier_terminal_highlight_sequences :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier_test.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier_test.odin#L120)
 
 Verify highlight phase transitions and same-sample apparatus retirement.
 
@@ -1223,7 +1223,7 @@ Verify highlight phase transitions and same-sample apparatus retirement.
 modifier_tool_and_construction_samples :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier_test.odin#L49)
 
 Verify native pen and circle tool lock parity.
 
@@ -1235,7 +1235,7 @@ Verify native pen and circle tool lock parity.
 motion_expanded_count :: proc(output: ^Modifier_Output_Buffer) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L15)
 
 Count expanded effects, not merely the compact radial marker.
 
@@ -1247,7 +1247,7 @@ Count expanded effects, not merely the compact radial marker.
 native_circle_recipe_preserves_sweep_brush_color_and_tool_pose :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L218)
 
 Keep ordinary circle geometry and compass pose consistent in the draw phase.
 
@@ -1259,7 +1259,7 @@ Keep ordinary circle geometry and compass pose consistent in the draw phase.
 native_compass_crossing_transfer_samples :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L89)
 
 Verify crossed joints choose the outside detour and keep authored start heights.
 
@@ -1271,7 +1271,7 @@ Verify crossed joints choose the outside detour and keep authored start heights.
 native_compass_detour_edge_cases :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L158)
 
 Verify crossing edge cases choose the other joint and avoid zero-length detours.
 
@@ -1283,7 +1283,7 @@ Verify crossing edge cases choose the other joint and avoid zero-length detours.
 native_compass_highlight_effect_expansion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L122)
 
 Verify directed highlights do not mutate marker geometry or enable sweep contacts.
 
@@ -1295,7 +1295,7 @@ Verify directed highlights do not mutate marker geometry or enable sweep contact
 native_construction_transition_flags_are_bounded_and_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L196)
 
 Validate one-shot phase flags for every typed construction recipe.
 
@@ -1307,7 +1307,7 @@ Validate one-shot phase flags for every typed construction recipe.
 native_extension_intermediate_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L236)
 
 Verify extensions preserve their original endpoint and measured maximum expansion.
 
@@ -1319,7 +1319,7 @@ Verify extensions preserve their original endpoint and measured maximum expansio
 native_filled_circle_recipe_preserves_radius_trail_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L182)
 
 Preserve the alternative radius-trail effect when sector formation is disabled.
 
@@ -1331,7 +1331,7 @@ Preserve the alternative radius-trail effect when sector formation is disabled.
 native_filled_circle_recipe_preserves_reveal_and_radius_trail_modes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L143)
 
 Keep filled-sector reveal one-shot on draw entry, including skipped phase boundaries.
 
@@ -1343,7 +1343,7 @@ Keep filled-sector reveal one-shot on draw entry, including skipped phase bounda
 native_highlight_and_stroke_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L205)
 
 Verify stroke phase boundaries and preserve the legacy two-trail drag emission.
 
@@ -1355,7 +1355,7 @@ Verify stroke phase boundaries and preserve the legacy two-trail drag emission.
 native_line_recipe_preserves_contacts_and_skipped_final_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L105)
 
 Preserve directed line geometry and pen contact through skipped draw phases.
 
@@ -1367,7 +1367,7 @@ Preserve directed line geometry and pen contact through skipped draw phases.
 native_motion_nonfinite_inputs_reject :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L186)
 
 Reject nonfinite copied inputs before a marker can reach canonical state.
 
@@ -1379,7 +1379,7 @@ Reject nonfinite copied inputs before a marker can reach canonical state.
 native_orientation_preserves_world_rotation_path :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/orientation_motion_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/orientation_motion_test.odin#L9)
 
 Check signed paths, initial-plane composition, exact jumps and invalid admission.
 
@@ -1391,7 +1391,7 @@ Check signed paths, initial-plane composition, exact jumps and invalid admission
 native_pen_motion_intermediate_samples :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L27)
 
 Verify fixed-length tilt, timed cone, and drag endpoints without Julia math.
 
@@ -1403,7 +1403,7 @@ Verify fixed-length tilt, timed cone, and drag endpoints without Julia math.
 native_pen_transfer_height_and_strikes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L59)
 
 Verify pen transfer height clamping, periods, completion, and floor-only strikes.
 
@@ -1415,7 +1415,7 @@ Verify pen transfer height clamping, periods, completion, and floor-only strikes
 native_point_recipe_preserves_repl_phases_and_final_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L67)
 
 Preserve outer REPL timing, pen length, appearance, contact and final point state.
 
@@ -1427,7 +1427,7 @@ Preserve outer REPL timing, pen length, appearance, contact and final point stat
 native_reflected_marker_samples :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L297)
 
 Verify reflected marker intermediate and final projected interior geometry.
 
@@ -1439,7 +1439,7 @@ Verify reflected marker intermediate and final projected interior geometry.
 native_two_segment_frontiers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion_test.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion_test.odin#L260)
 
 Verify both hosts retain exact completed and hidden future geometry across a corner.
 
@@ -1451,7 +1451,7 @@ Verify both hosts retain exact completed and hidden future geometry across a cor
 orientation_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/orientation_motion.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/orientation_motion.odin#L7)
 
 Require a live identity, directed axis and unit activation-time XYZW orientation.
 
@@ -1463,7 +1463,7 @@ Require a live identity, directed axis and unit activation-time XYZW orientation
 pen_highlight_phase_request :: proc(request: Modifier_Request) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L22)
 
 Resolve descend, two directed strokes, or rise for one pen highlight sample.
 
@@ -1475,7 +1475,7 @@ Resolve descend, two directed strokes, or rise for one pen highlight sample.
 pen_highlight_stroke_request :: proc(request: Modifier_Request, elapsed, duration: f32, start, finish: geometry.Vector3) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L50)
 
 Build one native pen stroke using the supplied directed endpoints.
 
@@ -1487,7 +1487,7 @@ Build one native pen stroke using the supplied directed endpoints.
 pen_highlight_vertical_request :: proc(request: Modifier_Request, kind: Modifier_Kind, elapsed, duration: f32, descending: bool) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/highlight_sequence.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/highlight_sequence.odin#L63)
 
 Build the bounded native pen descent or rise subrequest.
 
@@ -1499,7 +1499,7 @@ Build the bounded native pen descent or rise subrequest.
 pen_motion_pose :: proc(request: Modifier_Request) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L55)
 
 Resolve explicit-time pen motion into the shared fixed-length pose request.
 
@@ -1511,7 +1511,7 @@ Resolve explicit-time pen motion into the shared fixed-length pose request.
 polygon_trace_edge_request :: proc(template: Modifier_Request, trace: Polygon_Trace, elapsed, duration: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace.odin#L36)
 
 Build one ordered edge's interpolated pen-drag request.
 
@@ -1523,7 +1523,7 @@ Build one ordered edge's interpolated pen-drag request.
 polygon_trace_holds_final_edge_then_rises :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace_test.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace_test.odin#L42)
 
 Keep tool contact at the final vertex through reveal and raise it afterward.
 
@@ -1535,7 +1535,7 @@ Keep tool contact at the final vertex through reveal and raise it afterward.
 polygon_trace_motion_request :: proc(template: Modifier_Request, trace: Polygon_Trace, elapsed: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace.odin#L12)
 
 Resolve one full-duration polygon trace into its current pen motion sample.
 
@@ -1547,7 +1547,7 @@ Resolve one full-duration polygon trace into its current pen motion sample.
 polygon_trace_reveal_boundary_is_crossed_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace_test.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace_test.odin#L74)
 
 Reveal bookkeeping changes only on the accepted sample crossing its boundary.
 
@@ -1559,7 +1559,7 @@ Reveal bookkeeping changes only on the accepted sample crossing its boundary.
 polygon_trace_reveal_due :: proc(previous, current, duration: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace.odin#L75)
 
 Admit the fill reveal only on the accepted sample that crosses its boundary.
 
@@ -1571,7 +1571,7 @@ Admit the fill reveal only on the accepted sample that crosses its boundary.
 polygon_trace_samples_ordered_edges :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace_test.odin#L9)
 
 Preserve ordered edges and interpolate the active segment in native time.
 
@@ -1583,7 +1583,7 @@ Preserve ordered edges and interpolate the active segment in native time.
 polygon_trace_vertical_request :: proc(template: Modifier_Request, position: geometry.Vector3, kind: Modifier_Kind, elapsed, duration: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/polygon_trace.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/polygon_trace.odin#L59)
 
 Build one bounded descent or rise subrequest at a polygon endpoint.
 
@@ -1595,7 +1595,7 @@ Build one bounded descent or rise subrequest at a polygon endpoint.
 recipe_pen_cone_angle :: proc() -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes.odin#L25)
 
 Derive the cone angle from the authored fixed pen length and tip radius.
 
@@ -1607,7 +1607,7 @@ Derive the cone angle from the authored fixed pen length and tip radius.
 recipe_test_circle :: proc(kind: Modifier_Kind) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L36)
 
 Build a circle or sector recipe with explicit compass-joint identities.
 
@@ -1619,7 +1619,7 @@ Build a circle or sector recipe with explicit compass-joint identities.
 recipe_test_line :: proc() -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L20)
 
 Build a directed line recipe with stable host and endpoint identities.
 
@@ -1631,7 +1631,7 @@ Build a directed line recipe with stable host and endpoint identities.
 recipe_test_output :: proc(output: ^Modifier_Output_Buffer, kind: Modifier_Output_Kind, entity: u64) -> (: Modifier_Output, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L54)
 
 Find one output of a requested kind and entity in a bounded recipe sample.
 
@@ -1643,7 +1643,7 @@ Find one output of a requested kind and entity in a bounded recipe sample.
 recipe_test_point :: proc(kind: Modifier_Kind = .Construct_Point) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/construction_recipes_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/construction_recipes_test.odin#L7)
 
 Build a bounded point recipe with the same pen and point styling as REPL.
 
@@ -1655,7 +1655,7 @@ Build a bounded point recipe with the same pen and point styling as REPL.
 reflected_marker_point :: proc(request: Modifier_Request, point: geometry.Vector3) -> (: geometry.Vector3, : Modifier_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L272)
 
 Evaluate one reflected boundary using the ordinary native half-turn evaluator.
 
@@ -1667,7 +1667,7 @@ Evaluate one reflected boundary using the ordinary native half-turn evaluator.
 rolling_cycloid_samples_preserve_oblique_reversed_partial_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L35)
 
 Check vertical, horizontal, and oblique Cycloid rails for all tracer ratios.
 
@@ -1679,7 +1679,7 @@ Check vertical, horizontal, and oblique Cycloid rails for all tracer ratios.
 rolling_cycloid_value :: proc(request: Modifier_Request) -> shapemodel.Shape_Cycloid {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L54)
 
 Build the canonical Cycloid geometry from the copied compatibility payload.
 
@@ -1691,7 +1691,7 @@ Build the canonical Cycloid geometry from the copied compatibility payload.
 rolling_invalid_inputs_are_rejected :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L214)
 
 Reject invalid radii, rails, domains, and modes before producing any commands.
 
@@ -1703,7 +1703,7 @@ Reject invalid radii, rails, domains, and modes before producing any commands.
 rolling_phase_outputs_are_bounded_and_visibility_is_caller_owned :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L177)
 
 Verify height, visibility, contact, and bounded output contracts at phase boundaries.
 
@@ -1715,7 +1715,7 @@ Verify height, visibility, contact, and bounded output contracts at phase bounda
 rolling_request_valid :: proc(request: Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L81)
 
 Validate rolling inputs before calling canonical geometry with degenerate scales.
 
@@ -1727,7 +1727,7 @@ Validate rolling inputs before calling canonical geometry with degenerate scales
 rolling_sample :: proc(request: Modifier_Request) -> Rolling_Sample {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L25)
 
 Resolve the parameter and elevation without introducing a native phase clock.
 
@@ -1739,7 +1739,7 @@ Resolve the parameter and elevation without introducing a native phase clock.
 rolling_sequence_append :: proc(samples: ^Rolling_Sequence_Samples, request: Modifier_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L193)
 
 Append one bounded phase request to the fixed sequence sample.
 
@@ -1751,7 +1751,7 @@ Append one bounded phase request to the fixed sequence sample.
 rolling_sequence_kind :: proc(kind: Modifier_Kind, drawing: bool) -> Modifier_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L179)
 
 Select draw or rise while retaining the sequence family.
 
@@ -1763,7 +1763,7 @@ Select draw or rise while retaining the sequence family.
 rolling_sequence_phase_request :: proc(template: Modifier_Request, elapsed: f32) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L152)
 
 Resolve one full-duration clock value to its underlying explicit-time phase.
 
@@ -1775,7 +1775,7 @@ Resolve one full-duration clock value to its underlying explicit-time phase.
 rolling_sequence_samples :: proc(template: Modifier_Request, previous_elapsed, current_elapsed: f32) -> Rolling_Sequence_Samples {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L126)
 
 Sample every phase boundary skipped by one accepted full-duration clock step.
 
@@ -1787,7 +1787,7 @@ Sample every phase boundary skipped by one accepted full-duration clock step.
 rolling_sequence_samples_preserve_skipped_phases_and_exact_frontier :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L119)
 
 Preserve all three rolling phases when one native step skips their boundaries.
 
@@ -1799,7 +1799,7 @@ Preserve all three rolling phases when one native step skips their boundaries.
 rolling_test_request :: proc(kind: Modifier_Kind) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L8)
 
 Supply a directed partial-domain request usable by either rolling family.
 
@@ -1811,7 +1811,7 @@ Supply a directed partial-domain request usable by either rolling family.
 rolling_trochoid_samples_preserve_rotated_material_axes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion_test.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion_test.odin#L71)
 
 Check both ring modes and arbitrary phase/rotation independently of native helpers.
 
@@ -1823,7 +1823,7 @@ Check both ring modes and arbitrary phase/rotation independently of native helpe
 rolling_trochoid_value :: proc(request: Modifier_Request) -> shapemodel.Shape_Trochoid {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L66)
 
 Build canonical Trochoid geometry without changing intrinsic axes or rotation.
 
@@ -1835,7 +1835,7 @@ Build canonical Trochoid geometry without changing intrinsic axes or rotation.
 stroke_pose_request :: proc(request: Modifier_Request, start, end: geometry.Vector3) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L12)
 
 Resolve the ordinary tilt/drag/tilt sample, preserving boundary azimuths.
 
@@ -1847,7 +1847,7 @@ Resolve the ordinary tilt/drag/tilt sample, preserving boundary azimuths.
 two_segment_line_request :: proc(request, pose: Modifier_Request, second_active: bool) -> Modifier_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L115)
 
 Resolve one host's crossed-segment geometry, including hidden future geometry.
 
@@ -1859,7 +1859,7 @@ Resolve one host's crossed-segment geometry, including hidden future geometry.
 two_segment_pose_request :: proc(request: Modifier_Request) -> (: Modifier_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/stroke_motion.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/stroke_motion.odin#L89)
 
 Return native arc-length timing for the active leg of a connected stroke.
 
@@ -1871,7 +1871,7 @@ Return native arc-length timing for the active leg of a connected stroke.
 xy_collinear_segment :: proc(a, b, point: geometry.Vector3, orientation: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L124)
 
 Include collinear endpoint overlap when testing transfer path intersections.
 
@@ -1883,7 +1883,7 @@ Include collinear endpoint overlap when testing transfer path intersections.
 xy_distance :: proc(a, b: geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L144)
 
 Return XY distance without including the authored travel height.
 
@@ -1895,7 +1895,7 @@ Return XY distance without including the authored travel height.
 xy_orientation :: proc(a, b, point: geometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L118)
 
 Return the signed XY orientation of a point relative to a segment.
 
@@ -1907,7 +1907,7 @@ Return the signed XY orientation of a point relative to a segment.
 xy_segments_intersect :: proc(a, b, c, d: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/tool_motion.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/tool_motion.odin#L131)
 
 Match the legacy inclusive crossing test for the two compass joint paths.
 
@@ -1921,7 +1921,7 @@ Match the legacy inclusive crossing test for the two compass joint paths.
 Conic_Sample :: struct {parameter: f32, elevation: f32, drawing: bool, descending: bool, placing: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/conic_motion.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/conic_motion.odin#L16)
 
 Keep one conic sample in callback-local storage, never across ticks.
 
@@ -1933,7 +1933,7 @@ Keep one conic sample in callback-local storage, never across ticks.
 Polygon_Trace :: struct {count: int, vertices: [POLYGON_TRACE_VERTEX_CAPACITY]Polygon_Trace_Vertex}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L160)
 
 Bounded ordered path retained by one native polygon trace operation.
 
@@ -1945,7 +1945,7 @@ Bounded ordered path retained by one native polygon trace operation.
 Polygon_Trace_Vertex :: struct {entity: u64, position: geometry.Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/modifier.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/modifier.odin#L154)
 
 One ordered polygon vertex captured when its Terminal action is queued.
 
@@ -1957,6 +1957,6 @@ One ordered polygon vertex captured when its Terminal action is queued.
 Rolling_Sample :: struct {parameter: f32, elevation: f32, drawing: bool, descending: bool, placing: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/animation/rolling_motion.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/animation/rolling_motion.odin#L16)
 
 Retain one explicit-time rolling sample on the stack, never across callbacks.

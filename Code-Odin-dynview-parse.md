@@ -2,28 +2,28 @@
 
 # Odin Package `dynview_parse`
 
-Source: [`src/dynview/parse`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse)
+Source: [`src/dynview/parse`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse)
 
   Reset bounded semantic output and reserve its root program.
 
 ## Source Files
 
-- [`src/dynview/parse/builders.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin)
-- [`src/dynview/parse/compatibility_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/compatibility_test.odin)
-- [`src/dynview/parse/cursor.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin)
-- [`src/dynview/parse/cursor_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor_test.odin)
-- [`src/dynview/parse/display_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin)
-- [`src/dynview/parse/document_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin)
-- [`src/dynview/parse/document_grammar_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin)
-- [`src/dynview/parse/document_shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin)
-- [`src/dynview/parse/limits_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin)
-- [`src/dynview/parse/math_alphabet.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin)
-- [`src/dynview/parse/math_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin)
-- [`src/dynview/parse/math_grammar_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin)
-- [`src/dynview/parse/math_registry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin)
-- [`src/dynview/parse/semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin)
-- [`src/dynview/parse/table_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin)
-- [`src/dynview/parse/tokens.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin)
+- [`src/dynview/parse/builders.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin)
+- [`src/dynview/parse/compatibility_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/compatibility_test.odin)
+- [`src/dynview/parse/cursor.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin)
+- [`src/dynview/parse/cursor_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor_test.odin)
+- [`src/dynview/parse/display_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin)
+- [`src/dynview/parse/document_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin)
+- [`src/dynview/parse/document_grammar_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin)
+- [`src/dynview/parse/document_shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin)
+- [`src/dynview/parse/limits_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin)
+- [`src/dynview/parse/math_alphabet.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin)
+- [`src/dynview/parse/math_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin)
+- [`src/dynview/parse/math_grammar_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin)
+- [`src/dynview/parse/math_registry.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin)
+- [`src/dynview/parse/semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin)
+- [`src/dynview/parse/table_grammar.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin)
+- [`src/dynview/parse/tokens.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin)
 
 ## Enums
 
@@ -35,7 +35,7 @@ Source: [`src/dynview/parse`](https://github.com/derekshoneycutt/Euclid/blob/08a
 Tex_Accent_Mode :: enum {None, Overline, Underline, Hat, Tilde, Vec, Dot, Ddot, Bar, Check, Breve, Acute, Grave, Ring, Overbrace, Underbrace}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L67)
 
 Identify supported accent semantics independently from rendering.
 
@@ -47,7 +47,7 @@ Identify supported accent semantics independently from rendering.
 Tex_Delimiter_Kind :: enum i32 {None = 0, Left_Paren, Right_Paren, Left_Bracket, Right_Bracket, Left_Brace, Right_Brace, Vert, Double_Vert, Left_Ceil, Right_Ceil, Left_Floor, Right_Floor, Left_Angle, Right_Angle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L102)
 
 Identify every stretch delimiter supported by the historical parser.
 
@@ -59,7 +59,7 @@ Identify every stretch delimiter supported by the historical parser.
 Tex_Document_Alignment :: enum {Left, Center, Right}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L248)
 
 Identify block alignment independently from physical placement.
 
@@ -71,7 +71,7 @@ Identify block alignment independently from physical placement.
 Tex_Document_Block_Kind :: enum {Paragraph, Display, List_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L215)
 
 Identify one font-independent document block.
 
@@ -83,7 +83,7 @@ Identify one font-independent document block.
 Tex_Document_Container_Kind :: enum u8 {None, Quote, Quotation, Itemize, Enumerate, Description}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L255)
 
 Identify one resolved document container without retaining a parse tree.
 
@@ -95,7 +95,7 @@ Identify one resolved document container without retaining a parse tree.
 Tex_Document_Display_Kind :: enum {Plain, Equation, Align, Gather, Multline}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L222)
 
 Identify the document-level policy for one technical display environment.
 
@@ -107,7 +107,7 @@ Identify the document-level policy for one technical display environment.
 Tex_Document_Environment :: enum u8 {None, Center, Flush_Left, Flush_Right, Quote, Quotation, Itemize, Enumerate, Description}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L38)
 
 Identify one supported prose alignment environment during recursive parsing.
 
@@ -119,7 +119,7 @@ Identify one supported prose alignment environment during recursive parsing.
 Tex_Document_Inline_Kind :: enum {Text, Space, Math, Shape, Penalty, Forced_Break}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L231)
 
 Identify one semantic item inside a document block.
 
@@ -131,7 +131,7 @@ Identify one semantic item inside a document block.
 Tex_Document_List_Kind :: enum u8 {None, Itemize, Enumerate, Description}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L265)
 
 Identify list formatting independently from surrounding quotation containers.
 
@@ -143,7 +143,7 @@ Identify list formatting independently from surrounding quotation containers.
 Tex_Document_Shape_Kind :: enum {None, Point, Line, Circle, Box, Angle, Semicircle, Perpendicular, Triangle, Pentagon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L185)
 
 Identify supported inline Euclid shape semantics.
 
@@ -155,7 +155,7 @@ Identify supported inline Euclid shape semantics.
 Tex_Document_Space_Kind :: enum {Breakable, Nonbreaking, Controlled}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L241)
 
 Distinguish spacing behavior before physical measurement.
 
@@ -167,7 +167,7 @@ Distinguish spacing behavior before physical measurement.
 Tex_Math_Atom_Class :: enum i32 {None = 0, Ord, Op, Bin, Rel, Open, Close, Punct, Inner}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L43)
 
 Match the native and frozen TeX atom classifications.
 
@@ -179,7 +179,7 @@ Match the native and frozen TeX atom classifications.
 Tex_Math_Glue_Kind :: enum i32 {None = 0, Thick, Space, Negative_Thin, Quad, Thin, Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L56)
 
 Match explicit semantic spacing kinds from the frozen compiler output.
 
@@ -191,7 +191,7 @@ Match explicit semantic spacing kinds from the frozen compiler output.
 Tex_Math_Op_Kind :: enum i32 {Text_Run = 1, Math_Glyph_Run, Accent, Radical, Script, Large_Operator, Fraction, Stretch_Delimiter, Matrix, Style_Override, Stack}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L13)
 
 Match the frozen recursive operation numbers emitted by the Julia compiler.
 
@@ -203,7 +203,7 @@ Match the frozen recursive operation numbers emitted by the Julia compiler.
 Tex_Math_Root_Style :: enum {Display, Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L121)
 
 Select the caller-provided root math style.
 
@@ -215,7 +215,7 @@ Select the caller-provided root math style.
 Tex_Math_Style_Level :: enum i32 {Display = 0, Text, Script, Script_Script}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L94)
 
 Identify TeX's four explicit recursive math size levels.
 
@@ -227,7 +227,7 @@ Identify TeX's four explicit recursive math size levels.
 Tex_Math_Style_Role :: enum {None, Math, Math_Italic, Math_Upright, Text, Mathbb, Mathbf, Mathit, Mathcal, Operator_Name, Operator_Name_Star}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L28)
 
 Identify font-independent semantic math roles.
 
@@ -239,7 +239,7 @@ Identify font-independent semantic math roles.
 Tex_Parse_Status :: enum {Ok, End, Source_Too_Large, Work_Limit, Invalid_Utf8, Command_Too_Long, Unexpected_Token, Unclosed_Group}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L8)
 
 Report bounded lexical and parser failures with stable categories.
 
@@ -251,7 +251,7 @@ Report bounded lexical and parser failures with stable categories.
 Tex_Radical_Mode :: enum {None, Square_Root, Nth_Root}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L87)
 
 Identify radical and root-style wrappers independently from rendering.
 
@@ -263,7 +263,7 @@ Identify radical and root-style wrappers independently from rendering.
 Tex_Source_Mode :: enum {Math, Document}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L10)
 
 Distinguish standalone math from complete semantic documents.
 
@@ -275,7 +275,7 @@ Distinguish standalone math from complete semantic documents.
 Tex_Table_Alignment :: enum {Left, Center, Right}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L147)
 
 Identify one table column alignment.
 
@@ -287,7 +287,7 @@ Identify one table column alignment.
 Tex_Table_Boundary :: enum {Alignment, Row, End, Invalid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L7)
 
 Identify one table-cell terminator consumed by the row parser.
 
@@ -299,7 +299,7 @@ Identify one table-cell terminator consumed by the row parser.
 Tex_Table_Length_Unit :: enum {Default, Zero, Em, Pt}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L133)
 
 Identify source units retained by table spacing semantics.
 
@@ -311,7 +311,7 @@ Identify source units retained by table spacing semantics.
 Tex_Table_Row_Spacing :: enum i32 {Matrix = 0, Tight, Cases, Alignment}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L154)
 
 Identify the font-independent vertical spacing policy for one table.
 
@@ -323,7 +323,7 @@ Identify the font-independent vertical spacing policy for one table.
 Tex_Token_Kind :: enum {End, Text, Command, Left_Brace, Right_Brace, Superscript, Subscript, Left_Bracket, Right_Bracket, Alignment}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L4)
 
 Classify allocation-free TeX lexical spans.
 
@@ -337,7 +337,7 @@ Classify allocation-free TeX lexical spans.
 tex_classify_source_mode :: proc(source: string) -> Tex_Source_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L120)
 
 Classify one source using the frozen document-marker heuristic.
 
@@ -349,7 +349,7 @@ Classify one source using the frozen document-marker heuristic.
 tex_classify_source_mode_matches_frozen_rules :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L699)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L699)
 
 Verify whole-math delimiters win over document marker classification.
 
@@ -361,7 +361,7 @@ Verify whole-math delimiters win over document marker classification.
 tex_command_letter :: proc(source: string, offset, width: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L151)
 
 Return whether one scalar belongs to the lexer control-word class.
 
@@ -373,7 +373,7 @@ Return whether one scalar belongs to the lexer control-word class.
 tex_cursor_charge :: proc(cursor: ^Tex_Cursor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L75)
 
 Charge one bounded lexical work unit before consuming source.
 
@@ -385,7 +385,7 @@ Charge one bounded lexical work unit before consuming source.
 tex_cursor_fail :: proc(cursor: ^Tex_Cursor, status: Tex_Parse_Status, offset: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L63)
 
 Record the first terminal cursor failure and its source byte offset.
 
@@ -397,7 +397,7 @@ Record the first terminal cursor failure and its source byte offset.
 tex_cursor_init :: proc(cursor: ^Tex_Cursor, source: string, limits := TEX_PARSE_DEFAULT_LIMITS) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L45)
 
 Initialize a cursor after validating source admission limits.
 
@@ -409,7 +409,7 @@ Initialize a cursor after validating source admission limits.
 tex_cursor_next_token :: proc(cursor: ^Tex_Cursor) -> (: Tex_Token, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L33)
 
 Read one bounded token and advance the cursor on success.
 
@@ -421,7 +421,7 @@ Read one bounded token and advance the cursor on success.
 tex_cursor_read_command :: proc(cursor: ^Tex_Cursor) -> (: Tex_Token, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L85)
 
 Read a control word, one-character control symbol, or trailing slash text.
 
@@ -433,7 +433,7 @@ Read a control word, one-character control symbol, or trailing slash text.
 tex_cursor_read_text :: proc(cursor: ^Tex_Cursor) -> (: Tex_Token, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L129)
 
 Read ordinary text through the next TeX syntax byte.
 
@@ -445,7 +445,7 @@ Read ordinary text through the next TeX syntax byte.
 tex_display_append_inline :: proc(parser: ^Tex_Document_Parser, block_index: int, segment: Tex_Display_Inline) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L273)
 
 Append one display math inline retaining the segment's source and copy geometry.
 
@@ -457,7 +457,7 @@ Append one display math inline retaining the segment's source and copy geometry.
 tex_display_command_at :: proc(source: string, offset: int, command: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L109)
 
 Report whether a command at one offset ends before another control word letter.
 
@@ -469,7 +469,7 @@ Report whether a command at one offset ends before another control word letter.
 tex_display_commit_row :: proc(parser: ^Tex_Document_Parser, block_index: int, row: Tex_Document_Display_Row_Source, kind: Tex_Document_Display_Kind, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L320)
 
 Parse, publish, and retain one bounded row in a technical display block.
 
@@ -481,7 +481,7 @@ Parse, publish, and retain one bounded row in a technical display block.
 tex_display_commit_segment :: proc(parser: ^Tex_Document_Parser, input: Tex_Display_Commit_Input) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L296)
 
 Parse one nonempty display segment and append its semantic inline.
 
@@ -493,7 +493,7 @@ Parse one nonempty display segment and append its semantic inline.
 tex_display_environment_command_end :: proc(source: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L120)
 
 Find the closing boundary of a nested begin/end environment command.
 
@@ -505,7 +505,7 @@ Find the closing boundary of a nested begin/end environment command.
 tex_display_finish_environment :: proc(parser: ^Tex_Document_Parser, input: Tex_Display_Finish_Input) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L365)
 
 Finalize display row count, multline alignment, and parser advancement.
 
@@ -517,7 +517,7 @@ Finalize display row count, multline alignment, and parser advancement.
 tex_display_parse_program :: proc(parser: ^Tex_Document_Parser, source: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L265)
 
 Parse and append one existing native math program for a display row segment.
 
@@ -529,7 +529,7 @@ Parse and append one existing native math program for a display row segment.
 tex_display_row_segment :: proc(source: string, row: Tex_Document_Display_Row_Source, start, end: int) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L248)
 
 Return a trimmed row segment, excluding a trailing numbering suppression command.
 
@@ -541,7 +541,7 @@ Return a trimmed row segment, excluding a trailing numbering suppression command
 tex_display_scan_alignment :: proc(state: Tex_Display_Alignment_State, offset: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L165)
 
 Validate and record one top-level alignment marker.
 
@@ -553,7 +553,7 @@ Validate and record one top-level alignment marker.
 tex_display_scan_brace :: proc(value: u8, depth: ^int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L232)
 
 Update nested brace depth and report whether one byte was consumed.
 
@@ -565,7 +565,7 @@ Update nested brace depth and report whether one byte was consumed.
 tex_display_scan_control :: proc(source: string, offset: int, kind: Tex_Document_Display_Kind, environment_depth: ^int, row: ^Tex_Document_Display_Row_Source) -> Tex_Display_Control_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L130)
 
 Scan one top-level control command and update nested-environment row state.
 
@@ -577,7 +577,7 @@ Scan one top-level control command and update nested-environment row state.
 tex_display_scan_row :: proc(source: string, row_start, body_end: int, kind: Tex_Document_Display_Kind) -> Tex_Display_Scan_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L203)
 
 Scan one row through a top-level separator while preserving nested math tables.
 
@@ -589,7 +589,7 @@ Scan one row through a top-level separator while preserving nested math tables.
 tex_display_scan_step :: proc(state: Tex_Display_Scan_State, offset: int) -> Tex_Display_Control_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L175)
 
 Scan one display token and return its next offset or a row boundary.
 
@@ -601,7 +601,7 @@ Scan one display token and return its next offset or a row boundary.
 tex_document_advanced_shape_option_allowed :: proc(shape_kind: Tex_Document_Shape_Kind, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L162)
 
 Return whether one option belongs to a compound Euclid shape.
 
@@ -613,7 +613,7 @@ Return whether one option belongs to a compound Euclid shape.
 tex_document_append_enumerate_label :: proc(parser: ^Tex_Document_Parser, source: Tex_Source_Span, ordinal: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1173)
 
 Append one bounded decimal enumerate label without transient allocation.
 
@@ -625,7 +625,7 @@ Append one bounded decimal enumerate label without transient allocation.
 tex_document_append_forced_break :: proc(parser: ^Tex_Document_Parser, source_start: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1361)
 
 Preserve one explicit line break inside the current paragraph.
 
@@ -637,7 +637,7 @@ Preserve one explicit line break inside the current paragraph.
 tex_document_append_list_label :: proc(parser: ^Tex_Document_Parser, source: Tex_Source_Span, text: string) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1149)
 
 Append one parser-generated label to its explicit list-item semantic block.
 
@@ -649,7 +649,7 @@ Append one parser-generated label to its explicit list-item semantic block.
 tex_document_append_paragraph_inline :: proc(parser: ^Tex_Document_Parser, item: Tex_Document_Inline) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L848)
 
 Append an inline to the current paragraph, opening one when necessary.
 
@@ -661,7 +661,7 @@ Append an inline to the current paragraph, opening one when necessary.
 tex_document_append_semantic_math :: proc(parser: ^Tex_Document_Parser, input: Tex_Document_Math_Input) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L550)
 
 Append parsed math to its semantic paragraph or display block.
 
@@ -673,7 +673,7 @@ Append parsed math to its semantic paragraph or display block.
 tex_document_append_semantic_prose :: proc(parser: ^Tex_Document_Parser, text: string, source_start: int, font_flags: i32, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L756)
 
 Lower one prose source span to text and semantic space nodes.
 
@@ -685,7 +685,7 @@ Lower one prose source span to text and semantic space nodes.
 tex_document_append_semantic_prose_space :: proc(parser: ^Tex_Document_Parser, input: Tex_Semantic_Prose_Space_Input) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L740)
 
 Append a source text segment followed by one semantic space node.
 
@@ -697,7 +697,7 @@ Append a source text segment followed by one semantic space node.
 tex_document_append_semantic_space :: proc(parser: ^Tex_Document_Parser, source: Tex_Source_Span, kind: Tex_Document_Space_Kind, font_flags: i32, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L823)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L823)
 
 Append one semantic spacing node without assigning physical dimensions.
 
@@ -709,7 +709,7 @@ Append one semantic spacing node without assigning physical dimensions.
 tex_document_append_semantic_text_span :: proc(parser: ^Tex_Document_Parser, text: string, source_start: int, font_flags: i32, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L799)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L799)
 
 Append one semantic text node with its canonical bytes and source range.
 
@@ -721,7 +721,7 @@ Append one semantic text node with its canonical bytes and source range.
 tex_document_begin_list_label :: proc(parser: ^Tex_Document_Parser, source: Tex_Source_Span) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1134)
 
 Begin one explicit list-item block that owns its label inlines.
 
@@ -733,7 +733,7 @@ Begin one explicit list-item block that owns its label inlines.
 tex_document_block_format :: proc(parser: ^Tex_Document_Parser, alignment: Tex_Document_Alignment) -> Tex_Document_Format {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1114)
 
 Resolve one emitted block's inherited container and local alignment policy.
 
@@ -745,7 +745,7 @@ Resolve one emitted block's inherited container and local alignment policy.
 tex_document_build_shape :: proc(shape_kind: Tex_Document_Shape_Kind, options: ^Tex_Document_Shape_Options) -> (: Tex_Document_Shape, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L202)
 
 Build validated dimensions, booleans, and colors for one shape.
 
@@ -757,7 +757,7 @@ Build validated dimensions, booleans, and colors for one shape.
 tex_document_charge :: proc(parser: ^Tex_Document_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1494)
 
 Charge one document parser work unit.
 
@@ -769,7 +769,7 @@ Charge one document parser work unit.
 tex_document_close_paragraph :: proc(parser: ^Tex_Document_Parser) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1330)
 
 Close one paragraph after removing trailing breakable spacing nodes.
 
@@ -781,7 +781,7 @@ Close one paragraph after removing trailing breakable spacing nodes.
 tex_document_command_starts :: proc(parser: ^Tex_Document_Parser, command: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1511)
 
 Match a complete control word rather than a longer command prefix.
 
@@ -793,7 +793,7 @@ Match a complete control word rather than a longer command prefix.
 tex_document_consume_break_whitespace :: proc(parser: ^Tex_Document_Parser) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1475)
 
 Consume whitespace attached to one forced line break.
 
@@ -805,7 +805,7 @@ Consume whitespace attached to one forced line break.
 tex_document_consume_comment :: proc(parser: ^Tex_Document_Parser) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1319)
 
 Consume a prose comment and its terminating source newline.
 
@@ -817,7 +817,7 @@ Consume a prose comment and its terminating source newline.
 tex_document_consume_environment_end :: proc(parser: ^Tex_Document_Parser, environment: Tex_Document_Environment) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L980)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L980)
 
 Consume the already-validated closing command for one environment.
 
@@ -829,7 +829,7 @@ Consume the already-validated closing command for one environment.
 tex_document_contains :: proc(source, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1537)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1537)
 
 Return whether a source contains one literal byte sequence.
 
@@ -841,7 +841,7 @@ Return whether a source contains one literal byte sequence.
 tex_document_display_info :: proc(parser: ^Tex_Document_Parser) -> Tex_Document_Display_Info {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L87)
 
 Return the technical display beginning at the parser cursor, if any.
 
@@ -853,7 +853,7 @@ Return the technical display beginning at the parser cursor, if any.
 tex_document_edge_key :: proc(key: string, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L188)
 
 Return whether a key names one edge color within a shape-specific bound.
 
@@ -865,7 +865,7 @@ Return whether a key names one edge color within a shape-specific bound.
 tex_document_edge_name :: proc(index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L306)
 
 Return one stable edge option key.
 
@@ -877,7 +877,7 @@ Return one stable edge option key.
 tex_document_enter_environment :: proc(parser: ^Tex_Document_Parser, environment: Tex_Document_Environment) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1064)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1064)
 
 Apply the alignment, quotation, or list policy for one entered environment.
 
@@ -889,7 +889,7 @@ Apply the alignment, quotation, or list policy for one entered environment.
 tex_document_enter_list_environment :: proc(parser: ^Tex_Document_Parser, environment: Tex_Document_Environment) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1033)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1033)
 
 Apply bounded list-container policy for one entered list environment.
 
@@ -901,7 +901,7 @@ Apply bounded list-container policy for one entered list environment.
 tex_document_enter_quote_environment :: proc(parser: ^Tex_Document_Parser, environment: Tex_Document_Environment) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1015)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1015)
 
 Apply bounded quote-container policy for one entered quote environment.
 
@@ -913,7 +913,7 @@ Apply bounded quote-container policy for one entered quote environment.
 tex_document_environment_ends :: proc(parser: ^Tex_Document_Parser, environment: Tex_Document_Environment) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L952)
 
 Report whether the current source closes the active alignment environment.
 
@@ -925,7 +925,7 @@ Report whether the current source closes the active alignment environment.
 tex_document_environment_is_list :: proc(environment: Tex_Document_Environment) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1126)
 
 Report whether one environment requires item-delimited body content.
 
@@ -937,7 +937,7 @@ Report whether one environment requires item-delimited body content.
 tex_document_environment_name :: proc(environment: Tex_Document_Environment) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L927)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L927)
 
 Return the exact source spelling for one supported alignment environment.
 
@@ -949,7 +949,7 @@ Return the exact source spelling for one supported alignment environment.
 tex_document_environment_starts :: proc(parser: ^Tex_Document_Parser) -> Tex_Document_Environment {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L896)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L896)
 
 Return the alignment environment beginning at the current source offset.
 
@@ -961,7 +961,7 @@ Return the alignment environment beginning at the current source offset.
 tex_document_environment_state :: proc(parser: ^Tex_Document_Parser) -> Tex_Document_Environment_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L988)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L988)
 
 Capture parser-owned state changed while parsing one nested environment.
 
@@ -973,7 +973,7 @@ Capture parser-owned state changed while parsing one nested environment.
 tex_document_find :: proc(source, text: string, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1524)
 
 Find one literal byte sequence at or after a source offset.
 
@@ -985,7 +985,7 @@ Find one literal byte sequence at or after a source offset.
 tex_document_is_escaped_special :: proc(parser: ^Tex_Document_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1296)
 
 Report whether one control symbol emits a literal prose special.
 
@@ -997,7 +997,7 @@ Report whether one control symbol emits a literal prose special.
 tex_document_list_item_position_valid :: proc(parser: ^Tex_Document_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1227)
 
 Report whether the next list item may follow the current list body.
 
@@ -1009,7 +1009,7 @@ Report whether the next list item may follow the current list body.
 tex_document_math_delimiters :: proc(parser: ^Tex_Document_Parser) -> Tex_Document_Math_Delimiters {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1399)
 
 Return math delimiters and whether they imply inline Text style.
 
@@ -1021,7 +1021,7 @@ Return math delimiters and whether they imply inline Text style.
 tex_document_option_bool :: proc(options: ^Tex_Document_Shape_Options, key: string, fallback: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L355)
 
 Parse one optional strict boolean option.
 
@@ -1033,7 +1033,7 @@ Parse one optional strict boolean option.
 tex_document_option_color :: proc(options: ^Tex_Document_Shape_Options, key: string, fallback: Tex_Document_Color) -> (: Tex_Document_Color, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L315)
 
 Resolve one optional color or preserve a caller-provided fallback.
 
@@ -1045,7 +1045,7 @@ Resolve one optional color or preserve a caller-provided fallback.
 tex_document_option_float :: proc(options: ^Tex_Document_Shape_Options, key: string, fallback: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L342)
 
 Parse one optional positive floating-point option.
 
@@ -1057,7 +1057,7 @@ Parse one optional positive floating-point option.
 tex_document_option_get :: proc(options: ^Tex_Document_Shape_Options, key: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L112)
 
 Return one temporary option value and its presence.
 
@@ -1069,7 +1069,7 @@ Return one temporary option value and its presence.
 tex_document_option_has :: proc(options: ^Tex_Document_Shape_Options, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L100)
 
 Return whether one temporary option set contains a key.
 
@@ -1081,7 +1081,7 @@ Return whether one temporary option set contains a key.
 tex_document_parse_break_control :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color, inline_only: bool) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L623)
 
 Parse a prose newline or explicit paragraph and line-break command when present.
 
@@ -1093,7 +1093,7 @@ Parse a prose newline or explicit paragraph and line-break command when present.
 tex_document_parse_color :: proc(parser: ^Tex_Document_Parser, font_flags: i32, inherited: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L463)
 
 Parse one nested text-color command with unresolved-name inheritance.
 
@@ -1105,7 +1105,7 @@ Parse one nested text-color command with unresolved-name inheritance.
 tex_document_parse_declaration :: proc(parser: ^Tex_Document_Parser, parse_ctx: ^Tex_Document_Parse_Context) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L878)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L878)
 
 Apply one scoped declaration to the remainder of the current group.
 
@@ -1117,7 +1117,7 @@ Apply one scoped declaration to the remainder of the current group.
 tex_document_parse_description_label :: proc(parser: ^Tex_Document_Parser) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1195)
 
 Parse one required description term through the bounded inline grammar.
 
@@ -1129,7 +1129,7 @@ Parse one required description term through the bounded inline grammar.
 tex_document_parse_display_environment :: proc(parser: ^Tex_Document_Parser, info: Tex_Document_Display_Info, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L412)
 
 Parse all rows in one top-level technical display environment.
 
@@ -1141,7 +1141,7 @@ Parse all rows in one top-level technical display environment.
 tex_document_parse_display_rows :: proc(input: Tex_Display_Rows_Input) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L391)
 
 Parse rows between display delimiters into the newly appended semantic block.
 
@@ -1153,7 +1153,7 @@ Parse rows between display delimiters into the newly appended semantic block.
 tex_document_parse_environment :: proc(parser: ^Tex_Document_Parser, inherited: Tex_Document_Parse_Context, environment: Tex_Document_Environment) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1086)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1086)
 
 Parse one alignment environment as complete paragraphs with inherited inline style.
 
@@ -1165,7 +1165,7 @@ Parse one alignment environment as complete paragraphs with inherited inline sty
 tex_document_parse_escaped_special :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1306)
 
 Append one escaped prose special while preserving its two-byte source span.
 
@@ -1177,7 +1177,7 @@ Append one escaped prose special while preserving its two-byte source span.
 tex_document_parse_forced_break_control :: proc(parser: ^Tex_Document_Parser, inline_only: bool) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L602)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L602)
 
 Parse one explicit forced-break command when present.
 
@@ -1189,7 +1189,7 @@ Parse one explicit forced-break command when present.
 tex_document_parse_group :: proc(parser: ^Tex_Document_Parser, inherited: Tex_Document_Parse_Context) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L269)
 
 Parse one bare brace group while preserving value-scoped declarations.
 
@@ -1201,7 +1201,7 @@ Parse one bare brace group while preserving value-scoped declarations.
 tex_document_parse_href :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L347)
 
 Parse one reference-only exercise link and retain its target beside label inlines.
 
@@ -1213,7 +1213,7 @@ Parse one reference-only exercise link and retain its target beside label inline
 tex_document_parse_href_label :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context, target_span: Tex_Text_Span) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L387)
 
 Parse a bounded inline label while its target metadata is active.
 
@@ -1225,7 +1225,7 @@ Parse a bounded inline label while its target metadata is active.
 tex_document_parse_href_target :: proc(parser: ^Tex_Document_Parser) -> (: Tex_Text_Span, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L361)
 
 Parse and retain one validated target before reading its label group.
 
@@ -1237,7 +1237,7 @@ Parse and retain one validated target before reading its label group.
 tex_document_parse_list_item :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1266)
 
 Begin one validated list item and prepare its first body block metadata.
 
@@ -1249,7 +1249,7 @@ Begin one validated list item and prepare its first body block metadata.
 tex_document_parse_list_item_label :: proc(parser: ^Tex_Document_Parser, list_kind: Tex_Document_List_Kind, source: Tex_Source_Span, ordinal: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1236)
 
 Parse or synthesize one list-item label according to its container kind.
 
@@ -1261,7 +1261,7 @@ Parse or synthesize one list-item label according to its container kind.
 tex_document_parse_math_run :: proc(parser: ^Tex_Document_Parser, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L510)
 
 Parse one trimmed inline or display math fragment into semantic structure.
 
@@ -1273,7 +1273,7 @@ Parse one trimmed inline or display math fragment into semantic structure.
 tex_document_parse_nested_style :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context, command: string, font_flags: i32, replace_flags: bool) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L443)
 
 Parse one braced style scope after applying its font flag policy.
 
@@ -1285,7 +1285,7 @@ Parse one braced style scope after applying its font flag policy.
 tex_document_parse_newlines :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color, inline_only: bool = false) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L684)
 
 Normalize one source newline run to a space or a blank line.
 
@@ -1297,7 +1297,7 @@ Normalize one source newline run to a space or a blank line.
 tex_document_parse_option :: proc(text: string, options: ^Tex_Document_Shape_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L68)
 
 Parse one key/value or `filled` flag into bounded temporary storage.
 
@@ -1309,7 +1309,7 @@ Parse one key/value or `filled` flag into bounded temporary storage.
 tex_document_parse_option_list :: proc(text: string, options: ^Tex_Document_Shape_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L43)
 
 Parse comma-separated options while rejecting empty or duplicate keys.
 
@@ -1321,7 +1321,7 @@ Parse comma-separated options while rejecting empty or duplicate keys.
 tex_document_parse_prose_control :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L661)
 
 Parse a prose comment, escaped special, or controlled-space symbol when present.
 
@@ -1333,7 +1333,7 @@ Parse a prose comment, escaped special, or controlled-space symbol when present.
 tex_document_parse_prose_or_break :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color, inline_only: bool = false) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L579)
 
 Parse source newlines, forced breaks, ordinary prose, or reject commands.
 
@@ -1345,7 +1345,7 @@ Parse source newlines, forced breaks, ordinary prose, or reject commands.
 tex_document_parse_run :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L310)
 
 Parse one styled, colored, shape, math, break, or prose run.
 
@@ -1357,7 +1357,7 @@ Parse one styled, colored, shape, math, break, or prose run.
 tex_document_parse_sequence :: proc(parser: ^Tex_Document_Parser, inherited: Tex_Document_Parse_Context) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L234)
 
 Parse runs recursively through source end or one required closing brace.
 
@@ -1369,7 +1369,7 @@ Parse runs recursively through source end or one required closing brace.
 tex_document_parse_sequence_end :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L210)
 
 Consume one closing token or environment terminator when present.
 
@@ -1381,7 +1381,7 @@ Consume one closing token or environment terminator when present.
 tex_document_parse_shape :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color, shape_kind: Tex_Document_Shape_Kind, command: string) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L487)
 
 Parse and append one validated Euclid inline shape.
 
@@ -1393,7 +1393,7 @@ Parse and append one validated Euclid inline shape.
 tex_document_parse_shape_options :: proc(parser: ^Tex_Document_Parser, shape_kind: Tex_Document_Shape_Kind) -> (: Tex_Document_Shape, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L20)
 
 Parse one optional bracketed shape option list at the document cursor.
 
@@ -1405,7 +1405,7 @@ Parse one optional bracketed shape option list at the document cursor.
 tex_document_parse_structural_run :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L281)
 
 Parse one display, environment, or list-item structural run when present.
 
@@ -1417,7 +1417,7 @@ Parse one display, environment, or list-item structural run when present.
 tex_document_parse_style_command :: proc(parser: ^Tex_Document_Parser, parse_ctx: Tex_Document_Parse_Context) -> (: Tex_Parse_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L412)
 
 Parse one scoped prose style command when the current source begins one.
 
@@ -1429,7 +1429,7 @@ Parse one scoped prose style command when the current source begins one.
 tex_document_parse_text :: proc(parser: ^Tex_Document_Parser, font_flags: i32, color: Tex_Document_Color) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L714)
 
 Parse ordinary document bytes up to the next syntax character.
 
@@ -1441,7 +1441,7 @@ Parse ordinary document bytes up to the next syntax character.
 tex_document_resolve_color :: proc(name: string) -> (: Tex_Document_Color, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L327)
 
 Resolve Colors.jl names and Euclid's explicit Julia-logo aliases.
 
@@ -1453,7 +1453,7 @@ Resolve Colors.jl names and Euclid's explicit Julia-logo aliases.
 tex_document_restore_environment_state :: proc(parser: ^Tex_Document_Parser, state: Tex_Document_Environment_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1002)
 
 Restore parser-owned state after parsing one nested environment.
 
@@ -1465,7 +1465,7 @@ Restore parser-owned state after parsing one nested environment.
 tex_document_shape_colors :: proc(shape: ^Tex_Document_Shape, options: ^Tex_Document_Shape_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L272)
 
 Apply validated fill, arc, and edge colors with legacy fallback rules.
 
@@ -1477,7 +1477,7 @@ Apply validated fill, arc, and edge colors with legacy fallback rules.
 tex_document_shape_command :: proc(parser: ^Tex_Document_Parser) -> Tex_Document_Shape_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1375)
 
 Return the supported shape command at the current source offset.
 
@@ -1489,7 +1489,7 @@ Return the supported shape command at the current source offset.
 tex_document_shape_defaults :: proc(shape_kind: Tex_Document_Shape_Kind) -> Tex_Document_Shape {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L220)
 
 Return legacy default dimensions and flags for one shape kind.
 
@@ -1501,7 +1501,7 @@ Return legacy default dimensions and flags for one shape kind.
 tex_document_shape_dimensions :: proc(shape: ^Tex_Document_Shape, options: ^Tex_Document_Shape_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L247)
 
 Apply validated numeric and boolean options to one shape payload.
 
@@ -1513,7 +1513,7 @@ Apply validated numeric and boolean options to one shape payload.
 tex_document_shape_option_allowed :: proc(shape_kind: Tex_Document_Shape_Kind, key: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L137)
 
 Return whether one option key belongs to a shape's compatibility surface.
 
@@ -1525,7 +1525,7 @@ Return whether one option key belongs to a shape's compatibility surface.
 tex_document_shape_options_allowed :: proc(shape_kind: Tex_Document_Shape_Kind, options: ^Tex_Document_Shape_Options) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L124)
 
 Reject options outside the legacy allowlist for one shape kind.
 
@@ -1537,7 +1537,7 @@ Reject options outside the legacy allowlist for one shape kind.
 tex_document_starts :: proc(parser: ^Tex_Document_Parser, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1503)
 
 Return whether one literal starts at the parser offset.
 
@@ -1549,7 +1549,7 @@ Return whether one literal starts at the parser offset.
 tex_document_take_group_source :: proc(parser: ^Tex_Document_Parser) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1457)
 
 Consume one nonnested braced source field.
 
@@ -1561,7 +1561,7 @@ Consume one nonnested braced source field.
 tex_document_trim :: proc(text: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L367)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L367)
 
 Trim ASCII whitespace from one temporary source view.
 
@@ -1573,7 +1573,7 @@ Trim ASCII whitespace from one temporary source view.
 tex_document_validate_source :: proc(parser: ^Tex_Document_Parser) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L192)
 
 Validate source bytes and admission limits before semantic mutation.
 
@@ -1585,7 +1585,7 @@ Validate source bytes and admission limits before semantic mutation.
 tex_document_whole_math :: proc(source: string) -> Tex_Document_Whole_Math {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L1435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L1435)
 
 Return a complete outer math fragment and its root style.
 
@@ -1597,7 +1597,7 @@ Return a complete outer math fragment and its root style.
 tex_math_accent_command :: proc(mode: Tex_Accent_Mode) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1518)
 
 Return the canonical source command for one accent mode.
 
@@ -1609,7 +1609,7 @@ Return the canonical source command for one accent mode.
 tex_math_alphabet_codepoint :: proc(alphabet: Tex_Math_Alphabet, value: u8) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L37)
 
 Map one ASCII alphanumeric scalar through a verified mathematical alphabet.
 
@@ -1621,7 +1621,7 @@ Map one ASCII alphanumeric scalar through a verified mathematical alphabet.
 tex_math_alphabet_spec :: proc(command: string) -> (: Tex_Math_Alphabet, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L27)
 
 Resolve one mathematical alphabet command.
 
@@ -1633,7 +1633,7 @@ Resolve one mathematical alphabet command.
 tex_math_alphabet_uppercase :: proc(role: Tex_Math_Style_Role, value: u8) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L56)
 
 Resolve Unicode's legacy exceptions in uppercase math alphabets.
 
@@ -1645,7 +1645,7 @@ Resolve Unicode's legacy exceptions in uppercase math alphabets.
 tex_math_append_alphabet_text :: proc(output: ^Tex_Semantic_Output, source: string, alphabet: Tex_Math_Alphabet) -> (: Tex_Text_Span, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L110)
 
 Append one mapped alphabet source into bounded semantic text storage.
 
@@ -1657,7 +1657,7 @@ Append one mapped alphabet source into bounded semantic text storage.
 tex_math_append_fallback_command :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1004)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1004)
 
 Preserve an unsupported control word as slash plus normal command text.
 
@@ -1669,7 +1669,7 @@ Preserve an unsupported control word as slash plus normal command text.
 tex_math_append_fixed_symbol :: proc(parser: ^Tex_Math_Parser, program_id: int, text: string, role: Tex_Math_Style_Role, atom_class: Tex_Math_Atom_Class) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L671)
 
 Append one fixed command as a classified Unicode math atom.
 
@@ -1681,7 +1681,7 @@ Append one fixed command as a classified Unicode math atom.
 tex_math_append_glue :: proc(parser: ^Tex_Math_Parser, program_id: int, kind: Tex_Math_Glue_Kind, text: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L991)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L991)
 
 Append one explicit semantic glue operation.
 
@@ -1693,7 +1693,7 @@ Append one explicit semantic glue operation.
 tex_math_append_glyph :: proc(parser: ^Tex_Math_Parser, program_id: int, text: string, properties: Tex_Math_Glyph_Properties) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L424)
 
 Append one glyph operation with copied semantic text.
 
@@ -1705,7 +1705,7 @@ Append one glyph operation with copied semantic text.
 tex_math_append_large_operator :: proc(parser: ^Tex_Math_Parser, program_id: int, operator: Tex_Math_Large_Operator) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1025)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1025)
 
 Append one large operator whose scripts attach directly to the operation.
 
@@ -1717,7 +1717,7 @@ Append one large operator whose scripts attach directly to the operation.
 tex_math_append_large_operator_plain :: proc(output: ^Tex_Semantic_Output, op: ^Tex_Math_Op) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1585)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1585)
 
 Append one large operator and its subscript-before-superscript fallback.
 
@@ -1729,7 +1729,7 @@ Append one large operator and its subscript-before-superscript fallback.
 tex_math_append_op_plain :: proc(output: ^Tex_Semantic_Output, op: ^Tex_Math_Op) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1495)
 
 Append one operation's recursive canonical plain representation.
 
@@ -1741,7 +1741,7 @@ Append one operation's recursive canonical plain representation.
 tex_math_append_program_plain :: proc(output: ^Tex_Semantic_Output, program_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1528)
 
 Append every operation in one child program to canonical plain text.
 
@@ -1753,7 +1753,7 @@ Append every operation in one child program to canonical plain text.
 tex_math_append_radical_plain :: proc(output: ^Tex_Semantic_Output, op: ^Tex_Math_Op) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1608)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1608)
 
 Append one square-root or nth-root canonical fallback.
 
@@ -1765,7 +1765,7 @@ Append one square-root or nth-root canonical fallback.
 tex_math_append_script_plain :: proc(output: ^Tex_Semantic_Output, op: ^Tex_Math_Op) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1557)
 
 Append canonical grouped base and optional superscript/subscript suffixes.
 
@@ -1777,7 +1777,7 @@ Append canonical grouped base and optional superscript/subscript suffixes.
 tex_math_append_script_suffix :: proc(output: ^Tex_Semantic_Output, prefix: string, program_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1574)
 
 Append one canonical braced script suffix.
 
@@ -1789,7 +1789,7 @@ Append one canonical braced script suffix.
 tex_math_append_standalone_delimiter :: proc(parser: ^Tex_Math_Parser, program_id: int, delimiter: Tex_Math_Standalone_Delimiter) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L601)
 
 Append one delimiter without recursive content.
 
@@ -1801,7 +1801,7 @@ Append one delimiter without recursive content.
 tex_math_append_stretch_delimiter :: proc(parser: ^Tex_Math_Parser, program_id: int, result: Tex_Math_Stretch_Result) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L868)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L868)
 
 Publish one complete structured stretch-delimiter operation.
 
@@ -1813,7 +1813,7 @@ Publish one complete structured stretch-delimiter operation.
 tex_math_append_structured :: proc(parser: ^Tex_Math_Parser, program_id: int, op: Tex_Math_Op) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1261)
 
 Append a fully prepared recursive operation to one program.
 
@@ -1825,7 +1825,7 @@ Append a fully prepared recursive operation to one program.
 tex_math_append_style_override :: proc(parser: ^Tex_Math_Parser, program_id, child: int, level: Tex_Math_Style_Level) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1451)
 
 Append one recursive explicit-style wrapper.
 
@@ -1837,7 +1837,7 @@ Append one recursive explicit-style wrapper.
 tex_math_append_text_atom :: proc(parser: ^Tex_Math_Parser, program_id, offset, token_end: int) -> Tex_Math_Text_Atom_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L306)
 
 Append one whitespace, glue, or same-class scalar run from a text token.
 
@@ -1849,7 +1849,7 @@ Append one whitespace, glue, or same-class scalar run from a text token.
 tex_math_append_text_atoms :: proc(parser: ^Tex_Math_Parser, program_id: int, token: Tex_Token) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L286)
 
 Append classified scalar runs from one ordinary text token.
 
@@ -1861,7 +1861,7 @@ Append classified scalar runs from one ordinary text token.
 tex_math_append_text_run :: proc(parser: ^Tex_Math_Parser, program_id: int, text: string, atom_class: Tex_Math_Atom_Class) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L698)
 
 Append one text-font operation with a specified TeX atom class.
 
@@ -1873,7 +1873,7 @@ Append one text-font operation with a specified TeX atom class.
 tex_math_append_token_atom :: proc(parser: ^Tex_Math_Parser, program_id: int, token: Tex_Token) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L447)
 
 Preserve unexpected punctuation as an upright ordinary atom.
 
@@ -1885,7 +1885,7 @@ Preserve unexpected punctuation as an upright ordinary atom.
 tex_math_append_wrapped_program :: proc(output: ^Tex_Semantic_Output, command: string, program_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1545)
 
 Append a command and one braced recursive child program.
 
@@ -1897,7 +1897,7 @@ Append a command and one braced recursive child program.
 tex_math_ascii_space :: proc(value: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L370)
 
 Return whether one byte is discarded source whitespace in normalized math.
 
@@ -1909,7 +1909,7 @@ Return whether one byte is discarded source whitespace in normalized math.
 tex_math_attach_brace_annotation :: proc(parser: ^Tex_Math_Parser, op: ^Tex_Math_Op, annotation: Tex_Math_Brace_Annotation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1417)
 
 Rewrite matching overbrace/underbrace scripts as stacked annotations.
 
@@ -1921,7 +1921,7 @@ Rewrite matching overbrace/underbrace scripts as stacked annotations.
 tex_math_attach_scripts :: proc(parser: ^Tex_Math_Parser, program_id, op_index, superscript, subscript: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1381)
 
 Mutate one just-appended operation into its recursive script form.
 
@@ -1933,7 +1933,7 @@ Mutate one just-appended operation into its recursive script form.
 tex_math_build_binomial_content :: proc(parser: ^Tex_Math_Parser, stack_program, content_program, top, bottom: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1117)
 
 Build the stack and parenthesized content programs for one binomial.
 
@@ -1945,7 +1945,7 @@ Build the stack and parenthesized content programs for one binomial.
 tex_math_consume_operator_limit_modifier :: proc(parser: ^Tex_Math_Parser, op_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1332)
 
 Apply a limit modifier only to the immediately preceding large operator.
 
@@ -1957,7 +1957,7 @@ Apply a limit modifier only to the immediately preceding large operator.
 tex_math_consume_optional_asterisk :: proc(parser: ^Tex_Math_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L781)
 
 Consume one optional asterisk from the next plain-text token.
 
@@ -1969,7 +1969,7 @@ Consume one optional asterisk from the next plain-text token.
 tex_math_consume_scripts :: proc(parser: ^Tex_Math_Parser, program_id, op_index: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1302)
 
 Attach following scripts to one atom, preserving large-operator policy.
 
@@ -1981,7 +1981,7 @@ Attach following scripts to one atom, preserving large-operator policy.
 tex_math_delimiter_kind :: proc(delimiter: string) -> Tex_Delimiter_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L953)
 
 Resolve one authored delimiter spelling to its renderer-independent kind.
 
@@ -1993,7 +1993,7 @@ Resolve one authored delimiter spelling to its renderer-independent kind.
 tex_math_delimiter_valid :: proc(delimiter: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L948)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L948)
 
 Return whether one plain scalar is a supported stretch delimiter.
 
@@ -2005,7 +2005,7 @@ Return whether one plain scalar is a supported stretch delimiter.
 tex_math_encode_utf8 :: proc(codepoint: u32, output: ^[4]u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L84)
 
 Encode one Unicode scalar into caller-owned UTF-8 bytes.
 
@@ -2017,7 +2017,7 @@ Encode one Unicode scalar into caller-owned UTF-8 bytes.
 tex_math_explicit_style :: proc(command: string) -> (: Tex_Math_Style_Level, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L205)
 
 Resolve one explicit TeX style command to its semantic level.
 
@@ -2029,7 +2029,7 @@ Resolve one explicit TeX style command to its semantic level.
 tex_math_finish :: proc(parser: ^Tex_Math_Parser, status: Tex_Parse_Status) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L131)
 
 Publish the parser's terminal status and source offset.
 
@@ -2041,7 +2041,7 @@ Publish the parser's terminal status and source offset.
 tex_math_fixed_delimiter_policy :: proc(command: string) -> (: i32, : Tex_Math_Atom_Class) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L575)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L575)
 
 Resolve one fixed delimiter command's size and atom class.
 
@@ -2053,7 +2053,7 @@ Resolve one fixed delimiter command's size and atom class.
 tex_math_fraction_text :: proc(output: ^Tex_Semantic_Output, numerator, denominator: int) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1625)
 
 Build the canonical fraction text from two child programs.
 
@@ -2065,7 +2065,7 @@ Build the canonical fraction text from two child programs.
 tex_math_parse_accent :: proc(parser: ^Tex_Math_Parser, program_id: int, mode: Tex_Accent_Mode) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1197)
 
 Parse one bar accent around a recursive required group.
 
@@ -2077,7 +2077,7 @@ Parse one bar accent around a recursive required group.
 tex_math_parse_alphabet :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L795)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L795)
 
 Parse one verified mathematical alphabet command.
 
@@ -2089,7 +2089,7 @@ Parse one verified mathematical alphabet command.
 tex_math_parse_annotation :: proc(parser: ^Tex_Math_Parser, program_id: int, over: bool) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1218)
 
 Parse one over- or under-annotation into the renderer's stack ordering.
 
@@ -2101,7 +2101,7 @@ Parse one over- or under-annotation into the renderer's stack ordering.
 tex_math_parse_atom :: proc(parser: ^Tex_Math_Parser, program_id: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L252)
 
 Parse one token atom and consume any following scripts.
 
@@ -2113,7 +2113,7 @@ Parse one token atom and consume any following scripts.
 tex_math_parse_atom_token :: proc(parser: ^Tex_Math_Parser, program_id: int, token: Tex_Token) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L267)
 
 Parse exactly one already-consumed token without attaching later scripts.
 
@@ -2125,7 +2125,7 @@ Parse exactly one already-consumed token without attaching later scripts.
 tex_math_parse_binomial :: proc(parser: ^Tex_Math_Parser, program_id: int, explicit_style: bool, level: Tex_Math_Style_Level) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1089)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1089)
 
 Parse a ruleless two-part stack enclosed by stretch parentheses.
 
@@ -2137,7 +2137,7 @@ Parse a ruleless two-part stack enclosed by stretch parentheses.
 tex_math_parse_command :: proc(parser: ^Tex_Math_Parser, program_id: int, token: Tex_Token) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L459)
 
 Dispatch one fixture-supported command or preserve it as fallback text.
 
@@ -2149,7 +2149,7 @@ Dispatch one fixture-supported command or preserve it as fallback text.
 tex_math_parse_delimited_program :: proc(parser: ^Tex_Math_Parser, closing: Tex_Token_Kind) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1282)
 
 Parse through one non-brace closing punctuation into a child program.
 
@@ -2161,7 +2161,7 @@ Parse through one non-brace closing punctuation into a child program.
 tex_math_parse_fixed_delimiter :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L556)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L556)
 
 Parse one standalone fixed-size delimiter with explicit atom semantics.
 
@@ -2173,7 +2173,7 @@ Parse one standalone fixed-size delimiter with explicit atom semantics.
 tex_math_parse_fraction :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1050)
 
 Parse a fraction with independently recursive numerator and denominator.
 
@@ -2185,7 +2185,7 @@ Parse a fraction with independently recursive numerator and denominator.
 tex_math_parse_fraction_command :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> Tex_Math_Command_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L520)
 
 Dispatch fraction and binomial commands that share two recursive operands.
 
@@ -2197,7 +2197,7 @@ Dispatch fraction and binomial commands that share two recursive operands.
 tex_math_parse_fraction_variant :: proc(parser: ^Tex_Math_Parser, program_id: int, level: Tex_Math_Style_Level) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1073)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1073)
 
 Parse a fraction wrapped in one explicit historical variant style.
 
@@ -2209,7 +2209,7 @@ Parse a fraction wrapped in one explicit historical variant style.
 tex_math_parse_group_program :: proc(parser: ^Tex_Math_Parser) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1270)
 
 Parse one required brace group into a new child program.
 
@@ -2221,7 +2221,7 @@ Parse one required brace group into a new child program.
 tex_math_parse_nested_sequence :: proc(parser: ^Tex_Math_Parser, program_id: int) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L239)
 
 Enter one checked recursive brace sequence.
 
@@ -2233,7 +2233,7 @@ Enter one checked recursive brace sequence.
 tex_math_parse_operator_name :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L749)
 
 Parse an upright operator name and its starred stacked-limit form.
 
@@ -2245,7 +2245,7 @@ Parse an upright operator name and its starred stacked-limit form.
 tex_math_parse_radical :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1165)
 
 Parse an optional radical degree followed by one radicand group.
 
@@ -2257,7 +2257,7 @@ Parse an optional radical degree followed by one radicand group.
 tex_math_parse_script_program :: proc(parser: ^Tex_Math_Parser) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1354)
 
 Parse one grouped or single-token script into a child program.
 
@@ -2269,7 +2269,7 @@ Parse one grouped or single-token script into a child program.
 tex_math_parse_sequence :: proc(parser: ^Tex_Math_Parser, program_id: int, stop_on_brace: bool) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L168)
 
 Parse operations until source end or one required closing brace.
 
@@ -2281,7 +2281,7 @@ Parse operations until source end or one required closing brace.
 tex_math_parse_stretch_delimiter :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L834)
 
 Parse one recursive left/right delimiter pair with recoverable closure.
 
@@ -2293,7 +2293,7 @@ Parse one recursive left/right delimiter pair with recoverable closure.
 tex_math_parse_structured_command :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> Tex_Math_Command_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L490)
 
 Dispatch commands that construct recursive child programs.
 
@@ -2305,7 +2305,7 @@ Dispatch commands that construct recursive child programs.
 tex_math_parse_style_remainder :: proc(parser: ^Tex_Math_Parser, program_id: int, stop_on_brace: bool, level: Tex_Math_Style_Level) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L221)
 
 Wrap the remainder of one sequence in an explicit math style.
 
@@ -2317,7 +2317,7 @@ Wrap the remainder of one sequence in an explicit math style.
 tex_math_parse_symbol_command :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L629)
 
 Dispatch glyph, operator, and spacing commands from the frozen registry.
 
@@ -2329,7 +2329,7 @@ Dispatch glyph, operator, and spacing commands from the frozen registry.
 tex_math_parse_table :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L35)
 
 Parse one supported matrix-like environment or preserve `\begin` fallback.
 
@@ -2341,7 +2341,7 @@ Parse one supported matrix-like environment or preserve `\begin` fallback.
 tex_math_parse_until_right :: proc(parser: ^Tex_Math_Parser, program_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L891)
 
 Parse child atoms until a right-delimiter command or source end.
 
@@ -2353,7 +2353,7 @@ Parse child atoms until a right-delimiter command or source end.
 tex_math_parse_upright_group :: proc(parser: ^Tex_Math_Parser, program_id: int, command: string) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L684)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L684)
 
 Parse one required group as upright text within a math program.
 
@@ -2365,7 +2365,7 @@ Parse one required group as upright text within a math program.
 tex_math_peek :: proc(parser: ^Tex_Math_Parser) -> (: Tex_Token, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L151)
 
 Return one token without consuming it from parser lookahead.
 
@@ -2377,7 +2377,7 @@ Return one token without consuming it from parser lookahead.
 tex_math_program_plain_span :: proc(output: ^Tex_Semantic_Output, program_id: int) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1474)
 
 Serialize one program's plain payload into newly owned semantic text.
 
@@ -2389,7 +2389,7 @@ Serialize one program's plain payload into newly owned semantic text.
 tex_math_registry_accent :: proc(command: string) -> (: Tex_Math_Accent, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L175)
 
 Resolve one historical accent command.
 
@@ -2401,7 +2401,7 @@ Resolve one historical accent command.
 tex_math_registry_find_symbol :: proc(command: string, entries: $T, role: Tex_Math_Style_Role, atom_class: Tex_Math_Atom_Class) -> (: Tex_Math_Symbol_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L225)
 
 Search one fixed-symbol family and attach its shared semantic properties.
 
@@ -2413,7 +2413,7 @@ Search one fixed-symbol family and attach its shared semantic properties.
 tex_math_registry_fixed_symbol :: proc(command: string) -> (: Tex_Math_Symbol_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L195)
 
 Resolve the complete frozen fixed-command registry with exact semantics.
 
@@ -2425,7 +2425,7 @@ Resolve the complete frozen fixed-command registry with exact semantics.
 tex_math_registry_is_fixed_delimiter :: proc(command: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L185)
 
 Return whether one command selects a fixed-size delimiter.
 
@@ -2437,7 +2437,7 @@ Return whether one command selects a fixed-size delimiter.
 tex_math_registry_large_operator :: proc(command: string) -> (: Tex_Math_Large_Operator, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L256)
 
 Resolve one frozen large operator and its display policy.
 
@@ -2449,7 +2449,7 @@ Resolve one frozen large operator and its display policy.
 tex_math_registry_text_operator :: proc(command: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L246)
 
 Resolve one frozen text operator without retaining the source slash.
 
@@ -2461,7 +2461,7 @@ Resolve one frozen text operator without retaining the source slash.
 tex_math_resolve_glue :: proc(command: string) -> (: Tex_Math_Glue_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L651)
 
 Resolve every explicit glue command from the frozen parser registry.
 
@@ -2473,7 +2473,7 @@ Resolve every explicit glue command from the frozen parser registry.
 tex_math_scalar_class :: proc(source: string, offset, width: int) -> (: Tex_Math_Style_Role, : Tex_Math_Atom_Class) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L375)
 
 Classify one source scalar by role and initial TeX atom class.
 
@@ -2485,7 +2485,7 @@ Classify one source scalar by role and initial TeX atom class.
 tex_math_scalar_run_end :: proc(source: string, start, token_end: int, role: Tex_Math_Style_Role, atom_class: Tex_Math_Atom_Class) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L351)
 
 Find the end of one contiguous scalar run with matching math semantics.
 
@@ -2497,7 +2497,7 @@ Find the end of one contiguous scalar run with matching math semantics.
 tex_math_skip_argument_whitespace :: proc(parser: ^Tex_Math_Parser) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1243)
 
 Skip source whitespace ignored between a control word and its argument.
 
@@ -2509,7 +2509,7 @@ Skip source whitespace ignored between a control word and its argument.
 tex_math_stack_text :: proc(output: ^Tex_Semantic_Output, top, bottom: int) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1147)
 
 Build canonical source for one ruleless two-part stack.
 
@@ -2521,7 +2521,7 @@ Build canonical source for one ruleless two-part stack.
 tex_math_stretch_text :: proc(output: ^Tex_Semantic_Output, left: string, child: int, right: string) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L972)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L972)
 
 Build canonical text for one recursive stretch-delimiter operation.
 
@@ -2533,7 +2533,7 @@ Build canonical text for one recursive stretch-delimiter operation.
 tex_math_take :: proc(parser: ^Tex_Math_Parser) -> (: Tex_Token, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L161)
 
 Consume and return the current lookahead token.
 
@@ -2545,7 +2545,7 @@ Consume and return the current lookahead token.
 tex_math_take_delimiter :: proc(parser: ^Tex_Math_Parser) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L928)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L928)
 
 Consume one delimiter scalar or mapped control symbol.
 
@@ -2557,7 +2557,7 @@ Consume one delimiter scalar or mapped control symbol.
 tex_math_take_nested_raw_group :: proc(parser: ^Tex_Math_Parser) -> (: Tex_Text_Span, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L721)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L721)
 
 Consume one required group while retaining its exact authored interior.
 
@@ -2569,7 +2569,7 @@ Consume one required group while retaining its exact authored interior.
 tex_math_take_raw_group :: proc(parser: ^Tex_Math_Parser) -> (: Tex_Text_Span, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L290)
 
 Parse a brace-delimited raw token sequence into semantic text storage.
 
@@ -2581,7 +2581,7 @@ Parse a brace-delimited raw token sequence into semantic text storage.
 tex_math_take_raw_until :: proc(parser: ^Tex_Math_Parser, closing: Tex_Token_Kind) -> (: Tex_Text_Span, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L323)
 
 Copy token bytes until one required punctuation token.
 
@@ -2593,7 +2593,7 @@ Copy token bytes until one required punctuation token.
 tex_math_test_fixed_delimiters :: proc(t: ^testing.T, output: ^Tex_Semantic_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L223)
 
 Verify fixed and middle delimiters retain size, class, and shared extent.
 
@@ -2605,7 +2605,7 @@ Verify fixed and middle delimiters retain size, class, and shared extent.
 tex_math_test_middle_delimiters :: proc(t: ^testing.T, output: ^Tex_Semantic_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L246)
 
 Verify the outer stretch program retains both shared middle delimiters.
 
@@ -2617,7 +2617,7 @@ Verify the outer stretch program retains both shared middle delimiters.
 tex_math_test_output :: proc() -> ^Tex_Semantic_Output {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L6)
 
 Allocate parser output for one focused test without large stack storage.
 
@@ -2629,7 +2629,7 @@ Allocate parser output for one focused test without large stack storage.
 tex_math_unicode_atom_class :: proc(scalar: string) -> Tex_Math_Atom_Class {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L407)
 
 Classify one non-ASCII scalar using the frozen TeX atom sets.
 
@@ -2641,7 +2641,7 @@ Classify one non-ASCII scalar using the frozen TeX atom sets.
 tex_math_wrap_root_style :: proc(parser: ^Tex_Math_Parser, child: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L1441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L1441)
 
 Wrap a complete root program in the frozen text-style operation.
 
@@ -2653,7 +2653,7 @@ Wrap a complete root program in the frozen text-style operation.
 tex_parse_cursor_enforces_lexical_limits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor_test.odin#L41)
 
 Verify source, work, and command limits fail before excess consumption.
 
@@ -2665,7 +2665,7 @@ Verify source, work, and command limits fail before excess consumption.
 tex_parse_cursor_rejects_malformed_utf8 :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor_test.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor_test.odin#L30)
 
 Verify malformed UTF-8 reports the exact byte without advancing past it.
 
@@ -2677,7 +2677,7 @@ Verify malformed UTF-8 reports the exact byte without advancing past it.
 tex_parse_document :: proc(source: string, output: ^Tex_Semantic_Output, limits := TEX_PARSE_DEFAULT_LIMITS) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L155)
 
 Parse a complete document transaction into bounded semantic blocks and inlines.
 
@@ -2689,7 +2689,7 @@ Parse a complete document transaction into bounded semantic blocks and inlines.
 tex_parse_document_accepts_alignment_and_noindent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L334)
 
 Verify alignment environments and no-indent publish block-level semantics.
 
@@ -2701,7 +2701,7 @@ Verify alignment environments and no-indent publish block-level semantics.
 tex_parse_document_accepts_equation_environments :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L532)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L532)
 
 Verify equation environments publish one native display row without prose breaks.
 
@@ -2713,7 +2713,7 @@ Verify equation environments publish one native display row without prose breaks
 tex_parse_document_accepts_explicit_paragraphs :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L268)
 
 Verify explicit paragraph commands produce semantic boundaries.
 
@@ -2725,7 +2725,7 @@ Verify explicit paragraph commands produce semantic boundaries.
 tex_parse_document_accepts_familiar_prose_syntax :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L292)
 
 Verify Phase 8 prose syntax preserves scoped style, spaces, and literal text.
 
@@ -2737,7 +2737,7 @@ Verify Phase 8 prose syntax preserves scoped style, spaces, and literal text.
 tex_parse_document_accepts_group_latex_views :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L653)
 
 Verify group inverse and associativity documents remain native semantic input.
 
@@ -2749,7 +2749,7 @@ Verify group inverse and associativity documents remain native semantic input.
 tex_parse_document_accepts_mixed_container_nesting :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L478)
 
 Verify list and quotation containers compose through four bounded levels.
 
@@ -2761,7 +2761,7 @@ Verify list and quotation containers compose through four bounded levels.
 tex_parse_document_accepts_named_shape_colors :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L138)
 
 Verify representative shared named colors remain accepted by document parsing.
 
@@ -2773,7 +2773,7 @@ Verify representative shared named colors remain accepted by document parsing.
 tex_parse_document_accepts_native_lists :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L401)
 
 Verify list environments retain generated labels and item block identity.
 
@@ -2785,7 +2785,7 @@ Verify list environments retain generated labels and item block identity.
 tex_parse_document_accepts_prime_components :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L638)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L638)
 
 Verify each structured prime-document component parses independently.
 
@@ -2797,7 +2797,7 @@ Verify each structured prime-document component parses independently.
 tex_parse_document_accepts_quote_and_quotation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L357)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L357)
 
 Verify quotation containers flatten into bounded block margin policy.
 
@@ -2809,7 +2809,7 @@ Verify quotation containers flatten into bounded block margin policy.
 tex_parse_document_accepts_rich_description_labels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L436)
 
 Verify description labels retain bounded style, color, spaces, and inline math.
 
@@ -2821,7 +2821,7 @@ Verify description labels retain bounded style, color, spaces, and inline math.
 tex_parse_document_accepts_technical_display_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L558)
 
 Verify technical displays retain bounded rows, alignment halves, and notag intent.
 
@@ -2833,7 +2833,7 @@ Verify technical displays retain bounded rows, alignment halves, and notag inten
 tex_parse_document_applies_quote_policy_to_displays :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L383)
 
 Verify displays inherit quotation margins without becoming prose blocks.
 
@@ -2845,7 +2845,7 @@ Verify displays inherit quotation margins without becoming prose blocks.
 tex_parse_document_builds_semantic_blocks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L235)
 
 Verify semantic blocks preserve paragraph, display, space, and break intent.
 
@@ -2857,7 +2857,7 @@ Verify semantic blocks preserve paragraph, display, space, and break intent.
 tex_parse_document_enforces_exact_inline_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L56)
 
 Verify inline overflow rejects the complete semantic document.
 
@@ -2869,7 +2869,7 @@ Verify inline overflow rejects the complete semantic document.
 tex_parse_document_maps_perpendicular_line_colors :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L115)
 
 Verify perpendicular line options map to the base and vertical stem colors.
 
@@ -2881,7 +2881,7 @@ Verify perpendicular line options map to the base and vertical stem colors.
 tex_parse_document_matches_colored_nested_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L67)
 
 Verify nested document color inheritance and style flattening.
 
@@ -2893,7 +2893,7 @@ Verify nested document color inheritance and style flattening.
 tex_parse_document_matches_composition_baseline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L212)
 
 Verify the composition fixture publishes paragraph and display blocks only.
 
@@ -2905,7 +2905,7 @@ Verify the composition fixture publishes paragraph and display blocks only.
 tex_parse_document_matches_line_break_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L175)
 
 Verify forced and paragraph breaks retain distinct semantic structure.
 
@@ -2917,7 +2917,7 @@ Verify forced and paragraph breaks retain distinct semantic structure.
 tex_parse_document_matches_prime_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L188)
 
 Verify the prime document preserves inline/display math and shape ordering.
 
@@ -2929,7 +2929,7 @@ Verify the prime document preserves inline/display math and shape ordering.
 tex_parse_document_matches_rejection_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L680)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L680)
 
 Verify malformed document fixtures reject without publishing structured semantics.
 
@@ -2941,7 +2941,7 @@ Verify malformed document fixtures reject without publishing structured semantic
 tex_parse_document_matches_shapes_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L85)
 
 Verify representative Euclid shape defaults and explicit options.
 
@@ -2953,7 +2953,7 @@ Verify representative Euclid shape defaults and explicit options.
 tex_parse_document_matches_styled_mixed_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L7)
 
 Verify nested styles and inline math publish ordered semantic inlines.
 
@@ -2965,7 +2965,7 @@ Verify nested styles and inline math publish ordered semantic inlines.
 tex_parse_document_preserves_semantic_inline_details :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L613)
 
 Verify styled text, inline math, and shapes retain ordered source semantics.
 
@@ -2977,7 +2977,7 @@ Verify styled text, inline math, and shapes retain ordered source semantics.
 tex_parse_document_rejects_fifth_container_level :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L500)
 
 Verify a fifth combined list or quotation level rejects transactionally.
 
@@ -2989,7 +2989,7 @@ Verify a fifth combined list or quotation level rejects transactionally.
 tex_parse_document_rejects_invalid_lists :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L455)
 
 Verify malformed list boundaries reject the complete structured document.
 
@@ -3001,7 +3001,7 @@ Verify malformed list boundaries reject the complete structured document.
 tex_parse_document_rejects_invalid_technical_displays :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L592)
 
 Verify malformed rows and excluded numbering controls reject complete documents.
 
@@ -3013,7 +3013,7 @@ Verify malformed rows and excluded numbering controls reject complete documents.
 tex_parse_document_rejects_malformed_or_nested_exercise_links :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L53)
 
 Reject malformed and nested targets without treating missing database records as syntax errors.
 
@@ -3025,7 +3025,7 @@ Reject malformed and nested targets without treating missing database records as
 tex_parse_document_rejects_unavailable_prose_faces :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L515)
 
 Verify unavailable faces and malformed environment boundaries fail completely.
 
@@ -3037,7 +3037,7 @@ Verify unavailable faces and malformed environment boundaries fail completely.
 tex_parse_document_retains_exercise_link_target_and_label :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L32)
 
 Verify exercise links retain separate targets while their labels remain normal inlines.
 
@@ -3049,7 +3049,7 @@ Verify exercise links retain separate targets while their labels remain normal i
 tex_parse_math :: proc(source: string, root_style: Tex_Math_Root_Style, output: ^Tex_Semantic_Output, limits := TEX_PARSE_DEFAULT_LIMITS) -> Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L70)
 
 Parse one math source into bounded font-independent semantic operations.
 
@@ -3061,7 +3061,7 @@ Parse one math source into bounded font-independent semantic operations.
 tex_parse_math_accepts_multiline_array_hline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L487)
 
 Accept newline whitespace before a horizontal rule in a multiline array.
 
@@ -3073,7 +3073,7 @@ Accept newline whitespace before a horizontal rule in a multiline array.
 tex_parse_math_enforces_exact_depth_limit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L7)
 
 Verify recursive math depth admits the configured maximum and rejects one more.
 
@@ -3085,7 +3085,7 @@ Verify recursive math depth admits the configured maximum and rejects one more.
 tex_parse_math_enforces_exact_node_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L20)
 
 Verify the operation pool admits its exact capacity and rejects one more atom.
 
@@ -3097,7 +3097,7 @@ Verify the operation pool admits its exact capacity and rejects one more atom.
 tex_parse_math_enforces_exact_table_column_limit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L110)
 
 Verify a 16-column table is admitted and a seventeenth column is bounded.
 
@@ -3109,7 +3109,7 @@ Verify a 16-column table is admitted and a seventeenth column is bounded.
 tex_parse_math_fragment :: proc(source: string, root_style: Tex_Math_Root_Style, output: ^Tex_Semantic_Output, limits := TEX_PARSE_DEFAULT_LIMITS) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L94)
 
 Append one independently rooted math fragment to an initialized output.
 
@@ -3121,7 +3121,7 @@ Append one independently rooted math fragment to an initialized output.
 tex_parse_math_matches_annotation_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L201)
 
 Verify over/under annotations and brace scripts use stack semantics.
 
@@ -3133,7 +3133,7 @@ Verify over/under annotations and brace scripts use stack semantics.
 tex_parse_math_matches_atom_spacing_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L12)
 
 Verify the frozen atom-spacing operation sequence and classifications.
 
@@ -3145,7 +3145,7 @@ Verify the frozen atom-spacing operation sequence and classifications.
 tex_parse_math_matches_authored_symbol_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L381)
 
 Verify every fixed symbol command used by authored documents lowers cleanly.
 
@@ -3157,7 +3157,7 @@ Verify every fixed symbol command used by authored documents lowers cleanly.
 tex_parse_math_matches_command_whitespace_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L289)
 
 Verify command, escaped, and nonbreaking spaces remain distinguishable.
 
@@ -3169,7 +3169,7 @@ Verify command, escaped, and nonbreaking spaces remain distinguishable.
 tex_parse_math_matches_cyclic_group_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L358)
 
 Verify the cyclic-group formulas lower commands to semantic glyphs and text.
 
@@ -3181,7 +3181,7 @@ Verify the cyclic-group formulas lower commands to semantic glyphs and text.
 tex_parse_math_matches_delimiter_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L95)
 
 Verify stretch delimiters preserve both delimiters and recursive content.
 
@@ -3193,7 +3193,7 @@ Verify stretch delimiters preserve both delimiters and recursive content.
 tex_parse_math_matches_explicit_style_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L123)
 
 Verify all explicit style commands scope over the remainder of their group.
 
@@ -3205,7 +3205,7 @@ Verify all explicit style commands scope over the remainder of their group.
 tex_parse_math_matches_fixed_and_middle_delimiters :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L276)
 
 Verify fixed and middle delimiters retain size, class, and shared extent.
 
@@ -3217,7 +3217,7 @@ Verify fixed and middle delimiters retain size, class, and shared extent.
 tex_parse_math_matches_fraction_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L46)
 
 Verify recursive fractions retain canonical child programs and fallback text.
 
@@ -3229,7 +3229,7 @@ Verify recursive fractions retain canonical child programs and fallback text.
 tex_parse_math_matches_fraction_variant_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L148)
 
 Verify fraction and binomial variants preserve recursive structure and style.
 
@@ -3241,7 +3241,7 @@ Verify fraction and binomial variants preserve recursive structure and style.
 tex_parse_math_matches_frozen_alphabet_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L432)
 
 Verify complete historical mathematical alphabet ranges and exceptions.
 
@@ -3253,7 +3253,7 @@ Verify complete historical mathematical alphabet ranges and exceptions.
 tex_parse_math_matches_frozen_operator_and_glue_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L418)
 
 Verify frozen text, large-operator, and explicit-glue registries.
 
@@ -3265,7 +3265,7 @@ Verify frozen text, large-operator, and explicit-glue registries.
 tex_parse_math_matches_frozen_symbol_registry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L395)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L395)
 
 Verify every historical fixed registry category and alias lowers exactly.
 
@@ -3277,7 +3277,7 @@ Verify every historical fixed registry category and alias lowers exactly.
 tex_parse_math_matches_matrix_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L447)
 
 Verify matrix wrappers preserve dimensions, cells, and delimiter semantics.
 
@@ -3289,7 +3289,7 @@ Verify matrix wrappers preserve dimensions, cells, and delimiter semantics.
 tex_parse_math_matches_operator_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L60)
 
 Verify large operators retain independent growth, limits, and script programs.
 
@@ -3301,7 +3301,7 @@ Verify large operators retain independent growth, limits, and script programs.
 tex_parse_math_matches_radical_and_bar_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L77)
 
 Verify radical degree and bar accents preserve recursive child programs.
 
@@ -3313,7 +3313,7 @@ Verify radical degree and bar accents preserve recursive child programs.
 tex_parse_math_matches_recoverable_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/compatibility_test.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/compatibility_test.odin#L45)
 
 Verify all frozen malformed math cases retain recoverable canonical output.
 
@@ -3325,7 +3325,7 @@ Verify all frozen malformed math cases retain recoverable canonical output.
 tex_parse_math_matches_remaining_success_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/compatibility_test.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/compatibility_test.odin#L13)
 
 Verify every remaining successful math fixture has exact canonical text.
 
@@ -3337,7 +3337,7 @@ Verify every remaining successful math fixture has exact canonical text.
 tex_parse_math_matches_reported_terminal_formulas :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L510)
 
 Verify the reported Terminal formulas compile without recoverable fallback.
 
@@ -3349,7 +3349,7 @@ Verify the reported Terminal formulas compile without recoverable fallback.
 tex_parse_math_matches_rich_table_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L464)
 
 Verify array preamble rules and signed row gaps match the rich-table fixture.
 
@@ -3361,7 +3361,7 @@ Verify array preamble rules and signed row gaps match the rich-table fixture.
 tex_parse_math_matches_root_style_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/compatibility_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/compatibility_test.odin#L66)
 
 Verify frozen source-style interpretation produces the required root wrapper.
 
@@ -3373,7 +3373,7 @@ Verify frozen source-style interpretation produces the required root wrapper.
 tex_parse_math_matches_script_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L29)
 
 Verify scripts preserve base, superscript, and subscript child programs.
 
@@ -3385,7 +3385,7 @@ Verify scripts preserve base, superscript, and subscript child programs.
 tex_parse_math_matches_structured_operator_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L173)
 
 Verify operator names, glyph accents, and explicit limit policies.
 
@@ -3397,7 +3397,7 @@ Verify operator names, glyph accents, and explicit limit policies.
 tex_parse_math_matches_text_root_style_fixture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L110)
 
 Verify caller-selected text style wraps rather than rewrites child semantics.
 
@@ -3409,7 +3409,7 @@ Verify caller-selected text style wraps rather than rewrites child semantics.
 tex_parse_math_matches_text_run_fixtures :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L339)
 
 Verify text commands and named operators retain historical operation kinds.
 
@@ -3421,7 +3421,7 @@ Verify text commands and named operators retain historical operation kinds.
 tex_parse_math_matches_unicode_roles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L313)
 
 Verify raw Unicode uses historical math roles and atom classes.
 
@@ -3433,7 +3433,7 @@ Verify raw Unicode uses historical math roles and atom classes.
 tex_parse_math_supports_reported_table_presets :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar_test.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar_test.odin#L534)
 
 Verify each preset table used by the reported nested formula parses directly.
 
@@ -3445,7 +3445,7 @@ Verify each preset table used by the reported nested formula parses directly.
 tex_parse_tokens_match_legacy_lexer :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor_test.odin#L7)
 
 Verify punctuation, control words, symbols, text, and trailing slash parity.
 
@@ -3457,7 +3457,7 @@ Verify punctuation, control words, symbols, text, and trailing slash parity.
 tex_semantic_append_document_block :: proc(output: ^Tex_Semantic_Output, block: Tex_Document_Block) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L71)
 
 Append one bounded semantic document block.
 
@@ -3469,7 +3469,7 @@ Append one bounded semantic document block.
 tex_semantic_append_document_display_row :: proc(output: ^Tex_Semantic_Output, row: Tex_Document_Display_Row) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L110)
 
 Append one bounded technical-display row and return its stable semantic index.
 
@@ -3481,7 +3481,7 @@ Append one bounded technical-display row and return its stable semantic index.
 tex_semantic_append_document_inline :: proc(output: ^Tex_Semantic_Output, block_index: int, item: Tex_Document_Inline) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L86)
 
 Append one bounded inline and extend its owning block.
 
@@ -3493,7 +3493,7 @@ Append one bounded inline and extend its owning block.
 tex_semantic_append_op :: proc(output: ^Tex_Semantic_Output, program_id: int, op: Tex_Math_Op) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L46)
 
 Append one operation to a program while retaining stable pool indices.
 
@@ -3505,7 +3505,7 @@ Append one operation to a program while retaining stable pool indices.
 tex_semantic_append_text :: proc(output: ^Tex_Semantic_Output, text: string) -> (: Tex_Text_Span, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L29)
 
 Append immutable bytes to semantic storage and return their checked span.
 
@@ -3517,7 +3517,7 @@ Append immutable bytes to semantic storage and return their checked span.
 tex_semantic_begin_program :: proc(output: ^Tex_Semantic_Output) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L14)
 
 Reserve one empty program or mark semantic capacity exhaustion.
 
@@ -3529,7 +3529,7 @@ Reserve one empty program or mark semantic capacity exhaustion.
 tex_semantic_builder_enforces_exact_display_row_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L77)
 
 Verify semantic display-row storage admits its exact capacity and no more.
 
@@ -3541,7 +3541,7 @@ Verify semantic display-row storage admits its exact capacity and no more.
 tex_semantic_builder_enforces_exact_document_block_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L37)
 
 Verify semantic block storage admits its exact capacity and no more.
 
@@ -3553,7 +3553,7 @@ Verify semantic block storage admits its exact capacity and no more.
 tex_semantic_builder_enforces_exact_text_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/limits_test.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/limits_test.odin#L95)
 
 Verify semantic text storage admits its exact byte capacity and no more.
 
@@ -3565,7 +3565,7 @@ Verify semantic text storage admits its exact byte capacity and no more.
 tex_semantic_fail :: proc(output: ^Tex_Semantic_Output, status: Tex_Parse_Status, offset: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L126)
 
 Preserve the first terminal semantic construction failure.
 
@@ -3577,7 +3577,7 @@ Preserve the first terminal semantic construction failure.
 tex_semantic_output_init :: proc(output: ^Tex_Semantic_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/builders.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/builders.odin#L4)
 
 Reset bounded semantic output and reserve its root program.
 
@@ -3589,7 +3589,7 @@ Reset bounded semantic output and reserve its root program.
 tex_semantic_text :: proc(output: ^Tex_Semantic_Output, span: Tex_Text_Span) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L387)
 
 Return one checked semantic text span as a string view.
 
@@ -3601,7 +3601,7 @@ Return one checked semantic text span as a string view.
 tex_source_starts_math_environment :: proc(source: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L142)
 
 Report whether source starts with a matrix-like environment valid only in math mode.
 
@@ -3613,7 +3613,7 @@ Report whether source starts with a matrix-like environment valid only in math m
 tex_table_alignedat_columns_match :: proc(argument: string, columns: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L536)
 
 Validate alignedat's bounded pair-count argument against parsed columns.
 
@@ -3625,7 +3625,7 @@ Validate alignedat's bounded pair-count argument against parsed columns.
 tex_table_append_cell :: proc(output: ^Tex_Semantic_Output, destination, cell: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L597)
 
 Append one cell as a single operation, wrapping multi-operation cells.
 
@@ -3637,7 +3637,7 @@ Append one cell as a single operation, wrapping multi-operation cells.
 tex_table_append_fallback :: proc(parser: ^Tex_Math_Parser, program_id: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L70)
 
 Publish the frozen recoverable fallback for an invalid table environment.
 
@@ -3649,7 +3649,7 @@ Publish the frozen recoverable fallback for an invalid table environment.
 tex_table_append_matrix :: proc(output: ^Tex_Semantic_Output, program_id: int, publication: Tex_Table_Publication) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L638)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L638)
 
 Append one recursive matrix operation with decimal dimensions.
 
@@ -3661,7 +3661,7 @@ Append one recursive matrix operation with decimal dimensions.
 tex_table_append_wrapper :: proc(output: ^Tex_Semantic_Output, program_id: int, environment: string, matrix_program: int) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L711)
 
 Wrap matrix variants in their frozen stretch-delimiter semantics.
 
@@ -3673,7 +3673,7 @@ Wrap matrix variants in their frozen stretch-delimiter semantics.
 tex_table_apply_aligned_environment :: proc(descriptor: ^Tex_Table_Descriptor, environment, argument: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L481)
 
 Validate and apply one aligned-family environment preset.
 
@@ -3685,7 +3685,7 @@ Validate and apply one aligned-family environment preset.
 tex_table_apply_aligned_preset :: proc(descriptor: ^Tex_Table_Descriptor, spaced_pairs: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L516)
 
 Apply alternating right/left alignment and pair spacing.
 
@@ -3697,7 +3697,7 @@ Apply alternating right/left alignment and pair spacing.
 tex_table_apply_cases_environment :: proc(descriptor: ^Tex_Table_Descriptor, environment: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L469)
 
 Validate and apply one cases-family environment preset.
 
@@ -3709,7 +3709,7 @@ Validate and apply one cases-family environment preset.
 tex_table_apply_cases_preset :: proc(descriptor: ^Tex_Table_Descriptor, display: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L498)
 
 Apply left-aligned cases spacing and optional display-style cells.
 
@@ -3721,7 +3721,7 @@ Apply left-aligned cases spacing and optional display-style cells.
 tex_table_apply_environment_preset :: proc(output: ^Tex_Semantic_Output, environment: string, argument: Tex_Text_Span, descriptor: ^Tex_Table_Descriptor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L433)
 
 Apply one historical table preset and validate its column contract.
 
@@ -3733,7 +3733,7 @@ Apply one historical table preset and validate its column contract.
 tex_table_at_end :: proc(parser: ^Tex_Math_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L255)
 
 Return whether the current lookahead starts an environment terminator.
 
@@ -3745,7 +3745,7 @@ Return whether the current lookahead starts an environment terminator.
 tex_table_canonical_text :: proc(output: ^Tex_Semantic_Output, environment: string, preamble: Tex_Text_Span, state: ^Tex_Table_Parse_State) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L676)
 
 Build canonical matrix or array source from parsed cell programs.
 
@@ -3757,7 +3757,7 @@ Build canonical matrix or array source from parsed cell programs.
 tex_table_commit_cell :: proc(parser: ^Tex_Math_Parser, state: ^Tex_Table_Parse_State, cell: int, boundary: Tex_Table_Boundary) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L142)
 
 Commit one parsed cell while enforcing bounded dimensions and storage.
 
@@ -3769,7 +3769,7 @@ Commit one parsed cell while enforcing bounded dimensions and storage.
 tex_table_consume_end :: proc(parser: ^Tex_Math_Parser, environment: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L262)
 
 Consume and validate one matching `\end{environment}` sequence.
 
@@ -3781,7 +3781,7 @@ Consume and validate one matching `\end{environment}` sequence.
 tex_table_consume_prefix_controls :: proc(parser: ^Tex_Math_Parser, state: ^Tex_Table_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L166)
 
 Consume leading hline controls and count them at the current row boundary.
 
@@ -3793,7 +3793,7 @@ Consume leading hline controls and count them at the current row boundary.
 tex_table_consume_whitespace :: proc(parser: ^Tex_Math_Parser, token: Tex_Token) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L191)
 
 Consume one all-whitespace token before a row-boundary control.
 
@@ -3805,7 +3805,7 @@ Consume one all-whitespace token before a row-boundary control.
 tex_table_discard_through_end :: proc(parser: ^Tex_Math_Parser, environment: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L81)
 
 Drain a malformed environment through its matching end marker.
 
@@ -3817,7 +3817,7 @@ Drain a malformed environment through its matching end marker.
 tex_table_environment_supported :: proc(environment: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L101)
 
 Return whether one environment belongs to the frozen matrix surface.
 
@@ -3829,7 +3829,7 @@ Return whether one environment belongs to the frozen matrix surface.
 tex_table_environment_wrapped :: proc(environment: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L589)
 
 Return whether one environment adds delimiters around its table program.
 
@@ -3841,7 +3841,7 @@ Return whether one environment adds delimiters around its table program.
 tex_table_finish_row :: proc(state: ^Tex_Table_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L236)
 
 Validate one completed row against the first row width.
 
@@ -3853,7 +3853,7 @@ Validate one completed row against the first row width.
 tex_table_parse_cell :: proc(parser: ^Tex_Math_Parser, program_id: int) -> Tex_Table_Boundary {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L207)
 
 Parse one cell program until alignment, row, or environment termination.
 
@@ -3865,7 +3865,7 @@ Parse one cell program until alignment, row, or environment termination.
 tex_table_parse_decimal :: proc(text: string) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L364)
 
 Parse one bounded signed decimal used by table row gaps.
 
@@ -3877,7 +3877,7 @@ Parse one bounded signed decimal used by table row gaps.
 tex_table_parse_length :: proc(text: string) -> (: Tex_Table_Length, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L346)
 
 Parse one decimal em/pt length without dynamic conversion.
 
@@ -3889,7 +3889,7 @@ Parse one decimal em/pt length without dynamic conversion.
 tex_table_parse_optional_gap :: proc(parser: ^Tex_Math_Parser, state: ^Tex_Table_Parse_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L274)
 
 Consume one optional signed row gap after a row separator.
 
@@ -3901,7 +3901,7 @@ Consume one optional signed row gap after a row separator.
 tex_table_parse_positive_integer :: proc(text: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L542)
 
 Parse one bounded positive decimal integer.
 
@@ -3913,7 +3913,7 @@ Parse one bounded positive decimal integer.
 tex_table_parse_preamble :: proc(output: ^Tex_Semantic_Output, span: Tex_Text_Span, descriptor: ^Tex_Table_Descriptor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L394)
 
 Parse array alignment and vertical-rule semantics from one preamble.
 
@@ -3925,7 +3925,7 @@ Parse array alignment and vertical-rule semantics from one preamble.
 tex_table_parse_rows :: proc(parser: ^Tex_Math_Parser, environment: string, state: ^Tex_Table_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L112)
 
 Parse rows and cells through a matching environment terminator.
 
@@ -3937,7 +3937,7 @@ Parse rows and cells through a matching environment terminator.
 tex_table_publish :: proc(parser: ^Tex_Math_Parser, program_id: int, environment: string, preamble: Tex_Text_Span, state: ^Tex_Table_Parse_State) -> (: int, : Tex_Parse_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L557)
 
 Publish cell wrappers, matrix semantics, and any delimiter wrapper atomically.
 
@@ -3949,7 +3949,7 @@ Publish cell wrappers, matrix semantics, and any delimiter wrapper atomically.
 tex_table_publish_descriptor :: proc(output: ^Tex_Semantic_Output, descriptor: ^Tex_Table_Descriptor) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L621)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L621)
 
 Publish one present array descriptor or return the absent sentinel.
 
@@ -3961,7 +3961,7 @@ Publish one present array descriptor or return the absent sentinel.
 tex_table_small_integer_text :: proc(output: ^Tex_Semantic_Output, value: int) -> Tex_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L660)
 
 Append one bounded positive table dimension as decimal text.
 
@@ -3973,7 +3973,7 @@ Append one bounded positive table dimension as decimal text.
 tex_test_familiar_prose_styles :: proc(t: ^testing.T, output: ^Tex_Semantic_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar_test.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar_test.odin#L279)
 
 Check style assignments on the representative prose syntax fixture.
 
@@ -3985,7 +3985,7 @@ Check style assignments on the representative prose syntax fixture.
 tex_token_punctuation_kind :: proc(value: u8) -> (: Tex_Token_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L64)
 
 Classify one ASCII punctuation byte used by the recursive grammar.
 
@@ -3997,7 +3997,7 @@ Classify one ASCII punctuation byte used by the recursive grammar.
 tex_token_text :: proc(source: string, token: Tex_Token) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L25)
 
 Return the source bytes referenced by one checked token.
 
@@ -4009,7 +4009,7 @@ Return the source bytes referenced by one checked token.
 tex_utf8_continuations_valid :: proc(source: string, offset, width: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L106)
 
 Validate a fixed-width sequence's continuation bytes and available span.
 
@@ -4021,7 +4021,7 @@ Validate a fixed-width sequence's continuation bytes and available span.
 tex_utf8_four_byte_width :: proc(source: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L133)
 
 Validate one four-byte UTF-8 scalar within the Unicode range.
 
@@ -4033,7 +4033,7 @@ Validate one four-byte UTF-8 scalar within the Unicode range.
 tex_utf8_sequence_width :: proc(source: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L85)
 
 Return the strict UTF-8 sequence width at one source byte offset.
 
@@ -4045,7 +4045,7 @@ Return the strict UTF-8 sequence width at one source byte offset.
 tex_utf8_three_byte_width :: proc(source: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L121)
 
 Validate one three-byte UTF-8 scalar, excluding overlongs and surrogates.
 
@@ -4059,7 +4059,7 @@ Validate one three-byte UTF-8 scalar, excluding overlongs and surrogates.
 Tex_Cursor :: struct {source: string, offset: int, work_count: int, limits: Tex_Parse_Limits, status: Tex_Parse_Status, error_offset: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L35)
 
 Track one allocation-free UTF-8 source traversal.
 
@@ -4071,7 +4071,7 @@ Track one allocation-free UTF-8 source traversal.
 Tex_Display_Alignment_State :: struct {kind: Tex_Document_Display_Kind, brace_depth: int, environment_depth: int, row: ^Tex_Document_Display_Row_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L38)
 
 State mutated while accepting a top-level alignment marker.
 
@@ -4083,7 +4083,7 @@ State mutated while accepting a top-level alignment marker.
 Tex_Display_Commit_Input :: struct {block_index: int, row: Tex_Document_Display_Row_Source, start, end: int, color: Tex_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L63)
 
 Tex_Display_Commit_Input identifies one row segment to parse and publish.
 
@@ -4095,7 +4095,7 @@ Tex_Display_Commit_Input identifies one row segment to parse and publish.
 Tex_Display_Finish_Input :: struct {block_index, row_start, source_start, body_end: int, info: Tex_Document_Display_Info}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L71)
 
 Tex_Display_Finish_Input identifies one completed display environment.
 
@@ -4107,7 +4107,7 @@ Tex_Display_Finish_Input identifies one completed display environment.
 Tex_Display_Inline :: struct {source_start, source_end: int, program: int, text: string, color: Tex_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L55)
 
 Tex_Display_Inline describes one parsed display segment and its source range.
 
@@ -4119,7 +4119,7 @@ Tex_Display_Inline describes one parsed display segment and its source range.
 Tex_Display_Rows_Input :: struct {parser: ^Tex_Document_Parser, block_index: int, body_start: int, body_end: int, info: Tex_Document_Display_Info, color: Tex_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L77)
 
 Inputs for parsing bounded rows within one appended display block.
 
@@ -4131,7 +4131,7 @@ Inputs for parsing bounded rows within one appended display block.
 Tex_Display_Scan_State :: struct {source: string, kind: Tex_Document_Display_Kind, brace_depth: ^int, environment_depth: ^int, row: ^Tex_Document_Display_Row_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L46)
 
 Mutable scanner state for one token in a display row.
 
@@ -4143,7 +4143,7 @@ Mutable scanner state for one token in a display row.
 Tex_Document_Block :: struct {kind: Tex_Document_Block_Kind, inline_start: int, inline_count: int, source: Tex_Source_Span, format: Tex_Document_Format, display_kind: Tex_Document_Display_Kind, display_row_start: int, display_row_count: int, display_numbered: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L318)
 
 Retain one contiguous range of semantic inline items.
 
@@ -4155,7 +4155,7 @@ Retain one contiguous range of semantic inline items.
 Tex_Document_Color :: struct {present: bool, red: u8, green: u8, blue: u8, alpha: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L176)
 
 Retain one optional color without depending on rendering packages.
 
@@ -4167,7 +4167,7 @@ Retain one optional color without depending on rendering packages.
 Tex_Document_Display_Info :: struct {kind: Tex_Document_Display_Kind, opener: string, closer: string, numbered: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L4)
 
 Retain one top-level technical-display environment spelling and policy.
 
@@ -4179,7 +4179,7 @@ Retain one top-level technical-display environment spelling and policy.
 Tex_Document_Display_Row :: struct {source: Tex_Source_Span, primary_program: int, secondary_program: int, alignment: Tex_Document_Alignment, suppress_number: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L287)
 
 Retain one bounded technical-display row and its existing math programs.
 
@@ -4191,7 +4191,7 @@ Retain one bounded technical-display row and its existing math programs.
 Tex_Document_Display_Row_Source :: struct {start: int, end: int, alignment: int, notag: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/display_grammar.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/display_grammar.odin#L12)
 
 Retain source boundaries discovered while scanning one display row.
 
@@ -4203,7 +4203,7 @@ Retain source boundaries discovered while scanning one display row.
 Tex_Document_Environment_State :: struct {alignment: Tex_Document_Alignment, format: Tex_Document_Format, quotation_first: bool, item_started: bool, item_first: bool, item_block_start: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L66)
 
 Preserve parser-owned formatting and list state across one nested environment.
 
@@ -4215,7 +4215,7 @@ Preserve parser-owned formatting and list state across one nested environment.
 Tex_Document_Format :: struct {alignment: Tex_Document_Alignment, no_indent: bool, container_kind: Tex_Document_Container_Kind, container_depth: u8, left_margin_levels: u8, right_margin_levels: u8, list_kind: Tex_Document_List_Kind, list_id: u16, item_ordinal: u16, item_first_block: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L273)
 
 Retain paragraph and display policy before layout.
 
@@ -4227,7 +4227,7 @@ Retain paragraph and display policy before layout.
 Tex_Document_Inline :: struct {kind: Tex_Document_Inline_Kind, source: Tex_Source_Span, text: Tex_Text_Span, font_flags: i32, color: Tex_Document_Color, space_kind: Tex_Document_Space_Kind, shape: Tex_Document_Shape, root_style: Tex_Math_Root_Style, math_program: int, penalty: i32, link_id: u16, link_target: Tex_Text_Span}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L302)
 
 Retain one pointer-free semantic inline item.
 
@@ -4239,7 +4239,7 @@ Retain one pointer-free semantic inline item.
 Tex_Document_Math_Delimiters :: struct {opener: string, closer: string, is_inline: bool, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L16)
 
 Describe one recognized document math delimiter pair.
 
@@ -4251,7 +4251,7 @@ Describe one recognized document math delimiter pair.
 Tex_Document_Math_Input :: struct {text: Tex_Text_Span, color: Tex_Document_Color, root_style: Tex_Math_Root_Style, math_program, source_start: int, is_inline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L99)
 
 Tex_Document_Math_Input describes one parsed math run awaiting publication.
 
@@ -4263,7 +4263,7 @@ Tex_Document_Math_Input describes one parsed math run awaiting publication.
 Tex_Document_Parse_Context :: struct {font_flags: i32, color: Tex_Document_Color, environment: Tex_Document_Environment, container_kind: Tex_Document_Container_Kind, container_depth: u8, left_margin_levels: u8, right_margin_levels: u8, suppress_first_indent: bool, stop_on_brace: bool, stop_on_bracket: bool, inline_only: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L51)
 
 Carry inherited prose style and one recursive sequence terminator.
 
@@ -4275,7 +4275,7 @@ Carry inherited prose style and one recursive sequence terminator.
 Tex_Document_Parser :: struct {source: string, offset: int, work_count: int, depth: int, active_paragraph: int, paragraph_alignment: Tex_Document_Alignment, pending_no_indent: bool, paragraph_format: Tex_Document_Format, quotation_first_paragraph: bool, next_list_id: u16, link_count: u16, active_link_id: u16, active_link_target: Tex_Text_Span, list_item_started: bool, list_item_first_block: bool, list_item_block_start: int, description_label_active: bool, limits: Tex_Parse_Limits, output: ^Tex_Semantic_Output}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L76)
 
 Track bounded recursive document parsing without allocation.
 
@@ -4287,7 +4287,7 @@ Track bounded recursive document parsing without allocation.
 Tex_Document_Shape :: struct {present: bool, kind: Tex_Document_Shape_Kind, color: Tex_Document_Color, width: f32, height: f32, thickness: f32, filled: bool, start_angle: f32, end_angle: f32, fill_color: Tex_Document_Color, arc_color: Tex_Document_Color, edge_colors: [5]Tex_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L199)
 
 Retain one font-independent inline Euclid shape payload.
 
@@ -4299,7 +4299,7 @@ Retain one font-independent inline Euclid shape payload.
 Tex_Document_Shape_Command :: struct {kind: Tex_Document_Shape_Kind, text: string, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L24)
 
 Describe one recognized Euclid shape command.
 
@@ -4311,7 +4311,7 @@ Describe one recognized Euclid shape command.
 Tex_Document_Shape_Option :: struct {key: string, value: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L8)
 
 Retain one temporary shape option as a source view during parsing.
 
@@ -4323,7 +4323,7 @@ Retain one temporary shape option as a source view during parsing.
 Tex_Document_Shape_Options :: struct {values: [TEX_DOCUMENT_SHAPE_OPTION_CAPACITY]Tex_Document_Shape_Option, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_shapes.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_shapes.odin#L14)
 
 Retain a bounded set of unique shape options.
 
@@ -4335,7 +4335,7 @@ Retain a bounded set of unique shape options.
 Tex_Document_Whole_Math :: struct {content: string, style: Tex_Math_Root_Style, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L31)
 
 Describe one complete outer math fragment.
 
@@ -4347,7 +4347,7 @@ Describe one complete outer math fragment.
 Tex_Math_Accent :: struct {command: string, mode: Tex_Accent_Mode, canonical: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L19)
 
 Preserve one accent command, semantic mode, and canonical spelling.
 
@@ -4359,7 +4359,7 @@ Preserve one accent command, semantic mode, and canonical spelling.
 Tex_Math_Alphabet :: struct {command: string, role: Tex_Math_Style_Role, uppercase_start: u32, lowercase_start: u32, digit_start: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_alphabet.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_alphabet.odin#L4)
 
 Describe one verified mathematical alphanumeric command.
 
@@ -4371,7 +4371,7 @@ Describe one verified mathematical alphanumeric command.
 Tex_Math_Brace_Annotation :: struct {superscript, subscript: int, superscript_text, subscript_text: Tex_Text_Span}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L64)
 
 Tex_Math_Brace_Annotation carries both scripts and their canonical spans.
 
@@ -4383,7 +4383,7 @@ Tex_Math_Brace_Annotation carries both scripts and their canonical spans.
 Tex_Math_Command_Result :: struct {index: int, status: Tex_Parse_Status, handled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L35)
 
 Carry one optional structured-command parse result without a three-value tuple.
 
@@ -4395,7 +4395,7 @@ Carry one optional structured-command parse result without a three-value tuple.
 Tex_Math_Fixed_Symbol :: struct {command: string, text: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L4)
 
 Preserve one fixed TeX command and its Unicode semantic output.
 
@@ -4407,7 +4407,7 @@ Preserve one fixed TeX command and its Unicode semantic output.
 Tex_Math_Glue_Result :: struct {kind: Tex_Math_Glue_Kind, text: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L29)
 
 Group one explicit glue kind with its readable fallback text.
 
@@ -4419,7 +4419,7 @@ Group one explicit glue kind with its readable fallback text.
 Tex_Math_Glyph_Properties :: struct {role: Tex_Math_Style_Role, atom_class: Tex_Math_Atom_Class, glue: Tex_Math_Glue_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L22)
 
 Group glyph classification fields passed together during semantic lowering.
 
@@ -4431,7 +4431,7 @@ Group glyph classification fields passed together during semantic lowering.
 Tex_Math_Large_Operator :: struct {command: string, text: string, family: i32, growth: i32, limits: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L10)
 
 Preserve one large operator's renderer family and limit policy.
 
@@ -4443,7 +4443,7 @@ Preserve one large operator's renderer family and limit policy.
 Tex_Math_Op :: struct {kind: Tex_Math_Op_Kind, text: Tex_Text_Span, radical_index_text: Tex_Text_Span, superscript_text: Tex_Text_Span, subscript_text: Tex_Text_Span, accent_mode: Tex_Accent_Mode, radical_mode: Tex_Radical_Mode, style_level: Tex_Math_Style_Level, left_delimiter: Tex_Delimiter_Kind, right_delimiter: Tex_Delimiter_Kind, large_op_kind: i32, operator_growth: i32, operator_limits: i32, style_role: Tex_Math_Style_Role, atom_class: Tex_Math_Atom_Class, glue_kind: Tex_Math_Glue_Kind, child_program: int, secondary_program: int, tertiary_program: int, table_descriptor: int, next_op: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L338)
 
 Store one font-independent recursive math operation.
 
@@ -4455,7 +4455,7 @@ Store one font-independent recursive math operation.
 Tex_Math_Parser :: struct {cursor: Tex_Cursor, output: ^Tex_Semantic_Output, lookahead: Tex_Token, lookahead_status: Tex_Parse_Status, has_lookahead: bool, depth: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L12)
 
 Hold one-token lookahead and bounded recursive parser state.
 
@@ -4467,7 +4467,7 @@ Hold one-token lookahead and bounded recursive parser state.
 Tex_Math_Plain_Test_Case :: struct {source: string, expected: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/compatibility_test.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/compatibility_test.odin#L6)
 
 Retain one compact frozen plain-text compatibility case.
 
@@ -4479,7 +4479,7 @@ Retain one compact frozen plain-text compatibility case.
 Tex_Math_Program :: struct {first_op: int, last_op: int, op_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L331)
 
 Describe one recursive program as a linked sequence of semantic operations.
 
@@ -4491,7 +4491,7 @@ Describe one recursive program as a linked sequence of semantic operations.
 Tex_Math_Standalone_Delimiter :: struct {text: string, growth, shared_extent: i32, atom_class: Tex_Math_Atom_Class}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L57)
 
 Tex_Math_Standalone_Delimiter describes one nonrecursive delimiter operation.
 
@@ -4503,7 +4503,7 @@ Tex_Math_Standalone_Delimiter describes one nonrecursive delimiter operation.
 Tex_Math_Stretch_Result :: struct {text: Tex_Text_Span, left: string, right: string, child: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L49)
 
 Group a parsed stretch delimiter before semantic publication.
 
@@ -4515,7 +4515,7 @@ Group a parsed stretch delimiter before semantic publication.
 Tex_Math_Symbol_Result :: struct {text: string, properties: Tex_Math_Glyph_Properties}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_registry.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_registry.odin#L26)
 
 Return one fixed symbol together with its semantic classification.
 
@@ -4527,7 +4527,7 @@ Return one fixed symbol together with its semantic classification.
 Tex_Math_Text_Atom_Result :: struct {index: int, next: int, ok: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/math_grammar.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/math_grammar.odin#L42)
 
 Describe one text-atom append and the next unread source offset.
 
@@ -4539,7 +4539,7 @@ Describe one text-atom append and the next unread source offset.
 Tex_Parse_Limits :: struct {source_bytes: int, work_units: int, command_bytes: int, depth: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/cursor.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/cursor.odin#L20)
 
 Bound parser admission independently from semantic output capacities.
 
@@ -4551,7 +4551,7 @@ Bound parser admission independently from semantic output capacities.
 Tex_Semantic_Output :: struct {text: [TEX_SEMANTIC_TEXT_BYTE_CAPACITY]u8, text_count: int, ops: [TEX_MATH_OP_CAPACITY]Tex_Math_Op, op_count: int, programs: [TEX_MATH_PROGRAM_CAPACITY]Tex_Math_Program, program_count: int, table_descriptors: [TEX_TABLE_DESCRIPTOR_CAPACITY]Tex_Table_Descriptor, table_descriptor_count: int, document_blocks: [TEX_DOCUMENT_BLOCK_CAPACITY]Tex_Document_Block, document_block_count: int, document_inlines: [TEX_DOCUMENT_INLINE_CAPACITY]Tex_Document_Inline, document_inline_count: int, document_display_rows: [TEX_DOCUMENT_DISPLAY_ROW_CAPACITY]Tex_Document_Display_Row, document_display_row_count: int, root_program: int, plain_text: Tex_Text_Span, status: Tex_Parse_Status, error_offset: int, recoverable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L363)
 
 Own bounded parser output without font, layout, bridge, or view dependencies.
 
@@ -4563,7 +4563,7 @@ Own bounded parser output without font, layout, bridge, or view dependencies.
 Tex_Semantic_Prose_Space_Input :: struct {text: string, source_start: int, text_start: int, space_start: int, space_end: int, kind: Tex_Document_Space_Kind, font_flags: i32, color: Tex_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/document_grammar.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/document_grammar.odin#L108)
 
 Append a text segment followed by one typed semantic space.
 
@@ -4575,7 +4575,7 @@ Append a text segment followed by one typed semantic space.
 Tex_Source_Span :: struct {offset: int, length: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L296)
 
 Reference exact bytes in the caller's source document.
 
@@ -4587,7 +4587,7 @@ Reference exact bytes in the caller's source document.
 Tex_Table_Descriptor :: struct {present: bool, rows: int, columns: int, cell_style: Tex_Math_Style_Level, row_spacing: Tex_Table_Row_Spacing, alignments: [16]Tex_Table_Alignment, boundary_gaps: [17]Tex_Table_Length, vertical_rule_counts: [17]u8, row_extra_gaps: [16]Tex_Table_Length, horizontal_rule_counts: [17]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L162)
 
 Retain bounded table layout semantics without pixel geometry.
 
@@ -4599,7 +4599,7 @@ Retain bounded table layout semantics without pixel geometry.
 Tex_Table_Length :: struct {value: f32, unit: Tex_Table_Length_Unit}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L141)
 
 Retain one font-independent table length.
 
@@ -4611,7 +4611,7 @@ Retain one font-independent table length.
 Tex_Table_Parse_State :: struct {cells: [TEX_TABLE_CELL_LIMIT]int, cell_count: int, rows: int, columns: int, current_columns: int, descriptor: Tex_Table_Descriptor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L15)
 
 Retain bounded table construction state before semantic publication.
 
@@ -4623,7 +4623,7 @@ Retain bounded table construction state before semantic publication.
 Tex_Table_Publication :: struct {text: Tex_Text_Span, preamble: Tex_Text_Span, cells_program: int, rows: int, columns: int, descriptor: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/table_grammar.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/table_grammar.odin#L25)
 
 Group parsed matrix fields passed together during semantic publication.
 
@@ -4635,7 +4635,7 @@ Group parsed matrix fields passed together during semantic publication.
 Tex_Text_Span :: struct {offset: int, length: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/semantics.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/semantics.odin#L127)
 
 Reference immutable bytes in parser-owned semantic text storage.
 
@@ -4647,6 +4647,6 @@ Reference immutable bytes in parser-owned semantic text storage.
 Tex_Token :: struct {kind: Tex_Token_Kind, start: int, end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/parse/tokens.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/parse/tokens.odin#L18)
 
 Reference one token as a checked half-open source byte span.

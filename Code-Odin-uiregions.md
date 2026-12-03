@@ -2,11 +2,11 @@
 
 # Odin Package `uiregions`
 
-Source: [`src/view/ui/layout/regions`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions)
+Source: [`src/view/ui/layout/regions`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions)
 
 ## Source Files
 
-- [`src/view/ui/layout/regions/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin)
+- [`src/view/ui/layout/regions/layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/layout/regions`](https://github.com/derekshoneycutt/Euclid
 compute_ui_regions :: proc(mode: viewmodel.Ui_Layout_Mode, window_width, window_height: f32, vertical_split_x, horizontal_split_y: f32) -> viewmodel.Ui_Regions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L85)
 
 Compute UI regions from the active layout's clamped split coordinates.
 
@@ -30,7 +30,7 @@ Compute UI regions from the active layout's clamped split coordinates.
 layout_clamp_split :: proc(value, extent, first_minimum, second_minimum: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L51)
 
 Clamp one split against preferred minima or the available compact extent.
 
@@ -42,7 +42,7 @@ Clamp one split against preferred minima or the available compact extent.
 layout_landscape_regions :: proc(regions: ^viewmodel.Ui_Regions, width, height, split_x, split_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L70)
 
 Fill landscape-specific world, accordion, and presentation rectangles.
 
@@ -54,7 +54,7 @@ Fill landscape-specific world, accordion, and presentation rectangles.
 layout_terminal_rect :: proc(text_rect: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L60)
 
 Build the non-negative Terminal content rectangle inside the text panel.
 
@@ -66,7 +66,7 @@ Build the non-negative Terminal content rectangle inside the text panel.
 resolve_initial_layout_mode :: proc(preference: setting_model.Layout_Preference, width, height: f32) -> viewmodel.Ui_Layout_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L14)
 
 Resolve the first layout deterministically from preference and startup extent.
 
@@ -78,7 +78,7 @@ Resolve the first layout deterministically from preference and startup extent.
 resolve_layout_mode :: proc(preference: setting_model.Layout_Preference, current: viewmodel.Ui_Layout_Mode, width, height: f32) -> viewmodel.Ui_Layout_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L30)
 
 Resolve forced layout or apply automatic orientation hysteresis.
 
@@ -90,7 +90,7 @@ Resolve forced layout or apply automatic orientation hysteresis.
 ui_rect_valid :: proc(rect: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L120)
 
 Validate region geometry before draw dispatch.
 Report whether one rectangle has non-negative dimensions.
@@ -103,6 +103,6 @@ Report whether one rectangle has non-negative dimensions.
 validate_ui_regions :: proc(regions: viewmodel.Ui_Regions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/layout/regions/layout.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/layout/regions/layout.odin#L125)
 
 Validate that every UI region has non-negative dimensions.

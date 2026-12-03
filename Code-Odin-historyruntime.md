@@ -2,11 +2,11 @@
 
 # Odin Package `historyruntime`
 
-Source: [`src/terminal/history/runtime`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime)
+Source: [`src/terminal/history/runtime`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime)
 
 ## Source Files
 
-- [`src/terminal/history/runtime/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin)
+- [`src/terminal/history/runtime/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/history/runtime`](https://github.com/derekshoneycutt/Eucl
 HISTORY_RUNTIME_SEARCH_ROW_CAPACITY :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin#L123)
 
 Launch-owned reusable transport storage, not a retained-command mirror.
 
@@ -32,7 +32,7 @@ Launch-owned reusable transport storage, not a retained-command mirror.
 History_Read_Target :: enum u8 {Navigation, Highlighting}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin#L60)
 
 Routing is independent of scheduling priority; explorer results use separate mailboxes.
 
@@ -46,7 +46,7 @@ Routing is independent of scheduling priority; explorer results use separate mai
 History_Explorer_Identity :: struct {terminal_generation: u64, opening_generation: u64, query_generation: u64, visibility_epoch: u64, runtime_epoch: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin#L83)
 
 The display captures this identity when starting a query. runtime_epoch also retires
 work across close/reopen, committed mutations, and repeated caller generations.
@@ -59,7 +59,7 @@ work across close/reopen, committed mutations, and repeated caller generations.
 History_Preview_Request :: struct {identity: History_Explorer_Identity, request_id: u64, scope: termhiststore.History_Record_Scope, source_id: u64, source_revision: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin#L100)
 
 Preview requires a scope-qualified identity and exact source revision.
 
@@ -71,6 +71,6 @@ Preview requires a scope-qualified identity and exact source revision.
 History_Search_Request :: struct {identity: History_Explorer_Identity, request_id: u64, page: termhiststore.History_Search_Request, query_length: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/terminal/history/runtime/model.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/history/runtime/model.odin#L92)
 
 page.query is borrowed only during admission, then copied into runtime-owned bytes.

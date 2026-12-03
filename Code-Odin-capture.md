@@ -2,13 +2,13 @@
 
 # Odin Package `capture`
 
-Source: [`src/evidence/capture`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture)
+Source: [`src/evidence/capture`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture)
 
 Package capture binds expensive evidence to post-presentation semantic checkpoints.
 
 ## Source Files
 
-- [`src/evidence/capture/capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin)
+- [`src/evidence/capture/capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin)
 
 ## Enums
 
@@ -20,7 +20,7 @@ Package capture binds expensive evidence to post-presentation semantic checkpoin
 Checkpoint_Status :: enum u8 {Idle, Pending, Completed, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L12)
 
 Lifecycle state for one post-presentation evidence request.
 
@@ -34,7 +34,7 @@ Idle also represents the absence of applicable work when no request is pending.
 Failure_Reason :: enum u8 {None, No_Sink, Materialization_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L20)
 
 Stable reason a requested capture did not complete.
 
@@ -48,7 +48,7 @@ Stable reason a requested capture did not complete.
 Capture_Proc :: proc(user_data: rawptr, checkpoint: Checkpoint) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L46)
 
 Display-owned callback that materializes evidence for one checkpoint value.
 
@@ -63,7 +63,7 @@ only when all evidence under its authority was captured successfully.
 capture_path_safe :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L114)
 
 Return whether a screenshot path is relative and contains no parent segment.
 
@@ -84,7 +84,7 @@ Notes:
 checkpoint_after_present :: proc(coordinator: ^Coordinator, presented_frame, fixed_step: u64, sink: Sink) -> Checkpoint_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L183)
 
 Fulfill pending evidence only after the display owner completes presentation.
 
@@ -114,7 +114,7 @@ Notes:
 checkpoint_path :: proc(coordinator: ^Coordinator) -> cstring {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L149)
 
 Return the bounded NUL-terminated screenshot target for a pending checkpoint.
 
@@ -135,7 +135,7 @@ Notes:
 checkpoint_path_text :: proc(coordinator: ^Coordinator) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L157)
 
 Return the bounded screenshot target with its coordinator-owned length.
 
@@ -147,7 +147,7 @@ Return the bounded screenshot target with its coordinator-owned length.
 checkpoint_request :: proc(coordinator: ^Coordinator, scenario_step: u32, trigger: trace.Identity, path: string = "") -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L86)
 
 Request evidence for the first complete frame presented after a semantic trigger.
 
@@ -176,7 +176,7 @@ Notes:
 Checkpoint :: struct {status: Checkpoint_Status, failure_reason: Failure_Reason, scenario_step: u32, trigger: trace.Identity, presented_frame: u64, fixed_step: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L30)
 
 Scalar identity and presentation facts associated with one evidence capture.
 
@@ -191,7 +191,7 @@ only when the display owner reaches the first eligible completed frame.
 Coordinator :: struct {checkpoint: Checkpoint, path: [CAPTURE_PATH_CAPACITY]u8, path_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L61)
 
 Display-owned coordinator retaining at most one checkpoint request.
 
@@ -206,6 +206,6 @@ caller's source lifetime. The initialized prefix is followed by a zero byte.
 Sink :: struct {user_data: rawptr, capture: Capture_Proc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/capture/capture.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/capture/capture.odin#L49)
 
 Optional capture destination invoked at the post-presentation boundary.

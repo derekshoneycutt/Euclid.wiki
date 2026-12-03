@@ -2,17 +2,17 @@
 
 # Odin Package `sqlite`
 
-Source: [`src/sqlite`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite)
+Source: [`src/sqlite`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite)
 
 ## Source Files
 
-- [`src/sqlite/binding.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin)
-- [`src/sqlite/column.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin)
-- [`src/sqlite/connection.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin)
-- [`src/sqlite/function.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin)
-- [`src/sqlite/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin)
-- [`src/sqlite/progress.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/progress.odin)
-- [`src/sqlite/statement.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin)
+- [`src/sqlite/binding.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin)
+- [`src/sqlite/column.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin)
+- [`src/sqlite/connection.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin)
+- [`src/sqlite/function.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin)
+- [`src/sqlite/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin)
+- [`src/sqlite/progress.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/progress.odin)
+- [`src/sqlite/statement.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin)
 
 ## Procedures
 
@@ -24,7 +24,7 @@ Source: [`src/sqlite`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a4
 column_blob_copy :: proc(statement: ^Statement, column: int, destination: []u8) -> (: int, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L58)
 
 Copy one exact BLOB value into caller-owned bounded bytes.
 
@@ -36,7 +36,7 @@ Copy one exact BLOB value into caller-owned bounded bytes.
 column_f64 :: proc(statement: ^Statement, column: int) -> (: f64, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L105)
 
 Read one exact FLOAT value as f64.
 
@@ -48,7 +48,7 @@ Read one exact FLOAT value as f64.
 column_i32 :: proc(statement: ^Statement, column: int) -> (: i32, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L88)
 
 Read one exact INTEGER value if it is representable as i32.
 
@@ -60,7 +60,7 @@ Read one exact INTEGER value if it is representable as i32.
 column_i64 :: proc(statement: ^Statement, column: int) -> (: i64, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L100)
 
 Read one exact INTEGER value as i64.
 
@@ -72,7 +72,7 @@ Read one exact INTEGER value as i64.
 column_text_copy :: proc(statement: ^Statement, column: int, destination: []u8) -> (: int, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L28)
 
 Copy one exact TEXT value into caller-owned bounded bytes and return its byte length.
 
@@ -84,7 +84,7 @@ Copy one exact TEXT value into caller-owned bounded bytes and return its byte le
 column_type :: proc(statement: ^Statement, column: int) -> Column_Type {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L8)
 
 Return the exact SQLite storage class, or Invalid for an invalid wrapper/index.
 
@@ -96,7 +96,7 @@ Return the exact SQLite storage class, or Invalid for an invalid wrapper/index.
 connection_close :: proc(connection: ^Connection) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L39)
 
 Close a connection after all of its statements have been finalized.
 
@@ -108,7 +108,7 @@ Close a connection after all of its statements have been finalized.
 connection_error_message :: proc(connection: ^Connection) -> cstring {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L81)
 
 Return SQLite's connection-owned diagnostic text, valid until the next database call.
 
@@ -120,7 +120,7 @@ Return SQLite's connection-owned diagnostic text, valid until the next database 
 connection_exec :: proc(connection: ^Connection, sql: cstring) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L53)
 
 Execute fixed store-owned SQL and release SQLite's optional error buffer.
 
@@ -132,7 +132,7 @@ Execute fixed store-owned SQL and release SQLite's optional error buffer.
 connection_open :: proc(connection: ^Connection, path: string, mode: Open_Mode, scratch_allocator: mem.Allocator) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L12)
 
 Open one nonconcurrent connection; thread changes require exclusive ownership.
 
@@ -144,7 +144,7 @@ Open one nonconcurrent connection; thread changes require exclusive ownership.
 connection_register_scalar :: proc(connection: ^Connection, function: Scalar_Function) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L21)
 
 Register an application-only, non-deterministic scalar on an exclusive connection.
 Validation rejection does not transfer ownership; a native call always does.
@@ -157,7 +157,7 @@ Validation rejection does not transfer ownership; a native call always does.
 connection_register_spellfix :: proc(connection: ^Connection) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L69)
 
 Register the repository-built spellfix module on this connection.
 
@@ -169,7 +169,7 @@ Register the repository-built spellfix module on this connection.
 connection_set_progress :: proc(connection: ^Connection, handler: Progress_Handler) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/progress.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/progress.odin#L15)
 
 Replace a tracked progress handler under exclusive connection admission.
 Callers installing a scope must chain any prior handler and restore it before release.
@@ -182,7 +182,7 @@ Callers installing a scope must chain any prior handler and restore it before re
 connection_unregister_scalar :: proc(connection: ^Connection, name: cstring, argument_count: int) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L37)
 
 Unregister only after statements and callbacks stop borrowing the registered owner.
 
@@ -194,7 +194,7 @@ Unregister only after statements and callbacks stop borrowing the registered own
 function_result_bool :: proc(call: ^Function_Context, value: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L79)
 
 Publish one boolean decision without exposing SQLite's coercion rules.
 
@@ -206,7 +206,7 @@ Publish one boolean decision without exposing SQLite's coercion rules.
 function_result_error :: proc(call: ^Function_Context, code: Result_Code, message: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L84)
 
 Return a stable diagnostic and native result code; OOM uses SQLite's dedicated API.
 
@@ -218,7 +218,7 @@ Return a stable diagnostic and native result code; OOM uses SQLite's dedicated A
 function_user_data :: proc(call: ^Function_Context) -> rawptr {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L51)
 
 Borrow registration data only during the synchronous scalar callback.
 
@@ -230,7 +230,7 @@ Borrow registration data only during the synchronous scalar callback.
 sqlite_binding_result :: proc(statement: ^Statement, result: raw.Result) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L89)
 
 Convert one bind result into the shared structured error form.
 
@@ -242,7 +242,7 @@ Convert one bind result into the shared structured error form.
 sqlite_column_integer :: proc(statement: ^Statement, column: int) -> (: i64, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L117)
 
 Read one exact INTEGER column without SQLite's lossy coercions.
 
@@ -254,7 +254,7 @@ Read one exact INTEGER column without SQLite's lossy coercions.
 sqlite_make_error :: proc(operation: Operation, database: ^raw.Database, result: raw.Result) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L79)
 
 Preserve the SQLite and operation details for one native failure.
 
@@ -266,7 +266,7 @@ Preserve the SQLite and operation details for one native failure.
 sqlite_make_validation_error :: proc(operation: Operation, validation: Validation_Error) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L93)
 
 Describe one substrate-side validation failure without fabricating an SQLite code.
 
@@ -278,7 +278,7 @@ Describe one substrate-side validation failure without fabricating an SQLite cod
 sqlite_open_filename :: proc(path: string, mode: Open_Mode, allocator: mem.Allocator) -> cstring {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L116)
 
 Build a NUL-terminated filename or escaped immutable URI from caller-owned scratch.
 
@@ -290,7 +290,7 @@ Build a NUL-terminated filename or escaped immutable URI from caller-owned scrat
 sqlite_open_flags :: proc(mode: Open_Mode) -> (: c.int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L99)
 
 Translate open modes while deliberately disabling per-connection mutexes.
 
@@ -302,7 +302,7 @@ Translate open modes while deliberately disabling per-connection mutexes.
 sqlite_path_has_nul :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L89)
 
 Reject embedded NUL bytes that would truncate a filename at the C boundary.
 
@@ -314,7 +314,7 @@ Reject embedded NUL bytes that would truncate a filename at the C boundary.
 sqlite_uri_byte_is_unescaped :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/connection.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/connection.odin#L145)
 
 Keep URI path separators and portable filename bytes literal while escaping delimiters.
 
@@ -326,7 +326,7 @@ Keep URI path separators and portable filename bytes literal while escaping deli
 sqlite_validate_binding :: proc(statement: ^Statement, index: int) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L104)
 
 Validate a live statement and a positive SQLite parameter index.
 
@@ -338,7 +338,7 @@ Validate a live statement and a positive SQLite parameter index.
 sqlite_validate_column :: proc(statement: ^Statement, column: int) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/column.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/column.odin#L129)
 
 Validate a live statement and a nonnegative column index.
 
@@ -350,7 +350,7 @@ Validate a live statement and a nonnegative column index.
 statement_bind_blob :: proc(statement: ^Statement, index: int, value: []u8) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L28)
 
 Bind copied bytes as one SQLite BLOB.
 
@@ -362,7 +362,7 @@ Bind copied bytes as one SQLite BLOB.
 statement_bind_f64 :: proc(statement: ^Statement, index: int, value: f64) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L69)
 
 Bind one double-precision floating-point value.
 
@@ -374,7 +374,7 @@ Bind one double-precision floating-point value.
 statement_bind_i32 :: proc(statement: ^Statement, index: int, value: i32) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L49)
 
 Bind one 32-bit signed integer.
 
@@ -386,7 +386,7 @@ Bind one 32-bit signed integer.
 statement_bind_i64 :: proc(statement: ^Statement, index: int, value: i64) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L59)
 
 Bind one 64-bit signed integer.
 
@@ -398,7 +398,7 @@ Bind one 64-bit signed integer.
 statement_bind_null :: proc(statement: ^Statement, index: int) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L79)
 
 Bind SQL NULL at one positive parameter index.
 
@@ -410,7 +410,7 @@ Bind SQL NULL at one positive parameter index.
 statement_bind_text :: proc(statement: ^Statement, index: int, value: string) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/binding.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/binding.odin#L8)
 
 Bind copied UTF-8 bytes without a temporary string allocation.
 
@@ -422,7 +422,7 @@ Bind copied UTF-8 bytes without a temporary string allocation.
 statement_finalize :: proc(statement: ^Statement) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L90)
 
 Finalize a statement and zero its wrapper even when SQLite reports prior execution failure.
 
@@ -434,7 +434,7 @@ Finalize a statement and zero its wrapper even when SQLite reports prior executi
 statement_prepare :: proc(connection: ^Connection, statement: ^Statement, sql: cstring) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L8)
 
 Prepare one persistent statement owned by the supplied connection.
 
@@ -446,7 +446,7 @@ Prepare one persistent statement owned by the supplied connection.
 statement_prepare_text :: proc(connection: ^Connection, statement: ^Statement, sql: string) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L28)
 
 Prepare one static or caller-owned SQL string without requiring a NUL-terminated copy.
 
@@ -458,7 +458,7 @@ Prepare one static or caller-owned SQL string without requiring a NUL-terminated
 statement_reset :: proc(statement: ^Statement) -> Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L74)
 
 Reset execution and clear all previous parameter bindings.
 
@@ -470,7 +470,7 @@ Reset execution and clear all previous parameter bindings.
 statement_step :: proc(statement: ^Statement) -> (: Step_Status, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/statement.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/statement.odin#L59)
 
 Advance one statement and distinguish a row, completion, and SQLite failure.
 
@@ -482,7 +482,7 @@ Advance one statement and distinguish a row, completion, and SQLite failure.
 threading_supported :: proc() -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L74)
 
 Check that the linked SQLite library includes mutex support for thread handoff.
 
@@ -494,7 +494,7 @@ Check that the linked SQLite library includes mutex support for thread handoff.
 value_i64 :: proc(value: ^Value) -> (: i64, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L56)
 
 Read a strictly typed integer without SQLite coercion.
 
@@ -506,7 +506,7 @@ Read a strictly typed integer without SQLite coercion.
 value_text :: proc(call: ^Function_Context, value: ^Value) -> (: string, : Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L64)
 
 Borrow exact TEXT bytes until callback return; preserve SQLite conversion OOM.
 
@@ -520,7 +520,7 @@ Borrow exact TEXT bytes until callback return; preserve SQLite conversion OOM.
 Connection :: struct {handle: ^raw.Database, progress: Progress_Handler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L62)
 
 One explicitly opened SQLite connection with exclusive sequential thread ownership.
 
@@ -532,7 +532,7 @@ One explicitly opened SQLite connection with exclusive sequential thread ownersh
 Error :: struct {operation: Operation, result: raw.Result, extended_result: i32, validation: Validation_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L54)
 
 SQLite failure details or a substrate validation outcome for one operation.
 
@@ -544,7 +544,7 @@ SQLite failure details or a substrate validation outcome for one operation.
 Progress_Handler :: struct {instructions: int, callback: raw.Progress_Callback, user_data: rawptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/progress.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/progress.odin#L7)
 
 Progress_Handler belongs to an exclusive connection user; scopes restore it exactly.
 
@@ -556,7 +556,7 @@ Progress_Handler belongs to an exclusive connection user; scopes restore it exac
 Scalar_Function :: struct {name: cstring, argument_count: c.int, user_data: rawptr, callback: raw.Scalar_Callback, destroy: raw.Destroy_Callback}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/function.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/function.odin#L11)
 
 SQLite owns the destructor invocation, including native registration failure.
 
@@ -568,6 +568,6 @@ SQLite owns the destructor invocation, including native registration failure.
 Statement :: struct {handle: ^raw.Statement, database: ^raw.Database}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/sqlite/model.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/sqlite/model.odin#L68)
 
 One persistent statement tied to its connection's lifetime.

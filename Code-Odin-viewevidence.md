@@ -2,13 +2,13 @@
 
 # Odin Package `viewevidence`
 
-Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence)
+Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence)
 
 ## Source Files
 
-- [`src/view/evidence/evidence_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_capture.odin)
-- [`src/view/evidence/evidence_observation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_observation.odin)
-- [`src/view/evidence/library_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/library_storage.odin)
+- [`src/view/evidence/evidence_capture.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_capture.odin)
+- [`src/view/evidence/evidence_observation.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_observation.odin)
+- [`src/view/evidence/library_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/library_storage.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/evidence`](https://github.com/derekshoneycutt/Euclid/blob/08a
 capture_evidence_checkpoint :: proc(state: ^core.Euclid_General_State) -> evidence_checkpoint.Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_capture.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_capture.odin#L102)
 
 Copy authoritative post-join Euclid state into one fixed checkpoint value.
 
@@ -32,7 +32,7 @@ Copy authoritative post-join Euclid state into one fixed checkpoint value.
 capture_evidence_point :: proc(world: ^shapemodel.Shape_World, transform_index: int, captured: ^evidence_checkpoint.Point) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_capture.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_capture.odin#L79)
 
 Project one dense world transform and its optional rendering state.
 
@@ -44,7 +44,7 @@ Project one dense world transform and its optional rendering state.
 observe_collection_delete_state :: proc(state: ^core.Euclid_General_State, result: ^observe.Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_observation.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_observation.odin#L64)
 
 Copy the display-owned destructive-intent guard using the same SDL clock as input.
 
@@ -56,7 +56,7 @@ Copy the display-owned destructive-intent guard using the same SDL clock as inpu
 observe_display_state :: proc(state: ^core.Euclid_General_State, presentation_effects: observe.Presentation_Effects = {}) -> observe.Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_observation.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_observation.odin#L11)
 
 Copy display-owned composition into the evidence model at an owner boundary.
 Presentation effects are copied by their session-owned runtime beforehand.
@@ -69,7 +69,7 @@ Presentation effects are copied by their session-owned runtime beforehand.
 observe_exercise_header_state :: proc(state: ^core.Euclid_General_State, result: ^observe.Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_observation.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_observation.odin#L51)
 
 Copy exercise-header visibility and retained-scroll assertions into evidence.
 
@@ -81,7 +81,7 @@ Copy exercise-header visibility and retained-scroll assertions into evidence.
 observe_library_storage :: proc(state: ^core.Euclid_General_State, native: storage.Tlsf_Owner_Diagnostics = {}) -> observe.Library_Storage {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/library_storage.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/library_storage.odin#L8)
 
 Sample display domains and a joined replay owner without retaining mutable storage.
 
@@ -93,7 +93,7 @@ Sample display domains and a joined replay owner without retaining mutable stora
 observe_simulation_executor :: proc(executor: ^core.Simulation_Executor) -> observe.Simulation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_observation.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_observation.odin#L74)
 
 Copy joined simulation producer rings into the evidence model.
 
@@ -105,7 +105,7 @@ Copy joined simulation producer rings into the evidence model.
 record_constraint_trace_summary :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_capture.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_capture.odin#L10)
 
 Record one post-join constraint summary for semantic trace consumers.
 
@@ -117,7 +117,7 @@ Record one post-join constraint summary for semantic trace consumers.
 record_evidence_checkpoint :: proc(state: ^core.Euclid_General_State, required: bool) -> evidence_checkpoint.Handle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/evidence/evidence_capture.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/evidence/evidence_capture.odin#L42)
 
 Capture and record one bounded canonical checkpoint after worker join.
 

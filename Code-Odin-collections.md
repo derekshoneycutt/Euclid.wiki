@@ -2,14 +2,14 @@
 
 # Odin Package `collections`
 
-Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections)
+Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections)
 
 ## Source Files
 
-- [`src/collections/delete.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/delete.odin)
-- [`src/collections/heads.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin)
-- [`src/collections/membership.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin)
-- [`src/collections/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin)
+- [`src/collections/delete.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/delete.odin)
+- [`src/collections/heads.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin)
+- [`src/collections/membership.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin)
+- [`src/collections/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Source: [`src/collections`](https://github.com/derekshoneycutt/Euclid/blob/08a44
 ENTRY_INDEX_BUFFER_CAPACITY :: 512
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L9)
 
 Transitional caller scratch bound; the collection model itself is unbounded.
 
@@ -35,7 +35,7 @@ Transitional caller scratch bound; the collection model itself is unbounded.
 append_collection :: proc(set: ^Set, value: Collection) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L876)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L876)
 
 Copy one collection record and its optional name into owned storage.
 
@@ -47,7 +47,7 @@ Copy one collection record and its optional name into owned storage.
 append_entry :: proc(set: ^Set, value: Entry) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L914)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L914)
 
 Copy one placement record and its optional name into owned storage.
 
@@ -59,7 +59,7 @@ Copy one placement record and its optional name into owned storage.
 apply_add_favorite_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L678)
 
 Apply one validated Favorites addition mutation.
 
@@ -71,7 +71,7 @@ Apply one validated Favorites addition mutation.
 apply_collection_animation_add_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L94)
 
 Revalidate immutable add scope and acquire a new placement with no historical alias.
 
@@ -83,7 +83,7 @@ Revalidate immutable add scope and acquire a new placement with no historical al
 apply_collection_animation_remove_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L123)
 
 Remove only the captured animation placement; never retarget a stale membership toggle.
 
@@ -95,7 +95,7 @@ Remove only the captured animation placement; never retarget a stale membership 
 apply_collection_create_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L649)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L649)
 
 Revalidate replay against current ownership and append only after storage admission.
 
@@ -107,7 +107,7 @@ Revalidate replay against current ownership and append only after storage admiss
 apply_collection_delete_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/delete.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/delete.odin#L20)
 
 Retire every owned placement and label before compacting the head; no allocation occurs.
 
@@ -119,7 +119,7 @@ Retire every owned placement and label before compacting the head; no allocation
 apply_collection_head_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L633)
 
 Route custom head lifecycle edits independently of placement membership and naming.
 
@@ -131,7 +131,7 @@ Route custom head lifecycle edits independently of placement membership and nami
 apply_collection_move_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L118)
 
 Swap existing positive orders without arithmetic, overflow, or identity replacement.
 
@@ -143,7 +143,7 @@ Swap existing positive orders without arithmetic, overflow, or identity replacem
 apply_collection_name_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L91)
 
 Allocate replacement text before retiring the accepted label or changing its owner.
 
@@ -155,7 +155,7 @@ Allocate replacement text before retiring the accepted label or changing its own
 apply_entry_name_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L726)
 
 Validate and apply one placement-name mutation.
 
@@ -167,7 +167,7 @@ Validate and apply one placement-name mutation.
 apply_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L611)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L611)
 
 Replay one accepted structural operation against a validated snapshot.
 
@@ -179,7 +179,7 @@ Replay one accepted structural operation against a validated snapshot.
 apply_remove_favorite_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L694)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L694)
 
 Apply one Favorites removal mutation.
 
@@ -191,7 +191,7 @@ Apply one Favorites removal mutation.
 apply_reorder_mutation :: proc(set: ^Set, mutation: Mutation) -> Mutation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L713)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L713)
 
 Apply one sibling reorder mutation.
 
@@ -203,7 +203,7 @@ Apply one sibling reorder mutation.
 canonical_label_bytes_are_valid :: proc(name: []u8, name_length: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L856)
 
 Validate a copied catalogue label without imposing the user-name byte limit.
 
@@ -215,7 +215,7 @@ Validate a copied catalogue label without imposing the user-name byte limit.
 clear :: proc(set: ^Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1044)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1044)
 
 Reclaim records and their optional text while retaining reusable table capacity.
 
@@ -227,7 +227,7 @@ Reclaim records and their optional text while retaining reusable table capacity.
 clone :: proc(destination, source: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1084)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1084)
 
 Copy canonical records atomically into independently owned storage.
 
@@ -239,7 +239,7 @@ Copy canonical records atomically into independently owned storage.
 collection_animation_exists :: proc(set: ^Set, collection_id, animation_id: uuid.Identifier, except_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1559)
 
 Check whole-collection animation membership independently of placement parentage.
 
@@ -251,7 +251,7 @@ Check whole-collection animation membership independently of placement parentage
 collection_animation_identity :: proc(set: ^Set, collection_id, animation_id: uuid.Identifier) -> (: Placement_Identity, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L7)
 
 Resolve membership across all supported parents without imposing edit policy.
 
@@ -263,7 +263,7 @@ Resolve membership across all supported parents without imposing edit policy.
 collection_delete_entries :: proc(set: ^Set, id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/delete.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/delete.odin#L47)
 
 Compact all placements of the deleted owner, including groups and unavailable animations.
 
@@ -275,7 +275,7 @@ Compact all placements of the deleted owner, including groups and unavailable an
 collection_edit_index :: proc(set: ^Set, id: uuid.Identifier) -> (: int, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L7)
 
 Resolve a writable custom head without granting management rights to Favorites.
 
@@ -287,7 +287,7 @@ Resolve a writable custom head without granting management rights to Favorites.
 collection_index_ensure_capacity :: proc(set: ^Set, required: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1138)
 
 Keep collection UUID lookup below a one-half load factor.
 
@@ -299,7 +299,7 @@ Keep collection UUID lookup below a one-half load factor.
 collection_index_insert :: proc(set: ^Set, id: uuid.Identifier, value_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1215)
 
 Insert one collection identity into its retained UUID index.
 
@@ -311,7 +311,7 @@ Insert one collection identity into its retained UUID index.
 collection_name_bytes_are_valid :: proc(name: []u8, name_length: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L545)
 
 Require a nonempty UTF-8 label with no embedded NUL and the collection byte bound.
 
@@ -323,7 +323,7 @@ Require a nonempty UTF-8 label with no embedded NUL and the collection byte boun
 collection_neighbor :: proc(set: ^Set, id: uuid.Identifier, direction: Move_Direction) -> (: uuid.Identifier, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L42)
 
 Find the adjacent custom head in durable order, excluding the protected system head.
 
@@ -335,7 +335,7 @@ Find the adjacent custom head in durable order, excluding the protected system h
 collections_allocate_array :: proc(set: ^Set, capacity: int) -> []Collection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1114)
 
 Allocate an actual-sized collection table from the owner TLSF domain.
 
@@ -347,7 +347,7 @@ Allocate an actual-sized collection table from the owner TLSF domain.
 collections_ensure_capacity :: proc(set: ^Set, required: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1256)
 
 Grow the collection table without relocating separately owned text.
 
@@ -359,7 +359,7 @@ Grow the collection table without relocating separately owned text.
 copy_owned_label :: proc(set: ^Set, source: []u8, source_length: int) -> (: []u8, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L968)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L968)
 
 Copy one optional text slice into the initialized Set's TLSF domain.
 
@@ -371,7 +371,7 @@ Copy one optional text slice into the initialized Set's TLSF domain.
 count_siblings :: proc(set: ^Set, collection_id, parent_entry_id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1462)
 
 Count siblings without depending on their backing-array arrangement.
 
@@ -383,7 +383,7 @@ Count siblings without depending on their backing-array arrangement.
 destroy :: proc(set: ^Set) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1069)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1069)
 
 Release all Library records, indexes, and TLSF backing pools.
 
@@ -395,7 +395,7 @@ Release all Library records, indexes, and TLSF backing pools.
 entries_allocate_array :: proc(set: ^Set, capacity: int) -> []Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1123)
 
 Allocate an actual-sized placement table from the owner TLSF domain.
 
@@ -407,7 +407,7 @@ Allocate an actual-sized placement table from the owner TLSF domain.
 entries_ensure_capacity :: proc(set: ^Set, required: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1279)
 
 Grow the placement table without relocating separately owned text.
 
@@ -419,7 +419,7 @@ Grow the placement table without relocating separately owned text.
 entry_copy_owned :: proc(set: ^Set, value: Entry) -> (: Entry, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L946)
 
 Validate and deep-copy one placement's optional labels into the Set owner.
 
@@ -431,7 +431,7 @@ Validate and deep-copy one placement's optional labels into the Set owner.
 entry_custom_name_is_valid :: proc(entry: ^Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1509)
 
 Validate the optional custom name stored on one entry record.
 
@@ -443,7 +443,7 @@ Validate the optional custom name stored on one entry record.
 entry_has_unique_position :: proc(set: ^Set, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1519)
 
 Reject sibling positions duplicated within one collection parent scope.
 
@@ -455,7 +455,7 @@ Reject sibling positions duplicated within one collection parent scope.
 entry_index_ensure_capacity :: proc(set: ^Set, required: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1166)
 
 Keep placement UUID lookup below a one-half load factor.
 
@@ -467,7 +467,7 @@ Keep placement UUID lookup below a one-half load factor.
 entry_index_insert :: proc(set: ^Set, id: uuid.Identifier, value_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1221)
 
 Insert one placement identity into its retained UUID index.
 
@@ -479,7 +479,7 @@ Insert one placement identity into its retained UUID index.
 entry_index_rebuild :: proc(set: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1338)
 
 Rebuild the entry UUID map after records shift in the backing slice.
 
@@ -491,7 +491,7 @@ Rebuild the entry UUID map after records shift in the backing slice.
 entry_kind_is_valid :: proc(entry: Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1498)
 
 Enforce the storage shape associated with a placement kind.
 
@@ -503,7 +503,7 @@ Enforce the storage shape associated with a placement kind.
 entry_name_bytes_are_valid :: proc(name: []u8, name_length: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L834)
 
 Validate an optional entry name's bounded UTF-8 byte representation.
 
@@ -515,7 +515,7 @@ Validate an optional entry name's bounded UTF-8 byte representation.
 entry_optional_text_is_valid :: proc(value: Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L983)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L983)
 
 Validate both optional text fields before acquiring owner storage.
 
@@ -527,7 +527,7 @@ Validate both optional text fields before acquiring owner storage.
 favorites_add :: proc(set: ^Set, entry_id, animation_id: uuid.Identifier) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L313)
 
 Add one unique animation placement at the end of flat Favorites.
 
@@ -539,7 +539,7 @@ Add one unique animation placement at the end of flat Favorites.
 favorites_animation_exists :: proc(set: ^Set, animation_id: uuid.Identifier, except_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1552)
 
 Check Favorites uniqueness by animation identity, not placement identity.
 
@@ -551,7 +551,7 @@ Check Favorites uniqueness by animation identity, not placement identity.
 favorites_remove :: proc(set: ^Set, entry_id: uuid.Identifier) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L351)
 
 Remove one Favorites placement by entry identity without changing playback identity.
 
@@ -563,7 +563,7 @@ Remove one Favorites placement by entry identity without changing playback ident
 find_collection :: proc(set: ^Set, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1312)
 
 Find a collection by its persisted UUID, or return -1.
 
@@ -575,7 +575,7 @@ Find a collection by its persisted UUID, or return -1.
 find_entry :: proc(set: ^Set, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1325)
 
 Find an entry by its placement UUID, or return -1.
 
@@ -587,7 +587,7 @@ Find an entry by its placement UUID, or return -1.
 find_favorites :: proc(set: ^Set) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1302)
 
 Find the collection carrying the stable Favorites system role.
 
@@ -599,7 +599,7 @@ Find the collection carrying the stable Favorites system role.
 has_parent_cycle :: proc(set: ^Set, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1533)
 
 Follow ancestors with a bounded walk and reject any cycle.
 
@@ -611,7 +611,7 @@ Follow ancestors with a bounded walk and reject any cycle.
 index_allocate_array :: proc(set: ^Set, capacity: int) -> []Index_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1132)
 
 Allocate a UUID lookup table in this Set's reusable owner domain.
 
@@ -623,7 +623,7 @@ Allocate a UUID lookup table in this Set's reusable owner domain.
 index_hash :: proc(id: uuid.Identifier) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1246)
 
 Hash a UUID with rotation and xor so arithmetic cannot overflow.
 
@@ -635,7 +635,7 @@ Hash a UUID with rotation and xor so arithmetic cannot overflow.
 index_insert :: proc(table: []Index_Slot, id: uuid.Identifier, value_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1194)
 
 Insert one UUID without replacing the first row for a duplicate identity.
 
@@ -647,7 +647,7 @@ Insert one UUID without replacing the first row for a duplicate identity.
 index_lookup :: proc(table: []Index_Slot, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1227)
 
 Find one UUID's stored backing-array index without scanning active records.
 
@@ -659,7 +659,7 @@ Find one UUID's stored backing-array index without scanning active records.
 initialize :: proc(set: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L990)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L990)
 
 Initialize reusable storage and the required editable Favorites collection.
 
@@ -671,7 +671,7 @@ Initialize reusable storage and the required editable Favorites collection.
 initialize_existing_set :: proc(set: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1018)
 
 Reuse the initialized TLSF and arrays while restoring the required Favorites row.
 
@@ -683,7 +683,7 @@ Reuse the initialized TLSF and arrays while restoring the required Favorites row
 initialize_favorites :: proc(set: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1034)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1034)
 
 Publish the required editable Favorites collection into the empty Set.
 
@@ -695,7 +695,7 @@ Publish the required editable Favorites collection into the empty Set.
 initialize_storage_arrays :: proc(set: ^Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1024)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1024)
 
 Allocate the initial dynamic records and indexes through this Set's owner.
 
@@ -707,7 +707,7 @@ Allocate the initial dynamic records and indexes through this Set's owner.
 make_collection_animation_add_mutation :: proc(set: ^Set, collection_id, entry_id, animation_id: uuid.Identifier) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L29)
 
 Capture a fresh, unnamed root placement for one writable custom destination.
 
@@ -719,7 +719,7 @@ Capture a fresh, unnamed root placement for one writable custom destination.
 make_collection_animation_remove_mutation :: proc(set: ^Set, identity: Placement_Identity) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L58)
 
 Capture the exact extant animation placement, including a supported nested parent.
 
@@ -731,7 +731,7 @@ Capture the exact extant animation placement, including a supported nested paren
 make_collection_create_mutation :: proc(set: ^Set, id: uuid.Identifier, name: string) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L510)
 
 Capture a creation with owned bounded text; names are labels, never identity keys.
 
@@ -743,7 +743,7 @@ Capture a creation with owned bounded text; names are labels, never identity key
 make_collection_delete_mutation :: proc(set: ^Set, id: uuid.Identifier) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/delete.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/delete.odin#L7)
 
 Capture deletion of one writable custom owner, never the protected system destination.
 
@@ -755,7 +755,7 @@ Capture deletion of one writable custom owner, never the protected system destin
 make_collection_move :: proc(set: ^Set, id: uuid.Identifier, direction: Move_Direction) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L75)
 
 Capture the exact adjacent UUID so stale or reordered replays cannot move another head.
 
@@ -767,7 +767,7 @@ Capture the exact adjacent UUID so stale or reordered replays cannot move anothe
 make_collection_name_mutation :: proc(set: ^Set, id: uuid.Identifier, name: string) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/heads.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/heads.odin#L23)
 
 Capture a mandatory bounded name, copying bytes for ordered asynchronous replay.
 
@@ -779,7 +779,7 @@ Capture a mandatory bounded name, copying bytes for ordered asynchronous replay.
 make_placement_move :: proc(set: ^Set, identity: Placement_Identity, direction: Move_Direction) -> (: Mutation, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L470)
 
 Capture one immutable move against exact collection and parent identity.
 
@@ -791,7 +791,7 @@ Capture one immutable move against exact collection and parent identity.
 make_placement_name_mutation :: proc(identity: Placement_Identity, name: string) -> (: Mutation, : Mutation_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L487)
 
 Capture a bounded optional name update against exact placement scope.
 
@@ -803,7 +803,7 @@ Capture a bounded optional name update against exact placement scope.
 maximum_collection_order :: proc(set: ^Set) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L536)
 
 Find the append position without compacting accepted custom collection orders.
 
@@ -815,7 +815,7 @@ Find the append position without compacting accepted custom collection orders.
 maximum_collection_root_order :: proc(set: ^Set, collection_id: uuid.Identifier) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L80)
 
 Append after the last live root without borrowing a nested child's order.
 
@@ -827,7 +827,7 @@ Append after the last live root without borrowing a nested child's order.
 maximum_favorites_order :: proc(set: ^Set) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L346)
 
 Find the highest extant Favorites root position for append semantics.
 
@@ -839,7 +839,7 @@ Find the highest extant Favorites root position for append semantics.
 move_direction_is_valid :: proc(direction: Move_Direction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1493)
 
 Reject enum values outside the two supported ordering directions.
 
@@ -851,7 +851,7 @@ Reject enum values outside the two supported ordering directions.
 ordered_siblings :: proc(set: ^Set, collection_id, parent_entry_id: uuid.Identifier, destination: []int) -> (: int, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L559)
 
 Enumerate ordered backing-array indexes into caller-owned storage.
 
@@ -863,7 +863,7 @@ Enumerate ordered backing-array indexes into caller-owned storage.
 ordered_siblings_scope_validate :: proc(set: ^Set, collection_id, parent_entry_id: uuid.Identifier) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L589)
 
 Validate a requested collection-parent scope before ordered enumeration.
 
@@ -875,7 +875,7 @@ Validate a requested collection-parent scope before ordered enumeration.
 placement_canonical_name_set :: proc(set: ^Set, identity: Placement_Identity, name: string) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L799)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L799)
 
 Replace one copied catalogue label while preserving the prior label on failure.
 
@@ -887,7 +887,7 @@ Replace one copied catalogue label while preserving the prior label on failure.
 placement_custom_name_replace :: proc(set: ^Set, entry_index: int, name: []u8, name_length: int) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L771)
 
 Replace one custom label after validation, preserving it on allocation failure.
 
@@ -899,7 +899,7 @@ Replace one custom label after validation, preserving it on allocation failure.
 placement_entry_name_set :: proc(set: ^Set, identity: Placement_Identity, name: []u8, name_length: int) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L748)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L748)
 
 Set or clear a placement name only while its captured scope remains current.
 
@@ -911,7 +911,7 @@ Set or clear a placement name only while its captured scope remains current.
 placement_identity_for_entry :: proc(set: ^Set, entry_id: uuid.Identifier) -> (: Placement_Identity, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L372)
 
 Capture the parent and collection scope associated with one placement UUID.
 
@@ -923,7 +923,7 @@ Capture the parent and collection scope associated with one placement UUID.
 placement_remove_at :: proc(set: ^Set, index: int) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/membership.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/membership.odin#L142)
 
 Retire one leaf's owned labels and repair lookup positions without allocation.
 
@@ -935,7 +935,7 @@ Retire one leaf's owned labels and repair lookup positions without allocation.
 placement_resolve :: proc(set: ^Set, identity: Placement_Identity) -> (: Placement_View, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L389)
 
 Resolve one placement only while its collection and parent identity still match.
 
@@ -947,7 +947,7 @@ Resolve one placement only while its collection and parent identity still match.
 placement_resolve_index :: proc(set: ^Set, identity: Placement_Identity) -> (: int, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L409)
 
 Validate one indexed placement's captured scope without scanning the full Set.
 
@@ -959,7 +959,7 @@ Validate one indexed placement's captured scope without scanning the full Set.
 placement_sibling_neighbor :: proc(set: ^Set, identity: Placement_Identity, direction: Move_Direction) -> (: uuid.Identifier, : Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L446)
 
 Find one name/order action neighbor through its placement-qualified scope.
 
@@ -971,7 +971,7 @@ Find one name/order action neighbor through its placement-qualified scope.
 sibling_move_apply :: proc(set: ^Set, mutation: Mutation) -> Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1375)
 
 Apply an immutable move only while its recorded placements remain adjacent.
 
@@ -983,7 +983,7 @@ Apply an immutable move only while its recorded placements remain adjacent.
 sibling_move_resolve_indexes :: proc(set: ^Set, mutation: Mutation) -> Sibling_Move_Resolution {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1388)
 
 Resolve and validate one move against indexed placements and their current scope.
 
@@ -995,7 +995,7 @@ Resolve and validate one move against indexed placements and their current scope
 sibling_move_resolve_records :: proc(set: ^Set, mutation: Mutation) -> Sibling_Move_Resolution {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1409)
 
 Validate the indexed records, identity scope, policy, and current adjacency.
 
@@ -1007,7 +1007,7 @@ Validate the indexed records, identity scope, policy, and current adjacency.
 sibling_neighbor_index :: proc(set: ^Set, entry: Entry, direction: Move_Direction) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1351)
 
 Find the nearest sibling index in one validated collection-parent scope.
 
@@ -1019,7 +1019,7 @@ Find the nearest sibling index in one validated collection-parent scope.
 sort_siblings_by_order :: proc(set: ^Set, indexes: []int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L1475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L1475)
 
 Sort bounded backing-array indexes by their authoritative order values.
 
@@ -1031,7 +1031,7 @@ Sort bounded backing-array indexes by their authoritative order values.
 validate :: proc(set: ^Set) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L177)
 
 Validate identifiers, hierarchy, sibling order, and collection-wide membership.
 
@@ -1043,7 +1043,7 @@ Validate identifiers, hierarchy, sibling order, and collection-wide membership.
 validate_collection :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L203)
 
 Validate one collection record and its stable identity.
 
@@ -1055,7 +1055,7 @@ Validate one collection record and its stable identity.
 validate_collection_fields :: proc(collection: ^Collection) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L228)
 
 Enforce role-specific names and keep Favorites permanently editable.
 
@@ -1067,7 +1067,7 @@ Enforce role-specific names and keep Favorites permanently editable.
 validate_entry :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L248)
 
 Validate one placement, its parent chain, and collection-specific policy.
 
@@ -1079,7 +1079,7 @@ Validate one placement, its parent chain, and collection-specific policy.
 validate_favorite_entry :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L300)
 
 Enforce Favorites leaf placement and unique animation membership.
 
@@ -1091,7 +1091,7 @@ Enforce Favorites leaf placement and unique animation membership.
 validate_parent_link :: proc(set: ^Set, index: int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L284)
 
 Validate one parent relationship and detect cycles through its ancestors.
 
@@ -1105,7 +1105,7 @@ Validate one parent relationship and detect cycles through its ancestors.
 Mutation :: struct {kind: Mutation_Kind, placement: Placement_Identity, entry_id: uuid.Identifier, animation_id: uuid.Identifier, sibling_entry_id: uuid.Identifier, direction: Move_Direction, custom_name: [ENTRY_NAME_MAX_BYTES]u8, custom_name_length: int, collection_id: uuid.Identifier, collection_name: [COLLECTION_NAME_MAX_BYTES]u8, collection_name_length: int, sibling_collection_id: uuid.Identifier}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L145)
 
 One immutable collection operation retaining placement identity across retry.
 
@@ -1117,6 +1117,6 @@ One immutable collection operation retaining placement identity across retry.
 Set :: struct {allocator: storage.Tlsf_Owner, collections: []Collection, collection_count: int, entries: []Entry, entry_count: int, collection_index: []Index_Slot, entry_index: []Index_Slot, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/collections/model.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/collections/model.odin#L79)
 
 Owned collection records and reusable lookup storage for one Library lifetime.

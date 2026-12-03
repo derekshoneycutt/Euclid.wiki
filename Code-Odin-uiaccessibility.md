@@ -2,11 +2,11 @@
 
 # Odin Package `uiaccessibility`
 
-Source: [`src/view/ui/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility)
+Source: [`src/view/ui/accessibility`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility)
 
 ## Source Files
 
-- [`src/view/ui/accessibility/accessibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin)
+- [`src/view/ui/accessibility/accessibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/accessibility`](https://github.com/derekshoneycutt/Euclid/
 accessibility_button_bounds :: proc(node: viewmodel.Ui_Semantic_Node) -> accessibility.Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L156)
 
 accessibility_button_bounds clips one semantic rectangle to its owner viewport.
 
@@ -30,7 +30,7 @@ accessibility_button_bounds clips one semantic rectangle to its owner viewport.
 accessibility_command_kind :: proc(kind: native.Sdl_Accessibility_Action_Kind) -> viewmodel.Ui_Focus_Command_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L99)
 
 accessibility_command_kind maps one validated native action to UI vocabulary.
 
@@ -42,7 +42,7 @@ accessibility_command_kind maps one validated native action to UI vocabulary.
 accessibility_composite_publication_role :: proc(role: viewmodel.Ui_Node_Role) -> (: accessibility.Publication_Role, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L193)
 
 accessibility_composite_publication_role maps text and tree controls.
 
@@ -54,7 +54,7 @@ accessibility_composite_publication_role maps text and tree controls.
 accessibility_control_input :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, node: viewmodel.Ui_Semantic_Node, role: accessibility.Publication_Role) -> native.Sdl_Accessibility_Control_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L342)
 
 accessibility_control_input copies one committed ordinary semantic record.
 
@@ -66,7 +66,7 @@ accessibility_control_input copies one committed ordinary semantic record.
 accessibility_control_record :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, node: viewmodel.Ui_Semantic_Node, role: accessibility.Publication_Role) -> accessibility.Control_Publication_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L303)
 
 accessibility_control_record copies one portable semantic control record.
 
@@ -78,7 +78,7 @@ accessibility_control_record copies one portable semantic control record.
 accessibility_extended_command_kind :: proc(kind: native.Sdl_Accessibility_Action_Kind) -> viewmodel.Ui_Focus_Command_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L73)
 
 accessibility_extended_command_kind maps text and composite native actions.
 
@@ -90,7 +90,7 @@ accessibility_extended_command_kind maps text and composite native actions.
 accessibility_extended_publication_actions :: proc(actions: viewmodel.Ui_Node_Action_Set) -> accessibility.Publication_Action_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L250)
 
 accessibility_extended_publication_actions maps text and composite actions.
 
@@ -102,7 +102,7 @@ accessibility_extended_publication_actions maps text and composite actions.
 accessibility_ordinary_publication_actions :: proc(actions: viewmodel.Ui_Node_Action_Set) -> accessibility.Publication_Action_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L222)
 
 accessibility_ordinary_publication_actions maps ordinary owner actions.
 
@@ -114,7 +114,7 @@ accessibility_ordinary_publication_actions maps ordinary owner actions.
 accessibility_ordinary_publication_role :: proc(role: viewmodel.Ui_Node_Role) -> (: accessibility.Publication_Role, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L168)
 
 accessibility_ordinary_publication_role maps ordinary semantic controls.
 
@@ -126,7 +126,7 @@ accessibility_ordinary_publication_role maps ordinary semantic controls.
 accessibility_pane_record :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, snapshot: ^viewmodel.Ui_Semantic_Snapshot, node: viewmodel.Ui_Semantic_Node) -> accessibility.Control_Publication_Input {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L286)
 
 Publish pane entry points without retaining any content or text-selection facts.
 
@@ -138,7 +138,7 @@ Publish pane entry points without retaining any content or text-selection facts.
 accessibility_primary_command_kind :: proc(kind: native.Sdl_Accessibility_Action_Kind) -> viewmodel.Ui_Focus_Command_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L52)
 
 accessibility_primary_command_kind maps ordinary native actions.
 
@@ -150,7 +150,7 @@ accessibility_primary_command_kind maps ordinary native actions.
 accessibility_project_controls :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, owner: ^native_accessibility.Adapter) -> (: []native.Sdl_Accessibility_Control_Input, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L358)
 
 accessibility_project_controls borrows native-owner workspace for the committed projection.
 
@@ -162,7 +162,7 @@ accessibility_project_controls borrows native-owner workspace for the committed 
 accessibility_publication_actions :: proc(actions: viewmodel.Ui_Node_Action_Set) -> accessibility.Publication_Action_Set {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L275)
 
 accessibility_publication_actions maps advertised owner actions without widening.
 
@@ -174,7 +174,7 @@ accessibility_publication_actions maps advertised owner actions without widening
 accessibility_publication_role :: proc(role: viewmodel.Ui_Node_Role) -> (: accessibility.Publication_Role, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L212)
 
 accessibility_publication_role maps one ordinary semantic role for projection.
 
@@ -186,7 +186,7 @@ accessibility_publication_role maps one ordinary semantic role for projection.
 accessibility_tree_focus_owner :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, target: viewmodel.Ui_Node_Id) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L27)
 
 accessibility_tree_focus_owner preserves one Tab stop for native item focus.
 
@@ -198,7 +198,7 @@ accessibility_tree_focus_owner preserves one Tab stop for native item focus.
 accessibility_ui_identity :: proc(id: viewmodel.Ui_Node_Id) -> accessibility.Qualified_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L12)
 
 accessibility_ui_identity preserves one complete semantic target for native lookup.
 
@@ -210,7 +210,7 @@ accessibility_ui_identity preserves one complete semantic target for native look
 apply_accessibility_action :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, action: ^native.Sdl_Accessibility_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L109)
 
 apply_accessibility_action converges one validated request with its UI owner.
 
@@ -222,7 +222,7 @@ apply_accessibility_action converges one validated request with its UI owner.
 drain_accessibility_actions :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, platform: ^native.Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L139)
 
 drain_accessibility_actions converges validated native requests with UI commands.
 
@@ -234,6 +234,6 @@ drain_accessibility_actions converges validated native requests with UI commands
 publish_accessibility_controls :: proc(semantic: ^viewmodel.Ui_Semantic_Focus_State, platform: ^native.Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/accessibility/accessibility.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/accessibility/accessibility.odin#L390)
 
 publish_accessibility_controls projects all committed controls without fixed staging limits.

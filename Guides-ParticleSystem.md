@@ -63,8 +63,8 @@ flowchart LR
 
 The important boundary is the join: the display must not read particle state while
 fixed-step work is mutating it. For the exact task ordering and synchronization path,
-start at [`src/view/simulation/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/simulation/simulation_executor.odin)
-and [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/frame.odin).
+start at [`src/view/simulation/simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/simulation/simulation_executor.odin)
+and [`src/view/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/frame.odin).
 
 ## Particle Layers And Lifecycle
 
@@ -140,7 +140,7 @@ stateDiagram-v2
 
 The field maps normalized board coordinates onto a fixed square lattice. Let $N$ be
 the number of nodes along either axis (`DUST_FIELD_DIM` in
-[`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin)). The board
+[`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/model/model.odin)). The board
 spans $N-1$ intervals, so the spacing is
 
 $$
@@ -189,7 +189,7 @@ flowchart LR
 The solver's pressure law is a compact way to describe how crowded regions yield and
 spread. Let $\rho_y$ denote the yield density and $k$ the pressure strength; their
 current values are owned by `DUST_PRESSURE_YIELD` and `DUST_PRESSURE_STRENGTH` in
-[`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin):
+[`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/field.odin):
 
 $$
 P(\rho)=k\max(\rho-\rho_y,0)^2.
@@ -233,7 +233,7 @@ tools. The field itself is not rendered as an aggregate dust surface.
 
 The low-dust opacity expression makes the fade inputs explicit. If $t$ is normalized
 lifetime progress, $\alpha_{\mathrm{peak}}$ is the display tuning in
-[`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/particles_encoder.odin),
+[`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/particles_encoder.odin),
 and $\alpha_{\mathrm{authored}}$ is the particle's authored alpha, the staged alpha is
 
 $$
@@ -244,9 +244,9 @@ $$
 
 The mask coverage and straight-alpha blend are handled by the native dust pipeline.
 For renderer changes, follow
-[`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/particles.odin),
-[`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/particles_encoder.odin),
-and [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/native/sdl_dust_pipeline.odin).
+[`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/particles.odin),
+[`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/particles_encoder.odin),
+and [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/native/sdl_dust_pipeline.odin).
 
 ## Pane-Local UI Dust
 
@@ -269,42 +269,42 @@ comparison styles. Reclaim is the product policy; Independent remains internal.
 
 For implementation and exact limits, start with:
 
-- [`ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/ui_dust/): pool, motion, matching, and visibility.
-- [`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime.odin):
+- [`ui_dust/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/ui_dust/): pool, motion, matching, and visibility.
+- [`presentation_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/presentation/presentation_runtime.odin):
   content lifecycle and captured ink.
-- [`transition_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/presentation/transition_draw.odin):
+- [`transition_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/presentation/transition_draw.odin):
   pane-clipped rendering.
 
 ## Where To Trace A Change
 
 | If you are changing... | Start with... |
 | --- | --- |
-| Particle storage, identities, field records, or limits | [`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/model/model.odin) |
-| Emission, ballistic motion, kicks, contacts, or step order | [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles.odin) |
-| P2G/G2P transfer, pressure, viscosity, drag, or support bounds | [`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field.odin) |
-| Projection, instancing, fallback drawing, or alpha | [`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/particles.odin), [`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/world/particles_encoder.odin), [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/native/sdl_dust_pipeline.odin) |
-| Runtime evidence or scenario observations | [`src/evidence/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/), [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/) |
-| Deterministic field and particle behavior | [`src/particles/field_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/field_test.odin), [`src/particles/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/particles_test.odin) |
-| Pane-local UI dust and transition timing | [`src/particles/ui_dust/effects_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/ui_dust/effects_test.odin), [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_runtime_test.odin) |
-| Shared dust slot ownership and rendering | [`src/particles/ui_dust/slots_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/ui_dust/slots_test.odin), [`src/view/ui/presentation/transition_draw_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/ui/presentation/transition_draw_test.odin) |
-| Reclamation and interrupted arrivals | [`reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/particles/ui_dust/reclaim_test.odin), [`presentation_reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/view/presentation/presentation_reclaim_test.odin) |
+| Particle storage, identities, field records, or limits | [`src/particles/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/model/model.odin) |
+| Emission, ballistic motion, kicks, contacts, or step order | [`src/particles/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/particles.odin) |
+| P2G/G2P transfer, pressure, viscosity, drag, or support bounds | [`src/particles/field.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/field.odin) |
+| Projection, instancing, fallback drawing, or alpha | [`src/view/world/particles.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/particles.odin), [`src/view/world/particles_encoder.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/particles_encoder.odin), [`src/view/native/sdl_dust_pipeline.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/native/sdl_dust_pipeline.odin) |
+| Runtime evidence or scenario observations | [`src/evidence/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/), [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/) |
+| Deterministic field and particle behavior | [`src/particles/field_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/field_test.odin), [`src/particles/particles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/particles_test.odin) |
+| Pane-local UI dust and transition timing | [`src/particles/ui_dust/effects_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/ui_dust/effects_test.odin), [`src/view/presentation/presentation_runtime_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/presentation/presentation_runtime_test.odin) |
+| Shared dust slot ownership and rendering | [`src/particles/ui_dust/slots_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/ui_dust/slots_test.odin), [`src/view/ui/presentation/transition_draw_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/presentation/transition_draw_test.odin) |
+| Reclamation and interrupted arrivals | [`reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/particles/ui_dust/reclaim_test.odin), [`presentation_reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/presentation/presentation_reclaim_test.odin) |
 
 ## Evidence And Exploration
 
 The field tests are the clearest place to understand transfer conservation, boundary
 handling, impulses, and solver behavior. Particle tests cover emission, fixed-step
 transitions, and the interaction between field state and particle state. The checked-in
-[`dust-emission-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/particles/dust-emission-acceptance.jsonl),
-[`dust-settling-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/particles/dust-settling-acceptance.jsonl), and
-[`dust-pic-dense-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/particles/dust-pic-dense-acceptance.jsonl)
+[`dust-emission-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/particles/dust-emission-acceptance.jsonl),
+[`dust-settling-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/particles/dust-settling-acceptance.jsonl), and
+[`dust-pic-dense-acceptance`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/particles/dust-pic-dense-acceptance.jsonl)
 scenarios exercise progressively broader runtime behavior.
 
-For pane dust, run [`reclaim acceptance`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/presentation/effects/dynview-dust-reclaim-acceptance.jsonl)
-for interrupted reuse and [`capacity acceptance`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/scenarios/presentation/effects/dynview-dust-capacity-acceptance.jsonl)
+For pane dust, run [`reclaim acceptance`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/presentation/effects/dynview-dust-reclaim-acceptance.jsonl)
+for interrupted reuse and [`capacity acceptance`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/presentation/effects/dynview-dust-capacity-acceptance.jsonl)
 for shortages, floor residue, and eviction. `state.json` retains phase counts and
 the latest formation outcome. Completion duration is logical effect time, not
 wall-clock frame latency. Predicate names live in
-[`scenario.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/evidence/scenario/scenario.odin).
+[`scenario.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin).
 
 Use observations and scenario artifacts to support claims about settling, contact
 response, rendered particles, allocation behavior, or shutdown. A screenshot can help

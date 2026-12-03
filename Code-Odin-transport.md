@@ -2,13 +2,13 @@
 
 # Odin Package `transport`
 
-Source: [`src/bridge/transport`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport)
+Source: [`src/bridge/transport`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport)
 
 ## Source Files
 
-- [`src/bridge/transport/consumer_mailbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin)
-- [`src/bridge/transport/consumer_mailbox_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin)
-- [`src/bridge/transport/mailbox_copy.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin)
+- [`src/bridge/transport/consumer_mailbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin)
+- [`src/bridge/transport/consumer_mailbox_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin)
+- [`src/bridge/transport/mailbox_copy.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/bridge/transport`](https://github.com/derekshoneycutt/Euclid/blob/
 consumer_mailbox_allocation_failure_is_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L118)
 
 Initial and message allocation failures preserve FIFO and logical admission accounting.
 
@@ -32,7 +32,7 @@ Initial and message allocation failures preserve FIFO and logical admission acco
 consumer_mailbox_arena_batch_reset_and_zeroing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L94)
 
 Recycled envelope allocation is aligned and clears all prior envelope bytes.
 
@@ -44,7 +44,7 @@ Recycled envelope allocation is aligned and clears all prior envelope bytes.
 consumer_mailbox_batch_count :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L170)
 
 Pause admission for one finite accepted FIFO; empty passes leave admission open.
 
@@ -56,7 +56,7 @@ Pause admission for one finite accepted FIFO; empty passes leave admission open.
 consumer_mailbox_bidirectional_drain_pressure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L310)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L310)
 
 Simultaneous drains report nonblocking pressure and unblock reliable output at reset.
 
@@ -68,7 +68,7 @@ Simultaneous drains report nonblocking pressure and unblock reliable output at r
 consumer_mailbox_bursts_obey_byte_limits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L170)
 
 Both directional budgets bound accepted message bytes rather than arena reservations.
 
@@ -80,7 +80,7 @@ Both directional budgets bound accepted message bytes rather than arena reservat
 consumer_mailbox_close :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L44)
 
 Close admission and wake both a sleeping consumer and reliable capacity waiters.
 
@@ -92,7 +92,7 @@ Close admission and wake both a sleeping consumer and reliable capacity waiters.
 consumer_mailbox_close_wakes_capacity_waiter :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L271)
 
 Closing during a drain wakes reliable senders; final release cannot reopen closure.
 
@@ -104,7 +104,7 @@ Closing during a drain wakes reliable senders; final release cannot reopen closu
 consumer_mailbox_concurrent_fifo_and_close :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L238)
 
 Concurrent accept/drain/reset cycles preserve every accepted FIFO message.
 
@@ -116,7 +116,7 @@ Concurrent accept/drain/reset cycles preserve every accepted FIFO message.
 consumer_mailbox_copies_and_bounds_messages :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L30)
 
 Publication owns all copied bytes and rejects the 65th message without mutation.
 
@@ -128,7 +128,7 @@ Publication owns all copied bytes and rejects the 65th message without mutation.
 consumer_mailbox_destroy :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L52)
 
 Release the arena only after publishers, consumer borrows, and waiters have stopped.
 
@@ -140,7 +140,7 @@ Release the arena only after publishers, consumer borrows, and waiters have stop
 consumer_mailbox_diagnostics :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) -> bridgemodel.Consumer_Mailbox_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L107)
 
 Observe logical pressure and measured publication costs without exposing allocator state.
 
@@ -152,7 +152,7 @@ Observe logical pressure and measured publication costs without exposing allocat
 consumer_mailbox_exact_storage_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L195)
 
 Exact logical-byte admission succeeds; one additional payload byte fails even unaligned.
 
@@ -164,7 +164,7 @@ Exact logical-byte admission succeeds; one additional payload byte fails even un
 consumer_mailbox_finished :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L162)
 
 Observe terminal closure only after every accepted queued or borrowed value is exhausted.
 
@@ -176,7 +176,7 @@ Observe terminal closure only after every accepted queued or borrowed value is e
 consumer_mailbox_init :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), initial_bytes, byte_limit, count_limit: int, initialize: proc(^vmem.Arena, uint) -> runtime.Allocator_Error = vmem.arena_init_growing) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L16)
 
 Initialize one standard growing arena before publishing the mailbox endpoint.
 
@@ -188,7 +188,7 @@ Initialize one standard growing arena before publishing the mailbox endpoint.
 consumer_mailbox_publish :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), value: T, allocator: mem.Allocator = {}) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L68)
 
 Copy a typed message atomically; allocator injection is for deterministic failure tests.
 
@@ -200,7 +200,7 @@ Copy a typed message atomically; allocator injection is for deterministic failur
 consumer_mailbox_recv :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) -> (: ^T, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L195)
 
 Wait using queue truth, then pause admission and borrow through the same consumer cursor.
 
@@ -212,7 +212,7 @@ Wait using queue truth, then pause admission and borrow through the same consume
 consumer_mailbox_release :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), value: ^T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L214)
 
 End one borrow; the final release resets the arena before reopening admission.
 
@@ -224,7 +224,7 @@ End one borrow; the final release resets the arena before reopening admission.
 consumer_mailbox_send :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), value: T) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L144)
 
 Reliably publish outside capacity waits; closure and impossible sizes terminate the wait.
 
@@ -236,7 +236,7 @@ Reliably publish outside capacity waits; closure and impossible sizes terminate 
 consumer_mailbox_snapshot_and_reuse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L62)
 
 Partial consumption keeps admission paused and the full epoch alive until final release.
 
@@ -248,7 +248,7 @@ Partial consumption keeps admission paused and the full epoch alive until final 
 consumer_mailbox_try_recv :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T)) -> (: ^T, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L181)
 
 Borrow the next envelope until explicit release; the sole consumer must finish the drain.
 
@@ -260,7 +260,7 @@ Borrow the next envelope until explicit release; the sole consumer must finish t
 consumer_mailbox_wait :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), timeout: time.Duration, capacity := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L232)
 
 Sleep with queue/admission predicates; publication, reset, and closure wake waiters.
 
@@ -272,7 +272,7 @@ Sleep with queue/admission predicates; publication, reset, and closure wake wait
 mailbox_align :: proc(value, alignment: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L11)
 
 Round message layout offsets to preserve nested typed-data alignment.
 
@@ -284,7 +284,7 @@ Round message layout offsets to preserve nested typed-data alignment.
 mailbox_commit_node :: proc(mailbox: ^bridgemodel.Consumer_Mailbox($T), node: ^bridgemodel.Mailbox_Node(T), required: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox.odin#L126)
 
 Commit FIFO linkage and epoch admission accounting after the complete payload copy.
 
@@ -296,7 +296,7 @@ Commit FIFO linkage and epoch admission accounting after the complete payload co
 mailbox_copy_banner :: proc(value: ^bridgemodel.Julia_Host_Egress, message: protocol.Terminal_Session_Ready, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L196)
 
 Copy startup banner bytes before the native envelope outlives Julia's rooted call.
 
@@ -308,7 +308,7 @@ Copy startup banner bytes before the native envelope outlives Julia's rooted cal
 mailbox_copy_completion_request :: proc(value: ^bridgemodel.Julia_Host_Ingress, message: protocol.Completion_Requested, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L112)
 
 Rebind completion source to native inbox bytes before publication.
 
@@ -320,7 +320,7 @@ Rebind completion source to native inbox bytes before publication.
 mailbox_copy_completion_result :: proc(value: ^bridgemodel.Julia_Host_Egress, message: protocol.Completion_Result, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L177)
 
 Copy insertion bytes before the rooted Julia result can be reclaimed.
 
@@ -332,7 +332,7 @@ Copy insertion bytes before the rooted Julia result can be reclaimed.
 mailbox_copy_content :: proc(value: ^bridgemodel.Julia_Host_Egress, message: bridgemodel.View_Content_Ready, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L150)
 
 Rebind exact MIME source while preserving generation and owner-controlled commit identity.
 
@@ -344,7 +344,7 @@ Rebind exact MIME source while preserving generation and owner-controlled commit
 mailbox_copy_egress :: proc(value: ^bridgemodel.Julia_Host_Egress, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L72)
 
 Copy each egress variant with dynamic native payloads; all other variants are inline.
 
@@ -356,7 +356,7 @@ Copy each egress variant with dynamic native payloads; all other variants are in
 mailbox_copy_evaluation :: proc(value: ^bridgemodel.Julia_Host_Ingress, message: protocol.Evaluation_Requested, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L103)
 
 Rebind evaluation source to native inbox bytes before publication.
 
@@ -368,7 +368,7 @@ Rebind evaluation source to native inbox bytes before publication.
 mailbox_copy_harness :: proc(value: ^bridgemodel.Julia_Host_Ingress, message: bridgemodel.Harness_Scenario_Requested, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L130)
 
 Preserve harness source until Julia creates its own managed value.
 
@@ -380,7 +380,7 @@ Preserve harness source until Julia creates its own managed value.
 mailbox_copy_header :: proc(value: ^bridgemodel.Julia_Host_Egress, message: bridgemodel.Exercise_Header_Update, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L159)
 
 Copy bounded exercise header text into the display inbox.
 
@@ -392,7 +392,7 @@ Copy bounded exercise header text into the display inbox.
 mailbox_copy_highlight_request :: proc(value: ^bridgemodel.Julia_Host_Ingress, message: protocol.Highlight_Requested, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L121)
 
 Rebind highlighting source to native inbox bytes before publication.
 
@@ -404,7 +404,7 @@ Rebind highlighting source to native inbox bytes before publication.
 mailbox_copy_highlight_result :: proc(value: ^bridgemodel.Julia_Host_Egress, message: protocol.Highlight_Result, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L186)
 
 Copy both highlighting allocations with typed run alignment and exact source bytes.
 
@@ -416,7 +416,7 @@ Copy both highlighting allocations with typed run alignment and exact source byt
 mailbox_copy_ingress :: proc(value: ^bridgemodel.Julia_Host_Ingress, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L45)
 
 Copy each ingress variant with dynamic native payloads; all other variants are inline.
 
@@ -428,7 +428,7 @@ Copy each ingress variant with dynamic native payloads; all other variants are i
 mailbox_copy_output :: proc(value: ^bridgemodel.Julia_Host_Egress, message: protocol.Terminal_Output_Batch, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L168)
 
 Copy ordered Terminal bytes without interpreting or coalescing their stream.
 
@@ -440,7 +440,7 @@ Copy ordered Terminal bytes without interpreting or coalescing their stream.
 mailbox_copy_scenario :: proc(value: ^bridgemodel.Julia_Host_Ingress, message: bridgemodel.Scenario_View_Content_Requested, cursor: ^Mailbox_Copy_Cursor) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L140)
 
 Copy exact debug presentation source without changing its correlation.
 
@@ -452,7 +452,7 @@ Copy exact debug presentation source without changing its correlation.
 mailbox_copy_slice :: proc(cursor: ^Mailbox_Copy_Cursor, source: []$T) -> []T {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L13)
 
 Measure or copy one typed slice; the cursor has no authority to grow destination storage.
 
@@ -464,7 +464,7 @@ Measure or copy one typed slice; the cursor has no authority to grow destination
 mailbox_copy_string :: proc(cursor: ^Mailbox_Copy_Cursor, source: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L26)
 
 Preserve exact string bytes including embedded NUL without Julia or native allocation.
 
@@ -476,7 +476,7 @@ Preserve exact string bytes including embedded NUL without Julia or native alloc
 mailbox_copy_value :: proc(value: $T, bytes: []u8) -> (: T, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L31)
 
 Dispatch the native protocol's nested-copy contract; inline and checked-slot values stay inline.
 
@@ -488,7 +488,7 @@ Dispatch the native protocol's nested-copy contract; inline and checked-slot val
 mailbox_test_burst_reuse :: proc(t: ^testing.T, inbox: ^bridgemodel.Consumer_Mailbox($T), value: T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L145)
 
 Saturate a logical epoch, then drain and repeat without assuming allocator backing policy.
 
@@ -500,7 +500,7 @@ Saturate a logical epoch, then drain and repeat without assuming allocator backi
 mailbox_test_exchange :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L301)
 
 Model Julia waiting to publish a completion while display dispatch finishes its batch.
 
@@ -512,7 +512,7 @@ Model Julia waiting to publish a completion while display dispatch finishes its 
 mailbox_test_init_failure :: proc(arena: ^vmem.Arena, reservation: uint) -> runtime.Allocator_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L111)
 
 Fail arena initialization without publishing an endpoint.
 
@@ -524,7 +524,7 @@ Fail arena initialization without publishing an endpoint.
 mailbox_test_sender :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L225)
 
 Publish an ordered stream from another thread and close without discarding accepted work.
 
@@ -538,7 +538,7 @@ Publish an ordered stream from another thread and close without discarding accep
 Mailbox_Copy_Cursor :: struct {bytes: []u8, used: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/mailbox_copy.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/mailbox_copy.odin#L7)
 
 Mailbox_Copy_Cursor measures or writes nested bytes into a supplied aligned destination.
 
@@ -550,7 +550,7 @@ Mailbox_Copy_Cursor measures or writes nested bytes into a supplied aligned dest
 Mailbox_Test_Exchange :: struct {ingress: ^bridgemodel.Consumer_Mailbox(u64), egress: ^bridgemodel.Consumer_Mailbox(u64), entered: bool, ingress_outcome: bridgemodel.Communication_Send_Outcome, egress_outcome: bridgemodel.Communication_Send_Outcome}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L20)
 
 Mailbox_Test_Exchange observes ingress pressure before reliably sending a completion.
 
@@ -562,6 +562,6 @@ Mailbox_Test_Exchange observes ingress pressure before reliably sending a comple
 Mailbox_Test_Sender :: struct {inbox: ^bridgemodel.Consumer_Mailbox(u64), count: int, outcome: bridgemodel.Communication_Send_Outcome}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/transport/consumer_mailbox_test.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/transport/consumer_mailbox_test.odin#L13)
 
 Mailbox_Test_Sender records a reliable publisher's terminal outcome.

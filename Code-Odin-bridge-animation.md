@@ -2,14 +2,14 @@
 
 # Odin Package `bridge_animation`
 
-Source: [`src/bridge/animation`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation)
+Source: [`src/bridge/animation`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation)
 
 ## Source Files
 
-- [`src/bridge/animation/catalog.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin)
-- [`src/bridge/animation/registry.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/registry.odin)
-- [`src/bridge/animation/storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage.odin)
-- [`src/bridge/animation/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage_test.odin)
+- [`src/bridge/animation/catalog.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin)
+- [`src/bridge/animation/registry.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/registry.odin)
+- [`src/bridge/animation/storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage.odin)
+- [`src/bridge/animation/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage_test.odin)
 
 ## Procedures
 
@@ -21,7 +21,7 @@ Source: [`src/bridge/animation`](https://github.com/derekshoneycutt/Euclid/blob/
 animation_append_to_registry :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, node: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L324)
 
 Append a new node to the registry's arena-backed insertion order list.
 
@@ -33,7 +33,7 @@ Append a new node to the registry's arena-backed insertion order list.
 animation_hash_stable_id :: proc(stable_id: uuid.Identifier) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L345)
 
  Generate the hash for a stable UUID value
 
@@ -45,7 +45,7 @@ animation_hash_stable_id :: proc(stable_id: uuid.Identifier) -> u64 {...}
 animation_iterator_begin :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bridgemodel.Euclid_Julia_Animation_Iterator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L37)
 
 Create a forward-only iterator over the animation registry list.
 
@@ -57,7 +57,7 @@ Create a forward-only iterator over the animation registry list.
 animation_iterator_next :: proc(it: ^bridgemodel.Euclid_Julia_Animation_Iterator) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L51)
 
 Return the current iterator node and advance to the next registry entry.
 
@@ -69,7 +69,7 @@ Return the current iterator node and advance to the next registry entry.
 animation_link_child :: proc(parent, child: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L65)
 
 Attach a child animation to its parent while preserving sibling order.
 
@@ -81,7 +81,7 @@ Attach a child animation to its parent while preserving sibling order.
 animation_link_child_ordered :: proc(parent, child: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L86)
 
 Insert one child by its validated sibling order without disturbing tree links.
 
@@ -93,7 +93,7 @@ Insert one child by its validated sibling order without disturbing tree links.
 animation_lookup_allocate :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, new_capacity: int) -> []bridgemodel.Euclid_Julia_Animation_Lookup_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L392)
 
 Allocate a lookup table buffer from the registry arena.
 
@@ -105,7 +105,7 @@ Allocate a lookup table buffer from the registry arena.
 animation_lookup_ensure_capacity :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L474)
 
 Ensure the lookup table has enough free space for another inserted animation.
 
@@ -117,7 +117,7 @@ Ensure the lookup table has enough free space for another inserted animation.
 animation_lookup_find :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L527)
 
 Resolve a stable UUID to a registry node pointer.
 
@@ -129,7 +129,7 @@ Resolve a stable UUID to a registry node pointer.
 animation_lookup_grow :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, new_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L410)
 
 Grow and rehash the UUID lookup table into a larger arena allocation.
 
@@ -141,7 +141,7 @@ Grow and rehash the UUID lookup table into a larger arena allocation.
 animation_lookup_insert :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L494)
 
 Insert a stable UUID to animation pointer mapping into the lookup table.
 
@@ -153,7 +153,7 @@ Insert a stable UUID to animation pointer mapping into the lookup table.
 animation_lookup_probe :: proc(entries: []bridgemodel.Euclid_Julia_Animation_Lookup_Entry, capacity: int, stable_id: uuid.Identifier, for_insert: bool) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L360)
 
 Probe the UUID lookup table for an occupied match or an insertion slot.
 
@@ -165,7 +165,7 @@ Probe the UUID lookup table for an occupied match or an insertion slot.
 animation_storage_begin_generation :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store, generation: u64) -> animation_model.Animation_Memory_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage.odin#L27)
 
 Clear borrowers, reset shared memory once, then publish one generation.
 
@@ -177,7 +177,7 @@ Clear borrowers, reset shared memory once, then publish one generation.
 animation_storage_destroy :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage.odin#L52)
 
 Detach all borrowers before destroying their shared animation memory.
 
@@ -189,7 +189,7 @@ Detach all borrowers before destroying their shared animation memory.
 animation_storage_init :: proc(memory: ^animation_model.Animation_Memory, values: ^animation_model.Animation_Value_Store, documents: ^dynviewmodel.Dynview_Document_Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage.odin#L7)
 
 Initialize the shared owner and every generation-scoped borrower.
 
@@ -201,7 +201,7 @@ Initialize the shared owner and every generation-scoped borrower.
 bridge_test_animation_storage_advances_all_borrowers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/storage_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/storage_test.odin#L10)
 
 Verify one owner transition resets all borrowers and the arena exactly once.
 
@@ -213,7 +213,7 @@ Verify one owner transition resets all borrowers and the arena exactly once.
 catalog_path_bytes_are_safe :: proc(path: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L248)
 
 Reject paths that are absolute, noncanonical, or escape package content.
 
@@ -225,7 +225,7 @@ Reject paths that are absolute, noncanonical, or escape package content.
 clean_julia_interface_instance :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/registry.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/registry.odin#L30)
 
 Clear one interface registry while retaining its arena for reuse.
 
@@ -237,7 +237,7 @@ Clear one interface registry while retaining its arena for reuse.
 content_generation_allocate_nodes :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L271)
 
 Allocate registry-owned names and paths; prepared UI draws retain these beyond
 the SQLite read and content borrow. Interface retirement releases the copies.
@@ -250,7 +250,7 @@ the SQLite read and content borrow. Interface retirement releases the copies.
 content_generation_ancestor_chain_is_valid :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L212)
 
 Verify every parent exists and the row's ancestor chain is acyclic.
 
@@ -262,7 +262,7 @@ Verify every parent exists and the row's ancestor chain is acyclic.
 content_generation_link_parents :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L306)
 
 Resolve parent UUIDs only after all nodes and lookup entries exist.
 
@@ -274,7 +274,7 @@ Resolve parent UUIDs only after all nodes and lookup entries exist.
 content_generation_materialize :: proc(iface: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^content.Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L113)
 
 Materialize a validated catalogue generation into an empty native registry.
 
@@ -286,7 +286,7 @@ Materialize a validated catalogue generation into an empty native registry.
 content_generation_record_index :: proc(snapshot: ^content.Content_Generation, stable_id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L237)
 
 Find one stable identity in fixed generation storage.
 
@@ -298,7 +298,7 @@ Find one stable identity in fixed generation storage.
 content_generation_record_is_unique :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L196)
 
 Reject duplicate identities or sibling positions under the same parent.
 
@@ -310,7 +310,7 @@ Reject duplicate identities or sibling positions under the same parent.
 content_generation_record_is_valid :: proc(snapshot: ^content.Content_Generation, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L154)
 
 Validate one bounded row and its ancestor chain before registry allocation.
 
@@ -322,7 +322,7 @@ Validate one bounded row and its ancestor chain before registry allocation.
 content_generation_record_text_is_valid :: proc(snapshot: ^content.Content_Generation, record: ^content.Catalog_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L167)
 
 Validate bounded generation strings and their node-kind-specific path contract.
 
@@ -334,7 +334,7 @@ Validate bounded generation strings and their node-kind-specific path contract.
 content_generation_shape_is_valid :: proc(snapshot: ^content.Content_Generation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L131)
 
 Validate generation bounds, identity uniqueness, paths, and parent topology.
 
@@ -346,7 +346,7 @@ Validate generation bounds, identity uniqueness, paths, and parent topology.
 ensure_julia_interface_instance_registry_arena :: proc(iface: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/registry.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/registry.odin#L7)
 
 Ensure one interface generation owns a ready registry arena allocator.
 
@@ -358,7 +358,7 @@ Ensure one interface generation owns a ready registry arena allocator.
 parse_animation_stable_id :: proc(stable_id, name: cstring) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L16)
 
 Parse a bridge-provided animation stable UUID string into typed identity.
 
@@ -370,7 +370,7 @@ Parse a bridge-provided animation stable UUID string into typed identity.
 rehash_animation_lookup :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, old_entries: []bridgemodel.Euclid_Julia_Animation_Lookup_Entry, old_capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/animation/catalog.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/animation/catalog.odin#L441)
 
 Reinsert every occupied entry from the old lookup table into the grown one.
 

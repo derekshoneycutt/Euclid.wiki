@@ -301,7 +301,7 @@ running its tests. The analyzer invokes only explicitly configured runner comman
 production analysis enables the cases in `tools/sqlite_cases.jl` and requires
 successful coverage of every discovered first-party SQL file. Euclid's analysis
 adapter builds/publishes the runner before requesting that validation.
-See the [runner contract](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/sqlite_validator/README.md).
+See the [runner contract](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/sqlite_validator/README.md).
 
 ## SQLite Rules (Required)
 
@@ -977,7 +977,7 @@ independently from related APIs.
 First-party `.hlsl` and `.hlsli` are production source. The standalone analyzer
 owns generic lexical accounting and common formatting checks; Euclid owns shader
 compilation, reflection, pipeline contracts, and host ABI validation through
-[`tools/shaders.jl`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/tools/shaders.jl). This dependency is one-way:
+[`tools/shaders.jl`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/shaders.jl). This dependency is one-way:
 the analyzer MUST NOT depend on Euclid, SDL, SDL_shadercross, or shader build tools.
 
 ### Formatting And Source Accounting

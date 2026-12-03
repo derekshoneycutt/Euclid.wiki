@@ -2,24 +2,24 @@
 
 # Odin Package `bridge_scene`
 
-Source: [`src/bridge/scene`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene)
+Source: [`src/bridge/scene`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene)
 
 ## Source Files
 
-- [`src/bridge/scene/abi-constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin)
-- [`src/bridge/scene/abi-shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin)
-- [`src/bridge/scene/abi-tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin)
-- [`src/bridge/scene/contract.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin)
-- [`src/bridge/scene/native_conic_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_conic_commands.odin)
-- [`src/bridge/scene/native_lifecycle_modifiers.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_lifecycle_modifiers.odin)
-- [`src/bridge/scene/native_rolling_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin)
-- [`src/bridge/scene/scene.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin)
-- [`src/bridge/scene/scene_application.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin)
-- [`src/bridge/scene/scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin)
-- [`src/bridge/scene/scene_evidence.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_evidence.odin)
-- [`src/bridge/scene/scene_modifiers.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin)
-- [`src/bridge/scene/scene_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin)
-- [`src/bridge/scene/shape_orientation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin)
+- [`src/bridge/scene/abi-constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin)
+- [`src/bridge/scene/abi-shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin)
+- [`src/bridge/scene/abi-tools.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin)
+- [`src/bridge/scene/contract.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin)
+- [`src/bridge/scene/native_conic_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_conic_commands.odin)
+- [`src/bridge/scene/native_lifecycle_modifiers.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_lifecycle_modifiers.odin)
+- [`src/bridge/scene/native_rolling_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin)
+- [`src/bridge/scene/scene.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin)
+- [`src/bridge/scene/scene_application.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin)
+- [`src/bridge/scene/scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin)
+- [`src/bridge/scene/scene_evidence.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_evidence.odin)
+- [`src/bridge/scene/scene_modifiers.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin)
+- [`src/bridge/scene/scene_validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin)
+- [`src/bridge/scene/shape_orientation.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin)
 
 ## Constants
 
@@ -31,7 +31,7 @@ Source: [`src/bridge/scene`](https://github.com/derekshoneycutt/Euclid/blob/08a4
 SCENE_COMMAND_APPLIERS :: [Scene_Command_Kind]Scene_Command_Applier{.Set_Shape_Position = apply_set_shape_position, .Set_Shape_Orientation = apply_set_shape_orientation, .Apply_Native_Modifier = nil, .Submit_Active_Operation = nil, .Set_Shape_Color = apply_set_shape_color, .Set_Shape_Active_Color = apply_set_shape_active_color, .Set_Shape_Brush = apply_set_shape_brush, .Set_Shape_Arc = apply_set_shape_arc, .Set_Shape_Trochoid = apply_set_shape_trochoid, .Set_Shape_Trochoid_Frontier = apply_set_shape_trochoid_frontier, .Set_Trochoid_Tool = apply_set_trochoid_tool, .Set_Trochoid_Tool_Parameter = apply_set_trochoid_tool_parameter, .Set_Shape_Cycloid = apply_set_shape_cycloid, .Set_Shape_Cycloid_Frontier = apply_set_shape_cycloid_frontier, .Set_Cycloid_Tool_Line = apply_set_cycloid_tool_line, .Set_Cycloid_Tool = apply_set_cycloid_tool, .Set_Cycloid_Tool_Parameter = apply_set_cycloid_tool_parameter, .Set_Shape_Parabola = apply_set_shape_parabola, .Set_Shape_Parabola_Frontier = apply_set_shape_parabola_frontier, .Set_Shape_Hyperbola = apply_set_shape_hyperbola, .Set_Shape_Hyperbola_Frontier = apply_set_shape_hyperbola_frontier, .Set_Parabola_Tool_Geometry = apply_set_parabola_tool, .Set_Parabola_Tool_Parameter = apply_set_parabola_tool_parameter, .Set_Parabola_Tool_Active = apply_set_parabola_tool_active, .Set_Hyperbola_Tool_Geometry = apply_set_hyperbola_tool, .Set_Hyperbola_Tool_Parameter = apply_set_hyperbola_tool_parameter, .Set_Hyperbola_Tool_Active = apply_set_hyperbola_tool_active, .Set_Shape_Visible = apply_set_shape_visible, .Set_Shape_Active_Feature = apply_set_shape_active_feature, .Set_Tool_Position = apply_set_tool_position, .Set_Tool_Lock = apply_set_tool_lock, .Emit_Trailing_Particle = apply_emit_trailing_particle, .Reveal_Label = nil, .Reveal_Region = nil, .Reveal_Sweep = nil, .Notify_Animation_Cycle_Boundary = apply_notify_animation_cycle_boundary}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L76)
 
 Dispatch table mapping each scene command kind to its applier. The enum key
 makes the table exhaustive at compile time.
@@ -44,7 +44,7 @@ makes the table exhaustive at compile time.
 SCENE_COMMAND_VALIDATORS :: [Scene_Command_Kind]Scene_Command_Validator{.Set_Shape_Position = validate_command_shape_transform, .Set_Shape_Orientation = validate_command_shape_orientation, .Apply_Native_Modifier = validate_native_modifier_marker, .Submit_Active_Operation = nil, .Set_Shape_Color = validate_command_shape_style, .Set_Shape_Active_Color = validate_command_shape_style, .Set_Shape_Brush = validate_command_shape_style, .Set_Shape_Arc = validate_command_shape_arc, .Set_Shape_Trochoid = validate_command_shape_trochoid, .Set_Shape_Trochoid_Frontier = validate_command_shape_trochoid_frontier, .Set_Trochoid_Tool = validate_command_trochoid_tool, .Set_Trochoid_Tool_Parameter = validate_command_trochoid_tool_parameter, .Set_Shape_Cycloid = validate_command_shape_cycloid, .Set_Shape_Cycloid_Frontier = validate_command_shape_cycloid_frontier, .Set_Cycloid_Tool_Line = validate_command_cycloid_tool_line, .Set_Cycloid_Tool = validate_command_cycloid_tool, .Set_Cycloid_Tool_Parameter = validate_command_cycloid_tool_parameter, .Set_Shape_Parabola = validate_command_shape_parabola, .Set_Shape_Parabola_Frontier = validate_command_shape_parabola_frontier, .Set_Shape_Hyperbola = validate_command_shape_hyperbola, .Set_Shape_Hyperbola_Frontier = validate_command_shape_hyperbola_frontier, .Set_Parabola_Tool_Geometry = validate_command_parabola_tool, .Set_Parabola_Tool_Parameter = validate_command_parabola_tool_parameter, .Set_Parabola_Tool_Active = validate_command_parabola_tool_active, .Set_Hyperbola_Tool_Geometry = validate_command_hyperbola_tool, .Set_Hyperbola_Tool_Parameter = validate_command_hyperbola_tool_parameter, .Set_Hyperbola_Tool_Active = validate_command_hyperbola_tool_active, .Set_Shape_Visible = validate_command_shape_style, .Set_Shape_Active_Feature = validate_command_shape_active_feature, .Set_Tool_Position = validate_command_shape_transform, .Set_Tool_Lock = validate_command_tool_lock, .Emit_Trailing_Particle = validate_command_noop, .Reveal_Label = validate_command_animation_reveal, .Reveal_Region = validate_command_animation_reveal, .Reveal_Sweep = validate_command_animation_reveal, .Notify_Animation_Cycle_Boundary = validate_command_noop}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L31)
 
 Dispatch table mapping each scene command kind to its validator. The enum key
 makes the table exhaustive at compile time.
@@ -57,7 +57,7 @@ makes the table exhaustive at compile time.
 Scene_Command_Applier :: #type proc(state: ^core.Euclid_General_State, command: ^Scene_Command)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L71)
 
 Per-kind applier shape: apply one validated command against canonical state.
 
@@ -69,7 +69,7 @@ Per-kind applier shape: apply one validated command against canonical state.
 Scene_Command_Kind :: bridgemodel.Scene_Command_Kind
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L156)
 
 Core owns these data shapes because they are referenced by Euclid_General_State.
 Bridge owns their capture, validation, and commit behavior.
@@ -82,7 +82,7 @@ Bridge owns their capture, validation, and commit behavior.
 Scene_Command_Validator :: #type proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L26)
 
 Per-kind validator shape: report whether one command is valid against state.
 
@@ -96,7 +96,7 @@ Per-kind validator shape: report whether one command is valid against state.
 active_animation_query_snapshot :: proc(state: ^core.Euclid_General_State) -> ^Animation_Query_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L199)
 
 Return the worker-owned immutable query snapshot active for the current callback.
 Returns nil outside scene capture; callers must preserve that distinction rather than
@@ -110,7 +110,7 @@ falling back to canonical display state.
 active_operation_initial_sample_requests :: proc(submission: operations.Active_Operation_Submission_Request, requests: ^[REQUESTS_CAPACITY]modifier.Modifier_Request, request_count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L268)
 
 Expand one copied activation snapshot into its ordered time-zero requests.
 
@@ -122,7 +122,7 @@ Expand one copied activation snapshot into its ordered time-zero requests.
 append_scene_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind) -> (: ^Scene_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L316)
 
 Reserve and initialize one command in the active bounded batch.
 Returns captured=true when capture mode handled the operation, including overflow.
@@ -136,7 +136,7 @@ Overflow marks the whole batch invalid and deliberately suppresses direct mutati
 apply_all_constraints_bridge :: proc(state: ^core.Euclid_General_State, reverse: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L173)
 
 Apply every canonical direct-target constraint once in the requested order.
 
@@ -148,7 +148,7 @@ Apply every canonical direct-target constraint once in the requested order.
 apply_animation_reveal :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L239)
 
 Start one validated reveal at the accepted animation endpoint.
 
@@ -160,7 +160,7 @@ Start one validated reveal at the accepted animation endpoint.
 apply_emit_trailing_particle :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L233)
 
 Apply one emit-trailing-particle command and record its emission.
 
@@ -172,7 +172,7 @@ Apply one emit-trailing-particle command and record its emission.
 apply_native_conic_output :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output, lifecycle: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_conic_commands.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_conic_commands.odin#L62)
 
 Commit a prevalidated pose through ordinary setters, preserving interpolation history.
 
@@ -184,7 +184,7 @@ Commit a prevalidated pose through ordinary setters, preserving interpolation hi
 apply_native_cycloid_guide :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L72)
 
 Commit one prevalidated Cycloid sample atomically and retain interpolation history.
 
@@ -196,7 +196,7 @@ Commit one prevalidated Cycloid sample atomically and retain interpolation histo
 apply_native_lifecycle_placement :: proc(state: ^core.Euclid_General_State, request: modifier.Modifier_Request) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_lifecycle_modifiers.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_lifecycle_modifiers.odin#L26)
 
 Preflight all native setup outputs before mutating the quiesced lifecycle world.
 
@@ -208,7 +208,7 @@ Preflight all native setup outputs before mutating the quiesced lifecycle world.
 apply_native_modifier_batch_command :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch, command_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L147)
 
 Publish sampled outputs while starting formation at the same endpoint as Julia reveals.
 
@@ -220,7 +220,7 @@ Publish sampled outputs while starting formation at the same endpoint as Julia r
 apply_native_modifier_effect_output :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L93)
 
 Apply native particle and sweep reveal outputs.
 
@@ -232,7 +232,7 @@ Apply native particle and sweep reveal outputs.
 apply_native_modifier_output :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L108)
 
 Convert a validated native output into the ordinary owner-side scene API.
 
@@ -244,7 +244,7 @@ Convert a validated native output into the ordinary owner-side scene API.
 apply_native_modifier_style_output :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L19)
 
 Apply native point style, brush, visibility, and active-feature outputs.
 
@@ -256,7 +256,7 @@ Apply native point style, brush, visibility, and active-feature outputs.
 apply_native_modifier_tool_output :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L53)
 
 Apply native pen and compass tool position and lock outputs.
 
@@ -268,7 +268,7 @@ Apply native pen and compass tool position and lock outputs.
 apply_native_radial_trail :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L78)
 
 Expand nine legacy radius samples using the display-owned particle RNG.
 
@@ -280,7 +280,7 @@ Expand nine legacy radius samples using the display-owned particle RNG.
 apply_native_rolling_output :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L104)
 
 Apply complete guide samples or ordinary prevalidated frontier/style commands.
 
@@ -292,7 +292,7 @@ Apply complete guide samples or ordinary prevalidated frontier/style commands.
 apply_native_shape_orientation :: proc(state: ^core.Euclid_General_State, output: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L95)
 
 Preserve ordinary owner-ring orientation evidence for native Terminal samples.
 
@@ -304,7 +304,7 @@ Preserve ordinary owner-ring orientation evidence for native Terminal samples.
 apply_native_trochoid_guide :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L89)
 
 Commit a Trochoid sample without resetting its analytic host orientation.
 
@@ -316,7 +316,7 @@ Commit a Trochoid sample without resetting its analytic host orientation.
 apply_notify_animation_cycle_boundary :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L260)
 
 Apply one animation-cycle-boundary notification command.
 
@@ -328,7 +328,7 @@ Apply one animation-cycle-boundary notification command.
 apply_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L427)
 
 Apply commands in callback order after complete batch preflight succeeds.
 
@@ -340,7 +340,7 @@ Apply commands in callback order after complete batch preflight succeeds.
 apply_set_cycloid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L121)
 
 Apply one validated complete permanent Cycloid-guide scalar mutation.
 
@@ -352,7 +352,7 @@ Apply one validated complete permanent Cycloid-guide scalar mutation.
 apply_set_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L115)
 
 Apply one validated atomic permanent-guide endpoint update.
 
@@ -364,7 +364,7 @@ Apply one validated atomic permanent-guide endpoint update.
 apply_set_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L130)
 
 Apply one validated permanent Cycloid-guide rolling parameter update.
 
@@ -376,7 +376,7 @@ Apply one validated permanent Cycloid-guide rolling parameter update.
 apply_set_hyperbola_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L185)
 
 Apply a validated hyperbola tool geometry update transactionally.
 
@@ -388,7 +388,7 @@ Apply a validated hyperbola tool geometry update transactionally.
 apply_set_hyperbola_tool_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L200)
 
 Apply a validated hyperbola tool contact-highlight update.
 
@@ -400,7 +400,7 @@ Apply a validated hyperbola tool contact-highlight update.
 apply_set_hyperbola_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L194)
 
 Apply a validated hyperbola tool parameter update.
 
@@ -412,7 +412,7 @@ Apply a validated hyperbola tool parameter update.
 apply_set_parabola_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L165)
 
 Apply a validated parabola tool geometry update transactionally.
 
@@ -424,7 +424,7 @@ Apply a validated parabola tool geometry update transactionally.
 apply_set_parabola_tool_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L179)
 
 Apply a validated parabola tool contact-highlight update.
 
@@ -436,7 +436,7 @@ Apply a validated parabola tool contact-highlight update.
 apply_set_parabola_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L173)
 
 Apply a validated parabola tool parameter update.
 
@@ -448,7 +448,7 @@ Apply a validated parabola tool parameter update.
 apply_set_shape_active_color :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L44)
 
 Apply one validated packed-entity active-color mutation.
 
@@ -460,7 +460,7 @@ Apply one validated packed-entity active-color mutation.
 apply_set_shape_active_feature :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L213)
 
 Apply one validated packed-entity active-feature mutation.
 
@@ -472,7 +472,7 @@ Apply one validated packed-entity active-feature mutation.
 apply_set_shape_arc :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L56)
 
 Apply one validated complete arc mutation atomically.
 
@@ -484,7 +484,7 @@ Apply one validated complete arc mutation atomically.
 apply_set_shape_brush :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L50)
 
 Apply one validated packed-entity brush mutation.
 
@@ -496,7 +496,7 @@ Apply one validated packed-entity brush mutation.
 apply_set_shape_color :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L38)
 
 Apply one validated packed-entity color mutation.
 
@@ -508,7 +508,7 @@ Apply one validated packed-entity color mutation.
 apply_set_shape_cycloid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L97)
 
 Apply one validated complete Cycloid scalar mutation.
 
@@ -520,7 +520,7 @@ Apply one validated complete Cycloid scalar mutation.
 apply_set_shape_cycloid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L109)
 
 Apply one validated Cycloid reveal-frontier mutation.
 
@@ -532,7 +532,7 @@ Apply one validated Cycloid reveal-frontier mutation.
 apply_set_shape_hyperbola :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L150)
 
 Apply a validated complete hyperbola mutation.
 
@@ -544,7 +544,7 @@ Apply a validated complete hyperbola mutation.
 apply_set_shape_hyperbola_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L159)
 
 Apply one validated common hyperbola frontier mutation.
 
@@ -556,7 +556,7 @@ Apply one validated common hyperbola frontier mutation.
 apply_set_shape_orientation :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L85)
 
 Apply a prevalidated orientation write without recapturing a command.
 
@@ -568,7 +568,7 @@ Apply a prevalidated orientation write without recapturing a command.
 apply_set_shape_parabola :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L136)
 
 Apply a validated complete parabola mutation through its bridge contract.
 
@@ -580,7 +580,7 @@ Apply a validated complete parabola mutation through its bridge contract.
 apply_set_shape_parabola_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L144)
 
 Apply one validated parabola frontier mutation.
 
@@ -592,7 +592,7 @@ Apply one validated parabola frontier mutation.
 apply_set_shape_position :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L14)
 
 Apply one validated packed-entity transform mutation.
 
@@ -604,7 +604,7 @@ Apply one validated packed-entity transform mutation.
 apply_set_shape_trochoid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L66)
 
 Apply one validated complete trochoid mutation atomically.
 
@@ -616,7 +616,7 @@ Apply one validated complete trochoid mutation atomically.
 apply_set_shape_trochoid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L76)
 
 Apply one validated trochoid reveal-frontier mutation.
 
@@ -628,7 +628,7 @@ Apply one validated trochoid reveal-frontier mutation.
 apply_set_shape_visible :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L207)
 
 Apply one validated packed-entity visibility mutation.
 
@@ -640,7 +640,7 @@ Apply one validated packed-entity visibility mutation.
 apply_set_tool_lock :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L31)
 
 Apply one packed tool snap-lock mutation.
 
@@ -652,7 +652,7 @@ Apply one packed tool snap-lock mutation.
 apply_set_tool_position :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L24)
 
 Apply one packed tool transform mutation with its owner-side effects.
 
@@ -664,7 +664,7 @@ Apply one packed tool transform mutation with its owner-side effects.
 apply_set_trochoid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L82)
 
 Apply one validated complete singleton-guide configuration.
 
@@ -676,7 +676,7 @@ Apply one validated complete singleton-guide configuration.
 apply_set_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L91)
 
 Apply one validated singleton-guide rolling parameter.
 
@@ -688,7 +688,7 @@ Apply one validated singleton-guide rolling parameter.
 begin_native_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch, producer_identity: u64 = 1) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L218)
 
 Attach one display-owned native producer without borrowing Julia callback identity.
 
@@ -700,7 +700,7 @@ Attach one display-owned native producer without borrowing Julia callback identi
 begin_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L207)
 
 Reset and attach one worker-owned command batch for the current animation callback.
 The target remains active until end_scene_command_batch and must not outlive its slot.
@@ -713,7 +713,7 @@ The target remains active until end_scene_command_batch and must not outlive its
 bridge_collect_label_ink :: proc(state: ^core.Euclid_General_State, source: string, position: Vector3, font_size: f32, output: []viewtext.Ui_Text_Ink_Sample) -> (: int, : viewtext.Ui_Text_Ink_Sample_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1356)
 
 Resolve label source coverage through the same font path as its crisp draw.
 
@@ -725,7 +725,7 @@ Resolve label source coverage through the same font path as its crisp draw.
 bridge_cycloid_endpoints :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity) -> (: Bridge_Cycloid_Line, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L333)
 
 Resolve one cycloid host's immutable endpoint references and current positions.
 
@@ -737,7 +737,7 @@ Resolve one cycloid host's immutable endpoint references and current positions.
 bridge_cycloid_preserve_previous :: proc(current: ^shapemodel.Shape_Cycloid, previous: shapemodel.Shape_Cycloid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1026)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1026)
 
 Restore the previous interpolation sample after replacing cycloid values.
 
@@ -749,7 +749,7 @@ Restore the previous interpolation sample after replacing cycloid values.
 bridge_cycloid_tool_line :: proc(source: ^Bridge_Shape_Query_Source, state: ^core.Euclid_General_State) -> (: Bridge_Cycloid_Tool_Line, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L69)
 
 Resolve the permanent Cycloid tool's endpoint positions from one query source.
 
@@ -761,7 +761,7 @@ Resolve the permanent Cycloid tool's endpoint positions from one query source.
 bridge_cycloid_tool_preserve_previous :: proc(current: ^shapemodel.Shape_Cycloid_Tool, previous: shapemodel.Shape_Cycloid_Tool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L169)
 
 Preserve the Cycloid guide's last display interpolation sample across scalar updates.
 
@@ -773,7 +773,7 @@ Preserve the Cycloid guide's last display interpolation sample across scalar upd
 bridge_cycloid_tool_value :: proc(geometry: shapemodel.Bridge_Cycloid_Tool_Geometry) -> shapemodel.Shape_Cycloid_Tool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L56)
 
 Convert one bridge description into canonical literal-line guide state.
 
@@ -785,7 +785,7 @@ Convert one bridge description into canonical literal-line guide state.
 bridge_cycloid_value :: proc(geometry: shapemodel.Bridge_Cycloid_Geometry) -> shapemodel.Shape_Cycloid {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L295)
 
 Convert one bridge cycloid description into canonical scalar state.
 
@@ -797,7 +797,7 @@ Convert one bridge cycloid description into canonical scalar state.
 bridge_hyperbola_value :: proc(geometry: shapemodel.Bridge_Hyperbola_Geometry) -> shapemodel.Shape_Hyperbola {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L320)
 
 Convert the public hyperbola layout into common two-branch state.
 
@@ -809,7 +809,7 @@ Convert the public hyperbola layout into common two-branch state.
 bridge_label_ink_at_weight :: proc(ink: []viewtext.Ui_Text_Ink_Sample, target: u64) -> viewtext.Ui_Text_Ink_Sample {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1404)
 
 Select one ink centroid at its cumulative coverage weight.
 
@@ -821,7 +821,7 @@ Select one ink centroid at its cumulative coverage weight.
 bridge_label_ink_world_position :: proc(screen: geometry.Vector2, anchor: Vector3, anchor_screen: geometry.Vector2, scale: worldmodel.Iso_Scale) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1418)
 
 Map one rendered screen ink point to the label's horizontal world plane.
 
@@ -833,7 +833,7 @@ Map one rendered screen ink point to the label's horizontal world plane.
 bridge_parabola_value :: proc(geometry: shapemodel.Bridge_Parabola_Geometry) -> shapemodel.Shape_Parabola {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L308)
 
 Convert the public parabola geometry layout into canonical shape state.
 
@@ -845,7 +845,7 @@ Convert the public parabola geometry layout into canonical shape state.
 bridge_prepare_label_departure_samples :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, font_size: f32, output: []particles.Departure_Material_Sample) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1328)
 
 Capture resident glyph coverage and convert it to bounded world-space origins.
 
@@ -857,7 +857,7 @@ Capture resident glyph coverage and convert it to bounded world-space origins.
 bridge_resample_label_ink :: proc(ink: []viewtext.Ui_Text_Ink_Sample, anchor: Vector3, scale: worldmodel.Iso_Scale, output: []particles.Departure_Material_Sample) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1374)
 
 Resample coverage-weighted screen ink and invert projection at the label's height.
 
@@ -869,7 +869,7 @@ Resample coverage-weighted screen ink and invert projection at the label's heigh
 bridge_shape_entity_result :: proc(entity: shapemodel.Shape_Entity, status: shapemodel.Shape_World_Status) -> Bridge_Shape_Entity_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L146)
 
 Pack one standalone entity constructor result for ABI return.
 
@@ -881,7 +881,7 @@ Pack one standalone entity constructor result for ABI return.
 bridge_shape_query_source :: proc(state: ^core.Euclid_General_State) -> (: Bridge_Shape_Query_Source, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L107)
 
 Select worker-owned projections during capture and canonical state otherwise.
 
@@ -893,7 +893,7 @@ Select worker-owned projections during capture and canonical state otherwise.
 bridge_shape_resolve :: proc(state: ^core.Euclid_General_State, packed: u64) -> (: shapemodel.Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L74)
 
 Decode and validate one packed entity against the authoritative registry.
 
@@ -905,7 +905,7 @@ Decode and validate one packed entity against the authoritative registry.
 bridge_shape_snapshot_query_source :: proc(shapes: ^shapemodel.Shape_Query_Snapshot) -> Bridge_Shape_Query_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L84)
 
 Borrow immutable component projections for the lifetime of the active snapshot.
 
@@ -917,7 +917,7 @@ Borrow immutable component projections for the lifetime of the active snapshot.
 bridge_shape_status :: proc(status: shapemodel.Shape_World_Status) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L44)
 
 Map canonical world outcomes to stable bridge status values.
 
@@ -929,7 +929,7 @@ Map canonical world outcomes to stable bridge status values.
 bridge_shape_style :: proc(style: Bridge_Shape_Style) -> shapes.Shape_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L138)
 
 Convert ABI presentation values into canonical world construction style.
 
@@ -941,7 +941,7 @@ Convert ABI presentation values into canonical world construction style.
 bridge_shape_world :: proc(state: ^core.Euclid_General_State) -> ^shapemodel.Shape_World {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L65)
 
 Resolve the authoritative canonical world owned by one runtime state.
 
@@ -953,7 +953,7 @@ Resolve the authoritative canonical world owned by one runtime state.
 bridge_thin_departure_samples :: proc(samples: []particles.Departure_Material_Sample, opacity: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1314)
 
 Keep a uniform ceil(count * opacity) subset in place; full opacity keeps all.
 
@@ -965,7 +965,7 @@ Keep a uniform ceil(count * opacity) subset in place; full opacity keeps all.
 bridge_trochoid_preserve_previous :: proc(current: ^shapemodel.Shape_Trochoid, previous: shapemodel.Shape_Trochoid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L945)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L945)
 
 Restore the previous interpolation sample after replacing trochoid values.
 
@@ -977,7 +977,7 @@ Restore the previous interpolation sample after replacing trochoid values.
 bridge_trochoid_tool_preserve_previous :: proc(current: ^shapemodel.Shape_Trochoid_Tool, previous: shapemodel.Shape_Trochoid_Tool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L234)
 
 Restore the previous interpolation sample after replacing tool values.
 
@@ -989,7 +989,7 @@ Restore the previous interpolation sample after replacing tool values.
 bridge_trochoid_tool_value :: proc(geometry: shapemodel.Bridge_Trochoid_Tool_Geometry) -> shapemodel.Shape_Trochoid_Tool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L38)
 
 Convert one bridge guide description into canonical tool state.
 
@@ -1001,7 +1001,7 @@ Convert one bridge guide description into canonical tool state.
 bridge_trochoid_value :: proc(geometry: shapemodel.Bridge_Trochoid_Geometry) -> shapemodel.Shape_Trochoid {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L276)
 
 Convert one bridge trochoid value into validated canonical state.
 
@@ -1013,7 +1013,7 @@ Convert one bridge trochoid value into validated canonical state.
 capture_active_operation_submission :: proc(state: ^core.Euclid_General_State, submission: operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L233)
 
 Capture an operation marker and its initial sample at one ordered batch position.
 
@@ -1025,7 +1025,7 @@ Capture an operation marker and its initial sample at one ordered batch position
 capture_animation_query_snapshot :: proc(state: ^core.Euclid_General_State, snapshot: ^Animation_Query_Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L164)
 
 Copy the canonical values a Julia animation may query during one asynchronous tick.
 The snapshot remains worker-owned until that tick completes; callbacks must not read
@@ -1039,7 +1039,7 @@ concurrently mutating point-system or tool state through another path.
 capture_particle_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, position: Vector3, color: Bridge_Color) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L349)
 
 Capture one particle emission with the position and color observed by Julia.
 
@@ -1051,7 +1051,7 @@ Capture one particle emission with the position and color observed by Julia.
 capture_shape_command :: proc(state: ^core.Euclid_General_State, kind: Scene_Command_Kind, entity: u64) -> (: ^Scene_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L337)
 
 Capture one packed-entity mutation for display-thread validation and commit.
 
@@ -1063,7 +1063,7 @@ Capture one packed-entity mutation for display-thread validation and commit.
 clear_compass_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L581)
 
 Clear compass active marker state.
 
@@ -1078,7 +1078,7 @@ Parameters:
 clear_pen_active :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L442)
 
 Clear pen active marker state.
 
@@ -1093,7 +1093,7 @@ Parameters:
 command_cycloid_line :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, kind: shapemodel.Shape_Geometry_Kind) -> (: Command_Cycloid_Line, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L292)
 
 Resolve one canonical Cycloid host's current literal endpoint positions.
 
@@ -1105,7 +1105,7 @@ Resolve one canonical Cycloid host's current literal endpoint positions.
 commit_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L301)
 
 Validate and apply one completed batch in original callback order.
 This procedure runs on the display thread at the fixed-step boundary; commands may
@@ -1119,7 +1119,7 @@ invoke canonical helpers that emit particles or update audio and tool state.
 commit_scene_command_batch_effects :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L316)
 
 Apply validated writes and publish their committed side effects.
 
@@ -1131,7 +1131,7 @@ Apply validated writes and publish their committed side effects.
 constraint_movement :: proc(movement: i32) -> (: shapemodel.Shape_Constraint_Movement_Policy, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L18)
 
 Decode one bridge movement policy after validating its enum range.
 
@@ -1143,7 +1143,7 @@ Decode one bridge movement policy after validating its enum range.
 constraint_target :: proc(state: ^core.Euclid_General_State, packed: u64) -> (: shapemodel.Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L11)
 
 Resolve one packed direct constraint target against the canonical world.
 
@@ -1155,7 +1155,7 @@ Resolve one packed direct constraint target against the canonical world.
 create_angle_constraint :: proc(state: ^core.Euclid_General_State, kind: shapemodel.Shape_Constraint_Kind, input: Bridge_Angle_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L121)
 
 Validate and append one direct-target angle constraint.
 
@@ -1167,7 +1167,7 @@ Validate and append one direct-target angle constraint.
 create_center_pivot_constraint :: proc(state: ^core.Euclid_General_State, first, pivot, second: u64, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L146)
 
 Append one center-pivot constraint naming all three transforms directly.
 
@@ -1179,7 +1179,7 @@ Append one center-pivot constraint naming all three transforms directly.
 create_distance_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Distance_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L81)
 
 Append one distance constraint naming both endpoint transforms directly.
 
@@ -1191,7 +1191,7 @@ Append one distance constraint naming both endpoint transforms directly.
 create_floor_constraint :: proc(state: ^core.Euclid_General_State, point: u64, height, bounce: f32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L28)
 
 Append one floor constraint naming its transform directly.
 
@@ -1203,7 +1203,7 @@ Append one floor constraint naming its transform directly.
 create_max_angle_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Angle_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L105)
 
 Append one maximum-angle constraint naming all three transforms directly.
 
@@ -1215,7 +1215,7 @@ Append one maximum-angle constraint naming all three transforms directly.
 create_min_angle_constraint :: proc(state: ^core.Euclid_General_State, input: Bridge_Angle_Constraint_Input) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L113)
 
 Append one minimum-angle constraint naming all three transforms directly.
 
@@ -1227,7 +1227,7 @@ Append one minimum-angle constraint naming all three transforms directly.
 create_snap_point_constraint :: proc(state: ^core.Euclid_General_State, point: u64, position: Vector3, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L64)
 
 Append one snap-point constraint naming its transform directly.
 
@@ -1239,7 +1239,7 @@ Append one snap-point constraint naming its transform directly.
 create_snap_to_floor_constraint :: proc(state: ^core.Euclid_General_State, point: u64, height, allowance: f32, enabled: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L46)
 
 Append one snap-to-floor constraint naming its transform directly.
 
@@ -1251,7 +1251,7 @@ Append one snap-to-floor constraint naming its transform directly.
 emit_label_departure_material :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, tint: color.Color_RGBA8, font_size: f32, opacity: f32 = 1) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1296)
 
 Prepare and emit copied coverage points for one visible shaped label.
 Partial opacity uniformly thins the copied samples to the visible fraction.
@@ -1264,7 +1264,7 @@ Partial opacity uniformly thins the copied samples to the visible fraction.
 emit_shape_world_clear_departures :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1434)
 
 Emit one bulk clear from last-presented geometry and freshly copied label ink.
 Returns true when the clear visibly disturbed the board, either by kicking live
@@ -1278,7 +1278,7 @@ surface dust or by emitting departure material from formed shapes.
 emit_trailing_particle :: proc(state: ^core.Euclid_General_State, pos: Vector3, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L961)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L961)
 
 Emit trailing particles at a position using bridge color data.
 
@@ -1295,7 +1295,7 @@ Parameters:
 end_scene_command_batch :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L308)
 
 Detach the worker batch after callback capture without mutating canonical scene state.
 
@@ -1307,7 +1307,7 @@ Detach the worker batch after callback capture without mutating canonical scene 
 formation_target_kind :: proc(kind: bridgemodel.Animation_Reveal_Kind) -> particles.Formation_Target_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L219)
 
 Map one bridge reveal kind to its native population kind.
 
@@ -1319,7 +1319,7 @@ Map one bridge reveal kind to its native population kind.
 get_compass_joint1_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L628)
 
 Read compass joint1 position.
 
@@ -1337,7 +1337,7 @@ Returns:
 get_compass_joint2_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L678)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L678)
 
 Read compass joint2 position.
 
@@ -1355,7 +1355,7 @@ Returns:
 get_pen_joint1_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L485)
 
 Read pen joint1 position.
 
@@ -1373,7 +1373,7 @@ Returns:
 get_pen_joint2_position :: proc(state: ^core.Euclid_General_State) -> Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L530)
 
 Read pen joint2 position.
 
@@ -1391,7 +1391,7 @@ Returns:
 get_total_constraint_error_bridge :: proc(state: ^core.Euclid_General_State) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L166)
 
 Return aggregate error across the canonical direct-target constraint store.
 
@@ -1403,7 +1403,7 @@ Return aggregate error across the canonical direct-target constraint store.
 hide_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L553)
 
 Disable drawing for the compass host point.
 
@@ -1418,7 +1418,7 @@ Parameters:
 hide_cycloid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L89)
 
 Disable drawing for the process-global literal-line Cycloid guide.
 
@@ -1430,7 +1430,7 @@ Disable drawing for the process-global literal-line Cycloid guide.
 hide_hyperbola_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L825)
 
 Hide the permanent hyperbola instrument without emitting construction dust.
 
@@ -1442,7 +1442,7 @@ Hide the permanent hyperbola instrument without emitting construction dust.
 hide_parabola_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L696)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L696)
 
 Hide the permanent parabola instrument without emitting construction dust.
 
@@ -1454,7 +1454,7 @@ Hide the permanent parabola instrument without emitting construction dust.
 hide_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L415)
 
 Disable drawing for the pen host point.
 
@@ -1469,7 +1469,7 @@ Parameters:
 hide_trochoid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L219)
 
 Disable drawing for the process-global two-ring trochoid guide.
 
@@ -1481,7 +1481,7 @@ Disable drawing for the process-global two-ring trochoid guide.
 lock_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L594)
 
 Move compass joint1, optionally emit sweep dust, and enable its lock constraint.
 
@@ -1498,7 +1498,7 @@ Parameters:
 lock_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L644)
 
 Move compass joint2, optionally emit sweep dust, and enable its lock constraint.
 
@@ -1515,7 +1515,7 @@ Parameters:
 lock_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L454)
 
 Move pen joint1 and enable its lock constraint at the same position.
 
@@ -1531,7 +1531,7 @@ Parameters:
 lock_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L499)
 
 Move pen joint2 and enable its lock constraint at the same position.
 
@@ -1547,7 +1547,7 @@ Parameters:
 make_solve_result :: proc(status, iterations: i32, initial_error, final_error: f32, converged: u8) -> Bridge_Solve_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L218)
 
 Build one bridge-safe solver outcome.
 
@@ -1559,7 +1559,7 @@ Build one bridge-safe solver outcome.
 move_compass_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L615)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L615)
 
 Move compass joint1 and optionally emit sweep dust.
 
@@ -1576,7 +1576,7 @@ Parameters:
 move_compass_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L665)
 
 Move compass joint2 and optionally emit sweep dust.
 
@@ -1593,7 +1593,7 @@ Parameters:
 move_pen_joint1 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L473)
 
 Move pen joint1 without changing lock constraint state.
 
@@ -1609,7 +1609,7 @@ Parameters:
 move_pen_joint2 :: proc(state: ^core.Euclid_General_State, pos: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L518)
 
 Move pen joint2 without changing lock constraint state.
 
@@ -1625,7 +1625,7 @@ Parameters:
 native_conic_command :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) -> Scene_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_conic_commands.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_conic_commands.odin#L8)
 
 Translate compact conic outputs into existing owner-controlled scene commands.
 
@@ -1637,7 +1637,7 @@ Translate compact conic outputs into existing owner-controlled scene commands.
 native_conic_output_valid :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_conic_commands.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_conic_commands.odin#L46)
 
 Validate the full pose before any apparatus, contact or frontier can be mutated.
 
@@ -1649,7 +1649,7 @@ Validate the full pose before any apparatus, contact or frontier can be mutated.
 native_lifecycle_placement_allowed :: proc(state: ^core.Euclid_General_State, kind: modifier.Modifier_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_lifecycle_modifiers.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_lifecycle_modifiers.odin#L10)
 
 Admit setup only on the Julia owner while the existing lifecycle slot holds display.
 
@@ -1661,7 +1661,7 @@ Admit setup only on the Julia owner while the existing lifecycle slot holds disp
 native_modifier_arc_output_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L125)
 
 Require a canonical arc component for a native sweep output.
 
@@ -1673,7 +1673,7 @@ Require a canonical arc component for a native sweep output.
 native_modifier_color :: proc(packed: u32) -> Bridge_Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_modifiers.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_modifiers.odin#L9)
 
 Decode one little-endian RGBA packed native modifier value.
 
@@ -1685,7 +1685,7 @@ Decode one little-endian RGBA packed native modifier value.
 native_modifier_output_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L144)
 
 Validate every output in one native modifier evaluation.
 
@@ -1697,7 +1697,7 @@ Validate every output in one native modifier evaluation.
 native_modifier_style_output_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L98)
 
 Validate native point-style outputs against canonical render-style ownership.
 
@@ -1709,7 +1709,7 @@ Validate native point-style outputs against canonical render-style ownership.
 native_modifier_tool_contact_count :: proc(request: modifier.Modifier_Request) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L534)
 
 Count commands that can enqueue one compound tool-contact intent.
 
@@ -1721,7 +1721,7 @@ Count commands that can enqueue one compound tool-contact intent.
 native_modifier_tool_entity :: proc(state: ^core.Euclid_General_State, entity: u64) -> shapemodel.Shape_Entity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L59)
 
 Resolve native joint sentinels without confusing them with packed shape IDs.
 
@@ -1733,7 +1733,7 @@ Resolve native joint sentinels without confusing them with packed shape IDs.
 native_modifier_tool_host :: proc(state: ^core.Euclid_General_State, entity: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L76)
 
 Resolve the physical host for a native tool-style output.
 
@@ -1745,7 +1745,7 @@ Resolve the physical host for a native tool-style output.
 native_modifier_tool_output_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L85)
 
 Validate native tool movement against the resolved transform and snap owner.
 
@@ -1757,7 +1757,7 @@ Validate native tool movement against the resolved transform and snap owner.
 native_modifier_tool_style_output_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L111)
 
 Resolve tool-host sentinels before validating their render-style ownership.
 
@@ -1769,7 +1769,7 @@ Resolve tool-host sentinels before validating their render-style ownership.
 native_rolling_command :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) -> Scene_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L35)
 
 Resolve frontier and visibility outputs to existing owner-side commands.
 
@@ -1781,7 +1781,7 @@ Resolve frontier and visibility outputs to existing owner-side commands.
 native_rolling_guide_valid :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L8)
 
 Validate a complete guide sample without relying on obsolete pre-batch geometry.
 
@@ -1793,7 +1793,7 @@ Validate a complete guide sample without relying on obsolete pre-batch geometry.
 native_rolling_output_valid :: proc(state: ^core.Euclid_General_State, value: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_rolling_commands.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_rolling_commands.odin#L59)
 
 Validate all rolling targets before the enclosing scene batch mutates any state.
 
@@ -1805,7 +1805,7 @@ Validate all rolling targets before the enclosing scene batch mutates any state.
 native_sweep_reveal_command :: proc(evaluated: ^modifier.Modifier_Output) -> Scene_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L1017)
 
 Give native sweep effects the same descriptor used by captured Julia reveals.
 
@@ -1817,7 +1817,7 @@ Give native sweep effects the same descriptor used by captured Julia reveals.
 native_sweep_reveal_valid :: proc(state: ^core.Euclid_General_State, evaluated: ^modifier.Modifier_Output) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L137)
 
 Validate native reveal ownership with the captured Julia descriptor contract.
 
@@ -1829,7 +1829,7 @@ Validate native reveal ownership with the captured Julia descriptor contract.
 prospective_native_orientation :: proc(request: modifier.Modifier_Request, packed: u64, initial: quaternion128) -> (: quaternion128, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L176)
 
 Include native plane rotation in the same proposed state as defining-point motion.
 
@@ -1841,7 +1841,7 @@ Include native plane rotation in the same proposed state as defining-point motio
 prospective_native_position :: proc(request: modifier.Modifier_Request, packed: u64, initial: geometry.Vector3) -> (: geometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L154)
 
 Include native defining-point samples in whole-batch final-plane validation.
 
@@ -1853,7 +1853,7 @@ Include native defining-point samples in whole-batch final-plane validation.
 prospective_shape_metric_valid :: proc(world: ^shapemodel.Shape_World, commands: []Scene_Command, entity: shapemodel.Shape_Entity, definition: shapemodel.Shape_Geometry, length: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L264)
 
 Preserve circle intersections and no-slip travel using prospective scalar geometry.
 
@@ -1865,7 +1865,7 @@ Preserve circle intersections and no-slip travel using prospective scalar geomet
 prospective_shape_orientation :: proc(commands: []Scene_Command, entity: shapemodel.Shape_Entity, initial: quaternion128) -> (: quaternion128, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L133)
 
 Resolve the last prospective plane normal from the same transactional batch.
 
@@ -1877,7 +1877,7 @@ Resolve the last prospective plane normal from the same transactional batch.
 prospective_shape_plane_valid :: proc(world: ^shapemodel.Shape_World, commands: []Scene_Command, entity: shapemodel.Shape_Entity, definition: shapemodel.Shape_Geometry, q: quaternion128) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L224)
 
 Validate a final endpoint-defined analytic plane and its intrinsic metric bounds.
 
@@ -1889,7 +1889,7 @@ Validate a final endpoint-defined analytic plane and its intrinsic metric bounds
 prospective_shape_position :: proc(world: ^shapemodel.Shape_World, commands: []Scene_Command, entity: shapemodel.Shape_Entity) -> (: geometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L107)
 
 Resolve the last prospective position without partially applying a coordinated edit.
 
@@ -1901,7 +1901,7 @@ Resolve the last prospective position without partially applying a coordinated e
 queue_compass_filled_dust_contact :: proc(state: ^core.Euclid_General_State, previous_first, previous_second, current_first, current_second: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin#L64)
 
 Queue one compound filled-compass sweep when both legs lie on the floor.
 
@@ -1913,7 +1913,7 @@ Queue one compound filled-compass sweep when both legs lie on the floor.
 queue_revealed_label_dust_contact :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, font_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin#L38)
 
 Queue one text-width contact when a floor label becomes visible.
 
@@ -1925,7 +1925,7 @@ Queue one text-width contact when a floor label becomes visible.
 queue_tool_dust_contact :: proc(state: ^core.Euclid_General_State, endpoint: Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin#L23)
 
 Queue one tool endpoint at the floor boundary.
 
@@ -1937,7 +1937,7 @@ Queue one tool endpoint at the floor boundary.
 record_conic_creation_evidence :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_evidence.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_evidence.odin#L54)
 
 Record synchronous conic construction on the Julia owner's existing lifecycle ring.
 
@@ -1949,7 +1949,7 @@ Record synchronous conic construction on the Julia owner's existing lifecycle ri
 record_native_conic_command :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command, lifecycle: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/native_conic_commands.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/native_conic_commands.odin#L80)
 
 Route evidence to the executing owner rather than writing another producer's ring.
 
@@ -1961,7 +1961,7 @@ Route evidence to the executing owner rather than writing another producer's rin
 record_scene_batch_evidence :: proc(state: ^core.Euclid_General_State, kind: evidence_trace.Kind, failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_evidence.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_evidence.odin#L10)
 
 Record one scene-batch outcome using the current animation tick identity.
 
@@ -1973,7 +1973,7 @@ Record one scene-batch outcome using the current animation tick identity.
 record_scene_command_evidence :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_evidence.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_evidence.odin#L70)
 
 Record one committed scene command using compact kind-specific payload fields.
 
@@ -1985,7 +1985,7 @@ Record one committed scene command using compact kind-specific payload fields.
 scene_active_conic_sequence_initial_sample_matches :: proc(batch: ^Scene_Command_Batch, marker_index: int, initial: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L704)
 
 Match the activation-time descend sample expanded from one conic sequence.
 
@@ -1997,7 +1997,7 @@ Match the activation-time descend sample expanded from one conic sequence.
 scene_active_operation_claim_matches :: proc(claims: []operations.Active_Operation_Claim, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L856)
 
 Compare one nonzero entity against a bounded operation claim set.
 
@@ -2009,7 +2009,7 @@ Compare one nonzero entity against a bounded operation claim set.
 scene_active_operation_claim_matches_modifier :: proc(state: ^core.Euclid_General_State, claims: []operations.Active_Operation_Claim, request: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L809)
 
 Resolve tool sentinels before comparing same-batch writes with physical-joint claims.
 
@@ -2021,7 +2021,7 @@ Resolve tool sentinels before comparing same-batch writes with physical-joint cl
 scene_active_operation_claims_conflict_with_later_commands :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch, marker_index: int, submission: operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L781)
 
 Reject later writers that would race an operation admitted earlier in this batch.
 
@@ -2033,7 +2033,7 @@ Reject later writers that would race an operation admitted earlier in this batch
 scene_active_operation_initial_samples_match :: proc(batch: ^Scene_Command_Batch, marker_index: int, submission: operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L656)
 
 Verify every activation-time group sample follows its marker in target order.
 
@@ -2045,7 +2045,7 @@ Verify every activation-time group sample follows its marker in target order.
 scene_active_operation_marker_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L754)
 
 Verify one ordered marker references a valid current-generation copied request.
 
@@ -2057,7 +2057,7 @@ Verify one ordered marker references a valid current-generation copied request.
 scene_active_operation_modifier_entities_claimed :: proc(claims: []operations.Active_Operation_Claim, request: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L847)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L847)
 
 Match the direct entities named by a modifier before resolving tool claims.
 
@@ -2069,7 +2069,7 @@ Match the direct entities named by a modifier before resolving tool claims.
 scene_active_operation_samples_match :: proc(batch: ^Scene_Command_Batch, marker_index: int, requests: []modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L687)
 
 Match every ordered sample against the commands immediately after its marker.
 
@@ -2081,7 +2081,7 @@ Match every ordered sample against the commands immediately after its marker.
 scene_active_operation_submission_prior_claims_clear :: proc(batch: ^Scene_Command_Batch, command_index: int, submission: operations.Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L730)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L730)
 
 Reject claims already reserved by an earlier operation in this batch.
 
@@ -2093,7 +2093,7 @@ Reject claims already reserved by an earlier operation in this batch.
 scene_active_operation_submission_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch, command_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L635)
 
 Validate one marker, its time-zero sample, and all same-batch claim conflicts.
 
@@ -2105,7 +2105,7 @@ Validate one marker, its time-zero sample, and all same-batch claim conflicts.
 scene_active_rolling_sequence_initial_sample_matches :: proc(batch: ^Scene_Command_Batch, marker_index: int, initial: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L717)
 
 Match the activation-time descend sample expanded from one rolling sequence.
 
@@ -2117,7 +2117,7 @@ Match the activation-time descend sample expanded from one rolling sequence.
 scene_batch_admit_active_operations :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L402)
 
 Activate pre-reserved operations after their ordered time-zero samples commit.
 
@@ -2129,7 +2129,7 @@ Activate pre-reserved operations after their ordered time-zero samples commit.
 scene_batch_operation_runtime_generation :: proc(batch: ^Scene_Command_Batch) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L772)
 
 Give native operations an animation-scoped identity when no content runtime exists.
 
@@ -2141,7 +2141,7 @@ Give native operations an animation-scoped identity when no content runtime exis
 scene_batch_reject_active_operations :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L386)
 
 Preserve correlated rejection results while releasing staged reservations.
 
@@ -2153,7 +2153,7 @@ Preserve correlated rejection results while releasing staged reservations.
 scene_batch_reserve_active_operations :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L355)
 
 Reserve every captured operation before publishing any scene side effect.
 
@@ -2165,7 +2165,7 @@ Reserve every captured operation before publishing any scene side effect.
 scene_command_animation_reveal :: proc(command: ^Scene_Command) -> (: Scene_Command, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L1031)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L1031)
 
 Resolve a direct or native-expanded reveal for shared admission and FIFO supersession.
 
@@ -2177,7 +2177,7 @@ Resolve a direct or native-expanded reveal for shared admission and FIFO superse
 scene_command_batch_claims_clear :: proc(storage: ^operations.Active_Operation_Storage, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L885)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L885)
 
 Reject delayed Julia writes that overlap currently authoritative native claims.
 
@@ -2189,7 +2189,7 @@ Reject delayed Julia writes that overlap currently authoritative native claims.
 scene_command_batch_commands_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L595)
 
 Validate each ordered command, including markers and their first samples.
 
@@ -2201,7 +2201,7 @@ Validate each ordered command, including markers and their first samples.
 scene_command_batch_effect_progress :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> (: f64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L943)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L943)
 
 Resolve and preflight the display-owned endpoint without changing accepted time.
 
@@ -2213,7 +2213,7 @@ Resolve and preflight the display-owned endpoint without changing accepted time.
 scene_command_batch_has_drawing_activity :: proc(batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L266)
 
 Report whether one accepted batch represents grounded drawing activity.
 
@@ -2225,7 +2225,7 @@ Report whether one accepted batch represents grounded drawing activity.
 scene_command_batch_planes_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L197)
 
 Reject incompatible final rail/center geometry, not intermediate individual writes.
 
@@ -2237,7 +2237,7 @@ Reject incompatible final rail/center geometry, not intermediate individual writ
 scene_command_batch_postflight_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L618)
 
 Validate world-plane constraints and bounded side-effect capacity.
 
@@ -2249,7 +2249,7 @@ Validate world-plane constraints and bounded side-effect capacity.
 scene_command_batch_preflight_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L583)
 
 Validate transaction-wide state before checking individual commands.
 
@@ -2261,7 +2261,7 @@ Validate transaction-wide state before checking individual commands.
 scene_command_batch_producer_writes_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L871)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L871)
 
 Keep Julia value-store admission separate from shared scene-output validation.
 
@@ -2273,7 +2273,7 @@ Keep Julia value-store admission separate from shared scene-output validation.
 scene_command_batch_progress_valid :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L920)
 
 Validate the proposed accepted timeline against the owning animation service.
 
@@ -2285,7 +2285,7 @@ Validate the proposed accepted timeline against the owning animation service.
 scene_command_batch_reveals_fit :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L960)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L960)
 
 Preflight reveal-record capacity after endpoint completions and same-owner supersession.
 
@@ -2297,7 +2297,7 @@ Preflight reveal-record capacity after endpoint completions and same-owner super
 scene_command_batch_tool_contact_count :: proc(batch: ^Scene_Command_Batch) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L552)
 
 Count direct and native-expanded floor contacts before any owner mutation.
 
@@ -2309,7 +2309,7 @@ Count direct and native-expanded floor contacts before any owner mutation.
 scene_command_batch_wellformed :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L509)
 
 Report whether a batch is structurally usable before per-command validation.
 Rejects nil inputs, stale animation identity, truncated lists, and overflow.
@@ -2322,7 +2322,7 @@ Rejects nil inputs, stale animation identity, truncated lists, and overflow.
 scene_command_evidence :: proc(command: ^Scene_Command) -> (: evidence_trace.Kind, : evidence_trace.Event_Payload) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_evidence.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_evidence.odin#L31)
 
 Select compact typed evidence for one committed scene command.
 
@@ -2334,7 +2334,7 @@ Select compact typed evidence for one committed scene command.
 scene_command_has_drawing_activity :: proc(command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_application.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_application.odin#L279)
 
 Observe native-expanded trails through the same drawing-audio policy as direct ink.
 
@@ -2346,7 +2346,7 @@ Observe native-expanded trails through the same drawing-audio policy as direct i
 scene_find_live_reveal :: proc(formation: ^particles.Formation_State, descriptor: bridgemodel.Animation_Reveal_Descriptor, generation: u64, progress: f64) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L1051)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L1051)
 
 Locate one record that survives through this batch's accepted endpoint.
 
@@ -2358,7 +2358,7 @@ Locate one record that survives through this batch's accepted endpoint.
 scene_reveal_superseded_later :: proc(batch: ^Scene_Command_Batch, command_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L997)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L997)
 
 Find whether a later descriptor supersedes this reveal in callback order.
 
@@ -2370,7 +2370,7 @@ Find whether a later descriptor supersedes this reveal in callback order.
 set_compass_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L565)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L565)
 
 Set compass active marker index and active highlight color.
 
@@ -2387,7 +2387,7 @@ Parameters:
 set_cycloid_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Cycloid_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L134)
 
 Atomically configure the process-global Cycloid guide's scalar state.
 
@@ -2399,7 +2399,7 @@ Atomically configure the process-global Cycloid guide's scalar state.
 set_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, first, second: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L96)
 
 Atomically move both literal endpoints of the process-global Cycloid guide.
 
@@ -2411,7 +2411,7 @@ Atomically move both literal endpoints of the process-global Cycloid guide.
 set_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L179)
 
 Change only the process-global Cycloid guide's rolling parameter.
 
@@ -2423,7 +2423,7 @@ Change only the process-global Cycloid guide's rolling parameter.
 set_hyperbola_tool_active :: proc(state: ^core.Euclid_General_State, active: i32, color: Bridge_Color, branches: shapemodel.Hyperbola_Branches = .Both) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L919)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L919)
 
 Select hyperbola nib contacts without changing either carriage's movement.
 
@@ -2435,7 +2435,7 @@ Select hyperbola nib contacts without changing either carriage's movement.
 set_hyperbola_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Hyperbola_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L840)
 
 Configure the hyperbola instrument independently from its previous center.
 
@@ -2447,7 +2447,7 @@ Configure the hyperbola instrument independently from its previous center.
 set_hyperbola_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L886)
 
 Move the hyperbola instrument parameter along its configured finite domain.
 
@@ -2459,7 +2459,7 @@ Move the hyperbola instrument parameter along its configured finite domain.
 set_hyperbola_tool_position :: proc(state: ^core.Euclid_General_State, position: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L832)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L832)
 
 Move the permanent hyperbola instrument's center.
 
@@ -2471,7 +2471,7 @@ Move the permanent hyperbola instrument's center.
 set_parabola_tool_active :: proc(state: ^core.Euclid_General_State, active: i32, color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L787)
 
 Toggle the integrated parabola nib highlight using authored ink-color policy.
 
@@ -2483,7 +2483,7 @@ Toggle the integrated parabola nib highlight using authored ink-color policy.
 set_parabola_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Parabola_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L711)
 
 Configure the parabola instrument without validating against its old position.
 
@@ -2495,7 +2495,7 @@ Configure the parabola instrument without validating against its old position.
 set_parabola_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L754)
 
 Move the parabola instrument parameter along its configured directed domain.
 
@@ -2507,7 +2507,7 @@ Move the parabola instrument parameter along its configured directed domain.
 set_parabola_tool_position :: proc(state: ^core.Euclid_General_State, position: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L703)
 
 Move the permanent parabola instrument's vertex while retaining its guide parameters.
 
@@ -2519,7 +2519,7 @@ Move the permanent parabola instrument's vertex while retaining its guide parame
 set_pen_active :: proc(state: ^core.Euclid_General_State, active_abi: i32, color: Bridge_Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L426)
 
 Set pen active marker index and active highlight color.
 
@@ -2536,7 +2536,7 @@ Parameters:
 set_tool_lock :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, position: Vector3, enabled, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L378)
 
 Enable or disable one canonical tool joint's direct snap constraint.
 
@@ -2548,7 +2548,7 @@ Enable or disable one canonical tool joint's direct snap constraint.
 set_tool_position :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, position: Vector3, sweep: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L340)
 
 Move one canonical tool joint and emit owner-side floor contact effects.
 
@@ -2560,7 +2560,7 @@ Move one canonical tool joint and emit owner-side floor contact effects.
 set_trochoid_tool_geometry :: proc(state: ^core.Euclid_General_State, geometry: shapemodel.Bridge_Trochoid_Tool_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L245)
 
 Atomically configure the process-global guide's complete analytic state.
 
@@ -2572,7 +2572,7 @@ Atomically configure the process-global guide's complete analytic state.
 set_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L283)
 
 Change only the process-global guide's rolling parameter.
 
@@ -2584,7 +2584,7 @@ Change only the process-global guide's rolling parameter.
 set_trochoid_tool_position :: proc(state: ^core.Euclid_General_State, position: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L226)
 
 Move the process-global guide's fixed center and constant elevation.
 
@@ -2596,7 +2596,7 @@ Move the process-global guide's fixed center and constant elevation.
 shape_create_arc :: proc(state: ^core.Euclid_General_State, center: Vector3, arc: shapemodel.Bridge_Arc_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Arc_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L206)
 
 Create one outlined arc and return its packed host identity.
 
@@ -2608,7 +2608,7 @@ Create one outlined arc and return its packed host identity.
 shape_create_circle_region :: proc(state: ^core.Euclid_General_State, first_center, second_center: Vector3, geometry: shapemodel.Bridge_Circle_Region_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Circle_Region_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L246)
 
 Create one two-circle filled region and return its direct packed identities.
 
@@ -2620,7 +2620,7 @@ Create one two-circle filled region and return its direct packed identities.
 shape_create_cycloid :: proc(state: ^core.Euclid_General_State, first, second: Vector3, geometry: shapemodel.Bridge_Cycloid_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Cycloid_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L381)
 
 Create one literal-line cycloid and return its host and endpoint identities.
 
@@ -2632,7 +2632,7 @@ Create one literal-line cycloid and return its host and endpoint identities.
 shape_create_filled_arc :: proc(state: ^core.Euclid_General_State, center: Vector3, arc: shapemodel.Bridge_Arc_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Arc_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L226)
 
 Create one filled arc and return its packed host identity.
 
@@ -2644,7 +2644,7 @@ Create one filled arc and return its packed host identity.
 shape_create_hyperbola :: proc(state: ^core.Euclid_General_State, position: Vector3, geometry: shapemodel.Bridge_Hyperbola_Geometry, style: Bridge_Shape_Style, branches: shapemodel.Hyperbola_Branches = .Both) -> Bridge_Shape_Hyperbola_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L434)
 
 Create one analytic hyperbola host owning both branches.
 
@@ -2656,7 +2656,7 @@ Create one analytic hyperbola host owning both branches.
 shape_create_label :: proc(state: ^core.Euclid_General_State, source: cstring, mime: i32, input: Bridge_Positioned_Shape_Input) -> Bridge_Shape_Entity_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L166)
 
 Create one null-terminated UTF-8 plain-text label with transactional source copying.
 
@@ -2668,7 +2668,7 @@ Create one null-terminated UTF-8 plain-text label with transactional source copy
 shape_create_line :: proc(state: ^core.Euclid_General_State, first, second: Vector3, style: Bridge_Shape_Style) -> Bridge_Shape_Line_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L190)
 
 Create one line with direct packed endpoint handles.
 
@@ -2680,7 +2680,7 @@ Create one line with direct packed endpoint handles.
 shape_create_parabola :: proc(state: ^core.Euclid_General_State, position: Vector3, geometry: shapemodel.Bridge_Parabola_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Parabola_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L408)
 
 Create one analytic parabola with an exact frontier-aware native curve packet.
 
@@ -2692,7 +2692,7 @@ Create one analytic parabola with an exact frontier-aware native curve packet.
 shape_create_pentagon :: proc(state: ^core.Euclid_General_State, vertices: shapemodel.Bridge_Pentagon_Vertices, style: Bridge_Shape_Style) -> Bridge_Shape_Pentagon_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L499)
 
 Create one pentagon with direct packed ordered vertex handles.
 
@@ -2704,7 +2704,7 @@ Create one pentagon with direct packed ordered vertex handles.
 shape_create_point :: proc(state: ^core.Euclid_General_State, input: Bridge_Positioned_Shape_Input) -> Bridge_Shape_Entity_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L156)
 
 Create one standalone transform-backed point in the canonical world.
 
@@ -2716,7 +2716,7 @@ Create one standalone transform-backed point in the canonical world.
 shape_create_square :: proc(state: ^core.Euclid_General_State, vertices: shapemodel.Bridge_Square_Vertices, style: Bridge_Shape_Style) -> Bridge_Shape_Square_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L480)
 
 Create one square with direct packed ordered vertex handles.
 
@@ -2728,7 +2728,7 @@ Create one square with direct packed ordered vertex handles.
 shape_create_triangle :: proc(state: ^core.Euclid_General_State, vertices: [3]Vector3, style: Bridge_Shape_Style) -> Bridge_Shape_Triangle_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L463)
 
 Create one triangle with direct packed ordered vertex handles.
 
@@ -2740,7 +2740,7 @@ Create one triangle with direct packed ordered vertex handles.
 shape_create_trochoid :: proc(state: ^core.Euclid_General_State, center: Vector3, geometry: shapemodel.Bridge_Trochoid_Geometry, style: Bridge_Shape_Style) -> Bridge_Shape_Trochoid_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L354)
 
 Create one outlined trochoid and return its packed host identity.
 
@@ -2752,7 +2752,7 @@ Create one outlined trochoid and return its packed host identity.
 shape_emit_hide_departure :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity, style: shapemodel.Shape_Render_Style, kick_dust: bool, opacity: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1145)
 
 Emit one owner's captured material before its render visibility is cleared.
 Opacity is the pre-cancel formation fraction; an unformed owner emits nothing.
@@ -2765,7 +2765,7 @@ Opacity is the pre-cancel formation fraction; an unformed owner emits nothing.
 shape_get_arc :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Arc_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L584)
 
 Return one resolved arc host's complete mutable geometry.
 
@@ -2777,7 +2777,7 @@ Return one resolved arc host's complete mutable geometry.
 shape_get_cycloid :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Cycloid_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L653)
 
 Return one resolved cycloid host's endpoint positions and scalar geometry.
 
@@ -2789,7 +2789,7 @@ Return one resolved cycloid host's endpoint positions and scalar geometry.
 shape_get_hyperbola :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Hyperbola_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L710)
 
 Return one resolved hyperbola's common analytic description.
 
@@ -2801,7 +2801,7 @@ Return one resolved hyperbola's common analytic description.
 shape_get_orientation :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Orientation_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L19)
 
 Query canonical plane orientation only through the active immutable query source.
 
@@ -2813,7 +2813,7 @@ Query canonical plane orientation only through the active immutable query source
 shape_get_parabola :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Parabola_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L681)
 
 Return one resolved parabola's complete analytic description.
 
@@ -2825,7 +2825,7 @@ Return one resolved parabola's complete analytic description.
 shape_get_trochoid :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_Trochoid_Query_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L615)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L615)
 
 Return one resolved trochoid host's complete mutable geometry.
 
@@ -2837,7 +2837,7 @@ Return one resolved trochoid host's complete mutable geometry.
 shape_get_view :: proc(state: ^core.Euclid_General_State, packed: u64) -> Bridge_Shape_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L561)
 
 Resolve one packed entity into pointer-free component projections.
 
@@ -2849,7 +2849,7 @@ Resolve one packed entity into pointer-free component projections.
 shape_orientation_is_valid :: proc(q: quaternion128) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L253)
 
 Reject nonfinite or nonunit ABI values before publishing canonical plane state.
 
@@ -2861,7 +2861,7 @@ Reject nonfinite or nonunit ABI values before publishing canonical plane state.
 shape_plane_edits_valid :: proc(world: ^shapemodel.Shape_World, commands: []Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L204)
 
 Check final analytic dependencies for direct edits and complete scene transactions.
 
@@ -2873,7 +2873,7 @@ Check final analytic dependencies for direct edits and complete scene transactio
 shape_reveal_label :: proc(state: ^core.Euclid_General_State, packed: u64, duration: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1185)
 
 Capture one authored label reveal for validation at the animation commit boundary.
 
@@ -2885,7 +2885,7 @@ Capture one authored label reveal for validation at the animation commit boundar
 shape_reveal_region :: proc(state: ^core.Euclid_General_State, packed: u64, duration: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1213)
 
 Capture one authored filled-region reveal for transactional display validation.
 
@@ -2897,7 +2897,7 @@ Capture one authored filled-region reveal for transactional display validation.
 shape_reveal_sweep :: proc(state: ^core.Euclid_General_State, packed: u64, duration: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1241)
 
 Capture one authored compass-sector reveal that forms behind the swinging leg.
 
@@ -2909,7 +2909,7 @@ Capture one authored compass-sector reveal that forms behind the swinging leg.
 shape_set_active_color :: proc(state: ^core.Euclid_General_State, packed: u64, color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1465)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1465)
 
 Set one live render style's optional active color by packed entity identity.
 
@@ -2921,7 +2921,7 @@ Set one live render style's optional active color by packed entity identity.
 shape_set_active_feature :: proc(state: ^core.Euclid_General_State, packed: u64, active_feature: u16) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1521)
 
 Set one live optional active feature by packed entity identity.
 
@@ -2933,7 +2933,7 @@ Set one live optional active feature by packed entity identity.
 shape_set_arc :: proc(state: ^core.Euclid_General_State, packed: u64, arc: shapemodel.Bridge_Arc_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L909)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L909)
 
 Set one live arc's complete mutable geometry by packed host identity.
 
@@ -2945,7 +2945,7 @@ Set one live arc's complete mutable geometry by packed host identity.
 shape_set_brush_size :: proc(state: ^core.Euclid_General_State, packed: u64, brush_size: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1492)
 
 Set one live render style's brush size by packed entity identity.
 
@@ -2957,7 +2957,7 @@ Set one live render style's brush size by packed entity identity.
 shape_set_color :: proc(state: ^core.Euclid_General_State, packed: u64, color: Bridge_Color) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1269)
 
 Set one live render style's color by packed entity identity.
 
@@ -2969,7 +2969,7 @@ Set one live render style's color by packed entity identity.
 shape_set_cycloid :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Cycloid_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1037)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1037)
 
 Validate scalar edits against the live rail or the captured transaction's final rail.
 
@@ -2981,7 +2981,7 @@ Validate scalar edits against the live rail or the captured transaction's final 
 shape_set_cycloid_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, frontier: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1076)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1076)
 
 Set one live cycloid's reveal frontier without changing its complete domain.
 
@@ -2993,7 +2993,7 @@ Set one live cycloid's reveal frontier without changing its complete domain.
 shape_set_hyperbola :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Hyperbola_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L804)
 
 Set one complete hyperbola while preserving prior interpolation values.
 
@@ -3005,7 +3005,7 @@ Set one complete hyperbola while preserving prior interpolation values.
 shape_set_hyperbola_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L841)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L841)
 
 Advance selected hyperbola ink without replacing the common directed domain.
 
@@ -3017,7 +3017,7 @@ Advance selected hyperbola ink without replacing the common directed domain.
 shape_set_orientation :: proc(state: ^core.Euclid_General_State, packed: u64, components: [4]f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L38)
 
 Capture a complete plane rotation; positional changes share its scene transaction.
 
@@ -3029,7 +3029,7 @@ Capture a complete plane rotation; positional changes share its scene transactio
 shape_set_parabola :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Parabola_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L740)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L740)
 
 Set one complete parabola while preserving its prior interpolation sample.
 
@@ -3041,7 +3041,7 @@ Set one complete parabola while preserving its prior interpolation sample.
 shape_set_parabola_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, parameter: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L775)
 
 Change one parabola's reveal frontier without replacing its directed domain.
 
@@ -3053,7 +3053,7 @@ Change one parabola's reveal frontier without replacing its directed domain.
 shape_set_position :: proc(state: ^core.Euclid_General_State, packed: u64, position: Vector3) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L870)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L870)
 
 Set one live transform position by packed entity identity.
 
@@ -3065,7 +3065,7 @@ Set one live transform position by packed entity identity.
 shape_set_trochoid :: proc(state: ^core.Euclid_General_State, packed: u64, geometry: shapemodel.Bridge_Trochoid_Geometry) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L958)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L958)
 
 Set one live trochoid's complete mutable description.
 
@@ -3077,7 +3077,7 @@ Set one live trochoid's complete mutable description.
 shape_set_trochoid_frontier :: proc(state: ^core.Euclid_General_State, packed: u64, frontier: f32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L995)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L995)
 
 Set one live trochoid's reveal frontier without changing its complete domain.
 
@@ -3089,7 +3089,7 @@ Set one live trochoid's reveal frontier without changing its complete domain.
 shape_set_visible :: proc(state: ^core.Euclid_General_State, packed: u64, visible: u8) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1168)
 
 Set one live render style's visibility by packed entity identity.
 
@@ -3101,7 +3101,7 @@ Set one live render style's visibility by packed entity identity.
 shape_set_visible_local :: proc(state: ^core.Euclid_General_State, packed: u64, visible: u8, kick_dust: bool) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L1107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L1107)
 
 Apply one visibility transition and report whether it emitted hide dust.
 
@@ -3113,7 +3113,7 @@ Apply one visibility transition and report whether it emitted hide dust.
 shape_view_project_presentation :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity, view: ^Bridge_Shape_View) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L518)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L518)
 
 Project one entity's transform and render style into a bridge view.
 
@@ -3125,7 +3125,7 @@ Project one entity's transform and render style into a bridge view.
 shape_view_project_semantics :: proc(source: ^Bridge_Shape_Query_Source, entity: shapemodel.Shape_Entity, view: ^Bridge_Shape_View) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L543)
 
 Project one entity's semantic components into a bridge view.
 
@@ -3137,7 +3137,7 @@ Project one entity's semantic components into a bridge view.
 show_compass :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L543)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L543)
 
 Enable drawing for the compass host point.
 
@@ -3152,7 +3152,7 @@ Parameters:
 show_cycloid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L82)
 
 Enable drawing for the process-global literal-line Cycloid guide.
 
@@ -3164,7 +3164,7 @@ Enable drawing for the process-global literal-line Cycloid guide.
 show_hyperbola_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L818)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L818)
 
 Show the permanent hyperbola instrument without treating it as curve ink.
 
@@ -3176,7 +3176,7 @@ Show the permanent hyperbola instrument without treating it as curve ink.
 show_parabola_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L689)
 
 Show the permanent parabola instrument without treating it as curve ink.
 
@@ -3188,7 +3188,7 @@ Show the permanent parabola instrument without treating it as curve ink.
 show_pen :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L406)
 
 Enable drawing for the pen host point.
 
@@ -3203,7 +3203,7 @@ Parameters:
 show_trochoid_tool :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L212)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L212)
 
 Enable drawing for the process-global two-ring trochoid guide.
 
@@ -3215,7 +3215,7 @@ Enable drawing for the process-global two-ring trochoid guide.
 solve_constraints_to_error :: proc(state: ^core.Euclid_General_State, allowable_error: f32, max_iterations: i32) -> Bridge_Solve_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-constraints.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-constraints.odin#L185)
 
 Solve canonical direct-target constraints within one bounded iteration budget.
 
@@ -3227,7 +3227,7 @@ Solve canonical direct-target constraints within one bounded iteration budget.
 to_u8 :: proc(value: bool) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin#L15)
 
 Convert a boolean value to its C ABI u8 representation.
 
@@ -3239,7 +3239,7 @@ Convert a boolean value to its C ABI u8 representation.
 tool_dust_contact_on_floor :: proc(position: Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene.odin#L10)
 
 Report whether one tool endpoint participates in floor dust contact.
 
@@ -3251,7 +3251,7 @@ Report whether one tool endpoint participates in floor dust contact.
 tool_lock_constraint :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity) -> (: ^shapemodel.Shape_Constraint, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L312)
 
 Resolve the direct snap constraint owned by one canonical tool joint.
 
@@ -3263,7 +3263,7 @@ Resolve the direct snap constraint owned by one canonical tool joint.
 tool_position :: proc(state: ^core.Euclid_General_State, entity: shapemodel.Shape_Entity) -> (: Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L17)
 
 Resolve one tool transform from the active immutable snapshot or canonical world.
 
@@ -3275,7 +3275,7 @@ Resolve one tool transform from the active immutable snapshot or canonical world
 unlock_compass_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L604)
 
 Disable the lock constraint for compass joint1.
 
@@ -3290,7 +3290,7 @@ Parameters:
 unlock_compass_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L654)
 
 Disable the lock constraint for compass joint2.
 
@@ -3305,7 +3305,7 @@ Parameters:
 unlock_pen_joint1 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L463)
 
 Disable the lock constraint for pen joint1.
 
@@ -3320,7 +3320,7 @@ Parameters:
 unlock_pen_joint2 :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L508)
 
 Disable the lock constraint for pen joint2.
 
@@ -3335,7 +3335,7 @@ Parameters:
 validate_command_animation_reveal :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L22)
 
 Validate one authored reveal descriptor against its generation-qualified target.
 
@@ -3347,7 +3347,7 @@ Validate one authored reveal descriptor against its generation-qualified target.
 validate_command_cycloid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L355)
 
 Validate one complete permanent Cycloid-guide scalar mutation.
 
@@ -3359,7 +3359,7 @@ Validate one complete permanent Cycloid-guide scalar mutation.
 validate_command_cycloid_tool_line :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L342)
 
 Validate one atomic permanent-guide endpoint update against current scalar state.
 
@@ -3371,7 +3371,7 @@ Validate one atomic permanent-guide endpoint update against current scalar state
 validate_command_cycloid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L371)
 
 Validate one permanent Cycloid-guide rolling parameter update.
 
@@ -3383,7 +3383,7 @@ Validate one permanent Cycloid-guide rolling parameter update.
 validate_command_hyperbola_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L453)
 
 Validate complete hyperbola tool geometry independently from its position.
 
@@ -3395,7 +3395,7 @@ Validate complete hyperbola tool geometry independently from its position.
 validate_command_hyperbola_tool_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L473)
 
 Validate the contact-highlight mutation for the permanent hyperbola tool.
 
@@ -3407,7 +3407,7 @@ Validate the contact-highlight mutation for the permanent hyperbola tool.
 validate_command_hyperbola_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L463)
 
 Validate a hyperbola tool pose parameter against its configured finite domain.
 
@@ -3419,7 +3419,7 @@ Validate a hyperbola tool pose parameter against its configured finite domain.
 validate_command_noop :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L502)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L502)
 
 Validate a command with no state dependency (always valid).
 
@@ -3431,7 +3431,7 @@ Validate a command with no state dependency (always valid).
 validate_command_parabola_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L425)
 
 Validate complete parabola tool geometry independently from its current position.
 
@@ -3443,7 +3443,7 @@ Validate complete parabola tool geometry independently from its current position
 validate_command_parabola_tool_active :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L445)
 
 Validate the contact-highlight mutation for the permanent parabola tool.
 
@@ -3455,7 +3455,7 @@ Validate the contact-highlight mutation for the permanent parabola tool.
 validate_command_parabola_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L435)
 
 Validate a parabola tool pose parameter against its configured domain.
 
@@ -3467,7 +3467,7 @@ Validate a parabola tool pose parameter against its configured domain.
 validate_command_shape_active_feature :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L483)
 
 Validate one packed command target that requires an active-feature component.
 
@@ -3479,7 +3479,7 @@ Validate one packed command target that requires an active-feature component.
 validate_command_shape_arc :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L226)
 
 Validate one complete arc mutation against host membership and value rules.
 
@@ -3491,7 +3491,7 @@ Validate one complete arc mutation against host membership and value rules.
 validate_command_shape_cycloid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L317)
 
 Validate one complete Cycloid mutation against its immutable literal rail.
 
@@ -3503,7 +3503,7 @@ Validate one complete Cycloid mutation against its immutable literal rail.
 validate_command_shape_cycloid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L329)
 
 Validate one Cycloid reveal frontier against its directed domain.
 
@@ -3515,7 +3515,7 @@ Validate one Cycloid reveal frontier against its directed domain.
 validate_command_shape_entity :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> (: shapemodel.Shape_Entity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L15)
 
 Check a command point index against the initialized canonical point span.
 Resolve one packed command identity against the current canonical world.
@@ -3528,7 +3528,7 @@ Resolve one packed command identity against the current canonical world.
 validate_command_shape_hyperbola :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L404)
 
 Validate a complete update for an existing hyperbola host.
 
@@ -3540,7 +3540,7 @@ Validate a complete update for an existing hyperbola host.
 validate_command_shape_hyperbola_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L415)
 
 Validate a hyperbola frontier against the host's immutable directed domain.
 
@@ -3552,7 +3552,7 @@ Validate a hyperbola frontier against the host's immutable directed domain.
 validate_command_shape_orientation :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L76)
 
 Validate one orientation write without observing uncommitted positional writes.
 
@@ -3564,7 +3564,7 @@ Validate one orientation write without observing uncommitted positional writes.
 validate_command_shape_parabola :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L383)
 
 Validate a complete parabola update without mutating its canonical component.
 
@@ -3576,7 +3576,7 @@ Validate a complete parabola update without mutating its canonical component.
 validate_command_shape_parabola_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L394)
 
 Validate a parabola frontier against the host's immutable directed domain.
 
@@ -3588,7 +3588,7 @@ Validate a parabola frontier against the host's immutable directed domain.
 validate_command_shape_style :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L218)
 
 Validate one packed command target that requires a render-style component.
 
@@ -3600,7 +3600,7 @@ Validate one packed command target that requires a render-style component.
 validate_command_shape_transform :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L207)
 
 Validate one packed command target that requires a transform component.
 
@@ -3612,7 +3612,7 @@ Validate one packed command target that requires a transform component.
 validate_command_shape_trochoid :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L235)
 
 Validate one complete trochoid mutation against host membership and value rules.
 
@@ -3624,7 +3624,7 @@ Validate one complete trochoid mutation against host membership and value rules.
 validate_command_shape_trochoid_frontier :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L250)
 
 Validate one reveal frontier against the target's complete directed domain.
 
@@ -3636,7 +3636,7 @@ Validate one reveal frontier against the target's complete directed domain.
 validate_command_tool_lock :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L491)
 
 Validate one packed tool target whose direct snap constraint must exist.
 
@@ -3648,7 +3648,7 @@ Validate one packed tool target whose direct snap constraint must exist.
 validate_command_trochoid_tool :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L264)
 
 Validate complete guide configuration against singleton identity and visibility.
 
@@ -3660,7 +3660,7 @@ Validate complete guide configuration against singleton identity and visibility.
 validate_command_trochoid_tool_parameter :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L282)
 
 Validate one finite rolling-parameter update for the singleton guide.
 
@@ -3672,7 +3672,7 @@ Validate one finite rolling-parameter update for the singleton guide.
 validate_native_modifier_marker :: proc(state: ^core.Euclid_General_State, command: ^Scene_Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L183)
 
 Validate every native output against canonical shape/tool ownership.
 
@@ -3684,7 +3684,7 @@ Validate every native output against canonical shape/tool ownership.
 validate_scene_command_batch :: proc(state: ^core.Euclid_General_State, batch: ^Scene_Command_Batch) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_validation.odin#L572)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_validation.odin#L572)
 
 Validate a complete batch against current canonical state without mutation.
 Validation also rejects stale animation identity, truncated point lists, invalid tool
@@ -3700,7 +3700,7 @@ dependencies, and any prior capture overflow. Commit must remain all-or-nothing.
 Bridge_Angle_Constraint_Input :: struct {first: u64, pivot: u64, second: u64, limit: f32, movement: i32, enabled: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L34)
 
 Carry direct angle-constraint targets and policy as one ABI value.
 
@@ -3712,7 +3712,7 @@ Carry direct angle-constraint targets and policy as one ABI value.
 Bridge_Cycloid_Line :: struct {first: Vector3, second: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L38)
 
 Hold one resolved literal Cycloid line.
 
@@ -3724,7 +3724,7 @@ Hold one resolved literal Cycloid line.
 Bridge_Cycloid_Tool_Line :: struct {first: Vector3, second: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-tools.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-tools.odin#L11)
 
 Hold one resolved permanent Cycloid tool line.
 
@@ -3736,7 +3736,7 @@ Hold one resolved permanent Cycloid tool line.
 Bridge_Distance_Constraint_Input :: struct {first: u64, second: u64, length: f32, movement: i32, enabled: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L25)
 
 Carry direct distance-constraint targets and policy as one ABI value.
 
@@ -3748,7 +3748,7 @@ Carry direct distance-constraint targets and policy as one ABI value.
 Bridge_Positioned_Shape_Input :: struct {position: geometry.Vector3, style: Bridge_Shape_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L19)
 
 Carry one positioned shape's construction values within the ABI parameter budget.
 
@@ -3760,7 +3760,7 @@ Carry one positioned shape's construction values within the ABI parameter budget
 Bridge_Shape_Arc_Query_Result :: struct {status: i32, shape: u64, arc: shapemodel.Bridge_Arc_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L72)
 
 Return one arc host and its complete mutable geometry.
 
@@ -3772,7 +3772,7 @@ Return one arc host and its complete mutable geometry.
 Bridge_Shape_Arc_Result :: struct {status: i32, shape: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L58)
 
 Return one arc host identity.
 
@@ -3784,7 +3784,7 @@ Return one arc host identity.
 Bridge_Shape_Circle_Region_Result :: struct {status: i32, shape: u64, first_center: u64, second_center: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L64)
 
 Return one circle-region host and both direct center identities.
 
@@ -3796,7 +3796,7 @@ Return one circle-region host and both direct center identities.
 Bridge_Shape_Cycloid_Query_Result :: struct {status: i32, shape: u64, first: geometry.Vector3, second: geometry.Vector3, geometry: shapemodel.Bridge_Cycloid_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L100)
 
 Return one cycloid's endpoint positions and complete mutable geometry.
 
@@ -3808,7 +3808,7 @@ Return one cycloid's endpoint positions and complete mutable geometry.
 Bridge_Shape_Cycloid_Result :: struct {status: i32, shape: u64, first: u64, second: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L92)
 
 Return one cycloid host and both direct endpoint identities.
 
@@ -3820,7 +3820,7 @@ Return one cycloid host and both direct endpoint identities.
 Bridge_Shape_Entity_Result :: struct {status: i32, entity: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L44)
 
 Return one packed entity identity with an explicit operation status.
 
@@ -3832,7 +3832,7 @@ Return one packed entity identity with an explicit operation status.
 Bridge_Shape_Hyperbola_Query_Result :: struct {status: i32, shape: u64, geometry: shapemodel.Bridge_Hyperbola_Geometry, branches: shapemodel.Hyperbola_Branches}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L128)
 
 Return one complete hyperbola's common mutable geometry.
 
@@ -3844,7 +3844,7 @@ Return one complete hyperbola's common mutable geometry.
 Bridge_Shape_Hyperbola_Result :: struct {status: i32, shape: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L122)
 
 Return the single host of a complete hyperbola.
 
@@ -3856,7 +3856,7 @@ Return the single host of a complete hyperbola.
 Bridge_Shape_Line_Result :: struct {status: i32, shape: u64, first: u64, second: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L50)
 
 Return one line host and both direct endpoint identities.
 
@@ -3868,7 +3868,7 @@ Return one line host and both direct endpoint identities.
 Bridge_Shape_Orientation_Result :: struct {status: i32, orientation: [4]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/shape_orientation.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/shape_orientation.odin#L13)
 
 Return a pointer-free snapshot orientation with explicit status.
 
@@ -3880,7 +3880,7 @@ Return a pointer-free snapshot orientation with explicit status.
 Bridge_Shape_Parabola_Query_Result :: struct {status: i32, shape: u64, geometry: shapemodel.Bridge_Parabola_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L115)
 
 Return one parabola's complete mutable geometry.
 
@@ -3892,7 +3892,7 @@ Return one parabola's complete mutable geometry.
 Bridge_Shape_Parabola_Result :: struct {status: i32, shape: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L109)
 
 Return one parabola host and its complete mutable geometry.
 
@@ -3904,7 +3904,7 @@ Return one parabola host and its complete mutable geometry.
 Bridge_Shape_Pentagon_Result :: struct {status: i32, shape: u64, vertices: [5]u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L152)
 
 Return one pentagon host and its direct ordered vertex identities.
 
@@ -3916,7 +3916,7 @@ Return one pentagon host and its direct ordered vertex identities.
 Bridge_Shape_Query_Source :: struct {registry: ^shapemodel.Shape_Registry, transforms: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Transform), orientations: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Orientation), arcs: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Arc), trochoids: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Trochoid), cycloids: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Cycloid), cycloid_tools: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Cycloid_Tool), parabolas: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Parabola), hyperbolas: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Hyperbola), parabola_tools: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Parabola_Tool), hyperbola_tools: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Hyperbola_Tool), render_styles: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Render_Style), active_features: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Active_Feature), geometries: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Geometry), labels: ^shapemodel.Shape_Component_Set(shapemodel.Shape_Label), label_store: ^shapemodel.Shape_Label_Store}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/abi-shapes.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/abi-shapes.odin#L18)
 
 Group immutable component sources selected for one bridge query.
 
@@ -3928,7 +3928,7 @@ Group immutable component sources selected for one bridge query.
 Bridge_Shape_Square_Result :: struct {status: i32, shape: u64, vertices: [4]u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L145)
 
 Return one square host and its direct ordered vertex identities.
 
@@ -3940,7 +3940,7 @@ Return one square host and its direct ordered vertex identities.
 Bridge_Shape_Style :: struct {color: Bridge_Color, brush_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L13)
 
 Carry presentation values shared by shape construction exports.
 
@@ -3952,7 +3952,7 @@ Carry presentation values shared by shape construction exports.
 Bridge_Shape_Triangle_Result :: struct {status: i32, shape: u64, first: u64, second: u64, third: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L136)
 
 Return one triangle host and its direct ordered vertex identities.
 
@@ -3964,7 +3964,7 @@ Return one triangle host and its direct ordered vertex identities.
 Bridge_Shape_Trochoid_Query_Result :: struct {status: i32, shape: u64, geometry: shapemodel.Bridge_Trochoid_Geometry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L85)
 
 Return one trochoid host and its complete mutable geometry.
 
@@ -3976,7 +3976,7 @@ Return one trochoid host and its complete mutable geometry.
 Bridge_Shape_Trochoid_Result :: struct {status: i32, shape: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L79)
 
 Return one trochoid host identity.
 
@@ -3988,7 +3988,7 @@ Return one trochoid host identity.
 Bridge_Shape_View :: struct {status: i32, entity: u64, kind: i32, visible: u8, has_transform: u8, has_style: u8, has_active_feature: u8, position: geometry.Vector3, color: Bridge_Color, active_color: Bridge_Color, has_active_color: u8, brush_size: f32, active_feature: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L159)
 
 Return component projections for one resolved packed entity.
 
@@ -4000,7 +4000,7 @@ Return component projections for one resolved packed entity.
 Bridge_Solve_Result :: struct {status: i32, iterations: i32, initial_error: f32, final_error: f32, converged: u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/contract.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/contract.odin#L176)
 
 Return metadata from copying one immutable label source.
 
@@ -4012,6 +4012,6 @@ Return metadata from copying one immutable label source.
 Command_Cycloid_Line :: struct {first: Vector3, second: Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/bridge/scene/scene_commands.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin#L11)
 
 Hold one resolved canonical Cycloid line.

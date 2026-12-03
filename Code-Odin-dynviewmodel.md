@@ -2,12 +2,12 @@
 
 # Odin Package `dynviewmodel`
 
-Source: [`src/dynview/model`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model)
+Source: [`src/dynview/model`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model)
 
 ## Source Files
 
-- [`src/dynview/model/document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin)
-- [`src/dynview/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin)
+- [`src/dynview/model/document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin)
+- [`src/dynview/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/dynview/model`](https://github.com/derekshoneycutt/Euclid/blob/08a
 Dynview_Document_Alignment :: enum u8 {Left, Center, Right}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L521)
 
 Identify block alignment independently from physical placement.
 
@@ -31,7 +31,7 @@ Identify block alignment independently from physical placement.
 Dynview_Document_Block_Kind :: enum u8 {Paragraph, Display, List_Item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L479)
 
 Identify one font-independent block copied into a semantic snapshot.
 
@@ -43,7 +43,7 @@ Identify one font-independent block copied into a semantic snapshot.
 Dynview_Document_Container_Kind :: enum u8 {None, Quote, Quotation, Itemize, Enumerate, Description}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L486)
 
 Identify one resolved document container in snapshot-owned storage.
 
@@ -55,7 +55,7 @@ Identify one resolved document container in snapshot-owned storage.
 Dynview_Document_Display_Kind :: enum {Plain, Equation, Align, Gather, Multline}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L579)
 
 Identify the document-level policy for one technical display environment.
 
@@ -67,7 +67,7 @@ Identify the document-level policy for one technical display environment.
 Dynview_Document_Inline_Kind :: enum u8 {Text, Space, Math, Shape, Penalty, Forced_Break}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L504)
 
 Identify one semantic item copied into a document block.
 
@@ -79,7 +79,7 @@ Identify one semantic item copied into a document block.
 Dynview_Document_List_Kind :: enum u8 {None, Itemize, Enumerate, Description}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L496)
 
 Identify list formatting independently from surrounding quotation containers.
 
@@ -91,7 +91,7 @@ Identify list formatting independently from surrounding quotation containers.
 Dynview_Document_Selection_Separator :: enum u8 {None, Space, Line, Item, Block}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L763)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L763)
 
 Identify authored separation before one selectable document target.
 
@@ -103,7 +103,7 @@ Identify authored separation before one selectable document target.
 Dynview_Document_Shape_Kind :: enum u8 {None, Point, Line, Circle, Box, Angle, Semicircle, Perpendicular, Triangle, Pentagon}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L528)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L528)
 
 Identify supported inline Euclid shape semantics in snapshot storage.
 
@@ -115,7 +115,7 @@ Identify supported inline Euclid shape semantics in snapshot storage.
 Dynview_Document_Space_Kind :: enum u8 {Breakable, Nonbreaking, Controlled}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L514)
 
 Distinguish spacing behavior before physical measurement.
 
@@ -127,7 +127,7 @@ Distinguish spacing behavior before physical measurement.
 Dynview_Selection_Mode :: enum u8 {None, Semantic_Document, Atomic_Source, Wrapped_Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L789)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L789)
 
 Identify the visible presentation model owning one logical text selection.
 
@@ -141,7 +141,7 @@ Identify the visible presentation model owning one logical text selection.
 dynview_document_store_clear_generation :: proc(store: ^Dynview_Document_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L105)
 
 Clear generation identity before the owner retires shared allocations.
 
@@ -153,7 +153,7 @@ Clear generation identity before the owner retires shared allocations.
 dynview_document_store_destroy :: proc(store: ^Dynview_Document_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L132)
 
 Detach document-store state without changing shared animation memory.
 
@@ -165,7 +165,7 @@ Detach document-store state without changing shared animation memory.
 dynview_document_store_init :: proc(store: ^Dynview_Document_Store, memory: ^animation_model.Animation_Memory) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L89)
 
 Bind the document-store state to initialized shared animation memory.
 
@@ -177,7 +177,7 @@ Bind the document-store state to initialized shared animation memory.
 dynview_document_store_publish_generation :: proc(store: ^Dynview_Document_Store, memory: ^animation_model.Animation_Memory, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L119)
 
 Publish one owner-validated generation to the document-store state.
 
@@ -191,7 +191,7 @@ Publish one owner-validated generation to the document-store state.
 Dynview_Document :: struct {source_offset: int, source_count: int, text_offset: int, text_count: int, block_start: int, block_count: int, inline_start: int, inline_count: int, display_row_start: int, display_row_count: int, separated_body: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L564)
 
 Retain one contiguous semantic document inside snapshot-owned storage.
 
@@ -203,7 +203,7 @@ Retain one contiguous semantic document inside snapshot-owned storage.
 Dynview_Document_Block :: struct {kind: Dynview_Document_Block_Kind, inline_start: int, inline_count: int, source_offset: int, source_count: int, alignment: Dynview_Document_Alignment, no_indent: bool, container_kind: Dynview_Document_Container_Kind, container_depth: u8, left_margin_levels: u8, right_margin_levels: u8, list_kind: Dynview_Document_List_Kind, list_id: u16, item_ordinal: u16, item_first_block: bool, display_kind: Dynview_Document_Display_Kind, display_row_start: int, display_row_count: int, display_numbered: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L588)
 
 Retain one pointer-free semantic block with staging-relative child offsets.
 
@@ -215,7 +215,7 @@ Retain one pointer-free semantic block with staging-relative child offsets.
 Dynview_Document_Color :: struct {present: bool, value: Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L542)
 
 Retain one optional semantic color without parser-owned storage.
 
@@ -227,7 +227,7 @@ Retain one optional semantic color without parser-owned storage.
 Dynview_Document_Display_Row :: struct {source_offset: int, source_count: int, primary_program_id: int, secondary_program_id: int, alignment: Dynview_Document_Alignment, suppress_number: bool, number: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L611)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L611)
 
 Retain one pointer-free technical display row with resolved math program IDs.
 
@@ -239,7 +239,7 @@ Retain one pointer-free technical display row with resolved math program IDs.
 Dynview_Document_Entry :: struct {source_hash: u64, source_length: u32, grammar_revision: u32, semantic_profile: u32, parse_mode: u8, root_style: u8, parse_status: i32, blob: []u64, blob_byte_count: int, text_offset: int, text_count: int, ops_offset: int, op_count: int, programs_offset: int, program_count: int, tables_offset: int, table_count: int, blocks_offset: int, block_count: int, inlines_offset: int, inline_count: int, display_rows_offset: int, display_row_count: int, root_program: int, plain_text_offset: int, plain_text_length: int, error_offset: int, recoverable: bool, occupied: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L19)
 
 Retain one type-neutral immutable document index entry in shared core state.
 
@@ -251,7 +251,7 @@ Retain one type-neutral immutable document index entry in shared core state.
 Dynview_Document_Handle :: struct {generation: u64, index: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L13)
 
 Identify one owner-local immutable document within an animation generation.
 
@@ -263,7 +263,7 @@ Identify one owner-local immutable document within an animation generation.
 Dynview_Document_Inline :: struct {kind: Dynview_Document_Inline_Kind, source_offset: int, source_count: int, text_offset: int, text_count: int, font_flags: i32, color: Dynview_Document_Color, space_kind: Dynview_Document_Space_Kind, shape: Dynview_Document_Shape, root_style: Dynview_Math_Style_Level, math_program_id: int, penalty: i32, link_id: u16, link_target_offset: int, link_target_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L622)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L622)
 
 Retain one pointer-free inline item with staging-relative byte and program offsets.
 
@@ -275,7 +275,7 @@ Retain one pointer-free inline item with staging-relative byte and program offse
 Dynview_Document_Layout_Block :: struct {source_block_index: int, node_start: int, node_count: int, line_start: int, line_count: int, top: f32, bottom: f32, height: f32, spacing_before: f32, reserved_top: f32, reserved_bottom: f32, trailing_padding: f32, row_start: int, row_count: int, width: f32, content_origin: f32, content_width: f32, list_label_above: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L741)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L741)
 
 Retain one semantic block's contiguous measured line range.
 
@@ -287,7 +287,7 @@ Retain one semantic block's contiguous measured line range.
 Dynview_Document_Layout_Copy_Target :: struct {line_index: int, item_index: int, offset: int, count: int, x: f32, y: f32, width: f32, height: f32, link_id: u16, link_target_offset: int, link_target_count: int, canonical_text: bool, separator_before: Dynview_Document_Selection_Separator}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L772)
 
 Retain one source span's horizontal geometry in a measured semantic line.
 
@@ -299,7 +299,7 @@ Retain one source span's horizontal geometry in a measured semantic line.
 Dynview_Document_Layout_Item :: struct {box_kind: Dynview_Document_Box_Kind, inline_index: int, shaped_run_index: int, line_index: int, source_offset: int, source_count: int, text_offset: int, text_count: int, link_id: u16, link_target_offset: int, link_target_count: int, x: f32, top: f32, baseline: f32, width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L695)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L695)
 
 Retain one positioned semantic inline in pixel-native paragraph space.
 
@@ -311,7 +311,7 @@ Retain one positioned semantic inline in pixel-native paragraph space.
 Dynview_Document_Layout_Line :: struct {node_start: int, node_count: int, item_start: int, item_count: int, block_index: int, x: f32, top: f32, baseline: f32, bottom: f32, natural_width: f32, width: f32, adjustment_ratio: f32, ascent: f32, descent: f32, overfull: bool, display_row_index: int, display_number: int, display_number_x: f32, display_number_width: f32, display_number_baseline_offset: f32, display_content_width: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L716)
 
 Retain one measured paragraph line and its contiguous item range.
 
@@ -323,7 +323,7 @@ Retain one measured paragraph line and its contiguous item range.
 Dynview_Document_Layout_Node :: struct {kind: Dynview_Document_Layout_Node_Kind, box_kind: Dynview_Document_Box_Kind, inline_index: int, shaped_run_index: int, source_offset: int, source_count: int, text_offset: int, text_count: int, link_id: u16, link_target_offset: int, link_target_count: int, width: f32, ascent: f32, descent: f32, stretch: f32, shrink: f32, penalty: i32, break_allowed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L673)
 
 Retain one measured semantic inline before paragraph breaking.
 
@@ -335,7 +335,7 @@ Retain one measured semantic inline before paragraph breaking.
 Dynview_Document_Shape :: struct {present: bool, kind: Dynview_Document_Shape_Kind, color: Dynview_Document_Color, width: f32, height: f32, thickness: f32, filled: bool, start_angle: f32, end_angle: f32, fill_color: Dynview_Document_Color, arc_color: Dynview_Document_Color, edge_colors: [5]Dynview_Document_Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L548)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L548)
 
 Retain one font-independent inline Euclid shape payload.
 
@@ -347,7 +347,7 @@ Retain one font-independent inline Euclid shape payload.
 Dynview_Document_Shaped_Run :: struct {inline_index: int, text_offset: int, text_count: int, glyph_start: int, glyph_count: int, requested_font_key: fontmodel.Font_Key, effective_font_key: fontmodel.Font_Key, font_generation: u64, base_pixel_size: f32, column_advance: f32, raster_ascent: f32, width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L641)
 
 Retain one generation-specific JuliaMono measurement for a semantic prose inline.
 
@@ -359,7 +359,7 @@ Retain one generation-specific JuliaMono measurement for a semantic prose inline
 Dynview_Document_Store :: struct {memory: ^animation_model.Animation_Memory, allocator: runtime.Allocator, entries: [DYNVIEW_DOCUMENT_ENTRY_CAPACITY]Dynview_Document_Entry, generation: u64, entry_count: int, blob_bytes: int, byte_quota: int, peak_entry_count: int, peak_blob_bytes: int, intern_hits: u64, negative_cache_hits: u64, collision_count: u64, quota_rejections: u64, allocation_failures: u64, generation_resets: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L69)
 
 Retain POD lifecycle and index state for the native document store.
 
@@ -371,7 +371,7 @@ Retain POD lifecycle and index state for the native document store.
 Dynview_Document_Store_Diagnostics :: struct {initialized: bool, generation: u64, entry_count: int, blob_bytes: int, peak_entry_count: int, peak_blob_bytes: int, intern_hits: u64, negative_cache_hits: u64, collision_count: u64, quota_rejections: u64, allocation_failures: u64, generation_resets: u64, arena: storage.Arena_Owner_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/document_store.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/document_store.odin#L52)
 
 Report bounded document-store use and generation-local cache behavior.
 
@@ -383,7 +383,7 @@ Report bounded document-store use and generation-local cache behavior.
 Dynview_Selection_Position :: struct {unit_index: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L797)
 
 Identify one half-open boundary between ordered selectable presentation units.
 
@@ -395,6 +395,6 @@ Identify one half-open boundary between ordered selectable presentation units.
 Dynview_Selection_State :: struct {mode: Dynview_Selection_Mode, revision: u64, anchor: Dynview_Selection_Position, head: Dynview_Selection_Position, active: bool, dragging: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/model/model.odin#L802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/model/model.odin#L802)
 
 Retain display-thread selection state against one compiled content revision.

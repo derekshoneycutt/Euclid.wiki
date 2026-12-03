@@ -142,6 +142,8 @@
 
 - [`protocol`](Code-Odin-protocol) - Package protocol defines the typed messages exchanged between the display and
 
+- [`recording`](Code-Odin-recording) - No package summary.
+
 - [`scenario`](Code-Odin-scenario) - Package scenario validates and executes bounded semantic workflows.
 
 - [`session`](Code-Odin-session) - Package session owns semantic evidence policy, retained events, and run health.

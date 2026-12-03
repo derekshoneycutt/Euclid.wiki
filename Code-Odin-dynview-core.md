@@ -2,19 +2,19 @@
 
 # Odin Package `dynview_core`
 
-Source: [`src/dynview/core`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core)
+Source: [`src/dynview/core`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core)
 
 ## Source Files
 
-- [`src/dynview/core/buffers.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin)
-- [`src/dynview/core/buffers_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers_test.odin)
-- [`src/dynview/core/document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin)
-- [`src/dynview/core/document_store_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin)
-- [`src/dynview/core/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin)
-- [`src/dynview/core/styles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles_test.odin)
-- [`src/dynview/core/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin)
-- [`src/dynview/core/text_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text_test.odin)
-- [`src/dynview/core/validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/validation.odin)
+- [`src/dynview/core/buffers.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin)
+- [`src/dynview/core/buffers_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers_test.odin)
+- [`src/dynview/core/document_store.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin)
+- [`src/dynview/core/document_store_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin)
+- [`src/dynview/core/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin)
+- [`src/dynview/core/styles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles_test.odin)
+- [`src/dynview/core/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin)
+- [`src/dynview/core/text_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text_test.odin)
+- [`src/dynview/core/validation.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/validation.odin)
 
 ## Constants
 
@@ -26,7 +26,7 @@ Source: [`src/dynview/core`](https://github.com/derekshoneycutt/Euclid/blob/08a4
 DYNVIEW_STYLE_REVISION_PLAIN_TEXT :: 4
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L13)
 
 Style schema revision used for cache invalidation when style mapping changes.
 
@@ -38,7 +38,7 @@ Style schema revision used for cache invalidation when style mapping changes.
 STYLE_DEFAULT :: Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L45)
 
 The shared default style used for unrecognized non-custom style ids.
 
@@ -50,7 +50,7 @@ The shared default style used for unrecognized non-custom style ids.
 STYLE_TABLE :: []Style_Entry{{DYNVIEW_STYLE_PROMPT, Dynview_Text_Style{color = color.Color_RGBA8{186, 198, 228, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_OUTPUT, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ERROR, Dynview_Text_Style{color = color.Color_RGBA8{221, 128, 122, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, bold = true, font_flags = .Bold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_ITALIC, Dynview_Text_Style{color = UI_TEXT_COLOR, italic = true, font_flags = fontmodel.Font_Variant_Flags(u32(fontmodel.Font_Variant_Flags.Regular) | u32(fontmodel.Font_Variant_Flags.Italic)), wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_CENTER, Dynview_Text_Style{color = UI_TEXT_COLOR, alignment = .Center, font_flags = .Regular, force_line_start = true, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_MEDIUM, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Medium, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_SEMIBOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Semibold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_EXTRABOLD, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Extrabold, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_BLACK, Dynview_Text_Style{color = UI_TEXT_COLOR, font_flags = .Black, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_UNDERLINE, Dynview_Text_Style{color = UI_TEXT_COLOR, underline = true, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}, {DYNVIEW_STYLE_INLINE_ATOM, Dynview_Text_Style{color = color.Color_RGBA8{170, 190, 218, 255}, font_flags = .Regular, wrap_scale = 1.0, line_height_multiplier = 1.0}}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L53)
 
 Fixed host-owned styles keyed by style id.
 
@@ -64,7 +64,7 @@ Fixed host-owned styles keyed by style id.
 Dynview_Document_Status :: enum {Ok, Rejected, Invalid_Argument, Illegal_State, Not_Found, Out_Of_Capacity, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L18)
 
 Report document interning and generation-safe resolution outcomes.
 
@@ -78,7 +78,7 @@ Report document interning and generation-safe resolution outcomes.
 chars_per_text_row :: proc(width, wrap_advance: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L65)
 
 Estimate visible character capacity for one wrapped text row.
 
@@ -90,7 +90,7 @@ Estimate visible character capacity for one wrapped text row.
 command_buffer_commands :: proc(buffer: ^dynviewmodel.Dynview_Command_Buffer) -> []dynviewmodel.Dynview_Command {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L27)
 
 Return the active immutable command prefix or the worker staging prefix.
 
@@ -102,7 +102,7 @@ Return the active immutable command prefix or the worker staging prefix.
 command_buffer_text :: proc(buffer: ^dynviewmodel.Dynview_Command_Buffer) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L37)
 
 Return the active immutable text prefix or the worker staging prefix.
 
@@ -114,7 +114,7 @@ Return the active immutable text prefix or the worker staging prefix.
 command_buffer_views_prefer_published_content :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers_test.odin#L10)
 
 Verify command and text views prefer immutable publication over staging.
 
@@ -126,7 +126,7 @@ Verify command and text views prefer immutable publication over staging.
 compiled_builder_status :: proc(status: storage.Bounded_Builder_Status) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L70)
 
 Convert bounded-builder status to the stable Dynview compile status surface.
 
@@ -138,7 +138,7 @@ Convert bounded-builder status to the stable Dynview compile status surface.
 compiled_builder_status_maps_all_builder_outcomes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers_test.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers_test.odin#L38)
 
 Verify bounded-builder outcomes map to the stable compile status surface.
 
@@ -150,7 +150,7 @@ Verify bounded-builder outcomes map to the stable compile status surface.
 count_wrapped_text_rows :: proc(text: string, max_chars: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L141)
 
 Count wrapped line rows needed for given text and width.
 
@@ -162,7 +162,7 @@ Count wrapped line rows needed for given text and width.
 custom_font_style_flags_decode_correctly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles_test.odin#L10)
 
 Verify custom font style flags decode to the expected weight and italic.
 
@@ -174,7 +174,7 @@ Verify custom font style flags decode to the expected weight and italic.
 document_parse_builds_are_isolated_from_store_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L73)
 
 Verify concurrent parse builds mutate only their independent result records.
 
@@ -186,7 +186,7 @@ Verify concurrent parse builds mutate only their independent result records.
 document_parse_commit_matches_legacy_intern :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L118)
 
 Verify owner commit publishes the same immutable bytes as legacy interning.
 
@@ -198,7 +198,7 @@ Verify owner commit publishes the same immutable bytes as legacy interning.
 document_parse_commit_preserves_dispatch_rejection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L224)
 
 Verify unsupported keyed parse modes commit as deterministic rejections.
 
@@ -210,7 +210,7 @@ Verify unsupported keyed parse modes commit as deterministic rejections.
 document_parse_commit_preserves_negative_cache :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L144)
 
 Verify a committed rejected parse remains an exact negative-cache entry.
 
@@ -222,7 +222,7 @@ Verify a committed rejected parse remains an exact negative-cache entry.
 document_parse_commit_rejects_retired_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L166)
 
 Verify a result built for a retired generation cannot mutate the new store.
 
@@ -234,7 +234,7 @@ Verify a result built for a retired generation cannot mutate the new store.
 document_parse_split_path_fails_atomically :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L189)
 
 Verify invalid rebuilds and failed owner allocation publish no partial entry.
 
@@ -246,7 +246,7 @@ Verify invalid rebuilds and failed owner allocation publish no partial entry.
 document_parse_test_run_concurrently :: proc(tasks: ^[2]Dynview_Parse_Test_Task) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L29)
 
 Run both isolated parse fixtures concurrently and join before inspection.
 
@@ -258,7 +258,7 @@ Run both isolated parse fixtures concurrently and join before inspection.
 document_parse_test_worker :: proc(thread_handle: ^thread.Thread) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L22)
 
 Build one isolated parser fixture on a test-owned worker thread.
 
@@ -270,7 +270,7 @@ Build one isolated parser fixture on a test-owned worker thread.
 document_store_align :: proc(offset, alignment: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L485)
 
 Round one byte offset up to a power-of-two type alignment.
 
@@ -282,7 +282,7 @@ Round one byte offset up to a power-of-two type alignment.
 document_store_allocate_blob :: proc(store: ^dynviewmodel.Dynview_Document_Store, byte_count: int) -> (: []u64, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L522)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L522)
 
 Allocate one aligned arena blob after enforcing the independent byte quota.
 
@@ -294,7 +294,7 @@ Allocate one aligned arena blob after enforcing the independent byte quota.
 document_store_blob_bytes :: proc(entry: ^dynviewmodel.Dynview_Document_Entry) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L651)
 
 View the logical byte prefix of one arena-owned aligned allocation.
 
@@ -306,7 +306,7 @@ View the logical byte prefix of one arena-owned aligned allocation.
 document_store_blob_layout :: proc(source_length: int, output: ^dynparse.Tex_Semantic_Output) -> Dynview_Document_Blob_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L454)
 
 Build checked aligned offsets for the exact successful semantic prefixes.
 
@@ -318,7 +318,7 @@ Build checked aligned offsets for the exact successful semantic prefixes.
 document_store_build_entry :: proc(build: ^Dynview_Document_Build, blob: []u64) -> dynviewmodel.Dynview_Document_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L539)
 
 Populate one unpublished entry and its single arena-owned blob.
 
@@ -330,7 +330,7 @@ Populate one unpublished entry and its single arena-owned blob.
 document_store_caches_rejected_documents :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L435)
 
 Verify deterministic parser rejection is cached without semantic allocation.
 
@@ -342,7 +342,7 @@ Verify deterministic parser rejection is cached without semantic allocation.
 document_store_commit :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, result: ^Dynview_Parse_Result) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L241)
 
 Commit one joined parse result into the current display-owned generation.
 
@@ -354,7 +354,7 @@ Commit one joined parse result into the current display-owned generation.
 document_store_commit_at :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, result: ^Dynview_Parse_Result, index: int) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L261)
 
 Insert one validated result at its owner-thread lookup position.
 
@@ -366,7 +366,7 @@ Insert one validated result at its owner-thread lookup position.
 document_store_copy_document_semantics :: proc(entry: ^dynviewmodel.Dynview_Document_Entry, bytes: []u8, output: ^dynparse.Tex_Semantic_Output, layout: Dynview_Document_Blob_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L601)
 
 Copy structured document records into their aligned blob regions.
 
@@ -378,7 +378,7 @@ Copy structured document records into their aligned blob regions.
 document_store_copy_semantics :: proc(entry: ^dynviewmodel.Dynview_Document_Entry, bytes: []u8, output: ^dynparse.Tex_Semantic_Output, layout: Dynview_Document_Blob_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L566)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L566)
 
 Copy exact semantic prefixes into aligned regions of one unpublished blob.
 
@@ -390,7 +390,7 @@ Copy exact semantic prefixes into aligned regions of one unpublished blob.
 document_store_deduplicates_and_resolves :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L247)
 
 Verify identical parse requests allocate once and resolve immutable semantics.
 
@@ -402,7 +402,7 @@ Verify identical parse requests allocate once and resolve immutable semantics.
 document_store_diagnostics :: proc(store: ^dynviewmodel.Dynview_Document_Store) -> dynviewmodel.Dynview_Document_Store_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L306)
 
 Snapshot logical store use and backing animation-memory pressure.
 
@@ -414,7 +414,7 @@ Snapshot logical store use and backing animation-memory pressure.
 document_store_enforces_exact_byte_quota :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L462)
 
 Verify the logical byte quota admits its measured bound and rejects one more blob.
 
@@ -426,7 +426,7 @@ Verify the logical byte quota admits its measured bound and rejects one more blo
 document_store_enforces_exact_entry_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L409)
 
 Verify the fixed index admits exactly its capacity and rejects one more key.
 
@@ -438,7 +438,7 @@ Verify the fixed index admits exactly its capacity and rejects one more key.
 document_store_entry_matches :: proc(entry: ^dynviewmodel.Dynview_Document_Entry, source: string, key: Dynview_Document_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L405)
 
 Compare one complete parse key, including exact retained source bytes.
 
@@ -450,7 +450,7 @@ Compare one complete parse key, including exact retained source bytes.
 document_store_find :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, key: Dynview_Document_Key) -> Dynview_Document_Lookup {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L157)
 
 Validate and probe one exact key while recording owner-side diagnostics once.
 
@@ -462,7 +462,7 @@ Validate and probe one exact key while recording owner-side diagnostics once.
 document_store_hit :: proc(store: ^dynviewmodel.Dynview_Document_Store, index: int) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L422)
 
 Return a stable handle and cached outcome for one exact intern hit.
 
@@ -474,7 +474,7 @@ Return a stable handle and cached outcome for one exact intern hit.
 document_store_insert :: proc(store: ^dynviewmodel.Dynview_Document_Store, index: int, build: ^Dynview_Document_Build) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L490)
 
 Allocate, populate, and then publish one immutable index entry.
 
@@ -486,7 +486,7 @@ Allocate, populate, and then publish one immutable index entry.
 document_store_intern :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, parse_mode: dynparse.Tex_Source_Mode, root_style: dynparse.Tex_Math_Root_Style) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L99)
 
 Intern one source under the production grammar and semantic profile.
 
@@ -498,7 +498,7 @@ Intern one source under the production grammar and semantic profile.
 document_store_intern_keyed :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, key: Dynview_Document_Key) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L111)
 
 Intern one complete key, permitting deterministic collision and revision tests.
 
@@ -510,7 +510,7 @@ Intern one complete key, permitting deterministic collision and revision tests.
 document_store_key :: proc(source: string, semantic_profile: u32, parse_mode: dynparse.Tex_Source_Mode, root_style: dynparse.Tex_Math_Root_Style, source_hash: u64) -> Dynview_Document_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L354)
 
 Build one complete immutable parse key from caller-owned identity fields.
 
@@ -522,7 +522,7 @@ Build one complete immutable parse key from caller-owned identity fields.
 document_store_key_valid :: proc(source: string, key: Dynview_Document_Key) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L371)
 
 Validate source identity fields shared by lookup, parse build, and commit.
 
@@ -534,7 +534,7 @@ Validate source identity fields shared by lookup, parse build, and commit.
 document_store_keys_every_semantic_input :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L382)
 
 Verify profile, parse mode, and root style remain distinct identity fields.
 
@@ -546,7 +546,7 @@ Verify profile, parse mode, and root style remain distinct identity fields.
 document_store_lookup :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, parse_mode: dynparse.Tex_Source_Mode, root_style: dynparse.Tex_Math_Root_Style) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L135)
 
 Look up one production-key document without parsing or allocating semantics.
 
@@ -558,7 +558,7 @@ Look up one production-key document without parsing or allocating semantics.
 document_store_lookup_keyed :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, key: Dynview_Document_Key) -> (: dynviewmodel.Dynview_Document_Handle, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L147)
 
 Look up one exact source and complete semantic key without parsing.
 
@@ -570,7 +570,7 @@ Look up one exact source and complete semantic key without parsing.
 document_store_parse :: proc(source: string, parse_mode: dynparse.Tex_Source_Mode, root_style: dynparse.Tex_Math_Root_Style, output: ^dynparse.Tex_Semantic_Output) -> dynparse.Tex_Parse_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L439)
 
 Dispatch one source through the selected bounded native grammar.
 
@@ -582,7 +582,7 @@ Dispatch one source through the selected bounded native grammar.
 document_store_preserves_exercise_link_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L306)
 
 Verify immutable interning preserves reference targets attached to label inlines.
 
@@ -594,7 +594,7 @@ Verify immutable interning preserves reference targets attached to label inlines
 document_store_probe :: proc(store: ^dynviewmodel.Dynview_Document_Store, source: string, key: Dynview_Document_Key) -> Dynview_Document_Probe {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L378)
 
 Probe the bounded index, comparing complete keys and exact source bytes.
 
@@ -606,7 +606,7 @@ Probe the bounded index, comparing complete keys and exact source bytes.
 document_store_rejects_stale_handles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L506)
 
 Verify generation transition invalidates every previously issued handle.
 
@@ -618,7 +618,7 @@ Verify generation transition invalidates every previously issued handle.
 document_store_resolve :: proc(store: ^dynviewmodel.Dynview_Document_Store, handle: dynviewmodel.Dynview_Document_Handle) -> (: Dynview_Document, : Dynview_Document_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L276)
 
 Resolve one current-generation handle without following stale storage.
 
@@ -630,7 +630,7 @@ Resolve one current-generation handle without following stale storage.
 document_store_resolve_semantics :: proc(document: ^Dynview_Document, entry: ^dynviewmodel.Dynview_Document_Entry, bytes: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L618)
 
 Resolve aligned semantic prefixes from one validated immutable blob.
 
@@ -642,7 +642,7 @@ Resolve aligned semantic prefixes from one validated immutable blob.
 document_store_resolves_forced_hash_collisions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L358)
 
 Verify equal hashes continue probing and compare exact retained source bytes.
 
@@ -654,7 +654,7 @@ Verify equal hashes continue probing and compare exact retained source bytes.
 document_store_resolves_semantic_document_blocks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L280)
 
 Verify semantic document blocks resolve from immutable aligned storage.
 
@@ -666,7 +666,7 @@ Verify semantic document blocks resolve from immutable aligned storage.
 document_store_resolves_technical_display_rows :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L336)
 
 Verify technical display rows resolve from aligned generation-owned storage.
 
@@ -678,7 +678,7 @@ Verify technical display rows resolve from aligned generation-owned storage.
 document_store_rolls_back_allocation_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L488)
 
 Verify failed final allocation publishes neither an entry nor a handle.
 
@@ -690,7 +690,7 @@ Verify failed final allocation publishes neither an entry nor a handle.
 document_store_source_hash :: proc(source: string) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L345)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L345)
 
 Hash exact source bytes deterministically with FNV-1a.
 
@@ -702,7 +702,7 @@ Hash exact source bytes deterministically with FNV-1a.
 document_store_test_allocator :: proc(remaining: ^int) -> mem.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L527)
 
 Build a deterministic allocator that fails after its test-owned allowance.
 
@@ -714,7 +714,7 @@ Build a deterministic allocator that fails after its test-owned allowance.
 document_store_test_allocator_proc :: proc(allocator_data: rawptr, mode: mem.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L535)
 
 Reject exhausted allocations while forwarding cleanup to the heap allocator.
 
@@ -726,7 +726,7 @@ Reject exhausted allocations while forwarding cleanup to the heap allocator.
 document_store_test_destroy :: proc(memory: ^animation_model.Animation_Memory, store: ^dynviewmodel.Dynview_Document_Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L64)
 
 Destroy one focused store fixture in borrower-before-owner order.
 
@@ -738,7 +738,7 @@ Destroy one focused store fixture in borrower-before-owner order.
 document_store_test_init :: proc(memory: ^animation_model.Animation_Memory, store: ^dynviewmodel.Dynview_Document_Store, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L44)
 
 Initialize one document store and shared arena for focused tests.
 
@@ -750,7 +750,7 @@ Initialize one document store and shared arena for focused tests.
 document_store_test_publish :: proc(store: ^dynviewmodel.Dynview_Document_Store, memory: ^animation_model.Animation_Memory, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store_test.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store_test.odin#L55)
 
 Publish a test generation through the shared-core lifecycle contract.
 
@@ -762,7 +762,7 @@ Publish a test generation through the shared-core lifecycle contract.
 document_store_text :: proc(document: ^Dynview_Document, span: dynparse.Tex_Text_Span) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L334)
 
 Return checked text from one resolved immutable semantic span.
 
@@ -774,7 +774,7 @@ Return checked text from one resolved immutable semantic span.
 document_store_typed_slice :: proc($T: typeid, bytes: []u8, offset, count: int) -> []T {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L642)
 
 View one typed aligned prefix inside immutable byte storage.
 
@@ -786,7 +786,7 @@ View one typed aligned prefix inside immutable byte storage.
 dynview_parse_build_document :: proc(source: string, semantic_profile: u32, generation: u64, result: ^Dynview_Parse_Result) -> Dynview_Document_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L207)
 
 Build one bounded document result without touching document-store state.
 
@@ -798,7 +798,7 @@ Build one bounded document result without touching document-store state.
 dynview_parse_build_keyed :: proc(source: string, key: Dynview_Document_Key, generation: u64, result: ^Dynview_Parse_Result) -> Dynview_Document_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L218)
 
 Build one exact keyed result entirely inside caller-owned operation storage.
 
@@ -810,7 +810,7 @@ Build one exact keyed result entirely inside caller-owned operation storage.
 dynview_parse_build_math :: proc(source: string, root_style: dynparse.Tex_Math_Root_Style, semantic_profile: u32, generation: u64, result: ^Dynview_Parse_Result) -> Dynview_Document_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L195)
 
 Build one bounded math result without touching document-store state.
 
@@ -822,7 +822,7 @@ Build one bounded math result without touching document-store state.
 effective_advance :: proc(style: Dynview_Text_Style, wrap_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L182)
 
 Return style-adjusted horizontal advance for one column unit.
 
@@ -834,7 +834,7 @@ Return style-adjusted horizontal advance for one column unit.
 mark_stream_error :: proc(runtime: ^dynviewmodel.Dynview_System, code: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L14)
 
 Mark one command stream invalid while preserving its first compile error.
 
@@ -846,7 +846,7 @@ Mark one command stream invalid while preserving its first compile error.
 math_length_is_valid :: proc(length: dynviewmodel.Dynview_Math_Length, allow_negative: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/validation.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/validation.odin#L9)
 
 Return whether one typed table length is finite, bounded, and canonical.
 
@@ -858,7 +858,7 @@ Return whether one typed table length is finite, bounded, and canonical.
 math_table_descriptor_is_valid :: proc(descriptor: dynviewmodel.Dynview_Math_Table_Descriptor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/validation.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/validation.odin#L26)
 
 Return whether one native table descriptor is canonical and bounded.
 
@@ -870,7 +870,7 @@ Return whether one native table descriptor is canonical and bounded.
 next_wrapped_line_start :: proc(text: string, line_end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L128)
 
 Compute the byte index where the next wrapped line begins after line_end.
 
@@ -882,7 +882,7 @@ Compute the byte index where the next wrapped line begins after line_end.
 next_wrapped_text_span :: proc(text: string, start: int, max_chars: int) -> Wrapped_Text_Span {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L74)
 
 Compute the next wrapped line span and next-start index.
 
@@ -894,7 +894,7 @@ Compute the next wrapped line span and next-start index.
 scan_wrapped_line_end :: proc(text: string, start, max_chars: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L98)
 
 Scan forward from start to the byte index that ends the current wrapped line.
 Prefers breaking at the last whitespace before the character budget is exceeded.
@@ -907,7 +907,7 @@ Prefers breaking at the last whitespace before the character budget is exceeded.
 style_ascent_descent :: proc(style: Dynview_Text_Style, font_size: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L188)
 
 Return style-aware ascent/descent estimates from active font size.
 
@@ -919,7 +919,7 @@ Return style-aware ascent/descent estimates from active font size.
 style_by_id :: proc(style_id: i32) -> Dynview_Text_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L166)
 
 Resolve one style id using the fixed host-owned style table.
 
@@ -931,7 +931,7 @@ Resolve one style id using the fixed host-owned style table.
 style_from_custom_font_flags :: proc(style_id: i32) -> (: Dynview_Text_Style, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L136)
 
 Resolve a style id using custom font flags encoded in the style id bits.
 
@@ -943,7 +943,7 @@ Resolve a style id using custom font flags encoded in the style id bits.
 text_codepoint_count_span :: proc(text: string, start, end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L44)
 
 Count UTF-8 codepoints in the byte range [start, end) of a string.
 
@@ -955,7 +955,7 @@ Count UTF-8 codepoints in the byte range [start, end) of a string.
 text_for_command :: proc(buffer: ^dynviewmodel.Dynview_Command_Buffer, command: dynviewmodel.Dynview_Command) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L62)
 
 Extract the validated text payload for one dynview command.
 
@@ -967,7 +967,7 @@ Extract the validated text payload for one dynview command.
 text_is_utf8_trailing_byte :: proc(b: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L10)
 
 Return whether one byte is a UTF-8 continuation byte (10xxxxxx).
 
@@ -979,7 +979,7 @@ Return whether one byte is a UTF-8 continuation byte (10xxxxxx).
 text_span_from_buffer :: proc(buffer: ^dynviewmodel.Dynview_Command_Buffer, text_offset, text_len: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/buffers.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/buffers.odin#L47)
 
 Extract a text span from the shared dynview byte buffer using explicit bounds.
 
@@ -991,7 +991,7 @@ Extract a text span from the shared dynview byte buffer using explicit bounds.
 text_utf8_helpers_handle_multibyte_and_truncated_sequences :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text_test.odin#L22)
 
 Verify UTF-8 helpers count complete codepoints and clamp malformed tails.
 
@@ -1003,7 +1003,7 @@ Verify UTF-8 helpers count complete codepoints and clamp malformed tails.
 text_utf8_lead_width :: proc(b: u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L35)
 
 Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 
@@ -1015,7 +1015,7 @@ Return expected UTF-8 sequence width from the lead byte (1 when invalid).
 text_utf8_sequence_len :: proc(text: string, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text.odin#L15)
 
 Return UTF-8 sequence length from one byte index, clamped to available bytes.
 
@@ -1027,7 +1027,7 @@ Return UTF-8 sequence length from one byte index, clamped to available bytes.
 text_wrapping_handles_empty_and_long_tokens :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/text_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/text_test.odin#L7)
 
 Verify text wrapping handles empty input and over-long tokens.
 
@@ -1041,7 +1041,7 @@ Verify text wrapping handles empty input and over-long tokens.
 Dynview_Document :: struct {source: string, text: []u8, ops: []dynparse.Tex_Math_Op, programs: []dynparse.Tex_Math_Program, table_descriptors: []dynparse.Tex_Table_Descriptor, document_blocks: []dynparse.Tex_Document_Block, document_inlines: []dynparse.Tex_Document_Inline, document_display_rows: []dynparse.Tex_Document_Display_Row, root_program: int, plain_text: dynparse.Tex_Text_Span, parse_status: dynparse.Tex_Parse_Status, error_offset: int, recoverable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L29)
 
 Expose immutable semantic views owned by one document-store generation.
 
@@ -1053,7 +1053,7 @@ Expose immutable semantic views owned by one document-store generation.
 Dynview_Document_Blob_Layout :: struct {text_offset: int, ops_offset: int, programs_offset: int, tables_offset: int, blocks_offset: int, inlines_offset: int, display_rows_offset: int, byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L56)
 
 Describe checked offsets for one immutable aligned document blob.
 
@@ -1065,7 +1065,7 @@ Describe checked offsets for one immutable aligned document blob.
 Dynview_Document_Build :: struct {source: string, key: Dynview_Document_Key, parse_status: dynparse.Tex_Parse_Status, output: ^dynparse.Tex_Semantic_Output, layout: Dynview_Document_Blob_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L90)
 
 Retain validated inputs while one unpublished document is constructed.
 
@@ -1077,7 +1077,7 @@ Retain validated inputs while one unpublished document is constructed.
 Dynview_Document_Key :: struct {source_hash: u64, source_length: u32, grammar_revision: u32, semantic_profile: u32, parse_mode: dynparse.Tex_Source_Mode, root_style: dynparse.Tex_Math_Root_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L46)
 
 Identify one exact source interpretation within a parser revision and profile.
 
@@ -1089,7 +1089,7 @@ Identify one exact source interpretation within a parser revision and profile.
 Dynview_Document_Lookup :: struct {probe: Dynview_Document_Probe, handle: dynviewmodel.Dynview_Document_Handle, status: Dynview_Document_Status}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L74)
 
 Retain one owner-side lookup outcome and its validated insertion position.
 
@@ -1101,7 +1101,7 @@ Retain one owner-side lookup outcome and its validated insertion position.
 Dynview_Document_Probe :: struct {index: int, found: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L68)
 
 Describe one bounded open-addressed probe result.
 
@@ -1113,7 +1113,7 @@ Describe one bounded open-addressed probe result.
 Dynview_Parse_Result :: struct {generation: u64, key: Dynview_Document_Key, source: string, output: dynparse.Tex_Semantic_Output, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/document_store.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/document_store.odin#L81)
 
 Own one bounded parser result from isolated build through owner commit.
 
@@ -1125,6 +1125,6 @@ Own one bounded parser result from isolated build through owner commit.
 Style_Entry :: struct {id: i32, style: Dynview_Text_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/08a447f9a40e820b01dc52640bc1e467a33e15e8/src/dynview/core/styles.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/core/styles.odin#L39)
 
 One fixed style entry: a style id and its resolved text style.
