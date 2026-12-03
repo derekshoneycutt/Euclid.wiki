@@ -8714,41 +8714,14 @@
 - `dynview_layout.document_trim_line_end` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-trim-line-end)
 
-- `dynview_layout.document_vertical_block_ranges_reject_malformed_records` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-block-ranges-reject-malformed-records)
-
 - `dynview_layout.document_vertical_block_ranges_valid` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-block-ranges-valid)
-
-- `dynview_layout.document_vertical_block_reservation_contains_ink` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-block-reservation-contains-ink)
-
-- `dynview_layout.document_vertical_block_spacing_respects_document_edges` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-block-spacing-respects-document-edges)
-
-- `dynview_layout.document_vertical_lines_fall_back_without_overlap` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-lines-fall-back-without-overlap)
-
-- `dynview_layout.document_vertical_list_boundaries_use_list_spacing` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-list-boundaries-use-list-spacing)
-
-- `dynview_layout.document_vertical_list_items_do_not_add_paragraph_spacing` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-list-items-do-not-add-paragraph-spacing)
-
-- `dynview_layout.document_vertical_list_rows_use_exact_interline_glue` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-list-rows-use-exact-interline-glue)
-
-- `dynview_layout.document_vertical_shapes_use_stable_content_center` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-shapes-use-stable-content-center)
 
 - `dynview_layout.Document_Vertical_Style` (`struct`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-struct-Document-Vertical-Style)
 
 - `dynview_layout.document_vertical_style` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-style)
-
-- `dynview_layout.document_vertical_style_scales_list_boundaries` (`procedure`)
-  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-style-scales-list-boundaries)
 
 - `allocation.Domain` (`struct`)
   [Reference](Code-Odin-allocation#symbol-odin-odin-src-evidence-allocation-struct-Domain)
@@ -18625,6 +18598,9 @@
 
 - `transport.mailbox_align` (`procedure`)
   [Reference](Code-Odin-transport#symbol-odin-odin-src-bridge-transport-procedure-mailbox-align)
+
+- `transport.mailbox_borrow_first` (`procedure`)
+  [Reference](Code-Odin-transport#symbol-odin-odin-src-bridge-transport-procedure-mailbox-borrow-first)
 
 - `julia_host.mailbox_closed_ingress_stops_uninitialized_host` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-mailbox-closed-ingress-stops-uninitialized-host)

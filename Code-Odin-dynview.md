@@ -2,12 +2,12 @@
 
 # Odin Package `dynview`
 
-Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview)
+Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview)
 
 ## Source Files
 
-- [`src/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/dynview.odin)
-- [`src/dynview/tracking.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin)
+- [`src/dynview/dynview.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/dynview.odin)
+- [`src/dynview/tracking.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/dynview`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308
 invalidate :: proc(runtime: ^dynviewmodel.Dynview_System, mask: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L23)
 
 Mark compile cache invalid and accumulate invalidation reasons.
 
@@ -31,7 +31,7 @@ Mark compile cache invalid and accumulate invalidation reasons.
 set_enabled :: proc(runtime: ^dynviewmodel.Dynview_System, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L9)
 
 Toggle Dynview rendering and invalidate all cache inputs when it changes.
 
@@ -43,7 +43,7 @@ Toggle Dynview rendering and invalidate all cache inputs when it changes.
 track_font :: proc(runtime: ^dynviewmodel.Dynview_System, font_size, cell_width, cell_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L50)
 
 Track canonical font and cell metrics, invalidating when text layout shifts.
 
@@ -55,7 +55,7 @@ Track canonical font and cell metrics, invalidating when text layout shifts.
 track_panel :: proc(runtime: ^dynviewmodel.Dynview_System, panel: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L33)
 
 Track panel dimensions and invalidate when layout bounds change.
 
@@ -67,7 +67,7 @@ Track panel dimensions and invalidate when layout bounds change.
 track_prose_fonts :: proc(runtime: ^dynviewmodel.Dynview_System, effective_keys: []fontmodel.Font_Key, generations: []u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L86)
 
 Track every requested JuliaMono variant's effective face identity.
 
@@ -79,6 +79,6 @@ Track every requested JuliaMono variant's effective face identity.
 track_style :: proc(runtime: ^dynviewmodel.Dynview_System, style_revision: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/dynview/tracking.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/tracking.odin#L72)
 
 Track style schema version and invalidate when style mapping changes.

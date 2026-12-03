@@ -2,13 +2,13 @@
 
 # Odin Package `exerciseheader`
 
-Source: [`src/core/exercise_header`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header)
+Source: [`src/core/exercise_header`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header)
 
 ## Source Files
 
-- [`src/core/exercise_header/exercise_header.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin)
-- [`src/core/exercise_header/exercise_header_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header_test.odin)
-- [`src/core/exercise_header/link.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/link.odin)
+- [`src/core/exercise_header/exercise_header.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin)
+- [`src/core/exercise_header/exercise_header_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header_test.odin)
+- [`src/core/exercise_header/link.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/link.odin)
 
 ## Enums
 
@@ -20,7 +20,7 @@ Source: [`src/core/exercise_header`](https://github.com/derekshoneycutt/Euclid/b
 Link_Destination :: enum u8 {Terminal, Builder}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/link.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/link.odin#L13)
 
 Link_Destination identifies the owner of the fresh exercise attempt.
 
@@ -32,7 +32,7 @@ Link_Destination identifies the owner of the fresh exercise attempt.
 Link_Phase :: enum u8 {Idle, Resolving, Awaiting_Reset, Awaiting_Ready, Reading}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/link.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/link.odin#L4)
 
 Link_Phase tracks one internal exercise link through resolve, reset, and read.
 
@@ -46,7 +46,7 @@ Link_Phase tracks one internal exercise link through resolve, reset, and read.
 exercise_header_update_is_bounded_and_transactional :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header_test.odin#L7)
 
 Verify bounded replacement, Unicode validation, and dismissal revision behavior.
 
@@ -58,7 +58,7 @@ Verify bounded replacement, Unicode validation, and dismissal revision behavior.
 hide :: proc(state: ^State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin#L60)
 
 Dismiss the header without affecting Terminal or construction state.
 
@@ -70,7 +70,7 @@ Dismiss the header without affecting Terminal or construction state.
 next_revision :: proc(revision: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin#L75)
 
 Advance a revision while reserving zero for the never-updated state.
 
@@ -82,7 +82,7 @@ Advance a revision while reserving zero for the never-updated state.
 show :: proc(state: ^State, source: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin#L43)
 
 Replace the visible header only after the complete source passes validation.
 
@@ -94,7 +94,7 @@ Replace the visible header only after the complete source passes validation.
 text_is_valid :: proc(source: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin#L24)
 
 Accept nonempty, valid UTF-8 text that contains no NUL or Unicode-whitespace-only value.
 
@@ -108,7 +108,7 @@ Accept nonempty, valid UTF-8 text that contains no NUL or Unicode-whitespace-onl
 Link_State :: struct {phase: Link_Phase, destination: Link_Destination, dynview_origin: bool, user_namespace: bool, token: u64, source_runtime_generation: u64, source_animation_generation: u64, source_animation_id: [36]u8, destination_generation: u64, header_request_id: u64, identity: [36]u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/link.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/link.odin#L19)
 
 Link_State retains the request and resolved identity across destination reset.
 
@@ -120,6 +120,6 @@ Link_State retains the request and resolved identity across destination reset.
 State :: struct {text: [EXERCISE_HEADER_MAX_TEXT_BYTES]u8, count: int, revision: u64, last_request_id: u64, visible: bool, expanded: bool, scroll_y: f32, scroll_max: f32, scroll_dragging: bool, scroll_drag_off: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/core/exercise_header/exercise_header.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/exercise_header/exercise_header.odin#L10)
 
 State owns the bounded plain-text exercise header for the application lifetime.

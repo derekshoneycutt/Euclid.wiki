@@ -2,12 +2,12 @@
 
 # Odin Package `uisharing`
 
-Source: [`src/view/ui/sharing`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing)
+Source: [`src/view/ui/sharing`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing)
 
 ## Source Files
 
-- [`src/view/ui/sharing/collections_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin)
-- [`src/view/ui/sharing/sharing_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin)
+- [`src/view/ui/sharing/collections_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin)
+- [`src/view/ui/sharing/sharing_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/ui/sharing`](https://github.com/derekshoneycutt/Euclid/blob/f
 draw_encoded_share_collections :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: sharinglayout.Sharing_Layout, prepared: Share_Collections_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L813)
 
 Draw the bounded collection selection and optional staged-import details.
 
@@ -31,7 +31,7 @@ Draw the bounded collection selection and optional staged-import details.
 draw_encoded_sharing_geometry :: proc(encoder: ^native.Draw_Encoder, prepared: Sharing_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L280)
 
 Draw prepared geometry only; capture remains owned by the display frame coordinator.
 
@@ -43,7 +43,7 @@ Draw prepared geometry only; capture remains owned by the display frame coordina
 draw_encoded_sharing_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, prepared: Sharing_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L291)
 
 Draw localized headings, independent feedback, and both selectable saved-path fields.
 
@@ -55,7 +55,7 @@ Draw localized headings, independent feedback, and both selectable saved-path fi
 png_button_params :: proc(state: ^core.Euclid_General_State, rect, panel: geometry.Rectangle, frame: input.Input_Frame) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L152)
 
 Build the one-shot action using the same semantic/button path as GIF controls.
 
@@ -67,7 +67,7 @@ Build the one-shot action using the same semantic/button path as GIF controls.
 png_path_input_rect :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L44)
 
 png_path_input_rect shares scrolled path geometry with ordinary pointer routing.
 
@@ -79,7 +79,7 @@ png_path_input_rect shares scrolled path geometry with ordinary pointer routing.
 png_path_input_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L38)
 
 png_path_input_visible reports whether the last successful PNG path is exposed.
 
@@ -91,7 +91,7 @@ png_path_input_visible reports whether the last successful PNG path is exposed.
 png_path_params :: proc(state: ^core.Euclid_General_State, rect: geometry.Rectangle, frame: input.Input_Frame, text: string) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L183)
 
 Share the GIF field's widget contract while retaining PNG-specific text and selection.
 
@@ -103,7 +103,7 @@ Share the GIF field's widget contract while retaining PNG-specific text and sele
 png_status_message :: proc(state: ^core.Euclid_General_State) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L85)
 
 Resolve PNG feedback without replacing the retained successful path.
 
@@ -115,7 +115,7 @@ Resolve PNG feedback without replacing the retained successful path.
 prepare_share_collections :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, layout: sharinglayout.Sharing_Layout, frame: input.Input_Frame, interactive: bool) -> Share_Collections_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L298)
 
 Prepare bounded collection checklists and commit the actions accepted this frame.
 
@@ -127,7 +127,7 @@ Prepare bounded collection checklists and commit the actions accepted this frame
 prepare_sharing_scroll :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame, interactive: bool) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L117)
 
 Retain Sharing-local wheel/thumb state while keeping visual-only preparation immutable.
 
@@ -139,7 +139,7 @@ Retain Sharing-local wheel/thumb state while keeping visual-only preparation imm
 prepare_sharing_view :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame, interactive := true) -> Sharing_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L193)
 
 Prepare both independent save sections; GIF intent wins any same-frame admission conflict.
 
@@ -151,7 +151,7 @@ Prepare both independent save sections; GIF intent wins any same-frame admission
 register_sharing_feedback :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, prepared: Sharing_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L246)
 
 Publish one status node and an optional keyboard/page-scroll owner.
 
@@ -163,7 +163,7 @@ Publish one status node and an optional keyboard/page-scroll owner.
 share_button :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame, button: Share_Button_Params) -> uiwidgets.Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L267)
 
 Prepare an accessible sharing button and preserve the common disabled-state behavior.
 
@@ -175,7 +175,7 @@ Prepare an accessible sharing button and preserve the common disabled-state beha
 share_clear_omission_indicator :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L759)
 
 Clear the omission indicator only for a press or activation inside Sharing.
 
@@ -187,7 +187,7 @@ Clear the omission indicator only for a press or activation inside Sharing.
 share_collection_checkbox :: proc(state: ^core.Euclid_General_State, checkbox: Share_Collection_Checkbox_Params) -> uiwidgets.Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L207)
 
 Resolve a checkbox row using shared interaction and semantic behavior.
 
@@ -199,7 +199,7 @@ Resolve a checkbox row using shared interaction and semantic behavior.
 share_collection_counts :: proc(state: ^core.Euclid_General_State) -> Share_Collection_Counts {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L98)
 
 Count bounded exchange rows without creating storage in the frame path.
 
@@ -211,7 +211,7 @@ Count bounded exchange rows without creating storage in the frame path.
 share_count_message :: proc(state: ^core.Euclid_General_State, id: contentdata.Content_Message_Id, count: int, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L672)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L672)
 
 Convert a count message into short-lived localized text using caller-owned storage.
 
@@ -223,7 +223,7 @@ Convert a count message into short-lived localized text using caller-owned stora
 share_draw_action_button :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, label: string, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L1019)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L1019)
 
 Draw one labeled action button in the staged-import command row.
 
@@ -235,7 +235,7 @@ Draw one labeled action button in the staged-import command row.
 share_draw_button :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, row: geometry.Rectangle, visual: Share_Primary_Button_Visual) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L887)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L887)
 
 Draw the two primary actions using their accepted accessibility labels.
 
@@ -247,7 +247,7 @@ Draw the two primary actions using their accepted accessibility labels.
 share_draw_checkbox :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, row: geometry.Rectangle, visual: Share_Checkbox_Visual) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L786)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L786)
 
 Draw a visible checkbox and its label using the prepared panel row geometry.
 
@@ -259,7 +259,7 @@ Draw a visible checkbox and its label using the prepared panel row geometry.
 share_draw_export_rows :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, list: geometry.Rectangle, row_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L856)
 
 Draw each custom collection checkbox in persisted collection order.
 
@@ -271,7 +271,7 @@ Draw each custom collection checkbox in persisted collection order.
 share_draw_import_actions :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: sharinglayout.Sharing_Layout, prepared: Share_Collections_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L995)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L995)
 
 Draw commit and cancellation actions with their count-aware labels.
 
@@ -283,7 +283,7 @@ Draw commit and cancellation actions with their count-aware labels.
 share_draw_import_rows :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: sharinglayout.Sharing_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L925)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L925)
 
 Draw warnings, selected rows, and their overflow-safe source names.
 
@@ -295,7 +295,7 @@ Draw warnings, selected rows, and their overflow-safe source names.
 share_draw_non_importable_rows :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: sharinglayout.Sharing_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L965)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L965)
 
 Draw non-importable names followed by their localized reason.
 
@@ -307,7 +307,7 @@ Draw non-importable names followed by their localized reason.
 share_exchange_read_failure_message :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L738)
 
 Distinguish unsupported files from other staged-import read failures.
 
@@ -319,7 +319,7 @@ Distinguish unsupported files from other staged-import read failures.
 share_exchange_result_message :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L702)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L702)
 
 Map a joined exchange result to its localized terminal status.
 
@@ -331,7 +331,7 @@ Map a joined exchange result to its localized terminal status.
 share_exchange_success_message :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L718)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L718)
 
 Format the accepted export or import result, including omitted entries.
 
@@ -343,7 +343,7 @@ Format the accepted export or import result, including omitted entries.
 share_exchange_write_failure_message :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L749)
 
 Keep import persistence errors on the import-facing read-error message.
 
@@ -355,7 +355,7 @@ Keep import persistence errors on the import-facing read-error message.
 share_export_button_enabled :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L907)
 
 Re-evaluate the exact state used by the export button's enabled semantics.
 
@@ -367,7 +367,7 @@ Re-evaluate the exact state used by the export button's enabled semantics.
 share_export_selection_index :: proc(state: ^core.Euclid_General_State, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L149)
 
 Locate one accepted collection UUID in the bounded export selection.
 
@@ -379,7 +379,7 @@ Locate one accepted collection UUID in the bounded export selection.
 share_export_selection_prune :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L130)
 
 Retain export choices by UUID and discard choices whose collections disappeared.
 
@@ -391,7 +391,7 @@ Retain export choices by UUID and discard choices whose collections disappeared.
 share_export_selection_toggle :: proc(state: ^core.Euclid_General_State, id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L162)
 
 Toggle one export choice without exceeding the worker's fixed selection buffer.
 
@@ -403,7 +403,7 @@ Toggle one export choice without exceeding the worker's fixed selection buffer.
 share_import_button_enabled :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L917)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L917)
 
 Re-evaluate the exact state used by the import button's enabled semantics.
 
@@ -415,7 +415,7 @@ Re-evaluate the exact state used by the import button's enabled semantics.
 share_import_layout_row_count :: proc(exchange: ^sharingmodel.Exchange_Runtime) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L553)
 
 Return the weighted number of importable and warning rows in the preview.
 
@@ -427,7 +427,7 @@ Return the weighted number of importable and warning rows in the preview.
 share_import_selection_initialize :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L183)
 
 Initialize a newly staged document with all collections that can be imported.
 
@@ -439,7 +439,7 @@ Initialize a newly staged document with all collections that can be imported.
 share_non_importable_count :: proc(exchange: ^sharingmodel.Exchange_Runtime) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L607)
 
 Count staged collections that are displayed below the importable checklist.
 
@@ -451,7 +451,7 @@ Count staged collections that are displayed below the importable checklist.
 share_prepare_export_button :: proc(state: ^core.Euclid_General_State, panel, row: geometry.Rectangle, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) -> uiwidgets.Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L433)
 
 Prepare the two export and file-import actions using the shared button widget.
 
@@ -463,7 +463,7 @@ Prepare the two export and file-import actions using the shared button widget.
 share_prepare_export_rows :: proc(state: ^core.Euclid_General_State, panel, list: geometry.Rectangle, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L393)
 
 Route export row checkbox changes into the persistent UUID selection.
 
@@ -475,7 +475,7 @@ Route export row checkbox changes into the persistent UUID selection.
 share_prepare_import_actions :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, layout: sharinglayout.Sharing_Layout, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) -> (: uiwidgets.Text_Button_Result, : uiwidgets.Text_Button_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L620)
 
 Enable confirmation only when at least one staged collection remains selected.
 
@@ -487,7 +487,7 @@ Enable confirmation only when at least one staged collection remains selected.
 share_prepare_import_button :: proc(state: ^core.Euclid_General_State, panel, row: geometry.Rectangle, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) -> uiwidgets.Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L461)
 
 Enable replacement imports only when no other request or commit is active.
 
@@ -499,7 +499,7 @@ Enable replacement imports only when no other request or commit is active.
 share_prepare_import_preview :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, layout: sharinglayout.Sharing_Layout, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) -> Share_Import_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L347)
 
 Prepare staged import rows and actions from one resolved exchange snapshot.
 
@@ -511,7 +511,7 @@ Prepare staged import rows and actions from one resolved exchange snapshot.
 share_prepare_import_rows :: proc(state: ^core.Euclid_General_State, panel, list: geometry.Rectangle, frame: input.Input_Frame, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L487)
 
 Route staged checkbox changes and warnings in source collection order.
 
@@ -523,7 +523,7 @@ Route staged checkbox changes and warnings in source collection order.
 share_prepare_non_importable_rows :: proc(state: ^core.Euclid_General_State, panel, list: geometry.Rectangle, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L570)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L570)
 
 Publish non-importable entries at the bottom with their reason as a separate line.
 
@@ -535,7 +535,7 @@ Publish non-importable entries at the bottom with their reason as a separate lin
 share_reconcile_collection_selections :: proc(state: ^core.Euclid_General_State, exchange: ^sharingmodel.Exchange_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L335)
 
 Drop retired export identities and initialize choices only for a newly staged import.
 
@@ -547,7 +547,7 @@ Drop retired export identities and initialize choices only for a newly staged im
 share_register_import_warning :: proc(state: ^core.Euclid_General_State, panel, row: geometry.Rectangle, index, omitted_entry_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L531)
 
 Publish one collection's omission warning with copied localized semantic text.
 
@@ -559,7 +559,7 @@ Publish one collection's omission warning with copied localized semantic text.
 share_register_list :: proc(state: ^core.Euclid_General_State, id: int, rect, clip: geometry.Rectangle, label: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L242)
 
 Publish one scrollable checklist as an accessible panel.
 
@@ -571,7 +571,7 @@ Publish one scrollable checklist as an accessible panel.
 share_register_status :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, layout: sharinglayout.Sharing_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L369)
 
 Publish exchange feedback as a live status for assistive technology.
 
@@ -583,7 +583,7 @@ Publish exchange feedback as a live status for assistive technology.
 share_status_message :: proc(state: ^core.Euclid_General_State, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/collections_panel.odin#L681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/collections_panel.odin#L681)
 
 Resolve the current exchange feedback without hiding parser or writer failures.
 
@@ -595,7 +595,7 @@ Resolve the current exchange feedback without hiding parser or writer failures.
 sharing_content_height :: proc(panel: geometry.Rectangle, text_percent, control_percent: int, counts := Share_Collection_Counts{}) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L106)
 
 Measure both fixed PNG rows and existing GIF rows before resolving scrollbar range.
 
@@ -607,7 +607,7 @@ Measure both fixed PNG rows and existing GIF rows before resolving scrollbar ran
 sharing_layout_for_content :: proc(panel: geometry.Rectangle, text_percent, control_percent: int, scroll_y: f32, counts: Share_Collection_Counts) -> sharinglayout.Sharing_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L50)
 
 Measure the GIF-owned rows before placing collection controls below the GIF panel.
 
@@ -619,7 +619,7 @@ Measure the GIF-owned rows before placing collection controls below the GIF pane
 sharing_prepare_png_path :: proc(state: ^core.Euclid_General_State, rect: geometry.Rectangle, frame: input.Input_Frame, text: string, interactive: bool) -> uiwidgets.Input_Box_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L229)
 
 Prepare the visible saved-path field without granting text-edit authority.
 
@@ -633,6 +633,6 @@ Prepare the visible saved-path field without granting text-edit authority.
 Sharing_Preparation :: struct {layout: sharinglayout.Sharing_Layout, gif: uigif.Gif_View_Preparation, collections: Share_Collections_Preparation, button: uiwidgets.Text_Button_Result, path: uiwidgets.Input_Box_Result, path_text: string, status: contentdata.Content_Message_Id, scroll: uiwidgets.Scroll_Container_Update_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/sharing/sharing_panel.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/sharing/sharing_panel.odin#L26)
 
 Sharing_Preparation borrows published text and retains observational widget results.

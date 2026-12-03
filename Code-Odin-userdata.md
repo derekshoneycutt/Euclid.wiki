@@ -2,22 +2,22 @@
 
 # Odin Package `userdata`
 
-Source: [`src/persistence/userdata`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata)
+Source: [`src/persistence/userdata`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata)
 
 ## Source Files
 
-- [`src/persistence/userdata/collection_exchange.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin)
-- [`src/persistence/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin)
-- [`src/persistence/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin)
-- [`src/persistence/userdata/exercises.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin)
-- [`src/persistence/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin)
-- [`src/persistence/userdata/notes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin)
-- [`src/persistence/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin)
-- [`src/persistence/userdata/recording_journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin)
-- [`src/persistence/userdata/recordings.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin)
-- [`src/persistence/userdata/settings.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin)
-- [`src/persistence/userdata/statements.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin)
-- [`src/persistence/userdata/transactions.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin)
+- [`src/persistence/userdata/collection_exchange.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin)
+- [`src/persistence/userdata/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin)
+- [`src/persistence/userdata/database.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin)
+- [`src/persistence/userdata/exercises.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin)
+- [`src/persistence/userdata/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin)
+- [`src/persistence/userdata/notes.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin)
+- [`src/persistence/userdata/paths.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin)
+- [`src/persistence/userdata/recording_journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin)
+- [`src/persistence/userdata/recordings.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin)
+- [`src/persistence/userdata/settings.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin)
+- [`src/persistence/userdata/statements.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin)
+- [`src/persistence/userdata/transactions.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin)
 
 ## Enums
 
@@ -29,7 +29,7 @@ Source: [`src/persistence/userdata`](https://github.com/derekshoneycutt/Euclid/b
 User_Exercise_Operation :: enum u8 {None, Create, List, Read_Identity, Read_Reference, Update, Delete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L254)
 
 User_Exercise_Operation identifies one worker-owned store operation.
 
@@ -41,7 +41,7 @@ User_Exercise_Operation identifies one worker-owned store operation.
 User_Exercise_Request_State :: enum u8 {None, Pending, In_Flight, Complete}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L286)
 
 User_Exercise_Request_State keeps one operation in the existing save lane.
 
@@ -53,7 +53,7 @@ User_Exercise_Request_State keeps one operation in the existing save lane.
 User_Recording_Journal_Operation :: enum u8 {Begin, Append, Close, Discard, Save}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L20)
 
 Identify one copied operation on the connection-local recording journal.
 
@@ -67,7 +67,7 @@ Identify one copied operation on the connection-local recording journal.
 default_database_path :: proc(allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin#L9)
 
 Return an allocator-owned durable path; the caller must delete it with allocator.
 
@@ -79,7 +79,7 @@ Return an allocator-owned durable path; the caller must delete it with allocator
 resolve_database_path :: proc(filename: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin#L24)
 
 Return an allocator-owned absolute path, including for already absolute input.
 
@@ -91,7 +91,7 @@ Return an allocator-owned absolute path, including for already absolute input.
 store_abort_open :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L524)
 
 Close a rejected open path and preserve both admission and cleanup failures.
 
@@ -103,7 +103,7 @@ Close a rejected open path and preserve both admission and cleanup failures.
 store_admit_database :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L180)
 
 Admit an empty database or verify the stable identity of an existing store.
 
@@ -115,7 +115,7 @@ Admit an empty database or verify the stable identity of an existing store.
 store_admit_existing_database :: proc(store: ^Store, read_only: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L210)
 
 Admit only the current v2 schema without rewriting the existing database.
 
@@ -127,7 +127,7 @@ Admit only the current v2 schema without rewriting the existing database.
 store_apply_batch_changes :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Batch_Apply_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L413)
 
 Apply each bounded change and preserve the first failing setting identity.
 
@@ -139,7 +139,7 @@ Apply each bounded change and preserve the first failing setting identity.
 store_apply_change :: proc(store: ^Store, change: settings.Change) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L438)
 
 Apply one prepared Set or Reset operation inside the active transaction.
 
@@ -151,7 +151,7 @@ Apply one prepared Set or Reset operation inside the active transaction.
 store_apply_collection_mutations :: proc(store: ^Store, mutations: []collections.Mutation) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L92)
 
 Replay an immutable operation batch and persist its final topology in a caller transaction.
 
@@ -163,7 +163,7 @@ Replay an immutable operation batch and persist its final topology in a caller t
 store_apply_collection_snapshot :: proc(store: ^Store, snapshot: ^collections.Set) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L445)
 
 Apply a complete snapshot, deferring parent foreign keys until commit.
 
@@ -175,7 +175,7 @@ Apply a complete snapshot, deferring parent foreign keys until commit.
 store_bind_collection_entry_identity :: proc(statement: ^sqlite.Statement, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L517)
 
 Bind collection and parent identities plus sibling order for one entry row.
 
@@ -187,7 +187,7 @@ Bind collection and parent identities plus sibling order for one entry row.
 store_bind_collection_entry_values :: proc(statement: ^sqlite.Statement, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L536)
 
 Bind entry kind, optional animation identity, and optional custom name.
 
@@ -199,7 +199,7 @@ Bind entry kind, optional animation identity, and optional custom name.
 store_bind_nullable_entry_name :: proc(statement: ^sqlite.Statement, column: int, value: ^collections.Entry, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L565)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L565)
 
 Bind one optional placement name, preserving absence as SQL NULL.
 
@@ -211,7 +211,7 @@ Bind one optional placement name, preserving absence as SQL NULL.
 store_bind_nullable_entry_uuid :: proc(statement: ^sqlite.Statement, column: int, value: uuid.Identifier, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L551)
 
 Bind one nullable entry UUID to a prepared statement column.
 
@@ -223,7 +223,7 @@ Bind one nullable entry UUID to a prepared statement column.
 store_bind_setting_value :: proc(statement: ^sqlite.Statement, kind: settings.Setting_Storage_Kind, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L505)
 
 Bind both value columns according to the catalog's scalar storage kind.
 
@@ -235,7 +235,7 @@ Bind both value columns according to the catalog's scalar storage kind.
 store_can_open :: proc(store: ^Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L87)
 
 Validate that no native resources remain before opening another database.
 
@@ -247,7 +247,7 @@ Validate that no native resources remain before opening another database.
 store_close :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L455)
 
 Close all prepared statements and the connection, preserving first cleanup error.
 
@@ -259,7 +259,7 @@ Close all prepared statements and the connection, preserving first cleanup error
 store_collect_known_settings :: proc(store: ^Store, staged: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L47)
 
 Read every catalog key into a staged preference snapshot.
 
@@ -271,7 +271,7 @@ Read every catalog key into a staged preference snapshot.
 store_collection_note_write_preflight :: proc(store: ^Store, text: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L94)
 
 Reject invalid stores and payloads before opening a write transaction.
 
@@ -283,7 +283,7 @@ Reject invalid stores and payloads before opening a write transaction.
 store_collection_read_append_failure :: proc(statement: ^sqlite.Statement, failure: collections.Policy_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L599)
 
 Reset the active query while preserving an owned-record allocation failure.
 
@@ -295,7 +295,7 @@ Reset the active query while preserving an owned-record allocation failure.
 store_collection_read_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L589)
 
 Preserve an operation error while resetting the reusable read statement.
 
@@ -307,7 +307,7 @@ Preserve an operation error while resetting the reusable read statement.
 store_collection_read_reset :: proc(statement: ^sqlite.Statement) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L620)
 
 Reset one completed collection query and surface finalization-state errors.
 
@@ -319,7 +319,7 @@ Reset one completed collection query and surface finalization-state errors.
 store_column_read_failure :: proc(failure: sqlite.Error) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L333)
 
 Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 
@@ -331,7 +331,7 @@ Treat stored-class mismatches as corrupt values and propagate SQLite failures.
 store_commit_batch :: proc(store: ^Store, changes: settings.Change_Set) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L7)
 
 Commit a coalesced settings batch in one transaction.
 
@@ -343,7 +343,7 @@ Commit a coalesced settings batch in one transaction.
 store_commit_batch_internal :: proc(store: ^Store, changes: settings.Change_Set, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L12)
 
 Commit a batch with a deterministic write failure point available to tests.
 
@@ -355,7 +355,7 @@ Commit a batch with a deterministic write failure point available to tests.
 store_commit_rollback_result :: proc(store: ^Store, failure: Store_Error, id: settings.Setting_Id, has_id: bool) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L126)
 
 Preserve the failed write result and report a rollback failure as unusable.
 
@@ -367,7 +367,7 @@ Preserve the failed write result and report a rollback failure as unusable.
 store_commit_transaction :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L83)
 
 Apply and commit one nonempty transaction, rolling back every failed outcome.
 
@@ -379,7 +379,7 @@ Apply and commit one nonempty transaction, rolling back every failed outcome.
 store_commit_user_data :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L21)
 
 Commit settings and ordered collection mutations on the same store transaction.
 
@@ -391,7 +391,7 @@ Commit settings and ordered collection mutations on the same store transaction.
 store_commit_user_data_internal :: proc(store: ^Store, changes: settings.Change_Set, mutations: []collections.Mutation, fail_after_changes: int) -> Commit_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/transactions.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/transactions.odin#L29)
 
 Validate and commit one bounded immutable user-data task payload.
 
@@ -403,7 +403,7 @@ Validate and commit one bounded immutable user-data task payload.
 store_configure_writable :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L370)
 
 Apply per-connection zero-wait, rollback-journal, and full-sync policy.
 
@@ -415,7 +415,7 @@ Apply per-connection zero-wait, rollback-journal, and full-sync policy.
 store_create_schema_tables :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L410)
 
 Create the complete current schema in one initialization transaction.
 
@@ -427,7 +427,7 @@ Create the complete current schema in one initialization transaction.
 store_decode_collection :: proc(statement: ^sqlite.Statement, name_buffer: []u8) -> Collection_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L195)
 
 Decode a collection row using exact SQLite types and bounded copied text.
 
@@ -439,7 +439,7 @@ Decode a collection row using exact SQLite types and bounded copied text.
 store_decode_collection_entry :: proc(statement: ^sqlite.Statement, name_buffer: []u8) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L305)
 
 Decode one placement row and reject malformed nullable UUID columns.
 
@@ -451,7 +451,7 @@ Decode one placement row and reject malformed nullable UUID columns.
 store_decode_collection_note :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L196)
 
 Reject malformed or oversized note rows without publishing partial text.
 
@@ -463,7 +463,7 @@ Reject malformed or oversized note rows without publishing partial text.
 store_decode_collection_role :: proc(statement: ^sqlite.Statement, value: ^collections.Collection, name_buffer: []u8) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L229)
 
 Decode Favorites role versus a named user collection without label inference.
 
@@ -475,7 +475,7 @@ Decode Favorites role versus a named user collection without label inference.
 store_decode_entry_links :: proc(statement: ^sqlite.Statement) -> Collection_Entry_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L367)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L367)
 
 Decode placement, collection, and nullable parent UUID fields.
 
@@ -487,7 +487,7 @@ Decode placement, collection, and nullable parent UUID fields.
 store_decode_enum_text :: proc(id: settings.Setting_Id, value: string) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L377)
 
 Decode one persisted spelling for the application's closed text enums.
 
@@ -499,7 +499,7 @@ Decode one persisted spelling for the application's closed text enums.
 store_decode_nullable_entry_name :: proc(statement: ^sqlite.Statement, column: int, value: ^collections.Entry, name_buffer: []u8) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L336)
 
 Decode a nullable optional entry name and reject malformed stored text.
 
@@ -511,7 +511,7 @@ Decode a nullable optional entry name and reject malformed stored text.
 store_decode_setting_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L157)
 
 Decode generic columns into a known setting type, copying text before reset.
 
@@ -523,7 +523,7 @@ Decode generic columns into a known setting type, copying text before reset.
 store_delete_setting :: proc(store: ^Store, definition: settings.Setting_Definition) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L453)
 
 Delete one known preference so its current application default applies.
 
@@ -535,7 +535,7 @@ Delete one known preference so its current application default applies.
 store_enable_foreign_keys :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L279)
 
 Enable and verify referential checks on this exclusively owned connection.
 
@@ -547,7 +547,7 @@ Enable and verify referential checks on this exclusively owned connection.
 store_ensure_parent_directory :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L173)
 
 Create the containing directory only after ordinary database admission fails.
 
@@ -559,7 +559,7 @@ Create the containing directory only after ordinary database admission fails.
 store_enum_text :: proc(value: settings.Setting_Value) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L538)
 
 Serialize one closed application enum to its stable durable spelling.
 
@@ -571,7 +571,7 @@ Serialize one closed application enum to its stable durable spelling.
 store_error_is_clear :: proc(failure: Store_Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L541)
 
 Distinguish a successful store operation from a structured store failure.
 
@@ -583,7 +583,7 @@ Distinguish a successful store operation from a structured store failure.
 store_exchange_text_valid :: proc(value: string, max_bytes: int, allow_empty: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L804)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L804)
 
 Validate UTF-8 bytes and the exact database text bounds without truncation.
 
@@ -595,7 +595,7 @@ Validate UTF-8 bytes and the exact database text bounds without truncation.
 store_exec :: proc(store: ^Store, sql: string) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L431)
 
 Execute fixed store-owned SQL and return its structured SQLite failure.
 
@@ -607,7 +607,7 @@ Execute fixed store-owned SQL and return its structured SQLite failure.
 store_execute_prepared :: proc(statement: ^sqlite.Statement) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L579)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L579)
 
 Execute one store-owned parameterless statement and return its first failure.
 
@@ -619,7 +619,7 @@ Execute one store-owned parameterless statement and return its first failure.
 store_export_abort :: proc(cursor: ^Collection_Export_Cursor, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L535)
 
 Abort the snapshot after any cursor failure while preserving cleanup errors.
 
@@ -631,7 +631,7 @@ Abort the snapshot after any cursor failure while preserving cleanup errors.
 store_export_begin :: proc(store: ^Store, collection_ids: []uuid.Identifier, cursor: ^Collection_Export_Cursor) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L83)
 
 Open one read snapshot and validate every selected user collection without buffering rows.
 
@@ -643,7 +643,7 @@ Open one read snapshot and validate every selected user collection without buffe
 store_export_begin_valid :: proc(store: ^Store, collection_ids: []uuid.Identifier, cursor: ^Collection_Export_Cursor) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L114)
 
 Reject invalid ownership, selection, and cursor state before starting a transaction.
 
@@ -655,7 +655,7 @@ Reject invalid ownership, selection, and cursor state before starting a transact
 store_export_decode_entry :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L395)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L395)
 
 Decode a streamed entry row without truncating names or note text.
 
@@ -667,7 +667,7 @@ Decode a streamed entry row without truncating names or note text.
 store_export_decode_metadata :: proc(statement: ^sqlite.Statement) -> (: Collection_Export_Metadata, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L344)
 
 Decode a user collection's exact name and nonnegative export counts.
 
@@ -679,7 +679,7 @@ Decode a user collection's exact name and nonnegative export counts.
 store_export_decode_note :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L449)
 
 Decode an optional note row and its stored reading order exactly.
 
@@ -691,7 +691,7 @@ Decode an optional note row and its stored reading order exactly.
 store_export_decode_note_values :: proc(statement: ^sqlite.Statement, row: ^Collection_Export_Row) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L468)
 
 Copy note content and reading order from an existing note row.
 
@@ -703,7 +703,7 @@ Copy note content and reading order from an existing note row.
 store_export_decode_optional_name :: proc(statement: ^sqlite.Statement, column: int, row: ^Collection_Export_Row) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L424)
 
 Copy an optional custom name while preserving NULL as an empty format name.
 
@@ -715,7 +715,7 @@ Copy an optional custom name while preserving NULL as an empty format name.
 store_export_end :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L506)
 
 Finalize cursor statements and commit the completed read snapshot.
 
@@ -727,7 +727,7 @@ Finalize cursor statements and commit the completed read snapshot.
 store_export_entries_done :: proc(cursor: ^Collection_Export_Cursor) -> (: bool, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L264)
 
 Reset a finished tree query and verify its rows match the collection count.
 
@@ -739,7 +739,7 @@ Reset a finished tree query and verify its rows match the collection count.
 store_export_finalize_statements :: proc(cursor: ^Collection_Export_Cursor) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L564)
 
 Finalize both cursor-owned statements while retaining the first cleanup failure.
 
@@ -751,7 +751,7 @@ Finalize both cursor-owned statements while retaining the first cleanup failure.
 store_export_integer :: proc(statement: ^sqlite.Statement, column: int) -> (: int, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L379)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L379)
 
 Read one nonnegative SQLite integer used in collection export metadata.
 
@@ -763,7 +763,7 @@ Read one nonnegative SQLite integer used in collection export metadata.
 store_export_metadata :: proc(cursor: ^Collection_Export_Cursor, collection_id: uuid.Identifier) -> (: Collection_Export_Metadata, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L285)
 
 Read collection metadata into bounded storage and reject unsupported stored nodes.
 
@@ -775,7 +775,7 @@ Read collection metadata into bounded storage and reject unsupported stored node
 store_export_metadata_failure :: proc(failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L332)
 
 Convert a missing or ineligible export selection into a public batch error.
 
@@ -787,7 +787,7 @@ Convert a missing or ineligible export selection into a public batch error.
 store_export_metadata_row :: proc(statement: ^sqlite.Statement) -> (: Collection_Export_Metadata, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L315)
 
 Decode metadata, require exactly one row, and retain the original SQLite failure.
 
@@ -799,7 +799,7 @@ Decode metadata, require exactly one row, and retain the original SQLite failure
 store_export_next :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L172)
 
 Pull the next collection or depth-first entry row from the stable read snapshot.
 
@@ -811,7 +811,7 @@ Pull the next collection or depth-first entry row from the stable read snapshot.
 store_export_next_collection :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L199)
 
 Fetch one collection record, then prime its entry query for subsequent calls.
 
@@ -823,7 +823,7 @@ Fetch one collection record, then prime its entry query for subsequent calls.
 store_export_next_entry :: proc(cursor: ^Collection_Export_Cursor, row: ^Collection_Export_Row) -> (: bool, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L232)
 
 Fetch and exactly decode one entry row, including optional placement notes.
 
@@ -835,7 +835,7 @@ Fetch and exactly decode one entry row, including optional placement notes.
 store_export_prepare :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L125)
 
 Prepare both reusable row queries owned by the export cursor.
 
@@ -847,7 +847,7 @@ Prepare both reusable row queries owned by the export cursor.
 store_export_statement_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L497)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L497)
 
 Reset a failed metadata statement while preserving the original SQLite error.
 
@@ -859,7 +859,7 @@ Reset a failed metadata statement while preserving the original SQLite error.
 store_export_validate_selection :: proc(cursor: ^Collection_Export_Cursor) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L148)
 
 Validate all selected IDs and reject Favorites before exposing any export row.
 
@@ -871,7 +871,7 @@ Validate all selected IDs and reject Favorites before exposing any export row.
 store_fetch_known_row :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L110)
 
 Decode one result row and verify the query returns no duplicate match.
 
@@ -883,7 +883,7 @@ Decode one result row and verify the query returns no duplicate match.
 store_finalize_exercise_statements :: proc(store: ^Store, failure: ^Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L505)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L505)
 
 Finalize every exercise statement while preserving the first cleanup failure.
 
@@ -895,7 +895,7 @@ Finalize every exercise statement while preserving the first cleanup failure.
 store_finalize_owned :: proc(store: ^Store, statement: ^sqlite.Statement, failure: ^Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L279)
 
 Finalize one owned statement and retain its first teardown error.
 
@@ -907,7 +907,7 @@ Finalize one owned statement and retain its first teardown error.
 store_finalize_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L268)
 
 Finalize a temporary statement while retaining its query failure.
 
@@ -919,7 +919,7 @@ Finalize a temporary statement while retaining its query failure.
 store_finalize_recording_statements :: proc(store: ^Store, failure: ^Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L495)
 
 Finalize every recording statement while preserving the first teardown failure.
 
@@ -931,7 +931,7 @@ Finalize every recording statement while preserving the first teardown failure.
 store_finish_open :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L68)
 
 Complete schema, statement, collection, and exercise admission before publishing.
 
@@ -943,7 +943,7 @@ Complete schema, statement, collection, and exercise admission before publishing
 store_import_collections :: proc(store: ^Store, plan: ^Collection_Import_Plan) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L580)
 
 Validate and atomically insert an immutable staged collection plan.
 
@@ -955,7 +955,7 @@ Validate and atomically insert an immutable staged collection plan.
 store_import_collections_internal :: proc(store: ^Store, plan: ^Collection_Import_Plan, fail_after_inserts: int) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L586)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L586)
 
 Commit a plan with a deterministic failure point available to rollback tests.
 
@@ -967,7 +967,7 @@ Commit a plan with a deterministic failure point available to rollback tests.
 store_import_entry_valid :: proc(plan: ^Collection_Import_Plan, index: int, entry: Import_Plan_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L665)
 
 Check one entry's collection, parent, identity, sibling order, and content.
 
@@ -979,7 +979,7 @@ Check one entry's collection, parent, identity, sibling order, and content.
 store_import_injected_failure :: proc(insert_count, fail_after_inserts: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L798)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L798)
 
 Match the injected failure count after a completed insert, never before one.
 
@@ -991,7 +991,7 @@ Match the injected failure count after a completed insert, never before one.
 store_import_insert_collection :: proc(store: ^Store, value: Import_Plan_Collection, order: i64) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L726)
 
 Insert one imported user collection with a caller-provided identity and order.
 
@@ -1003,7 +1003,7 @@ Insert one imported user collection with a caller-provided identity and order.
 store_import_insert_entries :: proc(store: ^Store, plan: ^Collection_Import_Plan, insert_count: ^int, fail_after_inserts: int) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L741)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L741)
 
 Insert every plan entry and optional note, including parent links by plan index.
 
@@ -1015,7 +1015,7 @@ Insert every plan entry and optional note, including parent links by plan index.
 store_import_insert_entry :: proc(store: ^Store, plan: ^Collection_Import_Plan, value: Import_Plan_Entry) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L775)
 
 Translate a plan entry to the existing transient-binding SQLite insertion path.
 
@@ -1027,7 +1027,7 @@ Translate a plan entry to the existing transient-binding SQLite insertion path.
 store_import_insert_plan :: proc(store: ^Store, plan: ^Collection_Import_Plan, next_order: i64, fail_after_inserts: int) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L704)
 
 Insert collections, entries, and notes in one transaction without mutation-batch limits.
 
@@ -1039,7 +1039,7 @@ Insert collections, entries, and notes in one transaction without mutation-batch
 store_import_next_order :: proc(store: ^Store) -> (: i64, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L691)
 
 Read the next durable user-collection order inside the write transaction.
 
@@ -1051,7 +1051,7 @@ Read the next durable user-collection order inside the write transaction.
 store_import_plan_valid :: proc(plan: ^Collection_Import_Plan) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L647)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L647)
 
 Check every plan reference, identity, order, and stored-text bound.
 
@@ -1063,7 +1063,7 @@ Check every plan reference, identity, order, and stored-text bound.
 store_import_preflight :: proc(store: ^Store, plan: ^Collection_Import_Plan) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L620)
 
 Validate plan ownership and bounded text before acquiring the write lock.
 
@@ -1075,7 +1075,7 @@ Validate plan ownership and bounded text before acquiring the write lock.
 store_initialize_empty_database :: proc(store: ^Store, read_only, fail_initialization_after_schema: bool, header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L231)
 
 Initialize only a completely empty writable database.
 
@@ -1087,7 +1087,7 @@ Initialize only a completely empty writable database.
 store_initialize_schema :: proc(store: ^Store, fail_after_schema: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L381)
 
 Construct schema and identity atomically for a genuinely empty database.
 
@@ -1099,7 +1099,7 @@ Construct schema and identity atomically for a genuinely empty database.
 store_insert_collection :: proc(statement: ^sqlite.Statement, value: ^collections.Collection) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L472)
 
 Bind and insert one collection row using transient SQLite-owned copies.
 
@@ -1111,7 +1111,7 @@ Bind and insert one collection row using transient SQLite-owned copies.
 store_insert_collection_entry :: proc(statement: ^sqlite.Statement, value: ^collections.Entry) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L504)
 
 Bind and insert one hierarchical entry, including nullable identity links.
 
@@ -1123,7 +1123,7 @@ Bind and insert one hierarchical entry, including nullable identity links.
 store_load_collections :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L14)
 
 Load collection and entry rows from one validated SQLite snapshot.
 
@@ -1135,7 +1135,7 @@ Load collection and entry rows from one validated SQLite snapshot.
 store_load_settings :: proc(store: ^Store, preferences: ^settings.Preferences) -> Load_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L7)
 
 Load the bounded known settings from one consistent SQLite read snapshot.
 
@@ -1147,7 +1147,7 @@ Load the bounded known settings from one consistent SQLite read snapshot.
 store_note_text_has_nul :: proc(text: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L263)
 
 Detect embedded NUL without relying on SQLite's text terminator behavior.
 
@@ -1159,7 +1159,7 @@ Detect embedded NUL without relying on SQLite's text terminator behavior.
 store_note_text_is_valid :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L257)
 
 Validate note bytes before any database transaction or mutation begins.
 
@@ -1171,7 +1171,7 @@ Validate note bytes before any database transaction or mutation begins.
 store_open :: proc(store: ^Store, path: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L19)
 
 Open or safely admit one database at an explicit durable path.
 
@@ -1183,7 +1183,7 @@ Open or safely admit one database at an explicit durable path.
 store_open_connection :: proc(store: ^Store, path: string, force_read_only: bool) -> (: Store_Error, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L136)
 
 Select read/write access, falling back to read-only only for an existing file.
 
@@ -1195,7 +1195,7 @@ Select read/write access, falling back to read-only only for an existing file.
 store_open_internal :: proc(store: ^Store, path: string, fail_initialization_after_schema: bool, force_read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L24)
 
 Open a store with deterministic admission options used only by substrate tests.
 
@@ -1207,7 +1207,7 @@ Open a store with deterministic admission options used only by substrate tests.
 store_open_read_only_connection :: proc(store: ^Store, path: string) -> (: Store_Error, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L122)
 
 Open an explicitly read-only connection and retain the native failure details.
 
@@ -1219,7 +1219,7 @@ Open an explicitly read-only connection and retain the native failure details.
 store_prepare_collection_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L221)
 
 Prepare collection snapshot mutations for one writable connection.
 
@@ -1231,7 +1231,7 @@ Prepare collection snapshot mutations for one writable connection.
 store_prepare_note_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L199)
 
 Prepare placement-note writes and orphan cleanup for the writable connection.
 
@@ -1243,7 +1243,7 @@ Prepare placement-note writes and orphan cleanup for the writable connection.
 store_prepare_read_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L50)
 
 Prepare all statements required for reads and schema admission.
 
@@ -1255,7 +1255,7 @@ Prepare all statements required for reads and schema admission.
 store_prepare_setting_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L211)
 
 Prepare the settings mutation statements for one writable connection.
 
@@ -1267,7 +1267,7 @@ Prepare the settings mutation statements for one writable connection.
 store_prepare_statement :: proc(store: ^Store, statement: ^sqlite.Statement, sql: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L242)
 
 Prepare one bounded static query and map schema failures consistently.
 
@@ -1279,7 +1279,7 @@ Prepare one bounded static query and map schema failures consistently.
 store_prepare_statements :: proc(store: ^Store, read_only: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L40)
 
 Prepare only the known-key statements needed by admitted stores.
 
@@ -1291,7 +1291,7 @@ Prepare only the known-key statements needed by admitted stores.
 store_prepare_user_exercise_read_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L141)
 
 Prepare exercise lookup and schema-admission statements on either connection.
 
@@ -1303,7 +1303,7 @@ Prepare exercise lookup and schema-admission statements on either connection.
 store_prepare_user_exercise_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L174)
 
 Prepare transactional exercise changes on writable connections only.
 
@@ -1315,7 +1315,7 @@ Prepare transactional exercise changes on writable connections only.
 store_prepare_user_recording_read_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L99)
 
 Prepare saved-recording reads on writable and read-only connections.
 
@@ -1327,7 +1327,7 @@ Prepare saved-recording reads on writable and read-only connections.
 store_prepare_user_recording_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L119)
 
 Prepare transactional saved-recording replacement statements on writable stores.
 
@@ -1339,7 +1339,7 @@ Prepare transactional saved-recording replacement statements on writable stores.
 store_prepare_write_statements :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L78)
 
 Prepare all mutation statements for a writable admitted connection.
 
@@ -1351,7 +1351,7 @@ Prepare all mutation statements for a writable admitted connection.
 store_read_boolean :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L274)
 
 Require an exact boolean integer and a NULL text column.
 
@@ -1363,7 +1363,7 @@ Require an exact boolean integer and a NULL text column.
 store_read_collection_entry_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L266)
 
 Read all entry rows and preserve their UUID parent and animation links.
 
@@ -1375,7 +1375,7 @@ Read all entry rows and preserve their UUID parent and animation links.
 store_read_collection_note :: proc(store: ^Store, identity: collections.Placement_Identity, destination: []u8) -> (: Collection_Note_Read_Result, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L11)
 
 Read one eligible user-collection animation note in a consistent snapshot.
 
@@ -1387,7 +1387,7 @@ Read one eligible user-collection animation note in a consistent snapshot.
 store_read_collection_note_finish :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L180)
 
 Decode the sole row and reset the reusable statement after enforcing uniqueness.
 
@@ -1399,7 +1399,7 @@ Decode the sole row and reset the reusable statement after enforcing uniqueness.
 store_read_collection_note_row :: proc(store: ^Store, identity: collections.Placement_Identity, destination: []u8) -> (: Collection_Note_Read_Result, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L147)
 
 Read and exactly decode one placement's stored note row.
 
@@ -1411,7 +1411,7 @@ Read and exactly decode one placement's stored note row.
 store_read_collection_rows :: proc(store: ^Store, destination: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L156)
 
 Read bounded collection rows without retaining SQLite-owned memory.
 
@@ -1423,7 +1423,7 @@ Read bounded collection rows without retaining SQLite-owned memory.
 store_read_collection_snapshot :: proc(store: ^Store, snapshot: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L140)
 
 Reuse replay storage to decode and validate rows inside the caller's transaction.
 
@@ -1435,7 +1435,7 @@ Reuse replay storage to decode and validate rows inside the caller's transaction
 store_read_entry_kind :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Kind_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L392)
 
 Decode only the two persisted collection entry kinds.
 
@@ -1447,7 +1447,7 @@ Decode only the two persisted collection entry kinds.
 store_read_enum_text :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L344)
 
 Require a bounded text enum and a NULL integer column.
 
@@ -1459,7 +1459,7 @@ Require a bounded text enum and a NULL integer column.
 store_read_header :: proc(store: ^Store) -> Store_Header {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L296)
 
 Read and validate the database identity, version, and initial emptiness.
 
@@ -1471,7 +1471,7 @@ Read and validate the database identity, version, and initial emptiness.
 store_read_integer :: proc(statement: ^sqlite.Statement) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L303)
 
 Require an exact integer value and a NULL text column.
 
@@ -1483,7 +1483,7 @@ Require an exact integer value and a NULL text column.
 store_read_integer_query :: proc(connection: ^sqlite.Connection, sql: string) -> (: i64, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L336)
 
 Query exactly one integer row and finalize the temporary statement.
 
@@ -1495,7 +1495,7 @@ Query exactly one integer row and finalize the temporary statement.
 store_read_known_setting :: proc(store: ^Store, id: settings.Setting_Id) -> Setting_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L80)
 
 Find one known row and decode its value without retaining SQLite column memory.
 
@@ -1507,7 +1507,7 @@ Find one known row and decode its value without retaining SQLite column memory.
 store_read_nullable_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L433)
 
 Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 
@@ -1519,7 +1519,7 @@ Copy a nullable 16-byte UUID BLOB, mapping SQL NULL to the zero identity.
 store_read_stored_value :: proc(statement: ^sqlite.Statement, id: settings.Setting_Id, kind: settings.Setting_Storage_Kind) -> Setting_Value_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L255)
 
 Read the exact scalar columns required by a setting's storage definition.
 
@@ -1531,7 +1531,7 @@ Read the exact scalar columns required by a setting's storage definition.
 store_read_type_name :: proc(statement: ^sqlite.Statement) -> Setting_Storage_Type_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L190)
 
 Read the bounded discriminator string from its statement-owned column.
 
@@ -1543,7 +1543,7 @@ Read the bounded discriminator string from its statement-owned column.
 store_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> Collection_Uuid_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L416)
 
 Copy an exact 16-byte UUID BLOB from a result row.
 
@@ -1555,7 +1555,7 @@ Copy an exact 16-byte UUID BLOB from a result row.
 store_recording_journal_append :: proc(store: ^Store, task: User_Recording_Journal_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L202)
 
 Append one exact encoded action; SQLite triggers enforce contiguous order.
 
@@ -1567,7 +1567,7 @@ Append one exact encoded action; SQLite triggers enforce contiguous order.
 store_recording_journal_begin :: proc(store: ^Store, task: User_Recording_Journal_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L185)
 
 Create one open TEMP definition row with the current action format.
 
@@ -1579,7 +1579,7 @@ Create one open TEMP definition row with the current action format.
 store_recording_journal_bytes_are_zero :: proc(bytes: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L472)
 
 Verify unused request bytes are zero for non-append operations.
 
@@ -1591,7 +1591,7 @@ Verify unused request bytes are zero for non-append operations.
 store_recording_journal_close :: proc(store: ^Store, task: User_Recording_Journal_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L226)
 
 Close take membership on its serialized journal row.
 
@@ -1603,7 +1603,7 @@ Close take membership on its serialized journal row.
 store_recording_journal_decode_row :: proc(statement: ^sqlite.Statement, action: ^recording.Recording_Action) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L384)
 
 Copy one row's sequence and BLOB before validating its format version.
 
@@ -1615,7 +1615,7 @@ Copy one row's sequence and BLOB before validating its format version.
 store_recording_journal_definition_exists :: proc(store: ^Store, take_generation: u64) -> User_Recording_Journal_Definition_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L266)
 
 Check the TEMP definition before reading so empty takes remain distinguishable.
 
@@ -1627,7 +1627,7 @@ Check the TEMP definition before reading so empty takes remain distinguishable.
 store_recording_journal_definition_row :: proc(statement: ^sqlite.Statement) -> User_Recording_Journal_Definition_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L300)
 
 Validate the TEMP take definition fields while its row is current.
 
@@ -1639,7 +1639,7 @@ Validate the TEMP take definition fields while its row is current.
 store_recording_journal_discard :: proc(store: ^Store, task: User_Recording_Journal_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L253)
 
 Delete one take and let the TEMP foreign key cascade its action rows.
 
@@ -1651,7 +1651,7 @@ Delete one take and let the TEMP foreign key cascade its action rows.
 store_recording_journal_ensure_schema :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L170)
 
 Ensure connection-local TEMP tables exist without changing durable schema.
 
@@ -1663,7 +1663,7 @@ Ensure connection-local TEMP tables exist without changing durable schema.
 store_recording_journal_error :: proc(kind: Store_Error_Kind, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L445)
 
 Map a SQLite result to one explicit userdata journal failure.
 
@@ -1675,7 +1675,7 @@ Map a SQLite result to one explicit userdata journal failure.
 store_recording_journal_finalize :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L435)
 
 Finalize a statement while preserving the original operation error.
 
@@ -1687,7 +1687,7 @@ Finalize a statement while preserving the original operation error.
 store_recording_journal_finish_write :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L414)
 
 Execute one write, finalize it, and preserve the first SQLite failure.
 
@@ -1699,7 +1699,7 @@ Execute one write, finalize it, and preserve the first SQLite failure.
 store_recording_journal_finish_write_sqlite :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L421)
 
 Step one prepared write to Done and finalize on all paths.
 
@@ -1711,7 +1711,7 @@ Step one prepared write to Done and finalize on all paths.
 store_recording_journal_name_is_valid :: proc(task: User_Recording_Journal_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L490)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L490)
 
 Validate a copied save name and its zero-filled unused storage.
 
@@ -1723,7 +1723,7 @@ Validate a copied save name and its zero-filled unused storage.
 store_recording_journal_name_is_zero :: proc(task: User_Recording_Journal_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L482)
 
 Require non-save requests to leave name storage unused.
 
@@ -1735,7 +1735,7 @@ Require non-save requests to leave name storage unused.
 store_recording_journal_prepare :: proc(store: ^Store, statement: ^sqlite.Statement, sql: string) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L408)
 
 Prepare one static journal query without retaining SQLite row storage.
 
@@ -1747,7 +1747,7 @@ Prepare one static journal query without retaining SQLite row storage.
 store_recording_journal_read :: proc(store: ^Store, take_generation: u64, destination: []recording.Recording_Action) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L131)
 
 Copy and validate all journal rows in deterministic sequence order.
 
@@ -1759,7 +1759,7 @@ Copy and validate all journal rows in deterministic sequence order.
 store_recording_journal_read_actions :: proc(store: ^Store, take_generation: u64, destination: []recording.Recording_Action, expected_count: int) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L332)
 
 Read each BLOB into fixed storage before decoding or stepping SQLite again.
 
@@ -1771,7 +1771,7 @@ Read each BLOB into fixed storage before decoding or stepping SQLite again.
 store_recording_journal_read_result :: proc(count: int, expected_count: int, destination: []recording.Recording_Action, failure: sqlite.Error) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L366)
 
 Validate the ordered decoded actions before exposing them to the caller.
 
@@ -1783,7 +1783,7 @@ Validate the ordered decoded actions before exposing them to the caller.
 store_recording_journal_task_execute :: proc(store: ^Store, task: ^User_Recording_Journal_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L98)
 
 Execute one copied request while the existing worker owns the userdata connection.
 
@@ -1795,7 +1795,7 @@ Execute one copied request while the existing worker owns the userdata connectio
 store_recording_journal_task_failure :: proc(task: ^User_Recording_Journal_Task, kind: Store_Error_Kind, sqlite_failure: sqlite.Error = {}) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L457)
 
 Retain a validation or storage error on its immutable worker task.
 
@@ -1807,7 +1807,7 @@ Retain a validation or storage error on its immutable worker task.
 store_recording_journal_task_is_valid :: proc(task: User_Recording_Journal_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L71)
 
 Validate the full request before it reaches the shared user-data worker.
 
@@ -1819,7 +1819,7 @@ Validate the full request before it reaches the shared user-data worker.
 store_replace_collections :: proc(store: ^Store, snapshot: ^collections.Set) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L52)
 
 Persist a complete validated collection snapshot atomically.
 
@@ -1831,7 +1831,7 @@ Persist a complete validated collection snapshot atomically.
 store_reset_preserving :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/statements.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/statements.odin#L257)
 
 Reset a reusable statement while preserving the first operation failure.
 
@@ -1843,7 +1843,7 @@ Reset a reusable statement while preserving the first operation failure.
 store_rollback_failure :: proc(store: ^Store, kind: Store_Error_Kind, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L437)
 
 Roll back one failed transaction and mark the connection unusable on rollback failure.
 
@@ -1855,7 +1855,7 @@ Roll back one failed transaction and mark the connection unusable on rollback fa
 store_set_busy_timeout :: proc(store: ^Store) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L376)
 
 Set zero busy timeout on either admitted connection.
 
@@ -1867,7 +1867,7 @@ Set zero busy timeout on either admitted connection.
 store_sqlite_error_is_clear :: proc(failure: sqlite.Error) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L535)
 
 Distinguish a successful zero-valued SQLite error from a native failure.
 
@@ -1879,7 +1879,7 @@ Distinguish a successful zero-valued SQLite error from a native failure.
 store_upsert_setting :: proc(store: ^Store, definition: settings.Setting_Definition, value: settings.Setting_Value) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L475)
 
 Upsert one validated typed setting with exact scalar storage columns.
 
@@ -1891,7 +1891,7 @@ Upsert one validated typed setting with exact scalar storage columns.
 store_user_exercise_admission_failure :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1148)
 
 Reset an admission scan and report any schema-level decoding failure.
 
@@ -1903,7 +1903,7 @@ Reset an admission scan and report any schema-level decoding failure.
 store_user_exercise_admission_reset :: proc(statement: ^sqlite.Statement) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1158)
 
 Reset a successful admission scan before publishing it.
 
@@ -1915,7 +1915,7 @@ Reset a successful admission scan before publishing it.
 store_user_exercise_admit_active_rows :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1072)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1072)
 
 Validate active rows without retaining SQLite memory or allocating a catalogue.
 
@@ -1927,7 +1927,7 @@ Validate active rows without retaining SQLite memory or allocating a catalogue.
 store_user_exercise_admit_retired_rows :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1097)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1097)
 
 Validate each retired alias and prove its identity/alias cannot be live.
 
@@ -1939,7 +1939,7 @@ Validate each retired alias and prove its identity/alias cannot be live.
 store_user_exercise_alias_changed :: proc(previous, updated: User_Exercise_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1183)
 
 Compare exact alias bytes before retiring a reference on update.
 
@@ -1951,7 +1951,7 @@ Compare exact alias bytes before retiring a reference on update.
 store_user_exercise_begin :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L476)
 
 Start an immediate transaction before checking alias or identity uniqueness.
 
@@ -1963,7 +1963,7 @@ Start an immediate transaction before checking alias or identity uniqueness.
 store_user_exercise_bind_blob :: proc(statement: ^sqlite.Statement, index: int, value: []u8, prior_failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L970)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L970)
 
 Bind a BLOB only while preserving the first failed bind.
 
@@ -1975,7 +1975,7 @@ Bind a BLOB only while preserving the first failed bind.
 store_user_exercise_bind_record :: proc(statement: ^sqlite.Statement, record: User_Exercise_Record, prior_failure: sqlite.Error, inserting: bool) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L942)
 
 Bind all five insert values, or four update fields plus the stable identity.
 
@@ -1987,7 +1987,7 @@ Bind all five insert values, or four update fields plus the stable identity.
 store_user_exercise_bind_text :: proc(statement: ^sqlite.Statement, index: int, value: string, prior_failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L980)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L980)
 
 Bind TEXT only while preserving the first failed bind.
 
@@ -1999,7 +1999,7 @@ Bind TEXT only while preserving the first failed bind.
 store_user_exercise_commit :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L488)
 
 Commit a complete exercise operation and surface commit failures.
 
@@ -2011,7 +2011,7 @@ Commit a complete exercise operation and surface commit failures.
 store_user_exercise_create :: proc(store: ^Store, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L10)
 
 Create one exercise with an internally generated permanent identity.
 
@@ -2023,7 +2023,7 @@ Create one exercise with an internally generated permanent identity.
 store_user_exercise_decode :: proc(statement: ^sqlite.Statement) -> User_Exercise_Decode_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L729)
 
 Decode an exercise row into caller-owned fixed buffers and revalidate its text.
 
@@ -2035,7 +2035,7 @@ Decode an exercise row into caller-owned fixed buffers and revalidate its text.
 store_user_exercise_decode_instructions :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L801)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L801)
 
 Copy and validate the bounded exercise instructions.
 
@@ -2047,7 +2047,7 @@ Copy and validate the bounded exercise instructions.
 store_user_exercise_decode_reference :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L779)
 
 Copy and validate the bounded stable exercise alias.
 
@@ -2059,7 +2059,7 @@ Copy and validate the bounded stable exercise alias.
 store_user_exercise_decode_title :: proc(statement: ^sqlite.Statement, record: ^User_Exercise_Record) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L790)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L790)
 
 Copy and validate the bounded exercise title.
 
@@ -2071,7 +2071,7 @@ Copy and validate the bounded exercise title.
 store_user_exercise_delete :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L350)
 
 Delete one exercise and permanently retire its UUID and every historical alias.
 
@@ -2083,7 +2083,7 @@ Delete one exercise and permanently retire its UUID and every historical alias.
 store_user_exercise_delete_row :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1030)
 
 Delete the active row after its current alias has been reserved.
 
@@ -2095,7 +2095,7 @@ Delete the active row after its current alias has been reserved.
 store_user_exercise_draft_is_valid :: proc(draft: User_Exercise_Draft) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L438)
 
 Validate the required animation identity and each exact UTF-8 byte limit.
 
@@ -2107,7 +2107,7 @@ Validate the required animation identity and each exact UTF-8 byte limit.
 store_user_exercise_execute :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1042)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1042)
 
 Require one successful DML statement and reset it for symmetric reuse.
 
@@ -2119,7 +2119,7 @@ Require one successful DML statement and reset it for symmetric reuse.
 store_user_exercise_existing_row_failure :: proc(found: bool, failure: sqlite.Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L866)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L866)
 
 Distinguish SQL failures from absent identities for atomic mutations.
 
@@ -2131,7 +2131,7 @@ Distinguish SQL failures from absent identities for atomic mutations.
 store_user_exercise_identity_is_taken :: proc(store: ^Store, identity: uuid.Identifier) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L608)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L608)
 
 Reserve UUIDs that are active or permanently represented by retirement rows.
 
@@ -2143,7 +2143,7 @@ Reserve UUIDs that are active or permanently represented by retirement rows.
 store_user_exercise_insert :: proc(store: ^Store, record: User_Exercise_Record) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L933)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L933)
 
 Persist one complete generated-identity record using bound values.
 
@@ -2155,7 +2155,7 @@ Persist one complete generated-identity record using bound values.
 store_user_exercise_list :: proc(store: ^Store, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16) -> (: User_Exercise_Page, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L98)
 
 Read one deterministic page of exercises attached to an exact animation UUID.
 
@@ -2167,7 +2167,7 @@ Read one deterministic page of exercises attached to an exact animation UUID.
 store_user_exercise_list_count :: proc(store: ^Store, animation_id: uuid.Identifier) -> (: u32, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L130)
 
 Count all stored exercises for one animation before selecting a page.
 
@@ -2179,7 +2179,7 @@ Count all stored exercises for one animation before selecting a page.
 store_user_exercise_list_count_read :: proc(statement: ^sqlite.Statement) -> (: u32, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L152)
 
 Decode the count row, require statement completion, and restore prepared state.
 
@@ -2191,7 +2191,7 @@ Decode the count row, require statement completion, and restore prepared state.
 store_user_exercise_list_row :: proc(statement: ^sqlite.Statement, summary: ^User_Exercise_Summary) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L262)
 
 Validate and copy one exercise identity, animation, alias, and title.
 
@@ -2203,7 +2203,7 @@ Validate and copy one exercise identity, animation, alias, and title.
 store_user_exercise_list_rows :: proc(store: ^Store, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16, page: ^User_Exercise_Page) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L186)
 
 Copy one bounded, title-ordered window without loading instruction bodies.
 
@@ -2215,7 +2215,7 @@ Copy one bounded, title-ordered window without loading instruction bodies.
 store_user_exercise_list_rows_bind :: proc(statement: ^sqlite.Statement, animation_id: uuid.Identifier, result_offset: u32, page_limit: u16) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L203)
 
 Bind all bounded paging parameters before stepping the prepared page query.
 
@@ -2227,7 +2227,7 @@ Bind all bounded paging parameters before stepping the prepared page query.
 store_user_exercise_list_rows_copy :: proc(statement: ^sqlite.Statement, page: ^User_Exercise_Page, page_limit: u16) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L225)
 
 Decode each selected row and reset the page statement on every exit.
 
@@ -2239,7 +2239,7 @@ Decode each selected row and reset the page statement on every exit.
 store_user_exercise_make_new_record :: proc(store: ^Store, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L582)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L582)
 
 Generate an unused UUID and copy the validated draft into an owned record.
 
@@ -2251,7 +2251,7 @@ Generate an unused UUID and copy the validated draft into an owned record.
 store_user_exercise_read_after_bind :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> User_Exercise_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L669)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L669)
 
 Decode one unique result row, copy all columns, and reset its statement.
 
@@ -2263,7 +2263,7 @@ Decode one unique result row, copy all columns, and reset its statement.
 store_user_exercise_read_blob :: proc(statement: ^sqlite.Statement, identity: []u8) -> User_Exercise_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L647)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L647)
 
 Read and validate a single row selected by a bound BLOB identity.
 
@@ -2275,7 +2275,7 @@ Read and validate a single row selected by a bound BLOB identity.
 store_user_exercise_read_by_identity :: proc(store: ^Store, identity: uuid.Identifier) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L42)
 
 Read one exercise by stable identity without exposing SQLite-owned column bytes.
 
@@ -2287,7 +2287,7 @@ Read one exercise by stable identity without exposing SQLite-owned column bytes.
 store_user_exercise_read_by_reference :: proc(store: ^Store, reference: string) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L62)
 
 Read one exercise by alias and explicitly report permanently retired aliases.
 
@@ -2299,7 +2299,7 @@ Read one exercise by alias and explicitly report permanently retired aliases.
 store_user_exercise_read_finish :: proc(statement: ^sqlite.Statement, decoded: User_Exercise_Decode_Result) -> User_Exercise_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L700)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L700)
 
 Reset a decoded row and reject duplicate rows or invalid stored fields.
 
@@ -2311,7 +2311,7 @@ Reset a decoded row and reject duplicate rows or invalid stored fields.
 store_user_exercise_read_instruction_column :: proc(statement: ^sqlite.Statement, destination: []u8) -> (: u32, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L838)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L838)
 
 Copy a 32 KiB instruction field into the owned record buffer.
 
@@ -2323,7 +2323,7 @@ Copy a 32 KiB instruction field into the owned record buffer.
 store_user_exercise_read_preflight :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L423)
 
 Require a readable admitted store for one exercise lookup.
 
@@ -2335,7 +2335,7 @@ Require a readable admitted store for one exercise lookup.
 store_user_exercise_read_result :: proc(record: User_Exercise_Record, found: bool, failure: sqlite.Error) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L848)
 
 Map a successful unique-row lookup or its explicit absence.
 
@@ -2347,7 +2347,7 @@ Map a successful unique-row lookup or its explicit absence.
 store_user_exercise_read_text :: proc(statement: ^sqlite.Statement, reference: string) -> User_Exercise_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L658)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L658)
 
 Read and validate a single row selected by a bound TEXT alias.
 
@@ -2359,7 +2359,7 @@ Read and validate a single row selected by a bound TEXT alias.
 store_user_exercise_read_text_column :: proc(statement: ^sqlite.Statement, column: int, destination: []u8) -> (: u16, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L827)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L827)
 
 Copy one bounded text column and require its byte length to fit its destination.
 
@@ -2371,7 +2371,7 @@ Copy one bounded text column and require its byte length to fit its destination.
 store_user_exercise_read_uuid :: proc(statement: ^sqlite.Statement, column: int) -> User_Exercise_Uuid_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L813)
 
 Copy one nonzero UUID BLOB from the active SQLite row.
 
@@ -2383,7 +2383,7 @@ Copy one nonzero UUID BLOB from the active SQLite row.
 store_user_exercise_record_make :: proc(identity: uuid.Identifier, draft: User_Exercise_Draft) -> User_Exercise_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L631)
 
 Build the bounded record value while its input strings are still borrowed.
 
@@ -2395,7 +2395,7 @@ Build the bounded record value while its input strings are still borrowed.
 store_user_exercise_reference_available :: proc(store: ^Store, reference: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L514)
 
 Check active and retired aliases while holding the transaction's write lock.
 
@@ -2407,7 +2407,7 @@ Check active and retired aliases while holding the transaction's write lock.
 store_user_exercise_reference_is_valid :: proc(reference: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L448)
 
 Accept the stable lowercase ASCII alias grammar.
 
@@ -2419,7 +2419,7 @@ Accept the stable lowercase ASCII alias grammar.
 store_user_exercise_reference_retired :: proc(store: ^Store, reference: string) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L883)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L883)
 
 Determine whether an alias has already been retired.
 
@@ -2431,7 +2431,7 @@ Determine whether an alias has already been retired.
 store_user_exercise_reference_state :: proc(statement: ^sqlite.Statement, status: sqlite.Step_Status) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L549)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L549)
 
 Decode and reset the one active-or-retired alias state row.
 
@@ -2443,7 +2443,7 @@ Decode and reset the one active-or-retired alias state row.
 store_user_exercise_retire_alias :: proc(store: ^Store, reference: []u8, identity: uuid.Identifier, identity_retired: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L999)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L999)
 
 Insert a permanent alias tombstone with an explicit identity-retirement bit.
 
@@ -2455,7 +2455,7 @@ Insert a permanent alias tombstone with an explicit identity-retirement bit.
 store_user_exercise_retire_identity :: proc(store: ^Store, identity: uuid.Identifier) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1018)
 
 Permanently retire all old aliases when an exercise identity is deleted.
 
@@ -2467,7 +2467,7 @@ Permanently retire all old aliases when an exercise identity is deleted.
 store_user_exercise_retired_read_finish :: proc(statement: ^sqlite.Statement, status: sqlite.Step_Status) -> (: bool, : sqlite.Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L901)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L901)
 
 Validate and reset one retired-alias lookup.
 
@@ -2479,7 +2479,7 @@ Validate and reset one retired-alias lookup.
 store_user_exercise_retired_row_valid :: proc(statement: ^sqlite.Statement) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1122)
 
 Check all tombstone column types, identity state, and permanent alias exclusion.
 
@@ -2491,7 +2491,7 @@ Check all tombstone column types, identity state, and permanent alias exclusion.
 store_user_exercise_rollback :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L501)
 
 Roll back failed work while retaining both the operation and cleanup errors.
 
@@ -2503,7 +2503,7 @@ Roll back failed work while retaining both the operation and cleanup errors.
 store_user_exercise_task_create :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1290)
 
 Create from the immutable request and retain the generated record for join.
 
@@ -2515,7 +2515,7 @@ Create from the immutable request and retain the generated record for join.
 store_user_exercise_task_draft :: proc(task: ^User_Exercise_Task) -> User_Exercise_Draft {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1278)
 
 Copy task-owned draft bytes into a short-lived typed persistence input.
 
@@ -2527,7 +2527,7 @@ Copy task-owned draft bytes into a short-lived typed persistence input.
 store_user_exercise_task_execute :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1238)
 
 Execute one copied request on the settings-save worker's admitted connection.
 
@@ -2539,7 +2539,7 @@ Execute one copied request on the settings-save worker's admitted connection.
 store_user_exercise_task_is_read_only :: proc(task: User_Exercise_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1227)
 
 Identify read-only operations so an unavailable preference writer cannot block browsing.
 
@@ -2551,7 +2551,7 @@ Identify read-only operations so an unavailable preference writer cannot block b
 store_user_exercise_task_is_valid :: proc(task: User_Exercise_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1193)
 
 Verify the fixed request buffers before they cross to the worker.
 
@@ -2563,7 +2563,7 @@ Verify the fixed request buffers before they cross to the worker.
 store_user_exercise_task_list :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1270)
 
 Execute one list page and retain its bounded result for joined copy-out.
 
@@ -2575,7 +2575,7 @@ Execute one list page and retain its bounded result for joined copy-out.
 store_user_exercise_task_read_identity :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1300)
 
 Read by stable identity and retain the copied result for join.
 
@@ -2587,7 +2587,7 @@ Read by stable identity and retain the copied result for join.
 store_user_exercise_task_read_reference :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1309)
 
 Read by alias and retain the copied result for join.
 
@@ -2599,7 +2599,7 @@ Read by alias and retain the copied result for join.
 store_user_exercise_task_update :: proc(store: ^Store, task: ^User_Exercise_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1319)
 
 Update mutable fields while keeping the request's stable identity.
 
@@ -2611,7 +2611,7 @@ Update mutable fields while keeping the request's stable identity.
 store_user_exercise_text_is_valid :: proc(value: string, capacity: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L462)
 
 Require nonblank valid UTF-8 without NUL and within the byte capacity.
 
@@ -2623,7 +2623,7 @@ Require nonblank valid UTF-8 without NUL and within the byte capacity.
 store_user_exercise_update :: proc(store: ^Store, identity: uuid.Identifier, draft: User_Exercise_Draft) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L294)
 
 Replace mutable exercise fields while retaining its stable UUID.
 
@@ -2635,7 +2635,7 @@ Replace mutable exercise fields while retaining its stable UUID.
 store_user_exercise_update_commit :: proc(store: ^Store, previous, updated: User_Exercise_Record) -> (: User_Exercise_Record, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L328)
 
 Update the row, retire a changed alias, and commit as one transaction.
 
@@ -2647,7 +2647,7 @@ Update the row, retire a changed alias, and commit as one transaction.
 store_user_exercise_update_reference_check :: proc(store: ^Store, previous: User_Exercise_Record, draft: User_Exercise_Draft) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1171)
 
 Check whether the candidate alias differs from the active value before lookup.
 
@@ -2659,7 +2659,7 @@ Check whether the candidate alias differs from the active value before lookup.
 store_user_exercise_update_row :: proc(store: ^Store, record: User_Exercise_Record) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L990)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L990)
 
 Update a stable exercise record without changing its UUID.
 
@@ -2671,7 +2671,7 @@ Update a stable exercise record without changing its UUID.
 store_user_exercise_write_preflight :: proc(store: ^Store, draft: User_Exercise_Draft) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L388)
 
 Require a usable writable store and valid bounded exercise text.
 
@@ -2683,7 +2683,7 @@ Require a usable writable store and valid bounded exercise text.
 store_user_exercise_write_state :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L403)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L403)
 
 Reject store states before preparing or changing any exercise row.
 
@@ -2695,7 +2695,7 @@ Reject store states before preparing or changing any exercise row.
 store_user_recording_begin :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L377)
 
 Start an immediate durable replacement transaction.
 
@@ -2707,7 +2707,7 @@ Start an immediate durable replacement transaction.
 store_user_recording_commit :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L383)
 
 Commit a complete replacement and roll back if commit fails.
 
@@ -2719,7 +2719,7 @@ Commit a complete replacement and roll back if commit fails.
 store_user_recording_definition :: proc(store: ^Store, name: string) -> User_Recording_Definition_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L178)
 
 Resolve a definition's validated format and bounded action count by exact name.
 
@@ -2731,7 +2731,7 @@ Resolve a definition's validated format and bounded action count by exact name.
 store_user_recording_definition_row :: proc(statement: ^sqlite.Statement) -> User_Recording_Definition_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L209)
 
 Validate one definition row and restore its reusable statement.
 
@@ -2743,7 +2743,7 @@ Validate one definition row and restore its reusable statement.
 store_user_recording_delete :: proc(store: ^Store, name: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L305)
 
 Delete an exact-name definition; the foreign key removes its former actions.
 
@@ -2755,7 +2755,7 @@ Delete an exact-name definition; the foreign key removes its former actions.
 store_user_recording_insert_action :: proc(store: ^Store, name: string, action: recording.Recording_Action) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L335)
 
 Insert one encoded action row into the replacement transaction.
 
@@ -2767,7 +2767,7 @@ Insert one encoded action row into the replacement transaction.
 store_user_recording_insert_definition :: proc(store: ^Store, name: string, action_count: int) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L316)
 
 Insert a new definition row with its exact action count and format.
 
@@ -2779,7 +2779,7 @@ Insert a new definition row with its exact action count and format.
 store_user_recording_load_source :: proc(store: ^Store, take_generation: u64) -> (: []recording.Recording_Action, : Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L74)
 
 Copy the complete validated TEMP take into task-local storage for replacement.
 
@@ -2791,7 +2791,7 @@ Copy the complete validated TEMP take into task-local storage for replacement.
 store_user_recording_load_task_execute :: proc(store: ^Store, task: ^User_Recording_Load_Task) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L14)
 
 Load one complete saved definition into task-owned storage for native playback.
 
@@ -2803,7 +2803,7 @@ Load one complete saved definition into task-owned storage for native playback.
 store_user_recording_load_task_is_valid :: proc(task: ^User_Recording_Load_Task) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L37)
 
 Reject malformed identity and name fields before reading through SQLite.
 
@@ -2815,7 +2815,7 @@ Reject malformed identity and name fields before reading through SQLite.
 store_user_recording_read :: proc(store: ^Store, name: string, destination: []recording.Recording_Action) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L125)
 
 Read one exact-name recording into caller-owned bounded storage.
 
@@ -2827,7 +2827,7 @@ Read one exact-name recording into caller-owned bounded storage.
 store_user_recording_read_actions :: proc(store: ^Store, name: string, expected_count: int, destination: []recording.Recording_Action) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L238)
 
 Copy and validate all rows for one durable definition.
 
@@ -2839,7 +2839,7 @@ Copy and validate all rows for one durable definition.
 store_user_recording_read_named :: proc(store: ^Store, name: string, destination: []recording.Recording_Action) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L146)
 
 Resolve a named definition and copy its ordered actions into caller storage.
 
@@ -2851,7 +2851,7 @@ Resolve a named definition and copy its ordered actions into caller storage.
 store_user_recording_read_result :: proc(count, expected_count: int, destination: []recording.Recording_Action, failure: sqlite.Error) -> User_Recording_Journal_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L270)
 
 Reject missing, extra, malformed, or unordered persisted action rows.
 
@@ -2863,7 +2863,7 @@ Reject missing, extra, malformed, or unordered persisted action rows.
 store_user_recording_replace :: proc(store: ^Store, name: string, actions: []recording.Recording_Action) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L287)
 
 Replace a named definition and its action rows inside the caller transaction.
 
@@ -2875,7 +2875,7 @@ Replace a named definition and its action rows inside the caller transaction.
 store_user_recording_replace_transaction :: proc(store: ^Store, name: string, actions: []recording.Recording_Action) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L109)
 
 Commit a complete take replacement, rolling back every failed write.
 
@@ -2887,7 +2887,7 @@ Commit a complete take replacement, rolling back every failed write.
 store_user_recording_rollback :: proc(store: ^Store, failure: Store_Error) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L393)
 
 Preserve the original transaction error and expose rollback failure.
 
@@ -2899,7 +2899,7 @@ Preserve the original transaction error and expose rollback failure.
 store_user_recording_save :: proc(store: ^Store, take_generation: u64, name: string) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L53)
 
 Save one finalized TEMP take as an atomic exact-name replacement.
 
@@ -2911,7 +2911,7 @@ Save one finalized TEMP take as an atomic exact-name replacement.
 store_user_recording_step_write :: proc(statement: ^sqlite.Statement, failure: sqlite.Error) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L363)
 
 Execute one prepared write and reset it while retaining the first failure.
 
@@ -2923,7 +2923,7 @@ Execute one prepared write and reset it while retaining the first failure.
 store_validate_database_identity :: proc(header: Store_Header) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/database.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/database.odin#L253)
 
 Reject database ownership and schema versions without altering the file.
 
@@ -2935,7 +2935,7 @@ Reject database ownership and schema versions without altering the file.
 store_validate_note_placement :: proc(snapshot: ^collections.Set, identity: collections.Placement_Identity, writing: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L120)
 
 Verify user ownership, animation kind, placement identity, and write policy.
 
@@ -2947,7 +2947,7 @@ Verify user ownership, animation kind, placement identity, and write policy.
 store_value_type_name :: proc(kind: settings.Setting_Storage_Kind) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/settings.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/settings.odin#L242)
 
 Map one storage discriminator to its canonical database spelling.
 
@@ -2959,7 +2959,7 @@ Map one storage discriminator to its canonical database spelling.
 store_verify_collection_admission :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collections.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin#L9)
 
 Admit the persisted collection topology before a store becomes available.
 
@@ -2971,7 +2971,7 @@ Admit the persisted collection topology before a store becomes available.
 store_verify_user_exercise_admission :: proc(store: ^Store) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/exercises.odin#L1063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/exercises.odin#L1063)
 
 Read all persisted exercise rows and reject malformed stored values at admission.
 
@@ -2983,7 +2983,7 @@ Read all persisted exercise rows and reject malformed stored values at admission
 store_write_collection_note :: proc(store: ^Store, identity: collections.Placement_Identity, text: string, notes_on_top: bool) -> Store_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L56)
 
 Persist one bounded note only while its placement remains writable and eligible.
 
@@ -2995,7 +2995,7 @@ Persist one bounded note only while its placement remains writable and eligible.
 store_write_collection_note_row :: proc(store: ^Store, identity: collections.Placement_Identity, text: string, notes_on_top: bool) -> sqlite.Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/notes.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/notes.odin#L229)
 
 Upsert note text and reading order using transient, SQLite-owned copies.
 
@@ -3007,7 +3007,7 @@ Upsert note text and reading order using transient, SQLite-owned copies.
 userdata_owned_path_validate :: proc(path: string, allocator: mem.Allocator) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin#L49)
 
 Release an owned path on validation failure instead of discarding its allocation.
 
@@ -3019,7 +3019,7 @@ Release an owned path on validation failure instead of discarding its allocation
 userdata_path_is_valid :: proc(path: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin#L70)
 
 Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 
@@ -3031,7 +3031,7 @@ Reject empty paths and embedded NUL bytes at the native filesystem boundary.
 userdata_path_validate :: proc(path: string) -> (: string, : Path_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/paths.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/paths.odin#L59)
 
 Validate the stable bounded UTF-8 path contract before filesystem or SQLite use.
 
@@ -3045,7 +3045,7 @@ Validate the stable bounded UTF-8 path contract before filesystem or SQLite use.
 Collection_Export_Cursor :: struct {store: ^Store, collection_ids: []uuid.Identifier, metadata_statement: sqlite.Statement, entries_statement: sqlite.Statement, collection_index: int, active_entry_count: int, active_entry_rows: int, active_collection_id: uuid.Identifier, active_entries: bool, in_transaction: bool, ended: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L38)
 
 Collection_Export_Cursor borrows selected IDs and owns its SQLite snapshot statements.
 
@@ -3057,7 +3057,7 @@ Collection_Export_Cursor borrows selected IDs and owns its SQLite snapshot state
 Collection_Export_Row :: struct {kind: Collection_Export_Row_Kind, animation_id: uuid.Identifier, depth: int, name: [COLLECTION_EXPORT_NAME_CAPACITY]u8, name_length: int, note: [COLLECTION_EXPORT_NOTE_CAPACITY]u8, note_length: int, has_note: bool, notes_on_top: bool, entry_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L24)
 
 Collection_Export_Row is a fixed-buffer persistence row independent of the codec.
 
@@ -3069,7 +3069,7 @@ Collection_Export_Row is a fixed-buffer persistence row independent of the codec
 Collection_Import_Plan :: struct {collections: []Import_Plan_Collection, entries: []Import_Plan_Entry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L53)
 
 A Collection_Import_Plan borrows names and notes from the staged arena.
 
@@ -3081,7 +3081,7 @@ A Collection_Import_Plan borrows names and notes from the staged arena.
 Import_Plan_Entry :: struct {collection: int, parent: int, id: uuid.Identifier, animation_id: uuid.Identifier, sibling_order: int, name: string, note: string, has_note: bool, notes_on_top: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/collection_exchange.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collection_exchange.odin#L64)
 
 Import_Plan_Entry carries identity and a prior depth-first plan-local parent index.
 
@@ -3093,7 +3093,7 @@ Import_Plan_Entry carries identity and a prior depth-first plan-local parent ind
 User_Exercise_Decode_Result :: struct {record: User_Exercise_Record, valid: bool, failure: sqlite.Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L240)
 
 User_Exercise_Decode_Result reports row validity without a long return tuple.
 
@@ -3105,7 +3105,7 @@ User_Exercise_Decode_Result reports row validity without a long return tuple.
 User_Exercise_Draft :: struct {animation_id: uuid.Identifier, reference: string, title: string, instructions: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L194)
 
 User_Exercise_Draft contains caller-owned text for one validated write.
 
@@ -3117,7 +3117,7 @@ User_Exercise_Draft contains caller-owned text for one validated write.
 User_Exercise_Page :: struct {result_offset: u32, total_count: u32, returned_count: u16, more_available: bool, exercises: [USER_EXERCISE_LIST_PAGE_CAPACITY]User_Exercise_Summary}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L224)
 
 User_Exercise_Page owns one ordered, animation-scoped result window.
 
@@ -3129,7 +3129,7 @@ User_Exercise_Page owns one ordered, animation-scoped result window.
 User_Exercise_Read_Result :: struct {record: User_Exercise_Record, found: bool, failure: sqlite.Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L233)
 
 User_Exercise_Read_Result owns one decoded row and its SQLite read status.
 
@@ -3141,7 +3141,7 @@ User_Exercise_Read_Result owns one decoded row and its SQLite read status.
 User_Exercise_Record :: struct {id: uuid.Identifier, animation_id: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, title_length: u16, instructions: [USER_EXERCISE_INSTRUCTIONS_MAX_BYTES]u8, instructions_length: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L202)
 
 User_Exercise_Record owns bounded copies of every persisted field.
 
@@ -3153,7 +3153,7 @@ User_Exercise_Record owns bounded copies of every persisted field.
 User_Exercise_Summary :: struct {id: uuid.Identifier, animation_id: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, title_length: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L214)
 
 User_Exercise_Summary omits instructions from bounded browsing results.
 
@@ -3165,7 +3165,7 @@ User_Exercise_Summary omits instructions from bounded browsing results.
 User_Exercise_Task :: struct {request_id: u64, operation: User_Exercise_Operation, identity: uuid.Identifier, reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, reference_length: u8, draft_animation_id: uuid.Identifier, draft_reference: [USER_EXERCISE_REFERENCE_MAX_BYTES]u8, draft_reference_length: u8, draft_title: [USER_EXERCISE_TITLE_MAX_BYTES]u8, draft_title_length: u16, draft_instructions: [USER_EXERCISE_INSTRUCTIONS_MAX_BYTES]u8, draft_instructions_length: u32, result_offset: u32, page_limit: u16, result: User_Exercise_Record, page: User_Exercise_Page, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L265)
 
 User_Exercise_Task owns inputs and the joined result for one SQLite task.
 
@@ -3177,7 +3177,7 @@ User_Exercise_Task owns inputs and the joined result for one SQLite task.
 User_Exercise_Uuid_Result :: struct {identity: uuid.Identifier, valid: bool, failure: sqlite.Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/model.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin#L247)
 
 User_Exercise_Uuid_Result owns one copied UUID and its validation status.
 
@@ -3189,7 +3189,7 @@ User_Exercise_Uuid_Result owns one copied UUID and its validation status.
 User_Recording_Definition_Result :: struct {action_count: int, found: bool, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recordings.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recordings.odin#L7)
 
 User_Recording_Definition_Result owns the validated durable definition metadata.
 
@@ -3201,7 +3201,7 @@ User_Recording_Definition_Result owns the validated durable definition metadata.
 User_Recording_Journal_Definition_Result :: struct {action_count: int, found: bool, closed: bool, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L63)
 
 User_Recording_Journal_Definition_Result owns the validated TEMP take metadata.
 
@@ -3213,7 +3213,7 @@ User_Recording_Journal_Definition_Result owns the validated TEMP take metadata.
 User_Recording_Journal_Read_Result :: struct {action_count: int, found: bool, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L42)
 
 Own one decoded bounded action list copied out of SQLite row lifetimes.
 
@@ -3225,7 +3225,7 @@ Own one decoded bounded action list copied out of SQLite row lifetimes.
 User_Recording_Journal_Task :: struct {request_id: u64, take_generation: u64, sequence: u64, operation: User_Recording_Journal_Operation, format_version: u16, action_bytes: [USER_RECORDING_ACTION_BYTES]u8, name: [USER_RECORDING_NAME_MAX_BYTES]u8, name_length: u16, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L29)
 
 User_Recording_Journal_Task owns one generation-qualified write request.
 
@@ -3237,6 +3237,6 @@ User_Recording_Journal_Task owns one generation-qualified write request.
 User_Recording_Load_Task :: struct {request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64, name: [USER_RECORDING_NAME_MAX_BYTES]u8, name_length: u16, actions: [recording.RECORDING_MAX_ACTIONS]recording.Recording_Action, action_count: int, found: bool, failure: Store_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/persistence/userdata/recording_journal.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/recording_journal.odin#L49)
 
 User_Recording_Load_Task owns one complete saved-action read until its worker joins.

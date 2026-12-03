@@ -2,13 +2,13 @@
 
 # Odin Package `builderui`
 
-Source: [`src/view/ui/builder`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder)
+Source: [`src/view/ui/builder`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder)
 
 ## Source Files
 
-- [`src/view/ui/builder/selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/selection.odin)
-- [`src/view/ui/builder/surface.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin)
-- [`src/view/ui/builder/surface_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin)
+- [`src/view/ui/builder/selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/selection.odin)
+- [`src/view/ui/builder/surface.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin)
+- [`src/view/ui/builder/surface_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/ui/builder`](https://github.com/derekshoneycutt/Euclid/blob/f
 builder_activate_tool :: proc(builder: ^buildermodel.Runtime, requested: buildermodel.Tool_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L959)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L959)
 
 Apply a tool toggle and relinquish a prior selection when arming a tool.
 
@@ -32,7 +32,7 @@ Apply a tool toggle and relinquish a prior selection when arming a tool.
 builder_apply_brush_slider_change :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, owned_before: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1283)
 
 Preserve next-point values and selected-point drafts after slider input.
 
@@ -44,7 +44,7 @@ Preserve next-point values and selected-point drafts after slider input.
 builder_apply_palette_choice :: proc(builder: ^buildermodel.Runtime, index: int, command: ^Builder_Command_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1191)
 
 Apply a palette action to either the next-point style or selected-point draft.
 
@@ -56,7 +56,7 @@ Apply a palette action to either the next-point style or selected-point draft.
 builder_apply_pending_clear :: proc(builder: ^buildermodel.Runtime, pending: ^viewmodel.Ui_Builder_Interaction_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1111)
 
 Clear the selection after a deferred clear action.
 
@@ -68,7 +68,7 @@ Clear the selection after a deferred clear action.
 builder_apply_pending_navigation :: proc(builder: ^buildermodel.Runtime, pending: ^viewmodel.Ui_Builder_Interaction_State, command: ^Builder_Command_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1038)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1038)
 
 Apply one admitted deferred selection, tool toggle, or visibility request.
 
@@ -80,7 +80,7 @@ Apply one admitted deferred selection, tool toggle, or visibility request.
 builder_apply_pending_selection :: proc(builder: ^buildermodel.Runtime, pending: ^viewmodel.Ui_Builder_Interaction_State, kind: viewmodel.Ui_Builder_Pending_Selection_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1082)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1082)
 
 Apply a deferred typed selection and clear its completed navigation intent.
 
@@ -92,7 +92,7 @@ Apply a deferred typed selection and clear its completed navigation intent.
 builder_apply_pending_tool :: proc(builder: ^buildermodel.Runtime, pending: ^viewmodel.Ui_Builder_Interaction_State, tool: buildermodel.Tool_Mode) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1102)
 
 Apply a deferred tool choice and clear its completed navigation intent.
 
@@ -104,7 +104,7 @@ Apply a deferred tool choice and clear its completed navigation intent.
 builder_apply_select_button_activation :: proc(state: ^core.Euclid_General_State, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L788)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L788)
 
 Preserve inspector edits before clearing selection or disarming the Point tool.
 
@@ -116,7 +116,7 @@ Preserve inspector edits before clearing selection or disarming the Point tool.
 builder_apply_tool_button_activation :: proc(state: ^core.Euclid_General_State, requested: buildermodel.Tool_Mode, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L821)
 
 Preserve a dirty point-style draft before toggling the construction tool.
 
@@ -128,7 +128,7 @@ Preserve a dirty point-style draft before toggling the construction tool.
 builder_begin_circle_drag :: proc(state: ^core.Euclid_General_State, current: buildermodel.Circle_Geometry, kind: buildermodel.Circle_Drag_Kind, mouse: geometry.Vector2, shake_enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1651)
 
 Capture the selected circle's board pointer and radial direction without changing geometry.
 
@@ -140,7 +140,7 @@ Capture the selected circle's board pointer and radial direction without changin
 builder_begin_drag :: proc(state: ^core.Euclid_General_State, point: buildermodel.Point_Identity, mouse: geometry.Vector2, shake_enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2143)
 
 Capture a second press on the selected point without moving it yet.
 
@@ -152,7 +152,7 @@ Capture a second press on the selected point without moving it yet.
 builder_begin_line_endpoint_drag :: proc(state: ^core.Euclid_General_State, endpoint: buildermodel.Line_Endpoint_Kind, mouse: geometry.Vector2, shake_enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1977)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1977)
 
 Capture the line's fixed endpoint and the pointer's board-space grab offset.
 
@@ -164,7 +164,7 @@ Capture the line's fixed endpoint and the pointer's board-space grab offset.
 builder_begin_ordinary_pointer_gesture :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1879)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1879)
 
 Select a hit shape in Select mode or begin placement with the active tool.
 
@@ -176,7 +176,7 @@ Select a hit shape in Select mode or begin placement with the active tool.
 builder_begin_placement_gesture :: proc(state: ^core.Euclid_General_State, position: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1902)
 
 Capture the selected tool's style and owner for a new placement gesture.
 
@@ -188,7 +188,7 @@ Capture the selected tool's style and owner for a new placement gesture.
 builder_begin_pointer_gesture :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1595)
 
 Capture an eligible board press or select the nearest completed shape.
 
@@ -200,7 +200,7 @@ Capture an eligible board press or select the nearest completed shape.
 builder_board_position_valid :: proc(position: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2263)
 
 Confirm that an inverse-projected position lies on the bounded drawing board.
 
@@ -212,7 +212,7 @@ Confirm that an inverse-projected position lies on the bounded drawing board.
 builder_brush_drag_emits_one_release_command :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2168)
 
 Coalesce pointer brush changes into one command on release.
 
@@ -224,7 +224,7 @@ Coalesce pointer brush changes into one command on release.
 builder_brush_slider_captured :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1305)
 
 Keep a pointer brush gesture in the inspector draft until its release frame.
 
@@ -236,7 +236,7 @@ Keep a pointer brush gesture in the inspector draft until its release frame.
 builder_brush_slider_input_frame :: proc(frame: input.Input_Frame, clip: geometry.Rectangle, owned_before: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1235)
 
 Keep captured slider motion local and filter pointer samples outside its clip.
 
@@ -248,7 +248,7 @@ Keep captured slider motion local and filter pointer samples outside its clip.
 builder_brush_slider_params :: proc(state: ^core.Euclid_General_State, request: Builder_Brush_Slider_Input) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1252)
 
 Build the slider contract from the prepared Builder surface and owner state.
 
@@ -260,7 +260,7 @@ Build the slider contract from the prepared Builder surface and owner state.
 builder_button_semantics :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, request: Builder_Button_Semantics_Input) -> uiwidgets.Button_Semantics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L890)
 
 Build semantic button metadata for one control in the Builder surface.
 
@@ -272,7 +272,7 @@ Build semantic button metadata for one control in the Builder surface.
 builder_cancel_gesture :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2720)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2720)
 
 Cancel only the active pointer gesture and its owner capture.
 
@@ -284,7 +284,7 @@ Cancel only the active pointer gesture and its owner capture.
 builder_circle_center_drag_preserves_grab_offset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1230)
 
 Center dragging preserves the grab offset and emits the previewed geometry.
 
@@ -296,7 +296,7 @@ Center dragging preserves the grab offset and emits the previewed geometry.
 builder_circle_click_uses_minimum_radius :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L556)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L556)
 
 A Circle click produces the same minimum radius as the held preview.
 
@@ -308,7 +308,7 @@ A Circle click produces the same minimum radius as the held preview.
 builder_circle_display_brush_size :: proc(state: ^core.Euclid_General_State, circle: ^buildermodel.Circle_Record) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3075)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3075)
 
 Return the immutable circle brush with the selected, ready pulse applied.
 
@@ -320,7 +320,7 @@ Return the immutable circle brush with the selected, ready pulse applied.
 builder_circle_drag_cancel_preserves_accepted_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1396)
 
 A stale selection or lost capture discards only the transient Circle drag.
 
@@ -332,7 +332,7 @@ A stale selection or lost capture discards only the transient Circle drag.
 builder_circle_drag_is_valid :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1723)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1723)
 
 Validate the exact capture, selection revision, and visible circle lifetime.
 
@@ -344,7 +344,7 @@ Validate the exact capture, selection revision, and visible circle lifetime.
 builder_circle_drag_preview_clamps_to_board :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1294)
 
 Center and radius drags clamp at the board and agree with their release request.
 
@@ -356,7 +356,7 @@ Center and radius drags clamp at the board and agree with their release request.
 builder_circle_first_press_selects_before_editing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1355)
 
 The first outline press selects; only a subsequent press captures a handle.
 
@@ -368,7 +368,7 @@ The first outline press selects; only a subsequent press captures a handle.
 builder_circle_frame_cache_breathes_without_changing_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1988)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1988)
 
 Apply Circle breathing to its matching frame-cache item without changing geometry.
 
@@ -380,7 +380,7 @@ Apply Circle breathing to its matching frame-cache item without changing geometr
 builder_circle_frame_cache_uses_effective_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1453)
 
 Frame-cache rendering uses active and admitted previews without changing records.
 
@@ -392,7 +392,7 @@ Frame-cache rendering uses active and admitted previews without changing records
 builder_circle_gesture_preview_matches_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L524)
 
 Circle drag preview and release resolve the same clamped geometry and captured style.
 
@@ -404,7 +404,7 @@ Circle drag preview and release resolve the same clamped geometry and captured s
 builder_circle_handle_hits_ignore_breathing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1375)
 
 Center priority and hit radii stay stable across breathing and reduced motion.
 
@@ -416,7 +416,7 @@ Center priority and hit radii stay stable across breathing and reduced motion.
 builder_circle_hit_testing_and_selection_priority :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1115)
 
 Select mode chooses a visible circle by distance and creation order.
 
@@ -428,7 +428,7 @@ Select mode chooses a visible circle by distance and creation order.
 builder_circle_hit_testing_competes_with_point :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1200)
 
 Circle outline hit testing competes with other shapes using the nearest target.
 
@@ -440,7 +440,7 @@ Circle outline hit testing competes with other shapes using the nearest target.
 builder_circle_infeasible_center_reports_status :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L628)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L628)
 
 Infeasible centers give localized feedback without capturing or admitting a circle.
 
@@ -452,7 +452,7 @@ Infeasible centers give localized feedback without capturing or admitting a circ
 builder_circle_inspector_emits_ordered_typed_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1920)
 
 Circle style and visibility requests retain dirty drafts until FIFO admission.
 
@@ -464,7 +464,7 @@ Circle style and visibility requests retain dirty drafts until FIFO admission.
 builder_circle_placement_cancels_on_interaction_loss :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L657)
 
 Circle placement cannot survive outside release, focus loss, or lost ownership.
 
@@ -476,7 +476,7 @@ Circle placement cannot survive outside release, focus loss, or lost ownership.
 builder_circle_placement_result :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Circle_Identity, status: buildermodel.Placement_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2840)
 
 Select and retain one admitted circle while its compass operation is pending.
 
@@ -488,7 +488,7 @@ Select and retain one admitted circle while its compass operation is pending.
 builder_circle_preview_draws_captured_geometry_and_style :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L578)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L578)
 
 Held Circle preview draws the resolved geometry with the press-time style.
 
@@ -500,7 +500,7 @@ Held Circle preview draws the resolved geometry with the press-time style.
 builder_circle_radius_drag_clamps_to_maximum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1331)
 
 A radius drag beyond the nearest edge clamps without moving the center.
 
@@ -512,7 +512,7 @@ A radius drag beyond the nearest edge clamps without moving the center.
 builder_circle_radius_drag_uses_radial_displacement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1260)
 
 Circumference drags use the original radial direction, not tangential distance.
 
@@ -524,7 +524,7 @@ Circumference drags use the original radial direction, not tangential distance.
 builder_circle_status_message :: proc(builder: ^buildermodel.Runtime, circle: ^buildermodel.Circle_Record) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3661)
 
 Select status for a selected circle and its pending ordered changes.
 
@@ -536,7 +536,7 @@ Select status for a selected circle and its pending ordered changes.
 builder_circle_tool_uses_its_own_control_and_status :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L712)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L712)
 
 Circle has its own toolbar identity and localized armed status.
 
@@ -548,7 +548,7 @@ Circle has its own toolbar identity and localized armed status.
 builder_clear_pending_action :: proc(pending: ^viewmodel.Ui_Builder_Interaction_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1143)
 
 Clear one completed deferred command without disturbing scroll state.
 
@@ -560,7 +560,7 @@ Clear one completed deferred command without disturbing scroll state.
 builder_clear_selection :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L803)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L803)
 
 Return to neutral selection mode without discarding the next-point style.
 
@@ -572,7 +572,7 @@ Return to neutral selection mode without discarding the next-point style.
 builder_clear_shape_drags :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2748)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2748)
 
 Discard transient line and circle handle previews without touching queued edits.
 
@@ -584,7 +584,7 @@ Discard transient line and circle handle previews without touching queued edits.
 builder_command_result :: proc(state: ^core.Euclid_General_State, request: Builder_Command_Request, admitted: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2922)
 
 Retire a deferred visibility intent only after its exact FIFO command is admitted.
 
@@ -596,7 +596,7 @@ Retire a deferred visibility intent only after its exact FIFO command is admitte
 builder_consider_circle_hits :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, scale: worldmodel.Iso_Scale, best: ^Builder_Hit_Accumulator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2355)
 
 Consider completed visible circles using their projected full outline.
 
@@ -608,7 +608,7 @@ Consider completed visible circles using their projected full outline.
 builder_consider_line_hits :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, scale: worldmodel.Iso_Scale, best: ^Builder_Hit_Accumulator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2322)
 
 Consider completed visible line segments against the nearest screen-space hit.
 
@@ -620,7 +620,7 @@ Consider completed visible line segments against the nearest screen-space hit.
 builder_consider_point_hits :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, scale: worldmodel.Iso_Scale, best: ^Builder_Hit_Accumulator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2286)
 
 Consider completed visible points against the nearest screen-space hit.
 
@@ -632,7 +632,7 @@ Consider completed visible points against the nearest screen-space hit.
 builder_contextual_options_follow_builder_state :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L260)
 
 Show style controls for an armed tool, placement, or selected point.
 
@@ -644,7 +644,7 @@ Show style controls for an armed tool, placement, or selected point.
 builder_contextual_options_visible :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L657)
 
 Show style controls while either tool is armed or a shape is selected.
 
@@ -656,7 +656,7 @@ Show style controls while either tool is armed or a shape is selected.
 builder_continue_circle_drag :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1688)
 
 Continue one captured Circle edit and emit only a valid release request.
 
@@ -668,7 +668,7 @@ Continue one captured Circle edit and emit only a valid release request.
 builder_continue_drag :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2171)
 
 Update a bounded preview and submit only the final valid drag position.
 
@@ -680,7 +680,7 @@ Update a bounded preview and submit only the final valid drag position.
 builder_continue_line_drag :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1827)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1827)
 
 Update a rigid preview and submit its pointer delta on release.
 
@@ -692,7 +692,7 @@ Update a rigid preview and submit its pointer delta on release.
 builder_continue_line_endpoint_drag :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2006)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2006)
 
 Continue a captured resize and retain only valid board-space previews.
 
@@ -704,7 +704,7 @@ Continue a captured resize and retain only valid board-space previews.
 builder_continue_pointer_gesture :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1506)
 
 Continue a captured placement and publish only a valid in-board release.
 
@@ -716,7 +716,7 @@ Continue a captured placement and publish only a valid in-board release.
 builder_control_press_id :: proc(id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/selection.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/selection.odin#L30)
 
 Identify a Builder control capture by its stable frame-local control id.
 
@@ -728,7 +728,7 @@ Identify a Builder control capture by its stable frame-local control id.
 builder_defer_action :: proc(state: ^core.Euclid_General_State, action: viewmodel.Ui_Builder_Pending_Action, selection: buildermodel.Selection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L981)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L981)
 
 Retain the exact user action until the dirty style draft is admitted.
 
@@ -740,7 +740,7 @@ Retain the exact user action until the dirty style draft is admitted.
 builder_drag_cancellation_restores_pending_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L159)
 
 Cancellation restores a previous pending preview and never submits a move.
 
@@ -752,7 +752,7 @@ Cancellation restores a previous pending preview and never submits a move.
 builder_drag_cancels_on_interaction_loss :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L215)
 
 Lost capture, focus, layout, and outside release discard uncommitted previews.
 
@@ -764,7 +764,7 @@ Lost capture, focus, layout, and outside release discard uncommitted previews.
 builder_drag_requires_selection_and_tracks_offset :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L124)
 
 Selection consumes the first gesture; a later drag preserves the grab offset.
 
@@ -776,7 +776,7 @@ Selection consumes the first gesture; a later drag preserves the grab offset.
 builder_draw_circle_icon :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, color: corecolor.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3457)
 
 Draw the Circle tool's unfilled circle icon.
 
@@ -788,7 +788,7 @@ Draw the Circle tool's unfilled circle icon.
 builder_draw_circle_outline :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, circle: buildermodel.Circle_Geometry, color: corecolor.Color_RGBA8, brush_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3151)
 
 Draw one projected circle with the ordinary native polyline stroke path.
 
@@ -800,7 +800,7 @@ Draw one projected circle with the ordinary native polyline stroke path.
 builder_draw_circle_placement_preview :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3120)
 
 Draw a full-circle preview from the captured or next-circle style.
 
@@ -812,7 +812,7 @@ Draw a full-circle preview from the captured or next-circle style.
 builder_draw_contextual_controls :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3414)
 
 Draw contextual style controls, point visibility actions, and status.
 
@@ -824,7 +824,7 @@ Draw contextual style controls, point visibility actions, and status.
 builder_draw_cursor_icon :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, color: corecolor.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3496)
 
 Draw a stemless cursor with a subtle inward notch along its lower edge.
 
@@ -836,7 +836,7 @@ Draw a stemless cursor with a subtle inward notch along its lower edge.
 builder_draw_endpoint_handle :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, position: geometry.Vector3, authored_color: corecolor.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3308)
 
 Draw one fixed-size endpoint affordance using the live authored-color policy.
 
@@ -848,7 +848,7 @@ Draw one fixed-size endpoint affordance using the live authored-color policy.
 builder_draw_line_icon :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, color: corecolor.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3439)
 
 Draw the Line tool's diagonal stroke icon.
 
@@ -860,7 +860,7 @@ Draw the Line tool's diagonal stroke icon.
 builder_draw_line_preview :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3169)
 
 Draw a line preview using captured style while held and current style on hover.
 
@@ -872,7 +872,7 @@ Draw a line preview using captured style while held and current style on hover.
 builder_draw_line_segment :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, positions: [2]geometry.Vector3, color: corecolor.Color_RGBA8, brush_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3192)
 
 Draw a frame-local line preview through the ordinary projected stroke path.
 
@@ -884,7 +884,7 @@ Draw a frame-local line preview through the ordinary projected stroke path.
 builder_draw_palette :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3520)
 
 Draw fixed palette swatches and indicate the active next-point color.
 
@@ -896,7 +896,7 @@ Draw fixed palette swatches and indicate the active next-point color.
 builder_draw_placement_markers :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3091)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3091)
 
 Draw the transient placement preview for the active Builder.
 
@@ -908,7 +908,7 @@ Draw the transient placement preview for the active Builder.
 builder_draw_point_icon :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, color: corecolor.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3484)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3484)
 
 Draw the Point tool's filled-dot icon.
 
@@ -920,7 +920,7 @@ Draw the Point tool's filled-dot icon.
 builder_draw_point_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, marker: Builder_Point_Marker_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3334)
 
 Draw one preview or waiting marker in the same projected ink scale as points.
 
@@ -932,7 +932,7 @@ Draw one preview or waiting marker in the same projected ink scale as points.
 builder_draw_selected_circle_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3270)
 
 Draw the selected Circle's breathing hollow center marker only when visible.
 
@@ -944,7 +944,7 @@ Draw the selected Circle's breathing hollow center marker only when visible.
 builder_draw_selected_line_handles :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3292)
 
 Draw stable, separately targetable handles for one selected visible line.
 
@@ -956,7 +956,7 @@ Draw stable, separately targetable handles for one selected visible line.
 builder_draw_selected_point_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3249)
 
 Draw the selected point's pulse without changing its authored base style.
 
@@ -968,7 +968,7 @@ Draw the selected point's pulse without changing its authored base style.
 builder_draw_slider :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, slider: uiwidgets.Integer_Slider_Result, layout: Builder_Surface_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3557)
 
 Draw the captured brush range and its current value.
 
@@ -980,7 +980,7 @@ Draw the captured brush range and its current value.
 builder_draw_status :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3581)
 
 Draw the selected-point and placement status without changing scheduler state.
 
@@ -992,7 +992,7 @@ Draw the selected-point and placement status without changing scheduler state.
 builder_draw_surface_sections :: proc(encoder: ^native.Draw_Encoder, layout: Builder_Surface_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3369)
 
 Draw the Builder panel and its two outlined component sections.
 
@@ -1004,7 +1004,7 @@ Draw the Builder panel and its two outlined component sections.
 builder_draw_text_button :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, draw: Builder_Text_Button_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3540)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3540)
 
 Draw one Builder text button using prepared action geometry.
 
@@ -1016,7 +1016,7 @@ Draw one Builder text button using prepared action geometry.
 builder_draw_toolbar_button :: proc(encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, prepared: uiwidgets.Text_Button_Result, selected: bool, scale: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3471)
 
 Draw a compact square toolbar button with the shared selected and hover feedback.
 
@@ -1028,7 +1028,7 @@ Draw a compact square toolbar button with the shared selected and hover feedback
 builder_draw_toolbar_controls :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3386)
 
 Draw the neutral, Point, Line, and Circle controls with shared hover feedback.
 
@@ -1040,7 +1040,7 @@ Draw the neutral, Point, Line, and Circle controls with shared hover feedback.
 builder_draw_waiting_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3213)
 
 Draw the pending construction marker until its operation finishes.
 
@@ -1052,7 +1052,7 @@ Draw the pending construction marker until its operation finishes.
 builder_drawing_tools_place_over_existing_shapes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1163)
 
 Drawing tools capture and complete placement over every kind of visible shape.
 
@@ -1064,7 +1064,7 @@ Drawing tools capture and complete placement over every kind of visible shape.
 builder_effective_circle_geometry :: proc(builder: ^buildermodel.Runtime, circle: ^buildermodel.Circle_Record) -> buildermodel.Circle_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2469)
 
 Resolve a circle's active gesture or most recently admitted FIFO geometry.
 
@@ -1076,7 +1076,7 @@ Resolve a circle's active gesture or most recently admitted FIFO geometry.
 builder_effective_line_geometry :: proc(builder: ^buildermodel.Runtime, line: ^buildermodel.Line_Record) -> buildermodel.Line_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2446)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2446)
 
 Resolve the newest live line geometry, including the active drag preview.
 
@@ -1088,7 +1088,7 @@ Resolve the newest live line geometry, including the active drag preview.
 builder_empty_workspace_hides_contextual_options :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L251)
 
 Keep the initial empty workspace limited to its fixed Point control.
 
@@ -1100,7 +1100,7 @@ Keep the initial empty workspace limited to its fixed Point control.
 builder_escape_pressed :: proc(frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2773)
 
 Detect an unmodified Escape press in the immutable device frame.
 
@@ -1112,7 +1112,7 @@ Detect an unmodified Escape press in the immutable device frame.
 builder_find_circle :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Circle_Identity) -> ^buildermodel.Circle_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2690)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2690)
 
 Find one retained logical circle by its generation-qualified identity.
 
@@ -1124,7 +1124,7 @@ Find one retained logical circle by its generation-qualified identity.
 builder_find_draw_circle :: proc(builder: ^buildermodel.Runtime, source_index: int, source_generation: u32) -> ^buildermodel.Circle_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3023)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3023)
 
 Find a Builder circle by the generation-qualified draw-cache source identity.
 
@@ -1136,7 +1136,7 @@ Find a Builder circle by the generation-qualified draw-cache source identity.
 builder_find_draw_line :: proc(builder: ^buildermodel.Runtime, source_index: int, source_generation: u32) -> ^buildermodel.Line_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3041)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3041)
 
 Find a Builder line by the generation-qualified draw-cache source identity.
 
@@ -1148,7 +1148,7 @@ Find a Builder line by the generation-qualified draw-cache source identity.
 builder_find_line :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Line_Identity) -> ^buildermodel.Line_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2674)
 
 Find one retained logical line without exposing a bounded slot as its identity.
 
@@ -1160,7 +1160,7 @@ Find one retained logical line without exposing a bounded slot as its identity.
 builder_find_record :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Point_Identity) -> ^buildermodel.Point_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2662)
 
 Find one retained logical point without exposing a slot as its public identity.
 
@@ -1172,7 +1172,7 @@ Find one retained logical point without exposing a slot as its public identity.
 builder_finish_circle_drag :: proc(state: ^core.Euclid_General_State, result: ^Builder_Surface_Preparation, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1753)
 
 Publish one complete preview as a typed center or radius request on release.
 
@@ -1184,7 +1184,7 @@ Publish one complete preview as a typed center or radius request on release.
 builder_finish_drag :: proc(state: ^core.Euclid_General_State, result: ^Builder_Surface_Preparation, position: geometry.Vector3, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2209)
 
 Admit an eligible release for FIFO submission, otherwise restore the preview.
 
@@ -1196,7 +1196,7 @@ Admit an eligible release for FIFO submission, otherwise restore the preview.
 builder_finish_line_endpoint_drag :: proc(state: ^core.Euclid_General_State, result: ^Builder_Surface_Preparation, requested: geometry.Vector3, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2072)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2072)
 
 Admit one validated endpoint move only on release; otherwise discard the drag.
 
@@ -1208,7 +1208,7 @@ Admit one validated endpoint move only on release; otherwise discard the drag.
 builder_finish_pointer_gesture :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1535)
 
 Admit a valid release point or end the placement without submitting it.
 
@@ -1220,7 +1220,7 @@ Admit a valid release point or end the placement without submitting it.
 builder_gesture_escape_cancels_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L742)
 
 Escape cancellation releases capture and cannot emit a placement on release.
 
@@ -1232,7 +1232,7 @@ Escape cancellation releases capture and cannot emit a placement on release.
 builder_gesture_outside_release_is_cancelled :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L764)
 
 An outside-board release cancels rather than placing at a clamped position.
 
@@ -1244,7 +1244,7 @@ An outside-board release cancels rather than placing at a clamped position.
 builder_gesture_respects_existing_press_owner :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L793)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L793)
 
 Builder cannot replace a press owner already admitted by another UI control.
 
@@ -1256,7 +1256,7 @@ Builder cannot replace a press owner already admitted by another UI control.
 builder_gesture_uses_release_position_and_captured_style :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L391)
 
 A captured gesture emits the release coordinate with its press-time style.
 
@@ -1268,7 +1268,7 @@ A captured gesture emits the release coordinate with its press-time style.
 builder_handle_selection_press :: proc(state: ^core.Euclid_General_State, hit: buildermodel.Selection, mouse: geometry.Vector2, shake_enabled: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2110)
 
 Select a newly hit shape or preserve its style draft before switching.
 
@@ -1280,7 +1280,7 @@ Select a newly hit shape or preserve its style draft before switching.
 builder_hidden_selection_retains_inspector_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2030)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2030)
 
 Hidden selection remains editable and showable until another selection is made.
 
@@ -1292,7 +1292,7 @@ Hidden selection remains editable and showable until another selection is made.
 builder_hit_candidate_is_better :: proc(distance, radius: f32, order, best_order: u64, best_distance: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2413)
 
 Choose candidates by distance first, then stable FIFO creation order.
 
@@ -1304,7 +1304,7 @@ Choose candidates by distance first, then stable FIFO creation order.
 builder_hit_test :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2) -> buildermodel.Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2269)
 
 Select the nearest completed visible Builder shape under the pointer.
 
@@ -1316,7 +1316,7 @@ Select the nearest completed visible Builder shape under the pointer.
 builder_hit_test_uses_stable_overlap_and_screen_shake :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1025)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1025)
 
 Resolve overlapping points deterministically against the shaken screen projection.
 
@@ -1328,7 +1328,7 @@ Resolve overlapping points deterministically against the shaken screen projectio
 builder_inspector_scroll_moves_controls_inside_clip :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2227)
 
 Keep the virtual Builder inspector scrollable and clipped to its fixed viewport.
 
@@ -1340,7 +1340,7 @@ Keep the virtual Builder inspector scrollable and clipped to its fixed viewport.
 builder_layout_change_invalidates_capture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2259)
 
 Release placement and scrollbar captures when the surface geometry changes.
 
@@ -1352,7 +1352,7 @@ Release placement and scrollbar captures when the surface geometry changes.
 builder_line_body_drag_cancel_preserves_queued_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1530)
 
 Cancel a body drag without losing an earlier accepted line preview.
 
@@ -1364,7 +1364,7 @@ Cancel a body drag without losing an earlier accepted line preview.
 builder_line_body_drag_clamps_and_commits_outside :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1493)
 
 The selected line body beats overlapping shapes and commits outside the board.
 
@@ -1376,7 +1376,7 @@ The selected line body beats overlapping shapes and commits outside the board.
 builder_line_body_drag_tracks_offset_and_cancels_invalid_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1562)
 
 Keep the grabbed screen-space offset and reject an invalid release projection.
 
@@ -1388,7 +1388,7 @@ Keep the grabbed screen-space offset and reject an invalid release projection.
 builder_line_click_uses_minimum_length_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L471)
 
 An exact Line click resolves to the same usable minimum line as its preview.
 
@@ -1400,7 +1400,7 @@ An exact Line click resolves to the same usable minimum line as its preview.
 builder_line_display_brush_size :: proc(state: ^core.Euclid_General_State, line: ^buildermodel.Line_Record) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3059)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3059)
 
 Return the immutable line brush with the selected, ready pulse applied.
 
@@ -1412,7 +1412,7 @@ Return the immutable line brush with the selected, ready pulse applied.
 builder_line_drag_is_valid :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1867)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1867)
 
 Require the original captured owner and visible selected line to remain valid.
 
@@ -1424,7 +1424,7 @@ Require the original captured owner and visible selected line to remain valid.
 builder_line_drag_position :: proc(state: ^core.Euclid_General_State, gesture: Builder_Pointer_Gesture_Input) -> (: geometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2061)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2061)
 
 Convert a captured screen pointer to its offset-preserving board target.
 
@@ -1436,7 +1436,7 @@ Convert a captured screen pointer to its offset-preserving board target.
 builder_line_endpoint_drag_cancellation_preserves_accepted_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1687)
 
 Cancel a later endpoint drag without discarding an earlier queued line preview.
 
@@ -1448,7 +1448,7 @@ Cancel a later endpoint drag without discarding an earlier queued line preview.
 builder_line_endpoint_drag_is_valid :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2035)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2035)
 
 Require the original captured owner and visible selected line to remain valid.
 
@@ -1460,7 +1460,7 @@ Require the original captured owner and visible selected line to remain valid.
 builder_line_endpoint_drag_moves_one_endpoint_at_a_time :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1593)
 
 Capture either selected endpoint, preserve its grab offset, and fix its mate.
 
@@ -1472,7 +1472,7 @@ Capture either selected endpoint, preserve its grab offset, and fix its mate.
 builder_line_endpoint_first_press_selects_before_resize :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1659)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1659)
 
 The first endpoint press selects its line; a later press captures its handle.
 
@@ -1484,7 +1484,7 @@ The first endpoint press selects its line; a later press captures its handle.
 builder_line_endpoint_hit_uses_distance_then_fixed_endpoint_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1730)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1730)
 
 Resolve overlapping endpoint hit targets by nearest distance, then First.
 
@@ -1496,7 +1496,7 @@ Resolve overlapping endpoint hit targets by nearest distance, then First.
 builder_line_endpoint_position :: proc(line: buildermodel.Line_Geometry, endpoint: buildermodel.Line_Endpoint_Kind) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2491)
 
 Select one coordinate from a typed line geometry endpoint.
 
@@ -1508,7 +1508,7 @@ Select one coordinate from a typed line geometry endpoint.
 builder_line_frame_cache_preserves_constructing_stroke :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1769)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1769)
 
 Preserve the native partial stroke even when an edit preview is queued.
 
@@ -1520,7 +1520,7 @@ Preserve the native partial stroke even when an edit preview is queued.
 builder_line_frame_cache_uses_effective_geometry_and_breathing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1750)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1750)
 
 Apply selected-line pulse and accepted endpoints to the normal frame draw packet.
 
@@ -1532,7 +1532,7 @@ Apply selected-line pulse and accepted endpoints to the normal frame draw packet
 builder_line_gesture_cancels_without_admission :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L494)
 
 Escape or an outside release cancels only the owned Line placement.
 
@@ -1544,7 +1544,7 @@ Escape or an outside release cancels only the owned Line placement.
 builder_line_gesture_preview_matches_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L426)
 
 Keep the line preview, valid release, and press-time style on one geometry.
 
@@ -1556,7 +1556,7 @@ Keep the line preview, valid release, and press-time style on one geometry.
 builder_line_hit_testing_selects_segment_and_newest_overlap :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1068)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1068)
 
 Prefer nearest projected geometry, then newest creation order across shapes.
 
@@ -1568,7 +1568,7 @@ Prefer nearest projected geometry, then newest creation order across shapes.
 builder_line_inspector_emits_ordered_typed_commands :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1877)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1877)
 
 Keep selected-line style, visibility, and deferred navigation generation-qualified.
 
@@ -1580,7 +1580,7 @@ Keep selected-line style, visibility, and deferred navigation generation-qualifi
 builder_line_placement_result :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Line_Identity, status: buildermodel.Placement_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2811)
 
 Select and retain one admitted line while its native pen operation is pending.
 
@@ -1592,7 +1592,7 @@ Select and retain one admitted line while its native pen operation is pending.
 builder_line_status_message :: proc(builder: ^buildermodel.Runtime, line: ^buildermodel.Line_Record) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3642)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3642)
 
 Select status for a selected line and its pending ordered changes.
 
@@ -1604,7 +1604,7 @@ Select status for a selected line and its pending ordered changes.
 builder_line_tool_uses_its_own_control_and_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L727)
 
 Keep the Line toolbar capture identity and toggle semantics distinct from Point.
 
@@ -1616,7 +1616,7 @@ Keep the Line toolbar capture identity and toggle semantics distinct from Point.
 builder_move_command_result :: proc(builder: ^buildermodel.Runtime, request: Builder_Command_Request, identity: buildermodel.Command_Identity, admitted: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2904)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2904)
 
 Keep an admitted preview until its exact FIFO command commits, or restore it.
 
@@ -1628,7 +1628,7 @@ Keep an admitted preview until its exact FIFO command commits, or restore it.
 builder_offer_toolbar_tooltip :: proc(state: ^core.Euclid_General_State, id: int, label: string, bounds: geometry.Rectangle, button: uiwidgets.Text_Button_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L769)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L769)
 
 Offer a localized toolbar label as the shared pointer and keyboard tooltip.
 
@@ -1640,7 +1640,7 @@ Offer a localized toolbar label as the shared pointer and keyboard tooltip.
 builder_options_layout :: proc(request: Builder_Options_Layout_Request) -> Builder_Options_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L432)
 
 Lay out style controls within the contextual Builder section.
 
@@ -1652,7 +1652,7 @@ Lay out style controls within the contextual Builder section.
 builder_palette_color :: proc(index: int) -> corecolor.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L201)
 
 Resolve one of the four fixed Builder palette colors.
 
@@ -1664,7 +1664,7 @@ Resolve one of the four fixed Builder palette colors.
 builder_palette_index :: proc(value: corecolor.Color_RGBA8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2576)
 
 Find the compact palette index matching a committed point color.
 
@@ -1676,7 +1676,7 @@ Find the compact palette index matching a committed point color.
 builder_palette_is_selected :: proc(builder: ^buildermodel.Runtime, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L912)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L912)
 
 Describe which palette color is currently applied to the active style draft.
 
@@ -1688,7 +1688,7 @@ Describe which palette color is currently applied to the active style draft.
 builder_palette_layout :: proc(x, y, width, gap, height: f32) -> [4]geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L469)
 
 Lay out the four equally sized Builder palette swatches.
 
@@ -1700,7 +1700,7 @@ Lay out the four equally sized Builder palette swatches.
 builder_palette_name :: proc(state: ^core.Euclid_General_State, index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L216)
 
 Resolve a Builder palette control's accessible name from the active locale.
 
@@ -1712,7 +1712,7 @@ Resolve a Builder palette control's accessible name from the active locale.
 builder_palette_selection_matches_active_color :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L283)
 
 Mark only the color currently used by the point or selected-point draft.
 
@@ -1724,7 +1724,7 @@ Mark only the color currently used by the point or selected-point draft.
 builder_pending_action_selection :: proc(pending: ^viewmodel.Ui_Builder_Interaction_State) -> buildermodel.Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1155)
 
 Rebuild the tagged identity retained by one deferred action.
 
@@ -1736,7 +1736,7 @@ Rebuild the tagged identity retained by one deferred action.
 builder_pending_selection_waits_for_style_admission :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2076)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2076)
 
 Flush a selected-point style draft before applying a deferred selection change.
 
@@ -1748,7 +1748,7 @@ Flush a selected-point style draft before applying a deferred selection change.
 builder_pending_style_request :: proc(builder: ^buildermodel.Runtime) -> Builder_Command_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1433)
 
 Build the next retryable style request from only fields edited but not admitted.
 
@@ -1760,7 +1760,7 @@ Build the next retryable style request from only fields edited but not admitted.
 builder_pending_visibility_waits_for_style_admission :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2133)
 
 Keep a visibility intent attached to its selected point until FIFO admission.
 
@@ -1772,7 +1772,7 @@ Keep a visibility intent attached to its selected point until FIFO admission.
 builder_placement_kind :: proc(tool: buildermodel.Tool_Mode) -> Builder_Placement_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1583)
 
 Map a captured model tool to its typed placement request.
 
@@ -1784,7 +1784,7 @@ Map a captured model tool to its typed placement request.
 builder_placement_result :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Point_Identity, status: buildermodel.Placement_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2783)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2783)
 
 Apply the frame-owner admission result to the waiting point and feedback state.
 
@@ -1796,7 +1796,7 @@ Apply the frame-owner admission result to the waiting point and feedback state.
 builder_point_status_message :: proc(builder: ^buildermodel.Runtime, point: ^buildermodel.Point_Record) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3623)
 
 Select status for a selected point and its pending ordered changes.
 
@@ -1808,7 +1808,7 @@ Select status for a selected point and its pending ordered changes.
 builder_prepare_board_gesture :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1463)
 
 Resolve a frame's selection, placement gesture, or one-shot placement.
 
@@ -1820,7 +1820,7 @@ Resolve a frame's selection, placement gesture, or one-shot placement.
 builder_prepare_brush_slider :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1209)
 
 Prepare a bounded brush slider and coalesce selected-point edits until release.
 
@@ -1832,7 +1832,7 @@ Prepare a bounded brush slider and coalesce selected-point edits until release.
 builder_prepare_circle_draw :: proc(state: ^core.Euclid_General_State, item: ^shapemodel.Shapes_Circle_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3008)
 
 Apply effective Circle geometry and selection styling to a frame-local draw item.
 
@@ -1844,7 +1844,7 @@ Apply effective Circle geometry and selection styling to a frame-local draw item
 builder_prepare_circle_tool_button :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L735)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L735)
 
 Prepare the Circle tool beside Line with matching localized semantics.
 
@@ -1856,7 +1856,7 @@ Prepare the Circle tool beside Line with matching localized semantics.
 builder_prepare_frame_draw_cache :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2974)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2974)
 
 Apply endpoint previews and selected-line breathing to the frame-local cache.
 
@@ -1868,7 +1868,7 @@ Apply endpoint previews and selected-line breathing to the frame-local cache.
 builder_prepare_line_tool_button :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L701)
 
 Prepare the Line tool beside Point with matching localized semantics.
 
@@ -1880,7 +1880,7 @@ Prepare the Line tool beside Point with matching localized semantics.
 builder_prepare_palette_buttons :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L853)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L853)
 
 Prepare the fixed palette buttons and apply any selected color.
 
@@ -1892,7 +1892,7 @@ Prepare the fixed palette buttons and apply any selected color.
 builder_prepare_pending_action :: proc(state: ^core.Euclid_General_State, command: ^Builder_Command_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1010)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1010)
 
 Apply deferred navigation only after all style fields have entered the FIFO.
 
@@ -1904,7 +1904,7 @@ Apply deferred navigation only after all style fields have entered the FIFO.
 builder_prepare_scroll :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L494)
 
 Prepare the contextual section's scroll range without moving the fixed header.
 
@@ -1916,7 +1916,7 @@ Prepare the contextual section's scroll range without moving the fixed header.
 builder_prepare_select_button :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L620)
 
 Prepare the neutral selection control and clear selection on activation.
 
@@ -1928,7 +1928,7 @@ Prepare the neutral selection control and clear selection on activation.
 builder_prepare_selection_draft :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2586)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2586)
 
 Rebase an inspector draft after the selected point changes or commits style.
 
@@ -1940,7 +1940,7 @@ Rebase an inspector draft after the selected point changes or commits style.
 builder_prepare_surface_controls :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, visible: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L602)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L602)
 
 Prepare Builder buttons and the brush slider without owning frame submission.
 
@@ -1952,7 +1952,7 @@ Prepare Builder buttons and the brush slider without owning frame submission.
 builder_prepare_surface_interactions :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive, semantics_visible: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L270)
 
 Prepare scrolling, semantics, controls, and board gestures for one surface frame.
 
@@ -1964,7 +1964,7 @@ Prepare scrolling, semantics, controls, and board gestures for one surface frame
 builder_prepare_tool_button :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L665)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L665)
 
 Prepare and apply the Builder tool button for one surface frame.
 
@@ -1976,7 +1976,7 @@ Prepare and apply the Builder tool button for one surface frame.
 builder_prepare_visibility_button :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, request: Builder_Visibility_Button_Input) -> uiwidgets.Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1347)
 
 Prepare one enabled Hide or Show control from the current point visibility.
 
@@ -1988,7 +1988,7 @@ Prepare one enabled Hide or Show control from the current point visibility.
 builder_prepare_visibility_buttons :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, interactive: bool, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1312)
 
 Prepare Hide and Show without allowing a dirty style edit to be overtaken.
 
@@ -2000,7 +2000,7 @@ Prepare Hide and Show without allowing a dirty style edit to be overtaken.
 builder_prepare_visibility_request :: proc(state: ^core.Euclid_General_State, builder: ^buildermodel.Runtime, visible: bool, command: ^Builder_Command_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1385)
 
 Preserve style-before-visibility FIFO ordering for selected-shape actions.
 
@@ -2012,7 +2012,7 @@ Preserve style-before-visibility FIFO ordering for selected-shape actions.
 builder_preview_tracks_screen_shake :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L812)
 
 Account for presentation shake when aligning the board preview to the pointer.
 
@@ -2024,7 +2024,7 @@ Account for presentation shake when aligning the board preview to the pointer.
 builder_projected_circle_points :: proc(circle: buildermodel.Circle_Geometry, scale: worldmodel.Iso_Scale) -> [viewworld.CIRCLE_ARC_SEGMENTS + 1]geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2386)
 
 Project a full board-space circle using the world's canonical arc sampling.
 
@@ -2036,7 +2036,7 @@ Project a full board-space circle using the world's canonical arc sampling.
 builder_rebase_circle_draft :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2648)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2648)
 
 Rebase selected-circle identity and committed inspector styling.
 
@@ -2048,7 +2048,7 @@ Rebase selected-circle identity and committed inspector styling.
 builder_rebase_line_draft :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2634)
 
 Rebase selected-line identity and committed inspector styling.
 
@@ -2060,7 +2060,7 @@ Rebase selected-line identity and committed inspector styling.
 builder_rebase_point_draft :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2620)
 
 Rebase selected-point identity and committed inspector styling.
 
@@ -2072,7 +2072,7 @@ Rebase selected-point identity and committed inspector styling.
 builder_rebase_selection_draft :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2599)
 
 Copy committed selected-shape styling into the inspector's clean draft.
 
@@ -2084,7 +2084,7 @@ Copy committed selected-shape styling into the inspector's clean draft.
 builder_reconcile_capture_layout :: proc(state: ^core.Euclid_General_State, panel, clip, world_rect: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L572)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L572)
 
 Invalidate Builder captures when its panel or world geometry changes.
 
@@ -2096,7 +2096,7 @@ Invalidate Builder captures when its panel or world geometry changes.
 builder_reconcile_surface_interaction :: proc(state: ^core.Euclid_General_State, visible, window_focused: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L293)
 
 Release Builder captures and gate input behind focus loss or modal overlays.
 
@@ -2108,7 +2108,7 @@ Release Builder captures and gate input behind focus loss or modal overlays.
 builder_reconcile_waiting_circle :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L378)
 
 Clear the transient waiting circle only after its construction completes.
 
@@ -2120,7 +2120,7 @@ Clear the transient waiting circle only after its construction completes.
 builder_reconcile_waiting_line :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L364)
 
 Clear the transient waiting line only after its own construction completes.
 
@@ -2132,7 +2132,7 @@ Clear the transient waiting line only after its own construction completes.
 builder_reconcile_waiting_point :: proc(builder: ^buildermodel.Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2706)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2706)
 
 Clear the transient waiting marker once its native operation completes.
 
@@ -2144,7 +2144,7 @@ Clear the transient waiting marker once its native operation completes.
 builder_rectangle_intersection :: proc(rect, clip: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L484)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L484)
 
 Intersect a fixed Builder section with the visible presentation clip.
 
@@ -2156,7 +2156,7 @@ Intersect a fixed Builder section with the visible presentation clip.
 builder_register_surface_semantics :: proc(state: ^core.Euclid_General_State, visible: bool, clip: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L550)
 
 Register the scrollable Builder surface as the accessible keyboard target.
 
@@ -2168,7 +2168,7 @@ Register the scrollable Builder surface as the accessible keyboard target.
 builder_rejected_move_restores_prior_preview :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L192)
 
 Queue backpressure restores the prior admitted position rather than the rejected drag.
 
@@ -2180,7 +2180,7 @@ Queue backpressure restores the prior admitted position rather than the rejected
 builder_release_surface_capture :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L589)
 
 Release only a Builder-owned gesture or scrollbar capture.
 
@@ -2192,7 +2192,7 @@ Release only a Builder-owned gesture or scrollbar capture.
 builder_resolve_circle_drag :: proc(builder: ^buildermodel.Runtime, pointer: geometry.Vector3) -> (: buildermodel.Circle_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1738)
 
 Apply pointer displacement while retaining the original grab offset.
 
@@ -2204,7 +2204,7 @@ Apply pointer displacement while retaining the original grab offset.
 builder_resolve_placement_endpoint :: proc(builder: ^buildermodel.Runtime, pointer: geometry.Vector3) -> (: geometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1566)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1566)
 
 Resolve a line endpoint from the fixed anchor or preserve a point target.
 
@@ -2216,7 +2216,7 @@ Resolve a line endpoint from the fixed anchor or preserve a point target.
 builder_screen_circle_distance_squared :: proc(point: geometry.Vector2, outline: []geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2402)
 
 Measure pointer distance to the projected full-circle polyline.
 
@@ -2228,7 +2228,7 @@ Measure pointer distance to the projected full-circle polyline.
 builder_screen_distance_squared :: proc(first, second: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2439)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2439)
 
 Measure squared screen-space distance without changing hit radius policy.
 
@@ -2240,7 +2240,7 @@ Measure squared screen-space distance without changing hit radius policy.
 builder_screen_segment_distance_squared :: proc(point, first, second: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2422)
 
 Measure the closest screen-space distance to a projected line segment.
 
@@ -2252,7 +2252,7 @@ Measure the closest screen-space distance to a projected line segment.
 builder_scroll_layout :: proc(layout: ^Builder_Surface_Layout, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L539)
 
 Offset only contextual controls; the panel, sections, and toolbar stay fixed.
 
@@ -2264,7 +2264,7 @@ Offset only contextual controls; the panel, sections, and toolbar stay fixed.
 builder_select_button_returns_to_neutral_mode :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L320)
 
 Clear selection and disarm Point while retaining the next-point style.
 
@@ -2276,7 +2276,7 @@ Clear selection and disarm Point while retaining the next-point style.
 builder_select_button_waits_for_dirty_style_admission :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L358)
 
 Admit dirty inspector edits before the Select button clears its point.
 
@@ -2288,7 +2288,7 @@ Admit dirty inspector edits before the Select button clears its point.
 builder_select_circle :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Circle_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2526)
 
 Apply a new circle selection and initialize its inspector draft.
 
@@ -2300,7 +2300,7 @@ Apply a new circle selection and initialize its inspector draft.
 builder_select_line :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Line_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2551)
 
 Apply a new line selection and initialize its inspector draft.
 
@@ -2312,7 +2312,7 @@ Apply a new line selection and initialize its inspector draft.
 builder_select_point :: proc(builder: ^buildermodel.Runtime, identity: buildermodel.Point_Identity) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2501)
 
 Apply a new selection and initialize its inspector draft from committed style.
 
@@ -2324,7 +2324,7 @@ Apply a new selection and initialize its inspector draft from committed style.
 builder_selected_circle_presentation_respects_visibility_and_motion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1953)
 
 Circle marker and stroke pulse are presentation-only and visibility-gated.
 
@@ -2336,7 +2336,7 @@ Circle marker and stroke pulse are presentation-only and visibility-gated.
 builder_selected_line_body_hit :: proc(state: ^core.Euclid_General_State, line: ^buildermodel.Line_Record, mouse: geometry.Vector2, shake_enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1811)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1811)
 
 Hit-test the selected line using the same stable tolerance as ordinary selection.
 
@@ -2348,7 +2348,7 @@ Hit-test the selected line using the same stable tolerance as ordinary selection
 builder_selected_line_endpoint_hit :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool) -> (: buildermodel.Line_Endpoint_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1945)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1945)
 
 Find a targetable selected-line endpoint before ordinary shape hit testing.
 
@@ -2360,7 +2360,7 @@ Find a targetable selected-line endpoint before ordinary shape hit testing.
 builder_selected_line_handles_are_static_and_visibility_gated :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1848)
 
 Draw two stable screen-space endpoint handles only for a ready visible selection.
 
@@ -2372,7 +2372,7 @@ Draw two stable screen-space endpoint handles only for a ready visible selection
 builder_selected_visibility :: proc(builder: ^buildermodel.Runtime) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L937)
 
 Resolve visibility from the selected generation-qualified object.
 
@@ -2384,7 +2384,7 @@ Resolve visibility from the selected generation-qualified object.
 builder_selection_breathing_scale :: proc(simulation_time: f32, reduced_motion: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3322)
 
 Return the visible radius scale for one selected-point breathing cycle.
 
@@ -2396,7 +2396,7 @@ Return the visible radius scale for one selected-point breathing cycle.
 builder_selection_breathing_scales_radius_and_respects_reduced_motion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1005)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1005)
 
 Expand the selected point in its own color, then return to base size.
 
@@ -2408,7 +2408,7 @@ Expand the selected point in its own color, then return to base size.
 builder_set_pending_visibility_command :: proc(pending: ^viewmodel.Ui_Builder_Interaction_State, command: ^Builder_Command_Request, kind: Builder_Command_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1119)
 
 Build a pending visibility command with its tagged target identity.
 
@@ -2420,7 +2420,7 @@ Build a pending visibility command with its tagged target identity.
 builder_set_placement_anchor :: proc(builder: ^buildermodel.Runtime, position: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2090)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2090)
 
 Set the captured anchor and its initial point or minimum-length line endpoint.
 
@@ -2432,7 +2432,7 @@ Set the captured anchor and its initial point or minimum-length line endpoint.
 builder_set_selection :: proc(builder: ^buildermodel.Runtime, selection: buildermodel.Selection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2482)
 
 Advance the selection revision whenever the tagged selection changes.
 
@@ -2444,7 +2444,7 @@ Advance the selection revision whenever the tagged selection changes.
 builder_status_message :: proc(builder: ^buildermodel.Runtime) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3593)
 
 Select the localized status implied by the active tool and selected shape.
 
@@ -2456,7 +2456,7 @@ Select the localized status implied by the active tool and selected shape.
 builder_status_override :: proc(builder: ^buildermodel.Runtime, current: contentdata.Content_Message_Id) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3680)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3680)
 
 Give queue and capacity failures precedence over ordinary shape status.
 
@@ -2468,7 +2468,7 @@ Give queue and capacity failures precedence over ordinary shape status.
 builder_style_command_result :: proc(builder: ^buildermodel.Runtime, request: Builder_Command_Request, admitted: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2869)
 
 Clear only the style fields admitted by the shared Builder scheduler.
 
@@ -2480,7 +2480,7 @@ Clear only the style fields admitted by the shared Builder scheduler.
 builder_style_draft_matches_selection :: proc(builder: ^buildermodel.Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L922)
 
 Report whether the inspector draft belongs to the currently tagged selection.
 
@@ -2492,7 +2492,7 @@ Report whether the inspector draft belongs to the currently tagged selection.
 builder_surface_layout :: proc(state: ^core.Euclid_General_State, panel, clip: geometry.Rectangle) -> Builder_Surface_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L311)
 
 Compute compact Builder panel geometry using the active UI scale.
 
@@ -2504,7 +2504,7 @@ Compute compact Builder panel geometry using the active UI scale.
 builder_surface_layout_result :: proc(panel: geometry.Rectangle, sections: Builder_Surface_Sections, text_size, scale: f32) -> Builder_Surface_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L392)
 
 Assemble all prepared Builder geometry into its public layout record.
 
@@ -2516,7 +2516,7 @@ Assemble all prepared Builder geometry into its public layout record.
 builder_surface_layout_sections :: proc(panel, clip: geometry.Rectangle, text_size, scale: f32) -> Builder_Surface_Sections {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L322)
 
 Compute fixed sections, toolbar controls, and contextual control geometry.
 
@@ -2528,7 +2528,7 @@ Compute fixed sections, toolbar controls, and contextual control geometry.
 builder_surface_modal_overlay_releases_capture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L2279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L2279)
 
 Modal overlays and focus loss release Builder-owned pointer captures.
 
@@ -2540,7 +2540,7 @@ Modal overlays and focus loss release Builder-owned pointer captures.
 builder_surface_overlay_active :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L304)
 
 Identify UI overlays that must own all pointer and keyboard interaction.
 
@@ -2552,7 +2552,7 @@ Identify UI overlays that must own all pointer and keyboard interaction.
 builder_surface_test_cancel_circle :: proc(state: ^core.Euclid_General_State, pointer: geometry.Vector2, mode: int, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L677)
 
 Exercise the distinct interaction-loss paths for a held Circle placement.
 
@@ -2564,7 +2564,7 @@ Exercise the distinct interaction-loss paths for a held Circle placement.
 builder_surface_test_cancel_circle_drag :: proc(state: ^core.Euclid_General_State, press: geometry.Vector2, mode: int, result: ^Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1424)
 
 Trigger capture, focus, selection, layout, generation, and outside-release losses.
 
@@ -2576,7 +2576,7 @@ Trigger capture, focus, selection, layout, generation, and outside-release losse
 builder_surface_test_circle :: proc(state: ^core.Euclid_General_State) -> buildermodel.Circle_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L89)
 
 Add one completed visible circle to the fixed Builder surface fixture.
 
@@ -2588,7 +2588,7 @@ Add one completed visible circle to the fixed Builder surface fixture.
 builder_surface_test_endpoint_drag_setup :: proc(state: ^core.Euclid_General_State, endpoint: buildermodel.Line_Endpoint_Kind) -> (: buildermodel.Line_Identity, : buildermodel.Line_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1643)
 
 Create the selected line and deterministic pointer path for one endpoint drag.
 
@@ -2600,7 +2600,7 @@ Create the selected line and deterministic pointer path for one endpoint drag.
 builder_surface_test_expect_circle_preview :: proc(t: ^testing.T, state: ^core.Euclid_General_State, preview: buildermodel.Circle_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L599)
 
 Compare the encoded preview with the resolved circle and captured style.
 
@@ -2612,7 +2612,7 @@ Compare the encoded preview with the resolved circle and captured style.
 builder_surface_test_expect_endpoint_move :: proc(t: ^testing.T, state: ^core.Euclid_General_State, result: Builder_Surface_Preparation, line: buildermodel.Line_Identity, endpoint: buildermodel.Line_Endpoint_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1630)
 
 Assert release admission and cleanup for one endpoint resize.
 
@@ -2624,7 +2624,7 @@ Assert release admission and cleanup for one endpoint resize.
 builder_surface_test_expect_line_draw_cache :: proc(t: ^testing.T, state: ^core.Euclid_General_State, first, second: geometry.Vector3, brush_size: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1824)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1824)
 
 Assert the draw-cache update preserves geometry and uses the expected brush.
 
@@ -2636,7 +2636,7 @@ Assert the draw-cache update preserves geometry and uses the expected brush.
 builder_surface_test_frame :: proc(position: geometry.Vector2, pressed, down, released: input.Input_Mouse_Buttons) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L33)
 
 Construct a focused pointer sample for one Builder gesture phase.
 
@@ -2648,7 +2648,7 @@ Construct a focused pointer sample for one Builder gesture phase.
 builder_surface_test_invalidate_circle_selection :: proc(state: ^core.Euclid_General_State, mode: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1437)
 
 Invalidate a captured Circle by selection or generation without touching its preview.
 
@@ -2660,7 +2660,7 @@ Invalidate a captured Circle by selection or generation without touching its pre
 builder_surface_test_line :: proc(state: ^core.Euclid_General_State, first, second: geometry.Vector3) -> buildermodel.Line_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L69)
 
 Add one completed visible line to the fixed Builder surface fixture.
 
@@ -2672,7 +2672,7 @@ Add one completed visible line to the fixed Builder surface fixture.
 builder_surface_test_line_draw_cache_setup :: proc(state: ^core.Euclid_General_State) -> ^buildermodel.Line_Record {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1793)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1793)
 
 Prepare one selected line and frame-cache item for focused display assertions.
 
@@ -2684,7 +2684,7 @@ Prepare one selected line and frame-cache item for focused display assertions.
 builder_surface_test_overlap_anchor :: proc(state: ^core.Euclid_General_State, shape: int) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L1144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L1144)
 
 Add one visible shape and return a board position on its selectable geometry.
 
@@ -2696,7 +2696,7 @@ Add one visible shape and return a board position on its selectable geometry.
 builder_surface_test_point :: proc(state: ^core.Euclid_General_State) -> buildermodel.Point_Identity {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L53)
 
 Add one completed visible point to the fixed Builder test fixture.
 
@@ -2708,7 +2708,7 @@ Add one completed visible point to the fixed Builder test fixture.
 builder_surface_test_screen :: proc(state: ^core.Euclid_General_State, position: geometry.Vector3) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L46)
 
 Project one board coordinate through the configured display projection.
 
@@ -2720,7 +2720,7 @@ Project one board coordinate through the configured display projection.
 builder_surface_test_select_first :: proc(t: ^testing.T, state: ^core.Euclid_General_State, point: buildermodel.Point_Identity, press, moved: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L107)
 
 Select a point with a gesture that moves but must not initiate dragging.
 
@@ -2732,7 +2732,7 @@ Select a point with a gesture that moves but must not initiate dragging.
 builder_surface_test_state_create :: proc() -> ^core.Euclid_General_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L16)
 
 Create the minimum display state needed to exercise Builder board gestures.
 
@@ -2744,7 +2744,7 @@ Create the minimum display state needed to exercise Builder board gestures.
 builder_surface_test_state_destroy :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L28)
 
 Release the test-owned state with the same allocator used by its fixture.
 
@@ -2756,7 +2756,7 @@ Release the test-owned state with the same allocator used by its fixture.
 builder_tool_semantic_value :: proc(state: ^core.Euclid_General_State, tool, requested: buildermodel.Tool_Mode) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L843)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L843)
 
 Describe the localized active or inactive tool value for accessibility.
 
@@ -2768,7 +2768,7 @@ Describe the localized active or inactive tool value for accessibility.
 builder_toolbar_buttons_layout :: proc(section: geometry.Rectangle, padding, button_size, gap: f32) -> [4]geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L418)
 
 Lay out the fixed neutral, Point, Line, and Circle controls in the toolbar row.
 
@@ -2780,7 +2780,7 @@ Lay out the fixed neutral, Point, Line, and Circle controls in the toolbar row.
 builder_toolbar_controls_are_square_and_left_aligned :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L305)
 
 Keep the neutral and Point toolbar controls square and left-aligned.
 
@@ -2792,7 +2792,7 @@ Keep the neutral and Point toolbar controls square and left-aligned.
 builder_try_begin_circle_drag :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1618)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1618)
 
 Capture the selected circle's center before its circumference or other shapes.
 
@@ -2804,7 +2804,7 @@ Capture the selected circle's center before its circumference or other shapes.
 builder_try_begin_line_drag :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1773)
 
 Capture the selected line body before testing overlapping shapes.
 
@@ -2816,7 +2816,7 @@ Capture the selected line body before testing overlapping shapes.
 builder_try_begin_line_endpoint_drag :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, shake_enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1931)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1931)
 
 Begin resizing when an eligible selected-line handle is hit.
 
@@ -2828,7 +2828,7 @@ Begin resizing when an eligible selected-line handle is hit.
 builder_unowned_release_does_not_place :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L780)
 
 A release without Builder's press capture cannot create a point.
 
@@ -2840,7 +2840,7 @@ A release without Builder's press capture cannot create a point.
 builder_update_line_endpoint_drag_preview :: proc(builder: ^buildermodel.Runtime, requested: geometry.Vector3, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2047)
 
 Keep the last valid minimum-length preview while the pointer remains captured.
 
@@ -2852,7 +2852,7 @@ Keep the last valid minimum-length preview while the pointer remains captured.
 builder_update_placement_preview :: proc(state: ^core.Euclid_General_State, mouse: geometry.Vector2, over_board, shake_enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2225)
 
 Update the idle placement preview without disturbing a pending release.
 
@@ -2864,7 +2864,7 @@ Update the idle placement preview without disturbing a pending release.
 builder_visibility_request :: proc(selection: buildermodel.Selection, visible: bool) -> (: viewmodel.Ui_Builder_Pending_Action, : Builder_Command_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L1401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L1401)
 
 Resolve one selected shape's typed hide/show request and deferred intent.
 
@@ -2876,7 +2876,7 @@ Resolve one selected shape's typed hide/show request and deferred intent.
 builder_waiting_circle_completion_preserves_newer_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L909)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L909)
 
 Pending Circle completion clears only its own feedback, preserving later selection.
 
@@ -2888,7 +2888,7 @@ Pending Circle completion clears only its own feedback, preserving later selecti
 builder_waiting_circle_draws_only_while_pending :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L937)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L937)
 
 Pending Circle feedback remains visible until construction completes or fails.
 
@@ -2900,7 +2900,7 @@ Pending Circle feedback remains visible until construction completes or fails.
 builder_waiting_line_completion_preserves_newer_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L872)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L872)
 
 A delayed line completion clears only its waiting feedback, not newer selection.
 
@@ -2912,7 +2912,7 @@ A delayed line completion clears only its waiting feedback, not newer selection.
 builder_waiting_marker_has_a_separate_draw_pass :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L965)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L965)
 
 Keep the pending construction marker separate from the preview and ready-point passes.
 
@@ -2924,7 +2924,7 @@ Keep the pending construction marker separate from the preview and ready-point p
 builder_waiting_point_completion_preserves_newer_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface_test.odin#L832)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface_test.odin#L832)
 
 Completing an admitted placement cannot overwrite a newer point selection.
 
@@ -2936,7 +2936,7 @@ Completing an admitted placement cannot overwrite a newer point selection.
 draw_encoded_builder_surface :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Builder_Surface_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L3350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L3350)
 
 Draw the Builder controls and status inside the presentation panel clip.
 
@@ -2948,7 +2948,7 @@ Draw the Builder controls and status inside the presentation panel clip.
 draw_world_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2961)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2961)
 
 Draw Builder's clipped preview and selected-point markers.
 
@@ -2960,7 +2960,7 @@ Draw Builder's clipped preview and selected-point markers.
 draw_world_waiting_marker :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L2952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L2952)
 
 Draw Builder's waiting marker on the board below tools and their shadows.
 
@@ -2972,7 +2972,7 @@ Draw Builder's waiting marker on the board below tools and their shadows.
 is_builder_selected :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/selection.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/selection.odin#L23)
 
 Return whether the selected catalogue node owns the Builder surface.
 
@@ -2984,6 +2984,6 @@ Return whether the selected catalogue node owns the Builder surface.
 prepare_builder_surface :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame) -> Builder_Surface_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/builder/surface.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/builder/surface.odin#L231)
 
 Prepare Builder controls, gestures, semantic nodes, and frame-local commands.

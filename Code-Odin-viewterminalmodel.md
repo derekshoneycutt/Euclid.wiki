@@ -2,12 +2,12 @@
 
 # Odin Package `viewterminalmodel`
 
-Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model)
+Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model)
 
 ## Source Files
 
-- [`src/view/terminal/model/highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin)
-- [`src/view/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin)
+- [`src/view/terminal/model/highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin)
+- [`src/view/terminal/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/view/terminal/model`](https://github.com/derekshoneycutt/Euclid/bl
 History_Explorer_Help :: enum u8 {None, Short, Extended}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L172)
 
 Help overlays the existing page; no second source or candidate owner is created.
 
@@ -31,7 +31,7 @@ Help overlays the existing page; no second source or candidate owner is created.
 History_Explorer_Page_Direction :: enum u8 {None, Older, Newer}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L165)
 
 History_Explorer_Page_Direction records which chronological boundary is being scanned.
 
@@ -43,7 +43,7 @@ History_Explorer_Page_Direction records which chronological boundary is being sc
 History_Explorer_Preview_Status :: enum u8 {Idle, Loading, Ready, Failed, Capacity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L156)
 
 History_Explorer_Preview_Status distinguishes current candidate source readiness.
 
@@ -55,7 +55,7 @@ History_Explorer_Preview_Status distinguishes current candidate source readiness
 History_Explorer_Status :: enum u8 {Closed, Searching, Ready, Empty, Unavailable, Failed, Capacity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L145)
 
 History_Explorer_Status describes the current bounded query/page result state.
 
@@ -67,7 +67,7 @@ History_Explorer_Status describes the current bounded query/page result state.
 Shell_Launch_Phase :: enum u8 {Inactive, Running, Closing}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L248)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L248)
 
 Shell_Launch_Phase tracks one foreground shell submission.
 
@@ -81,7 +81,7 @@ Shell_Launch_Phase tracks one foreground shell submission.
 Terminal_Graphics_Lifecycle_Proc :: proc(user_data: rawptr, pool: ^taskpool.Task_Pool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L29)
 
 Terminal_Graphics_Lifecycle_Proc releases display-owned graphics session resources.
 
@@ -93,7 +93,7 @@ Terminal_Graphics_Lifecycle_Proc releases display-owned graphics session resourc
 shell_runtime_close_begin :: proc(runtime: ^Shell_Runtime, now_ns: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L278)
 
 Begin bounded close for the current shell generation without blocking its owner.
 
@@ -105,7 +105,7 @@ Begin bounded close for the current shell generation without blocking its owner.
 shell_runtime_close_finished :: proc(runtime: ^Shell_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L270)
 
 Report whether one bounded shell close no longer owns an active backend operation.
 
@@ -117,7 +117,7 @@ Report whether one bounded shell close no longer owns an active backend operatio
 shell_terminfo_directory :: proc(runtime: ^Shell_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L315)
 
 shell_terminfo_directory returns the packaged terminfo directory captured at startup.
 
@@ -129,7 +129,7 @@ shell_terminfo_directory returns the packaged terminfo directory captured at sta
 shell_working_directory :: proc(runtime: ^Shell_Runtime) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L306)
 
 shell_working_directory returns the absolute cwd snapshot owned by the shell runtime.
 
@@ -143,7 +143,7 @@ shell_working_directory returns the absolute cwd snapshot owned by the shell run
 History_Explorer_State :: struct {query_editor: termhist.Termhist_State, rows: []termhiststore.History_Candidate_Summary, row_ranges: [termhistsearch.HISTORY_SEARCH_RANGE_MAX]termhistsearch.Search_Range, summaries: []u8, preview_source: []u8, initialized: bool, active: bool, close_requested: bool, accept_requested: bool, query_dirty: bool, search_pending: bool, preview_pending: bool, opening_generation: u64, query_generation: u64, identity: historyruntime.History_Explorer_Identity, next_search_request_id: u64, next_preview_request_id: u64, search_request_id: u64, preview_request_id: u64, status: History_Explorer_Status, preview_status: History_Explorer_Preview_Status, row_count: int, selected_index: int, preview_record: termhiststore.History_Record, preview_matches: termhiststore.History_Match_Ranges, preview_length: int, search_direction: History_Explorer_Page_Direction, search_cursor: termhiststore.History_Browse_Cursor, search_cursor_valid: bool, page_older_cursor: termhiststore.History_Browse_Cursor, page_older_cursor_valid: bool, page_newer_cursor: termhiststore.History_Browse_Cursor, page_newer_cursor_valid: bool, older_available: bool, newer_available: bool, page_request: History_Explorer_Page_Direction, list_scroll_rows: int, list_visible_selection: int, query_pointer_selecting: bool, preview_scroll_lines: int, status_failure: termhiststore.History_Store_Error, skipped_regex_count: int, help: History_Explorer_Help, help_scroll_lines: int, saved_query: [termhiststore.HISTORY_SEARCH_QUERY_MAX_BYTES]u8, saved_query_length: int, saved_query_cursor: int, saved_query_anchor: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L180)
 
 History_Explorer_State owns one bounded transient query and one candidate page.
 Its variable-sized buffers are allocated and released with the Terminal generation.
@@ -156,7 +156,7 @@ Its variable-sized buffers are allocated and released with the Terminal generati
 Shell_Runtime :: struct {backend: termsession.Native_Terminal_Backend, session: termsession.Terminal_Session_Manager, cleanup: termsession.Process_Cleanup_Registry, close: termsession.Terminal_Process_Close_Coordinator, phase: Shell_Launch_Phase, request_id: protocol.Request_Id, operation_id: termsession.Terminal_Session_Operation_Id, working_directory: [termsession.PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES]u8, working_directory_byte_count: int, terminfo_directory: [termsession.PROCESS_PLAN_WORKING_DIRECTORY_MAX_BYTES]u8, terminfo_directory_byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L255)
 
 Shell_Runtime owns the native shell service and one bounded foreground transaction.
 
@@ -168,7 +168,7 @@ Shell_Runtime owns the native shell service and one bounded foreground transacti
 Terminal_Highlight_Explorer_Candidate :: struct {target_kind: protocol.Highlight_Target, target_id: u64, source_revision: u64, visible_epoch: u64, selected: bool, awaiting_preview: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L33)
 
 One scoped explorer candidate admitted for the current opening and query.
 
@@ -180,7 +180,7 @@ One scoped explorer candidate admitted for the current opening and query.
 Terminal_Highlight_History :: struct {id: u64, source_revision: u64, terminal_generation: u64, line: Terminal_Highlight_Line, visible_epoch: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L22)
 
 One retained hard-line anchor tied to a stable SQLite history revision.
 
@@ -192,7 +192,7 @@ One retained hard-line anchor tied to a stable SQLite history revision.
 Terminal_Highlight_Line :: struct {logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, source_start: int, source_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L14)
 
 A submitted hard line anchors source bytes to geometry-independent output provenance.
 
@@ -204,7 +204,7 @@ A submitted hard line anchors source bytes to geometry-independent output proven
 Terminal_Highlight_Presentation :: struct {identity: protocol.Highlight_Identity, reset_revision: u64, source_length: int, run_count: int, scratch_count: int, authoritative: bool, degraded: bool, degradation_reported: bool, source: [protocol.TERMINAL_HIGHLIGHT_SOURCE_MAX_BYTES]u8, runs: [protocol.TERMINAL_HIGHLIGHT_RUN_CAPACITY]protocol.Highlight_Run, scratch: [protocol.TERMINAL_HIGHLIGHT_RUN_CAPACITY]protocol.Highlight_Run}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L59)
 
 Current prompt decoration and mapping scratch share the generation-owned cache lifetime.
 
@@ -216,7 +216,7 @@ Current prompt decoration and mapping scratch share the generation-owned cache l
 Terminal_Highlight_Slot :: struct {identity: protocol.Highlight_Identity, phase: Terminal_Highlight_Phase, source_length: int, run_count: int, due: f64, visible_epoch: u64, source_fetch_request_id: u64, source: [protocol.TERMINAL_HIGHLIGHT_SOURCE_MAX_BYTES]u8, runs: [protocol.TERMINAL_HIGHLIGHT_RUN_CAPACITY]protocol.Highlight_Run}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L46)
 
 Display-owned result slot; no slice into a bridge envelope survives publication.
 
@@ -228,7 +228,7 @@ Display-owned result slot; no slice into a bridge envelope survives publication.
 Terminal_Highlighting :: struct {live: Terminal_Highlight_Slot, presentation: Terminal_Highlight_Presentation, cache: [TERMINAL_HIGHLIGHT_CACHE_CAPACITY]Terminal_Highlight_Slot, history: [TERMINAL_HIGHLIGHT_HISTORY_CAPACITY]Terminal_Highlight_History, pending: [TERMINAL_HIGHLIGHT_PENDING_CAPACITY]protocol.Highlight_Identity, explorer_candidates: Terminal_Highlight_Explorer_Candidates, explorer_candidate_count: int, explorer_opening_generation: u64, explorer_query_generation: u64, explorer_runtime_epoch: u64, explorer_active: bool, next_request_id: protocol.Request_Id, next_history_anchor: int, face_generation: u64, epoch: u64, observed_revision: u64, observed_reset_revision: u64, observed_animation_generation: u64, observed_mode: protocol.Evaluation_Mode, observed_editable: bool, recording: bool, recording_lines: [TERMINAL_HIGHLIGHT_LINE_CAPACITY]Terminal_Highlight_Line, recording_line_count: int, recording_offset: int, rejected_count: u64, stale_count: u64, failure_count: u64, eviction_count: u64, cache_saturated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/highlighting.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/highlighting.odin#L74)
 
 Fixed generation-owned storage, including cancelled work still occupying the bridge.
 
@@ -240,7 +240,7 @@ Fixed generation-owned storage, including cancelled work still occupying the bri
 Terminal_State :: struct {animation_generation: u64, initialized: bool, history_storage: termhist.Termhist_State, history: ^termhist.Termhist_State, input_mode: protocol.Evaluation_Mode, input_mode_backup: protocol.Evaluation_Mode, collecting_continuation: bool, provisional_submission_id: u64, provisional_persistent_entry_id: u64, provisional_desired_revision: u64, provisional_committed_revision: u64, provisional_recording_valid: bool, history_persistence_notified: bool, history_unavailable_notified: bool, history_navigation_epoch: u64, history_navigation_anchor_id: u64, history_navigation_cursor: termhiststore.History_Browse_Cursor, history_navigation_cursor_valid: bool, history_navigation_request_id: u64, history_source_request_id: u64, history_navigation_pending_id: u64, history_navigation_admission_reported: bool, history_source_admission_reported: bool, history_write_completion_serial: u64, history_navigation_intents: [8]int, history_navigation_intent_count: int, history_navigation_active: bool, history_navigation_draft_mode: protocol.Evaluation_Mode, history_navigation_read_source: [protocol.TERMINAL_RETAINED_TEXT_MAX_BYTES]u8, history_explorer: History_Explorer_State, history_explorer_open_allowed: bool, output_grid: termgrid.Grid, output_alternate_grid: termgrid.Grid, output_scrollback: termgrid.Scrollback, output_interpreter: termemulator.Interpreter, clipboard_actions: ^termclipboard.Clipboard_Action_Queue, shell_integration: ^termshellintegration.Shell_Integration_State, raster_renderer: termattachment.Raster_Renderer, output_producer: termmodel.Terminal_Producer, output_checkpoint: ^termgrid.Display_Checkpoint, synchronized_output: ^termemulator.Synchronized_Output_State, output_checkpoint_started: bool, output_started: bool, geometry: protocol.Terminal_Geometry, text_size_percent: int, julia_geometry_generation: u64, dimension_limits: protocol.Terminal_Dimension_Limits, rejected_geometry_count: u64, scroll_offset_y: f32, scroll_content_height: f32, view_selection_anchor: Terminal_View_Position, view_selection_head: Terminal_View_Position, view_selection_active: bool, view_selection_dragging: bool, draft_selection_dragging: bool, hyperlink_registry: ^termhyperlink.Hyperlink_Registry, hyperlink_pressed: termmodel.Hyperlink_Handle, banner_ready: bool, julia_session_ready: bool, julia_session_start_sent: bool, awaiting_eval: bool, eval_submission_pending: bool, pending_eval_mode: protocol.Evaluation_Mode, julia_capabilities_observed: bool, pending_eval_storage: []u8, pending_eval_source: string, pending_draft: termhist.Termhist_Snapshot, pending_draft_valid: bool, next_eval_request_id: protocol.Request_Id, pending_eval_request_id: protocol.Request_Id, interactive_input_request_id: protocol.Request_Id, interactive_input_dropped_event_count: u64, completion_result_received: bool, completion_request_scheduled: bool, completion_submission_pending: bool, pending_completion_show_candidates: bool, next_completion_request_id: protocol.Request_Id, pending_completion_request_id: protocol.Request_Id, pending_completion_cursor: int, pending_completion_storage: []u8, pending_completion_source: string, completion_request_due: f64, completion_preview_start: int, completion_preview_end: int, completion_preview_storage: []u8, completion_preview_insertion: string, highlighting: ^Terminal_Highlighting}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L36)
 
 Terminal_State owns the display-thread terminal runtime for one animation generation.
 Keep its address stable after initialization: history and interpreter bindings point
@@ -255,7 +255,7 @@ and source aliases before the animation owner resets the generation arena.
 Terminal_Tick_Publisher :: struct {animation_generation: u64, stream_generation: u64, interval_steps: u64, next_sequence: u64, accumulated_steps: u64, accumulated_first_tick: u64, accumulated_last_tick: u64, acknowledgement: protocol.Tick_Stream_Configuration_Acknowledged, pulse: protocol.Tick_Pulse, active: bool, acknowledgement_pending: bool, pulse_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L232)
 
 Terminal_Tick_Publisher owns one generation-scoped bounded tick stream.
 
@@ -267,6 +267,6 @@ Terminal_Tick_Publisher owns one generation-scoped bounded tick stream.
 Terminal_View_Position :: struct {line: int, byte_offset: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/terminal/model/model.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/model/model.odin#L23)
 
 Terminal_View_Position identifies one rendered cell by line and byte offset.

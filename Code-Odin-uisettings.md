@@ -2,11 +2,11 @@
 
 # Odin Package `uisettings`
 
-Source: [`src/view/ui/settings`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings)
+Source: [`src/view/ui/settings`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings)
 
 ## Source Files
 
-- [`src/view/ui/settings/settings_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin)
+- [`src/view/ui/settings/settings_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/settings`](https://github.com/derekshoneycutt/Euclid/blob/
 apply_settings_accessibility_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1921)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1921)
 
 Persist accessibility preferences changed by the prepared Settings frame.
 
@@ -30,7 +30,7 @@ Persist accessibility preferences changed by the prepared Settings frame.
 apply_settings_accessibility_sizes :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1952)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1952)
 
 Persist the three independently prepared accessibility scale sliders.
 
@@ -42,7 +42,7 @@ Persist the three independently prepared accessibility scale sliders.
 apply_settings_exercise_link_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1878)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1878)
 
 Persist only an explicit selection different from the current preference.
 
@@ -54,7 +54,7 @@ Persist only an explicit selection different from the current preference.
 apply_settings_optional_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation, simd_available: bool, gpu_available: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1986)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1986)
 
 Preserve optional-feature intent while deriving hardware-gated runtime state.
 
@@ -66,7 +66,7 @@ Preserve optional-feature intent while deriving hardware-gated runtime state.
 apply_settings_pointer_accessibility_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1969)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1969)
 
 Persist pointer-only accessibility toggles from the prepared Settings frame.
 
@@ -78,7 +78,7 @@ Persist pointer-only accessibility toggles from the prepared Settings frame.
 apply_settings_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation, simd_available: bool, gpu_available: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1866)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1866)
 
 Commit prepared settings toggle results and related display policy.
 
@@ -90,7 +90,7 @@ Commit prepared settings toggle results and related display policy.
 apply_settings_primary_preparation :: proc(state: ^core.Euclid_General_State, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1891)
 
 Commit dust, display, and drawing controls from the prepared frame.
 
@@ -102,7 +102,7 @@ Commit dust, display, and drawing controls from the prepared frame.
 draw_encoded_checkbox_geometry :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, checked: bool, scale := f32(1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L478)
 
 draw_encoded_checkbox_geometry encodes one checkbox without its deferred label.
 
@@ -114,7 +114,7 @@ draw_encoded_checkbox_geometry encodes one checkbox without its deferred label.
 draw_encoded_settings_animation_scale_value :: proc(ctx: Settings_Text_Context, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L704)
 
 Show the selected animation multiplier, identifying its unmodified default.
 
@@ -126,7 +126,7 @@ Show the selected animation multiplier, identifying its unmodified default.
 draw_encoded_settings_check_labels :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, x: f32, rows: Settings_View_Rows, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L567)
 
 Draw labels attached to the prepared settings checkboxes.
 
@@ -138,7 +138,7 @@ Draw labels attached to the prepared settings checkboxes.
 draw_encoded_settings_checkboxes :: proc(encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L504)
 
 Draw every checkbox in one prepared Settings layout.
 
@@ -150,7 +150,7 @@ Draw every checkbox in one prepared Settings layout.
 draw_encoded_settings_control_size_value :: proc(ctx: Settings_Text_Context, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L689)
 
 Show the chosen control-size scale without implying a font-size change.
 
@@ -162,7 +162,7 @@ Show the chosen control-size scale without implying a font-size change.
 draw_encoded_settings_geometry :: proc(encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L538)
 
 draw_encoded_settings_geometry encodes settings controls without text.
 
@@ -174,7 +174,7 @@ draw_encoded_settings_geometry encodes settings controls without text.
 draw_encoded_settings_history_button_geometry :: proc(encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L523)
 
 Keep the full destructive button visible before and during confirmation.
 
@@ -186,7 +186,7 @@ Keep the full destructive button visible before and during confirmation.
 draw_encoded_settings_history_button_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L432)
 
 Center the destructive label inside the prepared panel button, including its shake.
 
@@ -198,7 +198,7 @@ Center the destructive label inside the prepared panel button, including its sha
 draw_encoded_settings_history_controls :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L458)
 
 Draw the confirmation label and truthful asynchronous status beneath its button.
 
@@ -210,7 +210,7 @@ Draw the confirmation label and truthful asynchronous status beneath its button.
 draw_encoded_settings_save_status :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, x, y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L792)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L792)
 
 Resolve and draw the localized persistence state beneath the setting controls.
 
@@ -222,7 +222,7 @@ Resolve and draw the localized persistence state beneath the setting controls.
 draw_encoded_settings_section_heading :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, id: contentdata.Content_Message_Id, x, y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L775)
 
 Draw one localized Settings section heading.
 
@@ -234,7 +234,7 @@ Draw one localized Settings section heading.
 draw_encoded_settings_section_headings :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, x: f32, rows: Settings_View_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L673)
 
 Draw the four section headings using the prepared Settings row positions.
 
@@ -246,7 +246,7 @@ Draw the four section headings using the prepared Settings row positions.
 draw_encoded_settings_size_value :: proc(ctx: Settings_Text_Context, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L744)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L744)
 
 Draw the selected percentage beside the text-size slider label.
 
@@ -258,7 +258,7 @@ Draw the selected percentage beside the text-size slider label.
 draw_encoded_settings_slider_labels :: proc(ctx: Settings_Text_Context, rows: Settings_View_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L723)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L723)
 
 Draw the labels and right-aligned values associated with both Settings sliders.
 
@@ -270,7 +270,7 @@ Draw the labels and right-aligned values associated with both Settings sliders.
 draw_encoded_settings_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L614)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L614)
 
 Draw all current Settings labels, values, and counters.
 
@@ -282,7 +282,7 @@ Draw all current Settings labels, values, and counters.
 draw_encoded_slider_geometry :: proc(encoder: ^native.Draw_Encoder, prepared: uiwidgets.Integer_Slider_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L485)
 
 draw_encoded_slider_geometry encodes one slider track, fill, and knob.
 
@@ -294,7 +294,7 @@ draw_encoded_slider_geometry encodes one slider track, fill, and knob.
 draw_settings_animation_count :: proc(ctx: Settings_Text_Context, row_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L758)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L758)
 
 Draw the current Julia animation count as the first Other Settings row.
 
@@ -306,7 +306,7 @@ Draw the current Julia animation count as the first Other Settings row.
 draw_settings_exercise_link_buttons :: proc(encoder: ^native.Draw_Encoder, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L551)
 
 Show the single selected destination independently of the current keyboard focus.
 
@@ -318,7 +318,7 @@ Show the single selected destination independently of the current keyboard focus
 draw_settings_exercise_link_labels :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, x: f32, prepared: Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L657)
 
 Draw the group heading and the translated labels inside the prepared choice buttons.
 
@@ -330,7 +330,7 @@ Draw the group heading and the translated labels inside the prepared choice butt
 draw_settings_particle_stats :: proc(ctx: Settings_Text_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1218)
 
 Draw particle counters and interval text within the Particles section.
 
@@ -342,7 +342,7 @@ Draw particle counters and interval text within the Particles section.
 draw_settings_stat_row :: proc(ctx: Settings_Text_Context, label: string, row: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1238)
 
 Draw one statistic or explanation at its shared Settings row spacing.
 
@@ -354,7 +354,7 @@ Draw one statistic or explanation at its shared Settings row spacing.
 prepare_settings_accessibility_controls :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1621)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1621)
 
 Prepare independent accessibility policies in their visual and semantic focus order.
 
@@ -366,7 +366,7 @@ Prepare independent accessibility policies in their visual and semantic focus or
 prepare_settings_optional_controls :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1593)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1593)
 
 Prepare capability-gated toggles and interface policy without committing preference edits.
 
@@ -378,7 +378,7 @@ Prepare capability-gated toggles and interface policy without committing prefere
 prepare_settings_rendering_capabilities :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1601)
 
 Prepare hardware-gated rendering toggles without overwriting saved capability intent.
 
@@ -390,7 +390,7 @@ Prepare hardware-gated rendering toggles without overwriting saved capability in
 prepare_settings_scroll :: proc(ctx: Settings_View_Context, interactive: bool) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1785)
 
 prepare_settings_scroll retains bounded short-viewport scrolling across panel switches.
 
@@ -402,7 +402,7 @@ prepare_settings_scroll retains bounded short-viewport scrolling across panel sw
 prepare_settings_view :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, interactive := true) -> Settings_View_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1828)
 
 Resolve settings controls and commit their values before rendering.
 
@@ -414,7 +414,7 @@ Resolve settings controls and commit their values before rendering.
 register_settings_scroll_semantics :: proc(semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, label: string, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1757)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1757)
 
 register_settings_scroll_semantics admits keyboard page navigation in short viewports.
 
@@ -426,7 +426,7 @@ register_settings_scroll_semantics admits keyboard page navigation in short view
 settings_accessibility_labels :: proc(state: ^core.Euclid_General_State, labels: ^Settings_View_Labels) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L406)
 
 Snapshot localized motion, contrast, and pointer accessibility labels and help.
 
@@ -438,7 +438,7 @@ Snapshot localized motion, contrast, and pointer accessibility labels and help.
 settings_animation_scale_params :: proc(ctx: Settings_View_Context, row_y: f32) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1140)
 
 Build the saved animation-scale slider parameters.
 
@@ -450,7 +450,7 @@ Build the saved animation-scale slider parameters.
 settings_apply_control_edit :: proc(state: ^core.Euclid_General_State, id: setting_model.Setting_Id, value: setting_model.Setting_Value) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L2039)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L2039)
 
 Apply a typed edit to an existing control, preserving hardware availability gates.
 
@@ -462,7 +462,7 @@ Apply a typed edit to an existing control, preserving hardware availability gate
 settings_boolean_control_edit_preparation :: proc(id: setting_model.Setting_Id, value: setting_model.Setting_Value) -> (: Settings_View_Preparation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L2095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L2095)
 
 Translate one boolean preference identity into its prepared checkbox result.
 
@@ -474,7 +474,7 @@ Translate one boolean preference identity into its prepared checkbox result.
 settings_cancel_geometry_capture :: proc(panel: ^viewmodel.Ui_Settings_Panel_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L315)
 
 settings_cancel_geometry_capture releases transient panel drags after layout changes.
 
@@ -486,7 +486,7 @@ settings_cancel_geometry_capture releases transient panel drags after layout cha
 settings_cancel_history_confirmation :: proc(panel: ^viewmodel.Ui_Settings_Panel_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L324)
 
 Cancel destructive intent when the Settings surface stops being current.
 
@@ -498,7 +498,7 @@ Cancel destructive intent when the Settings surface stops being current.
 settings_checkbox_params :: proc(ctx: Settings_View_Context, descriptor: Settings_Checkbox_Descriptor) -> uiwidgets.Checkbox_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L840)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L840)
 
 Build one settings checkbox parameter record from shared row context.
 
@@ -510,7 +510,7 @@ Build one settings checkbox parameter record from shared row context.
 settings_control_available :: proc(id: setting_model.Setting_Id, simd_available, gpu_available: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L2027)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L2027)
 
 Resolve optional control availability without replacing the retained user preference.
 
@@ -522,7 +522,7 @@ Resolve optional control availability without replacing the retained user prefer
 settings_control_edit_preparation :: proc(id: setting_model.Setting_Id, value: setting_model.Setting_Value) -> (: Settings_View_Preparation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L2060)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L2060)
 
 Translate an admitted control identity into the same typed results as ordinary input.
 
@@ -534,7 +534,7 @@ Translate an admitted control identity into the same typed results as ordinary i
 settings_control_size_params :: proc(ctx: Settings_View_Context, row_y: f32) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1166)
 
 Build the bounded interface control-size slider parameters.
 
@@ -546,7 +546,7 @@ Build the bounded interface control-size slider parameters.
 settings_gpu_dust_label :: proc(state: ^core.Euclid_General_State, available: bool) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L822)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L822)
 
 settings_gpu_dust_label describes whether GPU dust can be selected.
 
@@ -558,7 +558,7 @@ settings_gpu_dust_label describes whether GPU dust can be selected.
 settings_history_delete_activate :: proc(state: ^core.Euclid_General_State, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1061)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1061)
 
 Arm the first activation or enqueue the confirmed transaction on the history owner.
 
@@ -570,7 +570,7 @@ Arm the first activation or enqueue the confirmed transaction on the history own
 settings_history_delete_button_params :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L954)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L954)
 
 Build the focusable deletion action with explicit armed state and bounded motion.
 
@@ -582,7 +582,7 @@ Build the focusable deletion action with explicit armed state and bounded motion
 settings_history_delete_button_rect :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, armed: bool) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L926)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L926)
 
 Build the focusable deletion action with explicit armed state and bounded motion.
 
@@ -594,7 +594,7 @@ Build the focusable deletion action with explicit armed state and bounded motion
 settings_history_delete_expire :: proc(panel: ^viewmodel.Ui_Settings_Panel_State, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1090)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1090)
 
 Expire confirmation when its clock moves backward or its bounded window elapses.
 
@@ -606,7 +606,7 @@ Expire confirmation when its clock moves backward or its bounded window elapses.
 settings_history_delete_observe_completion :: proc(panel: ^viewmodel.Ui_Settings_Panel_State, completion_serial: u64, cleared: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1102)
 
 Publish only a completed clear result newer than the pending request.
 
@@ -618,7 +618,7 @@ Publish only a completed clear result newer than the pending request.
 settings_history_delete_shake_offset :: proc(panel: ^viewmodel.Ui_Settings_Panel_State, now: f64, reduce_motion: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1000)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1000)
 
 Shake an armed delete action briefly unless the user requested reduced motion.
 
@@ -630,7 +630,7 @@ Shake an armed delete action briefly unless the user requested reduced motion.
 settings_history_delete_status_message :: proc(status: viewmodel.Ui_History_Delete_Status) -> contentdata.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1045)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1045)
 
 Resolve one localized status for the deletion lifecycle.
 
@@ -642,7 +642,7 @@ Resolve one localized status for the deletion lifecycle.
 settings_history_labels :: proc(state: ^core.Euclid_General_State, labels: ^Settings_View_Labels) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L362)
 
 Snapshot history labels into the shared Settings label record.
 
@@ -654,7 +654,7 @@ Snapshot history labels into the shared Settings label record.
 settings_layout_accessibility_notices :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1350)
 
 Reserve only active platform-policy notices while retaining absent-row sentinels.
 
@@ -666,7 +666,7 @@ Reserve only active platform-policy notices while retaining absent-row sentinels
 settings_layout_accessibility_section :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1319)
 
 Reserve the Accessibility heading, controls, notices, and preference sliders.
 
@@ -678,7 +678,7 @@ Reserve the Accessibility heading, controls, notices, and preference sliders.
 settings_layout_exercise_links :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1435)
 
 Give the group and each choice a full-width row even at large text scales.
 
@@ -690,7 +690,7 @@ Give the group and each choice a full-width row even at large text scales.
 settings_layout_history_section :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1378)
 
 Reserve the History heading, persistence checkbox, deletion action, and status.
 
@@ -702,7 +702,7 @@ Reserve the History heading, persistence checkbox, deletion action, and status.
 settings_layout_magnifier_accessibility_rows :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1365)
 
 Keep the lens modes and monochrome checkbox in one ordered Accessibility group.
 
@@ -714,7 +714,7 @@ Keep the lens modes and monochrome checkbox in one ordered Accessibility group.
 settings_layout_other_section :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1413)
 
 Reserve the Other Settings heading, Julia count, preference rows, and save status.
 
@@ -726,7 +726,7 @@ Reserve the Other Settings heading, Julia count, preference rows, and save statu
 settings_layout_particles_section :: proc(layout: ^Settings_View_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1394)
 
 Reserve the Particles heading, limit controls, GPU toggle, and particle counters.
 
@@ -738,7 +738,7 @@ Reserve the Particles heading, limit controls, GPU toggle, and particle counters
 settings_max_particles_params :: proc(ctx: Settings_View_Context, row_y: f32) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1116)
 
 Build the maximum-particle slider parameters shared by update and draw.
 
@@ -750,7 +750,7 @@ Build the maximum-particle slider parameters shared by update and draw.
 settings_offer_animation_scale_tooltip :: proc(ctx: Settings_View_Context, prepared: uiwidgets.Integer_Slider_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1714)
 
 Offer the animation-scale explanation through the shared accessible tooltip path.
 
@@ -762,7 +762,7 @@ Offer the animation-scale explanation through the shared accessible tooltip path
 settings_offer_checkbox_help :: proc(ctx: Settings_View_Context, prepared: uiwidgets.Checkbox_Result, interactive: bool, control_id: int, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1679)
 
 Offer checkbox help through the shared keyboard and pointer tooltip path.
 
@@ -774,7 +774,7 @@ Offer checkbox help through the shared keyboard and pointer tooltip path.
 settings_offer_control_size_tooltip :: proc(ctx: Settings_View_Context, prepared: uiwidgets.Integer_Slider_Result, interactive: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L214)
 
 Offer the control-size explanation through the shared accessible tooltip path.
 
@@ -786,7 +786,7 @@ Offer the control-size explanation through the shared accessible tooltip path.
 settings_offer_magnifier_input_lock_tooltip :: proc(ctx: Settings_View_Context, prepared: uiwidgets.Checkbox_Result, interactive: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L280)
 
 Offer caret-lock help through the shared accessible tooltip path.
 
@@ -798,7 +798,7 @@ Offer caret-lock help through the shared accessible tooltip path.
 settings_offer_magnifier_tooltip :: proc(ctx: Settings_View_Context, prepared: uiwidgets.Checkbox_Result, interactive: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L245)
 
 Offer pointer-magnifier help through the shared accessible tooltip path.
 
@@ -810,7 +810,7 @@ Offer pointer-magnifier help through the shared accessible tooltip path.
 settings_prepare_exercise_links :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1503)
 
 Prepare all destinations as mutually exclusive choices with explicit selected state.
 
@@ -822,7 +822,7 @@ Prepare all destinations as mutually exclusive choices with explicit selected st
 settings_prepare_history_delete_control :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1485)
 
 Prepare history deletion and publish its status after processing activation.
 
@@ -834,7 +834,7 @@ Prepare history deletion and publish its status after processing activation.
 settings_prepare_integer_slider :: proc(ctx: Settings_View_Context, params: uiwidgets.Integer_Slider_Params, interactive: bool) -> uiwidgets.Integer_Slider_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L892)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L892)
 
 Prepare a Settings slider only while its hit area intersects the visible panel.
 
@@ -846,7 +846,7 @@ Prepare a Settings slider only while its hit area intersects the visible panel.
 settings_prepare_sliders :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive: bool, result: ^Settings_View_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1572)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1572)
 
 Prepare Settings sliders and offer the animation-scale tooltip when eligible.
 
@@ -858,7 +858,7 @@ Prepare Settings sliders and offer the animation-scale tooltip when eligible.
 settings_publish_exercise_link_group :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, id: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1552)
 
 Name the choice group once for assistive technology without adding a tab stop.
 
@@ -870,7 +870,7 @@ Name the choice group once for assistive technology without adding a tab stop.
 settings_publish_history_delete_status :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1013)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1013)
 
 Publish deletion status as a non-focusable live semantic node.
 
@@ -882,7 +882,7 @@ Publish deletion status as a non-focusable live semantic node.
 settings_record_preference_edit :: proc(state: ^core.Euclid_General_State, id: setting_model.Setting_Id, value: setting_model.Setting_Value) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L2009)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L2009)
 
 Coalesce one typed user edit for the next worker-owned persistence batch.
 
@@ -894,7 +894,7 @@ Coalesce one typed user edit for the next worker-owned persistence batch.
 settings_right_aligned_x :: proc(panel: geometry.Rectangle, text_width: f32, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L831)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L831)
 
 settings_right_aligned_x keeps one measured value inside the panel inset.
 
@@ -906,7 +906,7 @@ settings_right_aligned_x keeps one measured value inside the panel inset.
 settings_scaled_row_gap :: proc(text_size_percent: int, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1257)
 
 settings_scaled_row_gap keeps text rows separated at every supported size.
 
@@ -918,7 +918,7 @@ settings_scaled_row_gap keeps text rows separated at every supported size.
 settings_scroll_content_height :: proc(system_motion_notice: bool, system_contrast_notice := false, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1746)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1746)
 
 settings_scroll_content_height reserves every scaled Settings section and status.
 
@@ -930,7 +930,7 @@ settings_scroll_content_height reserves every scaled Settings section and status
 settings_simd_label :: proc(state: ^core.Euclid_General_State, available: bool) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L813)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L813)
 
 settings_simd_label describes whether SIMD projection can be selected.
 
@@ -942,7 +942,7 @@ settings_simd_label describes whether SIMD projection can be selected.
 settings_stack_row :: proc(rect: geometry.Rectangle, segment_size: f32, cursor: uilayout.Stack_Panel_Cursor) -> uilayout.Stack_Panel_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1268)
 
 Place one fixed-size settings row and return it with the advanced cursor.
 
@@ -954,7 +954,7 @@ Place one fixed-size settings row and return it with the advanced cursor.
 settings_text_size_params :: proc(ctx: Settings_View_Context, row_y: f32) -> uiwidgets.Integer_Slider_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1192)
 
 Build the app-owned discrete text-size slider parameters.
 
@@ -966,7 +966,7 @@ Build the app-owned discrete text-size slider parameters.
 settings_view_context :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame) -> Settings_View_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L334)
 
 settings_view_context snapshots the application facts needed by leaf preparation.
 
@@ -978,7 +978,7 @@ settings_view_context snapshots the application facts needed by leaf preparation
 settings_view_labels :: proc(state: ^core.Euclid_General_State, simd_available, gpu_available: bool) -> Settings_View_Labels {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L381)
 
 Snapshot localized Settings labels before leaf-control preparation.
 
@@ -990,7 +990,7 @@ Snapshot localized Settings labels before leaf-control preparation.
 settings_view_layout_rows :: proc(stack_rect: geometry.Rectangle, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, system_motion_notice := false, system_contrast_notice := false, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Settings_View_Rows {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1286)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1286)
 
 Lay out the settings view rows and return their y-positions.
 
@@ -1002,7 +1002,7 @@ Lay out the settings view rows and return their y-positions.
 update_settings_controls :: proc(ctx: Settings_View_Context, rows: Settings_View_Rows, interactive := true) -> Settings_Control_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L1447)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L1447)
 
 Update every settings control and report optional feature availability.
 
@@ -1016,7 +1016,7 @@ Update every settings control and report optional feature availability.
 Settings_Checkbox_Descriptor :: struct {row_y: f32, id: int, label: string, checked: bool, enabled: bool, order: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L185)
 
 Values unique to one checkbox row in the settings panel.
 
@@ -1028,7 +1028,7 @@ Values unique to one checkbox row in the settings panel.
 Settings_Control_Update :: struct {prepared: Settings_View_Preparation, simd_available: bool, gpu_available: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L195)
 
 Prepared controls paired with platform feature availability.
 
@@ -1040,7 +1040,7 @@ Prepared controls paired with platform feature availability.
 Settings_Text_Context :: struct {state: ^core.Euclid_General_State, panel: geometry.Rectangle, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, stats_y: f32, encoder: ^native.Draw_Encoder, text_size_percent: int, control_size_percent: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L202)
 
 Settings_Text_Context shares display and font facts across Settings labels.
 
@@ -1052,7 +1052,7 @@ Settings_Text_Context shares display and font facts across Settings labels.
 Settings_View_Context :: struct {state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, settings_panel: ^viewmodel.Ui_Settings_Panel_State, press_owner: ^viewmodel.Ui_Press_Owner_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, preferences: setting_model.Preferences, particle_system: ^particlemodel.Particle_System, gpu_dust_available: bool, platform_reduce_motion: bool, platform_increased_contrast: bool, simd_available: bool, labels: Settings_View_Labels, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L83)
 
 Shared component and input dependencies for one settings panel preparation.
 
@@ -1064,7 +1064,7 @@ Shared component and input dependencies for one settings panel preparation.
 Settings_View_Labels :: struct {maximum_dust: string, display_fps: string, limit_fps: string, drawing_sound: string, simd: string, gpu_dust: string, reduce_motion: string, enable_particle_effects: string, open_completed: string, particle_effects_help: string, open_completed_help: string, increased_contrast: string, hover_focus: string, hover_focus_tooltip: string, show_magnifier: string, show_magnifier_tooltip: string, magnifier_input_lock: string, magnifier_input_lock_tooltip: string, control_size: string, control_size_tooltip: string, text_size: string, animation_scale: string, animation_scale_tooltip: string, monochrome: string, persist_history: string, delete_history: string, confirm_delete_history: string, confirm_delete_history_value: string, history_delete_pending: string, history_delete_succeeded: string, history_delete_failed: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L48)
 
 Settings_View_Labels snapshots localized strings before leaf control preparation.
 
@@ -1076,7 +1076,7 @@ Settings_View_Labels snapshots localized strings before leaf control preparation
 Settings_View_Layout_State :: struct {stack_rect: geometry.Rectangle, cursor: uilayout.Stack_Panel_Cursor, rows: Settings_View_Rows, row_gap: f32, heading_height: f32, slider_height: f32, action_height: f32, action_status_gap: f32, system_motion_notice: bool, system_contrast_notice: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L138)
 
 Settings_View_Layout_State carries the section cursor and scale metrics during layout.
 
@@ -1088,7 +1088,7 @@ Settings_View_Layout_State carries the section cursor and scale metrics during l
 Settings_View_Preparation :: struct {rows: Settings_View_Rows, text_size_percent: int, control_size_percent: int, scroll: uiwidgets.Scroll_Container_Update_Result, max_particles: uiwidgets.Integer_Slider_Result, animation_scale: uiwidgets.Integer_Slider_Result, control_size: uiwidgets.Integer_Slider_Result, text_size: uiwidgets.Integer_Slider_Result, fps: uiwidgets.Checkbox_Result, limit: uiwidgets.Checkbox_Result, sound: uiwidgets.Checkbox_Result, simd: uiwidgets.Checkbox_Result, gpu_dust: uiwidgets.Checkbox_Result, reduce_motion: uiwidgets.Checkbox_Result, enable_particle_effects: uiwidgets.Checkbox_Result, open_completed: uiwidgets.Checkbox_Result, increased_contrast: uiwidgets.Checkbox_Result, hover_focus: uiwidgets.Checkbox_Result, show_magnifier: uiwidgets.Checkbox_Result, magnifier_input_lock: uiwidgets.Checkbox_Result, persist_history: uiwidgets.Checkbox_Result, monochrome: uiwidgets.Checkbox_Result, exercise_links: [setting_model.Exercise_Link_Destination]uiwidgets.Text_Button_Result, exercise_link_destination: setting_model.Exercise_Link_Destination, delete_history: uiwidgets.Text_Button_Result, history_delete_status: viewmodel.Ui_History_Delete_Status, history_delete_armed: bool, simd_available: bool, gpu_available: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L152)
 
 Fixed prepared interaction results for all settings controls.
 
@@ -1100,6 +1100,6 @@ Fixed prepared interaction results for all settings controls.
 Settings_View_Rows :: struct {particles_header_y: f32, slider_label_y: f32, stats_y: f32, other_header_y: f32, animation_entries_y: f32, fps_y: f32, limit_y: f32, sound_y: f32, simd_y: f32, gpu_dust_y: f32, accessibility_header_y: f32, history_header_y: f32, persist_history_y: f32, delete_history_y: f32, history_delete_status_y: f32, reduce_motion_y: f32, enable_particle_effects_y: f32, open_completed_y: f32, increased_contrast_y: f32, hover_focus_y: f32, show_magnifier_y: f32, magnifier_input_lock_y: f32, monochrome_y: f32, system_motion_y: f32, system_contrast_y: f32, control_size_y: f32, animation_scale_y: f32, text_size_y: f32, exercise_links_y: f32, exercise_link_choices_y: f32, exercise_link_choice_height: f32, save_status_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/ui/settings/settings_panel.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/settings/settings_panel.odin#L102)
 
 Row y-positions for the settings view's controls.

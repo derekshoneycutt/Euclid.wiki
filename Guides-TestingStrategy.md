@@ -23,7 +23,7 @@ files under `src/`, and Julia tests live under `src/julia/test/`. Add focused co
 for changed behavior, then use the complete gate before delivery.
 
 VS Code's Odin Test Explorer uses the workspace
-[argument provider](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/odin-test-arguments.jl) for native linkage and
+[argument provider](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/odin-test-arguments.jl) for native linkage and
 runtime environment. The provider also generates the selected Julia runtime's
 history-search oracle under `.build/test/` and exports its path through
 `EUCLID_HISTORY_SEARCH_ORACLE`. The command-line test runner generates a temporary
@@ -51,7 +51,7 @@ The final tables and estimates are unchanged.
 
 ## Runtime Scenarios
 
-Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/).
+Scenarios are bounded JSONL programs in [`tools/scenarios/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/scenarios/).
 Their directories follow the behavior under test, not the mechanism used to drive it:
 shape API scenarios belong to `geometry`, even when they submit Terminal commands.
 Acceptance entry points and their seed, restore, recovery, and failure phases live
@@ -75,13 +75,13 @@ shutdown and allocation evidence matters.
 | `ui/`, `settings/` | Shared interaction/accessibility and durable preferences |
 | `capture/`, `rendering/`, `particles/` | Capture, native/font rendering and loose-dust physics |
 
-[`catalog.toml`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenarios/catalog.toml) is the authoritative public
+[`catalog.toml`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/scenarios/catalog.toml) is the authoritative public
 inventory. It maps stable public CLI names to source paths and categories. Moving a
 scenario source does not rename its command.
 
 Only catalog entries are public scenarios. Unlisted JSONL files are supporting
 workflow phases, not independently runnable acceptance tests. The
-[runner](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/scenario_runner.jl) provides public scenario dispatch,
+[runner](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/scenario_runner.jl) provides public scenario dispatch,
 orchestration, isolated databases, fault injection, and evidence validation. Do not
 recursively discover JSONL files.
 
@@ -234,7 +234,7 @@ those checks as unperformed unless actually observed; a Linux headed scenario is
 evidence of native candidate selection or cross-platform certification.
 
 Large-store, save/reopen, and warmed-reuse coverage starts at the
-[Favorites runner](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/tools/favorites_scenarios.jl) and owner-local storage tests.
+[Favorites runner](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/favorites_scenarios.jl) and owner-local storage tests.
 
 ## Harness And Semantic Traces
 

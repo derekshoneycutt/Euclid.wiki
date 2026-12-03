@@ -339,7 +339,7 @@ storage without rebuilding the candidate or issuing a redundant native update. H
 validation and child grouping use indexed identities and linear traversal; callbacks
 consume precomputed immutable child lists without allocating display scratch.
 
-[Native owner tests](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/native/accessibility/publication_owner_test.odin)
+[Native owner tests](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/native/accessibility/publication_owner_test.odin)
 cover publication reuse and callback drain. TLSF samples and AccessKit construction
 counts are separate observations, not platform-native AT qualification.
 

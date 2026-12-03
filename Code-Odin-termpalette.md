@@ -2,11 +2,11 @@
 
 # Odin Package `termpalette`
 
-Source: [`src/terminal/palette`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette)
+Source: [`src/terminal/palette`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette)
 
 ## Source Files
 
-- [`src/terminal/palette/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin)
+- [`src/terminal/palette/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/terminal/palette`](https://github.com/derekshoneycutt/Euclid/blob/
 TERMINAL_DEFAULT_BACKGROUND_RGBA :: u32(0x00000000)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L10)
 
 Transparent default lets the terminal panel supply its ordinary background.
 
@@ -30,7 +30,7 @@ Transparent default lets the terminal panel supply its ordinary background.
 TERMINAL_DEFAULT_FOREGROUND_RGBA :: u32(0xFFFFFFFF)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L7)
 
 Default terminal foreground encoded as RGBA bytes in one `u32`.
 
@@ -42,7 +42,7 @@ Default terminal foreground encoded as RGBA bytes in one `u32`.
 TERMINAL_PALETTE :: [16]u32{0x000000FF, 0xCB3C33FF, 0x389826FF, 0xCB9C33FF, 0x4063D8FF, 0x9558B2FF, 0x33A6CBFF, 0xCCCCCCFF, 0x595959FF, 0xDD807AFF, 0x7EBC72FF, 0xDDBF7AFF, 0x839AE6FF, 0xBA92CDFF, 0x7AC5DDFF, 0xFFFFFFFF}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L13)
 
 ANSI normal and bright colors occupying the first 16 indexed palette slots.
 
@@ -56,7 +56,7 @@ ANSI normal and bright colors occupying the first 16 indexed palette slots.
 Terminal_Palette_Target :: enum u8 {Indexed, Foreground, Background, Cursor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L26)
 
 Color register selected by one validated dynamic-color operation.
 
@@ -70,7 +70,7 @@ Color register selected by one validated dynamic-color operation.
 terminal_color_direct :: proc(rgba: u32) -> termmodel.Terminal_Color_Reference {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L122)
 
 Return one direct packed-RGBA color reference.
 
@@ -82,7 +82,7 @@ Return one direct packed-RGBA color reference.
 terminal_color_hex_digit :: proc(byte: u8) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L187)
 
 Parse one ASCII hexadecimal digit.
 
@@ -94,7 +94,7 @@ Parse one ASCII hexadecimal digit.
 terminal_color_indexed :: proc(index: int) -> termmodel.Terminal_Color_Reference {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L115)
 
 Return a validated indexed color reference.
 
@@ -106,7 +106,7 @@ Return a validated indexed color reference.
 terminal_color_kind :: proc(color: termmodel.Terminal_Color_Reference) -> termmodel.Terminal_Color_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L129)
 
 Return the semantic kind encoded in one packed color reference.
 
@@ -118,7 +118,7 @@ Return the semantic kind encoded in one packed color reference.
 terminal_color_parse_channel :: proc(bytes: []u8) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L201)
 
 Parse and normalize one one-to-four-digit hexadecimal channel to eight bits.
 
@@ -130,7 +130,7 @@ Parse and normalize one one-to-four-digit hexadecimal channel to eight bits.
 terminal_color_parse_index :: proc(bytes: []u8) -> (: u16, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L277)
 
 Parse one bounded decimal palette index.
 
@@ -142,7 +142,7 @@ Parse one bounded decimal palette index.
 terminal_color_parse_specification :: proc(bytes: []u8) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L262)
 
 Parse one xterm `#RGB` or `rgb:R/G/B` specification to opaque RGBA.
 
@@ -154,7 +154,7 @@ Parse one xterm `#RGB` or `rgb:R/G/B` specification to opaque RGBA.
 terminal_color_resolve_background :: proc(palette: ^Terminal_Palette_State, color: termmodel.Terminal_Color_Reference) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L161)
 
 Resolve one background reference against current palette state or startup defaults.
 
@@ -166,7 +166,7 @@ Resolve one background reference against current palette state or startup defaul
 terminal_color_resolve_foreground :: proc(palette: ^Terminal_Palette_State, color: termmodel.Terminal_Color_Reference) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L140)
 
 Resolve one foreground reference against current palette state or startup defaults.
 
@@ -178,7 +178,7 @@ Resolve one foreground reference against current palette state or startup defaul
 terminal_color_rgb_specification_channels :: proc(bytes: []u8, channels: ^[3][]u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L218)
 
 Split the three slash-delimited channels of one xterm rgb specification.
 
@@ -190,7 +190,7 @@ Split the three slash-delimited channels of one xterm rgb specification.
 terminal_color_specification_channels :: proc(bytes: []u8, channels: ^[3][]u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L240)
 
 Extract three equal-width channels from one supported xterm color syntax.
 
@@ -202,7 +202,7 @@ Extract three equal-width channels from one supported xterm color syntax.
 terminal_color_split_payload :: proc(payload: []u8, tokens: []([]u8)) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L295)
 
 Split one semicolon-delimited payload into caller-owned bounded token storage.
 
@@ -214,7 +214,7 @@ Split one semicolon-delimited payload into caller-owned bounded token storage.
 terminal_color_value :: proc(color: termmodel.Terminal_Color_Reference) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L135)
 
 Return the payload encoded below one packed color-reference kind.
 
@@ -226,7 +226,7 @@ Return the payload encoded below one packed color-reference kind.
 terminal_indexed_color_rgba :: proc(index: int) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L77)
 
 Resolve one standard 256-color startup palette index to opaque RGBA.
 
@@ -238,7 +238,7 @@ Resolve one standard 256-color startup palette index to opaque RGBA.
 terminal_palette_apply_operation :: proc(palette: ^Terminal_Palette_State, operation: Terminal_Palette_Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L526)
 
 Apply one validated palette mutation and report whether state changed.
 
@@ -250,7 +250,7 @@ Apply one validated palette mutation and report whether state changed.
 terminal_palette_cursor_rgba :: proc(palette: ^Terminal_Palette_State) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L182)
 
 Resolve the current terminal cursor color or its immutable startup value.
 
@@ -262,7 +262,7 @@ Resolve the current terminal cursor color or its immutable startup value.
 terminal_palette_default_color_target :: proc(command: int) -> (: Terminal_Palette_Target, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L387)
 
 Resolve the default-color target shared by OSC set, query, and reset commands.
 
@@ -274,7 +274,7 @@ Resolve the default-color target shared by OSC set, query, and reset commands.
 terminal_palette_init :: proc(palette: ^Terminal_Palette_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L95)
 
 Initialize current and startup palette values without allocating storage.
 
@@ -286,7 +286,7 @@ Initialize current and startup palette values without allocating storage.
 terminal_palette_operation_default :: proc(palette: ^Terminal_Palette_State, operation: Terminal_Palette_Operation) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L491)
 
 Resolve one operation's immutable startup color.
 
@@ -298,7 +298,7 @@ Resolve one operation's immutable startup color.
 terminal_palette_operation_rgba :: proc(palette: ^Terminal_Palette_State, operation: Terminal_Palette_Operation) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L474)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L474)
 
 Return the current RGBA value selected by one semantic palette operation.
 
@@ -310,7 +310,7 @@ Return the current RGBA value selected by one semantic palette operation.
 terminal_palette_parse_default_color :: proc(command: int, tokens: []([]u8), operations: []Terminal_Palette_Operation) -> Terminal_Palette_Parse_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L402)
 
 Parse one default foreground, background, or cursor color operation.
 
@@ -322,7 +322,7 @@ Parse one default foreground, background, or cursor color operation.
 terminal_palette_parse_indexed_pairs :: proc(tokens: []([]u8), operations: []Terminal_Palette_Operation) -> Terminal_Palette_Parse_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L316)
 
 Parse OSC 4 indexed set/query pairs into bounded operations.
 
@@ -334,7 +334,7 @@ Parse OSC 4 indexed set/query pairs into bounded operations.
 terminal_palette_parse_indexed_resets :: proc(tokens: []([]u8), operations: []Terminal_Palette_Operation) -> Terminal_Palette_Parse_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L352)
 
 Parse OSC 104 indexed reset selectors into bounded operations.
 
@@ -346,7 +346,7 @@ Parse OSC 104 indexed reset selectors into bounded operations.
 terminal_palette_parse_osc :: proc(command: int, payload: []u8, operations: []Terminal_Palette_Operation) -> Terminal_Palette_Parse_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L451)
 
 Parse one dynamic-color OSC payload into bounded semantic operations.
 
@@ -358,7 +358,7 @@ Parse one dynamic-color OSC payload into bounded semantic operations.
 terminal_palette_store_operation :: proc(palette: ^Terminal_Palette_State, operation: Terminal_Palette_Operation, value: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L508)
 
 Store one resolved value in the register selected by an operation.
 
@@ -372,7 +372,7 @@ Store one resolved value in the register selected by an operation.
 Terminal_Palette_Operation :: struct {target: Terminal_Palette_Target, index: u16, rgba: u32, reset: bool, reset_all: bool, query: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L34)
 
 Mutation or query retained only while one complete OSC transaction commits.
 
@@ -384,7 +384,7 @@ Mutation or query retained only while one complete OSC transaction commits.
 Terminal_Palette_Parse_Result :: struct {count: int, query_count: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L44)
 
 Bounded parse outcome for one complete dynamic-color OSC payload.
 
@@ -396,6 +396,6 @@ Bounded parse outcome for one complete dynamic-color OSC payload.
 Terminal_Palette_State :: struct {colors: [256]u32, defaults: [256]u32, foreground: u32, background: u32, cursor: u32, default_foreground: u32, default_background: u32, default_cursor: u32, foreground_overridden: bool, cursor_overridden: bool, generation: u64, candidate: [TERMINAL_COLOR_CANDIDATE_CAPACITY]u8, candidate_byte_count: int, candidate_invalid: bool, color_acceptance_count: u64, color_rejection_count: u64, query_acceptance_count: u64, query_rejection_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/palette/palette.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/palette/palette.odin#L51)
 
 Fixed terminal-lifetime palette with immutable startup values and current values.

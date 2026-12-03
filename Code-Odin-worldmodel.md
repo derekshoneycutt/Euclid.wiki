@@ -2,11 +2,11 @@
 
 # Odin Package `worldmodel`
 
-Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/model)
+Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/model)
 
 ## Source Files
 
-- [`src/view/world/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/model/model.odin)
+- [`src/view/world/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/model/model.odin)
 
 ## Constants
 
@@ -18,7 +18,7 @@ Source: [`src/view/world/model`](https://github.com/derekshoneycutt/Euclid/blob/
 VIEW_WIDTH :: 900
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/model/model.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/model/model.odin#L11)
 
 Authored drawing sizes are exact at this reference viewport and projection.
 
@@ -32,7 +32,7 @@ Authored drawing sizes are exact at this reference viewport and projection.
 Euclid_Drawing_Surface :: struct {zeros: geometry.Vector3, right_up: geometry.Vector3, left_down: geometry.Vector3, right_down: geometry.Vector3, color: portable_color.Color_RGBA8, edge_color: portable_color.Color_RGBA8, edge_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/model/model.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/model/model.odin#L31)
 
 Euclid_Drawing_Surface defines the display-owned world drawing plane.
 
@@ -44,6 +44,6 @@ Euclid_Drawing_Surface defines the display-owned world drawing plane.
 Iso_Scale :: struct {scale: f32, x_offset: f32, y_offset: f32, half_scale: f32, quarter_scale: f32, main_light_dir: geometry.Vector3, use_directional_shadow: bool, screenshake_trauma: f32, screenshake_elapsed: f32, screenshake_offset_x: f32, screenshake_offset_y: f32, screenshake_phase: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/model/model.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/model/model.odin#L15)
 
 Iso_Scale owns display projection and screen-shake state.

@@ -2,12 +2,12 @@
 
 # Odin Package `shell`
 
-Source: [`src/terminal/shell`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell)
+Source: [`src/terminal/shell`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell)
 
 ## Source Files
 
-- [`src/terminal/shell/resolution.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin)
-- [`src/terminal/shell/shell.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin)
+- [`src/terminal/shell/resolution.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin)
+- [`src/terminal/shell/shell.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/terminal/shell`](https://github.com/derekshoneycutt/Euclid/blob/fb
 SHELL_RESOLVED_ARGUMENT_CAPACITY :: 256
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L5)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L5)
 
 Resolution uses fixed storage so shell submission has explicit argument-count
 and byte budgets and produces an allocation-free, self-contained command.
@@ -32,7 +32,7 @@ and byte budgets and produces an allocation-free, self-contained command.
 SHELL_SOURCE_BYTE_CAPACITY :: 4096
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L7)
 
 Parsing uses fixed storage so accepted input has explicit byte, structure, and
 nesting limits and the returned template owns everything needed for resolution.
@@ -47,7 +47,7 @@ nesting limits and the returned template owns everything needed for resolution.
 Command_Part_Kind :: enum u8 {Literal, Interpolation_Identifier, Interpolation_Expression}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L21)
 
 Semantic role of one decoded command part.
 
@@ -59,7 +59,7 @@ Semantic role of one decoded command part.
 Interpolation_Step :: enum u8 {Continue, Complete, Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L162)
 
 Control result from consuming one expression-interpolation byte.
 
@@ -71,7 +71,7 @@ Control result from consuming one expression-interpolation byte.
 Shell_Parse_Error_Kind :: enum u8 {None, Source_Too_Long, Invalid_Utf8, Too_Many_Words, Too_Many_Parts, Too_Many_Interpolations, Interpolation_Too_Deep, Decoded_Text_Too_Long, Reserved_Operator, Unterminated_Single_Quote, Unterminated_Double_Quote, Trailing_Escape, Invalid_Interpolation, Unterminated_Interpolation, Mismatched_Interpolation_Delimiter}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L87)
 
 Stable syntax, encoding, and capacity failures produced by the parser.
 
@@ -83,7 +83,7 @@ Stable syntax, encoding, and capacity failures produced by the parser.
 Shell_Parse_Result_Kind :: enum u8 {Empty, Success, Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L80)
 
 Discriminator for empty, successful, and failed parse results.
 
@@ -95,7 +95,7 @@ Discriminator for empty, successful, and failed parse results.
 Shell_Resolution_Error_Kind :: enum u8 {None, Missing_Interpolation, Extra_Interpolation, Invalid_Interpolation_Value, Collection_In_Compound_Word, Empty_Collection_In_Compound_Word, Too_Many_Arguments, Argument_Data_Too_Long}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L43)
 
 Semantic reason bounded template expansion could not produce an argv.
 
@@ -107,7 +107,7 @@ Semantic reason bounded template expansion could not produce an argv.
 Shell_Resolution_Result_Kind :: enum u8 {Success, Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L37)
 
 Discriminator for the tagged shell-resolution result.
 
@@ -121,7 +121,7 @@ Discriminator for the tagged shell-resolution result.
 command_template_part_text :: proc(template: ^Command_Template, part: ^Command_Part) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L220)
 
 Borrow the decoded text owned by one command part's template.
 
@@ -143,7 +143,7 @@ Notes:
 resolved_command_argument_text :: proc(command: ^Resolved_Command, argument_index: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L124)
 
 Borrow one argument's frozen text from its resolved command.
 
@@ -165,7 +165,7 @@ Notes:
 shell_byte_is_identifier_continue :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L764)
 
 Report whether one byte may continue an interpolation identifier.
 
@@ -183,7 +183,7 @@ Returns:
 shell_byte_is_identifier_start :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L753)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L753)
 
 Report whether one byte may begin an interpolation identifier.
 
@@ -201,7 +201,7 @@ Returns:
 shell_byte_is_reserved :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L742)
 
 Report whether one unquoted byte begins an unsupported shell operator.
 
@@ -219,7 +219,7 @@ Returns:
 shell_byte_is_whitespace :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L731)
 
 Report whether one byte separates unquoted words.
 
@@ -237,7 +237,7 @@ Returns:
 shell_matching_delimiter :: proc(byte: u8) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L775)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L775)
 
 Map one interpolation opener to its closing delimiter.
 
@@ -255,7 +255,7 @@ Returns:
 shell_parse :: proc(source: string) -> Shell_Parse_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L180)
 
 Parse one command according to the bounded Euclid terminal shell grammar.
 
@@ -278,7 +278,7 @@ Returns:
 shell_parser_append_byte :: proc(parser: ^Shell_Parser, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L679)
 
 Append one byte to the template's decoded-text arena.
 
@@ -300,7 +300,7 @@ Side effects:
 shell_parser_append_interpolation :: proc(parser: ^Shell_Parser, word: ^Word_Template, part: Command_Part) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L601)
 
 Append one interpolation part after enforcing structural capacities.
 
@@ -323,7 +323,7 @@ Side effects:
 shell_parser_append_part :: proc(parser: ^Shell_Parser, word: ^Word_Template, part: Command_Part) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L654)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L654)
 
 Append one bounded part descriptor to the current word.
 
@@ -346,7 +346,7 @@ Side effects:
 shell_parser_fail :: proc(parser: ^Shell_Parser, kind: Shell_Parse_Error_Kind, start, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L701)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L701)
 
 Record the terminal parse failure and its source span.
 
@@ -367,7 +367,7 @@ Side effects:
 shell_parser_flush_literal :: proc(parser: ^Shell_Parser, source_start, source_end, text_start: int, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L629)
 
 Materialize the current nonempty decoded literal run as a command part.
 
@@ -389,7 +389,7 @@ Returns:
 shell_parser_parse_double_quote :: proc(parser: ^Shell_Parser, literal_source_start, literal_text_start: ^int, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L378)
 
 Decode one double-quoted region and emit embedded interpolation leaves.
 
@@ -416,7 +416,7 @@ Side effects:
 shell_parser_parse_double_quote_escape :: proc(parser: ^Shell_Parser, escaped: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L428)
 
 Append one recognized double-quote escape and advance beyond both bytes.
 
@@ -428,7 +428,7 @@ Append one recognized double-quote escape and advance beyond both bytes.
 shell_parser_parse_expression_interpolation :: proc(parser: ^Shell_Parser, word: ^Word_Template, start: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L494)
 
 Scan one balanced expression interpolation without parsing Julia syntax.
 
@@ -455,7 +455,7 @@ Side effects:
 shell_parser_parse_interpolation :: proc(parser: ^Shell_Parser, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L448)
 
 Parse one `$name` or `$(...)` interpolation leaf.
 
@@ -477,7 +477,7 @@ Side effects:
 shell_parser_parse_quoted_interpolation :: proc(parser: ^Shell_Parser, literal_source_start, literal_text_start: ^int, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L415)
 
 Flush one quoted literal, append its interpolation, and reopen the literal run.
 
@@ -489,7 +489,7 @@ Flush one quoted literal, append its interpolation, and reopen the literal run.
 shell_parser_parse_single_quote :: proc(parser: ^Shell_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L344)
 
 Decode one single-quoted region as literal bytes.
 
@@ -513,7 +513,7 @@ Side effects:
 shell_parser_parse_word :: proc(parser: ^Shell_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L239)
 
 Parse one whitespace-delimited word into contiguous template parts.
 
@@ -534,7 +534,7 @@ Side effects:
 shell_parser_parse_word_byte :: proc(parser: ^Shell_Parser, state: ^Word_Parse_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L281)
 
 Consume one unquoted byte or dispatch one quoted/interpolated region.
 
@@ -556,7 +556,7 @@ Side effects:
 shell_parser_parse_word_escape :: proc(parser: ^Shell_Parser) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L317)
 
 Decode one unquoted escape sequence into the active literal run.
 
@@ -568,7 +568,7 @@ Decode one unquoted escape sequence into the active literal run.
 shell_parser_scan_expression_byte :: proc(parser: ^Shell_Parser, state: ^Interpolation_Scan_State) -> Interpolation_Step {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L531)
 
 Consume one byte of a balanced expression interpolation.
 
@@ -590,7 +590,7 @@ Side effects:
 shell_parser_scan_quoted_expression_byte :: proc(parser: ^Shell_Parser, state: ^Interpolation_Scan_State, byte: u8) -> Interpolation_Step {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L541)
 
 Consume one expression byte while delimiter balancing is suppressed by a quote.
 
@@ -602,7 +602,7 @@ Consume one expression byte while delimiter balancing is suppressed by a quote.
 shell_parser_scan_unquoted_expression_byte :: proc(parser: ^Shell_Parser, state: ^Interpolation_Scan_State, byte: u8) -> Interpolation_Step {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L558)
 
 Consume one expression byte while maintaining balanced delimiters.
 
@@ -614,7 +614,7 @@ Consume one expression byte while maintaining balanced delimiters.
 shell_parser_skip_whitespace :: proc(parser: ^Shell_Parser) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L717)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L717)
 
 Advance over ASCII shell whitespace between words.
 
@@ -632,7 +632,7 @@ Side effects:
 shell_resolve :: proc(template: ^Command_Template, interpolations: []Shell_Interpolation_Value) -> Shell_Resolution_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L90)
 
 Resolve one parsed template into bounded, owned argument-vector data.
 
@@ -655,7 +655,7 @@ Returns:
 shell_resolver_append_argument :: proc(resolver: ^Shell_Resolver, text: string, span: Source_Span) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L283)
 
 Copy and commit one complete argument with its source provenance.
 
@@ -678,7 +678,7 @@ Side effects:
 shell_resolver_append_bytes :: proc(resolver: ^Shell_Resolver, text: string, span: Source_Span) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L304)
 
 Append opaque bytes to the in-progress resolved argument.
 
@@ -701,7 +701,7 @@ Side effects:
 shell_resolver_commit_argument :: proc(resolver: ^Shell_Resolver, start: int, span: Source_Span) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L328)
 
 Commit one descriptor for bytes already appended to the current argument.
 
@@ -724,7 +724,7 @@ Side effects:
 shell_resolver_fail :: proc(resolver: ^Shell_Resolver, kind: Shell_Resolution_Error_Kind, span: Source_Span) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L355)
 
 Record the terminal error for the current resolution pass.
 
@@ -745,7 +745,7 @@ Side effects:
 shell_resolver_resolve_compound_word :: proc(resolver: ^Shell_Resolver, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L181)
 
 Concatenate one compound word's literal and scalar parts into an argument.
 
@@ -771,7 +771,7 @@ Side effects:
 shell_resolver_resolve_interpolation_word :: proc(resolver: ^Shell_Resolver, word: ^Word_Template, part: ^Command_Part) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L146)
 
 Expand one interpolation that occupies its complete source word.
 
@@ -794,7 +794,7 @@ Side effects:
 shell_resolver_resolve_word :: proc(resolver: ^Shell_Resolver, word: ^Word_Template) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L227)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L227)
 
 Resolve one source word under scalar and whole-word collection rules.
 
@@ -816,7 +816,7 @@ Side effects:
 shell_resolver_take_interpolation :: proc(resolver: ^Shell_Resolver, part: ^Command_Part) -> (: Shell_Interpolation_Value, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L253)
 
 Consume and validate the next interpolation value in parser order.
 
@@ -840,7 +840,7 @@ Side effects:
 Command_Part :: struct {kind: Command_Part_Kind, source_span: Source_Span, text_start: int, text_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L30)
 
 One literal or interpolation leaf within a parsed word.
 Source offsets preserve user-facing provenance; text offsets index the owning
@@ -854,7 +854,7 @@ template's decoded byte arena and exclude quoting/interpolation delimiters.
 Command_Template :: struct {source: [SHELL_SOURCE_BYTE_CAPACITY]u8, source_count: int, decoded: [SHELL_DECODED_BYTE_CAPACITY]u8, decoded_count: int, words: [SHELL_WORD_CAPACITY]Word_Template, word_count: int, parts: [SHELL_PART_CAPACITY]Command_Part, part_count: int, interpolation_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L58)
 
 Self-contained, bounded parse tree for one shell command.
 
@@ -870,7 +870,7 @@ the values a resolver must supply.
 Interpolation_Scan_State :: struct {stack: [SHELL_INTERPOLATION_DEPTH_CAPACITY]u8, depth: int, quote: u8, escaped: bool, start: int, text_start: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L145)
 
 State for quote-aware balanced scanning inside `$(` expression interpolation.
 The stack stores expected closing delimiters; source/text starts locate the
@@ -884,7 +884,7 @@ complete source span and decoded expression body respectively.
 Resolved_Argument :: struct {source_span: Source_Span, text_start: int, text_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L12)
 
 One resolved argument's provenance and half-open byte range.
 `source_span` refers to the parsed source; text offsets index the owning
@@ -898,7 +898,7 @@ One resolved argument's provenance and half-open byte range.
 Resolved_Command :: struct {bytes: [SHELL_RESOLVED_BYTE_CAPACITY]u8, byte_count: int, arguments: [SHELL_RESOLVED_ARGUMENT_CAPACITY]Resolved_Argument, argument_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L21)
 
 Owned argument-vector data produced by successful shell resolution.
 `byte_count` and `argument_count` delimit valid prefixes; argument strings are
@@ -912,7 +912,7 @@ represented by descriptors into the inline byte arena and require no cleanup.
 Shell_Interpolation_Value :: struct {elements: [SHELL_INTERPOLATION_ELEMENT_CAPACITY]string, element_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L31)
 
 One Julia interpolation value presented as zero or more shell arguments.
 Element strings are borrowed for the duration of `shell_resolve` and copied
@@ -926,7 +926,7 @@ into its result; `element_count` delimits the valid prefix.
 Shell_Parse_Error :: struct {kind: Shell_Parse_Error_Kind, source_span: Source_Span}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L106)
 
 Terminal parse failure and its half-open range in the original source.
 
@@ -938,7 +938,7 @@ Terminal parse failure and its half-open range in the original source.
 Shell_Parse_Result :: struct {kind: Shell_Parse_Result_Kind, template: Command_Template, error: Shell_Parse_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L114)
 
 Tagged result of parsing one command line.
 `template` is consumable only for `Success`; `error` is meaningful only for
@@ -952,7 +952,7 @@ Tagged result of parsing one command line.
 Shell_Parser :: struct {source: string, cursor: int, result: Shell_Parse_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L123)
 
 Internal cursor and output accumulator for one parse pass.
 After source validation/copy, `source` aliases `result.template.source` so the
@@ -966,7 +966,7 @@ parser never depends on caller storage.
 Shell_Resolution_Error :: struct {kind: Shell_Resolution_Error_Kind, source_span: Source_Span}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L55)
 
 Resolution failure plus the source range responsible when one is available.
 
@@ -978,7 +978,7 @@ Resolution failure plus the source range responsible when one is available.
 Shell_Resolution_Result :: struct {kind: Shell_Resolution_Result_Kind, command: Resolved_Command, error: Shell_Resolution_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L63)
 
 Tagged result of resolving a parsed command template.
 `command` is consumable only for `Success`; `error` is meaningful only for
@@ -992,7 +992,7 @@ Tagged result of resolving a parsed command template.
 Shell_Resolver :: struct {template: ^Command_Template, interpolations: []Shell_Interpolation_Value, interpolation_index: int, result: Shell_Resolution_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/resolution.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/resolution.odin#L71)
 
 Internal cursor and output accumulator for one resolution pass.
 The template and interpolation slice are borrowed; `result` owns all output.
@@ -1005,7 +1005,7 @@ The template and interpolation slice are borrowed; `result` owns all output.
 Source_Span :: struct {start: int, end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L15)
 
 Half-open UTF-8 byte range in a command template's original source.
 
@@ -1017,7 +1017,7 @@ Half-open UTF-8 byte range in a command template's original source.
 Word_Parse_State :: struct {word: ^Word_Template, literal_source_start: int, literal_text_start: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L133)
 
 Mutable boundaries for the literal run currently being assembled in one word.
 
@@ -1029,7 +1029,7 @@ Mutable boundaries for the literal run currently being assembled in one word.
 Word_Template :: struct {source_span: Source_Span, first_part: int, part_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/shell/shell.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/shell/shell.odin#L44)
 
 One source word represented by a contiguous range of command parts.
 A zero-part word preserves an explicitly quoted empty argument.

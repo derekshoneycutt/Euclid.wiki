@@ -2,14 +2,14 @@
 
 # Odin Package `scenario`
 
-Source: [`src/evidence/scenario`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario)
+Source: [`src/evidence/scenario`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario)
 
 Package scenario validates and executes bounded semantic workflows.
 
 ## Source Files
 
-- [`src/evidence/scenario/scenario.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin)
-- [`src/evidence/scenario/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/terminal.odin)
+- [`src/evidence/scenario/scenario.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin)
+- [`src/evidence/scenario/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/terminal.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Package scenario validates and executes bounded semantic workflows.
 ACTION_KINDS :: [?]Action_Kind_Entry{{"reset_animation", .Reset_Animation}, {"reload_runtime", .Reload_Runtime}, {"pause_simulation", .Pause_Simulation}, {"resume_simulation", .Resume_Simulation}, {"pause_animation", .Pause_Animation}, {"resume_animation", .Resume_Animation}, {"pause_construction", .Pause_Construction}, {"resume_construction", .Resume_Construction}, {"show_completed", .Show_Completed}, {"kick_dust", .Kick_Dust}, {"stop_gif", .Stop_Gif}, {"hide_exercise_header", .Hide_Exercise_Header}, {"expand_exercise_header", .Expand_Exercise_Header}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L323)
 
 Payload-free action names accepted by the `do` scenario field.
 
@@ -33,7 +33,7 @@ Payload-free action names accepted by the `do` scenario field.
 ARRIVAL_STYLES :: [?]Arrival_Style_Entry{{"immediate", .Immediate}, {"fade", .Fade}, {"falling_ink", .Falling_Ink}, {"draw_in", .Draw_In}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L437)
 
 Debug-only arrival overrides; this is not a preference or persisted setting.
 
@@ -45,7 +45,7 @@ Debug-only arrival overrides; this is not a preference or persisted setting.
 EVENT_KINDS :: [?]Event_Kind_Entry{{"runtime_ready", .Runtime_Ready}, {"runtime_reload_committed", .Runtime_Reload_Committed}, {"runtime_reload_rolled_back", .Runtime_Reload_Rolled_Back}, {"animation_selected", .Animation_Selected}, {"animation_reset_committed", .Animation_Reset_Committed}, {"animation_tick_committed", .Animation_Tick_Committed}, {"animation_cycle_boundary", .Animation_Cycle_Boundary}, {"animation_loaded", .Animation_Loaded}, {"animation_completed", .Animation_Completed_Committed}, {"animation_completion_failed", .Animation_Completed_Rejected}, {"terminal_session_ready", .Terminal_Session_Ready}, {"terminal_raster_published", .Terminal_Raster_Published}, {"terminal_live_highlight_published", .Terminal_Live_Highlight_Published}, {"terminal_history_highlight_published", .Terminal_History_Highlight_Published}, {"terminal_highlight_discarded", .Terminal_Highlight_Discarded}, {"terminal_highlight_failed", .Terminal_Highlight_Failed}, {"animation_frame_presented", .Animation_Frame_Presented}, {"animation_playback_completed", .Animation_Playback_Completed}, {"dust_emission_committed", .Dust_Emission_Committed}, {"scene_batch_committed", .Scene_Batch_Committed}, {"recording_playback_action_completed", .Recording_Playback_Action_Completed}, {"recording_playback_completed", .Recording_Playback_Completed}, {"constraint_solve_completed", .Constraint_Solve_Completed}, {"arc_geometry_committed", .Arc_Geometry_Committed}, {"trochoid_frontier_committed", .Trochoid_Frontier_Committed}, {"trochoid_tool_parameter_committed", .Trochoid_Tool_Parameter_Committed}, {"cycloid_frontier_committed", .Cycloid_Frontier_Committed}, {"parabola_frontier_committed", .Parabola_Frontier_Committed}, {"hyperbola_frontier_committed", .Hyperbola_Frontier_Committed}, {"shape_orientation_committed", .Shape_Orientation_Committed}, {"cycloid_tool_parameter_committed", .Cycloid_Tool_Parameter_Committed}, {"presentation_cleared", .Presentation_Cleared}, {"presentation_superseded", .Presentation_Superseded}, {"presentation_semantic_published", .Presentation_Semantic_Published}, {"dynview_published", .Dynview_Published}, {"frame_presented", .Frame_Presented}, {"capture_completed", .Capture_Completed}, {"gif_completed", .Gif_Completed}, {"library_search_committed", .Library_Search_Committed}, {"checkpoint_stored", .Checkpoint_Stored}, {"runtime_shutdown_complete", .Runtime_Shutdown_Complete}, {"settings_save_submitted", .Settings_Save_Submitted}, {"settings_save_committed", .Settings_Save_Committed}, {"settings_save_failed", .Settings_Save_Failed}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L34)
 
 Event names accepted by `wait_event`; spellings are part of the scenario format.
 
@@ -59,7 +59,7 @@ Event names accepted by `wait_event`; spellings are part of the scenario format.
 Command_Kind :: enum u8 {Reset_Animation, Select_Animation, Reload_Runtime, Inject_Reload_Failure, Type_Text, Activate_Terminal_Link, Type_Library_Name, Type_Collection_Note, Key, Pause_Simulation, Resume_Simulation, Pause_Animation, Resume_Animation, Emit_Dust, Contact_Dust, Kick_Dust, Set_View_Content, Set_View_Scroll, Set_Splitters, Set_Library_Search, Apply_Library_Search_Suggestion, Clear_Library_Search, Request_Screenshot, Start_Gif, Stop_Gif, Wait_Event, Wait_State, Wait_Terminal_Contains, Wait_Terminal_History_Idle, Wait_Terminal_Explorer, Assert_Terminal_Editor, Assert_Terminal_Preview, Confirm_Terminal_History_Delete, Assert_State, Assert_Focus, Assert_Library_Search, Assert_Terminal_Contains, Checkpoint, Allocation_Checkpoint, Assert_Allocation_Baseline, Assert_No_Bad_Frees, Shutdown, Set_Setting, Assert_Setting, Favorite_Control, Library_Placement, Assert_Favorites, Set_Arrival_Style, Pause_Construction, Resume_Construction, Show_Completed, Set_Exercise_Header, Hide_Exercise_Header, Expand_Exercise_Header, Set_Exercise_Header_Scroll, Assert_Exercise_Header, Builder_Pointer, Builder_Control, Wait_Builder, Assert_Builder}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L82)
 
 Stable semantic operation represented by one validated scenario command.
 
@@ -71,7 +71,7 @@ Stable semantic operation represented by one validated scenario command.
 Dust_Distribution :: enum u8 {Point, Disc, Grid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L346)
 
 Deterministic spatial layout used by one scenario dust emission.
 
@@ -83,7 +83,7 @@ Deterministic spatial layout used by one scenario dust emission.
 Parse_Error :: enum u8 {None, Too_Many_Commands, Invalid_Json, Invalid_Command, Text_Too_Long, Name_Too_Long, Invalid_Timeout, Source_Too_Long, Line_Too_Long}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L353)
 
 Stable reason a bounded JSON Lines source could not become a complete program.
 
@@ -95,7 +95,7 @@ Stable reason a bounded JSON Lines source could not become a complete program.
 Run_Status :: enum u8 {Ready, Running, Passed, Failed, Inconclusive}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L369)
 
 Lifecycle of one runner from initialization through a terminal outcome.
 
@@ -110,7 +110,7 @@ or failed.
 View_Content_Mime :: enum u8 {Text_Plain, Text_Latex}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L340)
 
 Canonical presentation MIME accepted by scenario-authored view content.
 
@@ -124,7 +124,7 @@ Canonical presentation MIME accepted by scenario-authored view content.
 Action_Proc :: proc(user_data: rawptr, command: ^Command) -> Action_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L580)
 
 Synchronous runtime action boundary used by the runner.
 
@@ -136,7 +136,7 @@ Synchronous runtime action boundary used by the runner.
 animation_completion_published :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2782)
 
 Completion is observable only after its pending publication has resolved.
 
@@ -148,7 +148,7 @@ Completion is observable only after its pending publication has resolved.
 animation_effective_speed_double :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2720)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2720)
 
 Effective double playback reflects the owner-resolved two-times rate.
 
@@ -160,7 +160,7 @@ Effective double playback reflects the owner-resolved two-times rate.
 animation_effective_speed_normal :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2714)
 
 Effective normal playback reflects capture and completion policy, not selection.
 
@@ -172,7 +172,7 @@ Effective normal playback reflects capture and completion policy, not selection.
 animation_effective_speed_quadruple :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2726)
 
 Effective quadruple playback reflects the owner-resolved four-times rate.
 
@@ -184,7 +184,7 @@ Effective quadruple playback reflects the owner-resolved four-times rate.
 animation_speed_double :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2704)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2704)
 
 Double playback is the selected two-times session rate.
 
@@ -196,7 +196,7 @@ Double playback is the selected two-times session rate.
 animation_speed_normal :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2699)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2699)
 
 Normal playback is the selected one-times session rate.
 
@@ -208,7 +208,7 @@ Normal playback is the selected one-times session rate.
 animation_speed_quadruple :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2709)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2709)
 
 Quadruple playback is the selected four-times session rate.
 
@@ -220,7 +220,7 @@ Quadruple playback is the selected four-times session rate.
 animation_ticks_idle :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2787)
 
 Animation idleness excludes outstanding ticks, not independent presentation parsing.
 
@@ -232,7 +232,7 @@ Animation idleness excludes outstanding ticks, not independent presentation pars
 collection_note_is_clean :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2675)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2675)
 
 A clean active note is ready, out of edit mode, and fully durable.
 
@@ -244,7 +244,7 @@ A clean active note is ready, out of edit mode, and fully durable.
 collection_note_is_ordered_on_bottom :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2682)
 
 Bottom order is authoritative only for a ready note owner.
 
@@ -256,7 +256,7 @@ Bottom order is authoritative only for a ready note owner.
 command_apply_options :: proc(raw: Raw_Command, command: ^Command) -> Parse_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2200)
 
 Copy bounded aliases and validate command-specific optional fields.
 
@@ -268,7 +268,7 @@ Copy bounded aliases and validate command-specific optional fields.
 command_from_raw :: proc(raw: Raw_Command, root: json.Object) -> (: Command, : Parse_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2319)
 
 Convert one decoded JSON object into exactly one bounded command.
 
@@ -290,7 +290,7 @@ Notes:
 command_kind_allows_empty_text :: proc(kind: Command_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2353)
 
 Report whether one command intentionally carries no text payload.
 
@@ -302,7 +302,7 @@ Report whether one command intentionally carries no text payload.
 command_kind_ends_frame :: proc(kind: Command_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1970)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1970)
 
 Report whether a completed command must yield so its effect reaches the next frame.
 
@@ -314,7 +314,7 @@ Report whether a completed command must yield so its effect reaches the next fra
 construction_pause_acknowledged :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2772)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2772)
 
 A construction pause is acknowledged only after the outstanding tick settles.
 
@@ -326,7 +326,7 @@ A construction pause is acknowledged only after the outstanding tick settles.
 construction_playing :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2777)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2777)
 
 Ordinary construction playback excludes both paused and held completed figures.
 
@@ -338,7 +338,7 @@ Ordinary construction playback excludes both paused and held completed figures.
 deadline_from :: proc(now_ns: u64, timeout_ms: u32) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2456)
 
 Compute a saturating monotonic deadline from bounded milliseconds.
 
@@ -357,7 +357,7 @@ Returns:
 event_kind :: proc(name: string) -> (: trace.Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2519)
 
 Convert one stable script event name into vocabulary identity.
 
@@ -375,7 +375,7 @@ Returns:
 name_copy :: proc(source: string) -> (: Name, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2410)
 
 Copy borrowed text into fixed alias storage.
 
@@ -393,7 +393,7 @@ Returns:
 name_string :: proc(name: ^Name) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2444)
 
 Return a borrowed string over fixed name storage.
 
@@ -414,7 +414,7 @@ Notes:
 parse :: proc(source: string, program: ^Program) -> Parse_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1742)
 
 Parse and validate a complete bounded JSON Lines program.
 
@@ -441,7 +441,7 @@ Notes:
 particle_effects_retired :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2807)
 
 Disabling particles is acknowledged only after world and UI material retire.
 
@@ -453,7 +453,7 @@ Disabling particles is acknowledged only after world and UI material retire.
 png_capture_idle :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2762)
 
 PNG work is idle when no current-frame request remains pending.
 
@@ -465,7 +465,7 @@ PNG work is idle when no current-frame request remains pending.
 png_capture_saved :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2757)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2757)
 
 PNG success is observable only after publication completes.
 
@@ -477,7 +477,7 @@ PNG success is observable only after publication completes.
 png_capture_saved_twice :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2767)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2767)
 
 Two PNG saves are acknowledged only after the latest publication succeeds.
 
@@ -489,7 +489,7 @@ Two PNG saves are acknowledged only after the latest publication succeeds.
 presentation_arrival_cancelled :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2932)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2932)
 
 Cancellation retains evidence of an interrupted arrival.
 
@@ -501,7 +501,7 @@ Cancellation retains evidence of an interrupted arrival.
 presentation_arrival_completed :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2944)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2944)
 
 Completion requires a retained successful arrival endpoint.
 
@@ -513,7 +513,7 @@ Completion requires a retained successful arrival endpoint.
 presentation_arrival_particles :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2878)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2878)
 
 Arrival particles distinguish ink formation from an ordinary fade.
 
@@ -525,7 +525,7 @@ Arrival particles distinguish ink formation from an ordinary fade.
 presentation_arrival_quick :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2962)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2962)
 
 Quick arrival requires a recorded completion within the product handoff deadline.
 
@@ -537,7 +537,7 @@ Quick arrival requires a recorded completion within the product handoff deadline
 presentation_dust_active :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2872)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2872)
 
 Departing particles keep pane-local dust active.
 
@@ -549,7 +549,7 @@ Departing particles keep pane-local dust active.
 presentation_effects_active :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2950)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2950)
 
 Either departing material or an incoming reveal keeps presentation effects active.
 
@@ -561,7 +561,7 @@ Either departing material or an incoming reveal keeps presentation effects activ
 presentation_effects_state_matches :: proc(name: string, effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2821)
 
 Evaluate pane-local surface, material, and arrival predicates from effects-only observations.
 
@@ -573,7 +573,7 @@ Evaluate pane-local surface, material, and arrival predicates from effects-only 
 presentation_floor_dust :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2920)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2920)
 
 Floor dust requires live resting departure residue.
 
@@ -585,7 +585,7 @@ Floor dust requires live resting departure residue.
 presentation_formation_reclaimed :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2908)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2908)
 
 Formation reclaim retains the latest transfer outcome after particles retire.
 
@@ -597,7 +597,7 @@ Formation reclaim retains the latest transfer outcome after particles retire.
 presentation_material_evicted :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2926)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2926)
 
 Eviction is observable after any bounded pool replacement.
 
@@ -609,7 +609,7 @@ Eviction is observable after any bounded pool replacement.
 presentation_material_fresh :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2914)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2914)
 
 Fresh material identifies live arrival slots emitted for ink shortages.
 
@@ -621,7 +621,7 @@ Fresh material identifies live arrival slots emitted for ink shortages.
 presentation_material_reclaimed :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2902)
 
 Reclaimed material requires live slots transferred into arrival ownership.
 
@@ -633,7 +633,7 @@ Reclaimed material requires live slots transferred into arrival ownership.
 presentation_pool_bounded :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2956)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2956)
 
 The live presentation population must remain within its fixed shared pool.
 
@@ -645,7 +645,7 @@ The live presentation population must remain within its fixed shared pool.
 presentation_reclaim_mode :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2938)
 
 Reclaim mode selects reuse rather than independent material emission.
 
@@ -657,7 +657,7 @@ Reclaim mode selects reuse rather than independent material emission.
 presentation_surface_dynview :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2884)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2884)
 
 Dynview identity describes the prepared document surface.
 
@@ -669,7 +669,7 @@ Dynview identity describes the prepared document surface.
 presentation_surface_history :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2896)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2896)
 
 History identity describes the prepared explorer surface.
 
@@ -681,7 +681,7 @@ History identity describes the prepared explorer surface.
 presentation_surface_terminal :: proc(effects: observe.Presentation_Effects) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2890)
 
 Terminal identity describes the prepared interactive surface.
 
@@ -693,7 +693,7 @@ Terminal identity describes the prepared interactive surface.
 raw_action_command_select :: proc(source: string, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2003)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2003)
 
 Select one supported payload-free Euclid action name.
 
@@ -705,7 +705,7 @@ Select one supported payload-free Euclid action name.
 raw_arrival_style_command_select :: proc(source: string, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2047)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2047)
 
 Select one supported arrival-style override; unknown names invalidate the line.
 
@@ -717,7 +717,7 @@ Select one supported arrival-style override; unknown names invalidate the line.
 raw_command_select :: proc(raw: Raw_Command, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2073)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2073)
 
 Select all populated fields, retaining exact-one-action validation.
 
@@ -729,7 +729,7 @@ Select all populated fields, retaining exact-one-action validation.
 raw_favorites_command_select :: proc(raw: Raw_Command, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2036)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2036)
 
 Select every populated action field and return the number selected.
 
@@ -741,7 +741,7 @@ Select every populated action field and return the number selected.
 raw_library_search_command_select :: proc(raw: Raw_Command, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2018)
 
 Select one populated library-search action while preserving exact-one semantics.
 
@@ -753,7 +753,7 @@ Select one populated library-search action while preserving exact-one semantics.
 raw_text_command_select :: proc(source: string, kind: Command_Kind, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1992)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1992)
 
 Select one nonempty text-bearing raw command field.
 
@@ -765,7 +765,7 @@ Select one nonempty text-bearing raw command field.
 raw_typing_command_select :: proc(raw: Raw_Command, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2063)
 
 Select populated Terminal or Library name typing fields.
 
@@ -777,7 +777,7 @@ Select populated Terminal or Library name typing fields.
 raw_wait_command_select :: proc(raw: Raw_Command, command: ^Command) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2109)
 
 Select event, predicate, and asynchronous history confirmation waits.
 
@@ -789,7 +789,7 @@ Select event, predicate, and asynchronous history confirmation waits.
 runner_alias_correlation :: proc(runner: ^Runner, name: ^Name) -> (: trace.Identity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L3029)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L3029)
 
 Resolve one alias, with an empty name representing no correlation constraint.
 
@@ -808,7 +808,7 @@ Returns:
 runner_assert_action :: proc(runner: ^Runner, command: ^Command, actions: Action_Sink) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1838)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1838)
 
 Evaluate one assertion through the owner-provided action boundary.
 
@@ -820,7 +820,7 @@ Evaluate one assertion through the owner-provided action boundary.
 runner_assert_state :: proc(runner: ^Runner, command: ^Command, display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1828)
 
 Evaluate one assertion against the bounded display observation.
 
@@ -832,7 +832,7 @@ Evaluate one assertion against the bounded display observation.
 runner_fail :: proc(runner: ^Runner) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1795)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1795)
 
 Mark the current runner command as failed and stop command advancement.
 
@@ -844,7 +844,7 @@ Mark the current runner command as failed and stop command advancement.
 runner_init :: proc(runner: ^Runner, program: Program) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1787)
 
 Initialize one runner over a validated fixed program.
 
@@ -863,7 +863,7 @@ Side effects:
 runner_issue_action :: proc(runner: ^Runner, command: ^Command, actions: Action_Sink) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1862)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1862)
 
 Issue one ordinary action and retain any requested correlation alias.
 
@@ -875,7 +875,7 @@ Issue one ordinary action and retain any requested correlation alias.
 runner_match_event :: proc(runner: ^Runner, command: ^Command, events: []trace.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2477)
 
 Resolve a wait correlation and scan newly supplied events.
 
@@ -899,7 +899,7 @@ Side effects:
 runner_store_alias :: proc(runner: ^Runner, name: ^Name, correlation: trace.Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L3002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L3002)
 
 Store or replace one bounded action alias.
 
@@ -922,7 +922,7 @@ Side effects:
 runner_update :: proc(runner: ^Runner, frame: Runner_Frame) -> Run_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1942)
 
 Advance semantic work until waiting, terminal success, or failure.
 
@@ -950,7 +950,7 @@ Notes:
 runner_update_action_wait :: proc(runner: ^Runner, command: ^Command, frame: Runner_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1848)
 
 Wait until one display-owned action predicate succeeds or its deadline expires.
 
@@ -962,7 +962,7 @@ Wait until one display-owned action predicate succeeds or its deadline expires.
 runner_update_command :: proc(runner: ^Runner, command: ^Command, frame: Runner_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1881)
 
 Execute the current command and report whether advancement may continue.
 
@@ -974,7 +974,7 @@ Execute the current command and report whether advancement may continue.
 runner_update_event_wait :: proc(runner: ^Runner, command: ^Command, frame: Runner_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1802)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1802)
 
 Advance one event wait or retain the current command while waiting.
 
@@ -986,7 +986,7 @@ Advance one event wait or retain the current command while waiting.
 runner_update_state_wait :: proc(runner: ^Runner, command: ^Command, frame: Runner_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1815)
 
 Advance one observed-state wait or retain the current command while waiting.
 
@@ -998,7 +998,7 @@ Advance one observed-state wait or retain the current command while waiting.
 runner_wait_or_fail :: proc(runner: ^Runner, now_ns: u64) -> Run_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2979)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2979)
 
 Return running before the deadline and fail at or after it.
 
@@ -1020,7 +1020,7 @@ Side effects:
 runtime_ready :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2689)
 
 Runtime readiness reflects the host's committed lifecycle.
 
@@ -1032,7 +1032,7 @@ Runtime readiness reflects the host's committed lifecycle.
 runtime_request_idle :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2694)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2694)
 
 Runtime request idleness requires no active host request.
 
@@ -1044,7 +1044,7 @@ Runtime request idleness requires no active host request.
 scenario_apply_dust_emission :: proc(raw: Raw_Dust_Emission, payload: json.Object, command: ^Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L832)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L832)
 
 Copy validated dust-emission geometry and identity into one command.
 
@@ -1056,7 +1056,7 @@ Copy validated dust-emission geometry and identity into one command.
 scenario_builder_action_select :: proc(root: json.Object, raw: Raw_Command, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2231)
 
 Decode Builder pointer, control, and observation commands from one JSON object.
 
@@ -1068,7 +1068,7 @@ Decode Builder pointer, control, and observation commands from one JSON object.
 scenario_builder_circle_geometry :: proc(raw: Raw_Builder_Circle_Geometry) -> (: Builder_Circle_Geometry_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1306)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1306)
 
 Validate finite board-plane Circle geometry before matching it at runtime.
 
@@ -1080,7 +1080,7 @@ Validate finite board-plane Circle geometry before matching it at runtime.
 scenario_builder_circle_observation :: proc(payload: json.Object, raw: Raw_Builder_Circle_Observation) -> (: Builder_Circle_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1272)
 
 Validate the full committed Circle record requested by a scenario.
 
@@ -1092,7 +1092,7 @@ Validate the full committed Circle record requested by a scenario.
 scenario_builder_circle_observation_details :: proc(payload: json.Object, raw: Raw_Builder_Observation, observation: ^Builder_Observation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1244)
 
 Decode committed and transient Circle observations independently.
 
@@ -1104,7 +1104,7 @@ Decode committed and transient Circle observations independently.
 scenario_builder_circle_queue_kind :: proc(kind: Builder_Queue_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1507)
 
 Identify FIFO kinds targeting a Circle rather than a Point or Line.
 
@@ -1116,7 +1116,7 @@ Identify FIFO kinds targeting a Circle rather than a Point or Line.
 scenario_builder_circle_queue_observation :: proc(payload: json.Object, raw: Raw_Builder_Queue_Observation, kind: Builder_Queue_Kind) -> (: Builder_Queue_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1517)
 
 Validate one generation-qualified Circle FIFO head observation.
 
@@ -1128,7 +1128,7 @@ Validate one generation-qualified Circle FIFO head observation.
 scenario_builder_control :: proc(name: string) -> (: Builder_Control, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L983)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L983)
 
 Resolve the bounded public Builder control vocabulary.
 
@@ -1140,7 +1140,7 @@ Resolve the bounded public Builder control vocabulary.
 scenario_builder_control_action :: proc(name: string) -> (: Builder_Control_Action, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1014)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1014)
 
 Resolve accessible operations supported by Builder controls.
 
@@ -1152,7 +1152,7 @@ Resolve accessible operations supported by Builder controls.
 scenario_builder_control_action_select :: proc(root: json.Object, raw: Raw_Builder_Control, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L960)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L960)
 
 Decode a stable Builder semantic-control name and operation.
 
@@ -1164,7 +1164,7 @@ Decode a stable Builder semantic-control name and operation.
 scenario_builder_endpoint :: proc(name: string) -> (: Builder_Line_Endpoint, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1583)
 
 Resolve one required line endpoint spelling for typed queue observations.
 
@@ -1176,7 +1176,7 @@ Resolve one required line endpoint spelling for typed queue observations.
 scenario_builder_line_observation :: proc(payload: json.Object, raw: Raw_Builder_Line_Observation) -> (: Builder_Line_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1351)
 
 Validate one optional line observation and copy its committed endpoints.
 
@@ -1188,7 +1188,7 @@ Validate one optional line observation and copy its committed endpoints.
 scenario_builder_line_positions_valid :: proc(values: []f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1391)
 
 Bound observed line coordinates to the Builder's board plane.
 
@@ -1200,7 +1200,7 @@ Bound observed line coordinates to the Builder's board plane.
 scenario_builder_line_queue_observation :: proc(payload: json.Object, raw: Raw_Builder_Queue_Observation, kind: Builder_Queue_Kind) -> (: Builder_Queue_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1549)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1549)
 
 Validate and copy one line-targeted FIFO head and optional endpoint.
 
@@ -1212,7 +1212,7 @@ Validate and copy one line-targeted FIFO head and optional endpoint.
 scenario_builder_observation_action_select :: proc(root: json.Object, field: string, raw: Raw_Builder_Observation, kind: Command_Kind, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1151)
 
 Validate and copy one exact generation/queue/selection expectation.
 
@@ -1224,7 +1224,7 @@ Validate and copy one exact generation/queue/selection expectation.
 scenario_builder_observation_counts :: proc(payload: json.Object, raw: Raw_Builder_Observation, observation: ^Builder_Observation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1186)
 
 Copy optional shape counts and selection IDs when explicitly requested.
 
@@ -1236,7 +1236,7 @@ Copy optional shape counts and selection IDs when explicitly requested.
 scenario_builder_observation_details :: proc(payload: json.Object, raw: Raw_Builder_Observation, observation: ^Builder_Observation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1208)
 
 Decode optional point, line, and queue-head details for one observation.
 
@@ -1248,7 +1248,7 @@ Decode optional point, line, and queue-head details for one observation.
 scenario_builder_observation_fields_valid :: proc(payload: json.Object) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1324)
 
 Validate required fields and optional point/line observation fields.
 
@@ -1260,7 +1260,7 @@ Validate required fields and optional point/line observation fields.
 scenario_builder_observation_optional_fields :: proc(payload: json.Object, raw: Raw_Builder_Observation, observation: ^Builder_Observation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1405)
 
 Resolve optional phase, status, and tool fields into one observation.
 
@@ -1272,7 +1272,7 @@ Resolve optional phase, status, and tool fields into one observation.
 scenario_builder_phase :: proc(name: string) -> (: Builder_Placement_Phase, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1092)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1092)
 
 Resolve one optional placement phase for exact transient-state observations.
 
@@ -1284,7 +1284,7 @@ Resolve one optional placement phase for exact transient-state observations.
 scenario_builder_point_observation :: proc(payload: json.Object, raw: Raw_Builder_Point_Observation) -> (: Builder_Point_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1434)
 
 Validate one optional point observation and copy its typed values.
 
@@ -1296,7 +1296,7 @@ Validate one optional point observation and copy its typed values.
 scenario_builder_point_queue_kind :: proc(kind: Builder_Queue_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1498)
 
 Identify FIFO kinds whose targets are Builder points.
 
@@ -1308,7 +1308,7 @@ Identify FIFO kinds whose targets are Builder points.
 scenario_builder_point_queue_observation :: proc(payload: json.Object, raw: Raw_Builder_Queue_Observation, kind: Builder_Queue_Kind) -> (: Builder_Queue_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1533)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1533)
 
 Validate and copy one point-targeted FIFO head.
 
@@ -1320,7 +1320,7 @@ Validate and copy one point-targeted FIFO head.
 scenario_builder_point_state :: proc(name: string) -> (: Builder_Point_State, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1034)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1034)
 
 Resolve one required stable Builder point-state spelling.
 
@@ -1332,7 +1332,7 @@ Resolve one required stable Builder point-state spelling.
 scenario_builder_pointer_action :: proc(name: string) -> (: Builder_Pointer_Action, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L940)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L940)
 
 Decode one supported pointer gesture name for the Builder scenario action.
 
@@ -1344,7 +1344,7 @@ Decode one supported pointer gesture name for the Builder scenario action.
 scenario_builder_pointer_action_select :: proc(root: json.Object, raw: Raw_Builder_Pointer, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L904)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L904)
 
 Decode one bounded absolute pointer sample used by ordinary Builder input routing.
 
@@ -1356,7 +1356,7 @@ Decode one bounded absolute pointer sample used by ordinary Builder input routin
 scenario_builder_queue_kind :: proc(name: string) -> (: Builder_Queue_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1050)
 
 Resolve one required Builder FIFO command spelling.
 
@@ -1368,7 +1368,7 @@ Resolve one required Builder FIFO command spelling.
 scenario_builder_queue_observation :: proc(payload: json.Object, raw: Raw_Builder_Queue_Observation) -> (: Builder_Queue_Observation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1478)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1478)
 
 Validate and copy one optional point or line FIFO head observation.
 
@@ -1380,7 +1380,7 @@ Validate and copy one optional point or line FIFO head observation.
 scenario_builder_status :: proc(name: string) -> (: Builder_Placement_Status, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1108)
 
 Resolve one optional placement status for failure and handoff observations.
 
@@ -1392,7 +1392,7 @@ Resolve one optional placement status for failure and handoff observations.
 scenario_builder_tool :: proc(name: string) -> (: Builder_Tool_Mode, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1136)
 
 Resolve one optional point-tool mode for accessible toolbar observations.
 
@@ -1404,7 +1404,7 @@ Resolve one optional point-tool mode for accessible toolbar observations.
 scenario_builder_values_finite :: proc(values: []f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1468)
 
 Check every numeric point field for finite f32 representation.
 
@@ -1416,7 +1416,7 @@ Check every numeric point field for finite f32 representation.
 scenario_dust_contact_action_select :: proc(root: json.Object, raw: Raw_Command, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L877)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L877)
 
 Decode one exact bounded scenario dust-contact action.
 
@@ -1428,7 +1428,7 @@ Decode one exact bounded scenario dust-contact action.
 scenario_dust_distribution :: proc(name: string) -> (: Dust_Distribution, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L819)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L819)
 
 Decode one stable public dust-distribution spelling.
 
@@ -1440,7 +1440,7 @@ Decode one stable public dust-distribution spelling.
 scenario_dust_emission_action_select :: proc(root: json.Object, raw: Raw_Command, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L854)
 
 Decode one exact bounded scenario dust-emission action.
 
@@ -1452,7 +1452,7 @@ Decode one exact bounded scenario dust-emission action.
 scenario_header_scroll_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1682)
 
 Decode one bounded exercise-header scroll offset.
 
@@ -1464,7 +1464,7 @@ Decode one bounded exercise-header scroll offset.
 scenario_json_f32 :: proc(value: json.Value) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1608)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1608)
 
 Return one finite JSON number as f32 without accepting narrowing overflow.
 
@@ -1476,7 +1476,7 @@ Return one finite JSON number as f32 without accepting narrowing overflow.
 scenario_json_object_has_exact_fields :: proc(object: json.Object, fields: []string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1594)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1594)
 
 Require a JSON object to contain exactly the named bounded fields.
 
@@ -1488,7 +1488,7 @@ Require a JSON object to contain exactly the named bounded fields.
 scenario_key_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2181)
 
 Decode one legacy string or exact modifier-bearing key action.
 
@@ -1500,7 +1500,7 @@ Decode one legacy string or exact modifier-bearing key action.
 scenario_key_optional_bool :: proc(payload: json.Object, field: string, result: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2147)
 
 scenario_key_optional_bool decodes one absent or Boolean structured key field.
 
@@ -1512,7 +1512,7 @@ scenario_key_optional_bool decodes one absent or Boolean structured key field.
 scenario_key_payload :: proc(payload: json.Object, command: ^Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2162)
 
 scenario_key_payload applies one exact modifier-bearing key object.
 
@@ -1524,7 +1524,7 @@ scenario_key_payload applies one exact modifier-bearing key object.
 scenario_key_payload_fields_are_valid :: proc(payload: json.Object) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2134)
 
 scenario_key_payload_fields_are_valid rejects unsupported structured key fields.
 
@@ -1536,7 +1536,7 @@ scenario_key_payload_fields_are_valid rejects unsupported structured key fields.
 scenario_numeric_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1626)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1626)
 
 Decode one exact named-object viewport action from the parsed root object.
 
@@ -1548,7 +1548,7 @@ Decode one exact named-object viewport action from the parsed root object.
 scenario_parse_line :: proc(line: string) -> Scenario_Parsed_Line {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1698)
 
 Decode one JSONL command line into its temporary struct and structured object.
 
@@ -1560,7 +1560,7 @@ Decode one JSONL command line into its temporary struct and structured object.
 scenario_setting_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L769)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L769)
 
 Select one typed settings action while retaining exact-one command validation.
 
@@ -1572,7 +1572,7 @@ Select one typed settings action while retaining exact-one command validation.
 scenario_setting_enum :: proc(id: settings.Setting_Id, name: string) -> (: settings.Setting_Value, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L695)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L695)
 
 Decode canonical startup enum names for read-only setting assertions.
 
@@ -1584,7 +1584,7 @@ Decode canonical startup enum names for read-only setting assertions.
 scenario_setting_numeric_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2294)
 
 Decode scalar setting and numeric actions after structured payloads.
 
@@ -1596,7 +1596,7 @@ Decode scalar setting and numeric actions after structured payloads.
 scenario_setting_payload :: proc(value: json.Value, command: ^Command) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L738)
 
 Validate an exact key/value payload against the existing typed setting registry.
 
@@ -1608,7 +1608,7 @@ Validate an exact key/value payload against the existing typed setting registry.
 scenario_setting_scalar :: proc(id: settings.Setting_Id, value: json.Value) -> (: settings.Setting_Value, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L718)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L718)
 
 Decode a canonical preference scalar without accepting lossy numeric conversion.
 
@@ -1620,7 +1620,7 @@ Decode a canonical preference scalar without accepting lossy numeric conversion.
 scenario_structured_action_select :: proc(root: json.Object, raw: Raw_Command, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2258)
 
 Select structured object and numeric actions while preserving exact-one semantics.
 
@@ -1632,7 +1632,7 @@ Select structured object and numeric actions while preserving exact-one semantic
 scenario_terminal_editor_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/terminal.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/terminal.odin#L41)
 
 Copy an exact editor assertion into bounded command storage; never mutate an editor.
 
@@ -1644,7 +1644,7 @@ Copy an exact editor assertion into bounded command storage; never mutate an edi
 scenario_view_content_action_select :: proc(root: json.Object, raw: Raw_Command, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L786)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L786)
 
 Decode one exact MIME-bearing view-content action from the parsed root object.
 
@@ -1656,7 +1656,7 @@ Decode one exact MIME-bearing view-content action from the parsed root object.
 scenario_view_scroll_action_select :: proc(root: json.Object, command: ^Command) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L1661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L1661)
 
 Decode one exact named-object view-scroll action.
 
@@ -1668,7 +1668,7 @@ Decode one exact named-object view-scroll action.
 settings_save_failed :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2742)
 
 Failed settings retain the owner's failed save outcome.
 
@@ -1680,7 +1680,7 @@ Failed settings retain the owner's failed save outcome.
 settings_save_joined :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2815)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2815)
 
 Saved preferences require a joined write and no pending replacement.
 
@@ -1692,7 +1692,7 @@ Saved preferences require a joined write and no pending replacement.
 settings_save_worker_only :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2747)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2747)
 
 Worker-only saving excludes any recorded display-owner execution.
 
@@ -1704,7 +1704,7 @@ Worker-only saving excludes any recorded display-owner execution.
 settings_store_unavailable :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2737)
 
 Unavailable settings reflect a store that cannot accept durable writes.
 
@@ -1716,7 +1716,7 @@ Unavailable settings reflect a store that cannot accept durable writes.
 state_matches :: proc(name: string, display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2536)
 
 Evaluate one stable scalar-state predicate.
 
@@ -1735,7 +1735,7 @@ Returns:
 terminal_editor_integer :: proc(payload: json.Object, key: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/terminal.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/terminal.odin#L30)
 
 Read one nonnegative integral observation without accepting lossy numeric casts.
 
@@ -1747,7 +1747,7 @@ Read one nonnegative integral observation without accepting lossy numeric casts.
 terminal_editor_mode :: proc(name: string) -> (: protocol.Evaluation_Mode, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/terminal.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/terminal.odin#L15)
 
 Decode public mode names without coupling scenario payloads to enum ordinals.
 
@@ -1759,7 +1759,7 @@ Decode public mode names without coupling scenario payloads to enum ordinals.
 text_copy :: proc(source: string) -> (: Text, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2393)
 
 Copy borrowed text into fixed command storage.
 
@@ -1777,7 +1777,7 @@ Returns:
 text_string :: proc(text: ^Text) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2430)
 
 Return a borrowed string over fixed text storage.
 
@@ -1798,7 +1798,7 @@ Notes:
 tree_transitioning :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2752)
 
 Tree motion remains active while any retained transition is running.
 
@@ -1810,7 +1810,7 @@ Tree motion remains active while any retained transition is running.
 world_dust_active :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2800)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2800)
 
 Active dust requires live material with airborne slots or meaningful velocity.
 
@@ -1822,7 +1822,7 @@ Active dust requires live material with airborne slots or meaningful velocity.
 world_dust_airborne :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2732)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2732)
 
 Airborne dust has at least one live slot above the floor.
 
@@ -1834,7 +1834,7 @@ Airborne dust has at least one live slot above the floor.
 world_dust_settled :: proc(display: observe.Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L2793)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L2793)
 
 Settled dust requires live grounded material below the shared speed threshold.
 
@@ -1848,7 +1848,7 @@ Settled dust requires live grounded material below the shared speed threshold.
 Action_Kind_Entry :: struct {name: string, kind: Command_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L28)
 
 Stable payload-free action spelling paired with its command identity.
 
@@ -1860,7 +1860,7 @@ Stable payload-free action spelling paired with its command identity.
 Action_Result :: struct {accepted: bool, correlation: trace.Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L574)
 
 Result returned by one synchronous owner-routed scenario action.
 
@@ -1872,7 +1872,7 @@ Result returned by one synchronous owner-routed scenario action.
 Action_Sink :: struct {user_data: rawptr, issue: Action_Proc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L583)
 
 Optional runtime action destination supplied by the owner control loop.
 
@@ -1884,7 +1884,7 @@ Optional runtime action destination supplied by the owner control loop.
 Alias :: struct {name: Name, correlation: trace.Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L568)
 
 Runtime binding from one inline scenario name to an existing correlation ID.
 
@@ -1896,7 +1896,7 @@ Runtime binding from one inline scenario name to an existing correlation ID.
 Arrival_Style_Entry :: struct {name: string, style: uidust.Ui_Dust_Arrival_Style}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L431)
 
 Stable scenario spelling for one retained presentation arrival policy.
 
@@ -1908,7 +1908,7 @@ Stable scenario spelling for one retained presentation arrival policy.
 Command :: struct {kind: Command_Kind, text: Text, view_content_mime: View_Content_Mime, alias: Name, correlation: Name, timeout_ms: u32, frame_number: u32, value: f32, secondary_value: f32, tertiary_value: f32, dust_count: u32, dust_seed: u64, dust_distribution: Dust_Distribution, key_shift: bool, key_control: bool, setting_id: settings.Setting_Id, setting_value: settings.Setting_Value, arrival_style: uidust.Ui_Dust_Arrival_Style, terminal_editor: Terminal_Editor_Expectation, builder_pointer: Builder_Pointer_Request, builder_control: Builder_Control_Request, builder_observation: Builder_Observation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L396)
 
 Fully validated, allocation-free scenario instruction.
 
@@ -1920,7 +1920,7 @@ Fully validated, allocation-free scenario instruction.
 Event_Kind_Entry :: struct {name: string, kind: trace.Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L22)
 
 Stable public scenario spelling paired with its typed evidence identity.
 
@@ -1932,7 +1932,7 @@ Stable public scenario spelling paired with its typed evidence identity.
 Name :: struct {bytes: [SCENARIO_NAME_CAPACITY]u8, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L389)
 
 Fixed inline storage for an action alias or correlation reference.
 
@@ -1946,7 +1946,7 @@ The initialized prefix is not NUL-terminated; count selects the valid bytes.
 Program :: struct {commands: [SCENARIO_COMMAND_CAPACITY]Command, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L561)
 
 Fixed-capacity scenario program produced from one complete JSON Lines source.
 
@@ -1958,7 +1958,7 @@ Fixed-capacity scenario program produced from one complete JSON Lines source.
 Raw_Command :: struct {action: string, select_animation: string, inject_reload_failure: string, type_text: string, type_library_name: string, type_collection_note: string, screenshot: string, start_gif: string, set_arrival_style: string, set_exercise_header: string, activate_terminal_link: string, set_library_search: string, favorite_control: string, library_placement: string, assert_favorites: string, apply_library_search_suggestion: bool, clear_library_search: bool, set_view_content: Raw_View_Content, emit_dust: Raw_Dust_Emission, contact_dust: Raw_Dust_Contact, builder_pointer: Raw_Builder_Pointer, builder_control: Raw_Builder_Control, wait_builder: Raw_Builder_Observation, assert_builder: Raw_Builder_Observation, wait_event: string, wait_state: string, wait_terminal_contains: string, wait_terminal_history_idle: bool, wait_terminal_explorer: string, assert_terminal_preview: string, confirm_terminal_history_delete: string, assert_state: string, assert_focus: string, assert_library_search: string, assert_terminal_contains: string, assert_exercise_header: string, checkpoint: string, allocation_checkpoint: string, assert_allocation_baseline: string, assert_no_bad_frees: bool, alias: string, correlation: string, timeout_ms: u32, frame_number: u32, shutdown: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L625)
 
 Temporary JSON decoding shape for exactly one source line.
 
@@ -1973,7 +1973,7 @@ decoder-managed storage only until command_from_raw copies accepted values inlin
 Raw_Dust_Contact :: struct {x: f64, y: f64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L461)
 
 Temporary decoded payload for one exact scenario dust contact.
 
@@ -1985,7 +1985,7 @@ Temporary decoded payload for one exact scenario dust contact.
 Raw_Dust_Emission :: struct {distribution: string, count: i64, x: f64, y: f64, radius: f64, seed: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L451)
 
 Temporary decoded payload for one exact scenario dust emission.
 
@@ -1997,7 +1997,7 @@ Temporary decoded payload for one exact scenario dust emission.
 Raw_View_Content :: struct {mime: string, source: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L445)
 
 Temporary decoded payload for one exact view-content action object.
 
@@ -2009,7 +2009,7 @@ Temporary decoded payload for one exact view-content action object.
 Runner :: struct {program: Program, aliases: [SCENARIO_COMMAND_CAPACITY]Alias, alias_count: int, status: Run_Status, step: int, trace_cursor: int, deadline_ns: u64, assertion_count: u32, failure_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L600)
 
 Owner-controlled execution state for one validated fixed program.
 
@@ -2021,7 +2021,7 @@ Owner-controlled execution state for one validated fixed program.
 Runner_Frame :: struct {now_ns: u64, events: []trace.Event, display: observe.Display, actions: Action_Sink}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L592)
 
 Borrowed observations and action boundary for one runner advancement.
 
@@ -2033,7 +2033,7 @@ Borrowed observations and action boundary for one runner advancement.
 Scenario_Parsed_Line :: struct {raw: Raw_Command, value: json.Value, root: json.Object, error: Parse_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L687)
 
 Temporary decoded representations and stable outcome for one JSONL line.
 
@@ -2045,7 +2045,7 @@ Temporary decoded representations and stable outcome for one JSONL line.
 Terminal_Editor_Expectation :: struct {mode: protocol.Evaluation_Mode, cursor: int, anchor: int, evaluation_requests: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/terminal.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/terminal.odin#L7)
 
 Exact read-only editor expectation; evaluation count proves recall did not submit.
 
@@ -2057,7 +2057,7 @@ Exact read-only editor expectation; evaluation count proves recall did not submi
 Text :: struct {bytes: [SCENARIO_TEXT_CAPACITY]u8, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/scenario/scenario.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/scenario/scenario.odin#L380)
 
 Fixed inline storage for a command payload or predicate name.
 

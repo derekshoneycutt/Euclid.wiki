@@ -2,16 +2,16 @@
 
 # Odin Package `termgrid`
 
-Source: [`src/terminal/grid`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid)
+Source: [`src/terminal/grid`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid)
 
 ## Source Files
 
-- [`src/terminal/grid/dec_grid.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin)
-- [`src/terminal/grid/editing.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin)
-- [`src/terminal/grid/grid.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin)
-- [`src/terminal/grid/reflow.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin)
-- [`src/terminal/grid/scrollback.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin)
-- [`src/terminal/grid/unicode_data.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin)
+- [`src/terminal/grid/dec_grid.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin)
+- [`src/terminal/grid/editing.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin)
+- [`src/terminal/grid/grid.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin)
+- [`src/terminal/grid/reflow.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin)
+- [`src/terminal/grid/scrollback.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin)
+- [`src/terminal/grid/unicode_data.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin)
 
 ## Constants
 
@@ -23,7 +23,7 @@ Source: [`src/terminal/grid`](https://github.com/derekshoneycutt/Euclid/blob/fb6
 CELL_GRAPHEME_CAPACITY :: 32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L11)
 
 Cells retain one bounded grapheme cluster inline. Tabs advance to fixed
 eight-column stops under the basic control-byte policy.
@@ -38,7 +38,7 @@ eight-column stops under the basic control-byte policy.
 Ambiguous_Width_Mode :: enum u8 {Narrow, Wide}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L17)
 
 Startup-selected policy for Unicode East Asian Ambiguous code points.
 
@@ -50,7 +50,7 @@ Startup-selected policy for Unicode East Asian Ambiguous code points.
 Grid_Resize_Result :: enum {Prepared, Unchanged, Invalid_Dimensions, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L191)
 
 Outcome of preparing one replacement visible grid.
 
@@ -62,7 +62,7 @@ Outcome of preparing one replacement visible grid.
 Reflow_Result :: enum {Prepared, Invalid_Input, Cell_Too_Wide, Relocation_Capacity_Exceeded, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L53)
 
 Preparation outcome for one bounded semantic reflow operation.
 
@@ -76,7 +76,7 @@ Preparation outcome for one bounded semantic reflow operation.
 cell_text :: proc(cell: ^Cell) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L726)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L726)
 
 Borrow valid UTF-8 retained by one leading cell.
 
@@ -97,7 +97,7 @@ Notes:
 display_checkpoint_capture :: proc(checkpoint: ^Display_Checkpoint, grid: ^Grid, scrollback: ^Scrollback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L452)
 
 Capture rendered grid and complete scrollback-ring state without allocating.
 
@@ -120,7 +120,7 @@ Side effects:
 display_checkpoint_capture_grid_state :: proc(checkpoint: ^Display_Checkpoint, grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L352)
 
 Capture grid presentation fields outside its mirrored cell and row storage.
 
@@ -132,7 +132,7 @@ Capture grid presentation fields outside its mirrored cell and row storage.
 display_checkpoint_capture_rows :: proc(checkpoint: ^Display_Checkpoint, rows: []Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L426)
 
 Copy grid row metadata into an initialized display checkpoint.
 
@@ -144,7 +144,7 @@ Copy grid row metadata into an initialized display checkpoint.
 display_checkpoint_capture_shell :: proc(checkpoint: ^Display_Checkpoint, shell: ^termshellintegration.Shell_Integration_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L398)
 
 Capture one command index into an already compatible checkpoint mirror.
 
@@ -156,7 +156,7 @@ Capture one command index into an already compatible checkpoint mirror.
 display_checkpoint_contains_output :: proc(checkpoint: ^Display_Checkpoint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L599)
 
 Return whether a valid checkpoint contains any materialized grid cell.
 
@@ -168,7 +168,7 @@ Return whether a valid checkpoint contains any materialized grid cell.
 display_checkpoint_copy_shell :: proc(destination, source: ^Display_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L388)
 
 Copy captured command-index topology between compatible checkpoints.
 
@@ -180,7 +180,7 @@ Copy captured command-index topology between compatible checkpoints.
 display_checkpoint_destroy :: proc(checkpoint: ^Display_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L374)
 
 Release reusable display-checkpoint storage.
 
@@ -198,7 +198,7 @@ Side effects:
 display_checkpoint_grid_row :: proc(checkpoint: ^Display_Checkpoint, row: int) -> (: []Cell, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L576)
 
 Borrow one grid row from a valid presentation checkpoint.
 
@@ -210,7 +210,7 @@ Borrow one grid row from a valid presentation checkpoint.
 display_checkpoint_grid_shell_markers :: proc(checkpoint: ^Display_Checkpoint, row: int) -> (: termmodel.Shell_Row_Markers, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L588)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L588)
 
 Borrow shell metadata for one grid row in a valid presentation checkpoint.
 
@@ -222,7 +222,7 @@ Borrow shell metadata for one grid row in a valid presentation checkpoint.
 display_checkpoint_init :: proc(checkpoint: ^Display_Checkpoint, grid: ^Grid, scrollback: ^Scrollback, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L314)
 
 Allocate reusable storage for rendered grid and scrollback rollback.
 
@@ -247,7 +247,7 @@ Side effects:
 display_checkpoint_reflow_init :: proc(destination, source: ^Display_Checkpoint, request: Display_Checkpoint_Reflow_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L941)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L941)
 
 Initialize a resized checkpoint by semantically reflowing its captured content.
 
@@ -259,7 +259,7 @@ Initialize a resized checkpoint by semantically reflowing its captured content.
 display_checkpoint_restore :: proc(checkpoint: ^Display_Checkpoint, grid: ^Grid, scrollback: ^Scrollback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L517)
 
 Restore the most recently captured rendered state without allocating.
 
@@ -287,7 +287,7 @@ Side effects:
 display_checkpoint_restore_grid_state :: proc(checkpoint: ^Display_Checkpoint, grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L485)
 
 Restore captured grid presentation fields outside mirrored cell and row storage.
 
@@ -299,7 +299,7 @@ Restore captured grid presentation fields outside mirrored cell and row storage.
 display_checkpoint_restore_shell :: proc(checkpoint: ^Display_Checkpoint, shell: ^termshellintegration.Shell_Integration_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L412)
 
 Restore one command index from its reusable checkpoint mirror.
 
@@ -311,7 +311,7 @@ Restore one command index from its reusable checkpoint mirror.
 display_checkpoint_scrollback_row :: proc(checkpoint: ^Display_Checkpoint, index: int) -> (: Scrollback_Row_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L553)
 
 Borrow one oldest-first scrollback row from a valid presentation checkpoint.
 
@@ -323,7 +323,7 @@ Borrow one oldest-first scrollback row from a valid presentation checkpoint.
 grid_append_cluster_bytes :: proc(grid: ^Grid, cell: ^Cell, encoded: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1121)
 
 Append one complete encoded rune to a leading cell's grapheme.
 
@@ -343,7 +343,7 @@ Side effects:
 grid_clear_cell :: proc(grid: ^Grid, row_index, column: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L762)
 
 Clear one cell while preserving wide leader/continuation invariants.
 
@@ -363,7 +363,7 @@ Side effects:
 grid_clear_dirty :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L592)
 
 Clear all row dirty metadata after a consumer observes changes.
 
@@ -381,7 +381,7 @@ Side effects:
 grid_clear_display :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L800)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L800)
 
 Clear visible output and its row-owned semantic resources without reallocating.
 
@@ -393,7 +393,7 @@ Clear visible output and its row-owned semantic resources without reallocating.
 grid_clear_row :: proc(grid: ^Grid, row_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L785)
 
 Reset one visible row to blank cells.
 
@@ -412,7 +412,7 @@ Side effects:
 grid_commit_resize :: proc(grid: ^Grid, prepared: ^Prepared_Grid_Resize) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L544)
 
 Atomically replace one live grid with a prepared candidate.
 
@@ -424,7 +424,7 @@ Atomically replace one live grid with a prepared candidate.
 grid_copy_resize_editing_state :: proc(source, destination: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L452)
 
 Copy and resize screen-local editing modes, margins, tabs, and saved cursor.
 
@@ -436,7 +436,7 @@ Copy and resize screen-local editing modes, margins, tabs, and saved cursor.
 grid_copy_resize_rows :: proc(source, destination: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L473)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L473)
 
 Copy the bottom-anchored visible row intersection into a replacement grid.
 
@@ -448,7 +448,7 @@ Copy the bottom-anchored visible row intersection into a replacement grid.
 grid_copy_resize_state :: proc(source, destination: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L496)
 
 Copy non-storage state and the left/bottom visible intersection.
 
@@ -460,7 +460,7 @@ Copy non-storage state and the left/bottom visible intersection.
 grid_copy_row :: proc(grid: ^Grid, destination_index, source_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L83)
 
 Copy complete cell and semantic metadata from one row to another.
 
@@ -472,7 +472,7 @@ Copy complete cell and semantic metadata from one row to another.
 grid_dec_restore_state :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L67)
 
 Restore previously saved DEC state, clamped to current screen geometry.
 
@@ -484,7 +484,7 @@ Restore previously saved DEC state, clamped to current screen geometry.
 grid_dec_save_state :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L51)
 
 Save the active DEC cursor, rendition, and addressing state.
 
@@ -496,7 +496,7 @@ Save the active DEC cursor, rendition, and addressing state.
 grid_delete_cells :: proc(grid: ^Grid, row_index, column, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L61)
 
 Delete cells at one row column and fill the vacated suffix with styled blanks.
 
@@ -508,7 +508,7 @@ Delete cells at one row column and fill the vacated suffix with styled blanks.
 grid_destroy :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L409)
 
 Release all storage exclusively owned by a grid.
 
@@ -526,7 +526,7 @@ Side effects:
 grid_discard_prepared_resize :: proc(prepared: ^Prepared_Grid_Resize) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L564)
 
 Release an uncommitted prepared replacement.
 
@@ -538,7 +538,7 @@ Release an uncommitted prepared replacement.
 grid_edit_lines :: proc(grid: ^Grid, amount: int, insert: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L127)
 
 Insert or delete rows from the cursor through the bottom margin.
 
@@ -550,7 +550,7 @@ Insert or delete rows from the cursor through the bottom margin.
 grid_erase_range :: proc(grid: ^Grid, row_index, start, end: int, selective: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L826)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L826)
 
 Erase a clamped cell range using the active style for visible blanks.
 
@@ -571,7 +571,7 @@ Side effects:
 grid_extend_previous_cluster :: proc(grid: ^Grid, codepoint: rune, encoded: []u8, rune_width: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1213)
 
 Attach one extension or ZWJ-linked base to the preceding grapheme.
 
@@ -598,7 +598,7 @@ Side effects:
 grid_fill_blank_range :: proc(grid: ^Grid, row_index, start, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L8)
 
 Fill one clamped row range with styled blank cells.
 
@@ -610,7 +610,7 @@ Fill one clamped row range with styled blank cells.
 grid_finish_input :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L633)
 
 Finalize any incomplete UTF-8 prefix as one replacement grapheme.
 
@@ -628,7 +628,7 @@ Side effects:
 grid_finish_pending_utf8 :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L981)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L981)
 
 Decode and write the completed pending UTF-8 sequence.
 
@@ -640,7 +640,7 @@ Decode and write the completed pending UTF-8 sequence.
 grid_finish_row_edit :: proc(grid: ^Grid, row_index, start, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L22)
 
 Repair wide pairs and ensure empty cells in one changed range use erase style.
 
@@ -652,7 +652,7 @@ Repair wide pairs and ensure empty cells in one changed range use erase style.
 grid_has_tab_stop :: proc(grid: ^Grid, column: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L242)
 
 Report whether one bounded column has an explicit horizontal tab stop.
 
@@ -664,7 +664,7 @@ Report whether one bounded column has an explicit horizontal tab stop.
 grid_index_forward :: proc(grid: ^Grid, reset_column: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L84)
 
 Apply IND or NEL within the active vertical margin region.
 
@@ -676,7 +676,7 @@ Apply IND or NEL within the active vertical margin region.
 grid_index_reverse :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L101)
 
 Apply RI within the active vertical margin region.
 
@@ -688,7 +688,7 @@ Apply RI within the active vertical margin region.
 grid_ingest_byte :: proc(grid: ^Grid, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1008)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1008)
 
 Advance the incremental UTF-8 decoder by one byte.
 
@@ -711,7 +711,7 @@ Side effects:
 grid_init :: proc(grid: ^Grid, columns, rows: int, allocator: mem.Allocator, options := Grid_Init_Options{}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L369)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L369)
 
 Allocate one fixed grid and establish stable row views over contiguous cells.
 
@@ -736,7 +736,7 @@ Side effects:
 grid_init_rows_and_tabs :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L326)
 
 Bind each row descriptor, assign row identities, and establish default tab stops.
 
@@ -748,7 +748,7 @@ Bind each row descriptor, assign row identities, and establish default tab stops
 grid_init_state :: proc(grid: ^Grid, cells: []Cell, rows: []Row, editing: ^Grid_Editing_State, options: Grid_Init_Options) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L340)
 
 Publish allocated grid storage and establish baseline editing state.
 
@@ -760,7 +760,7 @@ Publish allocated grid storage and establish baseline editing state.
 grid_insert_cells :: proc(grid: ^Grid, row_index, column, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L39)
 
 Insert blank cells at one row column and discard cells shifted past the edge.
 
@@ -772,7 +772,7 @@ Insert blank cells at one row column and discard cells shifted past the edge.
 grid_is_cluster_extension :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1062)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1062)
 
 Identify code points retained with the preceding grapheme leader.
 
@@ -790,7 +790,7 @@ Returns:
 grid_line_feed :: proc(grid: ^Grid, reset_column, wrapped: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L869)
 
 Advance one row, scrolling at the bottom when necessary.
 
@@ -810,7 +810,7 @@ Side effects:
 grid_mark_dirty :: proc(row: ^Row, start, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L742)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L742)
 
 Merge one changed half-open column range into row dirty metadata.
 
@@ -830,7 +830,7 @@ Side effects:
 grid_next_logical_row_id :: proc(grid: ^Grid) -> i64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L266)
 
 Issue one nonzero screen-local identity for newly materialized row content.
 
@@ -842,7 +842,7 @@ Issue one nonzero screen-local identity for newly materialized row content.
 grid_place_rune :: proc(grid: ^Grid, codepoint: rune, encoded: []u8, rune_width: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1264)
 
 Populate and mark one leading cell and optional continuation.
 
@@ -854,7 +854,7 @@ Populate and mark one leading cell and optional continuation.
 grid_prepare_resize :: proc(grid: ^Grid, columns, rows: int, allocator: mem.Allocator) -> (: Prepared_Grid_Resize, : Grid_Resize_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L512)
 
 Prepare a bottom-anchored replacement grid without mutating live state.
 
@@ -866,7 +866,7 @@ Prepare a bottom-anchored replacement grid without mutating live state.
 grid_prepare_rune_placement :: proc(grid: ^Grid, rune_width: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1252)
 
 Prepare wrapping and insertion before placing one positive-width rune.
 
@@ -878,7 +878,7 @@ Prepare wrapping and insertion before placing one positive-width rune.
 grid_previous_leading_cell :: proc(grid: ^Grid) -> (: ^Cell, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1093)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1093)
 
 Find the leading cell immediately before the logical cursor position.
 
@@ -896,7 +896,7 @@ Returns:
 grid_promote_previous_cluster :: proc(grid: ^Grid, previous: ^Cell, previous_column: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1171)
 
 Expand one prior single-column emoji cluster when presentation becomes emoji.
 
@@ -915,7 +915,7 @@ Side effects:
 grid_relocate_promoted_cluster :: proc(grid: ^Grid, previous: ^Cell, previous_column: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1141)
 
 Relocate a final-column cluster to the next row while promoting it to width two.
 
@@ -935,7 +935,7 @@ Side effects:
 grid_remove_placements :: proc(grid: ^Grid) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L317)
 
 Remove every attachment placement belonging to one grid's screen.
 
@@ -956,7 +956,7 @@ Side effects:
 grid_repair_wide_row :: proc(cells: []Cell) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L420)
 
 Clear cells that no longer form one complete wide-cell pair.
 
@@ -968,7 +968,7 @@ Clear cells that no longer form one complete wide-cell pair.
 grid_repair_wide_rows :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L434)
 
 Repair copied wide-cell invariants in every visible row.
 
@@ -980,7 +980,7 @@ Repair copied wide-cell invariants in every visible row.
 grid_reset_row_identity :: proc(grid: ^Grid, row_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L275)
 
 Assign fresh physical and hard-line semantic identity to one cleared row.
 
@@ -992,7 +992,7 @@ Assign fresh physical and hard-line semantic identity to one cleared row.
 grid_resize_cursor :: proc(cursor: Cursor, old_columns, old_rows, new_columns, new_rows: int) -> Cursor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L441)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L441)
 
 Map one cursor through coordinate-preserving growth or bottom-anchored shrink.
 
@@ -1004,7 +1004,7 @@ Map one cursor through coordinate-preserving growth or bottom-anchored shrink.
 grid_row_grapheme_count :: proc(row: ^Row) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L284)
 
 Count occupied leading graphemes in one row without decoding retained bytes.
 
@@ -1016,7 +1016,7 @@ Count occupied leading graphemes in one row without decoding retained bytes.
 grid_row_grapheme_offset :: proc(row: ^Row, column: int) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L295)
 
 Count leading graphemes before one clamped physical column boundary.
 
@@ -1028,7 +1028,7 @@ Count leading graphemes before one clamped physical column boundary.
 grid_rune_width :: proc(codepoint: rune, ambiguous_width: Ambiguous_Width_Mode = .Narrow) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1074)
 
 Map one Unicode scalar to zero, one, or two terminal cells.
 
@@ -1047,7 +1047,7 @@ Returns:
 grid_scroll_region_down :: proc(grid: ^Grid, top, bottom, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L132)
 
 Scroll one inclusive row region downward without committing scrollback.
 
@@ -1059,7 +1059,7 @@ Scroll one inclusive row region downward without committing scrollback.
 grid_scroll_region_up :: proc(grid: ^Grid, top, bottom, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/editing.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/editing.odin#L99)
 
 Scroll one inclusive row region upward without allocating.
 
@@ -1071,7 +1071,7 @@ Scroll one inclusive row region upward without allocating.
 grid_selective_erase_display :: proc(grid: ^Grid, mode: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L162)
 
 Selectively erase one display according to the requested mode.
 
@@ -1083,7 +1083,7 @@ Selectively erase one display according to the requested mode.
 grid_selective_erase_line :: proc(grid: ^Grid, mode: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L143)
 
 Selectively erase one line according to the requested mode.
 
@@ -1095,7 +1095,7 @@ Selectively erase one line according to the requested mode.
 grid_set_cursor :: proc(grid: ^Grid, row, column: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L854)
 
 Move the cursor within visible bounds and cancel delayed wrapping.
 
@@ -1115,7 +1115,7 @@ Side effects:
 grid_set_style :: proc(grid: ^Grid, style: Cell_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L580)
 
 Select the rendition copied into subsequently written leading cells.
 
@@ -1134,7 +1134,7 @@ Side effects:
 grid_set_tab_stop :: proc(grid: ^Grid, column: int, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L252)
 
 Set or clear one bounded explicit horizontal tab stop.
 
@@ -1146,7 +1146,7 @@ Set or clear one bounded explicit horizontal tab stop.
 grid_set_vertical_margins :: proc(grid: ^Grid, top, bottom: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L115)
 
 Set zero-based vertical margins and home the cursor.
 
@@ -1158,7 +1158,7 @@ Set zero-based vertical margins and home the cursor.
 grid_tab_backward :: proc(grid: ^Grid, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L34)
 
 Move backward to the requested explicit horizontal tab stop.
 
@@ -1170,7 +1170,7 @@ Move backward to the requested explicit horizontal tab stop.
 grid_tab_forward :: proc(grid: ^Grid, amount: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L17)
 
 Move forward to the requested explicit horizontal tab stop.
 
@@ -1182,7 +1182,7 @@ Move forward to the requested explicit horizontal tab stop.
 grid_utf8_continuation_valid :: proc(lead: u8, index: int, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L960)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L960)
 
 Validate one UTF-8 continuation byte including constrained second-byte ranges.
 
@@ -1202,7 +1202,7 @@ Returns:
 grid_utf8_expected_length :: proc(byte: u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L935)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L935)
 
 Classify one byte as a valid UTF-8 sequence lead.
 
@@ -1220,7 +1220,7 @@ Returns:
 grid_write :: proc(grid: ^Grid, input: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L616)
 
 Ingest arbitrarily chunked UTF-8 and supported basic control bytes.
 
@@ -1246,7 +1246,7 @@ Side effects:
 grid_write_control :: proc(grid: ^Grid, byte: u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L905)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L905)
 
 Apply one supported basic control byte without interpreting escape sequences.
 
@@ -1265,7 +1265,7 @@ Side effects:
 grid_write_replacement :: proc(grid: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1050)
 
 Write one Unicode replacement character through the ordinary grapheme path.
 
@@ -1283,7 +1283,7 @@ Side effects:
 grid_write_rune :: proc(grid: ^Grid, codepoint: rune, encoded: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L1302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L1302)
 
 Place one decoded rune while preserving cluster, width, and wrap invariants.
 
@@ -1308,7 +1308,7 @@ Side effects:
 primary_reflow_copy_grid_state :: proc(source, destination: ^Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L538)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L538)
 
 Copy non-row grid state before semantic rows and cursor are materialized.
 
@@ -1320,7 +1320,7 @@ Copy non-row grid state before semantic rows and cursor are materialized.
 primary_reflow_copy_row :: proc(destination: ^Row, source: ^Reflow_Row, logical_row_id: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L550)
 
 Assign one fresh physical identity while copying a prepared semantic row.
 
@@ -1332,7 +1332,7 @@ Assign one fresh physical identity while copying a prepared semantic row.
 primary_reflow_destroy :: proc(prepared: ^Prepared_Primary_Reflow) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L282)
 
 Release every resource owned by an uncommitted primary reflow candidate.
 
@@ -1344,7 +1344,7 @@ Release every resource owned by an uncommitted primary reflow candidate.
 primary_reflow_grid_source :: proc(row: ^Row) -> Reflow_Source_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L703)
 
 Convert one grid row into a borrowed reflow descriptor.
 
@@ -1356,7 +1356,7 @@ Convert one grid row into a borrowed reflow descriptor.
 primary_reflow_initialize_destinations :: proc(prepared: ^Prepared_Primary_Reflow, request: Primary_Reflow_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L620)
 
 Initialize unpublished scrollback and grid destinations for primary reflow.
 
@@ -1368,7 +1368,7 @@ Initialize unpublished scrollback and grid destinations for primary reflow.
 primary_reflow_logical_row :: proc(prepared: ^Prepared_Primary_Reflow, row: int) -> (: i64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L679)
 
 Return the fresh physical row identity for one retained reflow row.
 
@@ -1380,7 +1380,7 @@ Return the fresh physical row identity for one retained reflow row.
 primary_reflow_materialize_rows :: proc(prepared: ^Prepared_Primary_Reflow, old_grid: ^Grid, rows: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L564)
 
 Materialize prepared rows with fresh physical identities into both destinations.
 
@@ -1392,7 +1392,7 @@ Materialize prepared rows with fresh physical identities into both destinations.
 primary_reflow_prepare :: proc(source: []Reflow_Source_Row, request: Primary_Reflow_Request) -> (: Prepared_Primary_Reflow, : Reflow_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L645)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L645)
 
 Prepare the chronological primary stream as replacement history and viewport.
 
@@ -1404,7 +1404,7 @@ Prepare the chronological primary stream as replacement history and viewport.
 primary_reflow_relocate_cursor :: proc(prepared: ^Prepared_Primary_Reflow, old_grid: ^Grid, columns, rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L599)
 
 Relocate the active primary cursor, including its delayed-wrap boundary.
 
@@ -1416,7 +1416,7 @@ Relocate the active primary cursor, including its delayed-wrap boundary.
 primary_reflow_scrollback_source :: proc(row: Scrollback_Row_View) -> Reflow_Source_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L689)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L689)
 
 Convert one scrollback row view into a borrowed reflow descriptor.
 
@@ -1428,7 +1428,7 @@ Convert one scrollback row view into a borrowed reflow descriptor.
 primary_reflow_source :: proc(grid: ^Grid, scrollback: ^Scrollback, allocator: mem.Allocator) -> (: []Reflow_Source_Row, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L716)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L716)
 
 Allocate borrowed chronological source descriptors for primary history and grid.
 
@@ -1440,7 +1440,7 @@ Allocate borrowed chronological source descriptors for primary history and grid.
 reflow_advance_source_row :: proc(prepared: ^Prepared_Reflow, source: []Reflow_Source_Row, source_index: int, state: ^Reflow_Emit_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L391)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L391)
 
 Start the next hard-bounded logical row after one source row.
 
@@ -1452,7 +1452,7 @@ Start the next hard-bounded logical row after one source row.
 reflow_allocate :: proc(prepared: ^Prepared_Reflow, shape: Reflow_Allocation_Shape, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L293)
 
 Allocate every prepared-reflow array as one failure-atomic candidate.
 
@@ -1464,7 +1464,7 @@ Allocate every prepared-reflow array as one failure-atomic candidate.
 reflow_checkpoint_copy_source_rows :: proc(checkpoint: ^Display_Checkpoint, source: []Reflow_Source_Row, grid_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L749)
 
 Copy checkpoint scrollback and grid rows into chronological source descriptors.
 
@@ -1476,7 +1476,7 @@ Copy checkpoint scrollback and grid rows into chronological source descriptors.
 reflow_checkpoint_copy_state :: proc(destination, source: ^Display_Checkpoint, rows: int, next_logical_row_id: i64, evicted_rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L880)
 
 Copy non-cursor checkpoint state that is independent of physical row topology.
 
@@ -1488,7 +1488,7 @@ Copy non-cursor checkpoint state that is independent of physical row topology.
 reflow_checkpoint_cursor :: proc(destination, source: ^Display_Checkpoint, reflow: ^Prepared_Reflow, columns, rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L900)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L900)
 
 Relocate one checkpoint cursor through its independently prepared reflow.
 
@@ -1500,7 +1500,7 @@ Relocate one checkpoint cursor through its independently prepared reflow.
 reflow_checkpoint_grid_rows :: proc(destination: ^Display_Checkpoint, reflow: ^Prepared_Reflow, columns, grid_start: int, first_logical_row_id: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L846)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L846)
 
 Materialize retained viewport rows into an initialized checkpoint.
 
@@ -1512,7 +1512,7 @@ Materialize retained viewport rows into an initialized checkpoint.
 reflow_checkpoint_placement :: proc(user_data: rawptr, geometry: termattachment.Placement_Geometry) -> (: termattachment.Placement_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L805)
 
 Relocate one placement captured by an independently reflowed checkpoint.
 
@@ -1524,7 +1524,7 @@ Relocate one placement captured by an independently reflowed checkpoint.
 reflow_checkpoint_placements :: proc(destination, source: ^Display_Checkpoint, reflow: ^Prepared_Reflow, first_logical_row_id: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L924)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L924)
 
 Copy and relocate one checkpoint's captured placement table.
 
@@ -1536,7 +1536,7 @@ Copy and relocate one checkpoint's captured placement table.
 reflow_checkpoint_rows :: proc(destination: ^Display_Checkpoint, reflow: ^Prepared_Reflow, columns, rows: int, first_logical_row_id: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L869)
 
 Materialize semantic rows into an initialized fixed-shape checkpoint.
 
@@ -1548,7 +1548,7 @@ Materialize semantic rows into an initialized fixed-shape checkpoint.
 reflow_checkpoint_scrollback_rows :: proc(destination: ^Display_Checkpoint, reflow: ^Prepared_Reflow, columns, grid_start: int, first_logical_row_id: i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L822)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L822)
 
 Materialize retained history rows into an initialized checkpoint.
 
@@ -1560,7 +1560,7 @@ Materialize retained history rows into an initialized checkpoint.
 reflow_checkpoint_source :: proc(checkpoint: ^Display_Checkpoint, allocator: mem.Allocator) -> (: []Reflow_Source_Row, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L776)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L776)
 
 Allocate chronological source descriptors borrowed from one valid checkpoint.
 
@@ -1572,7 +1572,7 @@ Allocate chronological source descriptors borrowed from one valid checkpoint.
 reflow_destroy :: proc(prepared: ^Prepared_Reflow) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L270)
 
 Release all storage owned by an uncommitted or inspected reflow result.
 
@@ -1584,7 +1584,7 @@ Release all storage owned by an uncommitted or inspected reflow result.
 reflow_emit :: proc(prepared: ^Prepared_Reflow, source: []Reflow_Source_Row, columns, retained_start: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L408)
 
 Emit retained grapheme cells and semantic boundaries at one target width.
 
@@ -1596,7 +1596,7 @@ Emit retained grapheme cells and semantic boundaries at one target width.
 reflow_emit_cell :: proc(prepared: ^Prepared_Reflow, cells: []Cell, cell_index, columns: int, state: ^Reflow_Emit_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L367)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L367)
 
 Emit one source leader, wrapping atomically before a width-two boundary.
 
@@ -1608,7 +1608,7 @@ Emit one source leader, wrapping atomically before a width-two boundary.
 reflow_map_old_row :: proc(prepared: ^Prepared_Reflow, source: Reflow_Source_Row, state: ^Reflow_Emit_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L317)
 
 Append one old-row boundary map using the current semantic grapheme offset.
 
@@ -1620,7 +1620,7 @@ Append one old-row boundary map using the current semantic grapheme offset.
 reflow_measure :: proc(source: []Reflow_Source_Row, columns: int) -> Reflow_Measure {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L218)
 
 Count leading graphemes and emitted rows without allocating replacement state.
 
@@ -1632,7 +1632,7 @@ Count leading graphemes and emitted rows without allocating replacement state.
 reflow_measure_cells :: proc(result: ^Reflow_Measure, column: ^int, cells: []Cell, columns: int) -> Reflow_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L169)
 
 Measure one valid source row into the aggregate target shape.
 
@@ -1644,7 +1644,7 @@ Measure one valid source row into the aggregate target shape.
 reflow_measure_source_line_id :: proc(source: []Reflow_Source_Row, source_index: int, current_line_id: termmodel.Terminal_Logical_Line_Id) -> (: termmodel.Terminal_Logical_Line_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L192)
 
 Resolve one source row's logical line and validate its chronological identity.
 
@@ -1656,7 +1656,7 @@ Resolve one source row's logical line and validate its chronological identity.
 reflow_occupied_columns :: proc(cells: []Cell) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L135)
 
 Return the occupied prefix while preserving explicit space cells as content.
 
@@ -1668,7 +1668,7 @@ Return the occupied prefix while preserving explicit space cells as content.
 reflow_prepare :: proc(source: []Reflow_Source_Row, columns, row_capacity: int, allocator: mem.Allocator, relocation_capacity := int(max(int))) -> (: Prepared_Reflow, : Reflow_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L500)
 
 Prepare bounded replacement rows without mutating or retaining source storage.
 
@@ -1680,7 +1680,7 @@ Prepare bounded replacement rows without mutating or retaining source storage.
 reflow_publish_cell_end :: proc(prepared: ^Prepared_Reflow, state: ^Reflow_Emit_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L355)
 
 Publish the boundary following one retained emitted grapheme.
 
@@ -1692,7 +1692,7 @@ Publish the boundary following one retained emitted grapheme.
 reflow_publish_semantic :: proc(prepared: ^Prepared_Reflow, entry: Reflow_Semantic_To_New, semantic_index: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L257)
 
 Publish one retained semantic boundary, replacing an equivalent row-end mapping.
 
@@ -1704,7 +1704,7 @@ Publish one retained semantic boundary, replacing an equivalent row-end mapping.
 reflow_relocate_shell_markers :: proc(prepared: ^Prepared_Reflow, source: []Reflow_Source_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L472)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L472)
 
 Relocate row-local shell markers through the prepared bidirectional maps.
 
@@ -1716,7 +1716,7 @@ Relocate row-local shell markers through the prepared bidirectional maps.
 reflow_resolve_old :: proc(prepared: ^Prepared_Reflow, old: Reflow_Old_Position) -> (: termmodel.Terminal_Semantic_Position, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L442)
 
 Resolve one old physical boundary through a prepared semantic map.
 
@@ -1728,7 +1728,7 @@ Resolve one old physical boundary through a prepared semantic map.
 reflow_resolve_semantic :: proc(prepared: ^Prepared_Reflow, semantic: termmodel.Terminal_Semantic_Position) -> (: Reflow_New_Position, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L457)
 
 Resolve one retained semantic boundary to replacement row and column.
 
@@ -1740,7 +1740,7 @@ Resolve one retained semantic boundary to replacement row and column.
 reflow_source_cells_valid :: proc(cells: []Cell) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L146)
 
 Report whether one source row contains only complete leading-cell geometry.
 
@@ -1752,7 +1752,7 @@ Report whether one source row contains only complete leading-cell geometry.
 reflow_start_row :: proc(prepared: ^Prepared_Reflow, state: ^Reflow_Emit_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L338)
 
 Start one retained replacement row and publish its semantic head boundary.
 
@@ -1764,7 +1764,7 @@ Start one retained replacement row and publish its semantic head boundary.
 scrollback_clear :: proc(scrollback: ^Scrollback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L230)
 
 Discard retained rows while preserving the ring's allocation and lifetime counters.
 
@@ -1776,7 +1776,7 @@ Discard retained rows while preserving the ring's allocation and lifetime counte
 scrollback_commit :: proc(scrollback: ^Scrollback, cells: []Cell, metadata: Scrollback_Row_Commit) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L197)
 
 Copy one bounded-width row into the newest position in the ring.
 
@@ -1800,7 +1800,7 @@ Side effects:
 scrollback_destroy :: proc(scrollback: ^Scrollback) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L160)
 
 Release all storage exclusively owned by a scrollback ring.
 
@@ -1818,7 +1818,7 @@ Side effects:
 scrollback_evict_oldest :: proc(scrollback: ^Scrollback) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L170)
 
 Evict the oldest full-ring row and return its reusable slot.
 
@@ -1830,7 +1830,7 @@ Evict the oldest full-ring row and return its reusable slot.
 scrollback_init :: proc(scrollback: ^Scrollback, columns, capacity: int, allocator: mem.Allocator, options := Scrollback_Init_Options{}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L123)
 
 Allocate one fixed-capacity row ring with a maximum cell width.
 
@@ -1855,7 +1855,7 @@ Side effects:
 scrollback_row :: proc(scrollback: ^Scrollback, index: int) -> (: Scrollback_Row_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L265)
 
 Return one oldest-first borrowed row view.
 
@@ -1878,7 +1878,7 @@ Notes:
 scrollback_sink_commit :: proc(user_data: rawptr, cells: []Cell, metadata: Scrollback_Row_Commit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L294)
 
 Adapt the grid scrollback callback to `scrollback_commit`.
 
@@ -1898,7 +1898,7 @@ Side effects:
 snapshot_copy_rows :: proc(rows: []Snapshot_Row, grid_rows: []Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L643)
 
 Copy row metadata into independently owned snapshot storage.
 
@@ -1910,7 +1910,7 @@ Copy row metadata into independently owned snapshot storage.
 snapshot_destroy :: proc(snapshot: ^Snapshot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L707)
 
 Release storage owned by a visible-state snapshot.
 
@@ -1928,7 +1928,7 @@ Side effects:
 snapshot_init :: proc(grid: ^Grid, snapshot: ^Snapshot, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L671)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L671)
 
 Copy deterministic visible grid state into an owned snapshot.
 
@@ -1951,7 +1951,7 @@ Side effects:
 unicode_is_ambiguous :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L936)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L936)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -1963,7 +1963,7 @@ Report whether one scalar has the generated Unicode property.
 unicode_is_emoji :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L953)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -1975,7 +1975,7 @@ Report whether one scalar has the generated Unicode property.
 unicode_is_emoji_presentation :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L970)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L970)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -1987,7 +1987,7 @@ Report whether one scalar has the generated Unicode property.
 unicode_is_regional_indicator :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L987)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L987)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -1999,7 +1999,7 @@ Report whether one scalar has the generated Unicode property.
 unicode_is_wide :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L919)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L919)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -2011,7 +2011,7 @@ Report whether one scalar has the generated Unicode property.
 unicode_is_zero_width :: proc(codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/unicode_data.odin#L902)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/unicode_data.odin#L902)
 
 Report whether one scalar has the generated Unicode property.
 
@@ -2025,7 +2025,7 @@ Report whether one scalar has the generated Unicode property.
 Cell :: struct {grapheme: [CELL_GRAPHEME_CAPACITY]u8, grapheme_len: u8, width: u8, continuation: bool, join_next: bool, regional_indicator: bool, emoji_candidate: bool, grapheme_truncated: bool, style: Cell_Style, hyperlink: termmodel.Hyperlink_Handle, protected: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L38)
 
 One fixed terminal column or the continuation half of a wide grapheme.
 
@@ -2041,7 +2041,7 @@ appended atomically; overflow preserves valid UTF-8 and marks truncation.
 Cell_Style :: struct {application_prompt: termmodel.Application_Prompt, foreground: termmodel.Terminal_Color_Reference, background: termmodel.Terminal_Color_Reference, font_weight: termmodel.Font_Weight, bold: bool, italic: bool, underline: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L23)
 
 Complete rendition copied into a cell when its leading grapheme is written.
 
@@ -2053,7 +2053,7 @@ Complete rendition copied into a cell when its leading grapheme is written.
 Cursor :: struct {row: int, column: int, wrap_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L96)
 
 Logical write position within the fixed visible grid.
 `wrap_pending` delays autowrap after filling the final column until another
@@ -2067,7 +2067,7 @@ printable grapheme arrives, matching terminal cursor behavior.
 Dec_Saved_State :: struct {cursor: Cursor, style: Cell_Style, hyperlink: termmodel.Hyperlink_Handle, origin_mode: bool, autowrap_mode: bool, protected_mode: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/dec_grid.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/dec_grid.odin#L6)
 
 Complete DEC cursor/rendition state retained by ESC 7/8 and mode 1048.
 
@@ -2079,7 +2079,7 @@ Complete DEC cursor/rendition state retained by ESC 7/8 and mode 1048.
 Display_Checkpoint :: struct {allocator: mem.Allocator, grid_cells: []Cell, grid_rows: []Snapshot_Row, scrollback_cells: []Cell, scrollback_rows: []Scrollback_Row, shell_command_blocks: []termmodel.Command_Block, placements: termattachment.Placement_Checkpoint, grid_cursor: Cursor, grid_style: Cell_Style, grid_hyperlink: termmodel.Hyperlink_Handle, grid_scroll_top: int, grid_scroll_bottom: int, grid_origin_mode: bool, grid_autowrap_mode: bool, grid_insert_mode: bool, grid_protected_mode: bool, grid_tab_stops: [TAB_STOP_WORD_CAPACITY]u64, grid_next_logical_row_id: i64, scrollback_count: int, scrollback_first: int, scrollback_committed_rows: u64, scrollback_evicted_rows: u64, shell_command_first: int, shell_command_count: int, shell_active_command: termmodel.Command_Block, shell_active_command_present: bool, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L70)
 
 Reusable rendered-state snapshot of one compatible grid and scrollback pair.
 
@@ -2096,7 +2096,7 @@ are outside the snapshot contract.
 Display_Checkpoint_Reflow_Request :: struct {template_grid: ^Grid, scrollback: ^Scrollback, columns: int, rows: int, allocator: mem.Allocator}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L98)
 
 Shape dependencies for independently rebuilding one display checkpoint.
 
@@ -2108,7 +2108,7 @@ Shape dependencies for independently rebuilding one display checkpoint.
 Grid :: struct {allocator: mem.Allocator, cells: []Cell, rows: []Row, columns: int, row_count: int, cursor: Cursor, style: Cell_Style, hyperlink: termmodel.Hyperlink_Handle, scrollback: Scrollback_Sink, editing_storage: []Grid_Editing_State, editing: ^Grid_Editing_State, pending_utf8: [utf8.UTF_MAX]u8, pending_utf8_len: int, invalid_utf8_count: u64, truncated_grapheme_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L129)
 
 Fixed-size visible terminal model with incremental Unicode decoding.
 
@@ -2124,7 +2124,7 @@ cumulative malformed/truncated-input telemetry. Scrollback storage is external.
 Grid_Editing_State :: struct {attachment_store: ^termattachment.Store, screen: termattachment.Screen_Identity, next_logical_row_id: i64, ambiguous_width: Ambiguous_Width_Mode, scroll_top: int, scroll_bottom: int, origin_mode: bool, autowrap_mode: bool, insert_mode: bool, protected_mode: bool, sixel_scrolling_mode: bool, sixel_cursor_right_mode: bool, tab_stops: [TAB_STOP_WORD_CAPACITY]u64, dec_saved: Dec_Saved_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L162)
 
 Screen-local editing and attachment context owned indirectly by one grid.
 
@@ -2136,7 +2136,7 @@ Screen-local editing and attachment context owned indirectly by one grid.
 Grid_Init_Options :: struct {scrollback: Scrollback_Sink, ambiguous_width: Ambiguous_Width_Mode, attachment_store: ^termattachment.Store, screen: termattachment.Screen_Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L183)
 
 Optional sink and Unicode policy applied during grid initialization.
 
@@ -2148,7 +2148,7 @@ Optional sink and Unicode policy applied during grid initialization.
 Prepared_Grid_Resize :: struct {grid: Grid, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L199)
 
 Fully allocated replacement grid held outside live state until commit.
 
@@ -2160,7 +2160,7 @@ Fully allocated replacement grid held outside live state until commit.
 Prepared_Primary_Reflow :: struct {grid: Grid, scrollback: Scrollback, reflow: Prepared_Reflow, grid_row_start: int, first_logical_row_id: i64, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L73)
 
 Complete unpublished primary grid and scrollback replacement.
 
@@ -2172,7 +2172,7 @@ Complete unpublished primary grid and scrollback replacement.
 Prepared_Reflow :: struct {allocator: mem.Allocator, cells: []Cell, rows: []Reflow_Row, old_to_semantic: []Reflow_Old_To_Semantic, semantic_to_new: []Reflow_Semantic_To_New, evicted_rows: int, ready: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L62)
 
 Allocator-owned replacement rows and deterministic bidirectional relocation maps.
 
@@ -2184,7 +2184,7 @@ Allocator-owned replacement rows and deterministic bidirectional relocation maps
 Primary_Reflow_Request :: struct {old_grid: ^Grid, old_scrollback: ^Scrollback, columns: int, rows: int, allocator: mem.Allocator}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L89)
 
 Dependencies and target geometry for one prepared primary reflow.
 
@@ -2196,7 +2196,7 @@ Dependencies and target geometry for one prepared primary reflow.
 Reflow_Allocation_Shape :: struct {rows: int, columns: int, old_boundaries: int, semantic_boundaries: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L115)
 
 Exact storage shape for one failure-atomic reflow allocation.
 
@@ -2208,7 +2208,7 @@ Exact storage shape for one failure-atomic reflow allocation.
 Reflow_Checkpoint_Placement_Context :: struct {reflow: ^Prepared_Reflow, first_logical_row_id: i64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L83)
 
 Captured-placement relocation context for one independently reflowed checkpoint.
 
@@ -2220,7 +2220,7 @@ Captured-placement relocation context for one independently reflowed checkpoint.
 Reflow_Emit_State :: struct {global_row: int, column: int, retained_start: int, logical_line_id: termmodel.Terminal_Logical_Line_Id, line_offset: u32, old_index: int, semantic_index: int, retained_row: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L123)
 
 Mutable cursors for one chronological replacement emission pass.
 
@@ -2232,7 +2232,7 @@ Mutable cursors for one chronological replacement emission pass.
 Reflow_Measure :: struct {row_count: int, grapheme_count: int, old_boundary_count: int, result: Reflow_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L107)
 
 Preflight counts and outcome used to allocate exact prepared storage.
 
@@ -2244,7 +2244,7 @@ Preflight counts and outcome used to allocate exact prepared storage.
 Reflow_New_Position :: struct {row: int, column: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L35)
 
 One replacement physical boundary produced for a semantic position.
 
@@ -2256,7 +2256,7 @@ One replacement physical boundary produced for a semantic position.
 Reflow_Old_Position :: struct {logical_row_id: i64, column: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L19)
 
 One old physical boundary used as an input relocation key.
 
@@ -2268,7 +2268,7 @@ One old physical boundary used as an input relocation key.
 Reflow_Old_To_Semantic :: struct {old: Reflow_Old_Position, semantic: termmodel.Terminal_Semantic_Position}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L41)
 
 Mapping from an old physical boundary to geometry-independent identity.
 
@@ -2280,7 +2280,7 @@ Mapping from an old physical boundary to geometry-independent identity.
 Reflow_Row :: struct {cells: []Cell, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, wrapped: bool, head_truncated: bool, shell_markers: termmodel.Shell_Row_Markers}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L25)
 
 One replacement row and its position within the owning logical line.
 
@@ -2292,7 +2292,7 @@ One replacement row and its position within the owning logical line.
 Reflow_Semantic_To_New :: struct {semantic: termmodel.Terminal_Semantic_Position, new: Reflow_New_Position}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L47)
 
 Mapping from geometry-independent identity to one retained replacement boundary.
 
@@ -2304,7 +2304,7 @@ Mapping from geometry-independent identity to one retained replacement boundary.
 Reflow_Source_Row :: struct {cells: []Cell, logical_row_id: i64, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/reflow.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/reflow.odin#L8)
 
 One borrowed chronological physical row supplied to semantic reflow.
 
@@ -2316,7 +2316,7 @@ One borrowed chronological physical row supplied to semantic reflow.
 Row :: struct {cells: []Cell, logical_id: i64, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool, dirty: bool, dirty_start: int, dirty_end: int, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L69)
 
 Stable view over one contiguous segment of `Grid.cells`.
 Dirty bounds are a half-open union of changed columns. `wrapped` means the row
@@ -2330,7 +2330,7 @@ continued because delayed autowrap, rather than an explicit line feed, fired.
 Scrollback :: struct {allocator: mem.Allocator, cells: []Cell, rows: []Scrollback_Row, columns: int, capacity: int, attachment_store: ^termattachment.Store, shell_integration: ^termshellintegration.Shell_Integration_State, count: int, first: int, committed_rows: u64, evicted_rows: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L43)
 
 Fixed-capacity ring of variable-width terminal rows.
 
@@ -2345,7 +2345,7 @@ Logical indices are oldest-first even when physical slots wrap.
 Scrollback_Init_Options :: struct {attachment_store: ^termattachment.Store, shell_integration: ^termshellintegration.Shell_Integration_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L34)
 
 Optional terminal services borrowed by one initialized scrollback ring.
 
@@ -2357,7 +2357,7 @@ Optional terminal services borrowed by one initialized scrollback ring.
 Scrollback_Row :: struct {logical_id: i64, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool, columns: int, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L9)
 
 Per-slot metadata stored separately from one scrollback row's exact cells.
 
@@ -2369,7 +2369,7 @@ Per-slot metadata stored separately from one scrollback row's exact cells.
 Scrollback_Row_Commit :: struct {logical_row_id: i64, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L106)
 
 Complete provenance and shell metadata for one scrollback row commit.
 
@@ -2381,7 +2381,7 @@ Complete provenance and shell metadata for one scrollback row commit.
 Scrollback_Row_View :: struct {logical_id: i64, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool, cells: []Cell, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/scrollback.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/scrollback.odin#L23)
 
 Borrowed oldest-first view of one committed scrollback row.
 
@@ -2396,7 +2396,7 @@ is overwritten or the owning scrollback is destroyed.
 Scrollback_Sink :: struct {user_data: rawptr, commit: proc(user_data: rawptr, cells: []Cell, metadata: Scrollback_Row_Commit)}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L118)
 
 Optional synchronous consumer for rows evicted from the top of the grid.
 The callback borrows `cells` only for its invocation and must copy retained data
@@ -2410,7 +2410,7 @@ before returning; it runs before the visible row is shifted or overwritten.
 Snapshot :: struct {allocator: mem.Allocator, cells: []Cell, rows: []Snapshot_Row, columns: int, row_count: int, cursor: Cursor}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L229)
 
 Allocator-owned copy of deterministic visible render state.
 It captures cells, row metadata, dimensions, and cursor, but not active style,
@@ -2424,6 +2424,6 @@ scrollback wiring, decoder prefixes, or cumulative telemetry.
 Snapshot_Row :: struct {logical_id: i64, logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, head_truncated: bool, dirty: bool, dirty_start: int, dirty_end: int, wrapped: bool, shell_markers: termmodel.Shell_Row_Markers}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/terminal/grid/grid.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/terminal/grid/grid.odin#L205)
 
 Renderer metadata copied for one snapshotted row.

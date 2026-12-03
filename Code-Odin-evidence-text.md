@@ -2,7 +2,7 @@
 
 # Odin Package `evidence_text`
 
-Source: [`src/evidence/text`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text)
+Source: [`src/evidence/text`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text)
 
 Package evidence_text owns bounded text referenced by semantic events.
 
@@ -12,7 +12,7 @@ handles without retaining source strings.
 
 ## Source Files
 
-- [`src/evidence/text/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin)
+- [`src/evidence/text/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin)
 
 ## Constants
 
@@ -24,7 +24,7 @@ handles without retaining source strings.
 TEXT_STORE_CAPACITY :: 128
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L10)
 
 Maximum resident entries and copied bytes per entry.
 
@@ -38,7 +38,7 @@ Maximum resident entries and copied bytes per entry.
 store_get :: proc(store: ^Store, handle: Handle) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L111)
 
 Resolve one current handle to borrowed immutable text.
 
@@ -62,7 +62,7 @@ Notes:
 store_put :: proc(store: ^Store, value: string, required: bool) -> (: Handle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L71)
 
 Copy text into the next bounded slot and return its generational handle.
 
@@ -93,7 +93,7 @@ Notes:
 Entry :: struct {bytes: [TEXT_ENTRY_CAPACITY]u8, count: u16, generation: u16, occupied: bool, required: bool, truncated: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L26)
 
 Store-owned text bytes and their replacement policy.
 
@@ -108,7 +108,7 @@ makes evidence loss sticky; truncated describes this entry's original copy.
 Handle :: struct {slot: u16, generation: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L17)
 
 Generational reference to one currently resident text slot.
 
@@ -123,7 +123,7 @@ slot stale. The zero handle does not identify an initialized entry.
 Store :: struct {entries: [TEXT_STORE_CAPACITY]Entry, next_slot: int, required_evidence_lost: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/evidence/text/text.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/text/text.odin#L44)
 
 Fixed circular text store with sticky required-evidence loss.
 

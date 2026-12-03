@@ -124,7 +124,7 @@ move, and their stable order gives the solver repeatable passes. The current fam
 include floor and snapping rules, distance, angle, and center-pivot constraints.
 Distance and angle constraints make their movement policy explicit: move the first
 target, both targets, or the second target. See
-[`world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_constraints.odin) for the solver
+[`world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_constraints.odin) for the solver
 and its constraint-specific behavior.
 
 Curves keep analytic parameters in canonical components; sampled vertices belong to
@@ -138,7 +138,7 @@ direction.
 These parameters are interpolated and evaluated to produce the current visible curve.
 The curve package owns evaluation and adaptive sampling; the draw cache consumes the
 result. The exact sampling policy and bounds belong in
-[`src/shapes/curve/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/curve/), not in this guide.
+[`src/shapes/curve/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/curve/), not in this guide.
 
 Parabolas use local coordinates `(f*t*t, 2*f*t)` with `f > 0`. Hyperbola branches use
 `sign * (a*cosh(t), b*sinh(t))` with positive semiaxes and sign `+1` or `-1`.
@@ -216,9 +216,9 @@ shape mutations. Constructors are not implicitly part of that asynchronous proto
 
 Odin and Julia bridge records must remain layout- and meaning-compatible. When changing
 this boundary, trace both exports and wrappers, dispatch, validation, and ABI tests. Start
-with [`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin),
-[`abi-shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/abi/shapes.odin), and
-[`src/julia/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/julia/bridge/).
+with [`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/scene/scene_commands.odin),
+[`abi-shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/abi/shapes.odin), and
+[`src/julia/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/julia/bridge/).
 
 ## Prepared Drawing
 
@@ -241,9 +241,9 @@ The preparation worker writes the derived cache during its task window. The disp
 waits for that work to join before consuming the initialized packet data and submitting
 drawing. The cache is bounded and disposable: if a drawable cannot be represented in a
 frame, preparation can omit it without changing canonical world state. See
-[`world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_render.odin),
-[`draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/draw_cache.odin), and
-[`src/view/world/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/geometry.odin) for compilation,
+[`world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_render.odin),
+[`draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/draw_cache.odin), and
+[`src/view/world/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/geometry.odin) for compilation,
 shared packet processing, and display consumption.
 
 Polygon ranges are reserved as a unit and rolled back if the polygon cannot be resolved
@@ -281,10 +281,10 @@ The baseline remains. This is the reason retirement belongs to the world/runtime
 lifecycle rather than arbitrary entity deletion.
 
 For the concrete ordering, inspect
-[`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/runtime_session.odin),
-[`animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/host/animation_lifecycle.odin), and
+[`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/runtime_session.odin),
+[`animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/animation_lifecycle.odin), and
 `shape_world_rewind_animation` in
-[`shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/model/shapes.odin).
+[`shapes.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/model/shapes.odin).
 
 The important failure distinction is between canonical construction and frame
 preparation. Construction must reject without publishing a partial shape. A draw packet
@@ -296,20 +296,20 @@ then commit it or reject it without partial mutation.
 
 | If the change is about… | Start here |
 | --- | --- |
-| Entity validity, component membership, or world lifetime | [`src/shapes/model/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/model/) |
-| Constructors or constraints | [`world_constructors.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_constructors.odin), [`world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_constraints.odin) |
-| Curve parameters or sampling | [`src/shapes/curve/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/curve/) |
-| Julia-facing reads and mutations | [`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/scene/scene_commands.odin), [`src/julia/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/julia/bridge/) |
-| Frame interpolation or draw packets | [`world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_render.odin), [`draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/draw_cache.odin) |
-| Worker scheduling or display consumption | [`simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/simulation/simulation_executor.odin), [`geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/world/geometry.odin) |
-| Animation switch and suffix retirement | [`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/view/runtime_session.odin), [`animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/host/animation_lifecycle.odin) |
+| Entity validity, component membership, or world lifetime | [`src/shapes/model/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/model/) |
+| Constructors or constraints | [`world_constructors.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_constructors.odin), [`world_constraints.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_constraints.odin) |
+| Curve parameters or sampling | [`src/shapes/curve/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/curve/) |
+| Julia-facing reads and mutations | [`scene_commands.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/scene/scene_commands.odin), [`src/julia/bridge/`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/julia/bridge/) |
+| Frame interpolation or draw packets | [`world_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_render.odin), [`draw_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/draw_cache.odin) |
+| Worker scheduling or display consumption | [`simulation_executor.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/simulation/simulation_executor.odin), [`geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/world/geometry.odin) |
+| Animation switch and suffix retirement | [`runtime_session.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/runtime_session.odin), [`animation_lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/animation_lifecycle.odin) |
 
 Useful tests include
-[`shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/model/shapes_test.odin) for identity and
-component behavior, [`world_constructors_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_constructors_test.odin)
-for construction boundaries, [`world_constraints_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_constraints_test.odin)
-for solving, [`world_render_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/shapes/world_render_test.odin) for
+[`shapes_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/model/shapes_test.odin) for identity and
+component behavior, [`world_constructors_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_constructors_test.odin)
+for construction boundaries, [`world_constraints_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_constraints_test.odin)
+for solving, [`world_render_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/shapes/world_render_test.odin) for
 interpolation and packet preparation, and
-[`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/bridge/host/animations_test.odin) for retirement
+[`animations_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/animations_test.odin) for retirement
 ordering. The code and tests are the detailed specification; this guide is a route into
 them.

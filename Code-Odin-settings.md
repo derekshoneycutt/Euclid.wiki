@@ -2,11 +2,11 @@
 
 # Odin Package `settings`
 
-Source: [`src/settings`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings)
+Source: [`src/settings`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings)
 
 ## Source Files
 
-- [`src/settings/settings.odin`](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin)
+- [`src/settings/settings.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin)
 
 ## Enums
 
@@ -18,7 +18,7 @@ Source: [`src/settings`](https://github.com/derekshoneycutt/Euclid/blob/fb6e1730
 Exercise_Link_Destination :: enum u8 {Ask, Builder, Terminal}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L84)
 
 Exercise_Link_Destination controls the default action for Dynview exercise links.
 
@@ -32,7 +32,7 @@ Exercise_Link_Destination controls the default action for Dynview exercise links
 apply_boolean_preference :: proc(preferences: ^Preferences, id: Setting_Id, value: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L398)
 
 Apply one boolean preference to its owning field.
 
@@ -44,7 +44,7 @@ Apply one boolean preference to its owning field.
 apply_integer_preference :: proc(preferences: ^Preferences, id: Setting_Id, value: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L437)
 
 Apply one integer preference to its owning field.
 
@@ -56,7 +56,7 @@ Apply one integer preference to its owning field.
 apply_setting_value :: proc(preferences: ^Preferences, id: Setting_Id, value: Setting_Value, source: Preference_Source) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L459)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L459)
 
 Apply one validated saved value or explicit invocation override.
 
@@ -68,7 +68,7 @@ Apply one validated saved value or explicit invocation override.
 boolean_value :: proc(value: bool) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L487)
 
 Build a typed scalar value for a boolean preference.
 
@@ -80,7 +80,7 @@ Build a typed scalar value for a boolean preference.
 change_index :: proc(changes: ^Change_Set, id: Setting_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L604)
 
 Find the stored operation for one known setting.
 
@@ -92,7 +92,7 @@ Find the stored operation for one known setting.
 change_set_merge_newer :: proc(destination: ^Change_Set, newer: Change_Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L657)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L657)
 
 Merge newer operations over existing operations by setting identity.
 
@@ -104,7 +104,7 @@ Merge newer operations over existing operations by setting identity.
 change_set_reset :: proc(changes: ^Change_Set, id: Setting_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L637)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L637)
 
 Store a Reset operation, replacing an older operation for its key.
 
@@ -116,7 +116,7 @@ Store a Reset operation, replacing an older operation for its key.
 change_set_set :: proc(changes: ^Change_Set, id: Setting_Id, value: Setting_Value) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L614)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L614)
 
 Store a validated Set operation, replacing an older operation for its key.
 
@@ -128,7 +128,7 @@ Store a validated Set operation, replacing an older operation for its key.
 default_preferences :: proc() -> Preferences {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L222)
 
 Return the established startup dimensions, modes, and no-database defaults.
 
@@ -140,7 +140,7 @@ Return the established startup dimensions, modes, and no-database defaults.
 integer_value :: proc(value: int) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L495)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L495)
 
 Build a typed scalar value for an integer preference.
 
@@ -152,7 +152,7 @@ Build a typed scalar value for an integer preference.
 layout_preference_value :: proc(value: Layout_Preference) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L511)
 
 Build a typed scalar value for the layout preference.
 
@@ -164,7 +164,7 @@ Build a typed scalar value for the layout preference.
 merge_failed_batch :: proc(pending: ^Change_Set, failed: Change_Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L677)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L677)
 
 Restore failed older operations only where no newer pending edit exists.
 
@@ -176,7 +176,7 @@ Restore failed older operations only where no newer pending edit exists.
 read_boolean_preference :: proc(preferences: Preferences, id: Setting_Id) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L541)
 
 Read one boolean preference from the fixed preference record.
 
@@ -188,7 +188,7 @@ Read one boolean preference from the fixed preference record.
 read_integer_preference :: proc(preferences: Preferences, id: Setting_Id) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L519)
 
 Read one typed scalar from the fixed preference record.
 
@@ -200,7 +200,7 @@ Read one typed scalar from the fixed preference record.
 setting_definition :: proc(id: Setting_Id) -> (: Setting_Definition, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L330)
 
 Resolve one stable durable namespace/key and its generic scalar storage type.
 
@@ -212,7 +212,7 @@ Resolve one stable durable namespace/key and its generic scalar storage type.
 setting_value :: proc(preferences: Preferences, id: Setting_Id) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L581)
 
 Read one typed scalar from the fixed preference record.
 
@@ -224,7 +224,7 @@ Read one typed scalar from the fixed preference record.
 setting_value_kind_matches :: proc(id: Setting_Id, kind: Setting_Value_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L347)
 
 Check the in-memory kind against the setting's durable schema.
 
@@ -236,7 +236,7 @@ Check the in-memory kind against the setting's durable schema.
 valid_animation_scale_percent :: proc(percent: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L300)
 
 Check the supported animation ink scale range and discrete step.
 
@@ -248,7 +248,7 @@ Check the supported animation ink scale range and discrete step.
 valid_change_set :: proc(changes: Change_Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L698)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L698)
 
 Reject malformed externally assembled batches before any merge is applied.
 
@@ -260,7 +260,7 @@ Reject malformed externally assembled batches before any merge is applied.
 valid_control_size_percent :: proc(percent: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L295)
 
 Check the supported discrete control-size percentages.
 
@@ -272,7 +272,7 @@ Check the supported discrete control-size percentages.
 valid_dust_limit :: proc(limit: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L285)
 
 Check the existing dust particle capacity range.
 
@@ -284,7 +284,7 @@ Check the existing dust particle capacity range.
 valid_exercise_link_destination :: proc(destination: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L305)
 
 Check the stored destination before narrowing it to the preference enum.
 
@@ -296,7 +296,7 @@ Check the stored destination before narrowing it to the preference enum.
 valid_layout_preference :: proc(layout: Layout_Preference) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L280)
 
 Check a layout preference enum value before it enters preference state.
 
@@ -308,7 +308,7 @@ Check a layout preference enum value before it enters preference state.
 valid_setting_id :: proc(id: Setting_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L311)
 
 Check that an identifier names one of the bounded preferences.
 
@@ -320,7 +320,7 @@ Check that an identifier names one of the bounded preferences.
 valid_setting_value :: proc(id: Setting_Id, value: Setting_Value) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L339)
 
 Return whether a typed scalar is valid for its known setting.
 
@@ -332,7 +332,7 @@ Return whether a typed scalar is valid for its known setting.
 valid_setting_value_range :: proc(id: Setting_Id, value: Setting_Value) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L365)
 
 Check scalar constraints after the setting identifier and value kind are validated.
 
@@ -344,7 +344,7 @@ Check scalar constraints after the setting identifier and value kind are validat
 valid_text_size_percent :: proc(percent: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L290)
 
 Check that a text-size preference is one of the supported discrete percentages.
 
@@ -356,7 +356,7 @@ Check that a text-size preference is one of the supported discrete percentages.
 valid_window_dimensions :: proc(width, height: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L270)
 
 Check both startup extents with the canonical preference bounds.
 
@@ -368,7 +368,7 @@ Check both startup extents with the canonical preference bounds.
 valid_window_height :: proc(height: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L265)
 
 Check the shared minimum and maximum for a startup height.
 
@@ -380,7 +380,7 @@ Check the shared minimum and maximum for a startup height.
 valid_window_mode :: proc(mode: Window_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L275)
 
 Check a window mode enum value before it enters preference state.
 
@@ -392,7 +392,7 @@ Check a window mode enum value before it enters preference state.
 valid_window_width :: proc(width: i64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L260)
 
 Check the shared minimum and maximum for a startup width.
 
@@ -404,6 +404,6 @@ Check the shared minimum and maximum for a startup width.
 window_mode_value :: proc(value: Window_Mode) -> Setting_Value {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/fb6e17308829ff3a4f6d8eb8211b0a650ba1d654/src/settings/settings.odin#L503)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/settings/settings.odin#L503)
 
 Build a typed scalar value for the window mode preference.
