@@ -2,36 +2,36 @@
 
 # Odin Package `dynview_math`
 
-Source: [`src/dynview/math`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math)
+Source: [`src/dynview/math`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math)
 
 ## Source Files
 
-- [`src/dynview/math/accents.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin)
-- [`src/dynview/math/accents_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin)
-- [`src/dynview/math/assemblies.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin)
-- [`src/dynview/math/assemblies_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin)
-- [`src/dynview/math/bars.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin)
-- [`src/dynview/math/bars_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars_test.odin)
-- [`src/dynview/math/constants.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin)
-- [`src/dynview/math/fractions.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin)
-- [`src/dynview/math/fractions_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions_test.odin)
-- [`src/dynview/math/helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin)
-- [`src/dynview/math/kerns.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns.odin)
-- [`src/dynview/math/kerns_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns_test.odin)
-- [`src/dynview/math/operators.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin)
-- [`src/dynview/math/operators_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin)
-- [`src/dynview/math/programs.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin)
-- [`src/dynview/math/programs_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin)
-- [`src/dynview/math/scripts.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin)
-- [`src/dynview/math/scripts_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin)
-- [`src/dynview/math/shaping_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin)
-- [`src/dynview/math/shaping_cache_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin)
-- [`src/dynview/math/stacks.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin)
-- [`src/dynview/math/stacks_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks_test.odin)
-- [`src/dynview/math/storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin)
-- [`src/dynview/math/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin)
-- [`src/dynview/math/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin)
-- [`src/dynview/math/styles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin)
+- [`src/dynview/math/accents.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin)
+- [`src/dynview/math/accents_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin)
+- [`src/dynview/math/assemblies.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin)
+- [`src/dynview/math/assemblies_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin)
+- [`src/dynview/math/bars.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin)
+- [`src/dynview/math/bars_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars_test.odin)
+- [`src/dynview/math/constants.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin)
+- [`src/dynview/math/fractions.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin)
+- [`src/dynview/math/fractions_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions_test.odin)
+- [`src/dynview/math/helpers.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin)
+- [`src/dynview/math/kerns.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns.odin)
+- [`src/dynview/math/kerns_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns_test.odin)
+- [`src/dynview/math/operators.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin)
+- [`src/dynview/math/operators_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin)
+- [`src/dynview/math/programs.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin)
+- [`src/dynview/math/programs_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin)
+- [`src/dynview/math/scripts.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin)
+- [`src/dynview/math/scripts_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin)
+- [`src/dynview/math/shaping_cache.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin)
+- [`src/dynview/math/shaping_cache_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin)
+- [`src/dynview/math/stacks.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin)
+- [`src/dynview/math/stacks_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks_test.odin)
+- [`src/dynview/math/storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin)
+- [`src/dynview/math/storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin)
+- [`src/dynview/math/styles.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin)
+- [`src/dynview/math/styles_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin)
 
 ## Constants
 
@@ -43,7 +43,7 @@ Source: [`src/dynview/math`](https://github.com/derekshoneycutt/Euclid/blob/930e
 DELIMITER_TEXTS :: [DELIMITER_KIND_COUNT]string{"(", ")", "[", "]", "{", "}", "|", "‖", "⌈", "⌉", "⌊", "⌋", "⟨", "⟩"}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L8)
 
 Draw text for each delimiter kind, indexed by kind minus one.
 
@@ -55,7 +55,7 @@ Draw text for each delimiter kind, indexed by kind minus one.
 MATH_PROGRAM_ITEM_HANDLERS :: [dynviewmodel.Dynview_Command_Kind]Math_Program_Item_Handler{.Begin_Block = nil, .End_Block = nil, .Line_Break = nil, .Divider = nil, .Math_Block = nil, .Inline_Line = nil, .Inline_Box = nil, .Inline_Circle = nil, .Inline_Filled_Box = nil, .Inline_Filled_Circle = nil, .Inline_Pie_Section = nil, .Inline_Perpendicular = nil, .Inline_Triangle = nil, .Inline_Pentagon = nil, .Text_Run = math_program_text_item_entry, .Math_Glyph_Run = math_program_text_item_entry, .Script_Attach = math_program_script_item_entry, .Frac = math_program_recursive_fraction_item, .Stretch_Delimiter = math_program_recursive_stretch_delimiter_item, .Matrix = math_program_recursive_matrix_item, .Style_Override = math_program_recursive_style_override_item, .Stack = math_program_recursive_stack_item, .Large_Op = math_program_large_op_item_entry, .Accent_Bar = math_program_accent_item_entry, .Radical_Bar = math_program_recursive_radical_item}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L16)
 
 Dispatch table mapping each recursive math command kind to its item builder.
 Non-math kinds map to nil and are rejected by the caller.
@@ -68,7 +68,7 @@ Non-math kinds map to nil and are rejected by the caller.
 Math_Glyph_Assembly_Handler :: #type proc(user_data: rawptr, request: Math_Glyph_Assembly_Request) -> Math_Glyph_Assembly_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L84)
 
 Query one bounded generation-specific vertical glyph assembly.
 
@@ -80,7 +80,7 @@ Query one bounded generation-specific vertical glyph assembly.
 Math_Glyph_Kern_Table_Handler :: #type proc(user_data: rawptr, request: Math_Glyph_Kern_Table_Request) -> Math_Glyph_Kern_Table_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L101)
 
 Query one bounded generation-specific glyph corner kern table.
 
@@ -92,7 +92,7 @@ Query one bounded generation-specific glyph corner kern table.
 Math_Glyph_Metrics_Handler :: #type proc(user_data: rawptr, request: Math_Glyph_Metrics_Request) -> Math_Glyph_Metrics_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L49)
 
 Query approved intrinsic and OpenType MATH metrics for one shaped glyph.
 
@@ -104,7 +104,7 @@ Query approved intrinsic and OpenType MATH metrics for one shaped glyph.
 Math_Glyph_Variants_Handler :: #type proc(user_data: rawptr, request: Math_Glyph_Variants_Request) -> Math_Glyph_Variants_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L66)
 
 Query one bounded generation-specific vertical glyph variant set.
 
@@ -116,7 +116,7 @@ Query one bounded generation-specific vertical glyph variant set.
 Math_Program_Item_Handler :: #type proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L11)
 
 Build one layout-like child item for the command kinds supported inside math blocks.
 Uniform handler shape for building one math-program layout item.
@@ -129,7 +129,7 @@ Uniform handler shape for building one math-program layout item.
 Math_Shape_Handler :: #type proc(user_data: rawptr, request: Math_Shape_Request) -> Math_Shape_Result
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L32)
 
 Shape one semantic math text site into caller-owned temporary glyph storage.
 
@@ -143,7 +143,7 @@ Shape one semantic math text site into caller-owned temporary glyph storage.
 Math_Bar_Kind :: enum u8 {Overbar, Underbar}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin#L7)
 
 Math_Bar_Kind selects the OpenType MATH overbar or underbar constants.
 
@@ -155,7 +155,7 @@ Math_Bar_Kind selects the OpenType MATH overbar or underbar constants.
 Math_Child_Style_Role :: enum u8 {Fraction_Numerator, Fraction_Denominator, Superscript, Subscript, Radical_Radicand, Radical_Degree}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L18)
 
 Math_Child_Style_Role names the structural transition applied to a child program.
 
@@ -167,7 +167,7 @@ Math_Child_Style_Role names the structural transition applied to a child program
 Math_Constant :: enum u8 {Script_Percent_Scale_Down = 0, Script_Script_Percent_Scale_Down, Delimited_Sub_Formula_Min_Height, Display_Operator_Min_Height, Math_Leading, Axis_Height, Accent_Base_Height, Flattened_Accent_Base_Height, Subscript_Shift_Down, Subscript_Top_Max, Subscript_Baseline_Drop_Min, Superscript_Shift_Up, Superscript_Shift_Up_Cramped, Superscript_Bottom_Min, Superscript_Baseline_Drop_Max, Sub_Superscript_Gap_Min, Superscript_Bottom_Max_With_Subscript, Space_After_Script, Upper_Limit_Gap_Min, Upper_Limit_Baseline_Rise_Min, Lower_Limit_Gap_Min, Lower_Limit_Baseline_Drop_Min, Stack_Top_Shift_Up, Stack_Top_Display_Style_Shift_Up, Stack_Bottom_Shift_Down, Stack_Bottom_Display_Style_Shift_Down, Stack_Gap_Min, Stack_Display_Style_Gap_Min, Stretch_Stack_Top_Shift_Up, Stretch_Stack_Bottom_Shift_Down, Stretch_Stack_Gap_Above_Min, Stretch_Stack_Gap_Below_Min, Fraction_Numerator_Shift_Up, Fraction_Numerator_Display_Style_Shift_Up, Fraction_Denominator_Shift_Down, Fraction_Denominator_Display_Style_Shift_Down, Fraction_Numerator_Gap_Min, Fraction_Num_Display_Style_Gap_Min, Fraction_Rule_Thickness, Fraction_Denominator_Gap_Min, Fraction_Denom_Display_Style_Gap_Min, Skewed_Fraction_Horizontal_Gap, Skewed_Fraction_Vertical_Gap, Overbar_Vertical_Gap, Overbar_Rule_Thickness, Overbar_Extra_Ascender, Underbar_Vertical_Gap, Underbar_Rule_Thickness, Underbar_Extra_Descender, Radical_Vertical_Gap, Radical_Display_Style_Vertical_Gap, Radical_Rule_Thickness, Radical_Extra_Ascender, Radical_Kern_Before_Degree, Radical_Kern_After_Degree, Radical_Degree_Bottom_Raise_Percent}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L49)
 
 Math_Constant names all OpenType MATH constants in HarfBuzz enum order.
 
@@ -179,7 +179,7 @@ Math_Constant names all OpenType MATH constants in HarfBuzz enum order.
 Math_Style_Level :: enum u8 {Display, Text, Script, Script_Script}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L4)
 
 Math_Style_Level identifies one of TeX's four recursive math size levels.
 
@@ -193,7 +193,7 @@ Math_Style_Level identifies one of TeX's four recursive math size levels.
 accent_bar_item :: proc(cmd: dynviewmodel.Dynview_Command, child: ^dynviewmodel.Dynview_Math_Program, geometry: Math_Bar_Geometry) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2038)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2141)
 
 Build one sealed recursive accent layout item from resolved bar geometry.
 
@@ -205,7 +205,7 @@ Build one sealed recursive accent layout item from resolved bar geometry.
 accent_fallback_geometry :: proc(child: ^dynviewmodel.Dynview_Math_Program, cmd: dynviewmodel.Dynview_Command, font_size: f32) -> Math_Bar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1987)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2090)
 
 Build command-defined fallback geometry for a recursive accent bar.
 
@@ -217,7 +217,7 @@ Build command-defined fallback geometry for a recursive accent bar.
 accent_glyph_item :: proc(cmd: dynviewmodel.Dynview_Command, child: ^dynviewmodel.Dynview_Math_Program) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2070)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2173)
 
 Build one undecided glyph-accent item around an already measured child.
 
@@ -229,7 +229,7 @@ Build one undecided glyph-accent item around an already measured child.
 accent_resolve_geometry :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, child: ^dynviewmodel.Dynview_Math_Program, cmd: dynviewmodel.Dynview_Command, font_size: f32) -> Math_Bar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2012)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2115)
 
 Resolve MATH or explicit fallback geometry around one measured accent child.
 
@@ -241,7 +241,7 @@ Resolve MATH or explicit fallback geometry around one measured accent child.
 accent_script_clearance :: proc(font_size, script_scale: f32, has_scripts: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L45)
 
 Add extra accent-bar clearance when script glyphs are present.
 
@@ -253,7 +253,7 @@ Add extra accent-bar clearance when script glyphs are present.
 cache_math_accent_source :: proc(service: Math_Shaping_Service, base: fontmodel.Font_Math_Glyph_Variant, source: ^fontmodel.Font_Math_Stretch_Source) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L490)
 
 Query one accent glyph's horizontal variants and assembly.
 
@@ -265,7 +265,7 @@ Query one accent glyph's horizontal variants and assembly.
 cache_math_accent_source_records :: proc(runtime: ^dynviewmodel.Dynview_System, arena: ^storage.Arena_Owner, service: Math_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L556)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L563)
 
 Publish normal and flattened horizontal sources for every glyph accent.
 
@@ -277,7 +277,7 @@ Publish normal and flattened horizontal sources for every glyph accent.
 cache_math_kern_record :: proc(service: Math_Shaping_Service, glyph_id: u32, corner: u8, record: ^fontmodel.Font_Math_Kern_Table) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L288)
 
 Query one complete edge-glyph corner record into unpublished arena storage.
 
@@ -289,7 +289,7 @@ Query one complete edge-glyph corner record into unpublished arena storage.
 cache_math_kern_records :: proc(runtime: ^dynviewmodel.Dynview_System, arena: ^storage.Arena_Owner, service: Math_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L312)
 
 Publish four immutable edge kern tables for every sealed shaped run.
 
@@ -301,7 +301,7 @@ Publish four immutable edge kern tables for every sealed shaped run.
 cache_math_operator_variant_records :: proc(runtime: ^dynviewmodel.Dynview_System, service: Math_Shaping_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L406)
 
 Publish variants for sealed primary runs of display-growing operators.
 
@@ -313,7 +313,7 @@ Publish variants for sealed primary runs of display-growing operators.
 cache_math_operator_variants :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, service: Math_Shaping_Service, command_index: int, glyph_id: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L382)
 
 Cache one display-growing operator's bounded vertical variants by command index.
 
@@ -325,7 +325,7 @@ Cache one display-growing operator's bounded vertical variants by command index.
 cache_math_stretch_source :: proc(service: Math_Shaping_Service, glyph_id: u32, source: ^fontmodel.Font_Math_Stretch_Source) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L422)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L427)
 
 Query one shaped glyph's ready variants and optional assembly recipe.
 
@@ -337,7 +337,7 @@ Query one shaped glyph's ready variants and optional assembly recipe.
 cache_math_stretch_source_records :: proc(runtime: ^dynviewmodel.Dynview_System, service: Math_Shaping_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L590)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L597)
 
 Publish radical and visible delimiter construction sources after cache sealing.
 
@@ -349,7 +349,7 @@ Publish radical and visible delimiter construction sources after cache sealing.
 clear_shaped_records :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L180)
 
 Remove all shaped aliases and restore math commands to fallback behavior.
 
@@ -361,7 +361,7 @@ Remove all shaped aliases and restore math commands to fallback behavior.
 delimiter_base_width_factor :: proc(family: Dynview_Delimiter_Family) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L319)
 
 Return one recipe-like base width factor keyed by delimiter family.
 
@@ -373,7 +373,7 @@ Return one recipe-like base width factor keyed by delimiter family.
 delimiter_family :: proc(delimiter_kind: i32) -> Dynview_Delimiter_Family {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L282)
 
 Return family type for one delimiter kind.
 
@@ -385,7 +385,7 @@ Return family type for one delimiter kind.
 delimiter_is_right :: proc(delimiter_kind: i32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L305)
 
 Return true when delimiter kind is a right-side shape.
 
@@ -397,7 +397,7 @@ Return true when delimiter kind is a right-side shape.
 delimiter_requested_height :: proc(font_size: f32, policy: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L99)
 
 Return the minimum visual height requested by one TeX fixed delimiter family.
 
@@ -409,7 +409,7 @@ Return the minimum visual height requested by one TeX fixed delimiter family.
 delimiter_text :: proc(delimiter_kind: i32) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L273)
 
 Return delimiter draw text for one supported delimiter kind.
 
@@ -421,7 +421,7 @@ Return delimiter draw text for one supported delimiter kind.
 dynview_math_shaping_measures_cached_intrinsic_metrics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L359)
 
 Verify cached NewCM metrics replace synthetic math-glyph measurements.
 
@@ -433,7 +433,7 @@ Verify cached NewCM metrics replace synthetic math-glyph measurements.
 dynview_math_shaping_measures_matrix_cells :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L505)
 
 Verify recursive matrix columns inherit proportional shaped cell widths.
 
@@ -445,7 +445,7 @@ Verify recursive matrix columns inherit proportional shaped cell widths.
 dynview_math_shaping_missing_glyph_uses_whole_run_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L514)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L565)
 
 Verify missing glyphs retain whole-run synthetic fallback without partial spans.
 
@@ -457,7 +457,7 @@ Verify missing glyphs retain whole-run synthetic fallback without partial spans.
 dynview_math_shaping_propagates_recursive_metrics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L475)
 
 Verify scripts, fractions, radicals, nesting, and grid width use shaped metrics.
 
@@ -469,7 +469,7 @@ Verify scripts, fractions, radicals, nesting, and grid width use shaped metrics.
 dynview_shaped_builder_allocation_failure_preserves_fallback :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L146)
 
 Verify allocation failure retains fallback layout state without partial publication.
 
@@ -481,7 +481,7 @@ Verify allocation failure retains fallback layout state without partial publicat
 dynview_shaped_builder_enforces_exact_limits :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L15)
 
 Verify builders admit both exact logical maxima and reject further records.
 
@@ -493,7 +493,7 @@ Verify builders admit both exact logical maxima and reject further records.
 dynview_shaped_builder_rejects_invalid_spans_and_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L60)
 
 Verify invalid spans and stale generations publish no shaped aliases.
 
@@ -505,7 +505,7 @@ Verify invalid spans and stale generations publish no shaped aliases.
 dynview_shaped_builder_rejects_layout_and_glyph_spans :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L103)
 
 Verify sealing rejects command and glyph spans outside their populated bounds.
 
@@ -517,7 +517,7 @@ Verify sealing rejects command and glyph spans outside their populated bounds.
 fraction_fallback_geometry :: proc(ctx: Fraction_Layout_Context, width, side_padding, gap, thickness: f32) -> Math_Fraction_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1273)
 
 Build complete stored geometry for the explicit fraction fallback path.
 
@@ -529,7 +529,7 @@ Build complete stored geometry for the explicit fraction fallback path.
 fraction_item :: proc(cmd: dynviewmodel.Dynview_Command, metrics: Fraction_Item_Metrics) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1240)
 
 Build one layout-like item for a recursive fraction with centered numerator and denominator.
 
@@ -541,7 +541,7 @@ Build one layout-like item for a recursive fraction with centered numerator and 
 fraction_resolve_geometry :: proc(ctx: Fraction_Layout_Context) -> Math_Fraction_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1293)
 
 Resolve MATH or explicit fallback geometry for two measured fraction children.
 
@@ -553,7 +553,7 @@ Resolve MATH or explicit fallback geometry for two measured fraction children.
 fraction_side_padding :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L77)
 
 Return small horizontal side padding for fraction composition.
 
@@ -565,7 +565,7 @@ Return small horizontal side padding for fraction composition.
 fraction_vertical_gap :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L82)
 
 Return small vertical gap between fraction divider and child blocks.
 
@@ -577,7 +577,7 @@ Return small vertical gap between fraction divider and child blocks.
 large_op_glyph_metrics :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, font_size: f32) -> Large_Op_Glyph_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L967)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L999)
 
 Resolve synthetic or shaped glyph dimensions for one large operator.
 
@@ -589,7 +589,7 @@ Resolve synthetic or shaped glyph dimensions for one large operator.
 large_op_glyph_scale :: proc(large_op_kind: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L364)
 
 Return glyph scale factor for display-style large operators.
 
@@ -601,7 +601,7 @@ Return glyph scale factor for display-style large operators.
 large_op_item :: proc(cmd: dynviewmodel.Dynview_Command, metrics: Large_Op_Metrics) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L936)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L968)
 
 Build one layout-like item for a display-style large operator with stacked limits.
 
@@ -613,7 +613,7 @@ Build one layout-like item for a display-style large operator with stacked limit
 large_op_limit_gap :: proc(font_size, script_gap: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L382)
 
 Return vertical gap between large-operator glyph and stacked limits.
 
@@ -625,7 +625,7 @@ Return vertical gap between large-operator glyph and stacked limits.
 large_op_limit_gap_for_kind :: proc(large_op_kind: i32, font_size, script_gap: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L387)
 
 Return the stacked-limit gap for one large operator kind.
 
@@ -637,7 +637,7 @@ Return the stacked-limit gap for one large operator kind.
 large_op_limit_scale :: proc(script_scale: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L377)
 
 Return limit text scale factor for display-style large operators.
 
@@ -649,7 +649,7 @@ Return limit text scale factor for display-style large operators.
 large_op_metrics :: proc(ctx: Math_Program_Item_Context, limit_scale: f32) -> Large_Op_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1022)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1054)
 
 Calculate glyph and stacked-limit dimensions for one large operator.
 
@@ -661,7 +661,7 @@ Calculate glyph and stacked-limit dimensions for one large operator.
 large_op_resolve_program_metrics :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program_id: i32, metrics: ^Script_Metrics, superscript: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L997)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1029)
 
 Replace one textual limit box with its measured recursive program.
 
@@ -673,7 +673,7 @@ Replace one textual limit box with its measured recursive program.
 large_op_script_boxes :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command, font_size: f32, math_style: Math_Style) -> (: Script_Box_Metrics, : Script_Box_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1066)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1110)
 
 Resolve measured superscript and subscript boxes for operator geometry.
 
@@ -685,7 +685,7 @@ Resolve measured superscript and subscript boxes for operator geometry.
 large_op_store_variant_geometry :: proc(item: ^dynviewmodel.Dynview_Layout_Item, result: Large_Op_Variant_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1175)
 
 Store one validated operator geometry and its selected generation identity.
 
@@ -697,7 +697,7 @@ Store one validated operator geometry and its selected generation identity.
 layout_reset_cache :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L386)
 
 Reset a cache structure for the dynview layout engine
 
@@ -709,7 +709,7 @@ Reset a cache structure for the dynview layout engine
 math_accent_base_variant :: proc(service: Math_Shaping_Service, text: string, flattened: bool) -> (: fontmodel.Font_Math_Glyph_Variant, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L529)
 
 Shape and measure the intrinsic narrow glyph for one accent source.
 
@@ -721,7 +721,7 @@ Shape and measure the intrinsic narrow glyph for one accent source.
 math_accent_construction_bounds :: proc(construction: fontmodel.Font_Math_Stretch_Construction) -> Math_Accent_Construction_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L75)
 
 Return raw ink bounds for one horizontal construction.
 
@@ -733,7 +733,7 @@ Return raw ink bounds for one horizontal construction.
 math_accent_intrinsic_construction :: proc(source: fontmodel.Font_Math_Stretch_Source, generation: u64) -> fontmodel.Font_Math_Stretch_Construction {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L49)
 
 Return the intrinsic accent glyph when no wider construction is available.
 
@@ -745,7 +745,7 @@ Return the intrinsic accent glyph when no wider construction is available.
 math_accent_resolve :: proc(input: Math_Glyph_Accent_Input) -> Math_Accent_Resolution {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L131)
 
 Resolve the source, scale, and construction used to place one glyph accent.
 
@@ -757,7 +757,7 @@ Resolve the source, scale, and construction used to place one glyph accent.
 math_accent_select_source :: proc(input: Math_Glyph_Accent_Input) -> Math_Accent_Source_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L114)
 
 Select normal or flattened source from the base-height threshold.
 
@@ -769,7 +769,7 @@ Select normal or flattened source from the base-height threshold.
 math_accent_test_assembly_source :: proc(glyph_id: u32) -> fontmodel.Font_Math_Stretch_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L57)
 
 Build one two-part horizontal assembly source.
 
@@ -781,7 +781,7 @@ Build one two-part horizontal assembly source.
 math_accent_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L8)
 
 Build deterministic accent constants at the 32-pixel shaping size.
 
@@ -793,7 +793,7 @@ Build deterministic accent constants at the 32-pixel shaping size.
 math_accent_test_degenerate_source :: proc(glyph_id: u32) -> fontmodel.Font_Math_Stretch_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L46)
 
 Build one combining-mark source with degenerate reported horizontal ink.
 
@@ -805,7 +805,7 @@ Build one combining-mark source with degenerate reported horizontal ink.
 math_accent_test_ready_source :: proc(glyph_id: u32) -> fontmodel.Font_Math_Stretch_Source {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L20)
 
 Build one ready horizontal accent source with exact metrics.
 
@@ -817,7 +817,7 @@ Build one ready horizontal accent source with exact metrics.
 math_accent_text :: proc(accent_mode: i32) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L481)
 
 Return the semantic combining glyph text for one glyph-accent mode.
 
@@ -829,7 +829,7 @@ Return the semantic combining glyph text for one glyph-accent mode.
 math_atom_spacing_mu :: proc(left, right: dynviewmodel.Dynview_Math_Atom_Class) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L498)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L509)
 
 Return display-style TeX spacing in mu for one adjacent atom-class pair.
 
@@ -841,7 +841,7 @@ Return display-style TeX spacing in mu for one adjacent atom-class pair.
 math_atom_spacing_uses_tex_display_table :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L87)
 
 Verify the display-style TeX table resolves thin, medium, and thick atom spacing.
 
@@ -853,7 +853,7 @@ Verify the display-style TeX table resolves thin, medium, and thick atom spacing
 math_bar_constants :: proc(kind: Math_Bar_Kind) -> Math_Bar_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin#L41)
 
 Select the vertical gap, thickness, and outer extent constants for one bar.
 
@@ -865,7 +865,7 @@ Select the vertical gap, thickness, and outer extent constants for one bar.
 math_bar_geometry :: proc(input: Math_Bar_Geometry_Input) -> Math_Bar_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin#L59)
 
 Resolve MATH-driven overbar or underbar placement around measured child ink.
 
@@ -877,7 +877,7 @@ Resolve MATH-driven overbar or underbar placement around measured child ink.
 math_bar_geometry_rejects_stale_constants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars_test.odin#L66)
 
 Verify stale snapshots reject bar geometry atomically.
 
@@ -889,7 +889,7 @@ Verify stale snapshots reject bar geometry atomically.
 math_bar_geometry_resolves_overbar_extent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars_test.odin#L25)
 
 Verify overbar rule clearance and extra ascender contribute exactly once.
 
@@ -901,7 +901,7 @@ Verify overbar rule clearance and extra ascender contribute exactly once.
 math_bar_geometry_resolves_underbar_extent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars_test.odin#L46)
 
 Verify underbar rule clearance and extra descender contribute exactly once.
 
@@ -913,7 +913,7 @@ Verify underbar rule clearance and extra descender contribute exactly once.
 math_bar_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars_test.odin#L8)
 
 Build deterministic overbar and underbar constants at the native test size.
 
@@ -925,7 +925,7 @@ Build deterministic overbar and underbar constants at the native test size.
 math_bin_left_cancels :: proc(atom: dynviewmodel.Dynview_Math_Atom_Class) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L453)
 
 Return whether a left neighbor forces a binary atom to ordinary class.
 
@@ -937,7 +937,7 @@ Return whether a left neighbor forces a binary atom to ordinary class.
 math_bin_right_cancels :: proc(atom: dynviewmodel.Dynview_Math_Atom_Class) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L461)
 
 Return whether a right neighbor forces a binary atom to ordinary class.
 
@@ -949,7 +949,7 @@ Return whether a right neighbor forces a binary atom to ordinary class.
 math_binary_atom_cancellation_matches_tex_neighbors :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L99)
 
 Verify binary atoms retain binary spacing only between compatible neighbors.
 
@@ -961,7 +961,7 @@ Verify binary atoms retain binary spacing only between compatible neighbors.
 math_brace_accent_geometry :: proc(input: Math_Glyph_Accent_Input, resolved: Math_Accent_Resolution, child_x, accent_x, base_attachment: f32) -> Math_Glyph_Accent_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L161)
 
 Place one horizontal brace above or below its measured base.
 
@@ -973,7 +973,7 @@ Place one horizontal brace above or below its measured base.
 math_child_font_size :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, font_size: f32, style: Math_Style, role: Math_Child_Style_Role) -> (: Math_Style, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L302)
 
 Resolve a child style and its font size relative to the current style.
 
@@ -985,7 +985,7 @@ Resolve a child style and its font size relative to the current style.
 math_child_style :: proc(parent: Math_Style, role: Math_Child_Style_Role) -> Math_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L56)
 
 Resolve the TeX style inherited by one structural child math program.
 
@@ -997,7 +997,7 @@ Resolve the TeX style inherited by one structural child math program.
 math_child_style_resolves_fraction_and_script_transitions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L24)
 
 Verify fractions and scripts shrink once while preserving or forcing cramped state.
 
@@ -1009,7 +1009,7 @@ Verify fractions and scripts shrink once while preserving or forcing cramped sta
 math_child_style_resolves_radical_transitions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L61)
 
 Verify radical content is cramped in place and degrees use script-script.
 
@@ -1021,7 +1021,7 @@ Verify radical content is cramped in place and degrees use script-script.
 math_combined_script_shifts :: proc(input: Math_Script_Geometry_Input, superscript_raise, subscript_drop: ^f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L131)
 
 Enforce combined-script clearance and superscript-bottom constraints.
 
@@ -1033,7 +1033,7 @@ Enforce combined-script clearance and superscript-bottom constraints.
 math_command_site :: proc(command: dynviewmodel.Dynview_Command, site: dynviewmodel.Dynview_Shaped_Site) -> Math_Command_Site {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L636)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L643)
 
 Select one semantic text span and style from a recursive math command.
 
@@ -1045,7 +1045,7 @@ Select one semantic text span and style from a recursive math command.
 math_constant_position_px :: proc(constants: fontmodel.Font_Math_Constants, generation: u64, constant: Math_Constant, requested_size: f32) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L146)
 
 Scale one positional 26.6 MATH constant to the requested pixel size.
 
@@ -1057,7 +1057,7 @@ Scale one positional 26.6 MATH constant to the requested pixel size.
 math_constant_raw :: proc(constants: fontmodel.Font_Math_Constants, generation: u64, constant: Math_Constant) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L118)
 
 Return one raw MATH constant from a generation-matched snapshot.
 
@@ -1069,7 +1069,7 @@ Return one raw MATH constant from a generation-matched snapshot.
 math_constants_are_current :: proc(constants: fontmodel.Font_Math_Constants, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L109)
 
 Report whether one immutable constants snapshot matches its requested generation.
 
@@ -1081,7 +1081,7 @@ Report whether one immutable constants snapshot matches its requested generation
 math_constants_reject_stale_or_unavailable_generations :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L128)
 
 Verify stale or unavailable snapshots fail without returning partial values.
 
@@ -1093,7 +1093,7 @@ Verify stale or unavailable snapshots fail without returning partial values.
 math_constants_scale_fake_metrics_exactly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L82)
 
 Verify positional and percentage constants use their distinct scaling rules.
 
@@ -1105,7 +1105,7 @@ Verify positional and percentage constants use their distinct scaling rules.
 math_explicit_glue_mu :: proc(glue: dynviewmodel.Dynview_Math_Glue_Kind) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L488)
 
 Convert one explicit glue kind to math units.
 
@@ -1117,7 +1117,7 @@ Convert one explicit glue kind to math units.
 math_explicit_glue_uses_semantic_width :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L133)
 
 Verify explicit math glue contributes its own fixed mu width between atoms.
 
@@ -1129,7 +1129,7 @@ Verify explicit math glue contributes its own fixed mu width between atoms.
 math_fraction_constant :: proc(input: Math_Fraction_Geometry_Input, constant: Math_Constant) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L49)
 
 Read one required positional MATH constant for fraction geometry.
 
@@ -1141,7 +1141,7 @@ Read one required positional MATH constant for fraction geometry.
 math_fraction_denominator_constants :: proc(style: Math_Style) -> (: Math_Constant, : Math_Constant) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L69)
 
 Select style-specific denominator shift and minimum rule gap constants.
 
@@ -1153,7 +1153,7 @@ Select style-specific denominator shift and minimum rule gap constants.
 math_fraction_geometry :: proc(input: Math_Fraction_Geometry_Input) -> Math_Fraction_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L107)
 
 Resolve axis-aware fraction child baselines and rule dimensions.
 
@@ -1165,7 +1165,7 @@ Resolve axis-aware fraction child baselines and rule dimensions.
 math_fraction_geometry_enforces_display_clearances :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions_test.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions_test.odin#L31)
 
 Verify display fractions center the rule on the axis and enforce both ink gaps.
 
@@ -1177,7 +1177,7 @@ Verify display fractions center the rule on the axis and enforce both ink gaps.
 math_fraction_geometry_rejects_stale_constants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions_test.odin#L97)
 
 Verify stale MATH generations reject complete fraction geometry.
 
@@ -1189,7 +1189,7 @@ Verify stale MATH generations reject complete fraction geometry.
 math_fraction_geometry_uses_nested_style_constants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions_test.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions_test.odin#L69)
 
 Verify nested text-style fractions use non-display shifts and clearances.
 
@@ -1201,7 +1201,7 @@ Verify nested text-style fractions use non-display shifts and clearances.
 math_fraction_numerator_constants :: proc(style: Math_Style) -> (: Math_Constant, : Math_Constant) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L58)
 
 Select style-specific numerator shift and minimum rule gap constants.
 
@@ -1213,7 +1213,7 @@ Select style-specific numerator shift and minimum rule gap constants.
 math_fraction_resolve_constants :: proc(input: Math_Fraction_Geometry_Input) -> Math_Fraction_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L80)
 
 Resolve all style-specific MATH constants required by fraction geometry.
 
@@ -1225,7 +1225,7 @@ Resolve all style-specific MATH constants required by fraction geometry.
 math_fraction_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions_test.odin#L8)
 
 Build deterministic fraction constants whose 26.6 values map directly at 32 px.
 
@@ -1237,7 +1237,7 @@ Build deterministic fraction constants whose 26.6 values map directly at 32 px.
 math_glyph_accent_aligns_narrow_attachment_points :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L94)
 
 Verify a narrow accent aligns font attachment points and preserves ink bounds.
 
@@ -1249,7 +1249,7 @@ Verify a narrow accent aligns font attachment points and preserves ink bounds.
 math_glyph_accent_geometry :: proc(input: Math_Glyph_Accent_Input) -> Math_Glyph_Accent_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L221)
 
 Resolve one glyph accent using MATH height, attachment, and construction data.
 
@@ -1261,7 +1261,7 @@ Resolve one glyph accent using MATH height, attachment, and construction data.
 math_glyph_accent_places_underbrace_below_base :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L163)
 
 Verify an underbrace expands descent while preserving the base ascent.
 
@@ -1273,7 +1273,7 @@ Verify an underbrace expands descent while preserving the base ascent.
 math_glyph_accent_recovers_degenerate_combining_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L118)
 
 Verify zero-width combining metrics still produce finite visible geometry.
 
@@ -1285,7 +1285,7 @@ Verify zero-width combining metrics still produce finite visible geometry.
 math_glyph_accent_selects_wide_flattened_assembly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents_test.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents_test.odin#L141)
 
 Verify wide and high bases select assemblies and the flattened source.
 
@@ -1297,7 +1297,7 @@ Verify wide and high bases select assemblies and the flattened source.
 math_kern_table_for_glyph :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, glyph_id: u32, corner: u8) -> (: fontmodel.Font_Math_Kern_Table, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns.odin#L37)
 
 Find one immutable generation-specific corner table by edge glyph identity.
 
@@ -1309,7 +1309,7 @@ Find one immutable generation-specific corner table by edge glyph identity.
 math_kern_tables_define_absence_and_reject_invalid_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns_test.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns_test.odin#L48)
 
 Verify absent data is zero while stale and malformed records reject.
 
@@ -1321,7 +1321,7 @@ Verify absent data is zero while stale and malformed records reject.
 math_kern_tables_resolve_all_corners_and_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns_test.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns_test.odin#L33)
 
 Verify every corner and both sides of every correction-height boundary.
 
@@ -1333,7 +1333,7 @@ Verify every corner and both sides of every correction-height boundary.
 math_kern_test_table :: proc(corner: u8) -> fontmodel.Font_Math_Kern_Table {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns_test.odin#L8)
 
 Build one fake corner table with exact low, middle, and high ranges.
 
@@ -1345,7 +1345,7 @@ Build one fake corner table with exact low, middle, and high ranges.
 math_kern_value :: proc(table: fontmodel.Font_Math_Kern_Table, generation: u64, correction_height: i32) -> (: i32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns.odin#L10)
 
 Evaluate one immutable MATH corner table at a raw 26.6 correction height.
 
@@ -1357,7 +1357,7 @@ Evaluate one immutable MATH corner table at a raw 26.6 correction height.
 math_kern_value_px :: proc(table: fontmodel.Font_Math_Kern_Table, generation: u64, correction_height: f32, glyph_font_size: f32, base_pixel_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/kerns.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/kerns.odin#L55)
 
 Evaluate and scale one 32-pixel 26.6 kern table at a physical layout height.
 
@@ -1369,7 +1369,7 @@ Evaluate and scale one 32-pixel 26.6 kern table at a physical layout height.
 math_operator_geometry :: proc(input: Math_Operator_Geometry_Input) -> Math_Operator_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L178)
 
 Resolve axis-centered body and semantic limit placement for one operator.
 
@@ -1381,7 +1381,7 @@ Resolve axis-centered body and semantic limit placement for one operator.
 math_operator_glyph_box :: proc(input: Math_Operator_Geometry_Input) -> (: Script_Box_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L87)
 
 Scale selected glyph extents and center their vertical box on the math axis.
 
@@ -1393,7 +1393,7 @@ Scale selected glyph extents and center their vertical box on the math axis.
 math_operator_select_variant :: proc(variants: Math_Glyph_Variants, constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32) -> Math_Operator_Variant {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L51)
 
 Select the smallest vertical variant meeting the font's display threshold.
 
@@ -1405,7 +1405,7 @@ Select the smallest vertical variant meeting the font's display threshold.
 math_operator_stacked_geometry :: proc(input: Math_Operator_Geometry_Input, glyph: Script_Box_Metrics) -> Math_Operator_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L136)
 
 Resolve OpenType MATH stacked-limit positions around one operator body.
 
@@ -1417,9 +1417,21 @@ Resolve OpenType MATH stacked-limit positions around one operator body.
 math_operator_stacked_geometry_uses_math_constants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin#L102)
 
 Verify axis centering, MATH limit constraints, and opposite italic offsets.
+
+<a id="symbol-odin-odin-src-dynview-math-procedure-math-operator-stacked-limits"></a>
+
+### `math_operator_stacked_limits`
+
+```odin
+math_operator_stacked_limits :: proc(input: Math_Operator_Geometry_Input) -> (: Math_Operator_Stacked_Limits, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L111)
+
+Resolve one OpenType MATH stacked-limit measurement set.
 
 <a id="symbol-odin-odin-src-dynview-math-procedure-math-operator-test-constants"></a>
 
@@ -1429,7 +1441,7 @@ Verify axis centering, MATH limit constraints, and opposite italic offsets.
 math_operator_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin#L8)
 
 Build deterministic display-operator constants at the native test size.
 
@@ -1441,7 +1453,7 @@ Build deterministic display-operator constants at the native test size.
 math_operator_variant_rejects_stale_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin#L84)
 
 Verify stale variant generations reject selection atomically.
 
@@ -1453,7 +1465,7 @@ Verify stale variant generations reject selection atomically.
 math_operator_variant_selects_exact_threshold_glyph :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin#L25)
 
 Verify the smallest variant meeting the display threshold is selected exactly.
 
@@ -1465,7 +1477,7 @@ Verify the smallest variant meeting the display threshold is selected exactly.
 math_operator_variant_uses_largest_available_glyph :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators_test.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators_test.odin#L60)
 
 Verify the largest bounded variant is selected when none reaches the threshold.
 
@@ -1477,7 +1489,7 @@ Verify the largest bounded variant is selected when none reaches the threshold.
 math_over_under_geometry :: proc(input: Over_Under_Geometry_Input) -> Stack_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin#L33)
 
 Place an annotation around a base using OpenType stretch-stack constants.
 
@@ -1489,7 +1501,7 @@ Place an annotation around a base using OpenType stretch-stack constants.
 math_over_under_geometry_keeps_base_baseline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks_test.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks_test.odin#L53)
 
 Verify over annotations retain the base baseline and satisfy the MATH gap.
 
@@ -1501,7 +1513,7 @@ Verify over annotations retain the base baseline and satisfy the MATH gap.
 math_program_accent_item_entry :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2419)
 
 Adapt the accent-bar item builder (resolves its own style) to the table.
 
@@ -1513,7 +1525,7 @@ Adapt the accent-bar item builder (resolves its own style) to the table.
 math_program_apply_glyph_accent :: proc(ctx: Math_Program_Item_Context, item: ^dynviewmodel.Dynview_Layout_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2227)
 
 Replace one glyph-accent fallback with sealed MATH construction geometry.
 
@@ -1525,7 +1537,7 @@ Replace one glyph-accent fallback with sealed MATH construction geometry.
 math_program_apply_operator_variant :: proc(ctx: Math_Program_Item_Context, item: ^dynviewmodel.Dynview_Layout_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1202)
 
 Replace synthetic operator dimensions with generation-safe MATH variant geometry.
 
@@ -1537,7 +1549,7 @@ Replace synthetic operator dimensions with generation-safe MATH variant geometry
 math_program_apply_radical_construction :: proc(geometry: Radical_Construction_Geometry, item: ^dynviewmodel.Dynview_Layout_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1908)
 
 Commit one fully resolved radical construction to the destination item.
 
@@ -1549,7 +1561,7 @@ Commit one fully resolved radical construction to the destination item.
 math_program_apply_shaped_text_metrics :: proc(item: ^dynviewmodel.Dynview_Layout_Item, cache: ^dynviewmodel.Dynview_Compile_Cache, run: ^dynviewmodel.Dynview_Shaped_Run, metrics: Shaped_Run_Layout_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L555)
 
 Publish shaped run metrics and edge glyph identities to one text item.
 
@@ -1561,7 +1573,7 @@ Publish shaped run metrics and edge glyph identities to one text item.
 math_program_apply_stretch_delimiters :: proc(ctx: Math_Program_Item_Context, item: ^dynviewmodel.Dynview_Layout_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1644)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1747)
 
 Select both visible delimiters and replace fallback dimensions transactionally.
 
@@ -1573,7 +1585,7 @@ Select both visible delimiters and replace fallback dimensions transactionally.
 math_program_base_accent_attachment :: proc(child: ^dynviewmodel.Dynview_Math_Program) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2093)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2196)
 
 Preserve single-child attachment; use the geometric center for expression boxes.
 
@@ -1585,7 +1597,7 @@ Preserve single-child attachment; use the geometric center for expression boxes.
 math_program_command_leading_space :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program: dynviewmodel.Dynview_Math_Program, command_index: int, font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L527)
 
 Resolve leading semantic spacing for one command at the requested font size.
 
@@ -1597,7 +1609,7 @@ Resolve leading semantic spacing for one command at the requested font size.
 math_program_effective_atom_class :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program: dynviewmodel.Dynview_Math_Program, command_index: int) -> dynviewmodel.Dynview_Math_Atom_Class {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L468)
 
 Resolve one command's atom class after TeX binary-operator cancellation.
 
@@ -1609,7 +1621,7 @@ Resolve one command's atom class after TeX binary-operator cancellation.
 math_program_from_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command) -> (: ^dynviewmodel.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L388)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L399)
 
 Return one precomputed math program slot when the command references a valid id.
 
@@ -1621,7 +1633,7 @@ Return one precomputed math program slot when the command references a valid id.
 math_program_from_id :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program_id: i32) -> (: ^dynviewmodel.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L417)
 
 Return one precomputed child math program slot from a math-command reference.
 
@@ -1633,7 +1645,7 @@ Return one precomputed child math program slot from a math-command reference.
 math_program_is_measurable :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, program: ^dynviewmodel.Dynview_Math_Program) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2374)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2486)
 
 Measure one flat child-command math program and cache its deterministic outer metrics.
 
@@ -1645,7 +1657,7 @@ Measure one flat child-command math program and cache its deterministic outer me
 math_program_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2452)
 
 Build one layout item for a math-program command using the matching builder.
 
@@ -1657,7 +1669,7 @@ Build one layout item for a math-program command using the matching builder.
 math_program_large_op_item :: proc(ctx: Math_Program_Item_Context, limit_scale: f32) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1058)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1102)
 
 Build one layout-like item for a display-style large operator with stacked limits.
 
@@ -1669,7 +1681,7 @@ Build one layout-like item for a display-style large operator with stacked limit
 math_program_large_op_item_entry :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2426)
 
 Adapt the large-op item builder (returns no bool) to the table shape.
 
@@ -1681,7 +1693,7 @@ Adapt the large-op item builder (returns no bool) to the table shape.
 math_program_metrics_apply :: proc(program: ^dynviewmodel.Dynview_Math_Program, metrics: Math_Program_Metrics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2523)
 
 Publish one complete aggregate measurement to its math program.
 
@@ -1693,7 +1705,7 @@ Publish one complete aggregate measurement to its math program.
 math_program_metrics_include :: proc(metrics: ^Math_Program_Metrics, item: dynviewmodel.Dynview_Layout_Item, leading_space: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2497)
 
 Accumulate one child item's outer metrics in command order.
 
@@ -1705,7 +1717,7 @@ Accumulate one child item's outer metrics in command order.
 math_program_neighbor_atom_index :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program: dynviewmodel.Dynview_Math_Program, command_index, direction: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L424)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L435)
 
 Return the next non-glue command index in one direction, or -1 at the edge.
 
@@ -1717,7 +1729,7 @@ Return the next non-glue command index in one direction, or -1 at the edge.
 math_program_publish_glyph_accent :: proc(item: ^dynviewmodel.Dynview_Layout_Item, geometry: Math_Glyph_Accent_Geometry, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2207)
 
 Publish resolved glyph-accent construction geometry to one layout item.
 
@@ -1729,7 +1741,7 @@ Publish resolved glyph-accent construction geometry to one layout item.
 math_program_radical_construction :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, font_size: f32, command_index: int, math_style: Math_Style) -> Radical_Construction_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1862)
 
 Resolve one radical construction without mutating the destination item.
 
@@ -1741,7 +1753,7 @@ Resolve one radical construction without mutating the destination item.
 math_program_recursive_accent_item :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command, font_size: f32, math_style: Math_Style) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2258)
 
 Build one layout-like item for a recursive accent wrapper around a child math program.
 
@@ -1753,7 +1765,7 @@ Build one layout-like item for a recursive accent wrapper around a child math pr
 math_program_recursive_fraction_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1327)
 
 Build one layout-like item for a recursive fraction with centered numerator and denominator.
 
@@ -1765,7 +1777,7 @@ Build one layout-like item for a recursive fraction with centered numerator and 
 math_program_recursive_matrix_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2049)
 
 Build one layout-like item for a recursive matrix with row-major child cells.
 
@@ -1777,7 +1789,7 @@ Build one layout-like item for a recursive matrix with row-major child cells.
 math_program_recursive_over_under_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1443)
 
 Build one over- or under-annotation with an unscaled base and script annotation.
 
@@ -1789,7 +1801,7 @@ Build one over- or under-annotation with an unscaled base and script annotation.
 math_program_recursive_radical_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2263)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2371)
 
 Build one layout-like item for a recursive radical wrapper around a child math program.
 
@@ -1801,7 +1813,7 @@ Build one layout-like item for a recursive radical wrapper around a child math p
 math_program_recursive_script_item :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command, font_size: f32, math_style: Math_Style) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L900)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L925)
 
 Build one layout-like item for a recursive script wrapper around a child math program.
 
@@ -1813,7 +1825,7 @@ Build one layout-like item for a recursive script wrapper around a child math pr
 math_program_recursive_stack_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1393)
 
 Build one ruleless two-part stack from font-driven MATH constants.
 
@@ -1825,7 +1837,7 @@ Build one ruleless two-part stack from font-driven MATH constants.
 math_program_recursive_stretch_delimiter_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1538)
 
 Build one layout-like item for a recursive stretch-delimiter wrapper.
 
@@ -1837,7 +1849,7 @@ Build one layout-like item for a recursive stretch-delimiter wrapper.
 math_program_recursive_style_override_item :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L266)
 
 Measure one child program under an explicit scoped math style.
 
@@ -1849,7 +1861,7 @@ Measure one child program under an explicit scoped math style.
 math_program_script_item_entry :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2412)
 
 Adapt the script-attach item builder (resolves its own style) to the table.
 
@@ -1861,7 +1873,7 @@ Adapt the script-attach item builder (resolves its own style) to the table.
 math_program_text_item :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, font_size: f32) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L566)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L577)
 
 Build one layout-like item for a text or math-glyph child command inside a math block.
 
@@ -1873,7 +1885,7 @@ Build one layout-like item for a text or math-glyph child command inside a math 
 math_program_text_item_entry :: proc(ctx: Math_Program_Item_Context) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2405)
 
 Adapt the text-run item builder (no style-independent result) to the table.
 
@@ -1885,7 +1897,7 @@ Adapt the text-run item builder (no style-independent result) to the table.
 math_script_constant :: proc(input: Math_Script_Geometry_Input, constant: Math_Constant) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L89)
 
 Read one required positional MATH constant for a script geometry input.
 
@@ -1897,7 +1909,7 @@ Read one required positional MATH constant for a script geometry input.
 math_script_geometry :: proc(input: Math_Script_Geometry_Input) -> Math_Script_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L188)
 
 Resolve MATH-constrained script positions and complete outer dimensions.
 
@@ -1909,7 +1921,7 @@ Resolve MATH-constrained script positions and complete outer dimensions.
 math_script_geometry_attaches_at_base_advance :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L111)
 
 Verify visual overhang changes outer width without moving the attachment advance.
 
@@ -1921,7 +1933,7 @@ Verify visual overhang changes outer width without moving the attachment advance
 math_script_geometry_enforces_combined_clearance :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L183)
 
 Verify combined scripts satisfy minimum gap and preferred superscript bottom.
 
@@ -1933,7 +1945,7 @@ Verify combined scripts satisfy minimum gap and preferred superscript bottom.
 math_script_geometry_rejects_stale_constants :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L219)
 
 Verify stale constants reject geometry instead of mixing generations.
 
@@ -1945,7 +1957,7 @@ Verify stale constants reject geometry instead of mixing generations.
 math_script_geometry_resolves_cramped_and_subscript_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L137)
 
 Verify cramped superscripts and subscript ink/drop constraints use MATH values.
 
@@ -1957,7 +1969,7 @@ Verify cramped superscripts and subscript ink/drop constraints use MATH values.
 math_script_geometry_resolves_superscript_bounds :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L83)
 
 Verify single superscripts honor ink/drop bounds and asymmetric italic correction.
 
@@ -1969,7 +1981,7 @@ Verify single superscripts honor ink/drop bounds and asymmetric italic correctio
 math_script_kern_adjustments :: proc(input: Math_Script_Geometry_Input, superscript_raise, subscript_drop: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L61)
 
 Resolve OpenType's minimum of two physical-height sums for both scripts.
 
@@ -1981,7 +1993,7 @@ Resolve OpenType's minimum of two physical-height sums for both scripts.
 math_script_kern_sum :: proc(input: Math_Script_Geometry_Input, base_table, script_table: fontmodel.Font_Math_Kern_Table, base_height, script_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L47)
 
 Sum one base/script corner pair at their independent glyph scales.
 
@@ -1993,7 +2005,7 @@ Sum one base/script corner pair at their independent glyph scales.
 math_script_kerns_choose_minimum_scaled_height_sum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L53)
 
 Verify both physical heights and independent base/script scales compose exactly.
 
@@ -2005,7 +2017,7 @@ Verify both physical heights and independent base/script scales compose exactly.
 math_script_resolved_geometry :: proc(input: Math_Script_Geometry_Input, sup_raise, sub_drop, space_after: f32) -> Math_Script_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L151)
 
 Assemble final script positions and outer bounds from resolved shifts.
 
@@ -2017,7 +2029,7 @@ Assemble final script positions and outer bounds from resolved shifts.
 math_script_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L8)
 
 Build deterministic script constants whose 26.6 values map directly at 32 px.
 
@@ -2029,7 +2041,7 @@ Build deterministic script constants whose 26.6 values map directly at 32 px.
 math_script_test_kern_table :: proc(corner: u8, maximum, low, high: i32) -> fontmodel.Font_Math_Kern_Table {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts_test.odin#L29)
 
 Build one two-range table in the test generation.
 
@@ -2041,7 +2053,7 @@ Build one two-range table in the test generation.
 math_shaping_expect_cached_run :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L296)
 
 Verify cached NewCM metrics replace synthetic math-glyph measurements.
 
@@ -2053,7 +2065,7 @@ Verify cached NewCM metrics replace synthetic math-glyph measurements.
 math_shaping_expect_operator_variants :: proc(t: ^testing.T, cache: ^dynviewmodel.Dynview_Compile_Cache) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L319)
 
 Verify one fake display operator's published variant identity and contents.
 
@@ -2065,7 +2077,7 @@ Verify one fake display operator's published variant identity and contents.
 math_shaping_expect_recursive_accents :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L399)
 
 Verify bar and glyph accents inherit published MATH geometry.
 
@@ -2077,7 +2089,7 @@ Verify bar and glyph accents inherit published MATH geometry.
 math_shaping_expect_recursive_geometry :: proc(t: ^testing.T, runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L450)
 
 Verify sealed recursive radical, fraction, and script geometry.
 
@@ -2089,7 +2101,7 @@ Verify sealed recursive radical, fraction, and script geometry.
 math_shaping_fixture_item :: proc(runtime: ^dynviewmodel.Dynview_System, command_index: int) -> (: dynviewmodel.Dynview_Layout_Item, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L436)
 
 Build one fixture command item with the default math style.
 
@@ -2101,7 +2113,7 @@ Build one fixture command item with the default math style.
 math_shaping_populate_intrinsic_fixture :: proc(runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L331)
 
 Install the two-command fixture for intrinsic metric tests.
 
@@ -2113,7 +2125,7 @@ Install the two-command fixture for intrinsic metric tests.
 math_shaping_service_ready :: proc(service: Math_Shaping_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L275)
 
 Report whether one borrowed shaping service can process a complete rebuild.
 
@@ -2125,7 +2137,7 @@ Report whether one borrowed shaping service can process a complete rebuild.
 math_shaping_test_assembly :: proc(user_data: rawptr, request: Math_Glyph_Assembly_Request) -> Math_Glyph_Assembly_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L111)
 
 Return one deterministic bounded three-part vertical assembly.
 
@@ -2137,7 +2149,7 @@ Return one deterministic bounded three-part vertical assembly.
 math_shaping_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L183)
 
 Build deterministic OpenType MATH constants for shaping tests.
 
@@ -2149,7 +2161,7 @@ Build deterministic OpenType MATH constants for shaping tests.
 math_shaping_test_kern_table :: proc(user_data: rawptr, request: Math_Glyph_Kern_Table_Request) -> Math_Glyph_Kern_Table_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L163)
 
 Return one deterministic constant kern range for every glyph corner.
 
@@ -2161,7 +2173,7 @@ Return one deterministic constant kern range for every glyph corner.
 math_shaping_test_metrics :: proc(user_data: rawptr, request: Math_Glyph_Metrics_Request) -> Math_Glyph_Metrics_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L53)
 
 Return deterministic 26.6 extents and MATH attachment values.
 
@@ -2173,7 +2185,7 @@ Return deterministic 26.6 extents and MATH attachment values.
 math_shaping_test_populate_recursive_fixture :: proc(runtime: ^dynviewmodel.Dynview_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L188)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L231)
 
 Populate the nested script, fraction, and radical measurement fixture.
 
@@ -2185,7 +2197,7 @@ Populate the nested script, fraction, and radical measurement fixture.
 math_shaping_test_service :: proc(projection_workspace: []u8, glyph_workspace: []fontmodel.Shaped_Glyph) -> Math_Shaping_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L209)
 
 Build one fake shaping service over caller-owned temporary workspaces.
 
@@ -2197,7 +2209,7 @@ Build one fake shaping service over caller-owned temporary workspaces.
 math_shaping_test_shape :: proc(user_data: rawptr, request: Math_Shape_Request) -> Math_Shape_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L13)
 
 Shape deterministic fake glyphs with one whole-run missing-glyph sentinel.
 
@@ -2209,7 +2221,7 @@ Shape deterministic fake glyphs with one whole-run missing-glyph sentinel.
 math_shaping_test_variants :: proc(user_data: rawptr, request: Math_Glyph_Variants_Request) -> Math_Glyph_Variants_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache_test.odin#L73)
 
 Return deterministic bounded variants for one fake display operator.
 
@@ -2221,7 +2233,7 @@ Return deterministic bounded variants for one fake display operator.
 math_stack_geometry :: proc(input: Stack_Geometry_Input) -> Stack_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin#L79)
 
 Resolve font-driven positions for one ruleless two-part stack.
 
@@ -2233,7 +2245,7 @@ Resolve font-driven positions for one ruleless two-part stack.
 math_stack_geometry_enforces_display_gap :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks_test.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks_test.odin#L22)
 
 Verify ruleless stacks center both children and enforce the MATH minimum gap.
 
@@ -2245,7 +2257,7 @@ Verify ruleless stacks center both children and enforce the MATH minimum gap.
 math_stack_test_constants :: proc() -> fontmodel.Font_Math_Constants {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks_test.odin#L8)
 
 Build deterministic stack constants whose 26.6 values map directly at 32 px.
 
@@ -2257,7 +2269,7 @@ Build deterministic stack constants whose 26.6 values map directly at 32 px.
 math_stretch_base_glyph :: proc(service: Math_Shaping_Service, text: string, flattened_accent: bool = false) -> (: u32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L462)
 
 Resolve one semantic delimiter text to its single base glyph.
 
@@ -2269,7 +2281,7 @@ Resolve one semantic delimiter text to its single base glyph.
 math_stretch_centers_delimiter_sides_independently :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L193)
 
 Verify each visible delimiter seals its own extent-derived vertical center.
 
@@ -2281,7 +2293,7 @@ Verify each visible delimiter seals its own extent-derived vertical center.
 math_stretch_constructs_minimal_symmetric_assembly :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L75)
 
 Verify extenders repeat symmetrically and connector growth is distributed.
 
@@ -2293,7 +2305,7 @@ Verify extenders repeat symmetrically and connector growth is distributed.
 math_stretch_expand_recipe :: proc(assembly: fontmodel.Font_Math_Glyph_Assembly, repetitions: int) -> (: Stretch_Recipe, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L35)
 
 Expand one recipe with the same repetition count for every extender.
 
@@ -2305,7 +2317,7 @@ Expand one recipe with the same repetition count for every extender.
 math_stretch_horizontal_bounds :: proc(construction: fontmodel.Font_Math_Stretch_Construction, scale: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1572)
 
 Return the horizontal ink bounds shared by every selected construction part.
 
@@ -2317,7 +2329,7 @@ Return the horizontal ink bounds shared by every selected construction part.
 math_stretch_ink_bounds_follow_bottom_up_part_offsets :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L163)
 
 Verify cumulative assembly advances position later parts toward the ink top.
 
@@ -2329,7 +2341,7 @@ Verify cumulative assembly advances position later parts toward the ink top.
 math_stretch_ink_vertical_bounds :: proc(construction: fontmodel.Font_Math_Stretch_Construction, scale: f32) -> Math_Stretch_Vertical_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1591)
 
 Return bottom-to-top construction ink bounds relative to its first origin.
 
@@ -2341,7 +2353,7 @@ Return bottom-to-top construction ink bounds relative to its first origin.
 math_stretch_max_overlaps :: proc(recipe: Stretch_Recipe, overlaps: []f32) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L62)
 
 Return maximum connector overlaps and the recipe's smallest advance.
 
@@ -2353,7 +2365,7 @@ Return maximum connector overlaps and the recipe's smallest advance.
 math_stretch_position_recipe :: proc(recipe: Stretch_Recipe, overlaps: []f32, assembly: fontmodel.Font_Math_Glyph_Assembly) -> Math_Stretch_Construction {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L112)
 
 Build one positioned bottom-up construction from a validated recipe.
 
@@ -2365,7 +2377,7 @@ Build one positioned bottom-up construction from a validated recipe.
 math_stretch_preserves_invisible_delimiter :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L100)
 
 Verify invisible delimiter sides need no font record and remain zero width.
 
@@ -2377,7 +2389,7 @@ Verify invisible delimiter sides need no font record and remain zero width.
 math_stretch_ready_variant :: proc(variants: fontmodel.Font_Math_Glyph_Variants, target_advance: i32) -> (: fontmodel.Font_Math_Glyph_Variant, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L14)
 
 Return the smallest ready-made variant meeting the requested raw advance.
 
@@ -2389,7 +2401,7 @@ Return the smallest ready-made variant meeting the requested raw advance.
 math_stretch_rejects_partial_delimiter_selection :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L140)
 
 Verify a stale second side rejects without returning a partial construction.
 
@@ -2401,7 +2413,7 @@ Verify a stale second side rejects without returning a partial construction.
 math_stretch_rejects_stale_and_over_capacity_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L91)
 
 Verify stale and over-capacity constructions fail transactionally.
 
@@ -2413,7 +2425,7 @@ Verify stale and over-capacity constructions fail transactionally.
 math_stretch_relax_overlaps :: proc(overlaps: []f32, min_overlap: f32, extra: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L85)
 
 Relax all connector overlaps equally without crossing the font minimum.
 
@@ -2425,7 +2437,7 @@ Relax all connector overlaps equally without crossing the font minimum.
 math_stretch_select :: proc(variants: fontmodel.Font_Math_Glyph_Variants, assembly: fontmodel.Font_Math_Glyph_Assembly, generation: u64, target_advance: i32) -> Math_Stretch_Construction {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L175)
 
 Select a ready-made variant or construct the smallest symmetric assembly.
 
@@ -2437,7 +2449,7 @@ Select a ready-made variant or construct the smallest symmetric assembly.
 math_stretch_select_assembly :: proc(assembly: fontmodel.Font_Math_Glyph_Assembly, generation: u64, target_advance: i32) -> Math_Stretch_Construction {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies.odin#L141)
 
 Construct the smallest symmetric assembly that can reach the target advance.
 
@@ -2449,7 +2461,7 @@ Construct the smallest symmetric assembly that can reach the target advance.
 math_stretch_select_delimiters :: proc(sources: [2]fontmodel.Font_Math_Stretch_Source, cmd: dynviewmodel.Dynview_Command, generation: u64, scale: f32, target: i32) -> Stretch_Delimiter_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1619)
 
 Select every visible side without publishing a partial two-sided result.
 
@@ -2461,7 +2473,7 @@ Select every visible side without publishing a partial two-sided result.
 math_stretch_selects_smallest_ready_variant :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L65)
 
 Verify ready-made variants win when the smallest adequate glyph exists.
 
@@ -2473,7 +2485,7 @@ Verify ready-made variants win when the smallest adequate glyph exists.
 math_stretch_test_records :: proc() -> (: fontmodel.Font_Math_Glyph_Variants, : fontmodel.Font_Math_Glyph_Assembly) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L10)
 
 Build one deterministic variant and symmetric three-part assembly fixture.
 
@@ -2485,7 +2497,7 @@ Build one deterministic variant and symmetric three-part assembly fixture.
 math_style_next_level :: proc(level: Math_Style_Level) -> Math_Style_Level {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L28)
 
 Return the next smaller recursive level, saturating at script-script.
 
@@ -2497,7 +2509,7 @@ Return the next smaller recursive level, saturating at script-script.
 math_style_next_level_saturates :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L10)
 
 Verify every recursive level advances once and saturates at script-script.
 
@@ -2509,7 +2521,7 @@ Verify every recursive level advances once and saturates at script-script.
 math_style_scale :: proc(constants: fontmodel.Font_Math_Constants, generation: u64, style: Math_Style) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L160)
 
 Resolve font-provided scaling for one recursive math style level.
 
@@ -2521,7 +2533,7 @@ Resolve font-provided scaling for one recursive math style level.
 math_style_script_level :: proc(level: Math_Style_Level) -> Math_Style_Level {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L43)
 
 Return the TeX size level used by a superscript or subscript child.
 
@@ -2533,7 +2545,7 @@ Return the TeX size level used by a superscript or subscript child.
 math_subscript_drop :: proc(input: Math_Script_Geometry_Input) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L117)
 
 Resolve the preferred subscript baseline drop from all required bounds.
 
@@ -2545,7 +2557,7 @@ Resolve the preferred subscript baseline drop from all required bounds.
 math_superscript_raise :: proc(input: Math_Script_Geometry_Input) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L98)
 
 Resolve the preferred superscript baseline raise from all required bounds.
 
@@ -2557,7 +2569,7 @@ Resolve the preferred superscript baseline raise from all required bounds.
 math_table_boundaries_resolve_typed_lengths_and_rules :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L10)
 
 Verify table lengths and rule records resolve once into boundary spans.
 
@@ -2569,7 +2581,7 @@ Verify table lengths and rule records resolve once into boundary spans.
 math_table_column_boundary_width :: proc(descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor, boundary: int, font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L182)
 
 Resolve one complete column-boundary span including rules.
 
@@ -2581,7 +2593,7 @@ Resolve one complete column-boundary span including rules.
 math_table_default_row_gap :: proc(spacing: dynviewmodel.Dynview_Math_Table_Row_Spacing, font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L118)
 
 Return the environment-selected default gap between table rows.
 
@@ -2593,7 +2605,7 @@ Return the environment-selected default gap between table rows.
 math_table_length_px :: proc(length: dynviewmodel.Dynview_Math_Length, font_size, default_value: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L153)
 
 Resolve one typed table length against the active math font size.
 
@@ -2605,7 +2617,7 @@ Resolve one typed table length against the active math font size.
 math_table_row_boundary_height :: proc(descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor, boundary: int, font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L207)
 
 Resolve one row-boundary span including row additions and rules.
 
@@ -2617,7 +2629,7 @@ Resolve one row-boundary span including row additions and rules.
 math_table_row_rule_offset :: proc(descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor, boundary: int, font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L230)
 
 Return the signed row adjustment preceding rule ink at one boundary.
 
@@ -2629,7 +2641,7 @@ Return the signed row adjustment preceding rule ink at one boundary.
 math_table_row_strut :: proc(spacing: dynviewmodel.Dynview_Math_Table_Row_Spacing, font_size: f32) -> (ascent, descent: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L135)
 
 Return minimum ascent and descent for one table row strut policy.
 
@@ -2641,7 +2653,7 @@ Return minimum ascent and descent for one table row strut policy.
 math_table_rule_separation :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L177)
 
 Return the separation between paired table boundary rules.
 
@@ -2653,7 +2665,7 @@ Return the separation between paired table boundary rules.
 math_table_rule_thickness :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L172)
 
 Return the stroke thickness used by table boundary rules.
 
@@ -2665,7 +2677,7 @@ Return the stroke thickness used by table boundary rules.
 math_target_font_size :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, font_size: f32, parent, target: Math_Style) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L320)
 
 Resolve an explicit target math style and font size from a parent style.
 
@@ -2677,7 +2689,7 @@ Resolve an explicit target math style and font size from a parent style.
 math_text_match_scale :: proc(constants: fontmodel.Font_Math_Constants, generation: u64) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/constants.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/constants.odin#L134)
 
 Return the optical scale matching the math face's lowercase height to the text face.
 
@@ -2693,7 +2705,7 @@ Returns:
 math_text_match_scale_requires_current_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles_test.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles_test.odin#L110)
 
 Verify the text match scale is generation-gated and falls back to identity.
 
@@ -2705,7 +2717,7 @@ Verify the text match scale is generation-gated and falls back to identity.
 matrix_aggregate_dims :: proc(dims: ^Matrix_Cell_Dims, descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor, font_size: f32, base_advance: f32) -> (draw_width, total_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1876)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1979)
 
 Aggregate matrix draw width and total height from per-column/row cell metrics.
 
@@ -2717,7 +2729,7 @@ Aggregate matrix draw width and total height from per-column/row cell metrics.
 matrix_aligned_cell_x :: proc(col_x, column_width, cell_width: f32, alignment: Dynview_Matrix_Column_Alignment) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L258)
 
 Resolve one cell x-position within a matrix column using l/c/r alignment rules.
 
@@ -2729,7 +2741,7 @@ Resolve one cell x-position within a matrix column using l/c/r alignment rules.
 matrix_cell_measure_context :: proc(ctx: Math_Program_Item_Context, descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor) -> Math_Measure_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L336)
 
 Build the recursive measurement context selected by one table descriptor.
 
@@ -2741,7 +2753,7 @@ Build the recursive measurement context selected by one table descriptor.
 matrix_column_gap :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L108)
 
 Return horizontal gap used between matrix columns.
 
@@ -2753,7 +2765,7 @@ Return horizontal gap used between matrix columns.
 matrix_descriptor_from_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command) -> (: ^dynviewmodel.Dynview_Math_Table_Descriptor, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L243)
 
 Resolve one matrix command's bounded native table descriptor.
 
@@ -2765,7 +2777,7 @@ Resolve one matrix command's bounded native table descriptor.
 matrix_item :: proc(cmd: dynviewmodel.Dynview_Command, metrics: Matrix_Item_Metrics) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1901)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2004)
 
 Build one layout-like item for a recursive matrix with row-major child cells.
 
@@ -2777,7 +2789,7 @@ Build one layout-like item for a recursive matrix with row-major child cells.
 matrix_program_from_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command) -> (: Matrix_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1925)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2028)
 
 Resolve a matrix child program with a matching descriptor cell count.
 
@@ -2789,7 +2801,7 @@ Resolve a matrix child program with a matching descriptor cell count.
 matrix_row_gap :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L113)
 
 Return vertical gap used between matrix rows.
 
@@ -2798,10 +2810,10 @@ Return vertical gap used between matrix rows.
 ### `measure_math_program`
 
 ```odin
-measure_math_program :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, program: ^dynviewmodel.Dynview_Math_Program, font_size: f32, math_style: Math_Style = {.Display, false}) -> bool {...}
+measure_math_program :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, program: ^dynviewmodel.Dynview_Math_Program, font_size: f32, math_style: Math_Style = {level = .Display, cramped = false}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2428)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2540)
 
 Measure one flat child-command math program and cache its deterministic outer metrics.
 
@@ -2813,7 +2825,7 @@ Measure one flat child-command math program and cache its deterministic outer me
 measure_matrix_cells :: proc(ctx: Math_Measure_Context, cell_program: ^dynviewmodel.Dynview_Math_Program, descriptor: ^dynviewmodel.Dynview_Math_Table_Descriptor, dims: ^Matrix_Cell_Dims) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1838)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1941)
 
 Measure every matrix cell, accumulating column widths and row extents.
 
@@ -2825,7 +2837,7 @@ Measure every matrix cell, accumulating column widths and row extents.
 measure_shaped_glyph_include :: proc(accumulator: ^Shaped_Measure_Accumulator, service: Math_Shaping_Service, glyph: fontmodel.Shaped_Glyph, glyph_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L710)
 
 Query and accumulate one positioned glyph's intrinsic and MATH metrics.
 
@@ -2837,7 +2849,7 @@ Query and accumulate one positioned glyph's intrinsic and MATH metrics.
 measure_shaped_glyphs :: proc(service: Math_Shaping_Service, glyphs: []fontmodel.Shaped_Glyph) -> (: dynviewmodel.Dynview_Shaped_Run, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L684)
 
 Aggregate one shaped run's advance, ink bounds, and approved MATH values.
 
@@ -2849,7 +2861,7 @@ Aggregate one shaped run's advance, ink bounds, and approved MATH values.
 radical_construction_geometry :: proc(input: Radical_Construction_Input) -> Radical_Construction_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1832)
 
 Assemble validated radical measurements into immutable construction geometry.
 
@@ -2861,7 +2873,7 @@ Assemble validated radical measurements into immutable construction geometry.
 radical_degree_dimensions :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program_id: i32) -> Radical_Degree_Dimensions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1814)
 
 Resolve optional radical-degree dimensions from the measured child program.
 
@@ -2873,7 +2885,7 @@ Resolve optional radical-degree dimensions from the measured child program.
 radical_geometry :: proc(ctx: Radical_Geometry_Context) -> Radical_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2337)
 
 Calculate radical bar, root hook, and optional index geometry around a child.
 
@@ -2885,7 +2897,7 @@ Calculate radical bar, root hook, and optional index geometry around a child.
 radical_index_metrics :: proc(ctx: Radical_Geometry_Context, scale: f32) -> Script_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2308)
 
 Measure the flat or recursive index attached to one radical.
 
@@ -2897,7 +2909,7 @@ Measure the flat or recursive index attached to one radical.
 radical_item :: proc(cmd: dynviewmodel.Dynview_Command, geometry: Radical_Geometry, script_scale: f32) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L2175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L2278)
 
 Build one layout-like item for a recursive radical wrapper around a child math program.
 
@@ -2909,7 +2921,7 @@ Build one layout-like item for a recursive radical wrapper around a child math p
 radical_lead_width :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L58)
 
 Return reserved leading width for one rendered square-root marker.
 
@@ -2921,7 +2933,7 @@ Return reserved leading width for one rendered square-root marker.
 radical_math_metrics :: proc(constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, style: Math_Style) -> Radical_Math_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1681)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1784)
 
 Resolve all six MATH constants controlling radical and degree placement.
 
@@ -2933,7 +2945,7 @@ Resolve all six MATH constants controlling radical and degree placement.
 radical_math_metrics_preserve_degree_constant_units :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L226)
 
 Verify degree raise remains a percentage while radical kerns scale as positions.
 
@@ -2945,7 +2957,7 @@ Verify degree raise remains a percentage while radical kerns scale as positions.
 radical_root_low_offset :: proc(font_size, content_descent: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L70)
 
 Return baseline-to-hook-low offset for one radical sign, scaled by content depth.
 
@@ -2957,7 +2969,7 @@ Return baseline-to-hook-low offset for one radical sign, scaled by content depth
 radical_side_paddings :: proc(font_size, base_advance: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L63)
 
 Return asymmetric horizontal side padding for radical items.
 
@@ -2969,7 +2981,7 @@ Return asymmetric horizontal side padding for radical items.
 rebuild_shaped_math_cache :: proc(runtime: ^dynviewmodel.Dynview_System, arena: ^storage.Arena_Owner, service: Math_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L236)
 
 Build and atomically seal proportional records for supported math text sites.
 
@@ -2981,7 +2993,7 @@ Build and atomically seal proportional records for supported math text sites.
 recursive_script_metrics :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program_id: i32, fallback: Script_Metrics) -> Script_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L673)
 
 Replace fallback script metrics with one measured recursive program.
 
@@ -2993,7 +3005,7 @@ Replace fallback script metrics with one measured recursive program.
 script_attach_children :: proc(ctx: Script_Attach_Context, scale: f32) -> Script_Attach_Children {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L806)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L817)
 
 Measure flat or recursive superscript and subscript children.
 
@@ -3005,7 +3017,7 @@ Measure flat or recursive superscript and subscript children.
 script_attach_draw_width :: proc(child: ^dynviewmodel.Dynview_Math_Program, cmd: dynviewmodel.Dynview_Command, font_size: f32, sup: Script_Metrics, sub: Script_Metrics) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L646)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L657)
 
 Extend a measured child width by any visible attached scripts.
 
@@ -3017,7 +3029,7 @@ Extend a measured child width by any visible attached scripts.
 script_attach_fallback_geometry :: proc(ctx: Script_Attach_Context, offsets: Script_Draw_Offsets) -> Math_Script_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L791)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L802)
 
 Build stored positions for the explicit heuristic fallback path.
 
@@ -3029,7 +3041,7 @@ Build stored positions for the explicit heuristic fallback path.
 script_attach_fallback_metrics :: proc(ctx: Script_Attach_Context, children: Script_Attach_Children, scale: f32) -> Script_Attach_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L854)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L879)
 
 Build script metrics through the explicit heuristic fallback path.
 
@@ -3041,7 +3053,7 @@ Build script metrics through the explicit heuristic fallback path.
 script_attach_first_glyph :: proc(ctx: Script_Attach_Context, children: Script_Attach_Children, superscript: bool) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L754)
 
 Resolve one recursive or directly shaped script's first edge glyph.
 
@@ -3053,7 +3065,7 @@ Resolve one recursive or directly shaped script's first edge glyph.
 script_attach_item :: proc(cmd: dynviewmodel.Dynview_Command, metrics: Script_Attach_Metrics) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L615)
 
 Build one layout-like item for a recursive script wrapper around a child math program.
 
@@ -3065,7 +3077,7 @@ Build one layout-like item for a recursive script wrapper around a child math pr
 script_attach_kerns :: proc(ctx: Script_Attach_Context, children: Script_Attach_Children) -> Script_Attach_Kerns {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L697)
 
 Resolve the four edge-glyph kern tables used by script attachment.
 
@@ -3077,7 +3089,7 @@ Resolve the four edge-glyph kern tables used by script attachment.
 script_attach_math_geometry :: proc(ctx: Script_Attach_Context, children: Script_Attach_Children) -> Math_Script_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L716)
 
 Resolve exact MATH script geometry from measured base and child boxes.
 
@@ -3089,7 +3101,7 @@ Resolve exact MATH script geometry from measured base and child boxes.
 script_attach_metrics :: proc(ctx: Script_Attach_Context) -> Script_Attach_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L911)
 
 Calculate script placement dimensions around an already measured child program.
 
@@ -3101,7 +3113,7 @@ Calculate script placement dimensions around an already measured child program.
 script_attach_preserve_glyphs :: proc(metrics: ^Script_Attach_Metrics, ctx: Script_Attach_Context, children: Script_Attach_Children) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L789)
 
 Copy recursive or shaped edge glyph identities into one script result.
 
@@ -3113,7 +3125,7 @@ Copy recursive or shaped edge glyph identities into one script result.
 script_attach_valid_metrics :: proc(ctx: Script_Attach_Context, children: Script_Attach_Children, geometry: Math_Script_Geometry, scale: f32) -> Script_Attach_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L834)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L859)
 
 Build script metrics from valid OpenType MATH geometry.
 
@@ -3125,7 +3137,7 @@ Build script metrics from valid OpenType MATH geometry.
 script_draw_offsets :: proc(font_size, script_scale, sup_raise, sub_drop: f32) -> Script_Draw_Offsets {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L21)
 
 Resolve script draw offsets using one shared model for layout and rendering.
 
@@ -3137,7 +3149,7 @@ Resolve script draw offsets using one shared model for layout and rendering.
 script_metrics :: proc(ctx: Script_Metrics_Context) -> Script_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L355)
 
 Measure script text and its scaled typography for a recursive math item.
 
@@ -3149,7 +3161,7 @@ Measure script text and its scaled typography for a recursive math item.
 script_site_first_glyph :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, command: dynviewmodel.Dynview_Command, site: dynviewmodel.Dynview_Shaped_Site) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L775)
 
 Return the first sealed glyph identity for one shaped command site.
 
@@ -3161,7 +3173,7 @@ Return the first sealed glyph identity for one shaped command site.
 script_visual_padding :: proc(script_font_size: f32) -> (: f32, : f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L38)
 
 Return conservative script padding to avoid rasterized edge truncation.
 
@@ -3173,7 +3185,7 @@ Return conservative script padding to avoid rasterized edge truncation.
 secondary_math_program_from_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command) -> (: ^dynviewmodel.Dynview_Math_Program, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L547)
 
 Return one secondary child math program from a command reference.
 
@@ -3185,7 +3197,7 @@ Return one secondary child math program from a command reference.
 shape_all_math_command_sites :: proc(builder: ^Dynview_Shaped_Builder, runtime: ^dynviewmodel.Dynview_System, service: Math_Shaping_Service) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L210)
 
 Shape every supported site for all compiled math commands.
 
@@ -3197,7 +3209,7 @@ Shape every supported site for all compiled math commands.
 shape_math_command_site :: proc(ctx: Shape_Command_Site_Context, site: dynviewmodel.Dynview_Shaped_Site) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L617)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L624)
 
 Shape one eligible command site, retaining baseline fallback on native rejection.
 
@@ -3209,7 +3221,7 @@ Shape one eligible command site, retaining baseline fallback on native rejection
 shape_valid_math_command_site :: proc(ctx: Shape_Command_Site_Context, site: dynviewmodel.Dynview_Shaped_Site, command_site: Math_Command_Site, text: string) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L347)
 
 Shape, measure, and append one already validated semantic text site.
 
@@ -3221,7 +3233,7 @@ Shape, measure, and append one already validated semantic text site.
 shaped_builder_append :: proc(builder: ^Dynview_Shaped_Builder, append: Dynview_Shaped_Append) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L88)
 
 Append one complete shaped run without publishing a partial span.
 
@@ -3233,7 +3245,7 @@ Append one complete shaped run without publishing a partial span.
 shaped_builder_can_seal :: proc(builder: ^Dynview_Shaped_Builder, cache: ^dynviewmodel.Dynview_Compile_Cache, text_bytes_len: int, math_command_count: int, current_font_generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L149)
 
 Reject stale generations and malformed run, text, glyph, or layout spans.
 
@@ -3245,7 +3257,7 @@ Reject stale generations and malformed run, text, glyph, or layout spans.
 shaped_builder_init :: proc(builder: ^Dynview_Shaped_Builder, arena: ^storage.Arena_Owner, font_generation: u64) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L28)
 
 Initialize empty shaped-record builders in the display-cache arena.
 
@@ -3257,7 +3269,7 @@ Initialize empty shaped-record builders in the display-cache arena.
 shaped_builder_init_with_allocator :: proc(builder: ^Dynview_Shaped_Builder, allocator: runtime.Allocator, font_generation: u64) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L38)
 
 Initialize shaped-record builders through a supplied allocator for failure tests.
 
@@ -3269,7 +3281,7 @@ Initialize shaped-record builders through a supplied allocator for failure tests
 shaped_builder_seal :: proc(builder: ^Dynview_Shaped_Builder, cache: ^dynviewmodel.Dynview_Compile_Cache, text_bytes_len: int, math_command_count: int, current_font_generation: u64) -> storage.Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L115)
 
 Seal valid shaped spans and publish them to layout records atomically.
 
@@ -3281,7 +3293,7 @@ Seal valid shaped spans and publish them to layout records atomically.
 shaped_builder_test_allocator :: proc(remaining_allocations: ^int) -> mem.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L169)
 
 Create an allocator controlled by a remaining-allocation counter.
 
@@ -3293,7 +3305,7 @@ Create an allocator controlled by a remaining-allocation counter.
 shaped_builder_test_allocator_proc :: proc(allocator_data: rawptr, mode: mem.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage_test.odin#L177)
 
 Fail allocation requests after the test-owned counter reaches zero.
 
@@ -3305,7 +3317,7 @@ Fail allocation requests after the test-owned counter reaches zero.
 shaped_glyphs_for_run :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, run: ^dynviewmodel.Dynview_Shaped_Run) -> (: []fontmodel.Shaped_Glyph, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L195)
 
 Return the complete sealed glyph slice for one shaped run.
 
@@ -3317,7 +3329,7 @@ Return the complete sealed glyph slice for one shaped run.
 shaped_ink_bounds_include :: proc(bounds: ^Shaped_Ink_Bounds, left, right, top, bottom: i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L713)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L744)
 
 Expand aggregate ink bounds with one positioned glyph extent.
 
@@ -3329,7 +3341,7 @@ Expand aggregate ink bounds with one positioned glyph extent.
 shaped_run_for_command :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, command: dynviewmodel.Dynview_Command, site: dynviewmodel.Dynview_Shaped_Site) -> (: ^dynviewmodel.Dynview_Shaped_Run, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L159)
 
 Return one sealed shaped run for a math command site.
 
@@ -3341,7 +3353,7 @@ Return one sealed shaped run for a math command site.
 shaped_run_from_append :: proc(builder: ^Dynview_Shaped_Builder, append: Dynview_Shaped_Append, glyph_start: int) -> dynviewmodel.Dynview_Shaped_Run {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L63)
 
 Append one complete shaped run without publishing a partial span.
 
@@ -3353,7 +3365,7 @@ Append one complete shaped run without publishing a partial span.
 shaped_run_layout_metrics :: proc(run: ^dynviewmodel.Dynview_Shaped_Run, font_size: f32) -> (: Shaped_Run_Layout_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L174)
 
 Scale cached 32-pixel shaping metrics to one requested math size.
 
@@ -3365,7 +3377,7 @@ Scale cached 32-pixel shaping metrics to one requested math size.
 stack_layout_item :: proc(ctx: Math_Program_Item_Context, geometry: Stack_Item_Geometry) -> dynviewmodel.Dynview_Layout_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1371)
 
 Build one ruleless two-part stack from font-driven MATH constants.
 
@@ -3377,7 +3389,7 @@ Build one ruleless two-part stack from font-driven MATH constants.
 stretch_delimiter_apply_item :: proc(item: ^dynviewmodel.Dynview_Layout_Item, geometry: Stretch_Delimiter_Item_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1565)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1668)
 
 Publish selected delimiter geometry to one layout item.
 
@@ -3389,7 +3401,7 @@ Publish selected delimiter geometry to one layout item.
 stretch_delimiter_clearance_follows_atom_role :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L67)
 
 Verify standalone delimiter roles place clearance only on their interior side.
 
@@ -3401,7 +3413,7 @@ Verify standalone delimiter roles place clearance only on their interior side.
 stretch_delimiter_clearance_is_tight_and_scale_aware :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs_test.odin#L57)
 
 Verify delimiter interiors use optical spacing rather than table-rule clearance.
 
@@ -3413,7 +3425,7 @@ Verify delimiter interiors use optical spacing rather than table-rule clearance.
 stretch_delimiter_clearances :: proc(cmd: dynviewmodel.Dynview_Command, font_size: f32) -> (left, right: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L246)
 
 Resolve optical interior gaps from one delimiter's structural atom role.
 
@@ -3425,7 +3437,7 @@ Resolve optical interior gaps from one delimiter's structural atom role.
 stretch_delimiter_content :: proc(ctx: Math_Program_Item_Context) -> (: Stretch_Delimiter_Content, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1492)
 
 Build one layout-like item for a recursive stretch-delimiter wrapper.
 
@@ -3437,7 +3449,7 @@ Build one layout-like item for a recursive stretch-delimiter wrapper.
 stretch_delimiter_content_clearance :: proc(font_size: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L94)
 
 Return the small optical gap between a delimiter and enclosed math ink.
 
@@ -3449,7 +3461,7 @@ Return the small optical gap between a delimiter and enclosed math ink.
 stretch_delimiter_content_width :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, program_id: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1656)
 
 Resolve the measured child width used between a delimiter pair.
 
@@ -3461,7 +3473,7 @@ Resolve the measured child width used between a delimiter pair.
 stretch_delimiter_item_uses_ink_width_without_trailing_cell_space :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/assemblies_test.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/assemblies_test.odin#L120)
 
 Verify narrow standalone delimiter ink does not reserve a full text cell.
 
@@ -3473,7 +3485,7 @@ Verify narrow standalone delimiter ink does not reserve a full text cell.
 stretch_delimiter_shared_content_width :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, buffer: ^dynviewmodel.Dynview_Command_Buffer, program_id: i32, font_size, target_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1694)
 
 Return the child width after remeasuring shared middle delimiters.
 
@@ -3485,7 +3497,7 @@ Return the child width after remeasuring shared middle delimiters.
 stretch_delimiter_target_height :: proc(ctx: Math_Program_Item_Context, item: ^dynviewmodel.Dynview_Layout_Item) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1734)
 
 Resolve the requested delimiter height, including shared middle sizing.
 
@@ -3497,7 +3509,7 @@ Resolve the requested delimiter height, including shared middle sizing.
 stretch_delimiter_width :: proc(style: dyncore.Dynview_Text_Style, wrap_advance, font_size, content_height: f32, delimiter_kind: i32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L342)
 
 Return scaled delimiter width from one child content-height target.
 
@@ -3509,7 +3521,7 @@ Return scaled delimiter width from one child content-height target.
 stretch_delimiter_widths :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, cmd: dynviewmodel.Dynview_Command, style: dyncore.Dynview_Text_Style, dimensions: Stretch_Delimiter_Dimensions) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L1419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L1519)
 
 Calculate the combined width of delimiter glyphs and their content padding.
 
@@ -3521,7 +3533,7 @@ Calculate the combined width of delimiter glyphs and their content padding.
 vertical_math_content_clearance :: proc(font_size, base_advance: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/helpers.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/helpers.odin#L87)
 
 Return content clearance for one visible vertical delimiter or table rule.
 
@@ -3535,7 +3547,7 @@ Return content clearance for one visible vertical delimiter or table rule.
 Dynview_Shaped_Builder :: struct {runs: storage.Bounded_Element_Builder(dynviewmodel.Dynview_Shaped_Run), glyphs: storage.Bounded_Element_Builder(fontmodel.Shaped_Glyph), font_generation: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/storage.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/storage.odin#L12)
 
 Build bounded shaped runs and glyphs before atomic cache publication.
 
@@ -3547,7 +3559,7 @@ Build bounded shaped runs and glyphs before atomic cache publication.
 Fraction_Box_Metrics :: struct {width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L7)
 
 Fraction_Box_Metrics describes one measured fraction child relative to its baseline.
 
@@ -3559,7 +3571,7 @@ Fraction_Box_Metrics describes one measured fraction child relative to its basel
 Math_Bar_Geometry :: struct {valid: bool, child_baseline: f32, rule_center: f32, rule_thickness: f32, width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin#L30)
 
 Math_Bar_Geometry stores a child's baseline and complete rule-box dimensions.
 
@@ -3571,7 +3583,7 @@ Math_Bar_Geometry stores a child's baseline and complete rule-box dimensions.
 Math_Bar_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, kind: Math_Bar_Kind, child_width: f32, child_ascent: f32, child_descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/bars.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/bars.odin#L19)
 
 Math_Bar_Geometry_Input contains one measured child and font snapshot.
 
@@ -3583,7 +3595,7 @@ Math_Bar_Geometry_Input contains one measured child and font snapshot.
 Math_Fraction_Geometry :: struct {valid: bool, numerator_x: f32, numerator_baseline: f32, denominator_x: f32, denominator_baseline: f32, rule_left: f32, rule_right: f32, rule_center: f32, rule_thickness: f32, width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L26)
 
 Math_Fraction_Geometry stores child baselines and complete rule geometry.
 
@@ -3595,7 +3607,7 @@ Math_Fraction_Geometry stores child baselines and complete rule geometry.
 Math_Fraction_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, style: Math_Style, numerator: Fraction_Box_Metrics, denominator: Fraction_Box_Metrics, side_padding: f32, minimum_width: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/fractions.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/fractions.odin#L14)
 
 Math_Fraction_Geometry_Input contains measured children and one resolved style.
 
@@ -3607,7 +3619,7 @@ Math_Fraction_Geometry_Input contains measured children and one resolved style.
 Math_Glyph_Accent_Geometry :: struct {valid: bool, flattened: bool, child_x, accent_x, accent_line_top: f32, width, ascent, descent, scale, raster_ascent: f32, top_accent_attachment: f32, construction: fontmodel.Font_Math_Stretch_Construction}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L18)
 
 Math_Glyph_Accent_Geometry seals all placement decisions for drawing.
 
@@ -3619,7 +3631,7 @@ Math_Glyph_Accent_Geometry seals all placement decisions for drawing.
 Math_Glyph_Accent_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, child_width, child_ascent, child_descent: f32, base_attachment: f32, sources: [2]fontmodel.Font_Math_Stretch_Source, brace_mode: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/accents.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/accents.odin#L7)
 
 Math_Glyph_Accent_Input contains immutable sources and one measured base box.
 
@@ -3631,7 +3643,7 @@ Math_Glyph_Accent_Input contains immutable sources and one measured base box.
 Math_Operator_Geometry :: struct {valid: bool, glyph_ascent, glyph_descent: f32, glyph_x: f32, superscript_x, superscript_baseline: f32, subscript_x, subscript_baseline: f32, width, ascent, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L34)
 
 Math_Operator_Geometry stores body and limit positions relative to its baseline.
 
@@ -3643,7 +3655,7 @@ Math_Operator_Geometry stores body and limit positions relative to its baseline.
 Math_Operator_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, style: Math_Style, variant: Math_Operator_Variant, superscript: Script_Box_Metrics, subscript: Script_Box_Metrics, has_superscript: bool, has_subscript: bool, limits_policy: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L20)
 
 Math_Operator_Geometry_Input groups one selected body and its semantic limits.
 
@@ -3655,7 +3667,7 @@ Math_Operator_Geometry_Input groups one selected body and its semantic limits.
 Math_Operator_Variant :: struct {valid: bool, glyph_id: u32, advance: f32, extended_shape: bool, extents: fontmodel.Font_Glyph_Extents, italic_correction: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/operators.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/operators.odin#L10)
 
 Math_Operator_Variant stores one selected display glyph and scaled advance.
 
@@ -3667,7 +3679,7 @@ Math_Operator_Variant stores one selected display glyph and scaled advance.
 Math_Script_Geometry :: struct {valid: bool, superscript_x: f32, superscript_baseline: f32, subscript_x: f32, subscript_baseline: f32, space_after: f32, width: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L34)
 
 Math_Script_Geometry stores authoritative positions relative to the base baseline.
 
@@ -3679,7 +3691,7 @@ Math_Script_Geometry stores authoritative positions relative to the base baselin
 Math_Script_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, script_font_size: f32, style: Math_Style, base: Script_Box_Metrics, superscript: Script_Box_Metrics, subscript: Script_Box_Metrics, italic_correction: f32, base_top_right: fontmodel.Font_Math_Kern_Table, base_bottom_right: fontmodel.Font_Math_Kern_Table, superscript_bottom_left: fontmodel.Font_Math_Kern_Table, subscript_top_left: fontmodel.Font_Math_Kern_Table, has_superscript: bool, has_subscript: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L15)
 
 Math_Script_Geometry_Input contains measured boxes and style for one attachment.
 
@@ -3691,7 +3703,7 @@ Math_Script_Geometry_Input contains measured boxes and style for one attachment.
 Math_Shaping_Service :: struct {user_data: rawptr, generation: u64, base_pixel_size: f32, raster_ascent: f32, constants: fontmodel.Font_Math_Constants, shape: Math_Shape_Handler, glyph_metrics: Math_Glyph_Metrics_Handler, glyph_variants: Math_Glyph_Variants_Handler, glyph_assembly: Math_Glyph_Assembly_Handler, horizontal_glyph_variants: Math_Glyph_Variants_Handler, horizontal_glyph_assembly: Math_Glyph_Assembly_Handler, glyph_kern_table: Math_Glyph_Kern_Table_Handler, projection_workspace: []u8, glyph_workspace: []fontmodel.Shaped_Glyph}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L106)
 
 Borrow worker-owned shaping behavior and temporary storage for one cache rebuild.
 
@@ -3703,7 +3715,7 @@ Borrow worker-owned shaping behavior and temporary storage for one cache rebuild
 Math_Style :: struct {level: Math_Style_Level, cramped: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/styles.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/styles.odin#L12)
 
 Math_Style combines a recursive size level with TeX's cramped-state bit.
 
@@ -3715,7 +3727,7 @@ Math_Style combines a recursive size level with TeX's cramped-state bit.
 Matrix_Cell_Dims :: struct {col_widths: [16]f32, row_ascents: [16]f32, row_descents: [16]f32, top_pad: f32, bottom_pad: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/programs.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/programs.odin#L46)
 
 Aggregated per-column and per-row cell metrics for one matrix layout.
 
@@ -3727,7 +3739,7 @@ Aggregated per-column and per-row cell metrics for one matrix layout.
 Over_Under_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, annotation, base: Fraction_Box_Metrics, over: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin#L24)
 
 Over_Under_Geometry_Input describes an annotation and base at one placement side.
 
@@ -3739,7 +3751,7 @@ Over_Under_Geometry_Input describes an annotation and base at one placement side
 Script_Box_Metrics :: struct {width: f32, advance: f32, ascent: f32, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/scripts.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/scripts.odin#L7)
 
 Script_Box_Metrics describes one measured box relative to its baseline.
 
@@ -3751,7 +3763,7 @@ Script_Box_Metrics describes one measured box relative to its baseline.
 Shaped_Run_Layout_Metrics :: struct {draw_width: f32, advance: f32, ascent: f32, descent: f32, italic_correction: f32, top_accent_attachment: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/shaping_cache.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/shaping_cache.odin#L124)
 
 Scaled shaped-run dimensions consumed by recursive math layout.
 
@@ -3763,7 +3775,7 @@ Scaled shaped-run dimensions consumed by recursive math layout.
 Stack_Geometry :: struct {valid: bool, top_x, top_baseline: f32, bottom_x, bottom_baseline: f32, width, ascent, descent: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin#L16)
 
 Stack_Geometry stores centered child positions for one ruleless stack.
 
@@ -3775,6 +3787,6 @@ Stack_Geometry stores centered child positions for one ruleless stack.
 Stack_Geometry_Input :: struct {constants: fontmodel.Font_Math_Constants, generation: u64, font_size: f32, style: Math_Style, top, bottom: Fraction_Box_Metrics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/math/stacks.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/math/stacks.odin#L7)
 
 Stack_Geometry_Input describes two measured children and their enclosing style.

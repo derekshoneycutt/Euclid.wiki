@@ -1229,6 +1229,9 @@
 - `OdinJuliaBridge.animation_content_uuid` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-animation-content-uuid)
 
+- `uianimation.animation_control_admit_continuation` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-control-admit-continuation)
+
 - `uianimation.animation_control_button_params` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-control-button-params)
 
@@ -1319,6 +1322,15 @@
 - `julia_host.Animation_Implementation_Path_Metadata` (`struct`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-struct-Animation-Implementation-Path-Metadata)
 
+- `uianimation.animation_inspection_view_glyph_points` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-inspection-view-glyph-points)
+
+- `uianimation.animation_inspection_view_retire` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-inspection-view-retire)
+
+- `uianimation.animation_inspection_view_status` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-animation-inspection-view-status)
+
 - `bridge_animation.animation_iterator_begin` (`procedure`)
   [Reference](Code-Odin-bridge-animation#symbol-odin-odin-src-bridge-animation-procedure-animation-iterator-begin)
 
@@ -1360,6 +1372,9 @@
 
 - `julia_host.animation_lifecycle_update_needed` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-lifecycle-update-needed)
+
+- `julia_host.animation_lifecycle_work_pending` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-lifecycle-work-pending)
 
 - `bridge_animation.animation_link_child` (`procedure`)
   [Reference](Code-Odin-bridge-animation#symbol-odin-odin-src-bridge-animation-procedure-animation-link-child)
@@ -1505,6 +1520,12 @@
 - `julia_host.animation_recording_commit` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-commit)
 
+- `julia_host.animation_recording_playback_abort_hyperbola_creation` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-abort-hyperbola-creation)
+
+- `julia_host.animation_recording_playback_abort_parabola_creation` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-abort-parabola-creation)
+
 - `bridge_abi.animation_recording_playback_activate` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-playback-activate)
 
@@ -1519,6 +1540,9 @@
 
 - `julia_host.animation_recording_playback_advance_action` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-advance-action)
+
+- `julia_host.animation_recording_playback_advance_wait` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-advance-wait)
 
 - `bridge_abi.animation_recording_playback_cancel` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-playback-cancel)
@@ -1550,11 +1574,50 @@
 - `julia_host.animation_recording_playback_collect_operation` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-collect-operation)
 
+- `julia_host.animation_recording_playback_construct_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-construct-region)
+
 - `julia_host.animation_recording_playback_create_arc` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-arc)
 
 - `julia_host.animation_recording_playback_create_arc_and_admit` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-arc-and-admit)
+
+- `julia_host.animation_recording_playback_create_cycloid_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-cycloid-and-admit)
+
+- `julia_host.animation_recording_playback_create_hyperbola_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-hyperbola-and-admit)
+
+- `julia_host.animation_recording_playback_create_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-label)
+
+- `julia_host.animation_recording_playback_create_line_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-line-and-admit)
+
+- `julia_host.animation_recording_playback_create_parabola_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-parabola-and-admit)
+
+- `julia_host.animation_recording_playback_create_point_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-point-and-admit)
+
+- `julia_host.animation_recording_playback_create_polygon` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-polygon)
+
+- `julia_host.animation_recording_playback_create_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-region)
+
+- `julia_host.animation_recording_playback_create_revealed_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-revealed-label)
+
+- `julia_host.animation_recording_playback_create_trochoid_and_admit` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-create-trochoid-and-admit)
+
+- `julia_host.animation_recording_playback_cycloid_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-cycloid-request)
+
+- `julia_host.animation_recording_playback_discard_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-discard-region)
 
 - `julia_host.animation_recording_playback_execute_action` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-execute-action)
@@ -1565,8 +1628,14 @@
 - `julia_host.animation_recording_playback_fixed_step` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-fixed-step)
 
+- `julia_host.animation_recording_playback_highlight_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-highlight-request)
+
 - `julia_host.animation_recording_playback_host_exists` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-host-exists)
+
+- `julia_host.animation_recording_playback_hyperbola_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-hyperbola-request)
 
 - `julia_host.animation_recording_playback_modifier_request` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-modifier-request)
@@ -1574,8 +1643,35 @@
 - `julia_host.animation_recording_playback_operation_id` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-operation-id)
 
+- `julia_host.animation_recording_playback_parabola_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-parabola-request)
+
+- `julia_host.animation_recording_playback_point_group_normal` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-point-group-normal)
+
+- `julia_host.animation_recording_playback_polygon_claims` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-polygon-claims)
+
+- `julia_host.animation_recording_playback_polygon_entities_match` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-polygon-entities-match)
+
+- `julia_host.animation_recording_playback_polygon_plan` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-polygon-plan)
+
+- `julia_host.animation_recording_playback_polygon_submission` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-polygon-submission)
+
+- `julia_host.animation_recording_playback_predict_entities` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-predict-entities)
+
 - `julia_host.animation_recording_playback_prepare_recipe` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-prepare-recipe)
+
+- `julia_host.animation_recording_playback_publish_hyperbola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-publish-hyperbola)
+
+- `julia_host.animation_recording_playback_publish_parabola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-publish-parabola)
 
 - `julia_host.animation_recording_playback_record_action` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-record-action)
@@ -1583,8 +1679,26 @@
 - `julia_host.animation_recording_playback_record_complete` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-record-complete)
 
+- `julia_host.animation_recording_playback_reflection_normal` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reflection-normal)
+
+- `julia_host.animation_recording_playback_reflection_targets_in_plane` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reflection-targets-in-plane)
+
+- `julia_host.animation_recording_playback_reflection_valid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reflection-valid)
+
+- `julia_host.animation_recording_playback_region_entities_match` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-region-entities-match)
+
+- `julia_host.animation_recording_playback_region_input` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-region-input)
+
 - `julia_host.animation_recording_playback_register_identities` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-register-identities)
+
+- `julia_host.animation_recording_playback_register_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-register-region)
 
 - `julia_host.animation_recording_playback_reject` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reject)
@@ -1604,8 +1718,29 @@
 - `julia_host.animation_recording_playback_resolve` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-resolve)
 
+- `julia_host.animation_recording_playback_restore_hyperbola_tool` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-restore-hyperbola-tool)
+
+- `julia_host.animation_recording_playback_restore_parabola_tool` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-restore-parabola-tool)
+
+- `julia_host.animation_recording_playback_reveal_and_register_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reveal-and-register-region)
+
+- `julia_host.animation_recording_playback_reveal_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reveal-label)
+
+- `julia_host.animation_recording_playback_reveal_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reveal-region)
+
+- `julia_host.animation_recording_playback_set_hyperbola_tool` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-set-hyperbola-tool)
+
 - `julia_host.animation_recording_playback_set_local_visibility` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-set-local-visibility)
+
+- `julia_host.animation_recording_playback_set_parabola_tool` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-set-parabola-tool)
 
 - `julia_host.animation_recording_playback_set_visibility` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-set-visibility)
@@ -1613,11 +1748,41 @@
 - `julia_host.animation_recording_playback_start_circle` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-circle)
 
+- `julia_host.animation_recording_playback_start_circle_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-circle-region)
+
+- `julia_host.animation_recording_playback_start_cycloid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-cycloid)
+
+- `julia_host.animation_recording_playback_start_highlight` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-highlight)
+
+- `julia_host.animation_recording_playback_start_hyperbola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-hyperbola)
+
+- `julia_host.animation_recording_playback_start_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-label)
+
 - `julia_host.animation_recording_playback_start_line` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-line)
 
+- `julia_host.animation_recording_playback_start_parabola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-parabola)
+
 - `julia_host.animation_recording_playback_start_point` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-point)
+
+- `julia_host.animation_recording_playback_start_polygon` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-polygon)
+
+- `julia_host.animation_recording_playback_start_reserved_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-reserved-transform)
+
+- `julia_host.animation_recording_playback_start_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-transform)
+
+- `julia_host.animation_recording_playback_start_trochoid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-start-trochoid)
 
 - `bridge_abi.animation_recording_playback_status` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-playback-status)
@@ -1631,6 +1796,9 @@
 - `julia_host.animation_recording_playback_submission` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-submission)
 
+- `julia_host.animation_recording_playback_submit_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-submit-transform)
+
 - `julia_host.animation_recording_playback_test_activate` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-activate)
 
@@ -1640,14 +1808,65 @@
 - `julia_host.animation_recording_playback_test_circle_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-circle-actions)
 
+- `julia_host.animation_recording_playback_test_curve_transform_actions` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-curve-transform-actions)
+
 - `julia_host.animation_recording_playback_test_expect_circle_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-circle-actions)
+
+- `julia_host.animation_recording_playback_test_expect_conics` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-conics)
+
+- `julia_host.animation_recording_playback_test_expect_cycloid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-cycloid)
 
 - `julia_host.animation_recording_playback_test_expect_filled_arc` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-filled-arc)
 
+- `julia_host.animation_recording_playback_test_expect_half_turn` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-half-turn)
+
+- `julia_host.animation_recording_playback_test_expect_polygon_vertices` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-polygon-vertices)
+
+- `julia_host.animation_recording_playback_test_expect_rail_y` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-rail-y)
+
+- `julia_host.animation_recording_playback_test_expect_trochoid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-trochoid)
+
+- `julia_host.animation_recording_playback_test_expect_trochoid_x` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-trochoid-x)
+
+- `julia_host.animation_recording_playback_test_phase_four_actions` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-phase-four-actions)
+
+- `julia_host.animation_recording_playback_test_reflection_actions` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-reflection-actions)
+
+- `julia_host.animation_recording_playback_test_setup_rolling_tools` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-setup-rolling-tools)
+
+- `julia_host.animation_recording_playback_test_step` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-step)
+
+- `julia_host.animation_recording_playback_test_visible_host` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-visible-host)
+
 - `julia_host.animation_recording_playback_test_wait_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-wait-actions)
+
+- `julia_host.animation_recording_playback_transform_orientation` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-transform-orientation)
+
+- `julia_host.animation_recording_playback_transform_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-transform-request)
+
+- `julia_host.animation_recording_playback_transform_snapshot` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-transform-snapshot)
+
+- `julia_host.animation_recording_playback_trochoid_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-trochoid-request)
 
 - `bridge_abi.animation_recording_prepare` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-prepare)
@@ -1661,11 +1880,44 @@
 - `julia_host.animation_recording_retire` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-retire)
 
+- `julia_host.animation_recording_rollback_arc` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-arc)
+
+- `julia_host.animation_recording_rollback_circle_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-circle-region)
+
+- `julia_host.animation_recording_rollback_cycloid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-cycloid)
+
+- `julia_host.animation_recording_rollback_hyperbola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-hyperbola)
+
+- `julia_host.animation_recording_rollback_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-label)
+
+- `julia_host.animation_recording_rollback_line` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-line)
+
+- `julia_host.animation_recording_rollback_parabola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-parabola)
+
+- `julia_host.animation_recording_rollback_point` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-point)
+
+- `julia_host.animation_recording_rollback_polygon` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-polygon)
+
 - `bridge_abi.animation_recording_rollback_shape` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-rollback-shape)
 
 - `julia_host.animation_recording_rollback_shape` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-shape)
+
+- `julia_host.animation_recording_rollback_shape_dispatch` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-shape-dispatch)
+
+- `julia_host.animation_recording_rollback_trochoid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-rollback-trochoid)
 
 - `bridge_abi.animation_recording_save` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-save)
@@ -2495,6 +2747,9 @@
 - `artifact.artifact_tree_state_json` (`procedure`)
   [Reference](Code-Odin-artifact#symbol-odin-odin-src-evidence-artifact-procedure-artifact-tree-state-json)
 
+- `artifact.artifact_view_state_json` (`procedure`)
+  [Reference](Code-Odin-artifact#symbol-odin-odin-src-evidence-artifact-procedure-artifact-view-state-json)
+
 - `artifact.artifact_write_bundle_files` (`procedure`)
   [Reference](Code-Odin-artifact#symbol-odin-odin-src-evidence-artifact-procedure-artifact-write-bundle-files)
 
@@ -3010,6 +3265,9 @@
 
 - `bridge_scene.bridge_resample_label_ink` (`procedure`)
   [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-bridge-resample-label-ink)
+
+- `julia_host.bridge_reveal_test_expect_committed` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-bridge-reveal-test-expect-committed)
 
 - `julia_host.bridge_reveal_test_snapshot` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-bridge-reveal-test-snapshot)
@@ -5122,6 +5380,9 @@
 
 - `EuclidRepl.cardioid!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-cardioid)
+
+- `projection.cartesian_delta_to_iso_board` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-cartesian-delta-to-iso-board)
 
 - `projection.cartesian_to_iso_board` (`procedure`)
   [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-cartesian-to-iso-board)
@@ -7364,6 +7625,12 @@
 - `viewpresentation.create_presentation_runtime` (`procedure`)
   [Reference](Code-Odin-viewpresentation#symbol-odin-odin-src-view-presentation-procedure-create-presentation-runtime)
 
+- `EuclidRepl.create_reserved_cycloid!` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-create-reserved-cycloid)
+
+- `EuclidRepl.create_reserved_trochoid!` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-create-reserved-trochoid)
+
 - `EuclidRepl.create_runtime` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-create-runtime)
 
@@ -8444,6 +8711,12 @@
 - `dynview_layout.document_place_vertical_layout` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-place-vertical-layout)
 
+- `dynview_layout.document_prepare_vertical_block` (`procedure`)
+  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-prepare-vertical-block)
+
+- `dynview_layout.document_prepare_vertical_block_geometry` (`procedure`)
+  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-prepare-vertical-block-geometry)
+
 - `ui_dynview.Document_Prose_Content` (`struct`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-struct-Document-Prose-Content)
 
@@ -8714,6 +8987,9 @@
 - `dynview_layout.document_trim_line_end` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-trim-line-end)
 
+- `dynview_layout.Document_Vertical_Block_Geometry_Input` (`struct`)
+  [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-struct-Document-Vertical-Block-Geometry-Input)
+
 - `dynview_layout.document_vertical_block_ranges_valid` (`procedure`)
   [Reference](Code-Odin-dynview-layout#symbol-odin-odin-src-dynview-layout-procedure-document-vertical-block-ranges-valid)
 
@@ -8821,6 +9097,9 @@
 
 - `shapes.draw_cache_polygon_centroid_and_flatness` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-draw-cache-polygon-centroid-and-flatness)
+
+- `shapes.draw_cache_prepare_sort_keys` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-draw-cache-prepare-sort-keys)
 
 - `shapes.draw_cache_reserve_curve_vertices_storage` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-draw-cache-reserve-curve-vertices-storage)
@@ -8944,6 +9223,9 @@
 
 - `uianimation.draw_encoded_animation_eye` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-animation-eye)
+
+- `uianimation.draw_encoded_animation_inspection_view` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-animation-inspection-view)
 
 - `uianimation.draw_encoded_animation_speed` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-draw-encoded-animation-speed)
@@ -10985,6 +11267,9 @@
 - `ui_dynview.encode_perpendicular` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-perpendicular)
 
+- `ui_dynview.encode_pie_arc` (`procedure`)
+  [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-pie-arc)
+
 - `ui_dynview.encode_pie_point` (`procedure`)
   [Reference](Code-Odin-ui-dynview#symbol-odin-odin-src-view-ui-dynview-procedure-encode-pie-point)
 
@@ -12176,6 +12461,9 @@
 - `view.finish_png_capture_frame` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-png-capture-frame)
 
+- `EuclidRepl.finish_recorded_curve!` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-finish-recorded-curve)
+
 - `view.finish_runtime_evidence` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-finish-runtime-evidence)
 
@@ -13256,6 +13544,12 @@
 - `viewcapture.gif_capture_advance_recording` (`procedure`)
   [Reference](Code-Odin-viewcapture#symbol-odin-odin-src-view-capture-procedure-gif-capture-advance-recording)
 
+- `viewcapture.gif_capture_arm_waits_for_inspection` (`procedure`)
+  [Reference](Code-Odin-viewcapture#symbol-odin-odin-src-view-capture-procedure-gif-capture-arm-waits-for-inspection)
+
+- `scenario.gif_capture_armed` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-gif-capture-armed)
+
 - `viewcapture.gif_capture_begin_session` (`procedure`)
   [Reference](Code-Odin-viewcapture#symbol-odin-odin-src-view-capture-procedure-gif-capture-begin-session)
 
@@ -13327,6 +13621,9 @@
 
 - `capturemodel.gif_capture_playback_rate` (`procedure`)
   [Reference](Code-Odin-capturemodel#symbol-odin-odin-src-view-capture-model-procedure-gif-capture-playback-rate)
+
+- `capturemodel.gif_capture_request_will_arm` (`procedure`)
+  [Reference](Code-Odin-capturemodel#symbol-odin-odin-src-view-capture-model-procedure-gif-capture-request-will-arm)
 
 - `viewcapture.gif_capture_scaled_extent` (`procedure`)
   [Reference](Code-Odin-viewcapture#symbol-odin-odin-src-view-capture-procedure-gif-capture-scaled-extent)
@@ -15725,6 +16022,9 @@
 - `uiwidgets.input_box_commit_cursor` (`procedure`)
   [Reference](Code-Odin-uiwidgets#symbol-odin-odin-src-view-ui-widgets-procedure-input-box-commit-cursor)
 
+- `uiwidgets.input_box_commit_range` (`procedure`)
+  [Reference](Code-Odin-uiwidgets#symbol-odin-odin-src-view-ui-widgets-procedure-input-box-commit-range)
+
 - `uiwidgets.input_box_commit_replacement` (`procedure`)
   [Reference](Code-Odin-uiwidgets#symbol-odin-odin-src-view-ui-widgets-procedure-input-box-commit-replacement)
 
@@ -16502,6 +16802,66 @@
 - `termgraphicsprepare.inspect_image` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-inspect-image)
 
+- `viewmodel.inspection_view_admit_action` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-admit-action)
+
+- `inspectionview.inspection_view_advance_transition` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-advance-transition)
+
+- `scenario.inspection_view_at_isometric_endpoint` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-inspection-view-at-isometric-endpoint)
+
+- `scenario.inspection_view_at_top_endpoint` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-inspection-view-at-top-endpoint)
+
+- `capturemodel.inspection_view_change_locked` (`procedure`)
+  [Reference](Code-Odin-capturemodel#symbol-odin-odin-src-view-capture-model-procedure-inspection-view-change-locked)
+
+- `viewmodel.inspection_view_construction_blocked` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-construction-blocked)
+
+- `inspectionview.inspection_view_consume_control_request` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-consume-control-request)
+
+- `viewmodel.inspection_view_control_request` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-control-request)
+
+- `viewmodel.inspection_view_control_status` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-control-status)
+
+- `inspectionview.inspection_view_execute_selection` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-execute-selection)
+
+- `inspectionview.inspection_view_finish_return` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-finish-return)
+
+- `inspectionview.inspection_view_request` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-request)
+
+- `inspectionview.inspection_view_request_owner_return` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-request-owner-return)
+
+- `viewmodel.inspection_view_request_return` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-request-return)
+
+- `viewmodel.inspection_view_return_ready` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-return-ready)
+
+- `viewmodel.inspection_view_return_required` (`procedure`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-procedure-inspection-view-return-required)
+
+- `inspectionview.inspection_view_settled_pose` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-settled-pose)
+
+- `scenario.Inspection_View_Target` (`enum`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-enum-Inspection-View-Target)
+
+- `inspectionview.inspection_view_transition_to` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-transition-to)
+
+- `inspectionview.inspection_view_update` (`procedure`)
+  [Reference](Code-Odin-inspectionview#symbol-odin-odin-src-view-inspection-procedure-inspection-view-update)
+
 - `EuclidRepl.install_active_operation_outcome_helpers!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-install-active-operation-outcome-helpers)
 
@@ -16594,6 +16954,12 @@
 
 - `uiaccordion.interface_motion_ease` (`procedure`)
   [Reference](Code-Odin-uiaccordion#symbol-odin-odin-src-view-ui-layout-accordion-procedure-interface-motion-ease)
+
+- `projection.intermediate_projection_round_trips_board_coordinates` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-intermediate-projection-round-trips-board-coordinates)
+
+- `projection.intermediate_projection_scalar_and_simd_batches_match` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-intermediate-projection-scalar-and-simd-batches-match)
 
 - `shell.Interpolation_Scan_State` (`struct`)
   [Reference](Code-Odin-shell#symbol-odin-odin-src-terminal-shell-struct-Interpolation-Scan-State)
@@ -17141,8 +17507,14 @@
 - `recording.journal_action_identity_count` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-action-identity-count)
 
+- `recording.journal_action_identity_count_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-action-identity-count-valid)
+
 - `recording.journal_action_references_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-action-references-valid)
+
+- `recording.journal_action_reserved_identity_count` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-action-reserved-identity-count)
 
 - `recording.journal_add_action_identities` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-add-action-identities)
@@ -17197,6 +17569,9 @@
 
 - `recording.journal_complete_result` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-complete-result)
+
+- `recording.journal_construction_references_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-construction-references-valid)
 
 - `recording.journal_discard` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-discard)
@@ -17269,6 +17644,9 @@
 
 - `recording.journal_take_result` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-take-result)
+
+- `recording.journal_transform_references_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-transform-references-valid)
 
 - `termgraphicsprepare.jpeg_dimensions` (`procedure`)
   [Reference](Code-Odin-termgraphicsprepare#symbol-odin-odin-src-terminal-graphics-prepare-procedure-jpeg-dimensions)
@@ -18791,9 +19169,6 @@
 - `view.make_shape_storage` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-make-shape-storage)
 
-- `bridge_scene.make_solve_result` (`procedure`)
-  [Reference](Code-Odin-bridge-scene#symbol-odin-odin-src-bridge-scene-procedure-make-solve-result)
-
 - `world.make_tool_brush_occluder` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-make-tool-brush-occluder)
 
@@ -19093,6 +19468,9 @@
 
 - `dynview_math.math_operator_stacked_geometry_uses_math_constants` (`procedure`)
   [Reference](Code-Odin-dynview-math#symbol-odin-odin-src-dynview-math-procedure-math-operator-stacked-geometry-uses-math-constants)
+
+- `dynview_math.math_operator_stacked_limits` (`procedure`)
+  [Reference](Code-Odin-dynview-math#symbol-odin-odin-src-dynview-math-procedure-math-operator-stacked-limits)
 
 - `dynview_math.math_operator_test_constants` (`procedure`)
   [Reference](Code-Odin-dynview-math#symbol-odin-odin-src-dynview-math-procedure-math-operator-test-constants)
@@ -20090,11 +20468,29 @@
 - `julia_host.native_recording_playback_cancels_an_active_operation` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-cancels-an-active-operation)
 
+- `julia_host.native_recording_playback_cancels_circle_region_reveal` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-cancels-circle-region-reveal)
+
+- `julia_host.native_recording_playback_preserves_both_reflection_directions` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-preserves-both-reflection-directions)
+
 - `julia_host.native_recording_playback_preserves_filled_circle_sweep` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-preserves-filled-circle-sweep)
 
 - `julia_host.native_recording_playback_records_ordered_action_evidence` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-records-ordered-action-evidence)
+
+- `julia_host.native_recording_playback_replays_conics_and_tool_highlights` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-replays-conics-and-tool-highlights)
+
+- `julia_host.native_recording_playback_replays_curves_and_activation_sampled_transforms` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-replays-curves-and-activation-sampled-transforms)
+
+- `julia_host.native_recording_playback_replays_lune_reveal_and_visibility` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-replays-lune-reveal-and-visibility)
+
+- `julia_host.native_recording_playback_replays_pentagon_and_vertex_group_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-replays-pentagon-and-vertex-group-transform)
 
 - `julia_host.native_recording_playback_status_abi_layout_is_stable` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-status-abi-layout-is-stable)
@@ -21350,6 +21746,9 @@
 - `uianimation.prepare_animation_favorite_control` (`procedure`)
   [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-prepare-animation-favorite-control)
 
+- `uianimation.prepare_animation_inspection_view_control` (`procedure`)
+  [Reference](Code-Odin-uianimation#symbol-odin-odin-src-view-ui-animation-procedure-prepare-animation-inspection-view-control)
+
 - `julia_host.prepare_animation_lifecycle_slot` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-prepare-animation-lifecycle-slot)
 
@@ -22520,8 +22919,23 @@
 - `world.project_iso_points_batch_with_components` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-project-iso-points-batch-with-components)
 
+- `projection.project_simd_components` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-project-simd-components)
+
 - `world.project_to_floor_shadow` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-project-to-floor-shadow)
+
+- `projection.projection_apply_board_anchor` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-projection-apply-board-anchor)
+
+- `projection.projection_inverse_rejects_singular_affine_rows` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-projection-inverse-rejects-singular-affine-rows)
+
+- `projection.projection_resolve_isometric_rows` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-projection-resolve-isometric-rows)
+
+- `projection.projection_resolve_oriented_rows` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-projection-resolve-oriented-rows)
 
 - `EuclidRepl.prolate_cycloid!` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-prolate-cycloid)
@@ -22940,6 +23354,9 @@
 - `scenario.raw_favorites_command_select` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-raw-favorites-command-select)
 
+- `scenario.raw_inspection_view_command_select` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-raw-inspection-view-command-select)
+
 - `scenario.raw_library_search_command_select` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-raw-library-search-command-select)
 
@@ -23075,8 +23492,32 @@
 - `recording.Recording_Action` (`struct`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-struct-Recording-Action)
 
+- `recording.Recording_Action_Bridge` (`struct`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-struct-Recording-Action-Bridge)
+
+- `recording.recording_action_circle` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-circle)
+
+- `recording.recording_action_circle_region` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-circle-region)
+
+- `recording.recording_action_clear` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-clear)
+
+- `recording.recording_action_compass_highlight` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-compass-highlight)
+
+- `recording.recording_action_cycloid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-cycloid)
+
 - `recording.recording_action_decode` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-decode)
+
+- `recording.recording_action_decode_identities` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-decode-identities)
+
+- `recording.recording_action_decode_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-decode-payload)
 
 - `EuclidRepl.recording_action_descriptor` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-action-descriptor)
@@ -23084,26 +23525,200 @@
 - `recording.recording_action_encode` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-encode)
 
+- `recording.recording_action_encode_identities` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-encode-identities)
+
+- `recording.recording_action_encode_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-encode-payload)
+
 - `EuclidRepl.recording_action_for_job` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-action-for-job)
 
-- `recording.recording_action_identities_valid` (`procedure`)
-  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-identities-valid)
+- `recording.recording_action_from_bridge` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-from-bridge)
+
+- `recording.recording_action_hyperbola` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-hyperbola)
+
+- `recording.recording_action_label` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-label)
+
+- `recording.recording_action_line` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-line)
+
+- `recording.recording_action_parabola` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-parabola)
+
+- `recording.recording_action_payload_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-payload-valid)
+
+- `recording.recording_action_pen_highlight` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-pen-highlight)
+
+- `recording.recording_action_point` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-point)
+
+- `recording.recording_action_polygon` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-polygon)
 
 - `recording.recording_action_positions_finite` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-positions-finite)
 
-- `recording.recording_action_unused_fields_zero` (`procedure`)
-  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-unused-fields-zero)
+- `recording.recording_action_roles_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-roles-valid)
+
+- `recording.recording_action_target_roles_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-target-roles-valid)
+
+- `recording.recording_action_transform` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-transform)
+
+- `recording.recording_action_trochoid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-trochoid)
+
+- `recording.recording_action_unused_identity_slots_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-unused-identity-slots-zero)
 
 - `recording.recording_action_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-valid)
 
+- `recording.Recording_Action_Values` (`struct`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-struct-Recording-Action-Values)
+
+- `recording.recording_action_values` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-values)
+
+- `recording.recording_action_visibility` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-visibility)
+
+- `recording.recording_action_wait` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-action-wait)
+
+- `recording.recording_actions_register_construction` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-construction)
+
 - `recording.recording_actions_register_identities` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-identities)
 
+- `recording.recording_actions_register_visibility` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-visibility)
+
 - `recording.recording_actions_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-actions-valid)
+
+- `recording.recording_actions_validate_transform_references` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-actions-validate-transform-references)
+
+- `EuclidRepl.recording_bridge_action` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-bridge-action)
+
+- `recording.recording_bridge_circle_region_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-circle-region-unused-fields-zero)
+
+- `recording.recording_bridge_common_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-common-unused-fields-zero)
+
+- `recording.recording_bridge_compass_highlight_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-compass-highlight-unused-fields-zero)
+
+- `recording.recording_bridge_copy_circle` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-circle)
+
+- `recording.recording_bridge_copy_circle_region` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-circle-region)
+
+- `recording.recording_bridge_copy_clear` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-clear)
+
+- `recording.recording_bridge_copy_compass_highlight` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-compass-highlight)
+
+- `recording.recording_bridge_copy_cycloid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-cycloid)
+
+- `recording.recording_bridge_copy_hyperbola` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-hyperbola)
+
+- `recording.recording_bridge_copy_label` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-label)
+
+- `recording.recording_bridge_copy_line` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-line)
+
+- `recording.recording_bridge_copy_parabola` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-parabola)
+
+- `recording.recording_bridge_copy_pen_highlight` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-pen-highlight)
+
+- `recording.recording_bridge_copy_point` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-point)
+
+- `recording.recording_bridge_copy_polygon` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-polygon)
+
+- `recording.recording_bridge_copy_transform` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-transform)
+
+- `recording.recording_bridge_copy_trochoid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-trochoid)
+
+- `recording.recording_bridge_copy_visibility` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-visibility)
+
+- `recording.recording_bridge_copy_wait` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-wait)
+
+- `recording.recording_bridge_cycloid_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-cycloid-unused-fields-zero)
+
+- `recording.recording_bridge_geometry_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-geometry-fields-zero)
+
+- `recording.recording_bridge_hyperbola_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-hyperbola-unused-fields-zero)
+
+- `recording.recording_bridge_kind_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-kind-unused-fields-zero)
+
+- `recording.recording_bridge_label_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-label-fields-zero)
+
+- `recording.recording_bridge_label_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-label-unused-fields-zero)
+
+- `recording.recording_bridge_noncurve_data_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-noncurve-data-zero)
+
+- `recording.recording_bridge_parabola_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-parabola-unused-fields-zero)
+
+- `recording.recording_bridge_payload_copy` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-payload-copy)
+
+- `recording.recording_bridge_pen_highlight_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-pen-highlight-unused-fields-zero)
+
+- `recording.recording_bridge_polygon_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-polygon-unused-fields-zero)
+
+- `recording.recording_bridge_position_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-position-fields-zero)
+
+- `recording.recording_bridge_style_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-style-fields-zero)
+
+- `recording.recording_bridge_transform_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-transform-unused-fields-zero)
+
+- `recording.recording_bridge_trochoid_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-trochoid-unused-fields-zero)
+
+- `recording.recording_bridge_unused_fields_zero` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-bridge-unused-fields-zero)
+
+- `recording.recording_circle_region_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-circle-region-valid)
 
 - `recording.recording_circle_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-circle-valid)
@@ -23114,14 +23729,122 @@
 - `EuclidRepl.recording_color_packed` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-color-packed)
 
+- `recording.recording_compass_highlight_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-compass-highlight-valid)
+
 - `EuclidRepl.recording_control_action` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-control-action)
+
+- `recording.recording_curve_domain_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-curve-domain-valid)
+
+- `recording.recording_cycloid_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-cycloid-valid)
+
+- `recording.recording_decode_circle_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-circle-payload)
+
+- `recording.recording_decode_circle_region_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-circle-region-payload)
+
+- `recording.recording_decode_clear_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-clear-payload)
+
+- `recording.recording_decode_compass_highlight_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-compass-highlight-payload)
+
+- `recording.recording_decode_cycloid_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-cycloid-payload)
+
+- `recording.recording_decode_hyperbola_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-hyperbola-payload)
+
+- `recording.recording_decode_label_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-label-payload)
+
+- `recording.recording_decode_line_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-line-payload)
+
+- `recording.recording_decode_parabola_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-parabola-payload)
+
+- `recording.recording_decode_pen_highlight_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-pen-highlight-payload)
+
+- `recording.recording_decode_point_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-point-payload)
+
+- `recording.recording_decode_polygon_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-polygon-payload)
+
+- `recording.recording_decode_transform_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-transform-payload)
+
+- `recording.recording_decode_trochoid_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-trochoid-payload)
+
+- `recording.recording_decode_visibility_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-visibility-payload)
+
+- `recording.recording_decode_wait_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-decode-wait-payload)
 
 - `recording.recording_duration_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-duration-valid)
 
+- `recording.recording_encode_circle_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-circle-payload)
+
+- `recording.recording_encode_circle_region_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-circle-region-payload)
+
+- `recording.recording_encode_compass_highlight_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-compass-highlight-payload)
+
+- `recording.recording_encode_cycloid_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-cycloid-payload)
+
+- `recording.recording_encode_hyperbola_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-hyperbola-payload)
+
+- `recording.recording_encode_label_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-label-payload)
+
+- `recording.recording_encode_line_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-line-payload)
+
+- `recording.recording_encode_parabola_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-parabola-payload)
+
+- `recording.recording_encode_pen_highlight_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-pen-highlight-payload)
+
+- `recording.recording_encode_point_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-point-payload)
+
+- `recording.recording_encode_polygon_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-polygon-payload)
+
+- `recording.recording_encode_transform_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-transform-payload)
+
+- `recording.recording_encode_trochoid_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-trochoid-payload)
+
+- `recording.recording_encode_wait_payload` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-encode-wait-payload)
+
+- `recording.recording_hyperbola_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-hyperbola-valid)
+
 - `recording.recording_identity_contains` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-identity-contains)
+
+- `EuclidRepl.recording_introduced_identities` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-introduced-identities)
+
+- `recording.recording_label_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-label-valid)
 
 - `recording.recording_line_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-line-valid)
@@ -23129,11 +23852,50 @@
 - `recording.recording_name_is_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-name-is-valid)
 
+- `recording.recording_parabola_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-parabola-valid)
+
+- `EuclidRepl.recording_payload_descriptor` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-payload-descriptor)
+
+- `recording.recording_pen_highlight_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-pen-highlight-valid)
+
 - `OdinJuliaBridge.recording_playback_status` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-recording-playback-status)
 
 - `recording.recording_point_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-point-valid)
+
+- `recording.recording_polygon_area_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-area-valid)
+
+- `recording.recording_polygon_collinear_on_segment` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-collinear-on-segment)
+
+- `recording.recording_polygon_edges_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-edges-valid)
+
+- `recording.recording_polygon_geometry_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-geometry-valid)
+
+- `recording.recording_polygon_identity_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-identity-valid)
+
+- `recording.recording_polygon_orientations_straddle` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-orientations-straddle)
+
+- `recording.recording_polygon_segments_intersect` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-segments-intersect)
+
+- `recording.recording_polygon_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-valid)
+
+- `recording.recording_polygon_vertices_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-vertices-valid)
+
+- `recording.recording_polygon_xy_cross` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-polygon-xy-cross)
 
 - `recording.recording_position_is_zero` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-position-is-zero)
@@ -23153,6 +23915,9 @@
 - `recording.recording_read_vector` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-read-vector)
 
+- `EuclidRepl.recording_rollback_info` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-rollback-info)
+
 - `recording.recording_scalar_finite` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-scalar-finite)
 
@@ -23167,6 +23932,24 @@
 
 - `recording.recording_style_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-style-valid)
+
+- `EuclidRepl.recording_transform_action` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-transform-action)
+
+- `recording.recording_transform_rotation_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-transform-rotation-valid)
+
+- `EuclidRepl.recording_transform_targets_member` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-transform-targets-member)
+
+- `recording.recording_transform_translation_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-transform-translation-valid)
+
+- `recording.recording_transform_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-transform-valid)
+
+- `recording.recording_trochoid_valid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-trochoid-valid)
 
 - `recording.recording_visibility_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-visibility-valid)
@@ -23189,6 +23972,9 @@
 - `recording.recording_write_vector` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-write-vector)
 
+- `recording.recording_zero_bytes` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-zero-bytes)
+
 - `EuclidRepl.RecordingActionDescriptor` (`struct`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-struct-RecordingActionDescriptor)
 
@@ -23209,6 +23995,9 @@
 
 - `julia_host.recycle_rejected_animation_tick` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-recycle-rejected-animation-tick)
+
+- `world.reduce_encoded_curve_runs` (`procedure`)
+  [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-reduce-encoded-curve-runs)
 
 - `world.reduce_projected_curve_visible_runs` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-reduce-projected-curve-visible-runs)
@@ -23512,6 +24301,9 @@
 
 - `julia_host.report_missing_julia_terminal_callbacks` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-report-missing-julia-terminal-callbacks)
+
+- `julia_host.request_animation_selection` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-request-animation-selection)
 
 - `EuclidRepl.request_exercise_menu` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-request-exercise-menu)
@@ -24688,6 +25480,9 @@
 
 - `viewscenario.scenario_runtime_init` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-runtime-init)
+
+- `view.scenario_runtime_inspection_view_requires_completed_paused_figure` (`procedure`)
+  [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-scenario-runtime-inspection-view-requires-completed-paused-figure)
 
 - `viewscenario.scenario_runtime_issue` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-runtime-issue)
@@ -27062,6 +27857,9 @@
 - `uipresentation.set_presentation_scroll_position` (`procedure`)
   [Reference](Code-Odin-uipresentation#symbol-odin-odin-src-view-ui-presentation-procedure-set-presentation-scroll-position)
 
+- `projection.set_projection_progress` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-set-projection-progress)
+
 - `main.set_scenario_option` (`procedure`)
   [Reference](Code-Odin-main-odin-src-harness#symbol-odin-odin-src-harness-procedure-set-scenario-option)
 
@@ -27592,6 +28390,12 @@
 
 - `world.shadow_receivers_preserve_mostly_board_capacity` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-shadow-receivers-preserve-mostly-board-capacity)
+
+- `world.shadow_receivers_test_pen_pass` (`procedure`)
+  [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-shadow-receivers-test-pen-pass)
+
+- `world.shadow_receivers_test_pen_submit` (`procedure`)
+  [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-shadow-receivers-test-pen-submit)
 
 - `world.shadow_share_board_vertices` (`procedure`)
   [Reference](Code-Odin-world#symbol-odin-odin-src-view-world-procedure-shadow-share-board-vertices)
@@ -28193,6 +28997,12 @@
 - `shapemodel.Shape_World` (`struct`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-struct-Shape-World)
 
+- `shapemodel.shape_world_advance_removed_generation` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-advance-removed-generation)
+
+- `shapemodel.shape_world_advance_removed_suffix` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-advance-removed-suffix)
+
 - `shapemodel.shape_world_arc_host_is_exclusive` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-arc-host-is-exclusive)
 
@@ -28217,11 +29027,35 @@
 - `particles.shape_world_cached_polygon_material` (`procedure`)
   [Reference](Code-Odin-particles#symbol-odin-odin-src-particles-procedure-shape-world-cached-polygon-material)
 
+- `shapemodel.shape_world_circle_region_host_is_exclusive` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-circle-region-host-is-exclusive)
+
+- `shapemodel.shape_world_circle_region_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-circle-region-removal-is-safe)
+
+- `shapemodel.shape_world_circle_region_transforms_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-circle-region-transforms-removal-is-safe)
+
+- `shapemodel.shape_world_conic_host_is_exclusive` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-conic-host-is-exclusive)
+
+- `shapemodel.shape_world_conic_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-conic-removal-is-safe)
+
 - `shapemodel.shape_world_create_entity` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-create-entity)
 
+- `shapemodel.shape_world_cycloid_host_is_exclusive` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-cycloid-host-is-exclusive)
+
+- `shapemodel.shape_world_cycloid_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-cycloid-removal-is-safe)
+
 - `shapes.shape_world_draw_label_source` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shape-world-draw-label-source)
+
+- `shapemodel.shape_world_entity_has_constraint_reference` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-entity-has-constraint-reference)
 
 - `shapemodel.shape_world_entity_is_referenced` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-entity-is-referenced)
@@ -28238,6 +29072,9 @@
 - `shapemodel.shape_world_invalidate_draw_cache` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-invalidate-draw-cache)
 
+- `shapemodel.shape_world_label_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-label-removal-is-safe)
+
 - `shapes.shape_world_lerped_position` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shape-world-lerped-position)
 
@@ -28250,20 +29087,53 @@
 - `shapemodel.shape_world_line_removal_is_safe` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-line-removal-is-safe)
 
+- `shapemodel.shape_world_polygon_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-polygon-removal-is-safe)
+
+- `shapemodel.shape_world_polygon_vertices_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-polygon-vertices-removal-is-safe)
+
 - `shapemodel.shape_world_remove_last_arc` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-arc)
+
+- `shapemodel.shape_world_remove_last_circle_region` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-circle-region)
+
+- `shapemodel.shape_world_remove_last_cycloid` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-cycloid)
+
+- `shapemodel.shape_world_remove_last_hyperbola` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-hyperbola)
+
+- `shapemodel.shape_world_remove_last_label` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-label)
 
 - `shapemodel.shape_world_remove_last_line` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-line)
 
+- `shapemodel.shape_world_remove_last_parabola` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-parabola)
+
 - `shapemodel.shape_world_remove_last_point` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-point)
+
+- `shapemodel.shape_world_remove_last_polygon` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-polygon)
+
+- `shapemodel.shape_world_remove_last_trochoid` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-remove-last-trochoid)
 
 - `shapemodel.shape_world_rewind_animation` (`procedure`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-rewind-animation)
 
 - `shapemodel.Shape_World_Status` (`enum`)
   [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-enum-Shape-World-Status)
+
+- `shapemodel.shape_world_trochoid_host_is_exclusive` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-trochoid-host-is-exclusive)
+
+- `shapemodel.shape_world_trochoid_removal_is_safe` (`procedure`)
+  [Reference](Code-Odin-shapemodel#symbol-odin-odin-src-shapes-model-procedure-shape-world-trochoid-removal-is-safe)
 
 - `shapes.shape_world_update_previous_conic_tool_values` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shape-world-update-previous-conic-tool-values)
@@ -28405,6 +29275,12 @@
 
 - `shapes.shapes_test_world_removes_owned_line_suffix_transactionally` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shapes-test-world-removes-owned-line-suffix-transactionally)
+
+- `shapes.shapes_test_world_removes_owned_polygon_and_circle_region_suffixes` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shapes-test-world-removes-owned-polygon-and-circle-region-suffixes)
+
+- `shapes.shapes_test_world_removes_owned_rolling_curve_suffixes` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shapes-test-world-removes-owned-rolling-curve-suffixes)
 
 - `shapes.shapes_test_world_rewinds_polygon_and_label_storage` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-shapes-test-world-rewinds-polygon-and-label-storage)
@@ -31733,14 +32609,26 @@
 - `terminalview.terminal_eval_source` (`procedure`)
   [Reference](Code-Odin-terminalview#symbol-odin-odin-src-view-terminal-procedure-terminal-eval-source)
 
+- `exercise_link.terminal_exercise_link_cancel_superseded_return` (`procedure`)
+  [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-cancel-superseded-return)
+
+- `exercise_link.terminal_exercise_link_destination_is_selected` (`procedure`)
+  [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-destination-is-selected)
+
 - `exercise_link.terminal_exercise_link_find_destination` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-find-destination)
+
+- `exercise_link.terminal_exercise_link_inspection_source_is_current` (`procedure`)
+  [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-inspection-source-is-current)
 
 - `exercise_link.terminal_exercise_link_intent_is_current` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-intent-is-current)
 
 - `exercise_link.terminal_exercise_link_observe_builder` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-observe-builder)
+
+- `exercise_link.terminal_exercise_link_observe_inspection_return` (`procedure`)
+  [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-observe-inspection-return)
 
 - `exercise_link.terminal_exercise_link_observe_ready` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-observe-ready)
@@ -31762,6 +32650,9 @@
 
 - `exercise_link.terminal_exercise_link_report` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-report)
+
+- `exercise_link.terminal_exercise_link_return_continuation_matches` (`procedure`)
+  [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-return-continuation-matches)
 
 - `exercise_link.terminal_exercise_link_service_read` (`procedure`)
   [Reference](Code-Odin-exercise-link#symbol-odin-odin-src-view-exercise-link-procedure-terminal-exercise-link-service-read)
@@ -31900,6 +32791,12 @@
 
 - `uiterminal.terminal_explorer_prepare_caret` (`procedure`)
   [Reference](Code-Odin-uiterminal#symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-prepare-caret)
+
+- `uiterminal.terminal_explorer_prepare_lower_regions` (`procedure`)
+  [Reference](Code-Odin-uiterminal#symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-prepare-lower-regions)
+
+- `uiterminal.terminal_explorer_prepare_query_and_list` (`procedure`)
+  [Reference](Code-Odin-uiterminal#symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-prepare-query-and-list)
 
 - `uiterminal.terminal_explorer_preview_line_count` (`procedure`)
   [Reference](Code-Odin-uiterminal#symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-preview-line-count)
@@ -35330,6 +36227,12 @@
 - `ui.tooltip_text_truncates_at_codepoint_boundary` (`procedure`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-procedure-tooltip-text-truncates-at-codepoint-boundary)
 
+- `projection.top_projection_fit_contains_board_margin_and_keeps_anchor_centered` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-top-projection-fit-contains-board-margin-and-keeps-anchor-centered)
+
+- `projection.top_projection_is_square_and_height_independent` (`procedure`)
+  [Reference](Code-Odin-projection#symbol-odin-odin-src-view-world-projection-procedure-top-projection-is-square-and-height-independent)
+
 - `evidence_trace.TRACE_EVENT_SIZE_BYTES` (`constant`)
   [Reference](Code-Odin-evidence-trace#symbol-odin-odin-src-evidence-trace-constant-TRACE-EVENT-SIZE-BYTES)
 
@@ -35681,6 +36584,9 @@
 - `uilibrary.tree_apply_child_command` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-apply-child-command)
 
+- `uilibrary.tree_apply_inspection_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-apply-inspection-selection)
+
 - `uilibrary.tree_apply_parent_command` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-apply-parent-command)
 
@@ -35756,6 +36662,9 @@
 - `uilibrary.tree_collection_note_apply_pending_selection` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-collection-note-apply-pending-selection)
 
+- `uilibrary.tree_collection_note_prepare_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-collection-note-prepare-selection)
+
 - `uilibrary.tree_collection_note_select` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-collection-note-select)
 
@@ -35764,6 +36673,9 @@
 
 - `uilibrary.tree_collection_reveal_created` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-collection-reveal-created)
+
+- `uilibrary.tree_commit_placement_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-commit-placement-selection)
 
 - `uilibrary.tree_draw_prepared_row` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-draw-prepared-row)
@@ -36184,6 +37096,12 @@
 
 - `uilibrary.tree_reorder_visible_geometry` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-reorder-visible-geometry)
+
+- `uilibrary.tree_request_animation_placement_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-request-animation-placement-selection)
+
+- `uilibrary.tree_request_placement_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-request-placement-selection)
 
 - `uilibrary.tree_resolve_active_node` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-resolve-active-node)
@@ -36946,6 +37864,15 @@
 
 - `viewmodel.Ui_Input_Box_State` (`struct`)
   [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-struct-Ui-Input-Box-State)
+
+- `viewmodel.Ui_Inspection_View_Continuation_Kind` (`enum`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-enum-Ui-Inspection-View-Continuation-Kind)
+
+- `viewmodel.Ui_Inspection_View_Control_Status` (`struct`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-struct-Ui-Inspection-View-Control-Status)
+
+- `viewmodel.Ui_Inspection_View_State` (`struct`)
+  [Reference](Code-Odin-viewmodel#symbol-odin-odin-src-view-ui-model-struct-Ui-Inspection-View-State)
 
 - `ui.Ui_Interaction_Route_Input` (`struct`)
   [Reference](Code-Odin-ui#symbol-odin-odin-src-view-ui-struct-Ui-Interaction-Route-Input)
@@ -38282,6 +39209,9 @@
 - `EuclidRepl.validated_duration` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-validated-duration)
 
+- `EuclidRepl.validated_hyperbola_rail` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-validated-hyperbola-rail)
+
 - `EuclidRepl.validated_label_source` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-validated-label-source)
 
@@ -39178,6 +40108,12 @@
 
 - `shapes.world_render_snapshots_dense_transforms_for_interpolation` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-world-render-snapshots-dense-transforms-for-interpolation)
+
+- `shapes.world_render_sort_preserves_authored_flat_order` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-world-render-sort-preserves-authored-flat-order)
+
+- `shapes.world_render_sort_uses_view_forward_for_spatial_items` (`procedure`)
+  [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-world-render-sort-uses-view-forward-for-spatial-items)
 
 - `shapes.world_render_sorts_nonflat_items_by_visual_depth` (`procedure`)
   [Reference](Code-Odin-shapes#symbol-odin-odin-src-shapes-procedure-world-render-sorts-nonflat-items-by-visual-depth)

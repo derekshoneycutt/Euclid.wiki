@@ -2,14 +2,14 @@
 
 # Odin Package `recording`
 
-Source: [`src/animation/recording`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording)
+Source: [`src/animation/recording`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording)
 
 ## Source Files
 
-- [`src/animation/recording/codec.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin)
-- [`src/animation/recording/journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin)
-- [`src/animation/recording/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin)
-- [`src/animation/recording/playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin)
+- [`src/animation/recording/codec.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin)
+- [`src/animation/recording/journal.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin)
+- [`src/animation/recording/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin)
+- [`src/animation/recording/playback.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin)
 
 ## Enums
 
@@ -21,7 +21,7 @@ Source: [`src/animation/recording`](https://github.com/derekshoneycutt/Euclid/bl
 Journal_Request_Kind :: enum u8 {Begin, Append, Close, Discard, Save}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L298)
 
 Identify one queued or completed TEMP-journal request.
 
@@ -33,7 +33,7 @@ Identify one queued or completed TEMP-journal request.
 Validation_Error :: enum u8 {None, Invalid_Version, Invalid_Kind, Invalid_Sequence, Invalid_Identity, Duplicate_Identity, Missing_Reference, Invalid_Geometry, Invalid_Style, Invalid_Duration, Invalid_Fields, Capacity, Invalid_Order}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L281)
 
 Reason one copied action or a complete take was rejected.
 
@@ -47,9 +47,21 @@ Reason one copied action or a complete take was rejected.
 journal_action_identity_count :: proc(kind: Action_Kind) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L258)
 
 Return the number of local identities created by one action kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-journal-action-identity-count-valid"></a>
+
+### `journal_action_identity_count_valid`
+
+```odin
+journal_action_identity_count_valid :: proc(kind: Action_Kind, count: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L270)
+
+Accept the fixed construction shapes and variable three-to-five vertex polygons.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-journal-action-references-valid"></a>
 
@@ -59,9 +71,21 @@ Return the number of local identities created by one action kind.
 journal_action_references_valid :: proc(journal: ^Journal, action: Recording_Action) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L451)
 
 Validate local identities before admitting an action to the ordered journal.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-journal-action-reserved-identity-count"></a>
+
+### `journal_action_reserved_identity_count`
+
+```odin
+journal_action_reserved_identity_count :: proc(action: Recording_Action) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L278)
+
+Match preflight identity accounting to the exact identities a commit introduces.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-journal-add-action-identities"></a>
 
@@ -71,7 +95,7 @@ Validate local identities before admitting an action to the ordered journal.
 journal_add_action_identities :: proc(journal: ^Journal, action: Recording_Action) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L468)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L513)
 
 Retain introduced local identities only after request admission succeeds.
 
@@ -83,7 +107,7 @@ Retain introduced local identities only after request admission succeeds.
 journal_append :: proc(journal: ^Journal, take_generation: u64, action: Recording_Action) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L32)
 
 Validate and copy one action before advancing the accepted sequence.
 
@@ -95,7 +119,7 @@ Validate and copy one action before advancing the accepted sequence.
 journal_append_locked :: proc(journal: ^Journal, take_generation: u64, action: Recording_Action) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L45)
 
 Validate and enqueue one append while the journal lock is held.
 
@@ -107,7 +131,7 @@ Validate and enqueue one append while the journal lock is held.
 journal_append_validation :: proc(journal: ^Journal, take_generation: u64, action: Recording_Action) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L77)
 
 Check action order, lifecycle, values, and recording-local references.
 
@@ -119,7 +143,7 @@ Check action order, lifecycle, values, and recording-local references.
 journal_begin :: proc(journal: ^Journal, take_generation: u64) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L6)
 
 Open one working take and enqueue its connection-local definition row.
 
@@ -131,7 +155,7 @@ Open one working take and enqueue its connection-local definition row.
 journal_begin_with_clear :: proc(journal: ^Journal, take_generation: u64, clear_action: Recording_Action) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L107)
 
 Open a take and atomically admit its ordered start-clear action.
 
@@ -143,7 +167,7 @@ Open a take and atomically admit its ordered start-clear action.
 journal_begin_with_clear_requests :: proc(journal: ^Journal, take_generation: u64, clear_action: Recording_Action, begin_id, append_id: u64) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L138)
 
 Commit both initial requests after their values and capacity are validated.
 
@@ -155,7 +179,7 @@ Commit both initial requests after their values and capacity are validated.
 journal_cancel_append :: proc(journal: ^Journal, token: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L358)
 
 Release one preflighted admission after native construction rejects it.
 
@@ -167,7 +191,7 @@ Release one preflighted admission after native construction rejects it.
 journal_cancel_queued_save :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L713)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L756)
 
 Report an admitted save as failed if an earlier journal write invalidates it.
 
@@ -179,7 +203,7 @@ Report an admitted save as failed if an earlier journal write invalidates it.
 journal_clear_append_reservation :: proc(journal: ^Journal) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L793)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L836)
 
 Release the single outstanding animation admission reservation.
 
@@ -191,7 +215,7 @@ Release the single outstanding animation admission reservation.
 journal_close :: proc(journal: ^Journal, take_generation: u64) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L534)
 
 Close membership immediately and append an ordered close request.
 
@@ -203,7 +227,7 @@ Close membership immediately and append an ordered close request.
 journal_commit_append :: proc(journal: ^Journal, token: u64, action: Recording_Action) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L278)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L294)
 
 Commit one prepared action after its native identities are successfully reserved.
 
@@ -215,7 +239,7 @@ Commit one prepared action after its native identities are successfully reserved
 journal_commit_append_locked :: proc(journal: ^Journal, token: u64, action: Recording_Action) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L307)
 
 Validate and enqueue one prepared action while the journal lock is held.
 
@@ -227,7 +251,7 @@ Validate and enqueue one prepared action while the journal lock is held.
 journal_commit_append_validation :: proc(journal: ^Journal, token: u64, action: Recording_Action) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L317)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L333)
 
 Check that a committed action matches its open preflight reservation.
 
@@ -239,7 +263,7 @@ Check that a committed action matches its open preflight reservation.
 journal_complete :: proc(journal: ^Journal, request_id, take_generation: u64, succeeded: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L640)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L683)
 
 Publish one joined result only if its take generation is still current.
 
@@ -251,7 +275,7 @@ Publish one joined result only if its take generation is still current.
 journal_complete_discard :: proc(journal: ^Journal, succeeded: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L735)
 
 Clear take-local state only after its ordered TEMP discard succeeds.
 
@@ -263,9 +287,21 @@ Clear take-local state only after its ordered TEMP discard succeeds.
 journal_complete_result :: proc(journal: ^Journal, request: Journal_Request, take_generation: u64, succeeded: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L663)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L706)
 
 Publish or retire one joined request after its identity has been verified.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-journal-construction-references-valid"></a>
+
+### `journal_construction_references_valid`
+
+```odin
+journal_construction_references_valid :: proc(journal: ^Journal, action: Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L495)
+
+Reserve identity capacity and reject duplicates before appending a construction.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-journal-discard"></a>
 
@@ -275,7 +311,7 @@ Publish or retire one joined request after its identity has been verified.
 journal_discard :: proc(journal: ^Journal, take_generation: u64) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L607)
 
 Retire a take, retaining its ordered source when a named save was admitted.
 
@@ -287,7 +323,7 @@ Retire a take, retaining its ordered source when a named save was admitted.
 journal_enqueue :: proc(journal: ^Journal, request: Journal_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L801)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L844)
 
 Append one copied request to the bounded journal FIFO.
 
@@ -299,7 +335,7 @@ Append one copied request to the bounded journal FIFO.
 journal_has_internal_request_capacity :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L824)
 
 Allow internal cleanup to consume the one slot reserved from caller requests.
 
@@ -311,7 +347,7 @@ Allow internal cleanup to consume the one slot reserved from caller requests.
 journal_has_pending :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L441)
 
 Report queued requests that the shared userdata worker must service.
 
@@ -323,7 +359,7 @@ Report queued requests that the shared userdata worker must service.
 journal_has_request_capacity :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L799)
 
 Reserve a result slot for every accepted request and one failure cleanup.
 
@@ -335,7 +371,7 @@ Reserve a result slot for every accepted request and one failure cleanup.
 journal_has_request_capacity_for :: proc(journal: ^Journal, requested: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L768)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L811)
 
 Check caller capacity for an atomic multi-request admission.
 
@@ -347,7 +383,7 @@ Check caller capacity for an atomic multi-request admission.
 journal_is_retiring :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L393)
 
 Report retirement state without exposing concurrently-mutated journal fields.
 
@@ -359,7 +395,7 @@ Report retirement state without exposing concurrently-mutated journal fields.
 journal_mark_submitted :: proc(journal: ^Journal, request_id, take_generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L659)
 
 Move exactly the current queue head into worker-owned active storage.
 
@@ -371,7 +407,7 @@ Move exactly the current queue head into worker-owned active storage.
 journal_next_request_id :: proc(journal: ^Journal) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L747)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L790)
 
 Generate one nonzero monotonically increasing request identity.
 
@@ -383,7 +419,7 @@ Generate one nonzero monotonically increasing request identity.
 journal_peek_request :: proc(journal: ^Journal) -> (: Journal_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L646)
 
 Return the next immutable request without transferring its queue ownership.
 
@@ -395,7 +431,7 @@ Return the next immutable request without transferring its queue ownership.
 journal_prepare_append :: proc(journal: ^Journal, take_generation: u64, kind: Action_Kind, identity_count: int, reference_identity: u64 = 0) -> Journal_Admission_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L180)
 
 Reserve journal capacity before Julia reserves the corresponding native host.
 
@@ -407,7 +443,7 @@ Reserve journal capacity before Julia reserves the corresponding native host.
 journal_prepare_append_locked :: proc(journal: ^Journal, take_generation: u64, kind: Action_Kind, identity_count: int, reference_identity: u64) -> Journal_Admission_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L196)
 
 Validate and reserve one append while the journal lock is held.
 
@@ -419,7 +455,7 @@ Validate and reserve one append while the journal lock is held.
 journal_prepare_append_validation :: proc(journal: ^Journal, take_generation: u64, kind: Action_Kind, identity_count: int, reference_identity: u64) -> Journal_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L223)
 
 Check lifecycle, references, identity bounds, sequence, and request capacity.
 
@@ -431,7 +467,7 @@ Check lifecycle, references, identity bounds, sequence, and request capacity.
 journal_publish_result :: proc(journal: ^Journal, request: Journal_Request, succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L852)
 
 Add a completed request to its bounded result FIFO.
 
@@ -443,7 +479,7 @@ Add a completed request to its bounded result FIFO.
 journal_rejected_reservation :: proc(status: Journal_Admission_Result) -> Journal_Admission_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L286)
 
 Return a typed failed reservation without relying on compact named literals.
 
@@ -455,7 +491,7 @@ Return a typed failed reservation without relying on compact named literals.
 journal_reset_take :: proc(journal: ^Journal, take_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L167)
 
 Reset take-local state when a new generation becomes authoritative.
 
@@ -467,7 +503,7 @@ Reset take-local state when a new generation becomes authoritative.
 journal_retire_current :: proc(journal: ^Journal) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L403)
 
 Queue terminal retirement atomically with observing the active take generation.
 
@@ -479,7 +515,7 @@ Queue terminal retirement atomically with observing the active take generation.
 journal_save :: proc(journal: ^Journal, take_generation: u64, name: string) -> (: Journal_Admission_Result, : u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L523)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L566)
 
 Queue one exact-name save after every already-admitted action and close.
 
@@ -491,7 +527,7 @@ Queue one exact-name save after every already-admitted action and close.
 journal_schedule_failure_discard :: proc(journal: ^Journal) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L824)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L867)
 
 Ensure a failed write cannot leave a partial take eligible for save.
 
@@ -503,7 +539,7 @@ Ensure a failed write cannot leave a partial take eligible for save.
 journal_status :: proc(journal: ^Journal) -> Journal_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L372)
 
 Return a stable copy of journal lifecycle and queue state.
 
@@ -515,9 +551,21 @@ Return a stable copy of journal lifecycle and queue state.
 journal_take_result :: proc(journal: ^Journal) -> (: Journal_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/journal.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L772)
 
 Consume one generation-qualified result after its owner handles the outcome.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-journal-transform-references-valid"></a>
+
+### `journal_transform_references_valid`
+
+```odin
+journal_transform_references_valid :: proc(journal: ^Journal, action: Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/journal.odin#L472)
+
+Require transform targets and optional orientation hosts to be take-local.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-playback-activate"></a>
 
@@ -527,7 +575,7 @@ Consume one generation-qualified result after its owner handles the outcome.
 playback_activate :: proc(playback: ^Playback, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L97)
 
 Activate a fully loaded run only when its ordered Terminal segment reaches the head.
 
@@ -539,7 +587,7 @@ Activate a fully loaded run only when its ordered Terminal segment reaches the h
 playback_cancel :: proc(playback: ^Playback, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L213)
 
 Request cancellation and let the display owner retire any active native operation.
 
@@ -551,7 +599,7 @@ Request cancellation and let the display owner retire any active native operatio
 playback_complete_action :: proc(playback: ^Playback) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L178)
 
 Retire one completed action and permit the cursor to admit its successor.
 
@@ -563,7 +611,7 @@ Retire one completed action and permit the cursor to admit its successor.
 playback_complete_load :: proc(playback: ^Playback, request_id: u64, actions: []Recording_Action, succeeded: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L112)
 
 Publish one joined immutable action list after complete validation.
 
@@ -575,7 +623,7 @@ Publish one joined immutable action list after complete validation.
 playback_mark_loading :: proc(playback: ^Playback, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L82)
 
 Mark the request in flight only after its worker task has been accepted.
 
@@ -587,7 +635,7 @@ Mark the request in flight only after its worker task has been accepted.
 playback_pending_load :: proc(playback: ^Playback) -> (: Playback_Load_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L68)
 
 Copy a pending load request without changing its state before worker admission.
 
@@ -599,7 +647,7 @@ Copy a pending load request without changing its state before worker admission.
 playback_request_is_valid :: proc(identity: Playback_Request_Identity, name: string, clear_host_ids: []u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L46)
 
 Validate request generations, exact name bytes, and the bounded clear boundary.
 
@@ -611,7 +659,7 @@ Validate request generations, exact name bytes, and the bounded clear boundary.
 playback_request_load :: proc(playback: ^Playback, identity: Playback_Request_Identity, name: string, clear_host_ids: []u64) -> Playback_Admission_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L6)
 
 Admit one generation-qualified playback request and copy its clear boundary.
 
@@ -623,7 +671,7 @@ Admit one generation-qualified playback request and copy its clear boundary.
 playback_status :: proc(playback: ^Playback) -> Playback_Status_Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L194)
 
 Return the bounded playback status to a bridge caller.
 
@@ -635,9 +683,69 @@ Return the bounded playback status to a bridge caller.
 playback_take_action :: proc(playback: ^Playback) -> (: Recording_Action, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/playback.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/playback.odin#L151)
 
 Claim the next validated action for the native sequential executor.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-circle"></a>
+
+### `recording_action_circle`
+
+```odin
+recording_action_circle :: proc(sequence, identity: u64, payload: Recording_Circle_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L53)
+
+Build one resolved circle action with its signed sweep and filled state.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-circle-region"></a>
+
+### `recording_action_circle_region`
+
+```odin
+recording_action_circle_region :: proc(sequence, host, first_center, second_center: u64, payload: Recording_Circle_Region_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L135)
+
+Build one circle-region action with its ordered centers and operation kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-clear"></a>
+
+### `recording_action_clear`
+
+```odin
+recording_action_clear :: proc(sequence: u64) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L277)
+
+Build one field-free ordered clear action.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-compass-highlight"></a>
+
+### `recording_action_compass_highlight`
+
+```odin
+recording_action_compass_highlight :: proc(sequence: u64, payload: Recording_Compass_Highlight_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L225)
+
+Build a temporary compass highlight without persistent shape identities.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-cycloid"></a>
+
+### `recording_action_cycloid`
+
+```odin
+recording_action_cycloid :: proc(sequence, host, first, second: u64, payload: Recording_Cycloid_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L72)
+
+Build one cycloid action with its host and ordered rail identities.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-decode"></a>
 
@@ -647,9 +755,33 @@ Claim the next validated action for the native sequential executor.
 recording_action_decode :: proc(source: []u8) -> (: Recording_Action, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1319)
 
-Decode and validate one exact-size encoded action, rejecting unknown flag bits.
+Decode one exact-size encoded action, rejecting unknown tags and nonzero padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-decode-identities"></a>
+
+### `recording_action_decode_identities`
+
+```odin
+recording_action_decode_identities :: proc(source: []u8, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1339)
+
+Decode each ordered identity and reject bytes outside the declared list.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-decode-payload"></a>
+
+### `recording_action_decode_payload`
+
+```odin
+recording_action_decode_payload :: proc(source: []u8, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1356)
+
+Decode only the payload selected by the action tag and require canonical padding.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-encode"></a>
 
@@ -659,21 +791,141 @@ Decode and validate one exact-size encoded action, rejecting unknown flag bits.
 recording_action_encode :: proc(action: Recording_Action, destination: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1059)
 
-Encode one validated action in the versioned little-endian 88-byte format.
+Encode one validated action in the versioned 256-byte little-endian format.
 
-<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-identities-valid"></a>
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-encode-identities"></a>
 
-### `recording_action_identities_valid`
+### `recording_action_encode_identities`
 
 ```odin
-recording_action_identities_valid :: proc(action: Recording_Action) -> bool {...}
+recording_action_encode_identities :: proc(action: Recording_Action, destination: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1076)
 
-Reject duplicate or zero host and defining-point identities on a line.
+Encode ordered identity roles and values into explicit wire bytes.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-encode-payload"></a>
+
+### `recording_action_encode_payload`
+
+```odin
+recording_action_encode_payload :: proc(action: Recording_Action, destination: []u8) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1086)
+
+Encode exactly the active tagged payload and leave all other bytes canonical zero.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-from-bridge"></a>
+
+### `recording_action_from_bridge`
+
+```odin
+recording_action_from_bridge :: proc(bridge: Recording_Action_Bridge) -> (: Recording_Action, : bool) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1661)
+
+Convert a flat ABI transfer into the validated internal tagged action model.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-hyperbola"></a>
+
+### `recording_action_hyperbola`
+
+```odin
+recording_action_hyperbola :: proc(sequence, identity: u64, payload: Recording_Hyperbola_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L194)
+
+Build one hyperbola action with its analytic host identity.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-label"></a>
+
+### `recording_action_label`
+
+```odin
+recording_action_label :: proc(sequence, identity: u64, payload: Recording_Label_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L156)
+
+Build one label action with its exact bounded UTF-8 source.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-line"></a>
+
+### `recording_action_line`
+
+```odin
+recording_action_line :: proc(sequence, host, first, second: u64, payload: Recording_Line_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L33)
+
+Build one resolved line action with its ordered host and endpoint identities.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-parabola"></a>
+
+### `recording_action_parabola`
+
+```odin
+recording_action_parabola :: proc(sequence, identity: u64, payload: Recording_Parabola_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L175)
+
+Build one parabola action with its analytic host identity.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-payload-valid"></a>
+
+### `recording_action_payload_valid`
+
+```odin
+recording_action_payload_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L313)
+
+Dispatch validation to the payload type required by the action tag.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-pen-highlight"></a>
+
+### `recording_action_pen_highlight`
+
+```odin
+recording_action_pen_highlight :: proc(sequence: u64, payload: Recording_Pen_Highlight_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L213)
+
+Build a temporary pen highlight without persistent shape identities.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-point"></a>
+
+### `recording_action_point`
+
+```odin
+recording_action_point :: proc(sequence, identity: u64, payload: Recording_Point_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L14)
+
+Build one resolved point action with its recording-local host identity.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-polygon"></a>
+
+### `recording_action_polygon`
+
+```odin
+recording_action_polygon :: proc(sequence, host: u64, vertices: []u64, payload: Recording_Polygon_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L111)
+
+Build one polygon action with a host and three through five ordered vertices.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-positions-finite"></a>
 
@@ -683,21 +935,69 @@ Reject duplicate or zero host and defining-point identities on a line.
 recording_action_positions_finite :: proc(position: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L255)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2349)
 
-Require finite coordinates in both stored positions.
+Require finite coordinates in one stored position.
 
-<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-unused-fields-zero"></a>
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-roles-valid"></a>
 
-### `recording_action_unused_fields_zero`
+### `recording_action_roles_valid`
 
 ```odin
-recording_action_unused_fields_zero :: proc(action: Recording_Action, allow_duration: bool) -> bool {...}
+recording_action_roles_valid :: proc(action: Recording_Action, roles: []Identity_Role) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L928)
 
-Require every non-identity unused payload field to have its canonical zero representation.
+Require the ordered identity roles and nonzero unique values for one action.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-target-roles-valid"></a>
+
+### `recording_action_target_roles_valid`
+
+```odin
+recording_action_target_roles_valid :: proc(action: Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L863)
+
+Validate a nonempty ordered set whose members all have the Target role.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-transform"></a>
+
+### `recording_action_transform`
+
+```odin
+recording_action_transform :: proc(sequence: u64, targets: []u64, payload: Recording_Transform_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L237)
+
+Build one ordered transform referencing earlier recording-local identities.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-trochoid"></a>
+
+### `recording_action_trochoid`
+
+```odin
+recording_action_trochoid :: proc(sequence, host: u64, payload: Recording_Trochoid_Payload) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L92)
+
+Build one trochoid action with its analytic host identity.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-unused-identity-slots-zero"></a>
+
+### `recording_action_unused_identity_slots_zero`
+
+```odin
+recording_action_unused_identity_slots_zero :: proc(action: Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L948)
+
+Require unused fixed identity capacity to retain its canonical zero values.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-valid"></a>
 
@@ -707,9 +1007,57 @@ Require every non-identity unused payload field to have its canonical zero repre
 recording_action_valid :: proc(action: Recording_Action) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L299)
 
 Validate one action's version, fields, geometry, style, and identity shape.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-values"></a>
+
+### `recording_action_values`
+
+```odin
+recording_action_values :: proc(action: Recording_Action) -> Recording_Action_Values {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2211)
+
+Copy duration and visual style from the active typed payload.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-visibility"></a>
+
+### `recording_action_visibility`
+
+```odin
+recording_action_visibility :: proc(kind: Action_Kind, sequence, identity: u64) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L259)
+
+Build one take-local visibility action for an earlier host.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-action-wait"></a>
+
+### `recording_action_wait`
+
+```odin
+recording_action_wait :: proc(sequence: u64, duration: f32) -> Recording_Action {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L287)
+
+Build one explicit nonnegative wait action.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-construction"></a>
+
+### `recording_actions_register_construction`
+
+```odin
+recording_actions_register_construction :: proc(action: Recording_Action, identities: []u64, identity_count: ^int, hosts: []u64, host_count: ^int) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1037)
+
+Add fresh construction identities and their host in FIFO order.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-identities"></a>
 
@@ -719,9 +1067,21 @@ Validate one action's version, fields, geometry, style, and identity shape.
 recording_actions_register_identities :: proc(action: Recording_Action, identities: []u64, identity_count: ^int, hosts: []u64, host_count: ^int) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L985)
 
 Track introduced identities and resolve visibility references in order.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-actions-register-visibility"></a>
+
+### `recording_actions_register_visibility`
+
+```odin
+recording_actions_register_visibility :: proc(action: Recording_Action, hosts: []u64, host_count: int) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1007)
+
+Require visibility actions to target an introduced host identity.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-actions-valid"></a>
 
@@ -731,19 +1091,463 @@ Track introduced identities and resolve visibility references in order.
 recording_actions_valid :: proc(actions: []Recording_Action) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L959)
 
 Validate every recording-local reference and require a contiguous action sequence.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-actions-validate-transform-references"></a>
+
+### `recording_actions_validate_transform_references`
+
+```odin
+recording_actions_validate_transform_references :: proc(action: Recording_Action, identities: []u64, identity_count: int, hosts: []u64, host_count: int) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1016)
+
+Require ordered transforms to target identities introduced earlier in the take.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-circle-region-unused-fields-zero"></a>
+
+### `recording_bridge_circle_region_unused_fields_zero`
+
+```odin
+recording_bridge_circle_region_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2176)
+
+Require only the two radii, operation mode, and ordered centers for a region.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-common-unused-fields-zero"></a>
+
+### `recording_bridge_common_unused_fields_zero`
+
+```odin
+recording_bridge_common_unused_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1980)
+
+Reject flat fields unused by every payload kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-compass-highlight-unused-fields-zero"></a>
+
+### `recording_bridge_compass_highlight_unused_fields_zero`
+
+```odin
+recording_bridge_compass_highlight_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2132)
+
+Require only the compass highlight's radius, signed sweep, and fill flag.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-circle"></a>
+
+### `recording_bridge_copy_circle`
+
+```odin
+recording_bridge_copy_circle :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1753)
+
+Copy one circle payload from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-circle-region"></a>
+
+### `recording_bridge_copy_circle_region`
+
+```odin
+recording_bridge_copy_circle_region :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1828)
+
+Copy ordered circle centers and the explicit lens/lune discriminator.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-clear"></a>
+
+### `recording_bridge_copy_clear`
+
+```odin
+recording_bridge_copy_clear :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1957)
+
+Copy one clear control action from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-compass-highlight"></a>
+
+### `recording_bridge_copy_compass_highlight`
+
+```odin
+recording_bridge_copy_compass_highlight :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1915)
+
+Copy the compass highlight's resolved start point, signed angle, and fill.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-cycloid"></a>
+
+### `recording_bridge_copy_cycloid`
+
+```odin
+recording_bridge_copy_cycloid :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1769)
+
+Copy one cycloid payload from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-hyperbola"></a>
+
+### `recording_bridge_copy_hyperbola`
+
+```odin
+recording_bridge_copy_hyperbola :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1878)
+
+Copy branch selection and the exact hyperbola carriage rail.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-label"></a>
+
+### `recording_bridge_copy_label`
+
+```odin
+recording_bridge_copy_label :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1846)
+
+Copy a validated bounded label source from the Julia transfer value.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-line"></a>
+
+### `recording_bridge_copy_line`
+
+```odin
+recording_bridge_copy_line :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1740)
+
+Copy one line payload from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-parabola"></a>
+
+### `recording_bridge_copy_parabola`
+
+```odin
+recording_bridge_copy_parabola :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1860)
+
+Copy the complete resolved parabola and integrated instrument geometry.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-pen-highlight"></a>
+
+### `recording_bridge_copy_pen_highlight`
+
+```odin
+recording_bridge_copy_pen_highlight :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1901)
+
+Copy a temporary pen highlight's effective endpoints and timing.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-point"></a>
+
+### `recording_bridge_copy_point`
+
+```odin
+recording_bridge_copy_point :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1728)
+
+Copy one point payload from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-polygon"></a>
+
+### `recording_bridge_copy_polygon`
+
+```odin
+recording_bridge_copy_polygon :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1812)
+
+Copy vertex positions from fixed bridge vectors and packed data slots.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-transform"></a>
+
+### `recording_bridge_copy_transform`
+
+```odin
+recording_bridge_copy_transform :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1930)
+
+Copy one transform payload after validating kind and orientation flags.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-trochoid"></a>
+
+### `recording_bridge_copy_trochoid`
+
+```odin
+recording_bridge_copy_trochoid :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1788)
+
+Copy one trochoid payload after validating its explicit mode.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-visibility"></a>
+
+### `recording_bridge_copy_visibility`
+
+```odin
+recording_bridge_copy_visibility :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1950)
+
+Copy one visibility control action from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-copy-wait"></a>
+
+### `recording_bridge_copy_wait`
+
+```odin
+recording_bridge_copy_wait :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1964)
+
+Copy one wait control action from the flat bridge transfer.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-cycloid-unused-fields-zero"></a>
+
+### `recording_bridge_cycloid_unused_fields_zero`
+
+```odin
+recording_bridge_cycloid_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2141)
+
+Require only the eight defined cycloid data slots and rail fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-geometry-fields-zero"></a>
+
+### `recording_bridge_geometry_fields_zero`
+
+```odin
+recording_bridge_geometry_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2019)
+
+Reject radii and angles that are unused by the selected action kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-hyperbola-unused-fields-zero"></a>
+
+### `recording_bridge_hyperbola_unused_fields_zero`
+
+```odin
+recording_bridge_hyperbola_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2112)
+
+Require only the nine defined hyperbola payload values and branch enum.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-kind-unused-fields-zero"></a>
+
+### `recording_bridge_kind_unused_fields_zero`
+
+```odin
+recording_bridge_kind_unused_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2057)
+
+Reject fields unused by the selected curve, transform, or primitive payload.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-label-fields-zero"></a>
+
+### `recording_bridge_label_fields_zero`
+
+```odin
+recording_bridge_label_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1989)
+
+Require the source bytes and length to be used only by a valid label payload.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-label-unused-fields-zero"></a>
+
+### `recording_bridge_label_unused_fields_zero`
+
+```odin
+recording_bridge_label_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2089)
+
+Require the bounded label bytes to be the only nonzero payload extension.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-noncurve-data-zero"></a>
+
+### `recording_bridge_noncurve_data_zero`
+
+```odin
+recording_bridge_noncurve_data_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2203)
+
+Require primitive and control actions to leave curve and transform fields zero.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-parabola-unused-fields-zero"></a>
+
+### `recording_bridge_parabola_unused_fields_zero`
+
+```odin
+recording_bridge_parabola_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2100)
+
+Require only the eight defined parabola payload values.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-payload-copy"></a>
+
+### `recording_bridge_payload_copy`
+
+```odin
+recording_bridge_payload_copy :: proc(bridge: Recording_Action_Bridge, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1688)
+
+Copy exactly the bridge fields that belong to the selected action kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-pen-highlight-unused-fields-zero"></a>
+
+### `recording_bridge_pen_highlight_unused_fields_zero`
+
+```odin
+recording_bridge_pen_highlight_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2123)
+
+Require only the two positions and style needed by a pen highlight.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-polygon-unused-fields-zero"></a>
+
+### `recording_bridge_polygon_unused_fields_zero`
+
+```odin
+recording_bridge_polygon_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2162)
+
+Require only polygon vertex slots, duration, and color in the bridge payload.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-position-fields-zero"></a>
+
+### `recording_bridge_position_fields_zero`
+
+```odin
+recording_bridge_position_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2002)
+
+Reject position fields that are not consumed by the selected action kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-style-fields-zero"></a>
+
+### `recording_bridge_style_fields_zero`
+
+```odin
+recording_bridge_style_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2037)
+
+Reject style and duration fields that are unused by the selected action kind.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-transform-unused-fields-zero"></a>
+
+### `recording_bridge_transform_unused_fields_zero`
+
+```odin
+recording_bridge_transform_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2190)
+
+Require only the first two transform data slots and stored motion fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-trochoid-unused-fields-zero"></a>
+
+### `recording_bridge_trochoid_unused_fields_zero`
+
+```odin
+recording_bridge_trochoid_unused_fields_zero :: proc(bridge: Recording_Action_Bridge) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2152)
+
+Require only the defined trochoid data slots and center fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-bridge-unused-fields-zero"></a>
+
+### `recording_bridge_unused_fields_zero`
+
+```odin
+recording_bridge_unused_fields_zero :: proc(bridge: Recording_Action_Bridge, kind: Action_Kind) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1973)
+
+Reject every flat-transfer field not assigned to its selected payload type.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-circle-region-valid"></a>
+
+### `recording_circle_region_valid`
+
+```odin
+recording_circle_region_valid :: proc(action: Recording_Action, payload: Recording_Circle_Region_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L631)
+
+Validate a lens or directional lune and preserve ordered circle centers.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-circle-valid"></a>
 
 ### `recording_circle_valid`
 
 ```odin
-recording_circle_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+recording_circle_valid :: proc(action: Recording_Action, payload: Recording_Circle_Payload) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L396)
 
 Validate circle geometry, optional angles, and style.
 
@@ -755,9 +1559,237 @@ Validate circle geometry, optional angles, and style.
 recording_clear_valid :: proc(action: Recording_Action) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L903)
 
 Validate the field-free clear operation.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-compass-highlight-valid"></a>
+
+### `recording_compass_highlight_valid`
+
+```odin
+recording_compass_highlight_valid :: proc(action: Recording_Action, payload: Recording_Compass_Highlight_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L788)
+
+Validate one temporary compass highlight and preserve its signed sweep.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-curve-domain-valid"></a>
+
+### `recording_curve_domain_valid`
+
+```odin
+recording_curve_domain_valid :: proc(start, finish, frontier: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L879)
+
+Require a finite directed parameter interval and a frontier on that interval.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-cycloid-valid"></a>
+
+### `recording_cycloid_valid`
+
+```odin
+recording_cycloid_valid :: proc(action: Recording_Action, payload: Recording_Cycloid_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L419)
+
+Validate a finite rolling-circle curve and its directed final frontier.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-circle-payload"></a>
+
+### `recording_decode_circle_payload`
+
+```odin
+recording_decode_circle_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1445)
+
+Decode circle fields and reject invalid flags or noncanonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-circle-region-payload"></a>
+
+### `recording_decode_circle_region_payload`
+
+```odin
+recording_decode_circle_region_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1526)
+
+Decode ordered circle geometry and reject unknown operation or padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-clear-payload"></a>
+
+### `recording_decode_clear_payload`
+
+```odin
+recording_decode_clear_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1404)
+
+Decode the payload-free clear control and check canonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-compass-highlight-payload"></a>
+
+### `recording_decode_compass_highlight_payload`
+
+```odin
+recording_decode_compass_highlight_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1620)
+
+Decode a temporary compass highlight and reject invalid flag or padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-cycloid-payload"></a>
+
+### `recording_decode_cycloid_payload`
+
+```odin
+recording_decode_cycloid_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1465)
+
+Decode all resolved cycloid geometry and reject noncanonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-hyperbola-payload"></a>
+
+### `recording_decode_hyperbola_payload`
+
+```odin
+recording_decode_hyperbola_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1584)
+
+Decode hyperbola geometry, branch selection, and canonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-label-payload"></a>
+
+### `recording_decode_label_payload`
+
+```odin
+recording_decode_label_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1547)
+
+Decode a UTF-8 label source and require canonical unused payload bytes.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-line-payload"></a>
+
+### `recording_decode_line_payload`
+
+```odin
+recording_decode_line_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1432)
+
+Decode ordered line endpoints and reject noncanonical payload padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-parabola-payload"></a>
+
+### `recording_decode_parabola_payload`
+
+```odin
+recording_decode_parabola_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1566)
+
+Decode parabola geometry and reject noncanonical trailing fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-pen-highlight-payload"></a>
+
+### `recording_decode_pen_highlight_payload`
+
+```odin
+recording_decode_pen_highlight_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1606)
+
+Decode a temporary pen highlight and require canonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-point-payload"></a>
+
+### `recording_decode_point_payload`
+
+```odin
+recording_decode_point_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1420)
+
+Decode point fields and reject noncanonical payload padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-polygon-payload"></a>
+
+### `recording_decode_polygon_payload`
+
+```odin
+recording_decode_polygon_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1510)
+
+Decode five canonical vertex slots and reject nonzero polygon padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-transform-payload"></a>
+
+### `recording_decode_transform_payload`
+
+```odin
+recording_decode_transform_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1639)
+
+Decode stored transform intent without retaining any start pose.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-trochoid-payload"></a>
+
+### `recording_decode_trochoid_payload`
+
+```odin
+recording_decode_trochoid_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1484)
+
+Decode a trochoid and require zero mode padding and unused payload bytes.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-visibility-payload"></a>
+
+### `recording_decode_visibility_payload`
+
+```odin
+recording_decode_visibility_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1397)
+
+Decode payload-free visibility controls and check canonical padding.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-decode-wait-payload"></a>
+
+### `recording_decode_wait_payload`
+
+```odin
+recording_decode_wait_payload :: proc(source: []u8, offset: int, action: ^Recording_Action) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1411)
+
+Decode the duration control and check canonical padding.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-duration-valid"></a>
 
@@ -767,9 +1799,189 @@ Validate the field-free clear operation.
 recording_duration_valid :: proc(duration: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2361)
 
 Restrict durations to finite nonnegative seconds.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-circle-payload"></a>
+
+### `recording_encode_circle_payload`
+
+```odin
+recording_encode_circle_payload :: proc(payload: Recording_Circle_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1146)
+
+Encode the circle geometry, sweep, style, and canonical filled flag.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-circle-region-payload"></a>
+
+### `recording_encode_circle_region_payload`
+
+```odin
+recording_encode_circle_region_payload :: proc(payload: Recording_Circle_Region_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1207)
+
+Encode both circle centers, radii, directional operation, and reveal style.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-compass-highlight-payload"></a>
+
+### `recording_encode_compass_highlight_payload`
+
+```odin
+recording_encode_compass_highlight_payload :: proc(payload: Recording_Compass_Highlight_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1284)
+
+Encode a compass highlight's center, signed sweep, fill, and style.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-cycloid-payload"></a>
+
+### `recording_encode_cycloid_payload`
+
+```odin
+recording_encode_cycloid_payload :: proc(payload: Recording_Cycloid_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1160)
+
+Encode both literal rail endpoints and all effective cycloid parameters.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-hyperbola-payload"></a>
+
+### `recording_encode_hyperbola_payload`
+
+```odin
+recording_encode_hyperbola_payload :: proc(payload: Recording_Hyperbola_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1253)
+
+Encode hyperbola branch selection and its effective carriage geometry.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-label-payload"></a>
+
+### `recording_encode_label_payload`
+
+```odin
+recording_encode_label_payload :: proc(payload: Recording_Label_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1220)
+
+Encode the bounded label source and its effective reveal style.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-line-payload"></a>
+
+### `recording_encode_line_payload`
+
+```odin
+recording_encode_line_payload :: proc(payload: Recording_Line_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1135)
+
+Encode the ordered line endpoints and drawing style.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-parabola-payload"></a>
+
+### `recording_encode_parabola_payload`
+
+```odin
+recording_encode_parabola_payload :: proc(payload: Recording_Parabola_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1237)
+
+Encode the effective parabola geometry and instrument link length.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-pen-highlight-payload"></a>
+
+### `recording_encode_pen_highlight_payload`
+
+```odin
+recording_encode_pen_highlight_payload :: proc(payload: Recording_Pen_Highlight_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1271)
+
+Encode temporary pen highlight motion without persistent shape identities.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-point-payload"></a>
+
+### `recording_encode_point_payload`
+
+```odin
+recording_encode_point_payload :: proc(payload: Recording_Point_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1125)
+
+Encode the fixed point payload fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-polygon-payload"></a>
+
+### `recording_encode_polygon_payload`
+
+```odin
+recording_encode_polygon_payload :: proc(payload: Recording_Polygon_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1196)
+
+Encode all ordered polygon vertices and its reveal timing and effective color.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-transform-payload"></a>
+
+### `recording_encode_transform_payload`
+
+```odin
+recording_encode_transform_payload :: proc(payload: Recording_Transform_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1298)
+
+Encode ordered transform intent without activation-time poses.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-trochoid-payload"></a>
+
+### `recording_encode_trochoid_payload`
+
+```odin
+recording_encode_trochoid_payload :: proc(payload: Recording_Trochoid_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1177)
+
+Encode the trochoid mode, analytic geometry, final frontier, and style.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-encode-wait-payload"></a>
+
+### `recording_encode_wait_payload`
+
+```odin
+recording_encode_wait_payload :: proc(payload: Recording_Wait_Payload, destination: []u8, offset: int) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L1312)
+
+Encode the only timed control payload.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-hyperbola-valid"></a>
+
+### `recording_hyperbola_valid`
+
+```odin
+recording_hyperbola_valid :: proc(action: Recording_Action, payload: Recording_Hyperbola_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L731)
+
+Validate hyperbola branches, directed domain, and effective carriage rail.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-identity-contains"></a>
 
@@ -779,21 +1991,33 @@ Restrict durations to finite nonnegative seconds.
 recording_identity_contains :: proc(identities: []u64, identity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2339)
 
 Check identity membership without retaining native entity IDs.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-label-valid"></a>
+
+### `recording_label_valid`
+
+```odin
+recording_label_valid :: proc(action: Recording_Action, payload: Recording_Label_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L665)
+
+Validate a plain-text label without storing Julia-owned source references.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-line-valid"></a>
 
 ### `recording_line_valid`
 
 ```odin
-recording_line_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+recording_line_valid :: proc(action: Recording_Action, payload: Recording_Line_Payload) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L374)
 
-Validate a line host and its two distinct defining-point identities.
+Validate a line host and its ordered defining points.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-name-is-valid"></a>
 
@@ -803,21 +2027,165 @@ Validate a line host and its two distinct defining-point identities.
 recording_name_is_valid :: proc(name: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L467)
 
 Require a bounded, valid, nonblank UTF-8 name without altering its exact bytes.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-parabola-valid"></a>
+
+### `recording_parabola_valid`
+
+```odin
+recording_parabola_valid :: proc(action: Recording_Action, payload: Recording_Parabola_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L702)
+
+Validate the full effective parabola geometry and instrument dimensions.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-pen-highlight-valid"></a>
+
+### `recording_pen_highlight_valid`
+
+```odin
+recording_pen_highlight_valid :: proc(action: Recording_Action, payload: Recording_Pen_Highlight_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L766)
+
+Validate one temporary pen highlight and its directed two-pass path.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-point-valid"></a>
 
 ### `recording_point_valid`
 
 ```odin
-recording_point_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+recording_point_valid :: proc(action: Recording_Action, payload: Recording_Point_Payload) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L352)
 
-Validate the primitive geometry and style for a point action.
+Validate one point host and its resolved drawing values.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-area-valid"></a>
+
+### `recording_polygon_area_valid`
+
+```odin
+recording_polygon_area_valid :: proc(vertices: []geometry.Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L561)
+
+Reject zero-area polygons using the ordered XY shoelace sum.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-collinear-on-segment"></a>
+
+### `recording_polygon_collinear_on_segment`
+
+```odin
+recording_polygon_collinear_on_segment :: proc(orientation: f32, first, second, point: geometry.Vector3, eps: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L621)
+
+Check collinear segment membership using the live Terminal's XY bounds.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-edges-valid"></a>
+
+### `recording_polygon_edges_valid`
+
+```odin
+recording_polygon_edges_valid :: proc(vertices: []geometry.Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L572)
+
+Reject intersections between nonadjacent edges in the ordered polygon.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-geometry-valid"></a>
+
+### `recording_polygon_geometry_valid`
+
+```odin
+recording_polygon_geometry_valid :: proc(vertices: []geometry.Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L536)
+
+Validate polygon plane, unique vertices, nonzero area, and noncrossing edges.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-identity-valid"></a>
+
+### `recording_polygon_identity_valid`
+
+```odin
+recording_polygon_identity_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L512)
+
+Validate the ordered host and vertex identity set for a polygon action.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-orientations-straddle"></a>
+
+### `recording_polygon_orientations_straddle`
+
+```odin
+recording_polygon_orientations_straddle :: proc(p, q, eps: f32) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L616)
+
+Detect orientations on opposite sides of zero outside the shared tolerance.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-segments-intersect"></a>
+
+### `recording_polygon_segments_intersect`
+
+```odin
+recording_polygon_segments_intersect :: proc(a1, a2, b1, b2: geometry.Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L591)
+
+Match the live Terminal's tolerant XY segment-intersection rule.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-valid"></a>
+
+### `recording_polygon_valid`
+
+```odin
+recording_polygon_valid :: proc(action: Recording_Action, payload: Recording_Polygon_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L485)
+
+Validate ordered polygon geometry and its complete take-local identity set.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-vertices-valid"></a>
+
+### `recording_polygon_vertices_valid`
+
+```odin
+recording_polygon_vertices_valid :: proc(vertices: []geometry.Vector3) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L543)
+
+Require finite, coplanar vertices with no repeated positions.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-polygon-xy-cross"></a>
+
+### `recording_polygon_xy_cross`
+
+```odin
+recording_polygon_xy_cross :: proc(origin, first, second: geometry.Vector3) -> f32 {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L609)
+
+Compute the signed two-dimensional orientation used by polygon validation.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-position-is-zero"></a>
 
@@ -827,7 +2195,7 @@ Validate the primitive geometry and style for a point action.
 recording_position_is_zero :: proc(position: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2356)
 
 Check the zero position used for unused geometry fields.
 
@@ -839,7 +2207,7 @@ Check the zero position used for unused geometry fields.
 recording_read_f32 :: proc(source: []u8, offset: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2432)
 
 Read one IEEE-754 value from its exact 32-bit representation.
 
@@ -851,7 +2219,7 @@ Read one IEEE-754 value from its exact 32-bit representation.
 recording_read_u16 :: proc(source: []u8, offset: int) -> u16 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2409)
 
 Read one unsigned 16-bit value in little-endian order.
 
@@ -863,7 +2231,7 @@ Read one unsigned 16-bit value in little-endian order.
 recording_read_u32 :: proc(source: []u8, offset: int) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2414)
 
 Read one unsigned 32-bit value in little-endian order.
 
@@ -875,7 +2243,7 @@ Read one unsigned 32-bit value in little-endian order.
 recording_read_u64 :: proc(source: []u8, offset: int) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2423)
 
 Read one unsigned 64-bit value in little-endian order.
 
@@ -887,7 +2255,7 @@ Read one unsigned 64-bit value in little-endian order.
 recording_read_vector :: proc(source: []u8, offset: int) -> geometry.Vector3 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2437)
 
 Read one three-component geometry value.
 
@@ -899,7 +2267,7 @@ Read one three-component geometry value.
 recording_scalar_finite :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2371)
 
 Check one finite scalar used by copied action geometry.
 
@@ -911,9 +2279,57 @@ Check one finite scalar used by copied action geometry.
 recording_style_valid :: proc(brush: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2366)
 
 Require a finite positive effective brush value.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-transform-rotation-valid"></a>
+
+### `recording_transform_rotation_valid`
+
+```odin
+recording_transform_rotation_valid :: proc(payload: Recording_Transform_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L846)
+
+Require rotations and reflections to carry a finite directed axis.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-transform-translation-valid"></a>
+
+### `recording_transform_translation_valid`
+
+```odin
+recording_transform_translation_valid :: proc(payload: Recording_Transform_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L834)
+
+Require translations to carry no rotation-only fields.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-transform-valid"></a>
+
+### `recording_transform_valid`
+
+```odin
+recording_transform_valid :: proc(action: Recording_Action, payload: Recording_Transform_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L809)
+
+Validate one transform's ordered local targets and stored motion intent.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-trochoid-valid"></a>
+
+### `recording_trochoid_valid`
+
+```odin
+recording_trochoid_valid :: proc(action: Recording_Action, payload: Recording_Trochoid_Payload) -> Validation_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L453)
+
+Validate one analytic trochoid's resolved geometry and directed frontier.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-visibility-valid"></a>
 
@@ -923,21 +2339,21 @@ Require a finite positive effective brush value.
 recording_visibility_valid :: proc(action: Recording_Action) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L891)
 
-Validate visibility identity and reject unrelated copied fields.
+Validate one take-local visibility target.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-wait-valid"></a>
 
 ### `recording_wait_valid`
 
 ```odin
-recording_wait_valid :: proc(action: Recording_Action) -> Validation_Error {...}
+recording_wait_valid :: proc(action: Recording_Action, payload: Recording_Wait_Payload) -> Validation_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L915)
 
-Validate a wait duration and require every unrelated field to be zero.
+Validate a wait duration without accepting unrelated identity values.
 
 <a id="symbol-odin-odin-src-animation-recording-procedure-recording-write-f32"></a>
 
@@ -947,7 +2363,7 @@ Validate a wait duration and require every unrelated field to be zero.
 recording_write_f32 :: proc(destination: []u8, offset: int, value: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2396)
 
 Store one IEEE-754 value by its exact 32-bit representation.
 
@@ -959,7 +2375,7 @@ Store one IEEE-754 value by its exact 32-bit representation.
 recording_write_u16 :: proc(destination: []u8, offset: int, value: u16) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2376)
 
 Store one unsigned 16-bit value in little-endian order.
 
@@ -971,7 +2387,7 @@ Store one unsigned 16-bit value in little-endian order.
 recording_write_u32 :: proc(destination: []u8, offset: int, value: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2382)
 
 Store one unsigned 32-bit value in little-endian order.
 
@@ -983,7 +2399,7 @@ Store one unsigned 32-bit value in little-endian order.
 recording_write_u64 :: proc(destination: []u8, offset: int, value: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2389)
 
 Store one unsigned 64-bit value in little-endian order.
 
@@ -995,9 +2411,21 @@ Store one unsigned 64-bit value in little-endian order.
 recording_write_vector :: proc(destination: []u8, offset: int, value: geometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/codec.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2401)
 
 Store one three-component geometry value.
+
+<a id="symbol-odin-odin-src-animation-recording-procedure-recording-zero-bytes"></a>
+
+### `recording_zero_bytes`
+
+```odin
+recording_zero_bytes :: proc(bytes: []u8) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/codec.odin#L2329)
+
+Test that all bytes in one unused encoded suffix are canonical zero.
 
 ## Structs
 
@@ -1009,7 +2437,7 @@ Store one three-component geometry value.
 Journal_Admission_Reservation :: struct {status: Journal_Admission_Result, token: u64, sequence: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L338)
 
 Reserve one journal request while Julia completes an animation-side admission.
 
@@ -1021,7 +2449,7 @@ Reserve one journal request while Julia completes an animation-side admission.
 Journal_Result :: struct {request_id: u64, take_generation: u64, sequence: u64, kind: Journal_Request_Kind, succeeded: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L318)
 
 Preserve the exact request identity and store outcome across the worker join.
 
@@ -1033,7 +2461,7 @@ Preserve the exact request identity and store outcome across the worker join.
 Journal_Status :: struct {take_generation: u64, next_sequence: u64, request_count: u32, result_count: u32, recording: bool, closed: bool, failed: bool, retiring: bool, save_requested: bool, request_active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L345)
 
 Copy the journal state required by nonblocking Terminal status queries.
 
@@ -1042,10 +2470,10 @@ Copy the journal state required by nonblocking Terminal status queries.
 ### `Playback`
 
 ```odin
-Playback :: struct {mutex: sync.Mutex, request: Playback_Load_Request, status: Playback_Status, actions: [RECORDING_MAX_ACTIONS]Recording_Action, action_count: int, cursor: int, failure: Playback_Failure, current_action: Recording_Action, action_active: bool, wait_elapsed: f64, local_identities: [RECORDING_MAX_ENTITIES]u64, runtime_identities: [RECORDING_MAX_ENTITIES]u64, local_identity_count: int, host_identities: [RECORDING_MAX_ENTITIES]u64, host_identity_count: int, cancel_requested: bool, initial_clear_done: bool, active_execution_index: u16, active_execution_generation: u64, active_outcome_index: u16, active_outcome_generation: u64}
+Playback :: struct {mutex: sync.Mutex, request: Playback_Load_Request, status: Playback_Status, actions: [RECORDING_MAX_ACTIONS]Recording_Action, action_count: int, cursor: int, failure: Playback_Failure, current_action: Recording_Action, action_active: bool, current_action_started: bool, wait_elapsed: f64, local_identities: [RECORDING_MAX_ENTITIES]u64, runtime_identities: [RECORDING_MAX_ENTITIES]u64, local_identity_count: int, host_identities: [RECORDING_MAX_ENTITIES]u64, host_identity_count: int, cancel_requested: bool, initial_clear_done: bool, active_execution_index: u16, active_execution_generation: u64, active_outcome_index: u16, active_outcome_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L441)
 
 Playback owns immutable loaded actions and fresh runtime identities for one native run.
 
@@ -1057,7 +2485,7 @@ Playback owns immutable loaded actions and fresh runtime identities for one nati
 Playback_Load_Request :: struct {request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64, name: [RECORDING_NAME_MAX_BYTES]u8, name_length: u16, clear_host_count: u16, clear_host_ids: [RECORDING_PLAYBACK_CLEAR_CAPACITY]u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L420)
 
 Playback_Load_Request owns the exact name and clear boundary submitted by its caller.
 
@@ -1069,7 +2497,7 @@ Playback_Load_Request owns the exact name and clear boundary submitted by its ca
 Playback_Request_Identity :: struct {request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L412)
 
 Qualify one playback request across Terminal, Julia, and runtime generations.
 
@@ -1081,7 +2509,7 @@ Qualify one playback request across Terminal, Julia, and runtime generations.
 Playback_Status_Snapshot :: struct {request_id: u64, action_count: u32, cursor: u32, status: Playback_Status, failure: Playback_Failure}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L432)
 
 Playback_Status_Snapshot is safe to copy across the native bridge.
 
@@ -1090,9 +2518,33 @@ Playback_Status_Snapshot is safe to copy across the native bridge.
 ### `Recording_Action`
 
 ```odin
-Recording_Action :: struct {format_version: u16, kind: Action_Kind, sequence: u64, identity: u64, first_identity: u64, second_identity: u64, position: geometry.Vector3, second_position: geometry.Vector3, radius: f32, start_theta: f32, sweep_theta: f32, duration: f32, brush: f32, color_packed: u32, filled: bool}
+Recording_Action :: struct {format_version: u16, kind: Action_Kind, sequence: u64, identity_roles: [RECORDING_MAX_IDENTITIES_PER_ACTION]Identity_Role, identities: [RECORDING_MAX_IDENTITIES_PER_ACTION]u64, identity_count: u8, payload: Recording_Action_Payload}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/recording/model.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L244)
 
-Recording_Action owns the resolved values needed to reproduce one admitted action.
+Recording_Action owns typed values; identity roles and values pair by array index.
+
+<a id="symbol-odin-odin-src-animation-recording-struct-Recording-Action-Bridge"></a>
+
+### `Recording_Action_Bridge`
+
+```odin
+Recording_Action_Bridge :: struct {format_version: u16, kind: u8, identity_count: u8, sequence: u64, identity_roles: [RECORDING_MAX_IDENTITIES_PER_ACTION]u8, identities: [RECORDING_MAX_IDENTITIES_PER_ACTION]u64, position: geometry.Vector3, second_position: geometry.Vector3, radius: f32, start_theta: f32, sweep_theta: f32, duration: f32, brush: f32, color_packed: u32, filled: bool, axis_b: geometry.Vector3, data: [10]f32, reference_identity: u64, payload_flags: u8, payload_mode: u8, label_source: [RECORDING_LABEL_SOURCE_MAX_BYTES]u8, label_length: u16}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L255)
+
+Recording_Action_Bridge is a C-compatible transfer shape, not stored bytes.
+
+<a id="symbol-odin-odin-src-animation-recording-struct-Recording-Action-Values"></a>
+
+### `Recording_Action_Values`
+
+```odin
+Recording_Action_Values :: struct {duration: f32, brush: f32, color_packed: u32, valid: bool}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/recording/model.odin#L236)
+
+Recording_Action_Values exposes shared playback fields without a tuple.

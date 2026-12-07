@@ -2,11 +2,11 @@
 
 # Odin Package `viewmessages`
 
-Source: [`src/view/messages`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages)
+Source: [`src/view/messages`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages)
 
 ## Source Files
 
-- [`src/view/messages/messages.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages/messages.odin)
+- [`src/view/messages/messages.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages/messages.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/messages`](https://github.com/derekshoneycutt/Euclid/blob/930
 shell_content_generation :: proc(state: ^core.Euclid_General_State) -> ^contentdata.Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages/messages.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages/messages.odin#L9)
 
 Borrow the current complete content generation at a display-owned call boundary.
 
@@ -30,7 +30,7 @@ Borrow the current complete content generation at a display-owned call boundary.
 shell_format :: proc(state: ^core.Euclid_General_State, id: contentdata.Content_Message_Id, arguments: []contentdata.Content_Format_Argument, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages/messages.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages/messages.odin#L84)
 
 Format ephemeral text into the caller's bounded owner and report every failure.
 
@@ -42,7 +42,7 @@ Format ephemeral text into the caller's bounded owner and report every failure.
 shell_message :: proc(state: ^core.Euclid_General_State, id: contentdata.Content_Message_Id) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages/messages.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages/messages.odin#L59)
 
 Return a display-owned static label; failures are explicit diagnostics, not prose fallbacks.
 
@@ -54,6 +54,6 @@ Return a display-owned static label; failures are explicit diagnostics, not pros
 shell_messages_refresh :: proc(runtime: ^messagesmodel.Label_Cache, generation: ^contentdata.Content_Generation) -> contentdata.Content_Message_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/messages/messages.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/messages/messages.odin#L24)
 
 Refresh static labels transactionally into display-owned storage, never SQL/arena views.

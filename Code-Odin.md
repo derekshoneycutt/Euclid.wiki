@@ -100,6 +100,8 @@
 
 - [`inputbackend`](Code-Odin-inputbackend) - No package summary.
 
+- [`inspectionview`](Code-Odin-inspectionview) - No package summary.
+
 - [`julia_host`](Code-Odin-julia-host) - No package summary.
 
 - [`libraryservice`](Code-Odin-libraryservice) - No package summary.
@@ -270,7 +272,7 @@
 
 - [`viewmessages`](Code-Odin-viewmessages) - No package summary.
 
-- [`viewmodel`](Code-Odin-viewmodel) - Return one target with its focus owner and optional stable interaction identity.
+- [`viewmodel`](Code-Odin-viewmodel) - No package summary.
 
 - [`viewpreferences`](Code-Odin-viewpreferences) - No package summary.
 

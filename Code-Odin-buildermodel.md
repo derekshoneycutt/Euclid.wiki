@@ -2,13 +2,13 @@
 
 # Odin Package `buildermodel`
 
-Source: [`src/animation/builder`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder)
+Source: [`src/animation/builder`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder)
 
 ## Source Files
 
-- [`src/animation/builder/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin)
-- [`src/animation/builder/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin)
-- [`src/animation/builder/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin)
+- [`src/animation/builder/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin)
+- [`src/animation/builder/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin)
+- [`src/animation/builder/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin)
 
 ## Enums
 
@@ -20,7 +20,7 @@ Source: [`src/animation/builder`](https://github.com/derekshoneycutt/Euclid/blob
 Job_Kind :: enum u8 {Construct_Point, Edit_Point_Style, Hide_Point, Show_Point, Move_Point, Construct_Line, Construct_Circle, Edit_Line_Style, Hide_Line, Show_Line, Move_Line_Endpoint, Move_Line, Edit_Circle_Style, Hide_Circle, Show_Circle, Move_Circle, Resize_Circle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L95)
 
 Select one operation in the bounded Builder FIFO.
 
@@ -32,7 +32,7 @@ Select one operation in the bounded Builder FIFO.
 Point_State :: enum u8 {Pending, Constructing, Ready, Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L139)
 
 Track logical point identity independently of native entity reservation.
 
@@ -46,7 +46,7 @@ Track logical point identity independently of native entity reservation.
 circle_creation_clamps_to_minimum_and_board_maximum :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L264)
 
 Resolve circle placement clicks and drags to valid bounded board radii.
 
@@ -58,7 +58,7 @@ Resolve circle placement clicks and drags to valid bounded board radii.
 circle_creation_rejects_invalid_centers_and_pointer_values :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L287)
 
 Reject infeasible centers and non-finite or off-board placement values.
 
@@ -70,7 +70,7 @@ Reject infeasible centers and non-finite or off-board placement values.
 circle_distance_xy :: proc(first, second: coregeometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L129)
 
 Measure center-to-pointer distance in board-plane units.
 
@@ -82,7 +82,7 @@ Measure center-to-pointer distance in board-plane units.
 circle_geometry_is_valid :: proc(circle: Circle_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L96)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L99)
 
 Validate the rounded, stored center and radius against the whole board.
 
@@ -94,7 +94,7 @@ Validate the rounded, stored center and radius against the whole board.
 circle_max_radius :: proc(center: coregeometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L107)
 
 Return the largest radius that keeps a circle wholly inside the board.
 
@@ -106,7 +106,7 @@ Return the largest radius that keeps a circle wholly inside the board.
 circle_point_is_in_board :: proc(point: coregeometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L112)
 
 Validate one finite center on the normalized Builder board plane.
 
@@ -118,7 +118,7 @@ Validate one finite center on the normalized Builder board plane.
 circle_radius_clamps_at_each_board_edge :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L370)
 
 Radius limits follow whichever edge is closest to the fixed center.
 
@@ -130,7 +130,7 @@ Radius limits follow whichever edge is closest to the fixed center.
 circle_radius_edits_clamp_to_minimum_and_center_clearance :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L300)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L306)
 
 Clamp edited radii and revalidate the rounded stored result.
 
@@ -142,7 +142,7 @@ Clamp edited radii and revalidate the rounded stored result.
 circle_resolve_creation :: proc(center, requested_point: coregeometry.Vector3) -> (: Circle_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L23)
 
 Resolve a placement to a positive in-board circle, clamping its radius.
 
@@ -154,7 +154,7 @@ Resolve a placement to a positive in-board circle, clamping its radius.
 circle_resolve_radius :: proc(circle: Circle_Geometry, requested_radius: f32) -> (: Circle_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L44)
 
 Resolve one radius edit without changing the fixed center.
 
@@ -166,7 +166,7 @@ Resolve one radius edit without changing the fixed center.
 circle_resolve_translation :: proc(circle: Circle_Geometry, requested_center: coregeometry.Vector3) -> (: Circle_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L58)
 
 Translate a circle within its radius-dependent feasible center rectangle.
 
@@ -178,7 +178,7 @@ Translate a circle within its radius-dependent feasible center rectangle.
 circle_scalar_is_finite :: proc(value: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L124)
 
 Reject NaN and infinity in stored or requested radius values.
 
@@ -190,7 +190,7 @@ Reject NaN and infinity in stored or requested radius values.
 circle_translation_clamps_all_edges_and_corners :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L347)
 
 Keep every edge and corner reachable without changing the translated radius.
 
@@ -202,7 +202,7 @@ Keep every edge and corner reachable without changing the translated radius.
 circle_translation_clamps_edges_and_rejects_invalid_planes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L325)
 
 Clamp translated centers to the radius-dependent edges and corners.
 
@@ -214,7 +214,7 @@ Clamp translated centers to the radius-dependent edges and corners.
 circle_translation_repair_rounding :: proc(circle: Circle_Geometry) -> Circle_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L78)
 
 Nudge a clamped boundary inward when subtraction rounded its clearance short.
 
@@ -226,7 +226,7 @@ Nudge a clamped boundary inward when subtraction rounded its clearance short.
 circle_vector_is_finite :: proc(value: coregeometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L118)
 
 Reject every non-finite center coordinate before geometry calculations.
 
@@ -238,7 +238,7 @@ Reject every non-finite center coordinate before geometry calculations.
 line_consider_candidate :: proc(anchor, candidate, requested: coregeometry.Vector3, selection: ^Line_Candidate_Selection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L320)
 
 Keep a feasible candidate with deterministic endpoint-coordinate tie breaking.
 
@@ -250,7 +250,7 @@ Keep a feasible candidate with deterministic endpoint-coordinate tie breaking.
 line_distance_xy :: proc(first, second: coregeometry.Vector3) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L392)
 
 Measure defining-center separation in board-plane units.
 
@@ -262,7 +262,7 @@ Measure defining-center separation in board-plane units.
 line_fixed_and_moving_positions :: proc(line: Line_Geometry, endpoint: Line_Endpoint_Kind) -> (: coregeometry.Vector3, : coregeometry.Vector3) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L237)
 
 Resolve fixed and moving endpoint positions for one typed endpoint identity.
 
@@ -274,7 +274,7 @@ Resolve fixed and moving endpoint positions for one typed endpoint identity.
 line_geometry_enforces_minimum_around_threshold :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L73)
 
 Extend short drags in their direction and preserve exact-or-long targets.
 
@@ -286,7 +286,7 @@ Extend short drags in their direction and preserve exact-or-long targets.
 line_geometry_exact_click_uses_positive_x :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L61)
 
 Resolve an exact click to the documented positive-X minimum direction.
 
@@ -298,7 +298,7 @@ Resolve an exact click to the documented positive-X minimum direction.
 line_geometry_extends_short_gesture_directionally :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L103)
 
 Extend a short nonzero gesture without changing its requested direction.
 
@@ -310,7 +310,7 @@ Extend a short nonzero gesture without changing its requested direction.
 line_geometry_first_endpoint_clamps_minimum_and_corner_resize :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L205)
 
 Clamp the first endpoint while preserving its fixed second endpoint.
 
@@ -322,7 +322,7 @@ Clamp the first endpoint while preserving its fixed second endpoint.
 line_geometry_is_valid :: proc(line: Line_Geometry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L261)
 
 Validate finite board-space endpoints and the actual stored minimum distance.
 
@@ -334,7 +334,7 @@ Validate finite board-space endpoints and the actual stored minimum distance.
 line_geometry_preserves_long_creation_gesture :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L49)
 
 Preserve a board-valid requested endpoint when its distance meets the minimum.
 
@@ -346,7 +346,7 @@ Preserve a board-valid requested endpoint when its distance meets the minimum.
 line_geometry_rejects_invalid_endpoints :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L250)
 
 Reject non-finite, out-of-board, and nonzero-plane endpoints explicitly.
 
@@ -358,7 +358,7 @@ Reject non-finite, out-of-board, and nonzero-plane endpoints explicitly.
 line_geometry_resize_allows_reversal :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L190)
 
 Allow an endpoint to cross to the other side when the requested distance is valid.
 
@@ -370,7 +370,7 @@ Allow an endpoint to cross to the other side when the requested distance is vali
 line_geometry_resize_coincidence_keeps_last_side :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L141)
 
 Clamp a near-coincident resize along the endpoint's last valid side.
 
@@ -382,7 +382,7 @@ Clamp a near-coincident resize along the endpoint's last valid side.
 line_geometry_resize_enforces_minimum_around_threshold :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L156)
 
 Clamp undersized resize requests while retaining valid boundary targets.
 
@@ -394,7 +394,7 @@ Clamp undersized resize requests while retaining valid boundary targets.
 line_geometry_reverses_at_board_edge :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L116)
 
 Reverse a short gesture when its requested extension exits the board.
 
@@ -406,7 +406,7 @@ Reverse a short gesture when its requested extension exits the board.
 line_geometry_uses_nearest_feasible_corner_direction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L128)
 
 Choose the closest feasible edge direction with the stable corner fallback.
 
@@ -418,7 +418,7 @@ Choose the closest feasible edge direction with the stable corner fallback.
 line_minimum_endpoint :: proc(anchor, direction: coregeometry.Vector3) -> (: coregeometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L349)
 
 Return the exact requested minimum endpoint only when it remains valid after rounding.
 
@@ -430,7 +430,7 @@ Return the exact requested minimum endpoint only when it remains valid after rou
 line_nearest_feasible_direction :: proc(anchor, requested: coregeometry.Vector3) -> (: Line_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L277)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L292)
 
 Find the feasible board-edge direction with the smallest angular change.
 
@@ -442,7 +442,7 @@ Find the feasible board-edge direction with the smallest angular change.
 line_normalize_direction :: proc(direction: coregeometry.Vector3) -> (: coregeometry.Vector3, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L366)
 
 Normalize a finite, nonzero direction in the board plane.
 
@@ -454,7 +454,7 @@ Normalize a finite, nonzero direction in the board plane.
 line_point_is_in_board :: proc(point: coregeometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L379)
 
 Validate one finite board-space point at the Builder's z plane.
 
@@ -466,7 +466,7 @@ Validate one finite board-space point at the Builder's z plane.
 line_point_precedes :: proc(left, right: coregeometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L343)
 
 Prefer lower x, then lower y, to make equal-angle boundary choices stable.
 
@@ -478,7 +478,7 @@ Prefer lower x, then lower y, to make equal-angle boundary choices stable.
 line_replace_endpoint :: proc(line: Line_Geometry, endpoint: Line_Endpoint_Kind, position: coregeometry.Vector3) -> Line_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L247)
 
 Replace only the endpoint selected by an explicit endpoint kind.
 
@@ -490,7 +490,7 @@ Replace only the endpoint selected by an explicit endpoint kind.
 line_resolve_creation :: proc(first, requested_second: coregeometry.Vector3) -> (: Line_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L136)
 
 Resolve a short creation gesture to a valid in-board line of minimum length.
 
@@ -502,7 +502,7 @@ Resolve a short creation gesture to a valid in-board line of minimum length.
 line_resolve_endpoint_move :: proc(line: Line_Geometry, endpoint: Line_Endpoint_Kind, requested: coregeometry.Vector3) -> (: Line_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L158)
 
 Resolve one endpoint resize while leaving its opposite endpoint unchanged.
 
@@ -514,7 +514,7 @@ Resolve one endpoint resize while leaving its opposite endpoint unchanged.
 line_resolve_minimum_direction :: proc(anchor, direction: coregeometry.Vector3) -> (: Line_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L268)
 
 Resolve the requested direction, its exact reverse, then the nearest feasible direction.
 
@@ -526,7 +526,7 @@ Resolve the requested direction, its exact reverse, then the nearest feasible di
 line_resolve_translation :: proc(line: Line_Geometry, requested: coregeometry.Vector3) -> (: Line_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L186)
 
 Translate a line rigidly within the board, allowing motion along its edges.
 
@@ -538,7 +538,7 @@ Translate a line rigidly within the board, allowing motion along its edges.
 line_translation_clamps_delta_and_slides :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L9)
 
 Clamp one shared translation independently at every edge and corner.
 
@@ -550,7 +550,7 @@ Clamp one shared translation independently at every edge and corner.
 line_translation_keeps_minimum_after_rounding :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry_test.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry_test.odin#L35)
 
 Preserve a valid minimum-length line when float rounding shortens a translation.
 
@@ -562,7 +562,7 @@ Preserve a valid minimum-length line when float rounding shortens a translation.
 line_translation_repair_rounding :: proc(line: Line_Geometry) -> Line_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L210)
 
 Correct representational shortening of a minimum-length translated line.
 
@@ -574,7 +574,7 @@ Correct representational shortening of a minimum-length translated line.
 line_vector_is_finite :: proc(value: coregeometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/geometry.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/geometry.odin#L385)
 
 Reject every non-finite coordinate before geometry calculations.
 
@@ -588,7 +588,7 @@ Reject every non-finite coordinate before geometry calculations.
 Circle_Identity :: struct {generation: u64, id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L57)
 
 Identify a circle within one Builder generation.
 
@@ -600,7 +600,7 @@ Identify a circle within one Builder generation.
 Circle_Record :: struct {identity: Circle_Identity, creation_order: u64, entity: u64, circle_geometry: Circle_Geometry, color: corecolor.Color_RGBA8, brush_size: f32, visible: bool, state: Circle_State, preview_active: bool, preview_geometry: Circle_Geometry, preview_command: Command_Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L202)
 
 Retain the logical circle, native arc host, and captured construction style.
 
@@ -612,7 +612,7 @@ Retain the logical circle, native arc host, and captured construction style.
 Command_Identity :: struct {generation: u64, id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L89)
 
 Identify one accepted command within one Builder generation.
 
@@ -624,7 +624,7 @@ Identify one accepted command within one Builder generation.
 Job :: struct {identity: Command_Identity, kind: Job_Kind, point: Point_Identity, line: Line_Identity, circle: Circle_Identity, endpoint: Line_Endpoint_Kind, position: geometry.Vector3, first_position: geometry.Vector3, second_position: geometry.Vector3, circle_geometry: Circle_Geometry, style: Point_Style_Edit}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L124)
 
 Hold one immutable accepted Builder command.
 
@@ -636,7 +636,7 @@ Hold one immutable accepted Builder command.
 Line_Endpoint_Identity :: struct {line: Line_Identity, endpoint: Line_Endpoint_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L68)
 
 Identify one native defining transform without making it a Builder point.
 
@@ -648,7 +648,7 @@ Identify one native defining transform without making it a Builder point.
 Line_Identity :: struct {generation: u64, id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L51)
 
 Identify a line within one Builder generation.
 
@@ -660,7 +660,7 @@ Identify a line within one Builder generation.
 Line_Record :: struct {identity: Line_Identity, creation_order: u64, first_endpoint: Line_Endpoint_Identity, second_endpoint: Line_Endpoint_Identity, shape_entity: u64, first_entity: u64, second_entity: u64, first_position: geometry.Vector3, second_position: geometry.Vector3, color: corecolor.Color_RGBA8, brush_size: f32, visible: bool, state: Line_State, preview_active: bool, preview_first: geometry.Vector3, preview_second: geometry.Vector3, preview_command: Command_Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L169)
 
 Retain the logical line, its native endpoint identities, and captured style.
 
@@ -672,7 +672,7 @@ Retain the logical line, its native endpoint identities, and captured style.
 Point_Identity :: struct {generation: u64, id: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L45)
 
 Identify a point within one Builder generation.
 
@@ -684,7 +684,7 @@ Identify a point within one Builder generation.
 Point_Record :: struct {identity: Point_Identity, creation_order: u64, entity: u64, position: geometry.Vector3, color: corecolor.Color_RGBA8, brush_size: f32, visible: bool, state: Point_State, preview_active: bool, preview_position: geometry.Vector3, preview_command: Command_Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L147)
 
 Retain the captured initial style and current native point projection.
 
@@ -696,7 +696,7 @@ Retain the captured initial style and current native point projection.
 Point_Style_Edit :: struct {color_set: bool, color: corecolor.Color_RGBA8, brush_set: bool, brush_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L116)
 
 Hold the per-field style values captured when a command is accepted.
 
@@ -708,7 +708,7 @@ Hold the per-field style values captured when a command is accepted.
 Runtime :: struct {generation: u64, next_command_id: u64, next_point_id: u64, next_line_id: u64, next_circle_id: u64, base_entity_count: u32, jobs: [BUILDER_JOB_CAPACITY]Job, job_head: int, job_count: int, points: [BUILDER_POINT_CAPACITY]Point_Record, point_count: int, lines: [BUILDER_LINE_CAPACITY]Line_Record, line_count: int, circles: [BUILDER_CIRCLE_CAPACITY]Circle_Record, circle_count: int, active_operation: bool, active_reservation: operations.Active_Operation_Reservation, failed: bool, tool: Tool_Mode, color: corecolor.Color_RGBA8, palette_index: int, brush_size: f32, placement_phase: Placement_Phase, placement_anchor_position: geometry.Vector3, placement_position: geometry.Vector3, placement_status: Placement_Status, gesture_active: bool, gesture_tool: Tool_Mode, gesture_style: Point_Style_Edit, drag_active: bool, drag_moved: bool, drag_point: Point_Identity, drag_press: geometry.Vector2, drag_offset: geometry.Vector3, drag_original: geometry.Vector3, line_endpoint_drag_active: bool, line_endpoint_drag_moved: bool, line_endpoint_drag_line: Line_Identity, line_endpoint_drag_endpoint: Line_Endpoint_Kind, line_endpoint_drag_press: geometry.Vector2, line_endpoint_drag_offset: geometry.Vector3, line_endpoint_drag_original: Line_Geometry, line_endpoint_drag_preview: Line_Geometry, line_drag_active: bool, line_drag_moved: bool, line_drag_line: Line_Identity, line_drag_press: geometry.Vector2, line_drag_pointer: geometry.Vector3, line_drag_original: Line_Geometry, line_drag_preview: Line_Geometry, circle_drag_active: bool, circle_drag_moved: bool, circle_drag_kind: Circle_Drag_Kind, circle_drag_circle: Circle_Identity, circle_drag_revision: u64, circle_drag_press: geometry.Vector2, circle_drag_pointer: geometry.Vector3, circle_drag_direction: geometry.Vector3, circle_drag_original: Circle_Geometry, circle_drag_preview: Circle_Geometry, selected_point: Point_Identity, selected_line: Line_Identity, selected_circle: Circle_Identity, selection: Selection, waiting_point: Point_Identity, waiting_line: Line_Identity, waiting_circle: Circle_Identity, selection_revision: u64, style_draft_point: Point_Identity, style_draft_line: Line_Identity, style_draft_circle: Circle_Identity, style_draft_color: corecolor.Color_RGBA8, style_draft_brush_size: f32, style_draft_color_dirty: bool, style_draft_brush_dirty: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L217)
 
 Own the bounded FIFO, shape records, active result, and generation counters.
 
@@ -720,6 +720,6 @@ Own the bounded FIFO, shape records, active result, and generation counters.
 Selection :: struct {kind: Selection_Kind, point: Point_Identity, line: Line_Identity, circle: Circle_Identity}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/builder/model.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/builder/model.odin#L81)
 
 Select one generation-qualified Builder object without ambiguous numeric IDs.

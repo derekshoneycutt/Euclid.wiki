@@ -2,13 +2,13 @@
 
 # Odin Package `syntax`
 
-Source: [`src/sharing/syntax`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax)
+Source: [`src/sharing/syntax`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax)
 
 ## Source Files
 
-- [`src/sharing/syntax/limits.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/limits.odin)
-- [`src/sharing/syntax/reader.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin)
-- [`src/sharing/syntax/writer.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin)
+- [`src/sharing/syntax/limits.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/limits.odin)
+- [`src/sharing/syntax/reader.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin)
+- [`src/sharing/syntax/writer.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/sharing/syntax`](https://github.com/derekshoneycutt/Euclid/blob/93
 bytes_contain :: proc(value: []u8, target: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L380)
 
 Return whether a byte slice contains the requested byte.
 
@@ -32,7 +32,7 @@ Return whether a byte slice contains the requested byte.
 delimiter_collides :: proc(payload: []u8, terminator: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L356)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L356)
 
 Return whether a delimiter appears as a complete payload line.
 
@@ -44,7 +44,7 @@ Return whether a delimiter appears as a complete payload line.
 strings_contains_line_break :: proc(value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L370)
 
 Return whether a string includes either forbidden line-ending byte.
 
@@ -56,7 +56,7 @@ Return whether a string includes either forbidden line-ending byte.
 syntax_block_active_mode :: proc(reader: ^Reader) -> Block_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L387)
 
 Select the consuming state implied by the pending block descriptor.
 
@@ -68,7 +68,7 @@ Select the consuming state implied by the pending block descriptor.
 syntax_block_append :: proc(reader: ^Reader, bytes: []u8, with_lf: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L707)
 
 Retain block bytes only when delivery was selected, enforcing its fixed capacity.
 
@@ -80,7 +80,7 @@ Retain block bytes only when delivery was selected, enforcing its fixed capacity
 syntax_block_begin :: proc(reader: ^Reader, record: json.Object, has_end_block, has_count_block: bool) -> (event: bool, failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L599)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L599)
 
 Validate a literal-block descriptor and suspend for the caller's action.
 
@@ -92,7 +92,7 @@ Validate a literal-block descriptor and suspend for the caller's action.
 syntax_block_deliver :: proc(reader: ^Reader, destination: []u8, overflow_is_event := false) -> Diagnostic {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L344)
 
 Select a caller-owned destination, optionally reporting overflow at block end.
 
@@ -104,7 +104,7 @@ Select a caller-owned destination, optionally reporting overflow at block end.
 syntax_block_descriptor :: proc(reader: ^Reader, record: json.Object, has_count_block: bool) -> Block_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L635)
 
 Validate the selected block-length or delimiter descriptor.
 
@@ -116,7 +116,7 @@ Validate the selected block-length or delimiter descriptor.
 syntax_block_prefix_valid :: proc(prefix: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L340)
 
 Validate a reusable JSON prefix before appending one block descriptor member.
 
@@ -128,7 +128,7 @@ Validate a reusable JSON prefix before appending one block descriptor member.
 syntax_block_skip :: proc(reader: ^Reader) -> Diagnostic {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L370)
 
 Select discard mode for a pending literal block without retaining its payload.
 
@@ -140,7 +140,7 @@ Select discard mode for a pending literal block without retaining its payload.
 syntax_block_write :: proc(reader: ^Reader, bytes: []u8, with_lf: bool, remaining: int, overflowed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L733)
 
 Copy the bounded block prefix and track whether delivery omitted any bytes.
 
@@ -152,7 +152,7 @@ Copy the bounded block prefix and track whether delivery omitted any bytes.
 syntax_consume_byte :: proc(reader: ^Reader, byte: u8) -> (status: Byte_Status, diagnostic: Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L197)
 
 Consume one byte and report whether it completed an event or failed.
 
@@ -164,7 +164,7 @@ Consume one byte and report whether it completed an event or failed.
 syntax_consume_counted_framing :: proc(reader: ^Reader, byte: u8) -> (: Byte_Status, : Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L234)
 
 Consume the exact LF separating counted payload bytes from the next record.
 
@@ -176,7 +176,7 @@ Consume the exact LF separating counted payload bytes from the next record.
 syntax_consume_delimiter_byte :: proc(reader: ^Reader, byte: u8) -> (: Byte_Status, : Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L246)
 
 Consume delimiter payload bytes and publish completed block lines.
 
@@ -188,7 +188,7 @@ Consume delimiter payload bytes and publish completed block lines.
 syntax_consume_record_byte :: proc(reader: ^Reader, byte: u8) -> (: Byte_Status, : Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L270)
 
 Consume record bytes and parse a completed LF-terminated line.
 
@@ -200,7 +200,7 @@ Consume record bytes and parse a completed LF-terminated line.
 syntax_delimiter_line :: proc(reader: ^Reader) -> (event: bool, failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L676)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L676)
 
 Compare one complete delimiter line and preserve payload line feeds exactly.
 
@@ -212,7 +212,7 @@ Compare one complete delimiter line and preserve payload line feeds exactly.
 syntax_fail :: proc(reader: ^Reader, rule: Rule, line: int) -> (: int, : Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L781)
 
 Record a fatal parser error and return it through the feed API.
 
@@ -224,7 +224,7 @@ Record a fatal parser error and return it through the feed API.
 syntax_fail_value :: proc(reader: ^Reader, rule: Rule, line: int) -> Diagnostic {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L787)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L787)
 
 Capture the current scope identity and make the parser terminally failed.
 
@@ -236,7 +236,7 @@ Capture the current scope identity and make the parser terminally failed.
 syntax_feed :: proc(reader: ^Reader, bytes: []u8, is_final: bool) -> (consumed: int, diagnostic: Diagnostic) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L125)
 
 Consume bytes through the next event; the return count leaves later bytes to the caller.
 
@@ -248,7 +248,7 @@ Consume bytes through the next event; the return count leaves later bytes to the
 syntax_feed_preflight :: proc(reader: ^Reader, byte_count: int) -> Syntax_Feed_Check {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L154)
 
 Reject invalid reader states before syntax_feed starts consuming a chunk.
 
@@ -260,7 +260,7 @@ Reject invalid reader states before syntax_feed starts consuming a chunk.
 syntax_finish :: proc(reader: ^Reader) -> Diagnostic {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L293)
 
 Validate end-of-input after the final caller chunk has been consumed.
 
@@ -272,7 +272,7 @@ Validate end-of-input after the final caller chunk has been consumed.
 syntax_line_append :: proc(reader: ^Reader, byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L398)
 
 Append one record or delimiter byte without growing the caller's buffer.
 
@@ -284,7 +284,7 @@ Append one record or delimiter byte without growing the caller's buffer.
 syntax_next :: proc(reader: ^Reader) -> Event {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L315)
 
 Return the next event; record data remains valid until the following pull.
 
@@ -296,7 +296,7 @@ Return the next event; record data remains valid until the following pull.
 syntax_parse_json_record :: proc(reader: ^Reader, line: []u8) -> (: json.Object, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L461)
 
 Parse one record using only the reusable JSON scratch arena.
 
@@ -308,7 +308,7 @@ Parse one record using only the reusable JSON scratch arena.
 syntax_parse_record :: proc(reader: ^Reader, line: []u8) -> (: json.Object, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L438)
 
 Validate a JSON line and parse it entirely within the borrowed scratch arena.
 
@@ -320,7 +320,7 @@ Validate a JSON line and parse it entirely within the borrowed scratch arena.
 syntax_queue_block_end :: proc(reader: ^Reader) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L755)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L755)
 
 Publish block completion and release the borrowed destination.
 
@@ -332,7 +332,7 @@ Publish block completion and release the borrowed destination.
 syntax_reader_init :: proc(reader: ^Reader, line_buffer, json_scratch: []u8, limits := DEFAULT_LIMITS) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L100)
 
 Initialize a reader over caller-owned record and JSON scratch buffers.
 
@@ -344,7 +344,7 @@ Initialize a reader over caller-owned record and JSON scratch buffers.
 syntax_record_event :: proc(reader: ^Reader, record: json.Object) -> (event: bool, failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L487)
 
 Interpret scope and block framing members before publishing a record event.
 
@@ -356,7 +356,7 @@ Interpret scope and block framing members before publishing a record event.
 syntax_record_line :: proc(reader: ^Reader) -> (event: bool, failed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L409)
 
 Parse one complete record line and publish its syntax event.
 
@@ -368,7 +368,7 @@ Parse one complete record line and publish its syntax event.
 syntax_scope_begin_record :: proc(reader: ^Reader, record: json.Object) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L569)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L569)
 
 Validate and push the scope opened by a record's begin member.
 
@@ -380,7 +380,7 @@ Validate and push the scope opened by a record's begin member.
 syntax_scope_end_record :: proc(reader: ^Reader, record: json.Object) -> Scope_End_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L524)
 
 Validate and publish a matching innermost scope end.
 
@@ -392,7 +392,7 @@ Validate and publish a matching innermost scope end.
 syntax_whitespace_only :: proc(line: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L771)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L771)
 
 Identify record lines containing only framing whitespace.
 
@@ -404,7 +404,7 @@ Identify record lines containing only framing whitespace.
 syntax_write_two_digits :: proc(destination: []u8, value: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L334)
 
 Write a fixed-width two-digit decimal field.
 
@@ -416,7 +416,7 @@ Write a fixed-width two-digit decimal field.
 syntax_writer_counted_block :: proc(writer: ^Writer, record_prefix: string, payload: []u8) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L241)
 
 Emit a byte-counted block with an exact decimal payload length.
 
@@ -428,7 +428,7 @@ Emit a byte-counted block with an exact decimal payload length.
 syntax_writer_delimited_block :: proc(writer: ^Writer, record_prefix: string, payload: []u8, terminator: string) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L186)
 
 Emit a delimiter block with an escaped descriptor and exact payload bytes.
 
@@ -440,7 +440,7 @@ Emit a delimiter block with an escaped descriptor and exact payload bytes.
 syntax_writer_delimited_payload :: proc(writer: ^Writer, payload: []u8, terminator: string) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L215)
 
 Emit a validated delimiter payload and its exact terminator framing.
 
@@ -452,7 +452,7 @@ Emit a validated delimiter payload and its exact terminator framing.
 syntax_writer_delimiter_valid :: proc(prefix: string, payload: []u8, terminator: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L230)
 
 Validate delimiter framing and text requirements before emitting any bytes.
 
@@ -464,7 +464,7 @@ Validate delimiter framing and text requirements before emitting any bytes.
 syntax_writer_emit :: proc(writer: ^Writer, bytes: []u8) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L405)
 
 Copy output in bounded chunks and flush only when the sink is full.
 
@@ -476,7 +476,7 @@ Copy output in bounded chunks and flush only when the sink is full.
 syntax_writer_fail :: proc(writer: ^Writer, failure: Writer_Error) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L396)
 
 Store the first writer failure and return its stable error code.
 
@@ -488,7 +488,7 @@ Store the first writer failure and return its stable error code.
 syntax_writer_finish :: proc(writer: ^Writer) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L272)
 
 Flush the last partial chunk and prevent further writes.
 
@@ -500,7 +500,7 @@ Flush the last partial chunk and prevent further writes.
 syntax_writer_flush :: proc(writer: ^Writer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L433)
 
 Flush a full or final partial output chunk and require the sink to consume it.
 
@@ -512,7 +512,7 @@ Flush a full or final partial output chunk and require the sink to consume it.
 syntax_writer_init :: proc(writer: ^Writer, sink: ^Output_Sink, maximum_bytes: int, maximum_record_bytes := SYNTAX_DEFAULT_RECORD_BYTES, maximum_records := SYNTAX_DEFAULT_RECORD_COUNT) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L41)
 
 Initialize a non-allocating writer over a caller-owned output sink.
 
@@ -524,7 +524,7 @@ Initialize a non-allocating writer over a caller-owned output sink.
 syntax_writer_json_byte :: proc(writer: ^Writer, byte: u8) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L118)
 
 Escape one JSON string byte without constructing a temporary allocation.
 
@@ -536,7 +536,7 @@ Escape one JSON string byte without constructing a temporary allocation.
 syntax_writer_json_string :: proc(writer: ^Writer, value: string) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L101)
 
 Emit a UTF-8 string using JSON escapes without allocating a temporary string.
 
@@ -548,7 +548,7 @@ Emit a UTF-8 string using JSON escapes without allocating a temporary string.
 syntax_writer_ready :: proc(writer: ^Writer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L390)
 
 Reject writer-state errors and preserve the first failure.
 
@@ -560,7 +560,7 @@ Reject writer-state errors and preserve the first failure.
 syntax_writer_record :: proc(writer: ^Writer, record: []u8) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L157)
 
 Emit a raw complete JSON object followed by LF.
 
@@ -572,7 +572,7 @@ Emit a raw complete JSON object followed by LF.
 syntax_writer_record_begin :: proc(writer: ^Writer) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L60)
 
 Begin one compact JSON record and stream its fields through bounded storage.
 
@@ -584,7 +584,7 @@ Begin one compact JSON record and stream its fields through bounded storage.
 syntax_writer_record_bytes :: proc(writer: ^Writer, bytes: []u8) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L74)
 
 Write bytes inside the current JSON record without adding a line ending.
 
@@ -596,7 +596,7 @@ Write bytes inside the current JSON record without adding a line ending.
 syntax_writer_record_end :: proc(writer: ^Writer) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L145)
 
 Finish the current JSON record with the required LF.
 
@@ -608,7 +608,7 @@ Finish the current JSON record with the required LF.
 syntax_writer_record_text :: proc(writer: ^Writer, value: string) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L95)
 
 Write a UTF-8 record fragment without adding a line ending.
 
@@ -620,7 +620,7 @@ Write a UTF-8 record fragment without adding a line ending.
 syntax_writer_timestamp :: proc(writer: ^Writer) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L308)
 
 Format the current UTC time as an RFC 3339 timestamp in caller-owned storage.
 
@@ -632,7 +632,7 @@ Format the current UTC time as an RFC 3339 timestamp in caller-owned storage.
 syntax_writer_unsigned :: proc(writer: ^Writer, value: int) -> Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/writer.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/writer.odin#L284)
 
 Write a nonnegative decimal integer without scratch allocation.
 
@@ -646,6 +646,6 @@ Write a nonnegative decimal integer without scratch allocation.
 Reader :: struct {line_buffer: []u8, json_scratch: []u8, json_arena: mem.Arena, limits: Limits, diagnostic: Diagnostic, pending_event: Event, event_ready: bool, failed: bool, finished: bool, header_seen: bool, document_bytes: int, record_count: int, line_number: int, line_length: int, scope_ids: [SYNTAX_DEFAULT_SCOPE_DEPTH][SYNTAX_SCOPE_ID_BYTES]u8, scope_lengths: [SYNTAX_DEFAULT_SCOPE_DEPTH]int, scope_depth: int, block_mode: Block_Mode, block_destination: []u8, block_deliver: bool, block_overflow_is_event: bool, block_overflowed: bool, block_length: int, block_seen: int, block_written: int, block_line_pending: bool, block_pending_length: int, block_terminator: [SYNTAX_TERMINATOR_BYTES]u8, block_terminator_length: int, block_descriptor_line: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sharing/syntax/reader.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/syntax/reader.odin#L47)
 
 Reader owns no memory; input, line storage, JSON scratch, and block output are borrowed.

@@ -2,20 +2,20 @@
 
 # Odin Package `uiterminal`
 
-Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal)
+Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal)
 
 ## Source Files
 
-- [`src/view/ui/terminal/history_explorer.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin)
-- [`src/view/ui/terminal/history_explorer_help.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin)
-- [`src/view/ui/terminal/history_explorer_layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin)
-- [`src/view/ui/terminal/history_explorer_matches.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_matches.odin)
-- [`src/view/ui/terminal/history_explorer_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin)
-- [`src/view/ui/terminal/history_explorer_semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin)
-- [`src/view/ui/terminal/history_explorer_text.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin)
-- [`src/view/ui/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin)
-- [`src/view/ui/terminal/terminal_routing.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin)
-- [`src/view/ui/terminal/terminal_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_selection.odin)
+- [`src/view/ui/terminal/history_explorer.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin)
+- [`src/view/ui/terminal/history_explorer_help.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin)
+- [`src/view/ui/terminal/history_explorer_layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin)
+- [`src/view/ui/terminal/history_explorer_matches.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_matches.odin)
+- [`src/view/ui/terminal/history_explorer_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin)
+- [`src/view/ui/terminal/history_explorer_semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin)
+- [`src/view/ui/terminal/history_explorer_text.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin)
+- [`src/view/ui/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin)
+- [`src/view/ui/terminal/terminal_routing.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin)
+- [`src/view/ui/terminal/terminal_selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_selection.odin)
 
 ## Constants
 
@@ -27,7 +27,7 @@ Source: [`src/view/ui/terminal`](https://github.com/derekshoneycutt/Euclid/blob/
 Terminal_Frame_Update :: terminalview.Terminal_Frame_Update
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L28)
 
 UI-facing actions produced by one terminal input frame.
 
@@ -41,7 +41,7 @@ UI-facing actions produced by one terminal input frame.
 is_terminal_selected :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_selection.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_selection.odin#L6)
 
 Return whether the selected catalog node owns the Terminal surface.
 
@@ -53,7 +53,7 @@ Return whether the selected catalog node owns the Terminal surface.
 register_terminal_explorer_semantics :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L23)
 
 Preserve Terminal keyboard ownership while exposing the query as editable text.
 
@@ -65,7 +65,7 @@ Preserve Terminal keyboard ownership while exposing the query as editable text.
 register_terminal_semantics :: proc(state: ^core.Euclid_General_State, bounds: geometry.Rectangle, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L185)
 
 register_terminal_semantics publishes one application-level Terminal surface.
 
@@ -77,7 +77,7 @@ register_terminal_semantics publishes one application-level Terminal surface.
 terminal_apply_text_size :: proc(term: ^viewterminalmodel.Terminal_State, percent: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L61)
 
 terminal_apply_text_size keeps the pixel scroll anchor aligned when glyph pitch changes.
 
@@ -89,7 +89,7 @@ terminal_apply_text_size keeps the pixel scroll anchor aligned when glyph pitch 
 terminal_cancel_geometry_capture :: proc(terminal: ^viewmodel.Ui_Terminal_Interaction_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L17)
 
 terminal_cancel_geometry_capture releases the UI-owned Terminal scroll drag.
 
@@ -101,7 +101,7 @@ terminal_cancel_geometry_capture releases the UI-owned Terminal scroll drag.
 terminal_commit_prepared_scroll :: proc(state: ^core.Euclid_General_State, route: Terminal_Content_Route, scroll: uiwidgets.Scroll_Container_Update_Result) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L299)
 
 Persist prepared scrolling and remove locally owned input from the content frame.
 
@@ -113,7 +113,7 @@ Persist prepared scrolling and remove locally owned input from the content frame
 terminal_content_panel :: proc(panel: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L226)
 
 Return the fixed terminal content rectangle inside the former text panel.
 
@@ -125,7 +125,7 @@ Return the fixed terminal content rectangle inside the former text panel.
 terminal_draw_encoded :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L432)
 
 terminal_draw_encoded emits one prepared Terminal surface into the SDL encoder.
 
@@ -137,7 +137,7 @@ terminal_draw_encoded emits one prepared Terminal surface into the SDL encoder.
 terminal_draw_explorer :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L78)
 
 Render the compact stacked explorer without changing the existing outer panel.
 
@@ -149,7 +149,7 @@ Render the compact stacked explorer without changing the existing outer panel.
 terminal_draw_theme :: proc(increased: bool = false) -> terminalview.Terminal_Draw_Theme {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L257)
 
 Return the fixed semantic colors used by Terminal presentation.
 
@@ -161,7 +161,7 @@ Return the fixed semantic colors used by Terminal presentation.
 terminal_editable_cursor_position :: proc(term: ^viewterminalmodel.Terminal_State, text: string, cursor: int) -> Terminal_Editable_Cursor_Position {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L87)
 
 Resolve row-local prompt coordinates for one editable byte offset.
 
@@ -173,7 +173,7 @@ Resolve row-local prompt coordinates for one editable byte offset.
 terminal_editable_selection_geometry :: proc(layout: terminalview.Terminal_Draw_Layout, caret: geometry.Rectangle, cursor, anchor: Terminal_Editable_Cursor_Position) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L137)
 
 Resolve the selection rectangle between cursor and anchor on one visual row.
 
@@ -185,7 +185,7 @@ Resolve the selection rectangle between cursor and anchor on one visual row.
 terminal_editable_text_adapter :: proc(state: ^core.Euclid_General_State, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result) -> (: viewmodel.Ui_Editable_Text_Descriptor, : viewmodel.Ui_Editable_Text_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L158)
 
 terminal_editable_text_adapter exposes committed prompt input without preview text.
 
@@ -197,7 +197,7 @@ terminal_editable_text_adapter exposes committed prompt input without preview te
 terminal_editable_text_geometry :: proc(state: ^core.Euclid_General_State, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result, text: string, cursor: int) -> viewmodel.Ui_Editable_Text_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L104)
 
 Build caret and selection geometry for committed Terminal text.
 
@@ -209,7 +209,7 @@ Build caret and selection geometry for committed Terminal text.
 terminal_explorer_age :: proc(draw: Terminal_Explorer_Draw, submitted_ms: i64, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L279)
 
 Format compact age into caller-owned scratch; no per-row allocation is retained.
 
@@ -221,7 +221,7 @@ Format compact age into caller-owned scratch; no per-row allocation is retained.
 terminal_explorer_age_value :: proc(now_ms, submitted_ms: i64) -> (: content.Content_Message_Id, : i64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L257)
 
 Select localized age units with future-safe subtraction and bounded day counts.
 
@@ -233,7 +233,7 @@ Select localized age units with future-safe subtraction and bounded day counts.
 terminal_explorer_apply_scroll :: proc(value: ^int, command: viewmodel.Ui_Focus_Command, maximum, page_rows: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L189)
 
 Clamp finite accessible scroll requests before integer conversion or owner mutation.
 
@@ -245,7 +245,7 @@ Clamp finite accessible scroll requests before integer conversion or owner mutat
 terminal_explorer_candidate_id :: proc(state: ^core.Euclid_General_State, index: int) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L13)
 
 Identify a candidate only while its exact published working page remains current.
 
@@ -257,7 +257,7 @@ Identify a candidate only while its exact published working page remains current
 terminal_explorer_clamp_preview :: proc(state: ^core.Euclid_General_State, layout: Terminal_Explorer_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L88)
 
 Bound preview scrolling using exactly the wraps that will be drawn.
 
@@ -269,7 +269,7 @@ Bound preview scrolling using exactly the wraps that will be drawn.
 terminal_explorer_draw_compact :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L121)
 
 Wrap the minimum-size instruction so narrow panes still expose cancellation.
 
@@ -281,7 +281,7 @@ Wrap the minimum-size instruction so narrow panes still expose cancellation.
 terminal_explorer_draw_compact_message :: proc(draw: Terminal_Explorer_Draw, message: content.Content_Message_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L126)
 
 Wrap localized compact instructions without clipping away cancellation/restoration.
 
@@ -293,7 +293,7 @@ Wrap localized compact instructions without clipping away cancellation/restorati
 terminal_explorer_draw_help :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L63)
 
 Help preserves query editing and exposes a readable restoration hint even in compact panes.
 
@@ -305,7 +305,7 @@ Help preserves query editing and exposes a readable restoration hint even in com
 terminal_explorer_draw_help_body :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L76)
 
 Draw a bounded visible portion of localized help without allocating joined text.
 
@@ -317,7 +317,7 @@ Draw a bounded visible portion of localized help without allocating joined text.
 terminal_explorer_draw_hints :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L106)
 
 Inset the footer into the preview outline instead of reserving a separate text row.
 
@@ -329,7 +329,7 @@ Inset the footer into the preview outline instead of reserving a separate text r
 terminal_explorer_draw_layout :: proc(draw: terminalview.Terminal_Draw_Layout, bounds: geometry.Rectangle) -> terminalview.Terminal_Draw_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L30)
 
 Explorer UI uses the full padded panel, not the VT grid's whole-cell viewport.
 
@@ -341,7 +341,7 @@ Explorer UI uses the full padded panel, not the VT grid's whole-cell viewport.
 terminal_explorer_draw_match :: proc(draw: Terminal_Explorer_Draw, source_draw: Terminal_Explorer_Source_Draw, fragment: Terminal_Explorer_Text_Fragment, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_matches.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_matches.odin#L25)
 
 Overlines occupy a separate rail from syntax underlines and never replace syntax faces.
 
@@ -353,7 +353,7 @@ Overlines occupy a separate rail from syntax underlines and never replace syntax
 terminal_explorer_draw_mode :: proc(draw: Terminal_Explorer_Draw, mode: protocol.Evaluation_Mode, selected: bool, bounds: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L236)
 
 Keep compact mode icons colored and selected names readable on inverse badges.
 
@@ -365,7 +365,7 @@ Keep compact mode icons colored and selected names readable on inverse badges.
 terminal_explorer_draw_preedit :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L175)
 
 Overlay composition at the committed query cursor without modifying query source.
 
@@ -377,7 +377,7 @@ Overlay composition at the committed query cursor without modifying query source
 terminal_explorer_draw_preview :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L433)
 
 Preserve a stable outlined preview, including explicit loading/failure states.
 
@@ -389,7 +389,7 @@ Preserve a stable outlined preview, including explicit loading/failure states.
 terminal_explorer_draw_preview_row :: proc(draw: Terminal_Explorer_Draw, source_draw: Terminal_Explorer_Source_Draw, row_source: Terminal_Explorer_Text_Row, row: int, first: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L484)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L487)
 
 Reserve an identical prompt gutter on every preview row, including wrapped lines.
 
@@ -401,7 +401,7 @@ Reserve an identical prompt gutter on every preview row, including wrapped lines
 terminal_explorer_draw_preview_source :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L453)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L456)
 
 Render unchanged hard breaks and indentation through the shared safe wrap iterator.
 
@@ -413,7 +413,7 @@ Render unchanged hard breaks and indentation through the shared safe wrap iterat
 terminal_explorer_draw_query :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L148)
 
 Render committed query text, selection, and a distinct underlined IME preedit.
 
@@ -425,7 +425,7 @@ Render committed query text, selection, and a distinct underlined IME preedit.
 terminal_explorer_draw_row :: proc(draw: Terminal_Explorer_Draw, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L302)
 
 Paint one row with a restrained current marker and isolated metadata clipping.
 
@@ -437,7 +437,7 @@ Paint one row with a restrained current marker and isolated metadata clipping.
 terminal_explorer_draw_rows :: proc(draw: Terminal_Explorer_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L292)
 
 Draw only the bounded visible candidate rows, using fixed source/mode/age columns.
 
@@ -449,7 +449,7 @@ Draw only the bounded visible candidate rows, using fixed source/mode/age column
 terminal_explorer_draw_source_fragment :: proc(draw: Terminal_Explorer_Draw, source_draw: Terminal_Explorer_Source_Draw, fragment: Terminal_Explorer_Text_Fragment, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L404)
 
 Apply source style only to source-backed fragments; synthetic markers stay neutral.
 
@@ -461,7 +461,7 @@ Apply source style only to source-backed fragments; synthetic markers stay neutr
 terminal_explorer_draw_source_range :: proc(draw: Terminal_Explorer_Draw, source_draw: Terminal_Explorer_Source_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L367)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L370)
 
 Draw mapped grapheme fragments without exposing source controls or changing advances.
 
@@ -473,7 +473,7 @@ Draw mapped grapheme fragments without exposing source controls or changing adva
 terminal_explorer_draw_summary :: proc(draw: Terminal_Explorer_Draw, source: string, rect: geometry.Rectangle, source_draw: Terminal_Explorer_Source_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L351)
 
 Draw a sanitized summary while retaining the source offsets for cached styles.
 
@@ -485,7 +485,7 @@ Draw a sanitized summary while retaining the source offsets for cached styles.
 terminal_explorer_draw_text :: proc(draw: Terminal_Explorer_Draw, text: string, rect: geometry.Rectangle, paint: color.Color_RGBA8, right: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L41)
 
 Draw a sanitized, grapheme-clipped monospace span in its own scissor region.
 
@@ -497,7 +497,7 @@ Draw a sanitized, grapheme-clipped monospace span in its own scissor region.
 terminal_explorer_failure_message :: proc(failure: termhiststore.History_Store_Error) -> content.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_matches.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_matches.odin#L65)
 
 Distinguish execution failures without treating skipped patterns as query failures.
 
@@ -509,7 +509,7 @@ Distinguish execution failures without treating skipped patterns as query failur
 terminal_explorer_fragment_matches :: proc(fragment: Terminal_Explorer_Text_Fragment, ranges: []termhistsearch.Search_Range) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_matches.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_matches.odin#L12)
 
 Intersect original byte intervals, expanding partial matches to a complete display grapheme.
 
@@ -521,7 +521,7 @@ Intersect original byte intervals, expanding partial matches to a complete displ
 terminal_explorer_help_id :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L132)
 
 Keep help scrolling addressed separately from the hidden exact-source preview.
 
@@ -533,7 +533,7 @@ Keep help scrolling addressed separately from the hidden exact-source preview.
 terminal_explorer_help_lines :: proc(state: ^core.Euclid_General_State, columns: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L43)
 
 Count the same safe wraps used by drawing, with one blank line between sections.
 
@@ -545,7 +545,7 @@ Count the same safe wraps used by drawing, with one blank line between sections.
 terminal_explorer_help_rect :: proc(prepared: Terminal_Prepared_Frame) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L34)
 
 Reuse the whole explorer body below its query line, leaving a separate footer.
 
@@ -557,7 +557,7 @@ Reuse the whole explorer body below its query line, leaving a separate footer.
 terminal_explorer_help_scroll_max :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L54)
 
 Share the actual wrapped help boundary between drawing and accessibility scroll commands.
 
@@ -569,7 +569,7 @@ Share the actual wrapped help boundary between drawing and accessibility scroll 
 terminal_explorer_help_sections :: proc(help: viewterminalmodel.History_Explorer_Help) -> []content.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L25)
 
 Localized sections share one virtual document rather than a second candidate/source page.
 
@@ -581,7 +581,7 @@ Localized sections share one virtual document rather than a second candidate/sou
 terminal_explorer_highlights :: proc(state: ^core.Euclid_General_State, record: termhiststore.History_Record) -> []protocol.Highlight_Run {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L333)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L336)
 
 Resolve only ready Normal-mode styles for the candidate's scoped revision.
 
@@ -593,7 +593,7 @@ Resolve only ready Normal-mode styles for the candidate's scoped revision.
 terminal_explorer_hit_row :: proc(layout: Terminal_Explorer_Layout, point: geometry.Vector2, scroll_rows, row_count: int, pitch: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L159)
 
 Map a list hit through its independent working-page scroll offset.
 
@@ -605,7 +605,7 @@ Map a list hit through its independent working-page scroll offset.
 terminal_explorer_layout :: proc(draw: terminalview.Terminal_Draw_Layout, query_label: string) -> Terminal_Explorer_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L96)
 
 Reserve stable whole-line regions without changing the Terminal's native geometry.
 
@@ -617,7 +617,7 @@ Reserve stable whole-line regions without changing the Terminal's native geometr
 terminal_explorer_mode :: proc(mode: protocol.Evaluation_Mode, selected: bool) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L199)
 
 Leave Julia implicit; expand the shared nondefault-mode icon on the current row.
 
@@ -629,7 +629,7 @@ Leave Julia implicit; expand the shared nondefault-mode icon on the current row.
 terminal_explorer_mode_role :: proc(mode: protocol.Evaluation_Mode) -> theme.Color_Role {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L221)
 
 Match each explorer mode badge to its application-owned preview prompt color.
 
@@ -641,9 +641,33 @@ Match each explorer mode badge to its application-owned preview prompt color.
 terminal_explorer_prepare_caret :: proc(state: ^core.Euclid_General_State, prepared: ^Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L183)
 
 Project a horizontally clipped query selection and IME insertion point.
+
+<a id="symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-prepare-lower-regions"></a>
+
+### `terminal_explorer_prepare_lower_regions`
+
+```odin
+terminal_explorer_prepare_lower_regions :: proc(result: ^Terminal_Explorer_Layout, pitch, cell: f32, preview_lines: int) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L66)
+
+Prepare the status, preview, and hint bands below the candidate list.
+
+<a id="symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-prepare-query-and-list"></a>
+
+### `terminal_explorer_prepare_query_and_list`
+
+```odin
+terminal_explorer_prepare_query_and_list :: proc(result: ^Terminal_Explorer_Layout, pitch, cell: f32, rows: int, query_label: string) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L39)
+
+Prepare the query and candidate-list bands for one noncompact explorer.
 
 <a id="symbol-odin-odin-src-view-ui-terminal-procedure-terminal-explorer-preview-line-count"></a>
 
@@ -653,7 +677,7 @@ Project a horizontally clipped query selection and IME insertion point.
 terminal_explorer_preview_line_count :: proc(source: string, columns: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L118)
 
 Count bounded source wraps using the same iterator and width as visible drawing.
 
@@ -665,7 +689,7 @@ Count bounded source wraps using the same iterator and width as visible drawing.
 terminal_explorer_prompt :: proc(draw: Terminal_Explorer_Draw) -> (: string, : color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L512)
 
 Reuse the ordinary Terminal's mode prompts and contrast-aware semantic colors.
 
@@ -677,7 +701,7 @@ Reuse the ordinary Terminal's mode prompts and contrast-aware semantic colors.
 terminal_explorer_query_command :: proc(explorer: ^viewterminalmodel.History_Explorer_State, command: viewmodel.Ui_Focus_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L201)
 
 Route accessibility text changes through the same bounded normalized query editor.
 
@@ -689,7 +713,7 @@ Route accessibility text changes through the same bounded normalized query edito
 terminal_explorer_query_pointer :: proc(explorer: ^viewterminalmodel.History_Explorer_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L154)
 
 Apply query caret/selection hits without touching the suspended ordinary editor.
 
@@ -701,7 +725,7 @@ Apply query caret/selection hits without touching the suspended ordinary editor.
 terminal_explorer_query_start :: proc(text: string, cursor, columns: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L172)
 
 Scroll the unboxed query horizontally just enough to expose its committed caret.
 
@@ -713,7 +737,7 @@ Scroll the unboxed query horizontally just enough to expose its committed caret.
 terminal_explorer_register_help :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L108)
 
 Expose complete localized sections, never the hidden candidates or their stale select actions.
 
@@ -725,7 +749,7 @@ Expose complete localized sections, never the hidden candidates or their stale s
 terminal_explorer_register_help_document :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_help.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_help.odin#L140)
 
 Publish restoration instructions and the same bounded scrolling range as the visible document.
 
@@ -737,7 +761,7 @@ Publish restoration instructions and the same bounded scrolling range as the vis
 terminal_explorer_register_preview :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L121)
 
 Publish the independent preview range without copying complete retained source.
 
@@ -749,7 +773,7 @@ Publish the independent preview range without copying complete retained source.
 terminal_explorer_register_rows :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L61)
 
 Expose visible candidates in the same chronological order and bounds as drawing.
 
@@ -761,7 +785,7 @@ Expose visible candidates in the same chronological order and bounds as drawing.
 terminal_explorer_register_status :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L95)
 
 Announce explicit status, including compact-size instructions, without fake totals.
 
@@ -773,7 +797,7 @@ Announce explicit status, including compact-size instructions, without fake tota
 terminal_explorer_reveal_selection :: proc(explorer: ^viewterminalmodel.History_Explorer_State, layout: Terminal_Explorer_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L126)
 
 Keep the selected row visible only when selection changes, not on independent wheels.
 
@@ -785,7 +809,7 @@ Keep the selected row visible only when selection changes, not on independent wh
 terminal_explorer_row_rect :: proc(layout: Terminal_Explorer_Layout, visible_index: int, line_height: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L147)
 
 Return the exact prepared rectangle for a visible candidate row.
 
@@ -797,7 +821,7 @@ Return the exact prepared rectangle for a visible candidate row.
 terminal_explorer_safe_cluster :: proc(source: string, start, end: int) -> (: string, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L29)
 
 Replace controls for display only; never feed retained source through the interpreter.
 
@@ -809,7 +833,7 @@ Replace controls for display only; never feed retained source through the interp
 terminal_explorer_scroll_list :: proc(explorer: ^viewterminalmodel.History_Explorer_State, layout: Terminal_Explorer_Layout, delta: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L140)
 
 Move the loaded list independently; scan adjacent pages only at a working-page edge.
 
@@ -821,7 +845,7 @@ Move the loaded list independently; scan adjacent pages only at a working-page e
 terminal_explorer_semantic_commands :: proc(state: ^core.Euclid_General_State, prepared: Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_semantics.odin#L150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_semantics.odin#L156)
 
 Apply addressed query, candidate, and preview actions only to current explorer owners.
 
@@ -833,7 +857,7 @@ Apply addressed query, candidate, and preview actions only to current explorer o
 terminal_explorer_status_id :: proc(status: viewterminalmodel.History_Explorer_Status) -> content.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L17)
 
 Resolve truthful status independently of row count and unfinished scan windows.
 
@@ -845,7 +869,7 @@ Resolve truthful status independently of row count and unfinished scan windows.
 terminal_explorer_status_message :: proc(explorer: ^viewterminalmodel.History_Explorer_State) -> content.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_matches.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_matches.odin#L42)
 
 Keep skipped patterns informational, and distinguish real failures from unavailable emphasis.
 
@@ -857,7 +881,7 @@ Keep skipped patterns informational, and distinguish real failures from unavaila
 terminal_explorer_text_fragment :: proc(source: string, offset: int, flatten: bool = false) -> Terminal_Explorer_Text_Fragment {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L47)
 
 Map one complete source grapheme to its safe display fragment.
 
@@ -869,7 +893,7 @@ Map one complete source grapheme to its safe display fragment.
 terminal_explorer_text_row :: proc(source: string, start, columns: int, storage: []u8, flatten: bool = false) -> Terminal_Explorer_Text_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L83)
 
 Copy complete graphemes into one clipped summary or soft-wrapped preview row.
 
@@ -881,7 +905,7 @@ Copy complete graphemes into one clipped summary or soft-wrapped preview row.
 terminal_explorer_update_pointer :: proc(state: ^core.Euclid_General_State, prepared: ^Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L105)
 
 Route candidate selection and independent wheels only through prepared regions.
 
@@ -893,7 +917,7 @@ Route candidate selection and independent wheels only through prepared regions.
 terminal_filter_content_pointer :: proc(frame: input.Input_Frame, bounds: geometry.Rectangle, local_capture: bool, child_capture: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L277)
 
 Filter Terminal pointer fields for focused routing tests and isolated callers.
 
@@ -905,7 +929,7 @@ Filter Terminal pointer fields for focused routing tests and isolated callers.
 terminal_line_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L246)
 
 Return the bounded output row count currently visible to the terminal UI.
 
@@ -917,7 +941,7 @@ Return the bounded output row count currently visible to the terminal UI.
 terminal_line_text :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L251)
 
 Return one terminal output row as selectable UTF-8 text.
 
@@ -929,7 +953,7 @@ Return one terminal output row as selectable UTF-8 text.
 terminal_prepare_explorer_frame :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, layout: terminalview.Terminal_Draw_Layout, bounds: geometry.Rectangle, change: terminalview.Terminal_Geometry_Change) -> Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L37)
 
 Prepare explorer input without committing ordinary Terminal scroll state.
 
@@ -941,7 +965,7 @@ Prepare explorer input without committing ordinary Terminal scroll state.
 terminal_prepare_frame :: proc(state: ^core.Euclid_General_State, frame: input.Input_Frame, font_face: font.Font_Face, bounds: geometry.Rectangle, child_pointer_capture: bool) -> Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L391)
 
 Prepare Terminal geometry, scroll ownership, and routed content input.
 
@@ -953,7 +977,7 @@ Prepare Terminal geometry, scroll ownership, and routed content input.
 terminal_prepare_scroll :: proc(state: ^core.Euclid_General_State, resolved: input.Input_Frame, layout: terminalview.Terminal_Draw_Layout, bounds: geometry.Rectangle, child_pointer_capture: bool) -> Terminal_Scroll_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L335)
 
 Resolve Terminal scrollbar and content wheel ownership for one frame.
 
@@ -965,7 +989,7 @@ Resolve Terminal scrollbar and content wheel ownership for one frame.
 terminal_prepare_visual :: proc(state: ^core.Euclid_General_State, bounds: geometry.Rectangle) -> Terminal_Prepared_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L474)
 
 terminal_prepare_visual preserves grid and service ownership for an outgoing View tail.
 
@@ -977,7 +1001,7 @@ terminal_prepare_visual preserves grid and service ownership for an outgoing Vie
 terminal_refresh_explorer_frame :: proc(state: ^core.Euclid_General_State, prepared: ^Terminal_Prepared_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer.odin#L63)
 
 Publish fresh caret/row geometry after keyboard edits, joined results, or recall.
 
@@ -989,7 +1013,7 @@ Publish fresh caret/row geometry after keyboard edits, joined results, or recall
 terminal_scroll_input :: proc(term: ^viewterminalmodel.Terminal_State, resolved: input.Input_Frame, over_track: bool) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L323)
 
 Resolve Terminal scrollbar and content wheel ownership for one frame.
 
@@ -1001,7 +1025,7 @@ Resolve Terminal scrollbar and content wheel ownership for one frame.
 terminal_scroll_wheel_delta :: proc(frame: input.Input_Frame, over_track: bool, child_owns_mouse: bool) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L288)
 
 Resolve wheel input admitted to the local scroll container.
 
@@ -1013,7 +1037,7 @@ Resolve wheel input admitted to the local scroll container.
 terminal_semantic_id :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L74)
 
 terminal_semantic_id identifies one replaceable Terminal animation session.
 
@@ -1025,7 +1049,7 @@ terminal_semantic_id identifies one replaceable Terminal animation session.
 terminal_update :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, font_face: font.Font_Face, bounds: geometry.Rectangle) -> Terminal_Frame_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L231)
 
 Update Terminal from one routed frame using the bounds later supplied to drawing.
 
@@ -1037,7 +1061,7 @@ Update Terminal from one routed frame using the bounds later supplied to drawing
 ui_refine_terminal_scroll_route :: proc(frame: ^viewmodel.Ui_Interaction_Frame, over_track: bool, pointer_reserved: bool, wheel_present: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L33)
 
 Refine the static Terminal panel target with prepared scrollbar geometry.
 
@@ -1049,7 +1073,7 @@ Refine the static Terminal panel target with prepared scrollbar geometry.
 ui_route_terminal_content_frame :: proc(surface: viewmodel.Ui_Surface_Interaction, frame: input.Input_Frame, bounds: geometry.Rectangle, route: Ui_Terminal_Content_Route_Input) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L71)
 
 Route one resolved frame to Terminal content from the shared interaction result.
 
@@ -1061,7 +1085,7 @@ Route one resolved frame to Terminal content from the shared interaction result.
 ui_terminal_captured_pointer_fields :: proc(local_capture: bool, child_capture: bool) -> input.Input_Pointer_Fields {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L56)
 
 Return pointer fields required to finish admitted local or child transactions.
 
@@ -1073,7 +1097,7 @@ Return pointer fields required to finish admitted local or child transactions.
 ui_terminal_effectively_focused :: proc(logical_focus: viewmodel.Ui_Focus_Target, window_focused: bool, terminal_present, presentation_visible: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L24)
 
 Return whether Terminal is the active and valid keyboard focus target.
 
@@ -1087,7 +1111,7 @@ Return whether Terminal is the active and valid keyboard focus target.
 Terminal_Content_Route :: struct {resolved: input.Input_Frame, bounds: geometry.Rectangle, layout: terminalview.Terminal_Draw_Layout, child_pointer_capture: bool, over_track: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L52)
 
 Inputs needed to route Terminal content after committing prepared scrolling.
 
@@ -1099,7 +1123,7 @@ Inputs needed to route Terminal content after committing prepared scrolling.
 Terminal_Editable_Cursor_Position :: struct {row: int, column: int, prompt_prefix_columns: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L21)
 
 Terminal_Editable_Cursor_Position holds row-local caret geometry for the draft.
 
@@ -1111,7 +1135,7 @@ Terminal_Editable_Cursor_Position holds row-local caret geometry for the draft.
 Terminal_Explorer_Draw :: struct {state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Terminal_Prepared_Frame, resolver: font.Font_Resolver, now_ms: i64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L21)
 
 Immutable drawing inputs for the existing Terminal encoder and font resolver.
 
@@ -1123,7 +1147,7 @@ Immutable drawing inputs for the existing Terminal encoder and font resolver.
 Terminal_Explorer_Layout :: struct {bounds: geometry.Rectangle, query: geometry.Rectangle, query_text: geometry.Rectangle, list: geometry.Rectangle, preview: geometry.Rectangle, preview_text: geometry.Rectangle, status: geometry.Rectangle, hints: geometry.Rectangle, source_width: f32, mode_x: f32, age_x: f32, row_capacity: int, preview_rows: int, preview_columns: int, query_start: int, compact: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_layout.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_layout.odin#L10)
 
 Prepared regions shared by explorer drawing, hit testing, and accessibility.
 
@@ -1135,7 +1159,7 @@ Prepared regions shared by explorer drawing, hit testing, and accessibility.
 Terminal_Explorer_Source_Draw :: struct {source: string, source_start: int, source_end: int, rect: geometry.Rectangle, highlights: []protocol.Highlight_Run, matches: []termhistsearch.Search_Range, flatten: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_render.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_render.odin#L30)
 
 Source mapping and style context for one clipped explorer text region.
 
@@ -1147,7 +1171,7 @@ Source mapping and style context for one clipped explorer text region.
 Terminal_Explorer_Text_Fragment :: struct {text: string, source_start: int, source_end: int, next: int, columns: int, synthetic: bool, hard_break: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L18)
 
 One sanitized display cluster mapped to its unchanged source-byte interval.
 
@@ -1159,7 +1183,7 @@ One sanitized display cluster mapped to its unchanged source-byte interval.
 Terminal_Explorer_Text_Row :: struct {text: string, source_start: int, source_end: int, next: int, columns: int, hard_break: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/history_explorer_text.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/history_explorer_text.odin#L8)
 
 One bounded presentation row; source offsets always refer to the unchanged source.
 
@@ -1171,7 +1195,7 @@ One bounded presentation row; source offsets always refer to the unchanged sourc
 Terminal_Prepared_Frame :: struct {available: bool, bounds: geometry.Rectangle, layout: terminalview.Terminal_Draw_Layout, scroll: uiwidgets.Scroll_Container_Update_Result, content_frame: input.Input_Frame, hyperlink_hover: terminalview.Terminal_Link_Hit, geometry_change: terminalview.Terminal_Geometry_Change, editable_descriptor: viewmodel.Ui_Editable_Text_Descriptor, editable_geometry: viewmodel.Ui_Editable_Text_Geometry, explorer_active: bool, explorer: Terminal_Explorer_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L31)
 
 Frame-local Terminal layout and interaction prepared before rendering.
 
@@ -1183,7 +1207,7 @@ Frame-local Terminal layout and interaction prepared before rendering.
 Terminal_Scroll_Preparation :: struct {scroll: uiwidgets.Scroll_Container_Update_Result, content_frame: input.Input_Frame}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal.odin#L46)
 
 Scroll result and routed Terminal content input prepared together.
 
@@ -1195,6 +1219,6 @@ Scroll result and routed Terminal content input prepared together.
 Ui_Terminal_Content_Route_Input :: struct {local_capture: bool, child_capture: bool, wheel_consumed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/terminal/terminal_routing.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/terminal/terminal_routing.odin#L10)
 
 Capture and wheel facts needed to filter one resolved Terminal frame.

@@ -2,14 +2,14 @@
 
 # Odin Package `bridge_exercise`
 
-Source: [`src/bridge/exercise`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise)
+Source: [`src/bridge/exercise`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise)
 
 ## Source Files
 
-- [`src/bridge/exercise/header.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header.odin)
-- [`src/bridge/exercise/header_transport.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header_transport.odin)
-- [`src/bridge/exercise/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin)
-- [`src/bridge/exercise/user_exercise.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin)
+- [`src/bridge/exercise/header.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header.odin)
+- [`src/bridge/exercise/header_transport.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header_transport.odin)
+- [`src/bridge/exercise/query.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin)
+- [`src/bridge/exercise/user_exercise.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin)
 
 ## Procedures
 
@@ -21,7 +21,7 @@ Source: [`src/bridge/exercise`](https://github.com/derekshoneycutt/Euclid/blob/9
 begin_exercise_query :: proc(state: ^core.Euclid_General_State, input: ^Exercise_Query_Input, token: ^u64) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L56)
 
 Queue one validated operation; the display owner alone submits work to SQLite.
 
@@ -33,7 +33,7 @@ Queue one validated operation; the display owner alone submits work to SQLite.
 begin_user_exercise_operation :: proc(state: ^core.Euclid_General_State, input: ^User_Exercise_Input, token: ^u64) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L37)
 
 Queue one copied user-store operation for display-owner worker admission.
 
@@ -45,7 +45,7 @@ Queue one copied user-store operation for display-owner worker admission.
 cancel_exercise_query :: proc(state: ^core.Euclid_General_State, token: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L192)
 
 Abandon only the named operation; late worker replies remain harmless and drain normally.
 
@@ -57,7 +57,7 @@ Abandon only the named operation; late worker replies remain harmless and drain 
 cancel_user_exercise_operation :: proc(state: ^core.Euclid_General_State, token: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L346)
 
 Abandon only the named operation; worker completion is still drained by the display.
 
@@ -69,7 +69,7 @@ Abandon only the named operation; worker completion is still drained by the disp
 copy_exercise_query_reply :: proc(result: ^contentdata.Exercise_Query_Result, metadata: ^Exercise_Query_Metadata, rows: []Exercise_Query_Row, text: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L156)
 
 Convert only the completed bounded rows; text is copied once into caller-owned bytes.
 
@@ -81,7 +81,7 @@ Convert only the completed bounded rows; text is copied once into caller-owned b
 copy_user_exercise_page_rows :: proc(operation: ^bridgemodel.User_Exercise_Operation, rows: []Exercise_Query_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L317)
 
 Copy all ordered list summaries without instruction text.
 
@@ -93,7 +93,7 @@ Copy all ordered list summaries without instruction text.
 copy_user_exercise_record_row :: proc(record: ^userdata.User_Exercise_Record, animation_available: bool, row: ^Exercise_Query_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L334)
 
 Copy one identity summary into the existing row ABI.
 
@@ -105,7 +105,7 @@ Copy one identity summary into the existing row ABI.
 copy_user_exercise_reply :: proc(operation: ^bridgemodel.User_Exercise_Operation, metadata: ^Exercise_Query_Metadata, rows: []Exercise_Query_Row, text: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L271)
 
 Copy summary rows and include instruction bytes only for an accepted load.
 
@@ -117,7 +117,7 @@ Copy summary rows and include instruction bytes only for an accepted load.
 enqueue_exercise_query :: proc(state: ^core.Euclid_General_State, query: contentdata.Exercise_Query_Request, load: bool, token: ^u64, animation_generation: u64 = 0) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L88)
 
 Reserve the sole reply slot and copy a small intent into the display-owned inbox.
 
@@ -129,7 +129,7 @@ Reserve the sole reply slot and copy a small intent into the display-owned inbox
 enqueue_user_exercise_operation :: proc(state: ^core.Euclid_General_State, task: userdata.User_Exercise_Task, load: bool, token: ^u64, animation_generation: u64 = 0) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L196)
 
 Reserve the Julia-owned reply slot before transferring a copied task to display.
 
@@ -141,7 +141,7 @@ Reserve the Julia-owned reply slot before transferring a copied task to display.
 exercise_header_bridge_status :: proc(outcome: bridgemodel.Communication_Send_Outcome) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header.odin#L8)
 
 Map header-update admission outcomes onto the stable bridge status contract.
 
@@ -153,7 +153,7 @@ Map header-update admission outcomes onto the stable bridge status contract.
 exercise_header_update_request_valid :: proc(state: ^core.Euclid_General_State, visible: bool, source: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header_transport.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header_transport.odin#L30)
 
 Validate the publisher boundary before reserving display-owned message storage.
 
@@ -165,7 +165,7 @@ Validate the publisher boundary before reserving display-owned message storage.
 exercise_query_buffers_are_valid :: proc(buffers: Exercise_Query_Buffers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L264)
 
 Validate the shared fixed-capacity row and instruction destinations.
 
@@ -177,7 +177,7 @@ Validate the shared fixed-capacity row and instruction destinations.
 hide_exercise_header :: proc(state: ^core.Euclid_General_State) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header.odin#L44)
 
 Enqueue the shared dismissal operation without mutating display-owned state.
 
@@ -189,7 +189,7 @@ Enqueue the shared dismissal operation without mutating display-owned state.
 operation_has_record :: proc(operation: userdata.User_Exercise_Operation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L308)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L311)
 
 Identify tasks whose successful result contains one exercise record.
 
@@ -201,7 +201,7 @@ Identify tasks whose successful result contains one exercise record.
 poll_exercise_query :: proc(state: ^core.Euclid_General_State, token: u64, metadata: ^Exercise_Query_Metadata, buffers: ^Exercise_Query_Buffers) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L126)
 
 Copy a completed reply into Julia-owned buffers, or report that it remains pending.
 
@@ -213,7 +213,7 @@ Copy a completed reply into Julia-owned buffers, or report that it remains pendi
 poll_user_exercise_operation :: proc(state: ^core.Euclid_General_State, token: u64, metadata: ^Exercise_Query_Metadata, buffers: ^Exercise_Query_Buffers) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L236)
 
 Copy a completed user-store result into caller-owned bounded buffers.
 
@@ -225,7 +225,7 @@ Copy a completed user-store result into caller-owned bounded buffers.
 publish_exercise_header :: proc(state: ^core.Euclid_General_State, source: ^u8, byte_count: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header.odin#L22)
 
 Validate and enqueue plain UTF-8 header text without mutating display-owned state.
 
@@ -237,7 +237,7 @@ Validate and enqueue plain UTF-8 header text without mutating display-owned stat
 send_exercise_header_update :: proc(state: ^core.Euclid_General_State, visible: bool, source: []u8) -> bridgemodel.Communication_Send_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/header_transport.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/header_transport.odin#L9)
 
 Copy one validated header update into display-owned inbox storage.
 
@@ -249,7 +249,7 @@ Copy one validated header update into display-owned inbox storage.
 user_exercise_input_bytes :: proc(source: ^u8, byte_count: u32) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L175)
 
 Return the exact borrowed bytes after the caller validates pointer and length.
 
@@ -261,7 +261,7 @@ Return the exact borrowed bytes after the caller validates pointer and length.
 user_exercise_input_is_well_formed :: proc(input: User_Exercise_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L183)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L183)
 
 Reject null pointers for nonempty fields and unexpected operation discriminators.
 
@@ -273,7 +273,7 @@ Reject null pointers for nonempty fields and unexpected operation discriminators
 user_exercise_input_uuid :: proc(source: ^u8, byte_count: u32) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L110)
 
 Parse one exact canonical UUID from Julia-owned input bytes.
 
@@ -285,7 +285,7 @@ Parse one exact canonical UUID from Julia-owned input bytes.
 user_exercise_result_count :: proc(task: ^userdata.User_Exercise_Task) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L300)
 
 Select page count or the one-record result count from the operation kind.
 
@@ -297,7 +297,7 @@ Select page count or the one-record result count from the operation kind.
 user_exercise_task_draft :: proc(task: ^userdata.User_Exercise_Task, input: User_Exercise_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L124)
 
 Copy a draft only for create/update; other operations must carry no draft fields.
 
@@ -309,7 +309,7 @@ Copy a draft only for create/update; other operations must carry no draft fields
 user_exercise_task_from_input :: proc(input: User_Exercise_Input) -> (: userdata.User_Exercise_Task, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L55)
 
 Copy and validate all borrowed source fields before reserving operation storage.
 
@@ -321,7 +321,7 @@ Copy and validate all borrowed source fields before reserving operation storage.
 user_exercise_task_identity :: proc(task: ^userdata.User_Exercise_Task, input: User_Exercise_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L75)
 
 Read the stable or associated identity permitted by this operation kind.
 
@@ -333,7 +333,7 @@ Read the stable or associated identity permitted by this operation kind.
 user_exercise_task_reference :: proc(task: ^userdata.User_Exercise_Task, input: User_Exercise_Input) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L152)
 
 Copy a friendly reference for reads and writes while rejecting stray fields.
 
@@ -347,7 +347,7 @@ Copy a friendly reference for reads and writes while rejecting stray fields.
 Exercise_Query_Buffers :: struct {rows: ^Exercise_Query_Row, text: ^u8, row_capacity: u32, text_capacity: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L43)
 
 Julia-owned bounded destinations borrowed only for the synchronous poll call.
 
@@ -359,7 +359,7 @@ Julia-owned bounded destinations borrowed only for the synchronous poll call.
 Exercise_Query_Input :: struct {source: ^u8, byte_count: u32, kind: u32, offset: u32, limit: u16, load: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L33)
 
 Borrowed query arguments copied into owned intent storage before admission returns.
 
@@ -371,7 +371,7 @@ Borrowed query arguments copied into owned intent storage before admission retur
 Exercise_Query_Metadata :: struct {status: u32, count: u32, total: u32, more: u32, text_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L21)
 
 Exercise_Query_Metadata describes completed rows and the exact instruction byte count.
 
@@ -383,7 +383,7 @@ Exercise_Query_Metadata describes completed rows and the exact instruction byte 
 Exercise_Query_Row :: struct {identity: [36]u8, animation_id: [36]u8, reference: [16]u8, title: [256]u8, node_kind: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/query.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/query.odin#L12)
 
 Exercise_Query_Row is the exact pointer-free Julia copy-out ABI for one page row.
 
@@ -395,6 +395,6 @@ Exercise_Query_Row is the exact pointer-free Julia copy-out ABI for one page row
 User_Exercise_Input :: struct {operation: u32, identity_source: ^u8, identity_byte_count: u32, animation_source: ^u8, animation_byte_count: u32, reference_source: ^u8, reference_byte_count: u32, title_source: ^u8, title_byte_count: u32, instructions_source: ^u8, instructions_byte_count: u32, result_offset: u32, page_limit: u16, load: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/exercise/user_exercise.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/exercise/user_exercise.odin#L13)
 
 User_Exercise_Input is the pointer-and-length ABI for one bounded store task.

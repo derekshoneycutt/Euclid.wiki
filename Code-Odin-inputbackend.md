@@ -2,12 +2,12 @@
 
 # Odin Package `inputbackend`
 
-Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend)
+Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend)
 
 ## Source Files
 
-- [`src/view/input/backend/sdl_event_inbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin)
-- [`src/view/input/backend/sdl_input.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin)
+- [`src/view/input/backend/sdl_event_inbox.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin)
+- [`src/view/input/backend/sdl_input.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/view/input/backend`](https://github.com/derekshoneycutt/Euclid/blo
 SDL_EVENT_INBOX_CAPACITY :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L9)
 
 Fixed callback ingress limits; excess events or payload bytes are fatal, not truncated.
 
@@ -31,7 +31,7 @@ Fixed callback ingress limits; excess events or payload bytes are fatal, not tru
 SDL_INPUT_SCANCODES :: [int(input.Input_Key.Count)]sdl.Scancode{.SPACE, .APOSTROPHE, .COMMA, .MINUS, .PERIOD, .SLASH, ._0, ._1, ._2, ._3, ._4, ._5, ._6, ._7, ._8, ._9, .SEMICOLON, .EQUALS, .A, .B, .C, .D, .E, .F, .G, .H, .I, .J, .K, .L, .M, .N, .O, .P, .Q, .R, .S, .T, .U, .V, .W, .X, .Y, .Z, .LEFTBRACKET, .BACKSLASH, .RIGHTBRACKET, .GRAVE, .ESCAPE, .RETURN, .TAB, .BACKSPACE, .INSERT, .DELETE, .RIGHT, .LEFT, .DOWN, .UP, .PAGEUP, .PAGEDOWN, .HOME, .END, .F1, .F2, .F3, .F4, .F5, .F6, .F7, .F8, .F9, .F10, .F11, .F12, .KP_0, .KP_1, .KP_2, .KP_3, .KP_4, .KP_5, .KP_6, .KP_7, .KP_8, .KP_9, .KP_PERIOD, .KP_DIVIDE, .KP_MULTIPLY, .KP_MINUS, .KP_PLUS, .KP_ENTER, .KP_EQUALS, .APPLICATION}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L9)
 
 SDL scancode for each portable physical key, indexed by Input_Key.
 
@@ -45,7 +45,7 @@ SDL scancode for each portable physical key, indexed by Input_Key.
 sdl_event_inbox_apply :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, queued: ^Sdl_Queued_Event, window_id: sdl.WindowID, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L153)
 
 sdl_event_inbox_apply lends owned text only while synchronously translating it.
 
@@ -57,7 +57,7 @@ sdl_event_inbox_apply lends owned text only while synchronously translating it.
 sdl_event_inbox_close :: proc(inbox: ^Sdl_Event_Inbox) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L272)
 
 sdl_event_inbox_close joins current ingress and discards queued bytes before teardown.
 Later pushes are successful no-ops. No allocation/destructor is needed; retain the
@@ -72,7 +72,7 @@ Never zero/reinitialize storage while callbacks can still access its mutex.
 sdl_event_inbox_copy_text :: proc(destination: ^Sdl_Queued_Event, source: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L71)
 
 sdl_event_inbox_copy_text copies at most one fixed payload including its terminator.
 False means the complete native payload cannot fit; no truncated event is admitted.
@@ -85,7 +85,7 @@ False means the complete native payload cannot fit; no truncated event is admitt
 sdl_event_inbox_drain :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, inbox: ^Sdl_Event_Inbox) -> Sdl_Input_Accumulation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L170)
 
 sdl_event_inbox_drain applies an ordered prefix only on the display owner.
 Caller begins runtime's frame first. Full portable storage retains the remaining
@@ -100,7 +100,7 @@ A nil runtime is loading-only: lifecycle/pointer state applies, input is discard
 sdl_event_inbox_failed :: proc(inbox: ^Sdl_Event_Inbox) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L146)
 
 sdl_event_inbox_failed reads sticky fatal input loss under the ingress mutex.
 The app owner must terminate on true, including while pacing or loading.
@@ -113,7 +113,7 @@ The app owner must terminate on true, including while pacing or loading.
 sdl_event_inbox_init :: proc(inbox: ^Sdl_Event_Inbox, platform: ^native.Sdl_Platform) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L35)
 
 sdl_event_inbox_init samples initial state on the display owner before callbacks.
 Storage must be fresh/zeroed, at its final address, and not concurrently accessible.
@@ -126,7 +126,7 @@ Storage must be fresh/zeroed, at its final address, and not concurrently accessi
 sdl_event_inbox_lifecycle :: proc(event: ^sdl.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L200)
 
 sdl_event_inbox_lifecycle identifies events safe to apply ahead of retained input.
 Focus stays in input order so IME cancellation cannot overtake preceding commits.
@@ -139,7 +139,7 @@ Focus stays in input order so IME cancellation cannot overtake preceding commits
 sdl_event_inbox_push :: proc(inbox: ^Sdl_Event_Inbox, event: ^sdl.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L111)
 
 sdl_event_inbox_push is allocation/context-free ingress, including foreign threads.
 True includes ignored unrelated events and harmless callbacks after close.
@@ -156,7 +156,7 @@ Adjacent motion samples coalesce to their latest level/position, never across ed
 sdl_event_inbox_relevant :: proc(event: ^sdl.Event, window_id: sdl.WindowID) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L45)
 
 sdl_event_inbox_relevant filters before touching any transient event payload.
 
@@ -168,7 +168,7 @@ sdl_event_inbox_relevant filters before touching any transient event payload.
 sdl_event_inbox_service :: proc(inbox: ^Sdl_Event_Inbox, platform: ^native.Sdl_Platform, loading: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L243)
 
 sdl_event_inbox_service runs on the display owner before pacing/target admission.
 It applies close/resize only, preserving ordered input until an accepted frame.
@@ -182,7 +182,7 @@ Loading drains input too; false means sticky queue/payload overflow (terminate).
 sdl_event_inbox_service_locked :: proc(inbox: ^Sdl_Event_Inbox, platform: ^native.Sdl_Platform, loading: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L208)
 
 sdl_event_inbox_service_locked compacts retained input without reordering it.
 Loading applies/discards all events because no application target exists yet.
@@ -195,7 +195,7 @@ Loading applies/discards all events because no application target exists yet.
 sdl_event_inbox_store :: proc(destination: ^Sdl_Queued_Event, event: ^sdl.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L87)
 
 sdl_event_inbox_store owns relevant event bytes without retaining SDL text pointers.
 
@@ -207,7 +207,7 @@ sdl_event_inbox_store owns relevant event bytes without retaining SDL text point
 sdl_input_append_keyboard :: proc(runtime: ^input.Input_Runtime, event: sdl.KeyboardEvent, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L68)
 
 sdl_input_append_keyboard publishes one mapped physical SDL event.
 
@@ -219,7 +219,7 @@ sdl_input_append_keyboard publishes one mapped physical SDL event.
 sdl_input_append_preedit :: proc(runtime: ^input.Input_Runtime, event: sdl.TextEditingEvent, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L119)
 
 sdl_input_append_preedit copies one SDL composition snapshot into portable input.
 
@@ -231,7 +231,7 @@ sdl_input_append_preedit copies one SDL composition snapshot into portable input
 sdl_input_append_text :: proc(runtime: ^input.Input_Runtime, text: cstring, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L91)
 
 sdl_input_append_text retains one complete bounded UTF-8 commit event.
 
@@ -243,7 +243,7 @@ sdl_input_append_text retains one complete bounded UTF-8 commit event.
 sdl_input_callback_frame :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, inbox: ^Sdl_Event_Inbox) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L254)
 
 sdl_input_callback_frame begins/drains/publishes exactly one accepted owner frame.
 Never call during a pacing skip, nor combine with SDL polling in callback mode.
@@ -257,7 +257,7 @@ Nil runtime supports loading lifecycle service without creating an input frame.
 sdl_input_commit_diagnostics :: proc(platform: ^native.Sdl_Platform, diagnostics: native.Sdl_Input_Diagnostics, event_overflows: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L258)
 
 sdl_input_commit_diagnostics adds one drain's content-free outcomes.
 
@@ -269,7 +269,7 @@ sdl_input_commit_diagnostics adds one drain's content-free outcomes.
 sdl_input_consume_event :: proc(runtime: ^input.Input_Runtime, event: ^sdl.Event, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L159)
 
 sdl_input_consume_event translates one window-owned SDL input event.
 
@@ -281,7 +281,7 @@ sdl_input_consume_event translates one window-owned SDL input event.
 sdl_input_consume_focus_event :: proc(runtime: ^input.Input_Runtime, event: ^sdl.Event, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L220)
 
 sdl_input_consume_focus_event updates focus and cancels any active composition.
 
@@ -293,7 +293,7 @@ sdl_input_consume_focus_event updates focus and cancels any active composition.
 sdl_input_consume_pointer_event :: proc(event: ^sdl.Event, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L181)
 
 sdl_input_consume_pointer_event applies pointer position/levels and retains edges.
 
@@ -305,7 +305,7 @@ sdl_input_consume_pointer_event applies pointer position/levels and retains edge
 sdl_input_finish_frame :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, accumulation: Sdl_Input_Accumulation) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L277)
 
 sdl_input_finish_frame publishes owner-applied state without sampling ahead of events.
 
@@ -317,7 +317,7 @@ sdl_input_finish_frame publishes owner-applied state without sampling ahead of e
 sdl_input_key_from_scancode :: proc(scancode: sdl.Scancode) -> (: input.Input_Key, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L39)
 
 sdl_input_key_from_scancode maps one SDL physical key into portable input.
 
@@ -329,7 +329,7 @@ sdl_input_key_from_scancode maps one SDL physical key into portable input.
 sdl_input_modifiers :: proc(modifiers: sdl.Keymod) -> input.Input_Modifiers {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L50)
 
 sdl_input_modifiers converts one event-time SDL modifier snapshot.
 
@@ -341,7 +341,7 @@ sdl_input_modifiers converts one event-time SDL modifier snapshot.
 sdl_input_mouse_button :: proc(device_button: u8) -> (: input.Input_Mouse_Button, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L145)
 
 sdl_input_mouse_button maps one supported SDL pointer button.
 
@@ -353,7 +353,7 @@ sdl_input_mouse_button maps one supported SDL pointer button.
 sdl_input_mouse_buttons :: proc(flags: sdl.MouseButtonFlags) -> input.Input_Mouse_Buttons {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L242)
 
 sdl_input_mouse_buttons converts current SDL button levels.
 
@@ -365,7 +365,7 @@ sdl_input_mouse_buttons converts current SDL button levels.
 sdl_platform_handle_event :: proc(platform: ^native.Sdl_Platform, runtime: ^input.Input_Runtime, event: ^sdl.Event, window_id: sdl.WindowID, accumulation: ^Sdl_Input_Accumulation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L315)
 
 sdl_platform_handle_event applies one event to its owning platform state.
 
@@ -379,7 +379,7 @@ sdl_platform_handle_event applies one event to its owning platform state.
 Sdl_Event_Inbox :: struct {mutex: sync.Mutex, entries: [SDL_EVENT_INBOX_CAPACITY]Sdl_Queued_Event, read_index: int, count: int, window_id: sdl.WindowID, overflowed: bool, closing: bool, state: Sdl_Input_Accumulation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L22)
 
 Sdl_Event_Inbox is fixed application-owner storage; never copy it after first use.
 The mutex protects ingress, draining, failure and closing. State is display-applied.
@@ -393,7 +393,7 @@ Initialize before enabling callbacks; close and quiesce callbacks before retirem
 Sdl_Input_Accumulation :: struct {modifiers: input.Input_Modifiers, mouse_pressed: input.Input_Mouse_Buttons, mouse_left_clicks: u8, mouse_released: input.Input_Mouse_Buttons, mouse_wheel_delta: f32, mouse_position: input.Input_Position, mouse_down: input.Input_Mouse_Buttons, focused: bool, diagnostics: native.Sdl_Input_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_input.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_input.odin#L26)
 
 Sdl_Input_Accumulation retains ordered edge facts while one queue is drained.
 
@@ -405,6 +405,6 @@ Sdl_Input_Accumulation retains ordered edge facts while one queue is drained.
 Sdl_Queued_Event :: struct {event: sdl.Event, text: [SDL_EVENT_INBOX_TEXT_CAPACITY]u8, text_present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/backend/sdl_event_inbox.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/backend/sdl_event_inbox.odin#L13)
 
 Sdl_Queued_Event owns transient SDL text; stored event text pointers stay nil.

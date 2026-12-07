@@ -2,11 +2,11 @@
 
 # Odin Package `viewuserdata`
 
-Source: [`src/view/userdata`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata)
+Source: [`src/view/userdata`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata)
 
 ## Source Files
 
-- [`src/view/userdata/admission.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin)
+- [`src/view/userdata/admission.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/userdata`](https://github.com/derekshoneycutt/Euclid/blob/930
 connection_admission_begin_drain :: proc(admission: ^protocol.User_Data_Connection_Admission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L67)
 
 Begin the shared shutdown drain and reject ordinary new connection claims.
 
@@ -30,7 +30,7 @@ Begin the shared shutdown drain and reject ordinary new connection claims.
 connection_admission_claim :: proc(admission: ^protocol.User_Data_Connection_Admission, client: protocol.User_Data_Connection_Client, other_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L6)
 
 Claim the connection when free and honor the next ready borrower's turn.
 
@@ -42,7 +42,7 @@ Claim the connection when free and honor the next ready borrower's turn.
 connection_admission_clear_owner :: proc(admission: ^protocol.User_Data_Connection_Admission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L98)
 
 Clear the current borrower without changing fair-turn or drain state.
 
@@ -54,7 +54,7 @@ Clear the current borrower without changing fair-turn or drain state.
 connection_admission_client_valid :: proc(client: protocol.User_Data_Connection_Client) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L105)
 
 Validate the supported shared-store borrowers.
 
@@ -66,7 +66,7 @@ Validate the supported shared-store borrowers.
 connection_admission_drain_complete :: proc(admission: ^protocol.User_Data_Connection_Admission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L82)
 
 Report completion of a begun drain once every service has joined its task.
 
@@ -78,7 +78,7 @@ Report completion of a begun drain once every service has joined its task.
 connection_admission_is_idle :: proc(admission: ^protocol.User_Data_Connection_Admission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L75)
 
 Report whether all borrowed connection access has been joined and released.
 
@@ -90,7 +90,7 @@ Report whether all borrowed connection access has been joined and released.
 connection_admission_mark_submitted :: proc(admission: ^protocol.User_Data_Connection_Admission, client: protocol.User_Data_Connection_Client) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L32)
 
 Mark an accepted worker task as submitted while retaining connection ownership.
 
@@ -102,7 +102,7 @@ Mark an accepted worker task as submitted while retaining connection ownership.
 connection_admission_other_client :: proc(client: protocol.User_Data_Connection_Client) -> protocol.User_Data_Connection_Client {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L112)
 
 Alternate settings and history; an exchange leaves the normal borrower turn intact.
 
@@ -114,7 +114,7 @@ Alternate settings and history; an exchange leaves the normal borrower turn inta
 connection_admission_owned_by :: proc(admission: ^protocol.User_Data_Connection_Admission, client: protocol.User_Data_Connection_Client, phase: protocol.User_Data_Connection_Admission_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L89)
 
 Validate one borrower and the exact phase required for its transition.
 
@@ -126,7 +126,7 @@ Validate one borrower and the exact phase required for its transition.
 connection_admission_release_joined :: proc(admission: ^protocol.User_Data_Connection_Admission, client: protocol.User_Data_Connection_Client) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L55)
 
 Release submitted connection access only after its task handle was joined.
 
@@ -138,6 +138,6 @@ Release submitted connection access only after its task handle was joined.
 connection_admission_release_rejected :: proc(admission: ^protocol.User_Data_Connection_Admission, client: protocol.User_Data_Connection_Client) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/userdata/admission.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/userdata/admission.odin#L44)
 
 Release a claim immediately when the task pool rejected submission.

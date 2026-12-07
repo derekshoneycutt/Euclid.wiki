@@ -2,15 +2,15 @@
 
 # Odin Package `color`
 
-Source: [`src/core/color`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color)
+Source: [`src/core/color`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color)
 
 Color_RGBA8 stores sRGB-encoded channels with straight alpha coverage.
 
 ## Source Files
 
-- [`src/core/color/color.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color.odin)
-- [`src/core/color/color_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color_test.odin)
-- [`src/core/color/named_colors_generated.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/named_colors_generated.odin)
+- [`src/core/color/color.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color.odin)
+- [`src/core/color/color_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color_test.odin)
+- [`src/core/color/named_colors_generated.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/named_colors_generated.odin)
 
 ## Constants
 
@@ -22,7 +22,7 @@ Color_RGBA8 stores sRGB-encoded channels with straight alpha coverage.
 Color_RGBA8 :: distinct [4]u8
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color.odin#L4)
 
 Color_RGBA8 stores sRGB-encoded channels with straight alpha coverage.
 
@@ -36,7 +36,7 @@ Color_RGBA8 stores sRGB-encoded channels with straight alpha coverage.
 color_rgba8_preserves_channels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color_test.odin#L7)
 
 Verify RGBA channels preserve declaration order and exact byte values.
 
@@ -48,7 +48,7 @@ Verify RGBA channels preserve declaration order and exact byte values.
 named_colors_resolve_exact_values :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color_test.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color_test.odin#L17)
 
 Verify generated and project names resolve exactly and deterministically.
 
@@ -60,7 +60,7 @@ Verify generated and project names resolve exactly and deterministically.
 resolve_named_color :: proc(name: string) -> (: Color_RGBA8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color.odin#L20)
 
 resolve_named_color resolves Colors.jl names and Euclid's project palette aliases.
 
@@ -74,6 +74,6 @@ resolve_named_color resolves Colors.jl names and Euclid's project palette aliase
 Named_Color_Entry :: struct {name: string, value: Color_RGBA8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/color/color.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/color/color.odin#L14)
 
 Named_Color_Entry maps one exact source name to an opaque RGBA8 value.

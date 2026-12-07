@@ -2,13 +2,13 @@
 
 # Odin Package `startup`
 
-Source: [`src/view/startup`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup)
+Source: [`src/view/startup`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup)
 
 ## Source Files
 
-- [`src/view/startup/startup_display.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin)
-- [`src/view/startup/startup_outline.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin)
-- [`src/view/startup/startup_outline_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin)
+- [`src/view/startup/startup_display.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin)
+- [`src/view/startup/startup_outline.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin)
+- [`src/view/startup/startup_outline_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/startup`](https://github.com/derekshoneycutt/Euclid/blob/930e
 begin_startup_phase :: proc(display: ^Loading_Display, label: string, progress: f32) -> f64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L75)
 
 Begin timing one stepped startup phase without entering the scheduler recursively.
 
@@ -32,7 +32,7 @@ Begin timing one stepped startup phase without entering the scheduler recursivel
 end_startup_phase :: proc(label: string, started_at: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L83)
 
 Log elapsed wall time for one completed startup phase.
 
@@ -44,7 +44,7 @@ Log elapsed wall time for one completed startup phase.
 loading_display_create :: proc(platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime) -> Loading_Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L24)
 
 loading_display_create initializes progressive geometry from live window metrics.
 
@@ -56,7 +56,7 @@ loading_display_create initializes progressive geometry from live window metrics
 prepare_assets_worker :: proc(thread_handle: ^thread.Thread) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L68)
 
 Prepare packaged assets and publish readiness to the joining display thread.
 
@@ -68,7 +68,7 @@ Prepare packaged assets and publish readiness to the joining display thread.
 present_startup_frame :: proc(display: ^Loading_Display) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L40)
 
 present_startup_frame draws one callback iteration at already admitted extents.
 
@@ -80,7 +80,7 @@ present_startup_frame draws one callback iteration at already admitted extents.
 startup_outline_advance :: proc(outline: ^Startup_Outline, dt: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L154)
 
 Advance the outline at a stable full-trace rate without passing its milestone.
 
@@ -92,7 +92,7 @@ Advance the outline at a stable full-trace rate without passing its milestone.
 startup_outline_append_rect :: proc(outline: ^Startup_Outline, rect: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L57)
 
 Append one clockwise rectangular path to the startup silhouette.
 
@@ -104,7 +104,7 @@ Append one clockwise rectangular path to the startup silhouette.
 startup_outline_append_segment :: proc(outline: ^Startup_Outline, first, second: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L39)
 
 Append one nonempty segment to bounded startup outline storage.
 
@@ -116,7 +116,7 @@ Append one nonempty segment to bounded startup outline storage.
 startup_outline_contains_bounded_nonempty_segments :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L8)
 
 Verify the startup silhouette covers every intended stable UI boundary.
 
@@ -125,10 +125,10 @@ Verify the startup silhouette covers every intended stable UI boundary.
 ### `startup_outline_create`
 
 ```odin
-startup_outline_create :: proc(metrics: viewmodel.Ui_Window_Metrics = {viewmodel.WINDOW_WIDTH, viewmodel.WINDOW_HEIGHT}, layout: viewmodel.Ui_Layout_Mode = .Landscape, preference: setting_model.Layout_Preference = .Auto) -> Startup_Outline {...}
+startup_outline_create :: proc(metrics: viewmodel.Ui_Window_Metrics = {width = viewmodel.WINDOW_WIDTH, height = viewmodel.WINDOW_HEIGHT}, layout: viewmodel.Ui_Layout_Mode = .Landscape, preference: setting_model.Layout_Preference = .Auto) -> Startup_Outline {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L70)
 
 Build one startup silhouette from authoritative live-layout helpers.
 
@@ -140,7 +140,7 @@ Build one startup silhouette from authoritative live-layout helpers.
 startup_outline_draw :: proc(outline: ^Startup_Outline, encoder: ^native.Draw_Encoder, line_color, tip_color: color.Color_RGBA8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L161)
 
 Encode the revealed prefix and a brighter moving endpoint.
 
@@ -152,7 +152,7 @@ Encode the revealed prefix and a brighter moving endpoint.
 startup_outline_forced_layout_survives_resize :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L79)
 
 Verify forced startup layout remains fixed while its live extent rebuilds.
 
@@ -164,7 +164,7 @@ Verify forced startup layout remains fixed while its live extent rebuilds.
 startup_outline_portrait_uses_live_geometry :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L21)
 
 Verify portrait startup geometry fits bounded storage and follows live dimensions.
 
@@ -176,7 +176,7 @@ Verify portrait startup geometry fits bounded storage and follows live dimension
 startup_outline_rebuild :: proc(outline: ^Startup_Outline, metrics: viewmodel.Ui_Window_Metrics, layout: viewmodel.Ui_Layout_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L111)
 
 Rebuild changed startup geometry while preserving reveal and milestone fractions.
 
@@ -188,7 +188,7 @@ Rebuild changed startup geometry while preserving reveal and milestone fractions
 startup_outline_rebuild_preserves_progress_fractions :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L52)
 
 Verify resize and automatic orientation rebuild preserve normalized progress.
 
@@ -200,7 +200,7 @@ Verify resize and automatic orientation rebuild preserve normalized progress.
 startup_outline_reconcile :: proc(outline: ^Startup_Outline, metrics: viewmodel.Ui_Window_Metrics) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L131)
 
 Reconcile startup geometry against one live logical window sample.
 
@@ -212,7 +212,7 @@ Reconcile startup geometry against one live logical window sample.
 startup_outline_reveal_tracks_bounded_target :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L38)
 
 Verify reveal motion respects clamped loading milestones without overshoot.
 
@@ -224,7 +224,7 @@ Verify reveal motion respects clamped loading milestones without overshoot.
 startup_outline_set_target :: proc(outline: ^Startup_Outline, progress: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L149)
 
 Set the bounded loading milestone that the outline may reveal toward.
 
@@ -236,7 +236,7 @@ Set the bounded loading milestone that the outline may reveal toward.
 startup_warning_centers_from_live_metrics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline_test.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline_test.odin#L94)
 
 Verify the fallback Julia warning centers from the current logical extent.
 
@@ -248,7 +248,7 @@ Verify the fallback Julia warning centers from the current logical extent.
 startup_warning_position :: proc(metrics: viewmodel.Ui_Window_Metrics, text_width, text_height: f32) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L139)
 
 Center one startup warning extent within the live logical window.
 
@@ -262,7 +262,7 @@ Center one startup warning extent within the live logical window.
 Loading_Display :: struct {platform: ^native.Sdl_Platform, draw_runtime: ^native.Sdl_Draw_Runtime, outline: Startup_Outline, clock: native.Sdl_Frame_Clock}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_display.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_display.odin#L12)
 
 Loading_Display owns startup-only reveal state and borrows display GPU owners.
 
@@ -274,7 +274,7 @@ Loading_Display owns startup-only reveal state and borrows display GPU owners.
 Startup_Outline :: struct {segments: [STARTUP_OUTLINE_SEGMENT_CAP]Startup_Outline_Segment, segment_count: int, total_length: f32, reveal_distance: f32, target_distance: f32, metrics: viewmodel.Ui_Window_Metrics, layout: viewmodel.Ui_Layout_Mode, layout_preference: setting_model.Layout_Preference}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L27)
 
 Own fixed startup silhouette geometry and its progressive reveal distance.
 
@@ -286,6 +286,6 @@ Own fixed startup silhouette geometry and its progressive reveal distance.
 Startup_Outline_Segment :: struct {first: geometry.Vector2, second: geometry.Vector2, length: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/startup/startup_outline.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/startup/startup_outline.odin#L20)
 
 One ordered line segment in the startup UI silhouette.

@@ -55,7 +55,7 @@ Implementation and tests establish actual behavior; they do not waive the standa
 When they disagree with it, investigate the discrepancy and make the correction or
 reviewed policy change explicit.
 
-[Analysis settings](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/analysis_settings.jl) remain authoritative for
+[Analysis settings](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/tools/analysis_settings.jl) remain authoritative for
 automated allocator classification, responses, and reviewed defenses. Follow the
 precedence in [Coding Standards](Guides-CodingStandards#living-automated-policy):
 safety, ownership, and ABI requirements first, then active automated policy, then
@@ -143,9 +143,9 @@ systems. New native data whose useful lifetime is exactly one animation
 generation SHOULD use this allocator rather than introducing a parallel
 generation arena. Its owner and generation contract MUST remain explicit, and
 all borrowers and derived aliases MUST be detached before the shared reset.
-The allocator API is [`animation_memory_allocator`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/animation/memory.odin);
+The allocator API is [`animation_memory_allocator`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/animation/memory.odin);
 its shared borrowers are coordinated in
-[`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/animation/storage.odin).
+[`animation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/animation/storage.odin).
 
 `context.temp_allocator` MUST be used only when data cannot escape its
 operation/frame reset, never for generation-lived state. Frame scratch SHOULD NOT
@@ -344,7 +344,7 @@ review-enforced. An accepted syntax or exact reviewed exception does not waive
 the ownership contract above.
 
 An exception that the analyzer must permit belongs in
-`ReviewedAllocationPolicy` in [analysis settings](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/analysis_settings.jl),
+`ReviewedAllocationPolicy` in [analysis settings](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/tools/analysis_settings.jl),
 with an exact site, reason, and expected match count. The policy is drift-checked.
 Contributors MUST NOT add a broad suppression, weaken classification, or turn a
 warning off without reviewing the allocation's actual owner and lifetime.
@@ -386,7 +386,7 @@ Useful distinctions throughout this guide:
   reclamation. A changed generation number alone does not make old pointers safe.
 
 Euclid has shared storage primitives, not one application-wide memory landlord.
-Root [core](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/core.odin) composes state; reachability from that
+Root [core](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/core.odin) composes state; reachability from that
 state does not make root core the owner of every reachable allocation.
 
 ## Ownership Map
@@ -435,8 +435,8 @@ display and worker access. The [domain map](#memory-domain-map) includes this
 separate persistence lifetime.
 
 The desktop callback envelope in
-[`src/app/desktop.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/app/desktop.odin) retains one stable
-[`Window_Session`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/view.odin) through the complete SDL runner.
+[`src/app/desktop.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/app/desktop.odin) retains one stable
+[`Window_Session`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/view.odin) through the complete SDL runner.
 Inline display, font-texture callback, audio, capture, loading-result, scenario,
 and bounded event-inbox storage therefore cannot escape a startup stack frame.
 Independently owned Julia/content services and application runtime state retain
@@ -477,12 +477,12 @@ not imply that their owners or lifetimes should be merged.
 
 The repository's owned storage wrappers deserve separate attention:
 
-- [`Arena_Owner`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/storage/arena_owner.odin) owns a growing virtual
+- [`Arena_Owner`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin) owns a growing virtual
   arena, publishes its allocator, and retains lifecycle diagnostics. Reset retains
   the first block and releases growth blocks; destruction releases the arena.
   Used, reserved, and committed bytes are separate measurements. The initialized
   owner must remain at a stable address and must not be copied.
-- [`TLSF_Owner`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/storage/tlsf_owner.odin) retains stable TLSF
+- [`TLSF_Owner`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin) retains stable TLSF
   controls, backing-pool records, and aligned pools for individually reusable
   allocations. Its caller supplies the real backing allocator domain, which must
   outlive the owner; every pool and record is released through that same allocator.
@@ -503,29 +503,29 @@ Exact quotas and byte sizes belong to the linked models and implementations.
 
 | Domain | Owner and storage | Reclamation or reuse boundary | Start reading |
 | --- | --- | --- | --- |
-| Application composition | One heap-allocated `Euclid_General_State` root with same-lifetime fixed children, including input, focus, projection, surface, shape world, and particles | Stop/join dependent services, then release the root once | [Core state](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/core.odin), [runtime initialization](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/runtime_session.odin), [shutdown](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/shutdown.odin) |
-| Shape world and particles | Canonical world and bounded particle state are inline in the application root; existing pointers address stable root fields | Logical scene resets reuse capacity; the root is released after simulation workers stop | [Shape System](Guides-ShapeSystem), [Particle System](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/particles/), [runtime initialization](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/runtime_session.odin) |
-| Display input and semantic focus | Fixed input history and semantic-focus state are inline in the application root and borrowed by display UI paths | Reuse through the display session; root release invalidates both after the loop ends | [Input runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/input/runtime.odin), [UI model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/model/model.odin) |
-| Animation-generation data | Shared `Animation_Memory` arena, borrowed by values, documents, and production Terminal state | Detach borrowers, reset once, publish new generation | [Animation storage](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/animation/storage.odin), [Terminal lifecycle](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin) |
-| Interface/catalogue materialization | Per-interface registry arena and stable interface slots | Retire or roll back interface generation; destroy at shutdown | [Bridge bootstrap](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/bootstrap.odin) |
-| Content/search | Dedicated service TLSF storage plus separately owned active/staged content arenas | Transactional generation replacement; stop worker before service release | [Content service](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/content/service.odin), [content model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/content/model.odin) |
-| Bridge transport | One plain growing Odin arena per one-way inbox, embedded in the service | Pause admission, exhaust accepted messages, reset arena, reopen; stop/join before destruction | [Consumer mailboxes](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/transport/consumer_mailbox.odin), [mailbox model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/model/mailbox.odin) |
-| Retained presentation source | Fixed owner-local records for producer retries, display startup content, and two display parse/replacement slots | Replace pending records locally; active parse source remains valid through task join | [Egress](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/egress.odin), [presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/presentation/presentation_runtime.odin) |
-| Tick and lifecycle work | Service-owned reusable slots, pointer-free query snapshots, staged writes and scene commands | Completion accepted or rejected before slot reuse | [Runtime model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/model/runtime.odin), [tick slots](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/tick_slots.odin) |
-| Native active operations | Fixed display-owned execution, claim, control, and outcome slots; progress and terminal results cross as copied generation-qualified values | Release execution claims after terminal commit/cancel; retain outcomes until Julia receipt acknowledgment | [Operation storage](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/animation/operations/operation_storage.odin), [active-operation transport](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/active_operations.odin) |
-| View snapshots | Per-slot growing arena and bounded payload builders | Only a free slot can reset; publication consumers must finish first | [Snapshot model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/model/model.odin), [snapshot storage](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/view_snapshot_storage.odin) |
-| Dynview derived cache | Dedicated cache arena and persistent shaping workspaces | Rebuild under exclusive worker access, then joined display use | [Simulation executor](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/simulation/simulation_executor.odin), [compiler](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/compile/compile.odin) |
-| Task scheduler | Fixed virtual backing, mutex-wrapped TLSF, retained workers/queues/slots | Join task results and fences; stop pool before backing release | [Task pool](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/taskpool/taskpool.odin) |
-| Fonts | Cache-owned metadata TLSF for canonical glyphs, optional-raster records, and visible-ink samples; separate static preparation arena and display-owned atlas resources | Join preparation; copy/publish accepted data; release generation metadata on retirement and destroy cache storage after all consumers stop | [Font Rasterization](Guides-FontRasterization), [font cache](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/font/font.odin) |
-| Collections and Library | Display-owned TLSF records and stable UI nodes, optional copied labels, UUID indexes, and an independent Store replay owner | Same-generation edits patch only affected nodes; display and replay Sets own separate TLSF domains and are deep-copied between owners | [Collections](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/collections/model.odin), [Library projection](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/model/tree_projection_storage.odin), [Library section](#library-and-persistence-memory) |
-| User-data persistence | App-owned store, sequentially owned SQLite connection/statements, operation-scoped replay snapshots | Join save work before payload reuse or connection/store close; reclaim scratch at its operation boundary | [User-data model](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/model.odin), [save coordinator](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/preferences/settings_save.odin) |
-| Terminal graphics and shell | Display-lifetime service owners, generation-bound attachments, joined jobs, native process resources | Unbind/close generation consumers before reset; stop services before pool destruction | [Graphics service](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/service/terminal_graphics_service.odin), [shell service](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/service/shell_service.odin) |
-| Renderer and capture | Fixed CPU staging, SDL GPU resources, framebuffer owner, capture-owned GIF arena, native encoder, and output transaction | Reuse staged pixels within a capture; close/abort native work before resetting storage; retain published path until capture policy copies it | [Draw runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/native/sdl_draw_runtime.odin), [capture backend](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/capture/backend/sdl_gif_capture.odin), [GIF encoder](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/native/sdl_gif_encoder.odin) |
-| Julia runtime | Ordinary Julia GC heap, rooted runtime host and active/candidate generations | Reachability and GC, plus explicit host shutdown; not Odin arena reset | [Julia host bridge](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/runtime_service.odin), [Julia section](#julia-heap-and-rooting-windows) |
+| Application composition | One heap-allocated `Euclid_General_State` root with same-lifetime fixed children, including input, focus, projection, surface, shape world, and particles | Stop/join dependent services, then release the root once | [Core state](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/core.odin), [runtime initialization](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/runtime_session.odin), [shutdown](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/shutdown.odin) |
+| Shape world and particles | Canonical world and bounded particle state are inline in the application root; existing pointers address stable root fields | Logical scene resets reuse capacity; the root is released after simulation workers stop | [Shape System](Guides-ShapeSystem), [Particle System](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/), [runtime initialization](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/runtime_session.odin) |
+| Display input and semantic focus | Fixed input history and semantic-focus state are inline in the application root and borrowed by display UI paths | Reuse through the display session; root release invalidates both after the loop ends | [Input runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/input/runtime.odin), [UI model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/model/model.odin) |
+| Animation-generation data | Shared `Animation_Memory` arena, borrowed by values, documents, and production Terminal state | Detach borrowers, reset once, publish new generation | [Animation storage](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/animation/storage.odin), [Terminal lifecycle](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin) |
+| Interface/catalogue materialization | Per-interface registry arena and stable interface slots | Retire or roll back interface generation; destroy at shutdown | [Bridge bootstrap](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/bootstrap.odin) |
+| Content/search | Dedicated service TLSF storage plus separately owned active/staged content arenas | Transactional generation replacement; stop worker before service release | [Content service](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin), [content model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/content/model.odin) |
+| Bridge transport | One plain growing Odin arena per one-way inbox, embedded in the service | Pause admission, exhaust accepted messages, reset arena, reopen; stop/join before destruction | [Consumer mailboxes](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/transport/consumer_mailbox.odin), [mailbox model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/model/mailbox.odin) |
+| Retained presentation source | Fixed owner-local records for producer retries, display startup content, and two display parse/replacement slots | Replace pending records locally; active parse source remains valid through task join | [Egress](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/egress.odin), [presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/presentation_runtime.odin) |
+| Tick and lifecycle work | Service-owned reusable slots, pointer-free query snapshots, staged writes and scene commands | Completion accepted or rejected before slot reuse | [Runtime model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/model/runtime.odin), [tick slots](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/tick_slots.odin) |
+| Native active operations | Fixed display-owned execution, claim, control, and outcome slots; progress and terminal results cross as copied generation-qualified values | Release execution claims after terminal commit/cancel; retain outcomes until Julia receipt acknowledgment | [Operation storage](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin), [active-operation transport](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/active_operations.odin) |
+| View snapshots | Per-slot growing arena and bounded payload builders | Only a free slot can reset; publication consumers must finish first | [Snapshot model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/model/model.odin), [snapshot storage](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/view_snapshot_storage.odin) |
+| Dynview derived cache | Dedicated cache arena and persistent shaping workspaces | Rebuild under exclusive worker access, then joined display use | [Simulation executor](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/simulation/simulation_executor.odin), [compiler](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/compile/compile.odin) |
+| Task scheduler | Fixed virtual backing, mutex-wrapped TLSF, retained workers/queues/slots | Join task results and fences; stop pool before backing release | [Task pool](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/taskpool/taskpool.odin) |
+| Fonts | Cache-owned metadata TLSF for canonical glyphs, optional-raster records, and visible-ink samples; separate static preparation arena and display-owned atlas resources | Join preparation; copy/publish accepted data; release generation metadata on retirement and destroy cache storage after all consumers stop | [Font Rasterization](Guides-FontRasterization), [font cache](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/font/font.odin) |
+| Collections and Library | Display-owned TLSF records and stable UI nodes, optional copied labels, UUID indexes, and an independent Store replay owner | Same-generation edits patch only affected nodes; display and replay Sets own separate TLSF domains and are deep-copied between owners | [Collections](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/collections/model.odin), [Library projection](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/model/tree_projection_storage.odin), [Library section](#library-and-persistence-memory) |
+| User-data persistence | App-owned store, sequentially owned SQLite connection/statements, operation-scoped replay snapshots | Join save work before payload reuse or connection/store close; reclaim scratch at its operation boundary | [User-data model](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/persistence/userdata/model.odin), [save coordinator](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/preferences/settings_save.odin) |
+| Terminal graphics and shell | Display-lifetime service owners, generation-bound attachments, joined jobs, native process resources | Unbind/close generation consumers before reset; stop services before pool destruction | [Graphics service](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/service/terminal_graphics_service.odin), [shell service](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/service/shell_service.odin) |
+| Renderer and capture | Fixed CPU staging, SDL GPU resources, framebuffer owner, capture-owned GIF arena, native encoder, and output transaction | Reuse staged pixels within a capture; close/abort native work before resetting storage; retain published path until capture policy copies it | [Draw runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/native/sdl_draw_runtime.odin), [capture backend](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/backend/sdl_gif_capture.odin), [GIF encoder](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/native/sdl_gif_encoder.odin) |
+| Julia runtime | Ordinary Julia GC heap, rooted runtime host and active/candidate generations | Reachability and GC, plus explicit host shutdown; not Odin arena reset | [Julia host bridge](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/runtime_service.odin), [Julia section](#julia-heap-and-rooting-windows) |
 
 ## Shared Animation Memory
 
-[`Animation_Memory`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/animation/memory.odin) is a reusable native
+[`Animation_Memory`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/animation/memory.odin) is a reusable native
 generation allocator, not an allocator exclusive to one feature.
 
 The animation-value store holds schema-qualified opaque payloads. The Dynview
@@ -546,11 +546,11 @@ Generation replacement is an ordered operation:
 1. Reset the shared arena once.
 1. Publish the new nonzero generation to the stores and initialize new borrowers.
 
-[`animation_storage_begin_generation`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/animation/storage.odin)
+[`animation_storage_begin_generation`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/animation/storage.odin)
 coordinates the shared stores; it is not by itself a universal shutdown routine
 for every consumer. Lifecycle coordination also lives in
-[animation transitions](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/animation_lifecycle.odin) and the
-[presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/presentation/presentation_runtime.odin).
+[animation transitions](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/animation_lifecycle.odin) and the
+[presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/presentation_runtime.odin).
 
 An old pointer is invalid after reset even if the arena retains the same backing
 block. Generation identities reject stale operations; they do not extend a
@@ -577,7 +577,7 @@ domain, retained scratch alias, or family-specific clock.
 
 ### Consumer-owned messages
 
-The [native mailboxes](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/transport/consumer_mailbox.odin) give each
+The [native mailboxes](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/transport/consumer_mailbox.odin) give each
 consumer its own arena-backed message storage.
 
 - **Copy at publication.** Envelopes and nested bytes are copied into the inbox.
@@ -594,7 +594,7 @@ consumer its own arena-backed message storage.
 - **Join before destruction.** Close admission, preserve accepted work, wake waiters,
   stop publishers, and join Julia and native parse borrowers before freeing storage.
 
-The [typed copy dispatch](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/transport/mailbox_copy.odin) defines what is copied.
+The [typed copy dispatch](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/transport/mailbox_copy.odin) defines what is copied.
 Queue limits and synchronization mechanics belong in the implementation.
 
 ### A copy can establish the next lifetime
@@ -621,7 +621,7 @@ This diagram describes data dependencies, not a transfer of one allocation throu
 all stages. Julia source, envelope bytes, parser output, semantic storage, and
 derived layout have different owners.
 
-The [presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/presentation/presentation_runtime.odin)
+The [presentation runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/presentation_runtime.odin)
 retains an active source slot across asynchronous parsing and keeps one newest pending
 replacement in a second fixed slot. Inbox storage recycles independently. Its durable
 parse-result storage survives display frames; frame
@@ -638,17 +638,17 @@ commit.
 View snapshot slots have their own arena-backed builders and sealed payloads.
 Their arena resets only after the slot is free, not whenever an animation arena
 resets. The consumer-facing payload is native-owned and does not require retained
-Julia heap pointers. See the [bridge models](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/model/) and
-[slot preparation/publication](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/view_snapshot_storage.odin).
+Julia heap pointers. See the [bridge models](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/model/) and
+[slot preparation/publication](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/view_snapshot_storage.odin).
 
 ## Derived Caches And Native Resources
 
 ### Dynview separates source lifetime from rebuild lifetime
 
 Generation-owned semantic documents are not the same storage as compiled layout.
-The [simulation executor](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/simulation/simulation_executor.odin)
+The [simulation executor](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/simulation/simulation_executor.odin)
 creates the Dynview cache arena and persistent shaping workspaces. The
-[compiler](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/dynview/compile/compile.odin) resets derived storage under
+[compiler](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/dynview/compile/compile.odin) resets derived storage under
 its rebuild-access contract; display reads resume after the preparation join.
 
 This permits layout to change without replacing authored semantic storage. It also
@@ -657,12 +657,12 @@ animation generation has not changed.
 
 ### Font preparation, cache retention, and GPU residency differ
 
-The [font preparation service](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/font/async.odin) serializes work
+The [font preparation service](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/font/async.odin) serializes work
 through a static virtual arena. Completion joins the worker before the arena can
 reset. Accepted results must be consumed or copied into their retained owners
 before that reset.
 
-The [font cache](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/font/font.odin) owns one bounded metadata TLSF
+The [font cache](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/font/font.odin) owns one bounded metadata TLSF
 domain for canonical glyph records, optional-raster metadata, and visible-ink
 samples. The domain has separate canonical-generation, optional-raster, and
 visible-ink budgets; optional pressure may retire optional records but cannot
@@ -673,12 +673,12 @@ metadata. See [Font Rasterization](Guides-FontRasterization) for the publication
 
 ### Native allocations are not all Odin allocations
 
-The [SDL draw runtime](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/native/sdl_draw_runtime.odin) has fixed
+The [SDL draw runtime](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/native/sdl_draw_runtime.odin) has fixed
 arena-backed CPU staging and separately owned GPU buffers, textures, transfer
 buffers, and pipelines. SDL, graphics drivers, FreeType, HarfBuzz, SQLite, and Julia
 may also allocate internally.
 
-The [capture backend](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/capture/backend/sdl_gif_capture.odin)
+The [capture backend](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/backend/sdl_gif_capture.odin)
 owns a growing arena for transaction paths and native staged pixels. The encoder
 closes or aborts before the arena is reset; a completed transaction path remains
 valid while capture policy copies it into its fixed status buffer, then can be
@@ -691,7 +691,7 @@ after synchronous readback or a failed submission; no PNG target or pixel alloca
 is retained by idle frames. PNG transaction paths live in operation scratch, and the
 complete successful path is copied into fixed display-owned status storage before
 scratch reset. PNG and GIF do not concurrently acquire capture storage.
-[Audio](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/native/sdl_audio.odin)
+[Audio](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/native/sdl_audio.odin)
 owns native stream resources on the display thread. These resources require
 their native lifecycle APIs; resetting an Odin arena is not their destructor.
 
@@ -701,13 +701,13 @@ their native lifecycle APIs; resetting an Odin arena is not their destructor.
 
 | Storage | Owner and lifetime |
 | --- | --- |
-| [Collection `Set`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/collections/model.odin) | Each initialized `Set` owns its TLSF arrays, indexes, and labels. Transfer with `clone`, not a shallow copy; destroy each owner exactly once. |
-| [Library projection](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/library/) | Display-owned TLSF nodes, copied labels, and reusable workspaces. Nodes remain stable when indexes grow; workspace row pointers do not. |
+| [Collection `Set`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/collections/model.odin) | Each initialized `Set` owns its TLSF arrays, indexes, and labels. Transfer with `clone`, not a shallow copy; destroy each owner exactly once. |
+| [Library projection](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/) | Display-owned TLSF nodes, copied labels, and reusable workspaces. Nodes remain stable when indexes grow; workspace row pointers do not. |
 | Library search | Separate display-owned TLSF accepted/staging buffers. Only complete results replace accepted results. |
 | Semantic focus slots | Each slot owns TLSF node, text, and index buffers. Owner headers are not copyable snapshots. |
-| [Durable replay](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/collections.odin) | Store-owned TLSF `Set`, backed by the explicit runtime heap allocator; reused by save work and destroyed when the Store closes. |
-| [SQLite](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/sqlite/model.odin) | Native connection and statement handles, not display data. Copy column bytes before statement validity ends. |
-| [History search](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/userdata/history/model.odin) | Store-owned inline query storage and native PCRE2 handles, retained across pages. |
+| [Durable replay](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/persistence/userdata/collections.odin) | Store-owned TLSF `Set`, backed by the explicit runtime heap allocator; reused by save work and destroyed when the Store closes. |
+| [SQLite](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sqlite/model.odin) | Native connection and statement handles, not display data. Copy column bytes before statement validity ends. |
+| [History search](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/persistence/userdata/history/model.odin) | Store-owned inline query storage and native PCRE2 handles, retained across pages. |
 
 Display shutdown destroys projection, search, and semantic-slot domains.
 SQLite and PCRE2 internal allocations remain native-library allocations, not
@@ -725,7 +725,7 @@ Odin allocator domains.
   Scratch queries use independent rows.
 - Admit semantic-slot growth before copying; rejection preserves committed content.
 - Logical identity does not extend pointer lifetime.
-  [Accessibility publication](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/accessibility/publication.odin) owns
+  [Accessibility publication](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/accessibility/publication.odin) owns
   callback-safe snapshots and retirement; callbacks cannot retain mutable display data.
 
 ### Save And Database Boundaries
@@ -733,7 +733,7 @@ Odin allocator domains.
 - Save workers receive bounded immutable batches, never borrowed mutable display
   collections. Startup deep-clones durable replay into the display owner.
 - Join outstanding saves before reusing payloads or closing the Store.
-- [Persistence APIs](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/persistence/) bind and decode database values into
+- [Persistence APIs](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/persistence/) bind and decode database values into
   existing generation storage or caller-owned bounded destinations. They do not
   create allocator domains or take scheduling ownership.
 
@@ -772,7 +772,7 @@ internal runtime/GC threads or that Julia execution is free of collection pauses
 
 ### The captured window is a rooting window
 
-In [runtime service](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/runtime_service.odin), a worker-lifetime
+In [runtime service](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/runtime_service.odin), a worker-lifetime
 GC frame roots the Julia runtime host. The frame is installed before host creation
 and restored during finalization. The Julia host's object graph retains its active
 runtime generation and actor state.
@@ -780,10 +780,10 @@ runtime generation and actor state.
 Per-call frames separately root boxed arguments and temporary values during
 Terminal ingress, animation ticks, and lifecycle calls. Reload candidates have a
 local root through validation and commit or rollback in
-[animation lifecycle code](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/animation_reload.odin).
+[animation lifecycle code](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/animation_reload.odin).
 
 These native frames use the Julia embedding GC-stack ABI through
-[Julia bindings](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/libs/julia/bindings/). They implement the rooting
+[Julia bindings](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/libs/julia/bindings/). They implement the rooting
 discipline explained by Julia's
 [embedding memory-management documentation](https://docs.julialang.org/en/v1/manual/embedding/#Memory-Management);
 they are not an independent garbage collector. Frame layout and root encoding are
@@ -792,20 +792,20 @@ version-sensitive embedding details, not a portable API for feature modules.
 Julia-side raw-pointer use has a corresponding preservation window:
 [`GC.@preserve`](https://docs.julialang.org/en/v1/base/base/#Base.GC.@preserve)
 keeps source or destination objects alive while a synchronous native copy uses
-their addresses. See [animation wrappers](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/julia/bridge/animations.jl)
-and [presentation wrappers](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/julia/bridge/presentation.jl).
+their addresses. See [animation wrappers](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/bridge/animations.jl)
+and [presentation wrappers](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/bridge/presentation.jl).
 Preservation does not transfer ownership or authorize native retention after the
 protected operation.
 
 Rooting is not GC suspension. There is a narrow exception-reporting path in
-[bootstrap](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/bootstrap.odin) that temporarily disables GC and
+[bootstrap](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/bootstrap.odin) that temporarily disables GC and
 restores its previous state; startup/root validation and reload rollback also
 contain explicit full collections. Those exceptional operations should not be
 mistaken for a per-frame GC-off policy.
 
 ### Native animation values are copies, not migrated Julia objects
 
-[`AnimationKey{T}`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/julia/bridge/animations.jl) names a schema-qualified
+[`AnimationKey{T}`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/bridge/animations.jl) names a schema-qualified
 native value. The set/get wrappers require `isbitstype(T)`, enforce payload bounds,
 and preserve `Ref{T}` storage while the bridge copies bytes:
 
@@ -817,7 +817,7 @@ and preserve `Ref{T}` storage while the bridge copies bytes:
 1. The native generation reset invalidates native stored values; Julia values
    already copied out remain subject to their own ordinary Julia lifetimes.
 
-The [native exports](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/abi/host_animations.odin) never retain the
+The [native exports](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/abi/host_animations.odin) never retain the
 Julia source/destination pointer. This is not a general serializer for arbitrary
 Julia object graphs, and it does not redirect Julia allocations into Odin.
 `isbits` is a representation constraint, not proof that a raw address encoded in
@@ -827,7 +827,7 @@ See Julia's [`isbitstype`](https://docs.julialang.org/en/v1/base/base/#Base.isbi
 [`Ref`](https://docs.julialang.org/en/v1/base/c/#Core.Ref), and
 [C interface guidance](https://docs.julialang.org/en/v1/manual/calling-c-and-fortran-code/)
 for the language mechanisms. The application's schema, key, quota, and generation
-rules are defined by the [native value store](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/animation/value_store.odin).
+rules are defined by the [native value store](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/animation/value_store.odin).
 
 ## Temporary Storage And Joined Work
 
@@ -854,17 +854,17 @@ owner thread; restoring that context does not create a new scratch lifetime.
 
 | Owner | Reclamation boundary | Preservation contract |
 | --- | --- | --- |
-| [Display frame](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/frame.odin) | Frame completion | Frame consumers must finish before the reset. |
-| [Julia host](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/bridge/host/runtime_service.odin) | Host-loop iteration | Native callbacks use the host context; no scratch may escape to later Julia work or messages. |
-| [Task invocation](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/taskpool/taskpool.odin) | Procedure return, before completion publication | Rewind only task allocations; preserve scratch already owned by an owner thread helping the pool. |
-| [Catalogue SQLite owner](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/content/worker.odin) | Startup admission and every completed request, including controls and failures | Database statements and sealed generations must not retain request scratch. |
+| [Display frame](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/frame.odin) | Frame completion | Frame consumers must finish before the reset. |
+| [Julia host](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/host/runtime_service.odin) | Host-loop iteration | Native callbacks use the host context; no scratch may escape to later Julia work or messages. |
+| [Task invocation](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/taskpool/taskpool.odin) | Procedure return, before completion publication | Rewind only task allocations; preserve scratch already owned by an owner thread helping the pool. |
+| [Catalogue SQLite owner](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin) | Startup admission and every completed request, including controls and failures | Database statements and sealed generations must not retain request scratch. |
 
 "Valid until the next display frame" is not a universal promise. A message,
 queued job, retained UI label, Julia task, or native callback MUST NOT keep a
 pointer into scratch that can reset before consumption. Longer-lived data must
 be copied into its owning payload, generation, or subsystem storage.
 
-The [task pool](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/taskpool/taskpool.odin) provisions fixed scheduler
+The [task pool](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/taskpool/taskpool.odin) provisions fixed scheduler
 storage before startup. Task payloads and result storage have their own owner
 contracts; submitting a pointer does not make the scheduler own its pointee.
 The allocator used to create a thread handle owns that handle, not the worker's
@@ -888,9 +888,9 @@ automatically free that storage. Owners then consume, publish, reset, or release
 it. Requesting cancellation is neither a join nor a scratch reset; all ordinary
 task return outcomes reclaim scratch.
 
-The [task-pool regressions](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/taskpool/taskpool_test.odin) verify cold
+The [task-pool regressions](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/taskpool/taskpool_test.odin) verify cold
 start, repeated task outcomes, overflow-block reclamation, and preservation of
-owner-helping scratch. The [catalogue regressions](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/content/scratch_test.odin)
+owner-helping scratch. The [catalogue regressions](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/scratch_test.odin)
 observe resets during startup, failed admission, and control-only staging before
 checking published results. These assert used-pressure reclamation, not zero
 retained backing capacity or a latency budget.
@@ -912,12 +912,12 @@ Shutdown follows dependencies, not a sweep over every allocator:
 
 This is a dependency checklist, not an alternative literal call sequence.
 Concrete ordering and partial-startup cleanup live in
-[runtime session teardown](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/runtime_session.odin),
-[window shutdown](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/shutdown.odin),
-[window-session ownership](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/window_session.odin), and
-[application launch](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/app/launch.odin).
+[runtime session teardown](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/runtime_session.odin),
+[window shutdown](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/shutdown.odin),
+[window-session ownership](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/window_session.odin), and
+[application launch](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/app/launch.odin).
 
-The debug [process allocation envelope](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/main.odin) restores the original
+The debug [process allocation envelope](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/main.odin) restores the original
 allocator before reporting and destroying its tracker. Destroying tracker metadata
 does not clean up leaked backing allocations. An allocator destructor cannot
 substitute for stopping outstanding consumers.
@@ -934,7 +934,7 @@ Three complementary views exist:
 
 ### What the existing evidence measures
 
-[`evidence/allocation`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/allocation/allocation.odin) wraps selected
+[`evidence/allocation`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/allocation/allocation.odin) wraps selected
 Odin allocation paths with `mem.Tracking_Allocator`. Snapshots include live
 allocations, current bytes, peak bytes, cumulative allocation count, and bad frees.
 Restoration checks compare live allocation count, current bytes, and bad-free count;
@@ -952,19 +952,19 @@ Scenario arena checkpoints currently name four domains:
 - `display_cache`: the derived Dynview cache arena.
 - `sharing_exchange`: staged collection import and exchange-plan storage.
 
-The [scenario adapter](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/scenario/scenario_runtime.odin) samples at
+The [scenario adapter](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/scenario/scenario_runtime.odin) samples at
 owner-controlled boundaries. Arena comparisons require matching current usage,
 reservation, commitment, initialized count, and sampled lifetime high waters;
 reset counts may advance. Snapshot-slot peak aggregation sums per-arena sampled
 peaks, not necessarily a simultaneously observed process-wide peak.
 
-[`allocations.json` generation](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/artifact/artifact.odin) preserves
+[`allocations.json` generation](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/artifact/artifact.odin) preserves
 arena checkpoint and assertion-time observations. Combine those with scenario
 result/completeness, semantic events, and the exercised workload; an unchanged
 counter alone does not prove correct rendering or publication.
 
 The bundle also records separate Library TLSF domains through the
-[display adapter](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/evidence/library_storage.odin). Replay is sampled
+[display adapter](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/evidence/library_storage.odin). Replay is sampled
 only after saves join; retained free-list backing is not an arena checkpoint.
 
 ### How to read the numbers
@@ -1010,7 +1010,7 @@ Ordinary allocation-site edits need not grow this document.
 
 Keep normative memory rules, rationale, and relationships here; keep exact limits
 and implemented lifecycle behavior in models/tests, reviewed defenses in
-[analysis settings](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/analysis_settings.jl), and subsystem protocols
+[analysis settings](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/tools/analysis_settings.jl), and subsystem protocols
 in their specialist guides. Changes to memory contracts MUST update this guide
 and the affected implementation/tests together. Standards changes SHOULD identify
 their rationale, scope, exceptions, enforcement, and migration as described in
@@ -1018,7 +1018,7 @@ their rationale, scope, exceptions, enforcement, and migration as described in
 standard in Coding Standards or present intended designs as implemented guarantees.
 
 For publication, authored guides are listed in the
-[wiki manifest](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/tools/code_wiki.toml), as described by
+[wiki manifest](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/tools/code_wiki.toml), as described by
 [Wiki Composition](Guides-WikiComposition). Authored policy and generated wiki output
 have separate lifecycles; generated pages do not replace the source standard.
 

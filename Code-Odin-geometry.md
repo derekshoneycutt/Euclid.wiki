@@ -2,14 +2,14 @@
 
 # Odin Package `geometry`
 
-Source: [`src/core/geometry`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry)
+Source: [`src/core/geometry`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry)
 
 Vector2 stores one Euclid-owned two-component floating-point value.
 
 ## Source Files
 
-- [`src/core/geometry/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin)
-- [`src/core/geometry/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry_test.odin)
+- [`src/core/geometry/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin)
+- [`src/core/geometry/geometry_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry_test.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Vector2 stores one Euclid-owned two-component floating-point value.
 Vector2 :: [2]f32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin#L4)
 
 Vector2 stores one Euclid-owned two-component floating-point value.
 
@@ -33,7 +33,7 @@ Vector2 stores one Euclid-owned two-component floating-point value.
 Vector3 :: [3]f32
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin#L7)
 
 Vector3 stores one Euclid-owned three-component floating-point value.
 
@@ -47,7 +47,7 @@ Vector3 stores one Euclid-owned three-component floating-point value.
 geometry_rectangles_preserve_boundaries :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry_test.odin#L20)
 
 Verify rectangle edge and visible-overlap semantics.
 
@@ -59,7 +59,7 @@ Verify rectangle edge and visible-overlap semantics.
 geometry_vectors_support_math :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry_test.odin#L8)
 
 Verify Euclid vectors retain native arithmetic and linalg compatibility.
 
@@ -71,7 +71,7 @@ Verify Euclid vectors retain native arithmetic and linalg compatibility.
 rectangle_contains :: proc(rectangle: Rectangle, point: Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin#L22)
 
 rectangle_contains reports inclusive edge containment.
 
@@ -83,7 +83,7 @@ rectangle_contains reports inclusive edge containment.
 rectangles_intersect :: proc(first, second: Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin#L30)
 
 rectangles_intersect reports visible overlap between positive rectangles.
 
@@ -97,6 +97,6 @@ rectangles_intersect reports visible overlap between positive rectangles.
 Rectangle :: struct {x: f32, y: f32, width: f32, height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/core/geometry/geometry.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/geometry/geometry.odin#L10)
 
 Rectangle stores a top-left origin and non-normalized floating-point extents.

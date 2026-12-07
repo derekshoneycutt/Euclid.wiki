@@ -2,7 +2,7 @@
 
 # Odin Package `session`
 
-Source: [`src/evidence/session`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session)
+Source: [`src/evidence/session`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session)
 
 Package session owns semantic evidence policy, retained events, and run health.
 
@@ -12,7 +12,7 @@ snapshot for export and scenario evaluation.
 
 ## Source Files
 
-- [`src/evidence/session/session.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin)
+- [`src/evidence/session/session.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin)
 
 ## Constants
 
@@ -24,7 +24,7 @@ snapshot for export and scenario evaluation.
 ALL_LANES :: Lane_Set{.Lifecycle, .Domain, .Transport, .Presentation, .Scenario, .Diagnostic}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L43)
 
 Complete lane policy used when the CLI does not provide a selection.
 
@@ -36,7 +36,7 @@ Complete lane policy used when the CLI does not provide a selection.
 Lane_Set :: bit_set[trace.Lane; u8]
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L40)
 
 Compact recording policy selecting semantic evidence lanes.
 
@@ -48,7 +48,7 @@ Compact recording policy selecting semantic evidence lanes.
 SESSION_RUN_ID_CAPACITY :: 64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L16)
 
 Fixed capacities for copied configuration and cumulative event storage.
 
@@ -62,7 +62,7 @@ Fixed capacities for copied configuration and cumulative event storage.
 Output_Mode :: enum u8 {Disabled, Stdout, File, Binary_File, Sink}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L22)
 
 Final evidence destination selected independently from event recording.
 
@@ -76,7 +76,7 @@ Final evidence destination selected independently from event recording.
 lane_selection_token :: proc(name: string) -> (: Lane_Set, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L106)
 
 Resolve one public lane name or legacy category alias.
 
@@ -94,7 +94,7 @@ Returns:
 parse_lane_selection :: proc(selection: string) -> (: Lane_Set, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L135)
 
 Parse a comma-separated evidence lane selection without allocating.
 
@@ -116,7 +116,7 @@ Notes:
 session_accept_event :: proc(session: ^Session, event: trace.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L322)
 
 Append one event delivered through an existing synchronized owner handoff.
 
@@ -143,7 +143,7 @@ Notes:
 session_accept_ring :: proc(session: ^Session, ring: ^trace.Ring) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L291)
 
 Drain one synchronized producer ring into the bounded cumulative snapshot.
 
@@ -170,7 +170,7 @@ Notes:
 session_finish :: proc(session: ^Session, export_succeeded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L350)
 
 Mark final export success and close the session policy lifecycle.
 
@@ -192,7 +192,7 @@ Notes:
 session_init :: proc(session: ^Session, config: Config) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L171)
 
 Initialize fixed session policy and run identity without opening outputs.
 
@@ -219,7 +219,7 @@ Notes:
 session_lane_enabled :: proc(session: ^Session, lane: trace.Lane) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L209)
 
 Report whether one lane is enabled for this evidence session.
 
@@ -238,7 +238,7 @@ Returns:
 session_mark_incomplete :: proc(session: ^Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L249)
 
 Permanently mark required semantic evidence incomplete.
 
@@ -256,7 +256,7 @@ Side effects:
 session_merge_ring_completeness :: proc(session: ^Session, rings: []^trace.Ring) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L266)
 
 Apply synchronized producer completeness to the sticky session result.
 
@@ -278,7 +278,7 @@ Notes:
 session_record :: proc(session: ^Session, ring: ^trace.Ring, event: trace.Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L229)
 
 Record one typed event into producer-owned storage under session policy.
 
@@ -305,7 +305,7 @@ Notes:
 session_should_fail_process :: proc(session: ^Session) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L365)
 
 Report whether strict policy requires process failure at the safe shutdown boundary.
 
@@ -325,7 +325,7 @@ Returns:
 Config :: struct {enabled: bool, strict: bool, output_mode: Output_Mode, lanes: Lane_Set, run_id: string, output_path: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L53)
 
 Borrowed initialization policy copied into fixed session-owned storage.
 
@@ -337,7 +337,7 @@ Borrowed initialization policy copied into fixed session-owned storage.
 Session :: struct {enabled: bool, strict: bool, finished: bool, output_mode: Output_Mode, lanes: Lane_Set, required_evidence_complete: bool, export_succeeded: bool, run_id: [SESSION_RUN_ID_CAPACITY]u8, run_id_count: int, output_path: [SESSION_OUTPUT_PATH_CAPACITY]u8, output_path_count: int, events: [SESSION_EVENT_CAPACITY]trace.Event, event_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/evidence/session/session.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/session/session.odin#L72)
 
 Application-owned semantic evidence policy, storage, and aggregate health.
 

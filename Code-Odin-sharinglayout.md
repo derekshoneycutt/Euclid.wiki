@@ -2,11 +2,11 @@
 
 # Odin Package `sharinglayout`
 
-Source: [`src/view/ui/layout/sharing`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing)
+Source: [`src/view/ui/layout/sharing`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing)
 
 ## Source Files
 
-- [`src/view/ui/layout/sharing/sharing.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin)
+- [`src/view/ui/layout/sharing/sharing.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/layout/sharing`](https://github.com/derekshoneycutt/Euclid
 sharing_layout :: proc(panel: geometry.Rectangle, options: Sharing_Layout_Options) -> Sharing_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L51)
 
 Resolve stable section rows, reserving path space so successful saves do not move GIF.
 
@@ -30,7 +30,7 @@ Resolve stable section rows, reserving path space so successful saves do not mov
 sharing_layout_collections :: proc(panel: geometry.Rectangle, options: Sharing_Layout_Options, metrics: Sharing_Layout_Metrics, layout: ^Sharing_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L94)
 
 Resolve the bounded rows below GIF without coupling layout to the GIF package.
 
@@ -42,7 +42,7 @@ Resolve the bounded rows below GIF without coupling layout to the GIF package.
 sharing_layout_for_runtime :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> Sharing_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L170)
 
 Resolve the same scrolled geometry before pointer routing and widget preparation.
 
@@ -54,7 +54,7 @@ Resolve the same scrolled geometry before pointer routing and widget preparation
 sharing_layout_metrics :: proc(panel: geometry.Rectangle, options: Sharing_Layout_Options) -> Sharing_Layout_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L150)
 
 Resolve shared spacing and button metrics once for the complete Sharing surface.
 
@@ -68,7 +68,7 @@ Resolve shared spacing and button metrics once for the complete Sharing surface.
 Sharing_Layout :: struct {png_heading_y: f32, description_y: f32, button: geometry.Rectangle, status_y: f32, path: geometry.Rectangle, gif_heading_y: f32, gif_panel: geometry.Rectangle, collections_heading_y: f32, export_list: geometry.Rectangle, export_buttons: geometry.Rectangle, import_heading_y: f32, import_list: geometry.Rectangle, not_importable_heading_y: f32, not_importable_list: geometry.Rectangle, import_buttons: geometry.Rectangle, collections_status_y: f32, collection_row_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L9)
 
 Sharing_Layout keeps both sections and the saved-path hit target in one coordinate system.
 
@@ -80,6 +80,6 @@ Sharing_Layout keeps both sections and the saved-path hit target in one coordina
 Sharing_Layout_Options :: struct {text_percent: int, control_percent: int, scroll_y: f32, export_count: int, importable_count: int, warning_count: int, non_importable_count: int, has_import: bool, collections_start_y: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/ui/layout/sharing/sharing.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/sharing/sharing.odin#L30)
 
 Sharing_Layout_Options carries one consistent viewport and collection snapshot.

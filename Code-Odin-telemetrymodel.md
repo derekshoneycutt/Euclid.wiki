@@ -2,11 +2,11 @@
 
 # Odin Package `telemetrymodel`
 
-Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/telemetry/model)
+Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/telemetry/model)
 
 ## Source Files
 
-- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/telemetry/model/model.odin)
+- [`src/view/telemetry/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/telemetry/model/model.odin)
 
 ## Structs
 
@@ -18,7 +18,7 @@ Source: [`src/view/telemetry/model`](https://github.com/derekshoneycutt/Euclid/b
 Particle_Count_Intervals :: struct {initialized: bool, started_at: u64, collecting: Particle_Counts, published: Particle_Counts}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/telemetry/model/model.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/telemetry/model/model.odin#L13)
 
 Particle_Count_Intervals publishes only completed five-second peak observations.
 
@@ -30,7 +30,7 @@ Particle_Count_Intervals publishes only completed five-second peak observations.
 Particle_Counts :: struct {dust: int, trail: int, ui_dust: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/telemetry/model/model.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/telemetry/model/model.odin#L6)
 
 Particle_Counts holds independent world-render and live UI-dust observations.
 
@@ -42,6 +42,6 @@ Particle_Counts holds independent world-render and live UI-dust observations.
 Runtime :: struct {particle_counts: Particle_Count_Intervals, colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, fps_avg_bucket_seconds: [60]f32, fps_avg_bucket_frames: [60]int, fps_avg_bucket_cursor: int, fps_avg_bucket_elapsed: f32, fps_avg_rolling_seconds: f32, fps_avg_rolling_frames: int, fps_avg_live: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/telemetry/model/model.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/telemetry/model/model.odin#L21)
 
 Runtime retains display-owned renderer observations and rolling FPS buckets.

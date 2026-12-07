@@ -2,12 +2,12 @@
 
 # Odin Package `pcre2`
 
-Source: [`src/pcre2`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2)
+Source: [`src/pcre2`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2)
 
 ## Source Files
 
-- [`src/pcre2/pcre2.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin)
-- [`src/pcre2/resources.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin)
+- [`src/pcre2/pcre2.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin)
+- [`src/pcre2/resources.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/pcre2`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa03
 DEFAULT_COMPILE_OPTIONS :: u32(raw.COMPILE_UTF | raw.COMPILE_MATCH_INVALID_UTF | raw.COMPILE_ALT_BSUX | raw.COMPILE_UCP | raw.COMPILE_AUTO_CALLOUT)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L21)
 
 Base.Regex options plus automatic callouts for prompt cancellation checks.
 
@@ -33,7 +33,7 @@ Base.Regex options plus automatic callouts for prompt cancellation checks.
 Compile_Status :: enum {Success, Invalid_Pattern, Out_Of_Memory, Invalid_Limits, Invalid_State, Engine_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L27)
 
 Compile_Status distinguishes invalid syntax from resource and state failures.
 
@@ -45,7 +45,7 @@ Compile_Status distinguishes invalid syntax from resource and state failures.
 Match_Status :: enum {Matched, No_Match, Cancelled, Match_Limit, Depth_Limit, Heap_Limit, Out_Of_Memory, Invalid_State, Engine_Error}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L37)
 
 Match_Status preserves cancellation and PCRE2 resource-limit outcomes.
 
@@ -59,7 +59,7 @@ Match_Status preserves cancellation and PCRE2 resource-limit outcomes.
 acquire_code :: proc(compiled: ^Compiled, pattern: []u8, options: u32, error_code: ^c.int, error_offset: ^uintptr) -> ^raw.Code {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L7)
 
 Acquire compiled code with PCRE2 defaults; tests may fail at this API boundary.
 
@@ -71,7 +71,7 @@ Acquire compiled code with PCRE2 defaults; tests may fail at this API boundary.
 acquire_match_context :: proc(compiled: ^Compiled) -> ^raw.Match_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L44)
 
 Acquire an execution context without a custom PCRE2 allocation context.
 
@@ -83,7 +83,7 @@ Acquire an execution context without a custom PCRE2 allocation context.
 acquire_match_data :: proc(compiled: ^Compiled) -> ^raw.Match_Data {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L30)
 
 Acquire reusable match data without replacing PCRE2's allocation policy.
 
@@ -95,7 +95,7 @@ Acquire reusable match data without replacing PCRE2's allocation policy.
 cancel_token_init :: proc(token: ^Cancel_Token) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L87)
 
 Initialize a cancellation token in the non-cancelled state.
 
@@ -107,7 +107,7 @@ Initialize a cancellation token in the non-cancelled state.
 cancel_token_request :: proc(token: ^Cancel_Token) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L94)
 
 Request cancellation for a match using this token.
 
@@ -119,7 +119,7 @@ Request cancellation for a match using this token.
 cancel_token_reset :: proc(token: ^Cancel_Token) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L101)
 
 Reset a token only after its current match has returned.
 
@@ -131,7 +131,7 @@ Reset a token only after its current match has returned.
 compile :: proc(compiled: ^Compiled, pattern: []u8, compile_options: u32 = DEFAULT_COMPILE_OPTIONS, limits: Limits = DEFAULT_LIMITS) -> Compile_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L133)
 
 Compile one pattern and acquire reusable matching resources with PCRE2 defaults.
 
@@ -143,7 +143,7 @@ Compile one pattern and acquire reusable matching resources with PCRE2 defaults.
 initialize_matching_resources :: proc(compiled: ^Compiled, limits: Limits) -> Compile_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L172)
 
 Acquire reusable execution storage, releasing all handles after partial failure.
 
@@ -155,7 +155,7 @@ Acquire reusable execution storage, releasing all handles after partial failure.
 match :: proc(compiled: ^Compiled, subject: []u8, cancel: ^Cancel_Token = nil) -> Match_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L223)
 
 Borrow source/token only until return; callers serialize matching and join before release.
 
@@ -167,7 +167,7 @@ Borrow source/token only until return; callers serialize matching and join befor
 match_error :: proc(error_code: c.int) -> Match_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L305)
 
 Translate PCRE2 execution errors into explicit native outcomes.
 
@@ -179,7 +179,7 @@ Translate PCRE2 execution errors into explicit native outcomes.
 match_from_with_options :: proc(compiled: ^Compiled, subject: []u8, start_offset: int, options: u32, cancel: ^Cancel_Token = nil) -> Match_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L230)
 
 Match the complete subject beginning at a UTF-8 byte offset with PCRE2 options.
 
@@ -191,7 +191,7 @@ Match the complete subject beginning at a UTF-8 byte offset with PCRE2 options.
 pcre2_cancellation_callout :: proc(block: ^raw.Callout_Block, user_data: rawptr) -> c.int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L106)
 
 Observe cancellation at PCRE2 automatic callout points without allocating.
 
@@ -203,7 +203,7 @@ Observe cancellation at PCRE2 automatic callout points without allocating.
 read_match_result :: proc(compiled: ^Compiled, result: c.int) -> Match_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L274)
 
 Decode an interpreter result before reusable match data is overwritten.
 
@@ -215,7 +215,7 @@ Decode an interpreter result before reusable match data is overwritten.
 release :: proc(compiled: ^Compiled) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L204)
 
 Release only after all matching borrowers return; clear handles to prevent double-free.
 
@@ -227,7 +227,7 @@ Release only after all matching borrowers return; clear handles to prevent doubl
 release_code :: proc(compiled: ^Compiled) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L58)
 
 Release the compiled pattern through its matching PCRE2 API.
 
@@ -239,7 +239,7 @@ Release the compiled pattern through its matching PCRE2 API.
 release_match_context :: proc(compiled: ^Compiled) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L74)
 
 Release the execution context through its matching PCRE2 API.
 
@@ -251,7 +251,7 @@ Release the execution context through its matching PCRE2 API.
 release_match_data :: proc(compiled: ^Compiled) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/resources.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/resources.odin#L66)
 
 Release reusable match storage through its matching PCRE2 API.
 
@@ -263,7 +263,7 @@ Release reusable match storage through its matching PCRE2 API.
 set_limits :: proc(match_context: ^raw.Match_Context, limits: Limits) -> c.int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L119)
 
 Set all three execution limits on a newly-created PCRE2 match context.
 
@@ -277,7 +277,7 @@ Set all three execution limits on a newly-created PCRE2 match context.
 Cancel_Token :: struct {requested: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L65)
 
 Cancel_Token is safe to request from another thread during PCRE2 execution.
 
@@ -289,7 +289,7 @@ Cancel_Token is safe to request from another thread during PCRE2 execution.
 Compile_Result :: struct {status: Compile_Status, error_code: c.int, error_offset: uintptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L50)
 
 Compile_Result reports pattern errors without converting failures to no-match.
 
@@ -311,7 +311,7 @@ Compiled owns PCRE2 resources and is not safe for concurrent matching.
 Limits :: struct {match_limit: u32, depth_limit: u32, heap_limit_kib: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L8)
 
 PCRE2 limits chosen to bound history matching while preserving ordinary regex use.
 
@@ -323,6 +323,6 @@ PCRE2 limits chosen to bound history matching while preserving ordinary regex us
 Match_Result :: struct {status: Match_Status, error_code: c.int, start: uintptr, end: uintptr}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/pcre2/pcre2.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/pcre2/pcre2.odin#L57)
 
 Match_Result includes the positive whole-match byte range when available.

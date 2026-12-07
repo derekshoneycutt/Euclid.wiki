@@ -2,32 +2,32 @@
 
 # Odin Package `terminalview`
 
-Source: [`src/view/terminal`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal)
+Source: [`src/view/terminal`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal)
 
 ## Source Files
 
-- [`src/view/terminal/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin)
-- [`src/view/terminal/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin)
-- [`src/view/terminal/highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin)
-- [`src/view/terminal/highlighting_history.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin)
-- [`src/view/terminal/highlighting_presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin)
-- [`src/view/terminal/highlighting_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin)
-- [`src/view/terminal/history_explorer.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin)
-- [`src/view/terminal/history_explorer_help.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_help.odin)
-- [`src/view/terminal/history_explorer_ranges.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_ranges.odin)
-- [`src/view/terminal/history_explorer_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin)
-- [`src/view/terminal/history_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin)
-- [`src/view/terminal/input.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin)
-- [`src/view/terminal/lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin)
-- [`src/view/terminal/links.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin)
-- [`src/view/terminal/navigation.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin)
-- [`src/view/terminal/output_lines.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin)
-- [`src/view/terminal/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin)
-- [`src/view/terminal/render.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin)
-- [`src/view/terminal/selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/selection.odin)
-- [`src/view/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin)
-- [`src/view/terminal/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin)
-- [`src/view/terminal/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin)
+- [`src/view/terminal/clipboard.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin)
+- [`src/view/terminal/geometry.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin)
+- [`src/view/terminal/highlighting.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin)
+- [`src/view/terminal/highlighting_history.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin)
+- [`src/view/terminal/highlighting_presentation.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin)
+- [`src/view/terminal/highlighting_render.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin)
+- [`src/view/terminal/history_explorer.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin)
+- [`src/view/terminal/history_explorer_help.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_help.odin)
+- [`src/view/terminal/history_explorer_ranges.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_ranges.odin)
+- [`src/view/terminal/history_explorer_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin)
+- [`src/view/terminal/history_runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin)
+- [`src/view/terminal/input.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin)
+- [`src/view/terminal/lifecycle.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin)
+- [`src/view/terminal/links.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin)
+- [`src/view/terminal/navigation.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin)
+- [`src/view/terminal/output_lines.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin)
+- [`src/view/terminal/palette.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin)
+- [`src/view/terminal/render.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin)
+- [`src/view/terminal/selection.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/selection.odin)
+- [`src/view/terminal/terminal.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin)
+- [`src/view/terminal/text.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin)
+- [`src/view/terminal/types.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin)
 
 ## Constants
 
@@ -39,7 +39,7 @@ Source: [`src/view/terminal`](https://github.com/derekshoneycutt/Euclid/blob/930
 TERMINAL_BRIGHTEN_AMOUNT :: f32(0.35)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L38)
 
 Fraction blended toward white when deriving bright colors from normal tones.
 
@@ -51,7 +51,7 @@ Fraction blended toward white when deriving bright colors from normal tones.
 TERMINAL_CAPABILITIES :: protocol.Terminal_Capabilities{version = protocol.TERMINAL_CAPABILITY_VERSION, encoding = .Utf8, color = .Truecolor, modify_other_keys_level = 2, kitty_keyboard_flags = termemulator.KITTY_KEYBOARD_SUPPORTED_FLAGS, features = {.Alternate_Screen, .Bracketed_Paste, .Focus_Events, .Sgr_Mouse, .Query_Modify_Other_Keys, .Query_Kitty_Keyboard, .Query_Primary_Device_Attributes, .Query_Secondary_Device_Attributes, .Query_Device_Status, .Query_Cursor_Position, .Query_Private_Mode_Status, .Query_Window_Pixels, .Query_Cell_Pixels, .Query_Text_Area_Size, .Kitty_Graphics, .Sixel_Graphics, .Iterm2_Inline_Images, .Hyperlinks, .Clipboard_Writes, .Synchronized_Output}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L77)
 
 Stable terminal support implemented by rendering, parsing, and input encoding.
 
@@ -63,7 +63,7 @@ Stable terminal support implemented by rendering, parsing, and input encoding.
 TERMINAL_COMPLETION_DEBOUNCE_SECONDS :: f64(0.12)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L36)
 
 Quiet time after editing before an automatic completion request is emitted.
 
@@ -75,7 +75,7 @@ Quiet time after editing before an automatic completion request is emitted.
 TERMINAL_COMPLETION_PREVIEW_COLOR :: color.Color_RGBA8{0x84, 0x84, 0x84, 0xFF}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L51)
 
 Muted foreground used for noncommitted inline completion insertion.
 
@@ -87,7 +87,7 @@ Muted foreground used for noncommitted inline completion insertion.
 TERMINAL_CONTINUATION_PROMPT :: "       "
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L21)
 
 Fixed-width prefix aligning continuation lines with primary prompt input.
 
@@ -99,7 +99,7 @@ Fixed-width prefix aligning continuation lines with primary prompt input.
 TERMINAL_CURSOR_TEXT_COLOR :: color.Color_RGBA8{36, 5, 16, 255}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L42)
 
 Matches view.BACKGROUND_COLOR so glyphs read as inverted under the cursor block.
 
@@ -111,7 +111,7 @@ Matches view.BACKGROUND_COLOR so glyphs read as inverted under the cursor block.
 TERMINAL_DIMENSION_LIMITS :: protocol.Terminal_Dimension_Limits{minimum = {columns = 20, rows = 4}, maximum = {columns = 256, rows = 128}}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L63)
 
 Inclusive terminal geometry policy used for viewport-derived candidates.
 
@@ -123,7 +123,7 @@ Inclusive terminal geometry policy used for viewport-derived candidates.
 TERMINAL_FONT_SIZE :: f32(16)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L24)
 
 Monospace terminal font height in screen pixels.
 
@@ -135,7 +135,7 @@ Monospace terminal font height in screen pixels.
 TERMINAL_GRID_COLUMNS :: 128
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L57)
 
 Initial primary and alternate terminal viewport width in character cells.
 
@@ -147,7 +147,7 @@ Initial primary and alternate terminal viewport width in character cells.
 TERMINAL_GRID_ROWS :: 34
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L60)
 
 Initial primary and alternate terminal viewport height in character cells.
 
@@ -159,7 +159,7 @@ Initial primary and alternate terminal viewport height in character cells.
 TERMINAL_HELP_PROMPT :: "help?> "
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L12)
 
 Primary Julia prompt for help-query mode.
 
@@ -171,7 +171,7 @@ Primary Julia prompt for help-query mode.
 TERMINAL_INITIAL_TEXT_CAPACITY :: 128
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L54)
 
 Initial byte capacity of termhist's recyclable editable text storage.
 
@@ -183,7 +183,7 @@ Initial byte capacity of termhist's recyclable editable text storage.
 TERMINAL_LINE_SPACING :: f32(4)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L27)
 
 Additional vertical pixels between terminal baselines.
 
@@ -195,7 +195,7 @@ Additional vertical pixels between terminal baselines.
 TERMINAL_MAX_COLUMNS :: int(TERMINAL_DIMENSION_LIMITS.maximum.columns)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L111)
 
 Maximum supported row width and bounded cells shaped in one stack workspace.
 
@@ -207,7 +207,7 @@ Maximum supported row width and bounded cells shaped in one stack workspace.
 TERMINAL_NORMAL_PALETTE :: [8]u32{0x000000, 0xCB3C33, 0x389826, 0xCB9C33, 0x4063D8, 0x9558B2, 0x33A6CB, 0xCCCCCC}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L26)
 
 Packed 0xRRGGBB base tones for the 8 normal-tier colors; the bright tier
 (indices 8-14) is derived from these via terminal_brighten, and White (15)
@@ -221,7 +221,7 @@ is the one explicit exception, standing apart from Light_Grey (7).
 TERMINAL_PADDING :: f32(10)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L33)
 
 Inset in pixels between the terminal rectangle and drawable content.
 
@@ -233,7 +233,7 @@ Inset in pixels between the terminal rectangle and drawable content.
 TERMINAL_PKG_PROMPT :: "pkg> "
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L15)
 
 Primary Julia prompt for package-manager mode.
 
@@ -245,7 +245,7 @@ Primary Julia prompt for package-manager mode.
 TERMINAL_PROMPT :: "julia> "
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L9)
 
 Primary Julia prompt for normal evaluation mode.
 
@@ -257,7 +257,7 @@ Primary Julia prompt for normal evaluation mode.
 TERMINAL_PROMPT_COLOR :: color.Color_RGBA8{0x38, 0x98, 0x26, 0xFF}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L45)
 
 Prompt colors distinguish Julia's four input modes.
 
@@ -269,7 +269,7 @@ Prompt colors distinguish Julia's four input modes.
 TERMINAL_SCROLLBACK_ROWS :: 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L108)
 
 Maximum exact-cell rows retained behind the primary terminal viewport.
 
@@ -281,7 +281,7 @@ Maximum exact-cell rows retained behind the primary terminal viewport.
 TERMINAL_SHELL_PROMPT :: "shell> "
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L18)
 
 Primary prompt for shell-command mode.
 
@@ -293,7 +293,7 @@ Primary prompt for shell-command mode.
 TERMINAL_TEXT_COLOR :: color.Color_RGBA8{255, 255, 255, 255}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L39)
 
 Default terminal foreground color.
 
@@ -305,7 +305,7 @@ Default terminal foreground color.
 TERMINAL_TEXT_SPACING :: f32(0)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L30)
 
 Preserve native monospace advances so contextual-alternate glyphs join cleanly.
 
@@ -317,7 +317,7 @@ Preserve native monospace advances so contextual-alternate glyphs join cleanly.
 TERMINAL_WHITE_RGB :: u32(0xFFFFFF)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L41)
 
 Explicit packed RGB value for terminal White, which is not derived from Light Grey.
 
@@ -331,7 +331,7 @@ Explicit packed RGB value for terminal White, which is not derived from Light Gr
 Terminal_Color :: enum {Black, Red, Green, Yellow, Blue, Magenta, Cyan, Light_Grey, Dark_Grey, Bright_Red, Bright_Green, Bright_Yellow, Bright_Blue, Bright_Magenta, Bright_Cyan, White}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L4)
 
 The 16 standard TTY colors: 0-7 normal tones, 8-15 their brightened variants.
 
@@ -343,7 +343,7 @@ The 16 standard TTY colors: 0-7 normal tones, 8-15 their brightened variants.
 Terminal_Command_Range :: enum u8 {Command, Output}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L77)
 
 Semantic command-block range selected through local terminal actions.
 
@@ -355,7 +355,7 @@ Semantic command-block range selected through local terminal actions.
 Terminal_Link_Kind :: enum u8 {None, Osc8, Detected}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L53)
 
 Frame-local actionable link category.
 
@@ -367,7 +367,7 @@ Frame-local actionable link category.
 Terminal_Output_Cursor_Style :: enum {Filled, Outline}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L268)
 
 Frame-local placement of the interpreter-owned output cursor.
 
@@ -379,7 +379,7 @@ Frame-local placement of the interpreter-owned output cursor.
 Terminal_Raster_Layer :: enum {Behind_Text, In_Front_Of_Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L257)
 
 One raster z-index partition drawn on a specific side of terminal text.
 
@@ -393,7 +393,7 @@ One raster z-index partition drawn on a specific side of terminal text.
 Terminal_Clipboard_Write_Proc :: proc(user_data: rawptr, text: string) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L127)
 
 Display-thread boundary used to publish one validated clipboard value.
 
@@ -405,7 +405,7 @@ Display-thread boundary used to publish one validated clipboard value.
 Terminal_Hyperlink_Activation_Proc :: proc(user_data: rawptr, uri: cstring) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L117)
 
 Display-thread boundary used to activate a validated NUL-terminated URI.
 
@@ -417,7 +417,7 @@ Display-thread boundary used to activate a validated NUL-terminated URI.
 history_explorer_accept :: proc(term: ^viewterminalmodel.Terminal_State, identity: historyruntime.History_Explorer_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L407)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L407)
 
 Accept the current preview into the ordinary editor without executing it.
 
@@ -429,7 +429,7 @@ Accept the current preview into the ordinary editor without executing it.
 history_explorer_accept_is_ready :: proc(term: ^viewterminalmodel.Terminal_State, identity: historyruntime.History_Explorer_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L435)
 
 Revalidate Terminal readiness and the selected preview before any prompt mutation.
 
@@ -441,7 +441,7 @@ Revalidate Terminal readiness and the selected preview before any prompt mutatio
 history_explorer_allocate_buffers :: proc(explorer: ^viewterminalmodel.History_Explorer_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L46)
 
 Allocate and publish explorer buffers transactionally.
 
@@ -453,7 +453,7 @@ Allocate and publish explorer buffers transactionally.
 history_explorer_apply_query_key :: proc(query: ^termhist.Termhist_State, event: input.Input_Event) -> History_Explorer_Query_Key_Effect {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L824)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L824)
 
 Apply one grapheme-aware query navigation or deletion key.
 
@@ -465,7 +465,7 @@ Apply one grapheme-aware query navigation or deletion key.
 history_explorer_clear_page :: proc(explorer: ^viewterminalmodel.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L184)
 
 Invalidate page, source, ranges, and request identities together before new admission.
 
@@ -477,7 +477,7 @@ Invalidate page, source, ranges, and request identities together before new admi
 history_explorer_close :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L131)
 
 Close transient state without changing the ordinary draft or its undo timeline.
 
@@ -489,7 +489,7 @@ Close transient state without changing the ordinary draft or its undo timeline.
 history_explorer_commit_query :: proc(explorer: ^viewterminalmodel.History_Explorer_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L483)
 
 Commit IME text within the query bound and preserve termhist replacement semantics.
 
@@ -501,7 +501,7 @@ Commit IME text within the query bound and preserve termhist replacement semanti
 history_explorer_commit_text_event :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L595)
 
 Commit bounded IME text with termhist's replace-range semantics.
 
@@ -513,7 +513,7 @@ Commit bounded IME text with termhist's replace-range semantics.
 history_explorer_copy_chord :: proc(event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L686)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L686)
 
 Recognize the existing explicit clipboard-copy chord for query selection.
 
@@ -525,7 +525,7 @@ Recognize the existing explicit clipboard-copy chord for query selection.
 history_explorer_destroy :: proc(explorer: ^viewterminalmodel.History_Explorer_State, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L75)
 
 Release every transient explorer owner before its Terminal generation allocator retires.
 
@@ -537,7 +537,7 @@ Release every transient explorer owner before its Terminal generation allocator 
 history_explorer_edit_query :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L809)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L809)
 
 Apply grapheme-safe query edits and reset search only after accepted mutations.
 
@@ -549,7 +549,7 @@ Apply grapheme-safe query edits and reset search only after accepted mutations.
 history_explorer_handle_candidate_key :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L714)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L714)
 
 Route Up/Down and Ctrl+P/N to candidate selection only.
 
@@ -561,7 +561,7 @@ Route Up/Down and Ctrl+P/N to candidate selection only.
 history_explorer_handle_close_key :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L655)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L655)
 
 Handle close, copy, accept, save-suppression, and focus traversal commands.
 
@@ -573,7 +573,7 @@ Handle close, copy, accept, save-suppression, and focus traversal commands.
 history_explorer_handle_page_key :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L731)
 
 Route page, preview-scroll, and oldest/newest bindings without changing the query.
 
@@ -585,7 +585,7 @@ Route page, preview-scroll, and oldest/newest bindings without changing the quer
 history_explorer_handle_paste_key :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event, clipboard_text: string) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L692)
 
 Normalize and insert one supported clipboard paste without partial admission.
 
@@ -597,7 +597,7 @@ Normalize and insert one supported clipboard paste without partial admission.
 history_explorer_help_key :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_help.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_help.odin#L53)
 
 Help consumes recall and candidate navigation; scrolling never changes the suspended page.
 
@@ -609,7 +609,7 @@ Help consumes recall and candidate navigation; scrolling never changes the suspe
 history_explorer_help_kind :: proc(query: string) -> viewterminalmodel.History_Explorer_Help {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_help.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_help.odin#L9)
 
 Only the entire whitespace-trimmed query selects help; embedded question marks search.
 
@@ -621,7 +621,7 @@ Only the entire whitespace-trimmed query selects help; embedded question marks s
 history_explorer_init :: proc(explorer: ^viewterminalmodel.History_Explorer_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L24)
 
 Allocate a complete bounded explorer owner before publishing it to Terminal state.
 
@@ -633,7 +633,7 @@ Allocate a complete bounded explorer owner before publishing it to Terminal stat
 history_explorer_insert_query :: proc(explorer: ^viewterminalmodel.History_Explorer_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L462)
 
 Insert a bounded valid UTF-8 string into the single-line literal query.
 
@@ -645,7 +645,7 @@ Insert a bounded valid UTF-8 string into the single-line literal query.
 history_explorer_insert_text_event :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L612)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L612)
 
 Insert a committed Unicode scalar, normalizing physical line breaks to spaces.
 
@@ -657,7 +657,7 @@ Insert a committed Unicode scalar, normalizing physical line breaks to spaces.
 history_explorer_keyboard_effect :: proc(cursor_moved: bool) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L623)
 
 Build one keyboard update without exposing explorer internals to the caller.
 
@@ -669,7 +669,7 @@ Build one keyboard update without exposing explorer internals to the caller.
 history_explorer_move_selection :: proc(explorer: ^viewterminalmodel.History_Explorer_State, direction: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L762)
 
 Move the candidate selection and request an adjacent page at a loaded boundary.
 
@@ -681,7 +681,7 @@ Move the candidate selection and request an adjacent page at a loaded boundary.
 history_explorer_normalize_paste :: proc(source: string, destination: []u8) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L510)
 
 Replace CR, LF, and CRLF with one space while copying a bounded paste payload.
 
@@ -693,7 +693,7 @@ Replace CR, LF, and CRLF with one space while copying a bounded paste payload.
 history_explorer_open :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L89)
 
 Open only a ready non-continuation Terminal with no active input or composition owner.
 
@@ -705,7 +705,7 @@ Open only a ready non-continuation Terminal with no active input or composition 
 history_explorer_preview_matches :: proc(explorer: ^viewterminalmodel.History_Explorer_State, row: termhiststore.History_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L451)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L451)
 
 Require the preview's scope, ID, revision, and complete byte range to match its row.
 
@@ -717,7 +717,7 @@ Require the preview's scope, ID, revision, and complete byte range to match its 
 history_explorer_publish_boundary :: proc(explorer: ^viewterminalmodel.History_Explorer_State, result: termhiststore.History_Search_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L351)
 
 An empty completed page is a boundary, not a request for another page window.
 
@@ -729,7 +729,7 @@ An empty completed page is a boundary, not a request for another page window.
 history_explorer_publish_preview :: proc(explorer: ^viewterminalmodel.History_Explorer_State, completion: historyruntime.History_Preview_Completion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L377)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L377)
 
 Publish a complete exact-source result only for the currently selected identity.
 
@@ -741,7 +741,7 @@ Publish a complete exact-source result only for the currently selected identity.
 history_explorer_publish_search :: proc(explorer: ^viewterminalmodel.History_Explorer_State, completion: historyruntime.History_Search_Completion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L274)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L274)
 
 Publish one joined SQL-filtered page or its truthful directional boundary.
 
@@ -753,7 +753,7 @@ Publish one joined SQL-filtered page or its truthful directional boundary.
 history_explorer_publish_search_rows :: proc(explorer: ^viewterminalmodel.History_Explorer_State, result: termhiststore.History_Search_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L301)
 
 Publish one complete page and select its nearest candidate to the prior page.
 
@@ -765,7 +765,7 @@ Publish one complete page and select its nearest candidate to the prior page.
 history_explorer_query_changed :: proc(explorer: ^viewterminalmodel.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L161)
 
 Suspend a page for exact help sentinels, or invalidate it for a new query.
 
@@ -777,7 +777,7 @@ Suspend a page for exact help sentinels, or invalidate it for a new query.
 history_explorer_record_cursor :: proc(record: termhiststore.History_Record) -> termhiststore.History_Browse_Cursor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L264)
 
 Select the stable cursor associated with one scope-qualified history record.
 
@@ -789,7 +789,7 @@ Select the stable cursor associated with one scope-qualified history record.
 history_explorer_request_edge :: proc(explorer: ^viewterminalmodel.History_Explorer_State, direction: viewterminalmodel.History_Explorer_Page_Direction) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L778)
 
 Restart a query page from the oldest or newest eligible end.
 
@@ -801,7 +801,7 @@ Restart a query page from the oldest or newest eligible end.
 history_explorer_request_page :: proc(explorer: ^viewterminalmodel.History_Explorer_State, direction: viewterminalmodel.History_Explorer_Page_Direction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L234)
 
 Request an adjacent bounded page in chronology without accumulating history.
 
@@ -813,7 +813,7 @@ Request an adjacent bounded page in chronology without accumulating history.
 history_explorer_reset_for_open :: proc(explorer: ^viewterminalmodel.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L113)
 
 Reset bounded transient data and activate a fresh empty query session.
 
@@ -825,7 +825,7 @@ Reset bounded transient data and activate a fresh empty query session.
 history_explorer_restore_query :: proc(explorer: ^viewterminalmodel.History_Explorer_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_help.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_help.odin#L36)
 
 Restore the suspended editor; the service revalidates runtime identity before publication/recall.
 
@@ -837,7 +837,7 @@ Restore the suspended editor; the service revalidates runtime identity before pu
 history_explorer_retire_navigation_requests :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L149)
 
 Retire ordinary navigation replies without erasing a suspended history draft.
 
@@ -849,7 +849,7 @@ Retire ordinary navigation replies without erasing a suspended history draft.
 history_explorer_reverse_rows :: proc(explorer: ^viewterminalmodel.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L366)
 
 Reverse row descriptors so candidate lists always read oldest-to-newest.
 
@@ -861,7 +861,7 @@ Reverse row descriptors so candidate lists always read oldest-to-newest.
 history_explorer_save_query :: proc(explorer: ^viewterminalmodel.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_help.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_help.odin#L22)
 
 Save only query bytes and selection; page, preview, and scroll stay in their existing owner.
 
@@ -873,7 +873,7 @@ Save only query bytes and selection; page, preview, and scroll stay in their exi
 history_explorer_select_candidate :: proc(explorer: ^viewterminalmodel.History_Explorer_State, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L215)
 
 Select one current candidate by its stable page position without fetching its source.
 
@@ -885,7 +885,7 @@ Select one current candidate by its stable page position without fetching its so
 history_explorer_update_event :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event, clipboard_text: string) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L535)
 
 Apply query editing, navigation, preview selection, and close commands.
 
@@ -897,7 +897,7 @@ Apply query editing, navigation, preview selection, and close commands.
 history_explorer_update_key :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event, clipboard_text: string) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L630)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L630)
 
 Consume one explorer command so no key can leak into the hidden prompt or child.
 
@@ -909,7 +909,7 @@ Consume one explorer command so no key can leak into the hidden prompt or child.
 history_explorer_update_page_cursors :: proc(explorer: ^viewterminalmodel.History_Explorer_State, result: termhiststore.History_Search_Result, initial_page: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L328)
 
 Retain the independent boundaries for adjacent older and newer page requests.
 
@@ -921,7 +921,7 @@ Retain the independent boundaries for adjacent older and newer page requests.
 history_explorer_update_preedit :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L576)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L576)
 
 Retain a newline-normalized bounded IME preview without touching ordinary input.
 
@@ -933,7 +933,7 @@ Retain a newline-normalized bounded IME preview without touching ordinary input.
 history_explorer_update_text_event :: proc(explorer: ^viewterminalmodel.History_Explorer_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer.odin#L559)
 
 Keep committed text and IME lifecycle inside the single-line query editor.
 
@@ -945,7 +945,7 @@ Keep committed text and IME lifecycle inside the single-line query editor.
 history_runtime_attach_generation :: proc(history: ^historyruntime.History_Runtime, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L12)
 
 Attach the launch-owned record service to a Terminal generation without clearing rows.
 
@@ -957,7 +957,7 @@ Attach the launch-owned record service to a Terminal generation without clearing
 history_runtime_begin_query :: proc(history: ^historyruntime.History_Runtime, opening_generation: u64, query_generation: u64) -> (: historyruntime.History_Explorer_Identity, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L10)
 
 Start an authoritative display query without admitting SQL or modifying the editor.
 
@@ -969,7 +969,7 @@ Start an authoritative display query without admitting SQL or modifying the edit
 history_runtime_begin_shutdown :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L98)
 
 Mark final shutdown and retire read requests before draining accepted writes.
 
@@ -981,7 +981,7 @@ Mark final shutdown and retire read requests before draining accepted writes.
 history_runtime_claim :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L401)
 
 Claim exclusive connection access while honoring the other ready borrower's turn.
 
@@ -993,7 +993,7 @@ Claim exclusive connection access while honoring the other ready borrower's turn
 history_runtime_clear_active_mutation :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L881)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L881)
 
 Clear the single active mutation payload after the worker join.
 
@@ -1005,7 +1005,7 @@ Clear the single active mutation payload after the worker join.
 history_runtime_clear_bytes :: proc(bytes: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L968)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L968)
 
 Clear released source bytes while preserving fixed storage capacity.
 
@@ -1017,7 +1017,7 @@ Clear released source bytes while preserving fixed storage capacity.
 history_runtime_clear_explorer_payload :: proc(history: ^historyruntime.History_Runtime, kind: historyruntime.History_Runtime_Task_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L376)
 
 Clear only joined or rejected payloads after their worker borrow has ended.
 
@@ -1029,7 +1029,7 @@ Clear only joined or rejected payloads after their worker borrow has ended.
 history_runtime_clear_pending_reads :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L760)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L760)
 
 Drop read results and identities made obsolete by a committed all-history deletion.
 
@@ -1041,7 +1041,7 @@ Drop read results and identities made obsolete by a committed all-history deleti
 history_runtime_clear_task_payload :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L867)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L867)
 
 Release active source storage only after its task handle has been joined.
 
@@ -1053,7 +1053,7 @@ Release active source storage only after its task handle has been joined.
 history_runtime_collect_row_matches :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_ranges.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_ranges.odin#L7)
 
 Refetch accepted full sources under the same lease; mutation scratch is idle during search.
 
@@ -1065,7 +1065,7 @@ Refetch accepted full sources under the same lease; mutation scratch is idle dur
 history_runtime_complete_clear :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L741)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L741)
 
 Publish deletion and retire stale navigation only after the joined transaction commits.
 
@@ -1077,7 +1077,7 @@ Publish deletion and retire stale navigation only after the joined transaction c
 history_runtime_complete_destroy :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L851)
 
 Mark finalization complete after the worker has released every prepared statement.
 
@@ -1089,7 +1089,7 @@ Mark finalization complete after the worker has released every prepared statemen
 history_runtime_complete_initialization :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L685)
 
 Publish TEMP-store availability only after its initialization worker has joined.
 
@@ -1101,7 +1101,7 @@ Publish TEMP-store availability only after its initialization worker has joined.
 history_runtime_complete_mutation :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L708)
 
 Retain and report one joined mutation outcome without retrying a failed source.
 
@@ -1113,7 +1113,7 @@ Retain and report one joined mutation outcome without retrying a failed source.
 history_runtime_complete_preview :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L282)
 
 Publish an exact preview only to the newest candidate request of the current query.
 
@@ -1125,7 +1125,7 @@ Publish an exact preview only to the newest candidate request of the current que
 history_runtime_complete_read :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L797)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L797)
 
 Publish only reads whose Terminal generation is still attached.
 
@@ -1137,7 +1137,7 @@ Publish only reads whose Terminal generation is still attached.
 history_runtime_complete_read_failure :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L812)
 
 Keep failure detail and durable-read health visible without publishing stale data.
 
@@ -1149,7 +1149,7 @@ Keep failure detail and durable-read health visible without publishing stale dat
 history_runtime_complete_search :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L251)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L251)
 
 Publish joined search status only to the newest request of the current query.
 
@@ -1161,7 +1161,7 @@ Publish joined search status only to the newest request of the current query.
 history_runtime_complete_task :: proc(history: ^historyruntime.History_Runtime, task_result: taskpool.Task_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L662)
 
 Publish one joined operation result without releasing a read buffer prematurely.
 
@@ -1173,7 +1173,7 @@ Publish one joined operation result without releasing a read buffer prematurely.
 history_runtime_consume_preview_result :: proc(history: ^historyruntime.History_Runtime, destination: []u8) -> (: historyruntime.History_Preview_Completion, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L350)
 
 Copy complete original source only; capacity failure never publishes partial text.
 
@@ -1185,7 +1185,7 @@ Copy complete original source only; capacity failure never publishes partial tex
 history_runtime_consume_read_result :: proc(history: ^historyruntime.History_Runtime, destination: []u8) -> (: historyruntime.History_Read_Completion, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L223)
 
 Copy a joined read result before allowing the reusable result array to be overwritten.
 
@@ -1197,7 +1197,7 @@ Copy a joined read result before allowing the reusable result array to be overwr
 history_runtime_consume_search_result :: proc(history: ^historyruntime.History_Runtime, rows: []termhiststore.History_Candidate_Summary, summaries: []u8) -> (: historyruntime.History_Search_Completion, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L318)
 
 Copy joined rows and packed summaries; insufficient destination space is retryable.
 
@@ -1209,7 +1209,7 @@ Copy joined rows and packed summaries; insufficient destination space is retryab
 history_runtime_enqueue_clear :: proc(history: ^historyruntime.History_Runtime) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L134)
 
 Queue one all-scope deletion on the same serialized mutation lane as history writes.
 
@@ -1221,7 +1221,7 @@ Queue one all-scope deletion on the same serialized mutation lane as history wri
 history_runtime_enqueue_insert :: proc(history: ^historyruntime.History_Runtime, record: termhiststore.History_Record, source: string) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L108)
 
 Copy one immutable insert into the bounded launch-owned mutation queue.
 
@@ -1233,7 +1233,7 @@ Copy one immutable insert into the bounded launch-owned mutation queue.
 history_runtime_enqueue_mutation :: proc(history: ^historyruntime.History_Runtime, mutation: historyruntime.History_Mutation, source: string) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L143)
 
 Admit a source only when both independent queue limits have room.
 
@@ -1245,7 +1245,7 @@ Admit a source only when both independent queue limits have room.
 history_runtime_enqueue_update :: proc(history: ^historyruntime.History_Runtime, request: termhiststore.History_Update_Request) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L121)
 
 Copy one immutable expected-revision update into the bounded mutation queue.
 
@@ -1257,7 +1257,7 @@ Copy one immutable expected-revision update into the bounded mutation queue.
 history_runtime_explorer_admission :: proc(history: ^historyruntime.History_Runtime, identity: historyruntime.History_Explorer_Identity) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L68)
 
 Report admission failure without confusing unavailable storage with empty history.
 
@@ -1269,7 +1269,7 @@ Report admission failure without confusing unavailable storage with empty histor
 history_runtime_explorer_current :: proc(history: ^historyruntime.History_Runtime, identity: historyruntime.History_Explorer_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L57)
 
 Match every captured lifecycle component before accepting or publishing work.
 
@@ -1281,7 +1281,7 @@ Match every captured lifecycle component before accepting or publishing work.
 history_runtime_has_explorer_work :: proc(history: ^historyruntime.History_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L142)
 
 Include only queued work in scheduler readiness; published mailboxes hold no lease.
 
@@ -1293,7 +1293,7 @@ Include only queued work in scheduler readiness; published mailboxes hold no lea
 history_runtime_has_pending_tasks :: proc(history: ^historyruntime.History_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L76)
 
 Report queued or active tasks that must be joined before the pool can stop.
 
@@ -1305,7 +1305,7 @@ Report queued or active tasks that must be joined before the pool can stop.
 history_runtime_has_queued_reads :: proc(history: ^historyruntime.History_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L911)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L911)
 
 Report whether either read lane has pending requests.
 
@@ -1317,7 +1317,7 @@ Report whether either read lane has pending requests.
 history_runtime_has_work :: proc(history: ^historyruntime.History_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L63)
 
 Report pending history work so the shared connection scheduler can honor its turn.
 
@@ -1329,7 +1329,7 @@ Report pending history work so the shared connection scheduler can honor its tur
 history_runtime_mutation_tail :: proc(history: ^historyruntime.History_Runtime) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L904)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L904)
 
 Return the ring slot where the next admitted mutation will be stored.
 
@@ -1341,7 +1341,7 @@ Return the ring slot where the next admitted mutation will be stored.
 history_runtime_pack_row_matches :: proc(history: ^historyruntime.History_Runtime, row: ^termhiststore.History_Candidate_Summary, matches: ^termhiststore.History_Match_Ranges) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_ranges.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_ranges.odin#L38)
 
 Pack a complete row's emphasis or report capacity without publishing partial ranges.
 
@@ -1353,7 +1353,7 @@ Pack a complete row's emphasis or report capacity without publishing partial ran
 history_runtime_persistence_unavailable :: proc(history: ^historyruntime.History_Runtime, operation: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L550)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L550)
 
 Record unavailable durable storage separately from the still-usable session store.
 
@@ -1365,7 +1365,7 @@ Record unavailable durable storage separately from the still-usable session stor
 history_runtime_poll_active :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L625)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L625)
 
 Join one completed task before publishing results or releasing its payload storage.
 
@@ -1377,7 +1377,7 @@ Join one completed task before publishing results or releasing its payload stora
 history_runtime_pop_mutation :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L891)
 
 Release the queue head's source bytes and update bounded waiting accounting.
 
@@ -1389,7 +1389,7 @@ Release the queue head's source bytes and update bounded waiting accounting.
 history_runtime_pop_read :: proc(history: ^historyruntime.History_Runtime) -> historyruntime.History_Read_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L918)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L918)
 
 Remove the next interactive read, falling back to the speculative lane.
 
@@ -1401,7 +1401,7 @@ Remove the next interactive read, falling back to the speculative lane.
 history_runtime_prepend_read :: proc(requests: []historyruntime.History_Read_Request, count: ^int, request: historyruntime.History_Read_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L956)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L956)
 
 Restore a read at the head of its fixed queue without losing request order.
 
@@ -1413,7 +1413,7 @@ Restore a read at the head of its fixed queue without losing request order.
 history_runtime_propagate_persistent_identity :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L777)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L777)
 
 Attach the completed durable identity to any already-queued continuation revisions.
 
@@ -1425,7 +1425,7 @@ Attach the completed durable identity to any already-queued continuation revisio
 history_runtime_publish_read_result :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L838)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L838)
 
 Retain the completed record and reusable source bytes until display consumption.
 
@@ -1437,7 +1437,7 @@ Retain the completed record and reusable source bytes until display consumption.
 history_runtime_read_capacity_failure :: proc(result: ^termhiststore.History_Read_Result) -> termhiststore.History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L975)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L975)
 
 Return a source-capacity error while leaving the pending result available for retry.
 
@@ -1449,7 +1449,7 @@ Return a source-capacity error while leaving the pending result available for re
 history_runtime_read_request_current :: proc(history: ^historyruntime.History_Runtime) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L829)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L829)
 
 Check shutdown, generation, and preference visibility before publishing a read.
 
@@ -1461,7 +1461,7 @@ Check shutdown, generation, and preference visibility before publishing a read.
 history_runtime_report_explorer_failure :: proc(operation: string, failure: termhiststore.History_Store_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L309)
 
 Report typed failures without including potentially sensitive source or query text.
 
@@ -1473,7 +1473,7 @@ Report typed failures without including potentially sensitive source or query te
 history_runtime_request_preview :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Preview_Request) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L115)
 
 Coalesce preview independently of search; an old candidate can never win later.
 
@@ -1485,7 +1485,7 @@ Coalesce preview independently of search; an old candidate can never win later.
 history_runtime_request_read :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Read_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L186)
 
 Queue an identity lookup in the bounded interactive or speculative read lane.
 
@@ -1497,7 +1497,7 @@ Queue an identity lookup in the bounded interactive or speculative read lane.
 history_runtime_request_search :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Search_Request) -> historyruntime.History_Runtime_Enqueue_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L85)
 
 Coalesce search into one display-owned slot and capture query bytes and visibility.
 
@@ -1509,7 +1509,7 @@ Coalesce search into one display-owned slot and capture query bytes and visibili
 history_runtime_reserve_submission_id :: proc(history: ^historyruntime.History_Runtime) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L175)
 
 Reserve a launch-unique ID for one accepted Terminal submission.
 
@@ -1521,7 +1521,7 @@ Reserve a launch-unique ID for one accepted Terminal submission.
 history_runtime_restore_read :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Read_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L933)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L933)
 
 Restore a temporarily removed request when worker submission is rejected.
 
@@ -1533,7 +1533,7 @@ Restore a temporarily removed request when worker submission is rejected.
 history_runtime_retire_explorer :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L31)
 
 Retire queued and published explorer work, never worker-borrowed active storage.
 
@@ -1545,7 +1545,7 @@ Retire queued and published explorer work, never worker-borrowed active storage.
 history_runtime_retire_reads :: proc(history: ^historyruntime.History_Runtime) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L85)
 
 Retire pending UI reads while preserving queued mutations and retained TEMP rows.
 
@@ -1557,7 +1557,7 @@ Retire pending UI reads while preserving queued mutations and retained TEMP rows
 history_runtime_service :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready: bool, drain_work: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L256)
 
 Service one joined task or admit the next write, interactive read, or speculative read.
 
@@ -1569,7 +1569,7 @@ Service one joined task or admit the next write, interactive read, or speculativ
 history_runtime_set_persistence :: proc(history: ^historyruntime.History_Runtime, enabled: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L26)
 
 Change durable-history visibility and retire reads captured under the old policy.
 
@@ -1581,7 +1581,7 @@ Change durable-history visibility and retire reads captured under the old policy
 history_runtime_shift_reads :: proc(requests: []historyruntime.History_Read_Request, count: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L946)
 
 Shift one read lane after removing its head request.
 
@@ -1593,7 +1593,7 @@ Shift one read lane after removing its head request.
 history_runtime_shutdown_step :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L293)
 
 Stop new history work, retire reads, and submit a joined statement teardown when ready.
 
@@ -1605,7 +1605,7 @@ Stop new history work, retire reads, and submit a joined statement teardown when
 history_runtime_source_matches :: proc(history: ^historyruntime.History_Runtime, identity: historyruntime.History_Explorer_Identity, source: string) -> termhiststore.History_Match_Ranges {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_ranges.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_ranges.odin#L58)
 
 Preserve readable source on presentation failure, with an explicit nonblocking diagnostic.
 
@@ -1617,7 +1617,7 @@ Preserve readable source on presentation failure, with an explicit nonblocking d
 history_runtime_start :: proc(history: ^historyruntime.History_Runtime, connection: ^sqlite.Connection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L47)
 
 Bind the borrowed launch connection and explicitly publish unavailable state when absent.
 
@@ -1629,7 +1629,7 @@ Bind the borrowed launch connection and explicitly publish unavailable state whe
 history_runtime_store_persistence_status :: proc(store: ^termhiststore.History_Store) -> historyruntime.History_Persistence_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L702)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L702)
 
 Report whether the durable table is available after store initialization.
 
@@ -1641,7 +1641,7 @@ Report whether the durable table is available after store initialization.
 history_runtime_submit_claimed :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, kind: historyruntime.History_Runtime_Task_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L410)
 
 Submit one prepared operation and release its claim if the task pool rejects it.
 
@@ -1653,7 +1653,7 @@ Submit one prepared operation and release its claim if the task pool rejects it.
 history_runtime_submit_destroy :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L389)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L389)
 
 Submit statement finalization as worker-only work under the shared drain lease.
 
@@ -1665,7 +1665,7 @@ Submit statement finalization as worker-only work under the shared drain lease.
 history_runtime_submit_explorer :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L169)
 
 Transfer one immutable payload only after claiming the existing shared connection.
 
@@ -1677,7 +1677,7 @@ Transfer one immutable payload only after claiming the existing shared connectio
 history_runtime_submit_initialization :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L328)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L328)
 
 Admit one initialization task through shared connection ownership.
 
@@ -1689,7 +1689,7 @@ Admit one initialization task through shared connection ownership.
 history_runtime_submit_mutation :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L347)
 
 Move the queue head into the active payload only after claiming the connection.
 
@@ -1701,7 +1701,7 @@ Move the queue head into the active payload only after claiming the connection.
 history_runtime_submit_next_read :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L148)
 
 Preserve write priority, then interactive recall, preview, search, and highlighting.
 
@@ -1713,7 +1713,7 @@ Preserve write priority, then interactive recall, preview, search, and highlight
 history_runtime_submit_read :: proc(history: ^historyruntime.History_Runtime, admission: ^protocol.User_Data_Connection_Admission, pool: ^taskpool.Task_Pool, settings_ready, drain_work: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L370)
 
 Submit the highest-priority queued read after all writes have been admitted.
 
@@ -1725,7 +1725,7 @@ Submit the highest-priority queued read after all writes have been admitted.
 history_runtime_worker :: proc(payload: rawptr, token: taskpool.Task_Cancellation_Token) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L443)
 
 Execute one SQLite operation using only the stable active payload and result arrays.
 
@@ -1737,7 +1737,7 @@ Execute one SQLite operation using only the stable active payload and result arr
 history_runtime_worker_insert :: proc(history: ^historyruntime.History_Runtime, source: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L494)
 
 Preserve session history if an optional durable insert cannot be committed.
 
@@ -1749,7 +1749,7 @@ Preserve session history if an optional durable insert cannot be committed.
 history_runtime_worker_mutation :: proc(history: ^historyruntime.History_Runtime) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L471)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L471)
 
 Execute the immutable insert or continuation update from the active source array.
 
@@ -1761,7 +1761,7 @@ Execute the immutable insert or continuation update from the active source array
 history_runtime_worker_preview :: proc(history: ^historyruntime.History_Runtime) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L218)
 
 Read full original source by scope without relying on scrollback or session anchors.
 
@@ -1773,7 +1773,7 @@ Read full original source by scope without relying on scrollback or session anch
 history_runtime_worker_read :: proc(history: ^historyruntime.History_Runtime) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L558)
 
 Execute one keyed read into the runtime's single reusable result-source array.
 
@@ -1785,7 +1785,7 @@ Execute one keyed read into the runtime's single reusable result-source array.
 history_runtime_worker_read_combined :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Read_Request) -> termhiststore.History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L580)
 
 Browse by tuple cursor when available and by session ID during first entry.
 
@@ -1797,7 +1797,7 @@ Browse by tuple cursor when available and by session ID during first entry.
 history_runtime_worker_read_session :: proc(history: ^historyruntime.History_Runtime, request: historyruntime.History_Read_Request) -> termhiststore.History_Read_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L600)
 
 Read the connection-local history store using its launch-unique submission IDs.
 
@@ -1809,7 +1809,7 @@ Read the connection-local history store using its launch-unique submission IDs.
 history_runtime_worker_search :: proc(history: ^historyruntime.History_Runtime) -> taskpool.Task_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_explorer_runtime.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_explorer_runtime.odin#L204)
 
 Execute one SQL-filtered page using the query-generation's retained native plan.
 
@@ -1821,7 +1821,7 @@ Execute one SQL-filtered page using the query-generation's retained native plan.
 history_runtime_worker_update :: proc(history: ^historyruntime.History_Runtime, request: termhiststore.History_Update_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/history_runtime.odin#L524)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/history_runtime.odin#L524)
 
 Keep the TEMP revision current when a linked durable continuation update fails.
 
@@ -1833,7 +1833,7 @@ Keep the TEMP revision current when a linked durable continuation update fails.
 terminal_accept_completion_preview :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L539)
 
 Apply the retained completion preview to the live UTF-8 input.
 
@@ -1854,7 +1854,7 @@ Side effects:
 terminal_accept_geometry :: proc(term: ^viewterminalmodel.Terminal_State, candidate: Terminal_Dimension_Candidate, column_width, line_height: f32) -> Terminal_Geometry_Change {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L67)
 
 Commit one valid changed dimension candidate and refresh accepted metrics.
 
@@ -1879,7 +1879,7 @@ Side effects:
 terminal_accepted_padded_bounds :: proc(term: ^viewterminalmodel.Terminal_State, bounds: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L755)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L783)
 
 Resolve the semantic cell rectangle within the padded terminal panel.
 
@@ -1898,7 +1898,7 @@ Returns:
 terminal_activate_hyperlink :: proc(term: ^viewterminalmodel.Terminal_State, activation: Terminal_Hyperlink_Activation, sink: Terminal_Hyperlink_Activation_Sink) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L320)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L320)
 
 Invoke one validated hyperlink through a caller-owned display-thread adapter.
 
@@ -1910,7 +1910,7 @@ Invoke one validated hyperlink through a caller-owned display-thread adapter.
 terminal_append_ansi_output :: proc(term: ^viewterminalmodel.Terminal_State, text: string, producer: termmodel.Terminal_Producer = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L48)
 
 Append streamed ANSI output through the bounded terminal interpreter.
 
@@ -1942,7 +1942,7 @@ Side effects:
 terminal_append_output_line :: proc(term: ^viewterminalmodel.Terminal_State, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L75)
 
 Append one line of plain text to the terminal's scrollback, splitting it on any
 embedded newlines so each becomes its own logical line.
@@ -1967,7 +1967,7 @@ Side effects:
 terminal_append_submitted_input :: proc(term: ^viewterminalmodel.Terminal_State, text: string, prompt_style: termhist.Termhist_Text_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L1016)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L1016)
 
 Commit submitted source into the output grid one physical row at a time.
 
@@ -1988,7 +1988,7 @@ Side effects:
 terminal_append_submitted_line :: proc(term: ^viewterminalmodel.Terminal_State, prefix, line: string, prompt_style, input_style: termgrid.Cell_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L994)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L994)
 
 Append one submitted physical row with its prompt and input styles.
 
@@ -2000,7 +2000,7 @@ Append one submitted physical row with its prompt and input styles.
 terminal_application_prompt :: proc(mode: protocol.Evaluation_Mode) -> termmodel.Application_Prompt {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L1100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L1100)
 
 terminal_application_prompt preserves prefix ownership through grid scrolling and reflow.
 
@@ -2012,7 +2012,7 @@ terminal_application_prompt preserves prefix ownership through grid scrolling an
 terminal_apply_keyboard_update :: proc(term: ^viewterminalmodel.Terminal_State, keyboard: Terminal_Keyboard_Update, now: f64) -> Terminal_Completion_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L879)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L879)
 
 Apply local cursor-movement effects and return the resulting completion request.
 
@@ -2024,7 +2024,7 @@ Apply local cursor-movement effects and return the resulting completion request.
 terminal_begin_eval :: proc(term: ^viewterminalmodel.Terminal_State, source: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L574)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L574)
 
 Mark the terminal as waiting for the final event from an evaluation.
 
@@ -2046,7 +2046,7 @@ Side effects:
 terminal_brighten :: proc(rgb: u32, amount: f32) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L75)
 
 Blend one packed 0xRRGGBB color a fraction of the way toward white.
 
@@ -2065,7 +2065,7 @@ Returns:
 terminal_brighten_channel :: proc(channel: u8, amount: f32) -> u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L90)
 
 Blend one 0-255 color channel a fraction of the way toward 255.
 
@@ -2084,7 +2084,7 @@ Returns:
 terminal_byte_offset_for_column :: proc(line_text: string, target_column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L193)
 
 Map a terminal column to its containing grapheme's UTF-8 byte boundary.
 
@@ -2096,7 +2096,7 @@ Map a terminal column to its containing grapheme's UTF-8 byte boundary.
 terminal_byte_offset_for_x :: proc(font: font.Font_Face, line_text: string, relative_x: f32, text_size_percent := 100) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L176)
 
 Map a horizontal pixel offset within a line to the nearest UTF-8 byte
 offset, extrapolating into virtual blank columns past the line's real text.
@@ -2118,7 +2118,7 @@ Returns:
 terminal_can_exit_on_ctrl_d :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L959)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L959)
 
 Report whether Ctrl+D on the live line should submit `exit()`, matching
 a shell's EOF-on-empty-line convention.
@@ -2137,7 +2137,7 @@ Returns:
 terminal_cancel_draft :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1088)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1088)
 
 Cancel draft work without interrupting an evaluation already owned by Julia.
 
@@ -2149,7 +2149,7 @@ Cancel draft work without interrupting an evaluation already owned by Julia.
 terminal_cancel_pkg_mode :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L844)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L844)
 
 Cancel active package mode and restore the standard Julia prompt.
 
@@ -2170,7 +2170,7 @@ Side effects:
 terminal_cell_foreground :: proc(draw: Terminal_Shaped_Output_Context, style: termgrid.Cell_Style) -> Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2334)
 
 terminal_cell_foreground themes only marked application prefixes, never arbitrary output.
 
@@ -2182,7 +2182,7 @@ terminal_cell_foreground themes only marked application prefixes, never arbitrar
 terminal_cell_is_ascii_space :: proc(cell: ^termgrid.Cell) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2266)
 
 Return whether one semantic cell is an ordinary spacing column with no ink.
 
@@ -2194,7 +2194,7 @@ Return whether one semantic cell is an ordinary spacing column with no ink.
 terminal_cell_shape_eligible :: proc(cell: ^termgrid.Cell) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1737)
 
 Report whether one leading cell may participate in a shaped output run.
 
@@ -2212,7 +2212,7 @@ Returns:
 terminal_clear_completion :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L349)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L349)
 
 Clear an in-flight completion snapshot and any rendered preview.
 
@@ -2231,7 +2231,7 @@ Side effects:
 terminal_clear_completion_preview :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L330)
 
 Release the terminal-owned preview insertion and its replacement range.
 
@@ -2249,7 +2249,7 @@ Side effects:
 terminal_clear_console :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1104)
 
 Clear the visible Terminal output through its owned grid and scrollback state.
 
@@ -2261,7 +2261,7 @@ Clear the visible Terminal output through its owned grid and scrollback state.
 terminal_clear_hyperlink_press :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L180)
 
 Clear every retained press target without affecting hover or terminal content.
 
@@ -2273,7 +2273,7 @@ Clear every retained press target without affecting hover or terminal content.
 terminal_clear_shell_rows :: proc(term: ^viewterminalmodel.Terminal_State, grid: ^termgrid.Grid) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1131)
 
 Remove semantic command blocks whose rendered rows are cleared from a screen.
 
@@ -2285,7 +2285,7 @@ Remove semantic command blocks whose rendered rows are cleared from a screen.
 terminal_clipboard_copy_requested :: proc(frame: input.Input_Frame, focused: bool = true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L118)
 
 Return whether this frame requests terminal clipboard copy.
 
@@ -2306,7 +2306,7 @@ Returns:
 terminal_clipboard_paste_requested :: proc(frame: input.Input_Frame, focused: bool = true) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L82)
 
 Return whether this frame requests terminal clipboard paste.
 
@@ -2324,7 +2324,7 @@ Returns:
 terminal_codepoint_end :: proc(text: string, offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2518)
 
 Return the byte offset just past the UTF-8 codepoint at offset, if any.
 
@@ -2343,7 +2343,7 @@ Returns:
 terminal_collect_raster_placements :: proc(term: ^viewterminalmodel.Terminal_State, placements: []termattachment.Placement_Metadata) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L542)
 
 Collect the active live or synchronized placement snapshot for drawing.
 
@@ -2355,7 +2355,7 @@ Collect the active live or synchronized placement snapshot for drawing.
 terminal_column_width :: proc(font: font.Font_Face, text_size_percent := 100) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2534)
 
 Measure one monospace character cell's pixel pitch, including spacing.
 
@@ -2373,7 +2373,7 @@ Returns:
 terminal_command_range :: proc(term: ^viewterminalmodel.Terminal_State, block: ^termmodel.Command_Block, kind: Terminal_Command_Range) -> Terminal_Command_View_Range {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L173)
 
 Resolve one command or output semantic range into current view-selection endpoints.
 
@@ -2385,7 +2385,7 @@ Resolve one command or output semantic range into current view-selection endpoin
 terminal_command_search :: proc(term: ^viewterminalmodel.Terminal_State, direction: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L392)
 
 Find and select the next or previous literal command match with wraparound.
 
@@ -2397,7 +2397,7 @@ Find and select the next or previous literal command match with wraparound.
 terminal_command_search_append :: proc(term: ^viewterminalmodel.Terminal_State, codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L443)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L443)
 
 Append one typed scalar to the active bounded command-search query.
 
@@ -2409,7 +2409,7 @@ Append one typed scalar to the active bounded command-search query.
 terminal_command_search_append_row :: proc(workspace: ^Terminal_Command_Search_Workspace, cells: []termgrid.Cell, line, start, end: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L197)
 
 Append one selected row segment and its retained cell boundaries to search scratch.
 
@@ -2421,7 +2421,7 @@ Append one selected row segment and its retained cell boundaries to search scrat
 terminal_command_search_append_row_separator :: proc(term: ^viewterminalmodel.Terminal_State, workspace: ^Terminal_Command_Search_Workspace, line, row_end: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L229)
 
 Append a logical newline only when the source rows were not soft-wrapped.
 
@@ -2433,7 +2433,7 @@ Append a logical newline only when the source rows were not soft-wrapped.
 terminal_command_search_append_text :: proc(term: ^viewterminalmodel.Terminal_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L461)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L461)
 
 terminal_command_search_append_text atomically admits one committed UTF-8 payload.
 
@@ -2445,7 +2445,7 @@ terminal_command_search_append_text atomically admits one committed UTF-8 payloa
 terminal_command_search_backspace :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L476)
 
 Remove the final UTF-8 scalar from the active command-search query.
 
@@ -2457,7 +2457,7 @@ Remove the final UTF-8 scalar from the active command-search query.
 terminal_command_search_begin :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L429)
 
 Begin a fresh bounded local command-search edit transaction.
 
@@ -2469,7 +2469,7 @@ Begin a fresh bounded local command-search edit transaction.
 terminal_command_search_block :: proc(term: ^viewterminalmodel.Terminal_State, block: termmodel.Command_Block, query: []u8, accumulator: ^Terminal_Command_Search_Accumulator, workspace: ^Terminal_Command_Search_Workspace) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L365)
 
 Collect candidate matches from one command block into ordered search targets.
 
@@ -2481,7 +2481,7 @@ Collect candidate matches from one command block into ordered search targets.
 terminal_command_search_consider :: proc(candidate: Terminal_Command_Search_Match, current: Terminal_Command_Search_Match, direction: int, absolute, relative: ^Terminal_Command_Search_Match) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L315)
 
 Retain one candidate as an absolute wrap target and relative next/previous target.
 
@@ -2493,7 +2493,7 @@ Retain one candidate as an absolute wrap target and relative next/previous targe
 terminal_command_search_current :: proc(shell: ^termshellintegration.Shell_Integration_State) -> Terminal_Command_Search_Match {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L339)
 
 Resolve the retained search identity to its chronological command index.
 
@@ -2505,7 +2505,7 @@ Resolve the retained search identity to its chronological command index.
 terminal_command_search_match_before :: proc(left, right: Terminal_Command_Search_Match) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L307)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L307)
 
 Return whether one command-local match key precedes another chronologically.
 
@@ -2517,7 +2517,7 @@ Return whether one command-local match key precedes another chronologically.
 terminal_command_search_matches :: proc(workspace: ^Terminal_Command_Search_Workspace, query: []u8, offset: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L290)
 
 Return whether one bounded byte range exactly matches the active search query.
 
@@ -2529,7 +2529,7 @@ Return whether one bounded byte range exactly matches the active search query.
 terminal_command_search_set_query :: proc(term: ^viewterminalmodel.Terminal_State, query: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L530)
 
 Replace the bounded literal command-search query and clear prior match identity.
 
@@ -2541,7 +2541,7 @@ Replace the bounded literal command-search query and clear prior match identity.
 terminal_command_search_workspace :: proc(term: ^viewterminalmodel.Terminal_State, block: ^termmodel.Command_Block, workspace: ^Terminal_Command_Search_Workspace) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L253)
 
 Compose one B-to-C command as bounded searchable bytes and cell-boundary positions.
 
@@ -2553,7 +2553,7 @@ Compose one B-to-C command as bounded searchable bytes and cell-boundary positio
 terminal_command_status_color :: proc(status: i32) -> Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L353)
 
 Resolve a command completion status to one restrained gutter-mark color.
 
@@ -2565,7 +2565,7 @@ Resolve a command completion status to one restrained gutter-mark color.
 terminal_commit_scroll :: proc(term: ^viewterminalmodel.Terminal_State, offset_y, content_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L646)
 
 Retain UI-owned scrolling results in terminal presentation state.
 
@@ -2577,7 +2577,7 @@ Retain UI-owned scrolling results in terminal presentation state.
 terminal_complete_eval :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L605)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L605)
 
 Mark an evaluation stream complete and restore the live input prompt.
 
@@ -2596,7 +2596,7 @@ Side effects:
 terminal_completion_display_span :: proc(term: ^viewterminalmodel.Terminal_State, source: string) -> Terminal_Completion_Preview {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1366)
 
 Extension hints borrow only the untyped suffix; transformed replacements keep their mask.
 
@@ -2608,7 +2608,7 @@ Extension hints borrow only the untyped suffix; transformed replacements keep th
 terminal_completion_replacement_valid :: proc(source: string, preview: Terminal_Completion_Preview) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L496)
 
 Admit only valid UTF-8 replacements whose source range follows grapheme boundaries.
 
@@ -2620,7 +2620,7 @@ Admit only valid UTF-8 replacements whose source range follows grapheme boundari
 terminal_compose_selection_text :: proc(lines: []string, start, end: viewterminalmodel.Terminal_View_Position) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/selection.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/selection.odin#L62)
 
 Compose the plain-text contents of an ordered multi-line view selection.
 
@@ -2647,7 +2647,7 @@ Returns:
 terminal_construct_candidate :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator, ambiguous_width: termgrid.Ambiguous_Width_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L152)
 
 Build an unpublished terminal candidate and release every partial owner on failure.
 
@@ -2659,7 +2659,7 @@ Build an unpublished terminal candidate and release every partial owner on failu
 terminal_continuation_indent :: proc(source: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L643)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L643)
 
 Return the indentation prefix of the retained source's final physical line.
 
@@ -2671,7 +2671,7 @@ Return the indentation prefix of the retained source's final physical line.
 terminal_continue_eval :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L670)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L670)
 
 Restore an editable continuation prompt while retaining incomplete source.
 
@@ -2694,7 +2694,7 @@ Side effects:
 terminal_copy_view_selection :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L165)
 
 Publish nonempty view-selection text without changing cursor or selection state.
 
@@ -2706,7 +2706,7 @@ Publish nonempty view-selection text without changing cursor or selection state.
 terminal_destroy :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L545)
 
 Release semantic owners with the initialization allocator before its owner resets memory.
 
@@ -2718,7 +2718,7 @@ Release semantic owners with the initialization allocator before its owner reset
 terminal_destroy_semantics :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L509)
 
 Release the term history state backing a simulated terminal.
 
@@ -2737,7 +2737,7 @@ Side effects:
 terminal_detect_link_at :: proc(cells: []termgrid.Cell, line, column: int) -> Terminal_Link_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L139)
 
 Detect one conservative absolute URI token at a physical-row column.
 
@@ -2749,7 +2749,7 @@ Detect one conservative absolute URI token at a physical-row column.
 terminal_dimensions_from_viewport :: proc(usable_width, usable_height, column_width, line_height: f32, limits: protocol.Terminal_Dimension_Limits) -> Terminal_Dimension_Candidate {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L29)
 
 Derive bounded terminal dimensions from usable pixels and cell metrics.
 
@@ -2772,7 +2772,7 @@ Returns:
 terminal_discard_prepared_resize :: proc(prepared: ^Prepared_Terminal_Resize) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L183)
 
 Release every unpublished resize resource after failed preparation.
 
@@ -2784,7 +2784,7 @@ Release every unpublished resize resource after failed preparation.
 terminal_display_banner :: proc(term: ^viewterminalmodel.Terminal_State, text: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L869)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L869)
 
 Render Julia's own startup banner and unblock the live input prompt.
 
@@ -2808,7 +2808,7 @@ Side effects:
 terminal_draft_offset_at_point :: proc(term: ^viewterminalmodel.Terminal_State, bounds: geometry.Rectangle, point: geometry.Vector2) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1241)
 
 Map a screen point in the prompt to the nearest grapheme cursor boundary.
 
@@ -2820,7 +2820,7 @@ Map a screen point in the prompt to the nearest grapheme cursor boundary.
 terminal_draw_cell :: proc(draw: Terminal_Shaped_Output_Context, font: font.Font_Face, cell: ^termgrid.Cell, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2242)
 
 Draw one semantic grid cell using stack-backed null-terminated grapheme text.
 
@@ -2843,7 +2843,7 @@ Side effects:
 terminal_draw_command_search :: proc(term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, encoder: ^native.Draw_Encoder, bounds: geometry.Rectangle, theme: Terminal_Draw_Theme) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L383)
 
 Draw the active local command-search query as a compact bottom status strip.
 
@@ -2855,7 +2855,7 @@ Draw the active local command-search query as a compact bottom status strip.
 terminal_draw_command_statuses :: proc(term: ^viewterminalmodel.Terminal_State, layout: Terminal_Draw_Layout, origin: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L359)
 
 Draw retained command completion outcomes without inserting terminal text.
 
@@ -2867,7 +2867,7 @@ Draw retained command completion outcomes without inserting terminal text.
 terminal_draw_completion_preview :: proc(term: ^viewterminalmodel.Terminal_State, draw: Terminal_Text_Overlay_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1317)
 
 Draw a muted completion insertion without mutating the live input text.
 
@@ -2893,7 +2893,7 @@ Side effects:
 terminal_draw_content :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, raster_renderer: termattachment.Raster_Renderer, draw: Terminal_Draw_Content_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L682)
 
 Draw terminal content at an origin established by the owning UI container.
 
@@ -2914,7 +2914,7 @@ Side effects:
 terminal_draw_content_state :: proc(term: ^viewterminalmodel.Terminal_State, column_width, line_height: f32) -> Terminal_Draw_Content_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L204)
 
 Compute the row count and clipped height required by terminal content and cursor state.
 
@@ -2926,7 +2926,7 @@ Compute the row count and clipped height required by terminal content and cursor
 terminal_draw_cursor :: proc(draw: Terminal_Text_Overlay_Draw, cursor_position: int, on_selection: bool, terminal_focused: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2453)
 
 Draw the block cursor over its codepoint, inverted from whatever sits
 beneath it so it stays visible whether or not a selection covers it.
@@ -2950,7 +2950,7 @@ Side effects:
 terminal_draw_explorer_syntax_fragment :: proc(request: Terminal_Prompt_Text_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L226)
 
 Draw a sanitized explorer fragment with its original full-source style offset.
 
@@ -2962,7 +2962,7 @@ Draw a sanitized explorer fragment with its original full-source style offset.
 terminal_draw_foreground :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, origin: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L653)
 
 Draw terminal foreground overlays after output rows and rasters.
 
@@ -2974,7 +2974,7 @@ Draw terminal foreground overlays after output rows and rasters.
 terminal_draw_inverted_span :: proc(draw: Terminal_Text_Overlay_Draw, span: Terminal_Line_Selection, right_edge_x: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2331)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2392)
 
 Draw a solid rect plus inverted glyphs over one line's selected byte
 sub-range, extending into virtual blank columns past the line's real text
@@ -3001,7 +3001,7 @@ Side effects:
 terminal_draw_layout :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, bounds: geometry.Rectangle, theme: Terminal_Draw_Theme) -> Terminal_Draw_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L172)
 
 Resolve terminal geometry, font, and ordered selection for one frame.
 
@@ -3021,7 +3021,7 @@ Returns:
 terminal_draw_line_selection :: proc(term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, line: int, layout: Terminal_Draw_Layout, line_position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L820)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L848)
 
 Draw one scrollback line's selection highlight, if the selection covers it.
 
@@ -3043,7 +3043,7 @@ Side effects:
 terminal_draw_link_hover :: proc(draw: Terminal_Shaped_Output_Context, hit: Terminal_Link_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1623)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1679)
 
 Draw one transient link underline split where resolved foreground color changes.
 
@@ -3055,7 +3055,7 @@ Draw one transient link underline split where resolved foreground color changes.
 terminal_draw_link_hover_run :: proc(draw: Terminal_Shaped_Output_Context, run_start, limit: int, underline_y: f32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1597)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1653)
 
 Draw one run of equal foreground color and return the next leading column.
 
@@ -3067,7 +3067,7 @@ Draw one run of equal foreground color and return the next leading column.
 terminal_draw_multiline_prompt_cursor :: proc(term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, font: font.Font_Face, position: geometry.Vector2, layout: Terminal_Draw_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1270)
 
 Draw the cursor on the physical row containing the current editor cursor.
 
@@ -3090,7 +3090,7 @@ Side effects:
 terminal_draw_output_backgrounds :: proc(encoder: ^native.Draw_Encoder, cells: []termgrid.Cell, position: geometry.Vector2, column_width: f32, palette: ^termpalette.Terminal_Palette_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1648)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1704)
 
 Paint explicit cell backgrounds before glyph shaping and decoration.
 
@@ -3111,7 +3111,7 @@ Side effects:
 terminal_draw_output_cell :: proc(draw: Terminal_Shaped_Output_Context, cell: ^termgrid.Cell, glyph_position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1547)
 
 Draw one output cell through the resolved semantic font variant.
 
@@ -3133,7 +3133,7 @@ Side effects:
 terminal_draw_output_cursor :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, presentation: Terminal_Output_Cursor_Presentation, layout: Terminal_Draw_Layout, origin: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L265)
 
 Draw the active ANSI output-grid cursor after its row and selection overlays.
 
@@ -3155,7 +3155,7 @@ Side effects:
 terminal_draw_output_cursor_glyph :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, presentation: Terminal_Output_Cursor_Presentation, position: geometry.Vector2, layout: Terminal_Draw_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L229)
 
 Draw the grapheme inverted inside one filled output cursor.
 
@@ -3167,7 +3167,7 @@ Draw the grapheme inverted inside one filled output cursor.
 terminal_draw_output_row :: proc(draw: Terminal_Shaped_Output_Context, shaping_allowed := true) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1623)
 
 Draw one logical scrollback line's run segments left-to-right, each in its
 own style's font and color.
@@ -3191,7 +3191,7 @@ Side effects:
 terminal_draw_output_rows :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, draw: Terminal_Draw_Content_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L315)
 
 Draw every materialized output row and its selection overlay.
 
@@ -3212,7 +3212,7 @@ Side effects:
 terminal_draw_output_shaped_chunk :: proc(ctx: Terminal_Shaped_Output_Context, column: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1586)
 
 Try one contextual shaping chunk and return its next source column.
 
@@ -3224,7 +3224,7 @@ Try one contextual shaping chunk and return its next source column.
 terminal_draw_output_underlines :: proc(draw: Terminal_Shaped_Output_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1569)
 
 Draw explicit cell underlines independently of glyph shaping success.
 
@@ -3236,7 +3236,7 @@ Draw explicit cell underlines independently of glyph shaping success.
 terminal_draw_overlays :: proc(term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, layout: Terminal_Draw_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L715)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L741)
 
 Draw terminal overlays after the owning UI container closes its scissor region.
 
@@ -3248,7 +3248,7 @@ Draw terminal overlays after the owning UI container closes its scissor region.
 terminal_draw_prompt :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, prompt_position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L981)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1017)
 
 Draw the live prompt line, including its selection highlight and cursor.
 
@@ -3270,7 +3270,7 @@ Side effects:
 terminal_draw_prompt_base :: proc(request: Terminal_Prompt_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1394)
 
 Draw the live input line's base text: a bold prompt (green for `julia>`,
 yellow for `help?>`) followed by the plain white typed text.
@@ -3290,7 +3290,7 @@ Side effects:
 terminal_draw_prompt_line :: proc(request: Terminal_Multiline_Prompt_Row_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1159)
 
 Draw one physical multiline prompt row and return the next source byte offset.
 
@@ -3311,7 +3311,7 @@ Side effects:
 terminal_draw_prompt_lines :: proc(term: ^viewterminalmodel.Terminal_State, font_resolver: font.Font_Resolver, encoder: ^native.Draw_Encoder, position: geometry.Vector2, theme: Terminal_Draw_Theme) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1232)
 
 Draw every physical row of the editable multiline prompt.
 
@@ -3334,7 +3334,7 @@ Side effects:
 terminal_draw_prompt_overlay :: proc(draw: Terminal_Text_Overlay_Draw, cursor_position: int, selection: Terminal_Line_Selection, terminal_focused: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2298)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2359)
 
 Draw the live input line's selection highlight and block cursor, over
 already-drawn base text.
@@ -3358,7 +3358,7 @@ Side effects:
 terminal_draw_prompt_preedit :: proc(term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1016)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1052)
 
 terminal_draw_prompt_preedit overlays uncommitted text at the captured cursor.
 
@@ -3370,7 +3370,7 @@ terminal_draw_prompt_preedit overlays uncommitted text at the captured cursor.
 terminal_draw_prompt_preedit_selection :: proc(history: ^termhist.Termhist_State, resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, preedit: string, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1070)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1108)
 
 terminal_draw_prompt_preedit_selection overlays the selected candidate segment.
 
@@ -3382,7 +3382,7 @@ terminal_draw_prompt_preedit_selection overlays the selected candidate segment.
 terminal_draw_prompt_segment :: proc(request: Terminal_Prompt_Text_Draw, segment_start, segment_end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1420)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1468)
 
 terminal_draw_prompt_segment draws one overlay-safe prompt fragment.
 
@@ -3394,7 +3394,7 @@ terminal_draw_prompt_segment draws one overlay-safe prompt fragment.
 terminal_draw_prompt_text :: proc(request: Terminal_Prompt_Text_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1508)
 
 Draw prompt text in bounded UTF-8 fragments split at cursor and selection overlays.
 
@@ -3412,7 +3412,7 @@ Side effects:
 terminal_draw_raster :: proc(term: ^viewterminalmodel.Terminal_State, renderer: termattachment.Raster_Renderer, placement: termattachment.Placement_Metadata, draw: Terminal_Raster_Draw_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L558)
 
 Draw one placement when its layer, row, metrics, and geometry resolve.
 
@@ -3424,7 +3424,7 @@ Draw one placement when its layer, row, metrics, and geometry resolve.
 terminal_draw_rasters :: proc(term: ^viewterminalmodel.Terminal_State, renderer: termattachment.Raster_Renderer, layout: Terminal_Draw_Layout, origin: geometry.Vector2, layer: Terminal_Raster_Layer) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L601)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L623)
 
 Draw one z-index partition of captured or live placements through a
 display-owned renderer capability.
@@ -3437,7 +3437,7 @@ display-owned renderer capability.
 terminal_draw_shaped_glyph :: proc(encoder: ^native.Draw_Encoder, resolved: font.Resolved_Glyph, glyph: font.Shaped_Glyph, cell_position: geometry.Vector2, color: Color) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1863)
 
 Draw one shaped glyph directly from its complete glyph-ID atlas rectangle.
 
@@ -3458,7 +3458,7 @@ Side effects:
 terminal_draw_shaped_output_run :: proc(request: Terminal_Shaped_Run_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2066)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2124)
 
 Shape and draw one eligible output run without mutating semantic cells.
 
@@ -3481,7 +3481,7 @@ Side effects:
 terminal_draw_shaped_prompt_span :: proc(draw: Terminal_Prompt_Span_Draw) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2209)
 
 Shape one bounded UTF-8 prompt span through shared regular-font pages.
 
@@ -3493,7 +3493,7 @@ Shape one bounded UTF-8 prompt span through shared regular-font pages.
 terminal_draw_single_line_prompt :: proc(request: Terminal_Single_Line_Prompt_Draw) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L929)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L965)
 
 Draw one single-line prompt through its base, completion, and overlay layers.
 
@@ -3505,7 +3505,7 @@ Draw one single-line prompt through its base, completion, and overlay layers.
 terminal_draw_syntax_history_row :: proc(term: ^model.Terminal_State, index: int, draw: Terminal_Shaped_Output_Context, shaping_allowed: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L388)
 
 Draw validated historical source using a bounded frame-local copy, below overlays.
 
@@ -3517,7 +3517,7 @@ Draw validated historical source using a bounded frame-local copy, below overlay
 terminal_draw_syntax_segment :: proc(request: Terminal_Prompt_Text_Draw, start, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L187)
 
 Draw one styled prompt fragment using regular-font geometry and the requested face.
 
@@ -3529,7 +3529,7 @@ Draw one styled prompt fragment using regular-font geometry and the requested fa
 terminal_draw_virtual_selection_rows :: proc(resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, origin: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L888)
 
 Draw selection highlight for any virtual blank rows the active selection
 reaches below the live prompt line.
@@ -3558,7 +3558,7 @@ Side effects:
 terminal_enter_help_mode_on_question_mark :: proc(term: ^viewterminalmodel.Terminal_State, codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L276)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L276)
 
 Switch to the `help?>` prompt when `?` is typed at the start of a
 non-continuation line, keeping any text already typed after it.
@@ -3581,7 +3581,7 @@ Side effects:
 terminal_enter_pkg_mode_on_bracket :: proc(term: ^viewterminalmodel.Terminal_State, codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L296)
 
 Switch to the `pkg>` prompt when `]` is typed at the start of a
 non-continuation line, keeping any text already typed after it.
@@ -3604,7 +3604,7 @@ Side effects:
 terminal_enter_shell_mode_on_semicolon :: proc(term: ^viewterminalmodel.Terminal_State, codepoint: rune) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L315)
 
 Switch to `shell>` when `;` starts a normal non-continuation line.
 
@@ -3626,7 +3626,7 @@ Side effects:
 terminal_eval_source :: proc(term: ^viewterminalmodel.Terminal_State, line: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L731)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L731)
 
 Return the source submitted for the current live line.
 
@@ -3649,7 +3649,7 @@ Returns:
 terminal_exit_help_mode :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L828)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L828)
 
 Leave Julia's `?` help mode, restoring the standard `julia>` prompt.
 
@@ -3672,7 +3672,7 @@ Side effects:
 terminal_fail_completion :: proc(term: ^viewterminalmodel.Terminal_State, request_id: protocol.Request_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L516)
 
 Consume a current completion failure without disturbing newer input.
 
@@ -3694,7 +3694,7 @@ Side effects:
 terminal_find_indexed_shell_prompt :: proc(term: ^viewterminalmodel.Terminal_State, current_id: i64, direction, count: int) -> (: i64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L42)
 
 Select the nearest indexed prompt identity on the requested side of a logical row.
 
@@ -3706,7 +3706,7 @@ Select the nearest indexed prompt identity on the requested side of a logical ro
 terminal_find_logical_row :: proc(term: ^viewterminalmodel.Terminal_State, logical_line_id: i64) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L29)
 
 Resolve one retained semantic row identity to its current presented line.
 
@@ -3718,7 +3718,7 @@ Resolve one retained semantic row identity to its current presented line.
 terminal_find_shell_command :: proc(term: ^viewterminalmodel.Terminal_State, start_line, direction: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L568)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L568)
 
 Find the nearest indexed command start before or after one presented line.
 
@@ -3730,7 +3730,7 @@ Find the nearest indexed command start before or after one presented line.
 terminal_find_shell_prompt :: proc(term: ^viewterminalmodel.Terminal_State, start_line, direction: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L68)
 
 Find the nearest indexed prompt before or after one presented line.
 
@@ -3742,7 +3742,7 @@ Find the nearest indexed prompt before or after one presented line.
 terminal_find_shell_prompt_row :: proc(term: ^viewterminalmodel.Terminal_State, start_line, direction: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L13)
 
 Find a prompt row when a caller supplies shell metadata without an initialized index.
 
@@ -3754,7 +3754,7 @@ Find a prompt row when a caller supplies shell metadata without an initialized i
 terminal_finish_display_resize :: proc(prepared: ^Prepared_Terminal_Resize, superseded: ^Terminal_Superseded_Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L426)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L435)
 
 Release all superseded and preparation-only resize resources.
 
@@ -3766,7 +3766,7 @@ Release all superseded and preparation-only resize resources.
 terminal_font_key_for_cell :: proc(style: termgrid.Cell_Style) -> font.Font_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2217)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2278)
 
 Select a semantic font variant for one grid cell style.
 
@@ -3784,7 +3784,7 @@ Returns:
 terminal_font_key_for_style :: proc(style: termhist.Termhist_Text_Style) -> font.Font_Key {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L572)
 
 Select semantic font identity from a terminal text style.
 
@@ -3802,7 +3802,7 @@ Returns:
 terminal_font_resolve :: proc(resolver: font.Font_Resolver, key: font.Font_Key) -> font.Font_Face {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L558)
 
 Borrow one font for the current draw operation.
 
@@ -3821,7 +3821,7 @@ Returns:
 terminal_font_size :: proc(percent := 100) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L129)
 
 terminal_font_size resolves the logical monospace glyph height for one scale.
 
@@ -3833,7 +3833,7 @@ terminal_font_size resolves the logical monospace glyph height for one scale.
 terminal_foreground_raster_bounds :: proc(term: ^viewterminalmodel.Terminal_State, layout: Terminal_Draw_Layout, origin: geometry.Vector2, renderer: termattachment.Raster_Renderer, output: []geometry.Rectangle) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L705)
 
 terminal_foreground_raster_bounds excludes glyph samples covered by foreground attachments.
 
@@ -3845,7 +3845,7 @@ terminal_foreground_raster_bounds excludes glyph samples covered by foreground a
 terminal_grid_line_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L184)
 
 Return the meaningful screen prefix, excluding the unused fixed-grid tail.
 
@@ -3857,7 +3857,7 @@ Return the meaningful screen prefix, excluding the unused fixed-grid tail.
 terminal_highlight_append_presentation :: proc(p: ^model.Terminal_Highlight_Presentation, run: protocol.Highlight_Run, source_length: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L52)
 
 Append coalesced coverage, reserving a default tail if bounded scratch becomes full.
 
@@ -3869,7 +3869,7 @@ Append coalesced coverage, reserving a default tail if bounded scratch becomes f
 terminal_highlight_begin_submission :: proc(term: ^model.Terminal_State, source: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L61)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L61)
 
 Begin bounded hard-line provenance recording before the editor is cleared.
 
@@ -3881,7 +3881,7 @@ Begin bounded hard-line provenance recording before the editor is cleared.
 terminal_highlight_cache_slot :: proc(term: ^model.Terminal_State, id, revision: u64) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L237)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L237)
 
 Reuse one session-history identity or evict an inactive source slot.
 
@@ -3893,7 +3893,7 @@ Reuse one session-history identity or evict an inactive source slot.
 terminal_highlight_cache_slot_scoped :: proc(term: ^model.Terminal_State, target_kind: protocol.Highlight_Target, id, revision: u64) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L245)
 
 Keep session and persistent identities distinct even when their numeric IDs match.
 
@@ -3905,7 +3905,7 @@ Keep session and persistent identities distinct even when their numeric IDs matc
 terminal_highlight_cached_runs :: proc(term: ^model.Terminal_State, target_kind: protocol.Highlight_Target, target_id, source_revision: u64) -> []protocol.Highlight_Run {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L179)
 
 Borrow ready styles only for the exact visible scoped history identity.
 
@@ -3917,7 +3917,7 @@ Borrow ready styles only for the exact visible scoped history identity.
 terminal_highlight_clear_presentation :: proc(term: ^model.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L10)
 
 Forget decoration without clearing large retained buffers or pending bridge transactions.
 
@@ -3929,7 +3929,7 @@ Forget decoration without clearing large retained buffers or pending bridge tran
 terminal_highlight_defer :: proc(term: ^model.Terminal_State, identity: protocol.Highlight_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L314)
 
 Return an unadmitted request to its existing slot for retry after transport pressure.
 
@@ -3941,7 +3941,7 @@ Return an unadmitted request to its existing slot for retry after transport pres
 terminal_highlight_destroy :: proc(term: ^model.Terminal_State, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L23)
 
 Release storage before the enclosing generation allocator is reset.
 
@@ -3953,7 +3953,7 @@ Release storage before the enclosing generation allocator is reset.
 terminal_highlight_end_submission :: proc(term: ^model.Terminal_State, id, revision: u64, source: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L111)
 
 Publish recorded anchors and seed their bounded source cache by stable identity.
 
@@ -3965,7 +3965,7 @@ Publish recorded anchors and seed their bounded source cache by stable identity.
 terminal_highlight_explorer_add_candidate :: proc(term: ^model.Terminal_State, explorer: ^model.History_Explorer_State, index: int, selected: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L408)
 
 Register one Normal-mode row and schedule it from source already owned by preview.
 
@@ -3977,7 +3977,7 @@ Register one Normal-mode row and schedule it from source already owned by previe
 terminal_highlight_explorer_candidate :: proc(h: ^model.Terminal_Highlighting, target_kind: protocol.Highlight_Target, id, revision: u64) -> ^model.Terminal_Highlight_Explorer_Candidate {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L271)
 
 Find a candidate admitted by the current explorer opening and query.
 
@@ -3989,7 +3989,7 @@ Find a candidate admitted by the current explorer opening and query.
 terminal_highlight_explorer_preview_matches :: proc(explorer: ^model.History_Explorer_State, record: termhiststore.History_Record) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L504)
 
 Match the exact ready Normal-mode preview to its selected candidate identity.
 
@@ -4001,7 +4001,7 @@ Match the exact ready Normal-mode preview to its selected candidate identity.
 terminal_highlight_explorer_register_candidate :: proc(term: ^model.Terminal_State, explorer: ^model.History_Explorer_State, record: termhiststore.History_Record, target_kind: protocol.Highlight_Target, selected: bool) -> ^model.Terminal_Highlight_Explorer_Candidate {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L445)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L445)
 
 Register one scoped source in the bounded current-query candidate set.
 
@@ -4013,7 +4013,7 @@ Register one scoped source in the bounded current-query candidate set.
 terminal_highlight_fail :: proc(term: ^model.Terminal_State, failure: protocol.Highlight_Failed) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L328)
 
 Record explicit service or terminal transport failure without retrying unchanged source.
 
@@ -4025,7 +4025,7 @@ Record explicit service or terminal transport failure without retrying unchanged
 terminal_highlight_history_current :: proc(term: ^model.Terminal_State, entry: ^model.Terminal_Highlight_History) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L118)
 
 Check that a retained anchor belongs to this Terminal generation and has a revision.
 
@@ -4037,7 +4037,7 @@ Check that a retained anchor belongs to this Terminal generation and has a revis
 terminal_highlight_history_find :: proc(term: ^model.Terminal_State, id, revision: u64) -> ^model.Terminal_Highlight_History {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L125)
 
 Resolve one retained submission by its stable ID and source revision.
 
@@ -4049,7 +4049,7 @@ Resolve one retained submission by its stable ID and source revision.
 terminal_highlight_init :: proc(term: ^model.Terminal_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L11)
 
 Allocate the fixed cache once in the Terminal generation, never on an edit or frame.
 
@@ -4061,7 +4061,7 @@ Allocate the fixed cache once in the Terminal generation, never on an edit or fr
 terminal_highlight_invalidate :: proc(term: ^model.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L36)
 
 Invalidate decorative state without forgetting already-sent requests awaiting return.
 
@@ -4073,7 +4073,7 @@ Invalidate decorative state without forgetting already-sent requests awaiting re
 terminal_highlight_line_for_row :: proc(entry: ^model.Terminal_Highlight_History, row: Terminal_Output_Semantic_Row) -> ^model.Terminal_Highlight_Line {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L159)
 
 Match one physical row to its geometry-independent submitted hard-line anchor.
 
@@ -4085,7 +4085,7 @@ Match one physical row to its geometry-independent submitted hard-line anchor.
 terminal_highlight_map_interval :: proc(p: ^model.Terminal_Highlight_Presentation, start, end, delta, source_length: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L86)
 
 Copy only retained source intervals, translating suffix styles into current byte space.
 
@@ -4097,7 +4097,7 @@ Copy only retained source intervals, translating suffix styles into current byte
 terminal_highlight_map_presentation :: proc(p: ^model.Terminal_Highlight_Presentation, source: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L106)
 
 Map the last displayed snapshot, never resurrecting styles from an older exact result.
 
@@ -4109,7 +4109,7 @@ Map the last displayed snapshot, never resurrecting styles from an older exact r
 terminal_highlight_mark_anchor_visible :: proc(term: ^model.Terminal_State, entry: ^model.Terminal_Highlight_History, first, end: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L224)
 
 Record the visibility epoch when any displayed row matches one hard-line anchor.
 
@@ -4121,7 +4121,7 @@ Record the visibility epoch when any displayed row matches one hard-line anchor.
 terminal_highlight_mark_slot_visible :: proc(term: ^model.Terminal_State, slot: ^model.Terminal_Highlight_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L193)
 
 Keep a cached style live only while its scope-qualified source remains admissible.
 
@@ -4133,7 +4133,7 @@ Keep a cached style live only while its scope-qualified source remains admissibl
 terminal_highlight_mark_visible :: proc(term: ^model.Terminal_State, first_line, end_line: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L174)
 
 Mark visible anchors before selecting bounded cache victims.
 
@@ -4145,7 +4145,7 @@ Mark visible anchors before selecting bounded cache victims.
 terminal_highlight_next_slot :: proc(term: ^model.Terminal_State, now: f64) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L198)
 
 Select live work first, then visible historical work, with a fixed outstanding limit.
 
@@ -4157,7 +4157,7 @@ Select live work first, then visible historical work, with a fixed outstanding l
 terminal_highlight_observe_explorer :: proc(term: ^model.Terminal_State, explorer: ^model.History_Explorer_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L372)
 
 Observe the explorer's bounded candidate page and reuse an exact selected preview.
 
@@ -4169,7 +4169,7 @@ Observe the explorer's bounded candidate page and reuse an exact selected previe
 terminal_highlight_observe_history :: proc(term: ^model.Terminal_State, first_line, end_line: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L285)
 
 Schedule visible cache hits; uncached identities are fetched asynchronously.
 
@@ -4181,7 +4181,7 @@ Schedule visible cache hits; uncached identities are fetched asynchronously.
 terminal_highlight_observe_history_anchor :: proc(term: ^model.Terminal_State, entry: ^model.Terminal_Highlight_History) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L309)
 
 Prepare one visible source cache slot, scheduling only already-cached text.
 
@@ -4193,7 +4193,7 @@ Prepare one visible source cache slot, scheduling only already-cached text.
 terminal_highlight_observe_live :: proc(term: ^model.Terminal_State, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L81)
 
 Observe actual text revision and mode, including paste, recall, completion, and continuations.
 
@@ -4205,7 +4205,7 @@ Observe actual text revision and mode, including paste, recall, completion, and 
 terminal_highlight_observe_presentation :: proc(term: ^model.Terminal_State, source: string, revision, reset_revision: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L125)
 
 Synchronize safe decoration before drawing; source bounds retain the plain-text policy.
 
@@ -4217,7 +4217,7 @@ Synchronize safe decoration before drawing; source bounds retain the plain-text 
 terminal_highlight_pending_slot :: proc(term: ^model.Terminal_State, id: protocol.Highlight_Identity) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L269)
 
 Find the full correlated slot, never matching a result by source text alone.
 
@@ -4229,7 +4229,7 @@ Find the full correlated slot, never matching a result by source text alone.
 terminal_highlight_prepare_explorer_slot :: proc(term: ^model.Terminal_State, record: termhiststore.History_Record, target_kind: protocol.Highlight_Target, slot: ^model.Terminal_Highlight_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L470)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L470)
 
 Refresh scoped slot identity while retaining pending request correlation.
 
@@ -4241,7 +4241,7 @@ Refresh scoped slot identity while retaining pending request correlation.
 terminal_highlight_prepare_history_slot :: proc(term: ^model.Terminal_State, entry: ^model.Terminal_Highlight_History, slot: ^model.Terminal_Highlight_Slot) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L322)
 
 Refresh one anchor's scoped identity and schedule its retained exact source.
 
@@ -4253,7 +4253,7 @@ Refresh one anchor's scoped identity and schedule its retained exact source.
 terminal_highlight_presentation_current :: proc(term: ^model.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L18)
 
 Check presentation identity even when an edit precedes the next scheduling update.
 
@@ -4265,7 +4265,7 @@ Check presentation identity even when an edit precedes the next scheduling updat
 terminal_highlight_publish :: proc(term: ^model.Terminal_State, result: protocol.Highlight_Result) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L285)
 
 Copy a complete validated result before its display-inbox borrow is released.
 
@@ -4277,7 +4277,7 @@ Copy a complete validated result before its display-inbox borrow is released.
 terminal_highlight_publish_presentation :: proc(term: ^model.Terminal_State, result: protocol.Highlight_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L152)
 
 Install exact styles only after full result validation, copying all borrowed inbox storage.
 
@@ -4289,7 +4289,7 @@ Install exact styles only after full result validation, copying all borrowed inb
 terminal_highlight_record_line :: proc(term: ^model.Terminal_State, line: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L94)
 
 Anchor each submitted hard line to its output provenance before writing it.
 
@@ -4301,7 +4301,7 @@ Anchor each submitted hard line to its output provenance before writing it.
 terminal_highlight_remove_revision :: proc(term: ^model.Terminal_State, id, revision: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L38)
 
 Invalidate anchors and cached source for one rejected SQLite revision.
 
@@ -4313,7 +4313,7 @@ Invalidate anchors and cached source for one rejected SQLite revision.
 terminal_highlight_remove_submission :: proc(term: ^model.Terminal_State, id: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L16)
 
 Remove all output anchors and cached sources for one continued submission.
 
@@ -4325,7 +4325,7 @@ Remove all output anchors and cached sources for one continued submission.
 terminal_highlight_retire :: proc(term: ^model.Terminal_State, id: protocol.Highlight_Identity) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L257)
 
 Retire exactly the issued transaction; stale replies cannot release newer work.
 
@@ -4337,7 +4337,7 @@ Retire exactly the issued transaction; stale replies cannot release newer work.
 terminal_highlight_retire_explorer_candidates :: proc(term: ^model.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L352)
 
 Retire explorer-only cache entries when its opening or query identity changes.
 
@@ -4349,7 +4349,7 @@ Retire explorer-only cache entries when its opening or query identity changes.
 terminal_highlight_schedule :: proc(term: ^model.Terminal_State, slot: ^model.Terminal_Highlight_Slot, source: string, identity: protocol.Highlight_Identity, due: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L63)
 
 Build a reusable exact-source slot; invalid source stays plain until the next mutation.
 
@@ -4361,7 +4361,7 @@ Build a reusable exact-source slot; invalid source stays plain until the next mu
 terminal_highlight_set_face_generation :: proc(term: ^model.Terminal_State, generation: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L50)
 
 Install an owner-supplied face token; this is not a faces.toml filesystem watcher.
 
@@ -4373,7 +4373,7 @@ Install an owner-supplied face token; this is not a faces.toml filesystem watche
 terminal_highlight_slot_current :: proc(term: ^model.Terminal_State, slot: ^model.Terminal_Highlight_Slot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L138)
 
 Reject stale slots even between mutation and the next scheduling frame.
 
@@ -4385,7 +4385,7 @@ Reject stale slots even between mutation and the next scheduling frame.
 terminal_highlight_source_fetch_begin :: proc(term: ^model.Terminal_State, id, revision, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L558)
 
 Bind one admitted speculative history request to its source cache slot.
 
@@ -4397,7 +4397,7 @@ Bind one admitted speculative history request to its source cache slot.
 terminal_highlight_source_fetch_begin_scoped :: proc(term: ^model.Terminal_State, target_kind: protocol.Highlight_Target, id, revision, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L565)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L565)
 
 Bind a keyed session or persistent lookup to its exact visible candidate.
 
@@ -4409,7 +4409,7 @@ Bind a keyed session or persistent lookup to its exact visible candidate.
 terminal_highlight_source_fetch_publish :: proc(term: ^model.Terminal_State, identity: protocol.Highlight_Identity, found: bool, source_length: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L606)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L606)
 
 Validate a fetched source revision before scheduling Julia classification.
 
@@ -4421,7 +4421,7 @@ Validate a fetched source revision before scheduling Julia classification.
 terminal_highlight_source_fetch_slot :: proc(term: ^model.Terminal_State, request_id: u64) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L591)
 
 Resolve the destination source array for one completed asynchronous lookup.
 
@@ -4433,7 +4433,7 @@ Resolve the destination source array for one completed asynchronous lookup.
 terminal_highlight_source_request_next :: proc(term: ^model.Terminal_State) -> (: Terminal_Highlight_Source_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L516)
 
 Select one visible uncached source identity for a speculative SQLite read.
 
@@ -4445,7 +4445,7 @@ Select one visible uncached source identity for a speculative SQLite read.
 terminal_highlight_store_submission_anchors :: proc(term: ^model.Terminal_State, id, revision: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L140)
 
 Publish every recorded hard-line anchor under one submission revision.
 
@@ -4457,7 +4457,7 @@ Publish every recorded hard-line anchor under one submission revision.
 terminal_highlight_take_request :: proc(term: ^model.Terminal_State, now: f64) -> (: protocol.Highlight_Requested, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L228)
 
 Reserve one transaction and return a snapshot borrowed only until transport copies it.
 
@@ -4469,7 +4469,7 @@ Reserve one transaction and return a snapshot borrowed only until transport copi
 terminal_highlight_unchanged_edges :: proc(old, source: string) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_presentation.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_presentation.odin#L32)
 
 Find non-overlapping unchanged edges, excluding partially matching UTF-8 codepoints.
 
@@ -4481,7 +4481,7 @@ Find non-overlapping unchanged edges, excluding partially matching UTF-8 codepoi
 terminal_hist_vertical_move :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, direction: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L908)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L908)
 
 Apply vertical movement, leaving unshifted boundary presses for history browsing.
 
@@ -4493,7 +4493,7 @@ Apply vertical movement, leaving unshifted boundary presses for history browsing
 terminal_history_highlight_slot :: proc(term: ^model.Terminal_State, entry: ^model.Terminal_Highlight_History) -> ^model.Terminal_Highlight_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_history.odin#L650)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_history.odin#L650)
 
 Borrow complete source-relative styles for one retained visible command.
 
@@ -4505,7 +4505,7 @@ Borrow complete source-relative styles for one retained visible command.
 terminal_history_navigation_clear :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L860)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L860)
 
 Restore the unsent draft and editing selection before retiring cleared history.
 
@@ -4517,7 +4517,7 @@ Restore the unsent draft and editing selection before retiring cleared history.
 terminal_history_navigation_event :: proc(event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L833)
 
 Preserve navigation state across every Up/Down event, including key release.
 
@@ -4529,7 +4529,7 @@ Preserve navigation state across every Up/Down event, including key release.
 terminal_history_navigation_invalidate :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L841)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L841)
 
 Invalidate asynchronous recall before a user action can change its editor target.
 
@@ -4541,7 +4541,7 @@ Invalidate asynchronous recall before a user action can change its editor target
 terminal_history_navigation_queue :: proc(term: ^viewterminalmodel.Terminal_State, direction: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L879)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L879)
 
 Queue one ordered boundary-navigation intent and preserve the full unsent draft once.
 
@@ -4553,7 +4553,7 @@ Queue one ordered boundary-navigation intent and preserve the full unsent draft 
 terminal_hit_test :: proc(term: ^viewterminalmodel.Terminal_State, font: font.Font_Face, bounds: geometry.Rectangle, mouse: geometry.Vector2) -> (: viewterminalmodel.Terminal_View_Position, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L125)
 
 Map a screen-space mouse position to a terminal line and byte offset.
 
@@ -4565,7 +4565,7 @@ Map a screen-space mouse position to a terminal line and byte offset.
 terminal_hit_test_link :: proc(term: ^viewterminalmodel.Terminal_State, bounds: geometry.Rectangle, mouse: geometry.Vector2) -> Terminal_Link_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L225)
 
 Resolve one screen-space point to an actionable link in committed presentation state.
 
@@ -4577,7 +4577,7 @@ Resolve one screen-space point to an actionable link in committed presentation s
 terminal_hyperlink_hover_hit :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, bounds: geometry.Rectangle) -> Terminal_Link_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L309)
 
 Resolve the actionable link under one pointer when local interaction has precedence.
 
@@ -4589,7 +4589,7 @@ Resolve the actionable link under one pointer when local interaction has precede
 terminal_hyperlink_interaction_allowed :: proc(term: ^viewterminalmodel.Terminal_State, modifiers: input.Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L299)
 
 Report whether local hyperlink interaction owns unmodified pointer input.
 
@@ -4601,7 +4601,7 @@ Report whether local hyperlink interaction owns unmodified pointer input.
 terminal_hyperlink_release_matches :: proc(term: ^viewterminalmodel.Terminal_State, hit: Terminal_Link_Hit) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L208)
 
 Report whether one released hit exactly matches the retained press target.
 
@@ -4613,7 +4613,7 @@ Report whether one released hit exactly matches the retained press target.
 terminal_init_for_animation :: proc(term: ^viewterminalmodel.Terminal_State, memory: ^animation_model.Animation_Memory, generation: u64, ambiguous_width: termgrid.Ambiguous_Width_Mode = .Narrow) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L208)
 
 Initialize one production terminal model in the current animation generation.
 
@@ -4625,7 +4625,7 @@ Initialize one production terminal model in the current animation generation.
 terminal_init_geometry :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L130)
 
 Establish the fixed baseline geometry before the first visible frame.
 
@@ -4643,7 +4643,7 @@ Side effects:
 terminal_init_retained_storage :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L85)
 
 Allocate and publish the terminal's bounded retained-text buffers.
 
@@ -4666,7 +4666,7 @@ Side effects:
 terminal_init_retained_text :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L46)
 
 Allocate and publish all retained editable-text buffers transactionally.
 
@@ -4678,7 +4678,7 @@ Allocate and publish all retained editable-text buffers transactionally.
 terminal_init_with_allocator :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator, generation: u64, ambiguous_width: termgrid.Ambiguous_Width_Mode = .Narrow) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L185)
 
 Initialize one terminal model from an explicit owner allocator and generation.
 
@@ -4690,7 +4690,7 @@ Initialize one terminal model from an explicit owner allocator and generation.
 terminal_initial_scroll_offset :: proc(term: ^viewterminalmodel.Terminal_State, padded_bounds: geometry.Rectangle, content_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L95)
 
 Compute the initial vertical offset, following newly grown content to the bottom.
 
@@ -4710,7 +4710,7 @@ Returns:
 terminal_input_chord :: proc(frame: input.Input_Frame, key: input.Input_Key, required: input.Input_Modifiers) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L733)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L733)
 
 Match a press or repeat carrying every requested modifier.
 
@@ -4722,7 +4722,7 @@ Match a press or repeat carrying every requested modifier.
 terminal_insert_clipboard_text :: proc(term: ^viewterminalmodel.Terminal_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L99)
 
 Insert clipboard text at the live input cursor.
 
@@ -4744,7 +4744,7 @@ Side effects:
 terminal_is_help_mode :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L801)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L801)
 
 Return whether the terminal is currently in Julia's `?` help mode.
 
@@ -4762,7 +4762,7 @@ Returns:
 terminal_is_pkg_mode :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L812)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L812)
 
 Return whether the terminal is currently in Julia's `]` pkg mode.
 
@@ -4780,7 +4780,7 @@ Returns:
 terminal_line_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L296)
 
 Return the bounded output row count currently visible to the terminal UI.
 
@@ -4792,7 +4792,7 @@ Return the bounded output row count currently visible to the terminal UI.
 terminal_line_spacing :: proc(percent := 100) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L134)
 
 terminal_line_spacing resolves matching baseline spacing for one text scale.
 
@@ -4804,7 +4804,7 @@ terminal_line_spacing resolves matching baseline spacing for one text scale.
 terminal_line_text :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L26)
 
 Return a line's selectable text by its combined scrollback/prompt line index.
 
@@ -4828,7 +4828,7 @@ Returns:
 terminal_link_cell_is_boundary :: proc(cell: ^termgrid.Cell) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L30)
 
 Report whether one cell ends a detected-link token.
 
@@ -4840,7 +4840,7 @@ Report whether one cell ends a detected-link token.
 terminal_link_copy_candidate :: proc(cells: []termgrid.Cell, start, end: int, hit: ^Terminal_Link_Hit) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L101)
 
 Copy one physical-row candidate into bounded frame-local hit storage.
 
@@ -4852,7 +4852,7 @@ Copy one physical-row candidate into bounded frame-local hit storage.
 terminal_link_hit_hash :: proc(uri: []u8, line, start, end: int) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L89)
 
 Compute one stable content-and-span identity for a detected link hit.
 
@@ -4864,7 +4864,7 @@ Compute one stable content-and-span identity for a detected link hit.
 terminal_link_trailing_punctuation :: proc(byte: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L43)
 
 Return whether a trailing sentence byte is always excluded from a detected URI.
 
@@ -4876,7 +4876,7 @@ Return whether a trailing sentence byte is always excluded from a detected URI.
 terminal_link_trim_candidate :: proc(bytes: []u8) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L74)
 
 Trim sentence punctuation and unmatched closing delimiters from one candidate.
 
@@ -4888,7 +4888,7 @@ Trim sentence punctuation and unmatched closing delimiters from one candidate.
 terminal_link_trimmed_column_end :: proc(cells: []termgrid.Cell, start, end, byte_count: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L120)
 
 Map one trimmed candidate byte count back to its physical-row end column.
 
@@ -4900,7 +4900,7 @@ Map one trimmed candidate byte count back to its physical-row end column.
 terminal_link_unmatched_closer :: proc(bytes: []u8, closer: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L49)
 
 Return whether one trailing closer lacks a matching opener in the candidate.
 
@@ -4912,7 +4912,7 @@ Return whether one trailing closer lacks a matching opener in the candidate.
 terminal_live_highlight_runs :: proc(term: ^model.Terminal_State) -> []protocol.Highlight_Run {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting.odin#L166)
 
 Borrow current decoration independently of pending exact classification.
 
@@ -4924,7 +4924,7 @@ Borrow current decoration independently of pending exact classification.
 terminal_live_input_line_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L60)
 
 Return the number of displayed rows in the live editable input.
 
@@ -4942,7 +4942,7 @@ Returns:
 terminal_live_input_visual_line_text :: proc(term: ^viewterminalmodel.Terminal_State, text: string, row: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L89)
 
 Return one displayed editable row without its prompt prefix.
 
@@ -4954,7 +4954,7 @@ Return one displayed editable row without its prompt prefix.
 terminal_live_input_visual_row_bounds :: proc(term: ^viewterminalmodel.Terminal_State, text: string, row: int) -> termhist.Termhist_Visual_Row_Bounds {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L81)
 
 Resolve one displayed draft row, including explicit newlines and soft wraps.
 
@@ -4966,7 +4966,7 @@ Resolve one displayed draft row, including explicit newlines and soft wraps.
 terminal_live_input_wrap_columns :: proc(term: ^viewterminalmodel.Terminal_State, text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L71)
 
 Return the effective text-cell width available after the Terminal prompt prefix.
 
@@ -4978,7 +4978,7 @@ Return the effective text-cell width available after the Terminal prompt prefix.
 terminal_log_clipboard_teardown :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L59)
 
 Report content-free clipboard action outcomes before retained storage is released.
 
@@ -4990,7 +4990,7 @@ Report content-free clipboard action outcomes before retained storage is release
 terminal_log_shell_index_teardown :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L418)
 
 Report bounded command-index occupancy, malformed lifecycle, and eviction outcomes.
 
@@ -5002,7 +5002,7 @@ Report bounded command-index occupancy, malformed lifecycle, and eviction outcom
 terminal_log_teardown :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L482)
 
 Report bounded terminal parser and grid counters before storage is released.
 
@@ -5014,7 +5014,7 @@ Report bounded terminal parser and grid counters before storage is released.
 terminal_log_teardown_clean :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L462)
 
 Emit compact debug-level terminal teardown diagnostics without rejections.
 
@@ -5026,7 +5026,7 @@ Emit compact debug-level terminal teardown diagnostics without rejections.
 terminal_log_teardown_rejections :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L427)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L427)
 
 Emit warning-level terminal teardown diagnostics with rejection detail.
 
@@ -5038,7 +5038,7 @@ Emit warning-level terminal teardown diagnostics with rejection detail.
 terminal_map_shape_cell_columns :: proc(cells: []termgrid.Cell, workspace: ^Terminal_Shaped_Run_Workspace) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1945)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2003)
 
 Build source-cell to terminal-column boundaries for one shaped run.
 
@@ -5050,7 +5050,7 @@ Build source-cell to terminal-column boundaries for one shaped run.
 terminal_map_shape_clusters :: proc(resolver: font.Font_Resolver, workspace: ^Terminal_Shaped_Run_Workspace, cell_count, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1928)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1986)
 
 Resolve every shaped byte cluster to an authoritative source-cell column.
 
@@ -5072,7 +5072,7 @@ Returns:
 terminal_mouse_reporting_owns_pointer :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1144)
 
 Resolve negotiated child pointer ownership, including the local Shift override.
 
@@ -5084,7 +5084,7 @@ Resolve negotiated child pointer ownership, including the local Shift override.
 terminal_observed_cwd_uri :: proc(term: ^viewterminalmodel.Terminal_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L555)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L555)
 
 Borrow the last validated local working-directory URI observed through OSC 7.
 
@@ -5096,7 +5096,7 @@ Borrow the last validated local working-directory URI observed through OSC 7.
 terminal_output_cursor_cells :: proc(term: ^viewterminalmodel.Terminal_State, cursor: termgrid.Cursor) -> (: []termgrid.Cell, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L106)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L106)
 
 Resolve the active or synchronized grid row containing an output cursor.
 
@@ -5108,7 +5108,7 @@ Resolve the active or synchronized grid row containing an output cursor.
 terminal_output_cursor_presentation :: proc(term: ^viewterminalmodel.Terminal_State, terminal_focused: bool = true) -> Terminal_Output_Cursor_Presentation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L128)
 
 Resolve the active grid cursor into combined scrollback/output coordinates.
 
@@ -5128,7 +5128,7 @@ Returns:
 terminal_output_destroy :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L491)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L491)
 
 Release display models and transfer services in dependency order.
 
@@ -5140,7 +5140,7 @@ Release display models and transfer services in dependency order.
 terminal_output_destroy_attachment_services :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L332)
 
 Release graphics framing before the attachment store that owns its transfers.
 
@@ -5152,7 +5152,7 @@ Release graphics framing before the attachment store that owns its transfers.
 terminal_output_hit_position :: proc(cells: []termgrid.Cell, column_width: f32, padded_bounds: geometry.Rectangle, mouse: geometry.Vector2, line: int) -> viewterminalmodel.Terminal_View_Position {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L110)
 
 Map a screen-space mouse position to a terminal line and byte offset.
 
@@ -5178,7 +5178,7 @@ Returns:
 terminal_output_hyperlink_at :: proc(term: ^viewterminalmodel.Terminal_State, line, column: int) -> termmodel.Hyperlink_Handle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L13)
 
 Return the hyperlink leader at one visible output row and zero-based column.
 
@@ -5190,7 +5190,7 @@ Return the hyperlink leader at one visible output row and zero-based column.
 terminal_output_init :: proc(term: ^viewterminalmodel.Terminal_State, retained_allocator, resizable_allocator: mem.Allocator, ambiguous_width: termgrid.Ambiguous_Width_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L351)
 
 Transactionally initialize the bounded terminal display model.
 
@@ -5214,7 +5214,7 @@ Side effects:
 terminal_output_init_attachment_services :: proc(term: ^viewterminalmodel.Terminal_State, retained_allocator, resizable_allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L313)
 
 Initialize attachment storage and graphics framing as one ordered service.
 
@@ -5226,7 +5226,7 @@ Initialize attachment storage and graphics framing as one ordered service.
 terminal_output_init_interpreter :: proc(term: ^viewterminalmodel.Terminal_State, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L232)
 
 Initialize checkpoint and interpreter state after all display grids exist.
 
@@ -5249,7 +5249,7 @@ Side effects:
 terminal_output_init_primary :: proc(term: ^viewterminalmodel.Terminal_State, retained_allocator, resizable_allocator: mem.Allocator, ambiguous_width: termgrid.Ambiguous_Width_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L279)
 
 Initialize and publish primary scrollback and grid transactionally.
 
@@ -5261,7 +5261,7 @@ Initialize and publish primary scrollback and grid transactionally.
 terminal_output_logical_row :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> (: i64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L47)
 
 Return the stable logical-row identity for one presented output line.
 
@@ -5273,7 +5273,7 @@ Return the stable logical-row identity for one presented output line.
 terminal_output_rollback_grids :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L273)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L273)
 
 Release both display grids and scrollback after interpreter initialization fails.
 
@@ -5285,7 +5285,7 @@ Release both display grids and scrollback after interpreter initialization fails
 terminal_output_rollback_primary :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L267)
 
 Release primary display resources after output initialization fails.
 
@@ -5297,7 +5297,7 @@ Release primary display resources after output initialization fails.
 terminal_output_row :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> (: []termgrid.Cell, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L18)
 
 Return one oldest-first output row from bounded scrollback or the live grid.
 
@@ -5309,7 +5309,7 @@ Return one oldest-first output row from bounded scrollback or the live grid.
 terminal_output_row_byte_offset :: proc(cells: []termgrid.Cell, column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L270)
 
 Map one visual output-row column boundary to its composed UTF-8 byte offset.
 
@@ -5324,7 +5324,7 @@ real text remain virtual offsets after the composed row text.
 terminal_output_row_column_offset :: proc(cells: []termgrid.Cell, byte_offset: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L121)
 
 Convert a composed UTF-8 byte boundary into its physical cell column.
 
@@ -5336,7 +5336,7 @@ Convert a composed UTF-8 byte boundary into its physical cell column.
 terminal_output_row_occupied :: proc(cells: []termgrid.Cell) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L174)
 
 Return whether one row contains a visible leader or continuation cell.
 
@@ -5348,7 +5348,7 @@ Return whether one row contains a visible leader or continuation cell.
 terminal_output_row_shaping_allowed :: proc(term: ^model.Terminal_State, index: int, selection: Terminal_Selection_Bounds) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L426)
 
 Selected output rows retain per-cell glyph ownership so overlays cannot split ligatures.
 
@@ -5360,7 +5360,7 @@ Selected output rows retain per-cell glyph ownership so overlays cannot split li
 terminal_output_row_shell_markers :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> (: termmodel.Shell_Row_Markers, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L204)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L221)
 
 Return shell markers for one presented scrollback or live-grid row.
 
@@ -5372,7 +5372,7 @@ Return shell markers for one presented scrollback or live-grid row.
 terminal_output_row_text :: proc(cells: []termgrid.Cell) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L249)
 
 Concatenate one exact-cell row for selection, clipboard, and tests.
 
@@ -5384,7 +5384,7 @@ Concatenate one exact-cell row for selection, clipboard, and tests.
 terminal_output_row_wrapped :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L126)
 
 Return whether one presented physical row soft-wraps into its successor.
 
@@ -5396,7 +5396,7 @@ Return whether one presented physical row soft-wraps into its successor.
 terminal_output_semantic_row :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> Terminal_Output_Semantic_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L77)
 
 Return semantic line identity and starting grapheme ordinal for one output row.
 
@@ -5408,7 +5408,7 @@ Return semantic line identity and starting grapheme ordinal for one output row.
 terminal_packed_color :: proc(packed: u32) -> Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2249)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2310)
 
 Unpack big-endian RGBA8888 channels into a portable color.
 
@@ -5426,7 +5426,7 @@ Returns:
 terminal_padded_bounds :: proc(bounds: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L739)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L765)
 
 Return wheel input reserved for local scrolling under current mouse modes.
 
@@ -5453,7 +5453,7 @@ Returns:
 terminal_palette_rgba :: proc(color: Terminal_Color) -> u32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/palette.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/palette.odin#L50)
 
 Resolve one of the 16 standard TTY colors to a packed opaque RGBA color.
 
@@ -5471,7 +5471,7 @@ Returns:
 terminal_position_x :: proc(font: font.Font_Face, line_text: string, offset: int, text_size_percent := 100) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2553)
 
 Resolve the pixel x-offset for a byte offset that may exceed a line's
 real text, extrapolating into virtual blank columns past its end.
@@ -5493,7 +5493,7 @@ Returns:
 terminal_prepare_display_resize :: proc(term: ^viewterminalmodel.Terminal_State, dimensions: protocol.Terminal_Dimensions, allocator: mem.Allocator) -> (: Prepared_Terminal_Resize, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L293)
 
 Allocate both replacement grids and checkpoint before any visible mutation.
 
@@ -5517,7 +5517,7 @@ Side effects:
 terminal_prepare_resize_grids :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize, dimensions: protocol.Terminal_Dimensions, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L246)
 
 Prepare semantic primary and coordinate-preserving alternate grid replacements.
 
@@ -5529,7 +5529,7 @@ Prepare semantic primary and coordinate-preserving alternate grid replacements.
 terminal_prepare_resize_placements :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L196)
 
 Prepare a relocated live placement checkpoint without mutating the store.
 
@@ -5541,7 +5541,7 @@ Prepare a relocated live placement checkpoint without mutating the store.
 terminal_prepare_resize_view_state :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L214)
 
 Prepare primary selection and viewport anchors in replacement coordinates.
 
@@ -5553,7 +5553,7 @@ Prepare primary selection and viewport anchors in replacement coordinates.
 terminal_prepare_shaped_raster :: proc(request: Terminal_Shaped_Run_Draw, workspace: ^Terminal_Shaped_Run_Workspace, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2032)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2090)
 
 Prepare the scaled atlas request and verify every shaped glyph is resident.
 
@@ -5565,7 +5565,7 @@ Prepare the scaled atlas request and verify every shaped glyph is resident.
 terminal_prepare_shaped_run :: proc(request: Terminal_Shaped_Run_Draw, workspace: ^Terminal_Shaped_Run_Workspace) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2000)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2058)
 
 Prepare and validate one eligible run without issuing partial draw commands.
 
@@ -5588,7 +5588,7 @@ Side effects:
 terminal_primary_prompt_prefix :: proc(term: ^viewterminalmodel.Terminal_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L780)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L780)
 
 Return the mode-specific primary prefix for the first editable row.
 
@@ -5609,7 +5609,7 @@ Returns:
 terminal_prompt_byte_excluded :: proc(offset: int, exclusions: Terminal_Prompt_Shape_Exclusions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1456)
 
 Report whether one prompt byte is excluded from its surrounding shaped run.
 
@@ -5629,7 +5629,7 @@ Returns:
 terminal_prompt_cell_append :: proc(cells: []termgrid.Cell, count: ^int, codepoint: rune, encoded: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2095)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2153)
 
 Append one decoded scalar to bounded prompt cells using terminal cluster policy.
 
@@ -5641,7 +5641,7 @@ Append one decoded scalar to bounded prompt cells using terminal cluster policy.
 terminal_prompt_cells :: proc(text: string, cells: []termgrid.Cell) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2190)
 
 Build bounded semantic cells for one UTF-8 prompt span.
 
@@ -5653,7 +5653,7 @@ Build bounded semantic cells for one UTF-8 prompt span.
 terminal_prompt_draw_color :: proc(mode: protocol.Evaluation_Mode, theme: Terminal_Draw_Theme = {}) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L1078)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L1078)
 
 Map the active prompt mode to its live prompt draw color.
 
@@ -5671,7 +5671,7 @@ Returns:
 terminal_prompt_line :: proc(text: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L33)
 
 Compose the committed scrollback line shown for one accepted input.
 
@@ -5689,7 +5689,7 @@ Returns:
 terminal_prompt_line_exclusions :: proc(request: Terminal_Multiline_Prompt_Row_Draw, bounds: termhist.Termhist_Visual_Row_Bounds, line_text: string) -> Terminal_Prompt_Shape_Exclusions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1188)
 
 Resolve cursor and selection exclusions relative to one displayed prompt row.
 
@@ -5701,7 +5701,7 @@ Resolve cursor and selection exclusions relative to one displayed prompt row.
 terminal_prompt_palette_color :: proc(mode: protocol.Evaluation_Mode) -> Terminal_Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L1056)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L1056)
 
 Map the active prompt mode to its bold prompt run color.
 
@@ -5719,7 +5719,7 @@ Returns:
 terminal_prompt_preedit_position :: proc(term: ^viewterminalmodel.Terminal_State, layout: Terminal_Draw_Layout, position: geometry.Vector2) -> (: string, : geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1044)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1082)
 
 terminal_prompt_preedit_position resolves the transient text's prompt coordinates.
 
@@ -5731,7 +5731,7 @@ terminal_prompt_preedit_position resolves the transient text's prompt coordinate
 terminal_prompt_prefix :: proc(term: ^viewterminalmodel.Terminal_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L754)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L754)
 
 Return the primary, continuation, help, or pkg prefix for the live input line.
 
@@ -5749,7 +5749,7 @@ Returns:
 terminal_prompt_selection :: proc(term: ^viewterminalmodel.Terminal_State, selection: Terminal_Selection_Bounds, line_count, prompt_length: int) -> Terminal_Line_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L890)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L926)
 
 Resolve the active selection span for one single-line prompt.
 
@@ -5770,7 +5770,7 @@ Returns:
 terminal_prompt_shape_exclusions :: proc(current_text, prompt_prefix: string, cursor_position: int, selection: Terminal_Line_Selection) -> Terminal_Prompt_Shape_Exclusions {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L913)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L949)
 
 Convert prompt overlay byte ranges into current-text-local shaping exclusions.
 
@@ -5791,7 +5791,7 @@ Returns:
 terminal_prompt_visible :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L743)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L743)
 
 Return whether the terminal should expose its live input prompt.
 
@@ -5809,7 +5809,7 @@ Returns:
 terminal_publish_clipboard_actions :: proc(term: ^viewterminalmodel.Terminal_State, producer: termmodel.Terminal_Producer, sink: Terminal_Clipboard_Write_Sink) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L26)
 
 Publish queued clipboard actions belonging to the current output producer.
 
@@ -5833,7 +5833,7 @@ Side effects:
 terminal_publish_display_resize :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize, dimensions, old_dimensions: protocol.Terminal_Dimensions, alternate_active: bool) -> Terminal_Superseded_Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L437)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L446)
 
 Publish prepared grids and reconcile interpreter geometry after resize.
 
@@ -5845,7 +5845,7 @@ Publish prepared grids and reconcile interpreter geometry after resize.
 terminal_publish_query_geometry :: proc(term: ^viewterminalmodel.Terminal_State, dimensions: protocol.Terminal_Dimensions, column_width, line_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L102)
 
 Publish display-committed cell and text-area pixels for terminal query snapshots.
 
@@ -5866,7 +5866,7 @@ Side effects:
 terminal_publish_resize_checkpoints :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L408)
 
 Publish resized ordinary and synchronized checkpoint storage.
 
@@ -5878,7 +5878,7 @@ Publish resized ordinary and synchronized checkpoint storage.
 terminal_publish_resize_resources :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize, alternate_active: bool) -> Terminal_Superseded_Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L377)
 
 Publish prepared grid and history storage and return superseded grid owners.
 
@@ -5890,7 +5890,7 @@ Publish prepared grid and history storage and return superseded grid owners.
 terminal_publish_resize_view_state :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^Prepared_Terminal_Resize, dimensions: protocol.Terminal_Dimensions, alternate_active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L420)
 
 Publish relocated selection and viewport state after replacement content exists.
 
@@ -5902,7 +5902,7 @@ Publish relocated selection and viewport state after replacement content exists.
 terminal_publish_retained_display :: proc(term: ^viewterminalmodel.Terminal_State, title: ^termemulator.Terminal_Title_State, checkpoint: ^termgrid.Display_Checkpoint, synchronized: ^termemulator.Synchronized_Output_State, attachments: ^termattachment.Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L62)
 
 Publish retained display handles after all arena allocations succeed.
 
@@ -5914,7 +5914,7 @@ Publish retained display handles after all arena allocations succeed.
 terminal_publish_retained_text :: proc(term: ^viewterminalmodel.Terminal_State, eval, completion, preview: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L38)
 
 Publish retained editable-text buffers after all arena allocations succeed.
 
@@ -5926,7 +5926,7 @@ Publish retained editable-text buffers after all arena allocations succeed.
 terminal_raster_allocation :: proc(placement_geometry: termattachment.Placement_Geometry, source: termattachment.Pixel_Rectangle, column_width, line_height: f32) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L455)
 
 Resolve one placement's positive pixel allocation from pixel, cell, or source size.
 
@@ -5938,7 +5938,7 @@ Resolve one placement's positive pixel allocation from pixel, cell, or source si
 terminal_raster_apply_sizing :: proc(sizing: termattachment.Sizing_Mode, source: ^termattachment.Pixel_Rectangle, destination: ^termattachment.Render_Rectangle, allocation: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L477)
 
 Apply fit, centered, or fill sizing to mutable raster source and destination.
 
@@ -5950,7 +5950,7 @@ Apply fit, centered, or fill sizing to mutable raster source and destination.
 terminal_raster_content_height :: proc(term: ^viewterminalmodel.Terminal_State, column_width, line_height: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L595)
 
 Return the lowest drawable raster edge in terminal content coordinates.
 
@@ -5962,7 +5962,7 @@ Return the lowest drawable raster edge in terminal content coordinates.
 terminal_raster_geometry :: proc(placement: termattachment.Placement_Metadata, metrics: termattachment.Intrinsic_Metrics, anchor: geometry.Vector2, column_width, line_height: f32) -> Terminal_Raster_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L487)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L509)
 
 Resolve source crop and destination extent for one placement allocation.
 
@@ -5977,7 +5977,7 @@ Returns:
 terminal_raster_in_layer :: proc(z_index: i32, layer: Terminal_Raster_Layer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L515)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L537)
 
 Report whether a placement belongs to one terminal raster layer.
 
@@ -5989,7 +5989,7 @@ Report whether a placement belongs to one terminal raster layer.
 terminal_raster_line :: proc(term: ^viewterminalmodel.Terminal_State, logical_row: i64) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L418)
 
 Find the combined presented line for one stable logical-row identity.
 
@@ -6004,7 +6004,7 @@ Returns:
 terminal_raster_source :: proc(geometry: termattachment.Placement_Geometry, metrics: termattachment.Intrinsic_Metrics) -> (: termattachment.Pixel_Rectangle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L414)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L436)
 
 Resolve and validate one placement's source rectangle against intrinsic metrics.
 
@@ -6016,7 +6016,7 @@ Resolve and validate one placement's source rectangle against intrinsic metrics.
 terminal_reconcile_selection_after_resize :: proc(term: ^viewterminalmodel.Terminal_State, dimensions: protocol.Terminal_Dimensions) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L355)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L361)
 
 Clear a mouse selection when either endpoint falls outside resized geometry.
 
@@ -6035,7 +6035,7 @@ Side effects:
 terminal_record_shape_fallback :: proc(resolver: font.Font_Resolver, reason: font.Shape_Fallback_Reason) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1909)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1967)
 
 Record one bounded shaped-run fallback through an available resolver callback.
 
@@ -6054,7 +6054,7 @@ Side effects:
 terminal_reflow_placement :: proc(user_data: rawptr, geometry: termattachment.Placement_Geometry) -> (: termattachment.Placement_Geometry, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L161)
 
 Relocate or evict one captured primary raster placement through reflow maps.
 
@@ -6066,7 +6066,7 @@ Relocate or evict one captured primary raster placement through reflow maps.
 terminal_reflow_view_position :: proc(term: ^viewterminalmodel.Terminal_State, prepared: ^termgrid.Prepared_Primary_Reflow, position: viewterminalmodel.Terminal_View_Position) -> (: viewterminalmodel.Terminal_View_Position, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L133)
 
 Relocate one primary view endpoint through an unpublished semantic reflow.
 
@@ -6078,7 +6078,7 @@ Relocate one primary view endpoint through an unpublished semantic reflow.
 terminal_reject_completion :: proc(term: ^viewterminalmodel.Terminal_State, reason: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L562)
 
 Retire a rejected transaction visibly without changing the editable draft.
 
@@ -6090,7 +6090,7 @@ Retire a rejected transaction visibly without changing the editable draft.
 terminal_report_edit_failure :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L709)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L709)
 
 Surface rejected allocation-backed edits once at their display-owned boundary.
 
@@ -6102,7 +6102,7 @@ Surface rejected allocation-backed edits once at their display-owned boundary.
 terminal_request_completion :: proc(term: ^viewterminalmodel.Terminal_State, show_candidates := true) -> Terminal_Completion_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L415)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L415)
 
 Snapshot the live input for a Julia completion request.
 
@@ -6125,7 +6125,7 @@ Side effects:
 terminal_resize_display_grids :: proc(term: ^viewterminalmodel.Terminal_State, dimensions: protocol.Terminal_Dimensions, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L476)
 
 Replace both display grids and fixed-shape checkpoint as one transaction.
 
@@ -6150,7 +6150,7 @@ Side effects:
 terminal_resize_selection_position_valid :: proc(term: ^viewterminalmodel.Terminal_State, position: viewterminalmodel.Terminal_View_Position, dimensions: protocol.Terminal_Dimensions) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L332)
 
 Return whether one stored selection endpoint remains representable after resize.
 
@@ -6170,7 +6170,7 @@ Returns:
 terminal_resolve_foreground :: proc(palette: ^termpalette.Terminal_Palette_State, color: termmodel.Terminal_Color_Reference, default_foreground: Color) -> Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2259)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2320)
 
 Resolve a cell foreground while preserving explicit ANSI palette references.
 
@@ -6182,7 +6182,7 @@ Resolve a cell foreground while preserving explicit ANSI palette references.
 terminal_resolve_mouse_frame :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, bounds: geometry.Rectangle) -> input.Input_Frame {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L807)
 
 Resolve screen space into one-based coordinates of the live visible grid.
 
@@ -6203,7 +6203,7 @@ Returns:
 terminal_restore_continuation_draft :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L688)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L688)
 
 Restore the submitted editing position before committing one continuation suffix.
 
@@ -6215,7 +6215,7 @@ Restore the submitted editing position before committing one continuation suffix
 terminal_restore_output_checkpoint :: proc(term: ^viewterminalmodel.Terminal_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L631)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L631)
 
 Restore the synchronized pre-submission output checkpoint when available.
 
@@ -6227,7 +6227,7 @@ Restore the synchronized pre-submission output checkpoint when available.
 terminal_rollback_init :: proc(term: ^viewterminalmodel.Terminal_State, history: ^termhist.Termhist_State, allocator: mem.Allocator) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L144)
 
 Release terminal semantic owners after initialization fails.
 
@@ -6239,7 +6239,7 @@ Release terminal semantic owners after initialization fails.
 terminal_schedule_completion :: proc(term: ^viewterminalmodel.Terminal_State, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L373)
 
 Schedule a completion request after the editor has been idle briefly.
 
@@ -6258,7 +6258,7 @@ Side effects:
 terminal_select_command_range :: proc(term: ^viewterminalmodel.Terminal_State, kind: Terminal_Command_Range) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L546)
 
 Select one indexed command or output range nearest the current scroll position.
 
@@ -6270,7 +6270,7 @@ Select one indexed command or output range nearest the current scroll position.
 terminal_selection_ordered :: proc(anchor, head: viewterminalmodel.Terminal_View_Position) -> (: viewterminalmodel.Terminal_View_Position, : viewterminalmodel.Terminal_View_Position) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/selection.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/selection.odin#L36)
 
 Normalize a view-selection anchor/head pair into ordered start/end positions.
 
@@ -6289,7 +6289,7 @@ Returns:
 terminal_selection_span_for_line :: proc(start, end: viewterminalmodel.Terminal_View_Position, line, line_len: int) -> Terminal_Line_Selection {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/text.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/text.odin#L232)
 
 Compute a line's selected byte sub-range, if the line falls within the
 selection's ordered span.
@@ -6319,7 +6319,7 @@ Returns:
 terminal_semantic_grapheme_column :: proc(cells: []termgrid.Cell, offset: u32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L91)
 
 Map a row-relative grapheme boundary to its physical column, skipping continuation cells.
 
@@ -6331,7 +6331,7 @@ Map a row-relative grapheme boundary to its physical column, skipping continuati
 terminal_semantic_view_position :: proc(term: ^viewterminalmodel.Terminal_State, position: termmodel.Terminal_Semantic_Position) -> (: viewterminalmodel.Terminal_View_Position, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L108)
 
 Resolve one semantic command position into the current byte-based view model.
 
@@ -6343,7 +6343,7 @@ Resolve one semantic command position into the current byte-based view model.
 terminal_set_completion_preview :: proc(term: ^viewterminalmodel.Terminal_State, preview: Terminal_Completion_Preview) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L457)
 
 Retain a completion preview only when its input snapshot still matches.
 
@@ -6367,7 +6367,7 @@ Side effects:
 terminal_shape_chunk_end :: proc(start, run_end: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1768)
 
 Bound one shapeable run segment to the fixed stack workspace capacity.
 
@@ -6386,7 +6386,7 @@ Returns:
 terminal_shape_cluster_column :: proc(cluster: u32, cell_offsets: []int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1814)
 
 Resolve a HarfBuzz byte cluster to its authoritative source-cell column.
 
@@ -6405,7 +6405,7 @@ Returns:
 terminal_shape_run_end :: proc(cells: []termgrid.Cell, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1750)
 
 Find the exclusive end of one contiguous same-style shapeable run.
 
@@ -6424,7 +6424,7 @@ Returns:
 terminal_shape_run_text :: proc(cells: []termgrid.Cell, storage: []u8, cell_offsets: []int) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1785)
 
 Flatten one semantic-cell run and retain each cell's starting UTF-8 byte offset.
 
@@ -6448,7 +6448,7 @@ Side effects:
 terminal_shape_validated_glyphs :: proc(request: Terminal_Shaped_Run_Draw, workspace: ^Terminal_Shaped_Run_Workspace, text: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1972)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2030)
 
 Shape flattened terminal text and validate its horizontal glyph output.
 
@@ -6460,7 +6460,7 @@ Shape flattened terminal text and validate its horizontal glyph output.
 terminal_shaped_glyph_destination :: proc(encoder: ^native.Draw_Encoder, resolved: font.Resolved_Glyph, glyph: font.Shaped_Glyph, cell_position: geometry.Vector2) -> (: geometry.Rectangle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1847)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1905)
 
 Convert glyph bearings and shaped offsets to a snapped terminal position.
 
@@ -6472,7 +6472,7 @@ Convert glyph bearings and shaped offsets to a snapped terminal position.
 terminal_shaped_glyph_quad :: proc(encoder: ^native.Draw_Encoder, resolved: font.Resolved_Glyph, glyph: font.Shaped_Glyph, cell_position: geometry.Vector2) -> Terminal_Shaped_Glyph_Quad {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1883)
 
 Prepare atlas and destination geometry for one terminal shaped glyph.
 
@@ -6484,7 +6484,7 @@ Prepare atlas and destination geometry for one terminal shaped glyph.
 terminal_shaped_glyph_uv :: proc(resolved: font.Resolved_Glyph) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1883)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1941)
 
 Normalize the glyph source rectangle against its owning atlas dimensions.
 
@@ -6496,7 +6496,7 @@ Normalize the glyph source rectangle against its owning atlas dimensions.
 terminal_shaped_glyphs_resident :: proc(request: Terminal_Shaped_Run_Draw, workspace: ^Terminal_Shaped_Run_Workspace, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1956)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2014)
 
 Resolve every shaped glyph before permitting any draw command.
 
@@ -6508,7 +6508,7 @@ Resolve every shaped glyph before permitting any draw command.
 terminal_shaped_run_is_valid :: proc(glyphs: []font.Shaped_Glyph, cell_count, glyph_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1837)
 
 Validate horizontal monospace output against the semantic source-cell span.
 
@@ -6527,7 +6527,7 @@ Returns:
 terminal_shaped_source_has_ink :: proc(source: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1897)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1955)
 
 Return whether one shaped glyph atlas rectangle contains drawable ink.
 
@@ -6539,7 +6539,7 @@ Return whether one shaped glyph atlas rectangle contains drawable ink.
 terminal_shell_block_at_line :: proc(term: ^viewterminalmodel.Terminal_State, line: int) -> (: termmodel.Command_Block, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L141)
 
 Return the indexed block covering one logical row, or the nearest preceding block.
 
@@ -6551,7 +6551,7 @@ Return the indexed block covering one logical row, or the nearest preceding bloc
 terminal_store_hyperlink_press :: proc(term: ^viewterminalmodel.Terminal_State, hit: Terminal_Link_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L193)
 
 Retain the compact identity of one explicit or detected press target.
 
@@ -6563,7 +6563,7 @@ Retain the compact identity of one explicit or detected press target.
 terminal_submit :: proc(term: ^viewterminalmodel.Terminal_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L960)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L960)
 
 Commit the live input line to scrollback and return its text for the
 caller to send for evaluation.
@@ -6588,7 +6588,7 @@ Side effects:
 terminal_syntax_background :: proc(encoder: ^native.Draw_Encoder, style: Terminal_Syntax_Style, position: geometry.Vector2, width: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L118)
 
 Paint source backgrounds before glyphs, below completion, selection, and cursor overlays.
 
@@ -6600,7 +6600,7 @@ Paint source backgrounds before glyphs, below completion, selection, and cursor 
 terminal_syntax_cell_style :: proc(style: Terminal_Syntax_Style) -> termgrid.Cell_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L361)
 
 Lower appearance to existing cell fonts/colors, leaving decorations separate.
 
@@ -6612,7 +6612,7 @@ Lower appearance to existing cell fonts/colors, leaving decorations separate.
 terminal_syntax_color :: proc(kind: protocol.Highlight_Color_Kind, value: u32, fallback: Color, palette: ^termpalette.Terminal_Palette_State) -> Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L23)
 
 Resolve the current native palette without converting Julia faces through ANSI.
 
@@ -6624,7 +6624,7 @@ Resolve the current native palette without converting Julia faces through ANSI.
 terminal_syntax_decorations :: proc(encoder: ^native.Draw_Encoder, style: Terminal_Syntax_Style, position: geometry.Vector2, width: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L173)
 
 Draw supported source decorations independently of glyph page residency.
 
@@ -6636,7 +6636,7 @@ Draw supported source decorations independently of glyph page residency.
 terminal_syntax_grapheme_length :: proc(text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L231)
 
 Return the byte length of one complete terminal grapheme, matching prompt/grid clustering.
 
@@ -6648,7 +6648,7 @@ Return the byte length of one complete terminal grapheme, matching prompt/grid c
 terminal_syntax_history_anchor :: proc(term: ^model.Terminal_State, index: int) -> ^model.Terminal_Highlight_History {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L268)
 
 Borrow the anchor for one semantic row, excluding transient alternate-screen output.
 
@@ -6660,7 +6660,7 @@ Borrow the anchor for one semantic row, excluding transient alternate-screen out
 terminal_syntax_history_cell_matches :: proc(cell: ^termgrid.Cell, prefix, text: string, offset: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L327)
 
 Accept only intact command cells or unused trailing columns, never overwritten source.
 
@@ -6672,7 +6672,7 @@ Accept only intact command cells or unused trailing columns, never overwritten s
 terminal_syntax_history_cells :: proc(term: ^model.Terminal_State, index: int, cells: []termgrid.Cell, styles: []Terminal_Syntax_Style, theme: Terminal_Draw_Theme) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L288)
 
 Verify exact visible graphemes before applying styles; VT rewrites remain authoritative.
 
@@ -6684,7 +6684,7 @@ Verify exact visible graphemes before applying styles; VT rewrites remain author
 terminal_syntax_history_decorations :: proc(draw: Terminal_Shaped_Output_Context, styles: []Terminal_Syntax_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L404)
 
 Merge equal neighboring decorations to keep patterns continuous across cell boundaries.
 
@@ -6696,7 +6696,7 @@ Merge equal neighboring decorations to keep patterns continuous across cell boun
 terminal_syntax_history_offset :: proc(text: string, ordinal: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L251)
 
 Map a submitted hard line's grapheme ordinal to a byte offset including its prefix.
 
@@ -6708,7 +6708,7 @@ Map a submitted hard line's grapheme ordinal to a byte offset including its pref
 terminal_syntax_prepare_history_row :: proc(term: ^model.Terminal_State, index: int, draw: Terminal_Shaped_Output_Context, cells: []termgrid.Cell, styles: []Terminal_Syntax_Style) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L340)
 
 Prepare a copied row; original grid cells retain VT styles and submission provenance.
 
@@ -6720,7 +6720,7 @@ Prepare a copied row; original grid cells retain VT styles and submission proven
 terminal_syntax_run_at :: proc(runs: []protocol.Highlight_Run, offset: int) -> protocol.Highlight_Run {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L77)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L77)
 
 Locate source-relative style without allocating or retaining frame-local slices.
 
@@ -6732,7 +6732,7 @@ Locate source-relative style without allocating or retaining frame-local slices.
 terminal_syntax_segment_end :: proc(request: Terminal_Prompt_Text_Draw, start: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L95)
 
 Extend one UTF-8 fragment only across equal appearance and equal overlay ownership.
 
@@ -6744,7 +6744,7 @@ Extend one UTF-8 fragment only across equal appearance and equal overlay ownersh
 terminal_syntax_style :: proc(run: protocol.Highlight_Run, palette: ^termpalette.Terminal_Palette_State, theme: Terminal_Draw_Theme) -> Terminal_Syntax_Style {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L42)
 
 Map only supported faces, keeping default background transparent unless inverse needs it.
 
@@ -6756,7 +6756,7 @@ Map only supported faces, keeping default background transparent unless inverse 
 terminal_syntax_underline :: proc(encoder: ^native.Draw_Encoder, style: Terminal_Syntax_Style, position: geometry.Vector2, width: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L135)
 
 Draw a bounded underline pattern in screen pixels; curly is a repeating zigzag.
 
@@ -6768,7 +6768,7 @@ Draw a bounded underline pattern in screen pixels; curly is a repeating zigzag.
 terminal_take_scheduled_completion :: proc(term: ^viewterminalmodel.Terminal_State, now: f64) -> Terminal_Completion_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L394)
 
 Emit a delayed completion request once its debounce deadline has passed.
 
@@ -6790,7 +6790,7 @@ Side effects:
 terminal_teardown_has_rejections :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L393)
 
 Report bounded terminal parser and grid counters before storage is released.
 
@@ -6809,7 +6809,7 @@ Side effects:
 terminal_text_column_count :: proc(text: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2482)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2568)
 
 Count terminal columns in one UTF-8 span without retaining grapheme storage.
 
@@ -6821,7 +6821,7 @@ Count terminal columns in one UTF-8 span without retaining grapheme storage.
 terminal_text_column_width :: proc(font: font.Font_Face, text: string, text_size_percent := 100) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L2501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L2587)
 
 Measure one UTF-8 prefix using terminal Unicode column widths.
 
@@ -6833,7 +6833,7 @@ Measure one UTF-8 prefix using terminal Unicode column widths.
 terminal_text_has_visible_bytes :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1380)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1428)
 
 Return whether terminal text contains a byte with visible ink potential.
 
@@ -6845,7 +6845,7 @@ Return whether terminal text contains a byte with visible ink potential.
 terminal_text_is_ascii :: proc(text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/render.odin#L1390)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/render.odin#L1438)
 
 Report whether one text span contains only ASCII bytes.
 
@@ -6857,7 +6857,7 @@ Report whether one text span contains only ASCII bytes.
 terminal_text_scale_factor :: proc(percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/terminal.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/terminal.odin#L120)
 
 terminal_text_scale_factor normalizes persisted and default Terminal text sizes.
 
@@ -6869,7 +6869,7 @@ terminal_text_scale_factor normalizes persisted and default Terminal text sizes.
 terminal_try_enter_mode :: proc(term: ^viewterminalmodel.Terminal_State, mode: protocol.Evaluation_Mode) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L224)
 
 Switch to a mode's prompt when its trigger character is typed at the
 start of a non-continuation line while still in the normal mode,
@@ -6893,7 +6893,7 @@ Side effects:
 terminal_try_exit_mode_on_empty_backspace :: proc(term: ^viewterminalmodel.Terminal_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L581)
 
 Exit the active help/pkg mode on an empty line instead of backspacing,
 returning true if a mode exit was applied.
@@ -6915,7 +6915,7 @@ Side effects:
 terminal_update :: proc(term: ^viewterminalmodel.Terminal_State, request: Terminal_Update_Request) -> Terminal_Frame_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/lifecycle.odin#L910)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/lifecycle.odin#L910)
 
 Consume keyboard and mouse input from the active frame and update the terminal.
 
@@ -6940,7 +6940,7 @@ Side effects:
 terminal_update_async_history_navigation :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L808)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L808)
 
 Keep browsing history once active; otherwise preserve multiline editor movement.
 
@@ -6952,7 +6952,7 @@ Keep browsing history once active; otherwise preserve multiline editor movement.
 terminal_update_buffer_navigation :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L791)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L791)
 
 Apply Ctrl+Home/End movement across the complete draft.
 
@@ -6964,7 +6964,7 @@ Apply Ctrl+Home/End movement across the complete draft.
 terminal_update_char_input_event :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L198)
 
 Apply one committed Unicode text event and consume eligible leading mode triggers.
 
@@ -6976,7 +6976,7 @@ Apply one committed Unicode text event and consume eligible leading mode trigger
 terminal_update_character_arrow_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L660)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L660)
 
 Apply unmodified Left and Right grapheme movement.
 
@@ -6988,7 +6988,7 @@ Apply unmodified Left and Right grapheme movement.
 terminal_update_clipboard_copy :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, focused: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L148)
 
 Copy the active view selection's plain text on Ctrl+Shift+C.
 
@@ -7007,7 +7007,7 @@ Side effects:
 terminal_update_command_search :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L496)
 
 Consume one input event while the local command-search editor owns keyboard input.
 
@@ -7019,7 +7019,7 @@ Consume one input event while the local command-search editor owns keyboard inpu
 terminal_update_composition_event :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L148)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L148)
 
 Apply native text lifecycle facts without routing them as application commands.
 
@@ -7031,7 +7031,7 @@ Apply native text lifecycle facts without routing them as application commands.
 terminal_update_deletion_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L632)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L632)
 
 Apply Backspace, Delete, and contentful Ctrl+D editing.
 
@@ -7043,7 +7043,7 @@ Apply Backspace, Delete, and contentful Ctrl+D editing.
 terminal_update_draft_mouse_selection :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, bounds: geometry.Rectangle) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1203)
 
 Route pointer selection inside the visible prompt to the editable draft.
 
@@ -7055,7 +7055,7 @@ Route pointer selection inside the visible prompt to the editable draft.
 terminal_update_editing_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L943)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L943)
 
 Apply editing and cursor-navigation keys for one input frame.
 
@@ -7078,7 +7078,7 @@ Side effects:
 terminal_update_editor_shortcuts :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, cursor_moved: bool) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L993)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L993)
 
 Handle cancel, clear, focus-traversal, and completion shortcuts.
 
@@ -7090,7 +7090,7 @@ Handle cancel, clear, focus-traversal, and completion shortcuts.
 terminal_update_emacs_movement_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L683)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L683)
 
 Apply Ctrl+B/F and Meta+B/F editor movement aliases.
 
@@ -7102,7 +7102,7 @@ Apply Ctrl+B/F and Meta+B/F editor movement aliases.
 terminal_update_geometry :: proc(term: ^viewterminalmodel.Terminal_State, font: font.Font_Face, bounds: geometry.Rectangle) -> Terminal_Geometry_Change {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/geometry.odin#L516)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/geometry.odin#L527)
 
 Accept a changed viewport-derived geometry and advance its generation once.
 
@@ -7126,7 +7126,7 @@ Side effects:
 terminal_update_history_explorer_key :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event, clipboard_text: string) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L133)
 
 Route explorer-owned keys before ordinary prompt editing can consume them.
 
@@ -7138,7 +7138,7 @@ Route explorer-owned keys before ordinary prompt editing can consume them.
 terminal_update_history_navigation :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L756)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L756)
 
 Apply absolute cursor keys for one input frame.
 
@@ -7160,7 +7160,7 @@ Side effects:
 terminal_update_horizontal_editing :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L603)
 
 Apply deletion and horizontal cursor keys for one input frame.
 
@@ -7182,7 +7182,7 @@ Side effects:
 terminal_update_hyperlink_click :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, bounds: geometry.Rectangle) -> Terminal_Hyperlink_Activation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/links.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/links.odin#L268)
 
 Track one press/release pair and request activation only on the same link.
 
@@ -7194,7 +7194,7 @@ Track one press/release pair and request activation only on the same link.
 terminal_update_keyboard :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, focused: bool = true) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L48)
 
 Consume keyboard input from the active frame and apply it to the live input line.
 
@@ -7216,7 +7216,7 @@ Side effects:
 terminal_update_keyboard_event :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event, clipboard_text: string) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L90)
 
 Apply one key, committed-text, or paste fact without reordering its draft mutation.
 
@@ -7228,7 +7228,7 @@ Apply one key, committed-text, or paste fact without reordering its draft mutati
 terminal_update_line_navigation :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L764)
 
 Apply Home/End and Ctrl+A/E logical-line movement.
 
@@ -7240,7 +7240,7 @@ Apply Home/End and Ctrl+A/E logical-line movement.
 terminal_update_mouse_selection :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, font: font.Font_Face, bounds: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1161)
 
 Track a left-mouse drag over the terminal view as a highlight selection.
 
@@ -7261,7 +7261,7 @@ Side effects:
 terminal_update_navigation_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> Terminal_Keyboard_Update {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L977)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L977)
 
 Consume editing, navigation, completion, and submission keys for one frame.
 
@@ -7284,7 +7284,7 @@ Side effects:
 terminal_update_shell_navigation :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> (event_index: int, handled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L634)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L634)
 
 Apply one reserved prompt, command-navigation, or semantic-selection chord.
 
@@ -7296,7 +7296,7 @@ Apply one reserved prompt, command-navigation, or semantic-selection chord.
 terminal_update_shell_navigation_event :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event, current_line: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/navigation.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/navigation.odin#L600)
 
 Apply one shell-navigation press and report whether it was reserved.
 
@@ -7308,7 +7308,7 @@ Apply one shell-navigation press and report whether it was reserved.
 terminal_update_submission_shortcuts :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame, cursor_moved: bool) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L1034)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L1034)
 
 Handle explicit newline and submit/EOF shortcuts.
 
@@ -7320,7 +7320,7 @@ Handle explicit newline and submit/EOF shortcuts.
 terminal_update_synchronized_output :: proc(term: ^viewterminalmodel.Terminal_State, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L19)
 
 Arm or expire the synchronized-output safety deadline on the display clock.
 
@@ -7332,7 +7332,7 @@ Arm or expire the synchronized-output safety deadline on the display clock.
 terminal_update_text_commit :: proc(term: ^viewterminalmodel.Terminal_State, text: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L178)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L178)
 
 terminal_update_text_commit preserves prompt triggers while inserting a whole commit.
 
@@ -7344,7 +7344,7 @@ terminal_update_text_commit preserves prompt triggers while inserting a whole co
 terminal_update_undo_key :: proc(term: ^viewterminalmodel.Terminal_State, event: input.Input_Event) -> (: Terminal_Keyboard_Update, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L238)
 
 Consume exact undo/redo chords without capturing AltGr or other modified text.
 
@@ -7356,7 +7356,7 @@ Consume exact undo/redo chords without capturing AltGr or other modified text.
 terminal_update_word_and_line_deletion_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L710)
 
 Apply whitespace-word and logical-line deletion shortcuts.
 
@@ -7368,7 +7368,7 @@ Apply whitespace-word and logical-line deletion shortcuts.
 terminal_update_word_arrow_keys :: proc(term: ^viewterminalmodel.Terminal_State, frame: input.Input_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/input.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/input.odin#L613)
 
 Apply Ctrl/Meta word movement on the horizontal arrow keys.
 
@@ -7380,7 +7380,7 @@ Apply Ctrl/Meta word movement on the horizontal arrow keys.
 terminal_view_selection_text :: proc(term: ^viewterminalmodel.Terminal_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/clipboard.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/clipboard.odin#L125)
 
 Extract the active view selection as plain text for clipboard publication.
 
@@ -7392,7 +7392,7 @@ Extract the active view selection as plain text for clipboard publication.
 terminal_visible_scrollback_count :: proc(term: ^viewterminalmodel.Terminal_State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L156)
 
 Hide primary history while the ephemeral alternate viewport is selected.
 
@@ -7406,7 +7406,7 @@ Hide primary history while the ephemeral alternate viewport is selected.
 Prepared_Terminal_Resize :: struct {primary: termgrid.Prepared_Primary_Reflow, alternate: termgrid.Prepared_Grid_Resize, placements: termattachment.Placement_Checkpoint, selection_anchor: viewterminalmodel.Terminal_View_Position, selection_head: viewterminalmodel.Terminal_View_Position, selection_retained: bool, scroll_offset_y: f32, checkpoint: termgrid.Display_Checkpoint, synchronized_checkpoint: termgrid.Display_Checkpoint}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L166)
 
 Complete two-grid and checkpoint replacement held until one owner-thread commit.
 
@@ -7418,7 +7418,7 @@ Complete two-grid and checkpoint replacement held until one owner-thread commit.
 Terminal_Cell_Metrics :: struct {column_width: f32, line_height: f32, horizontal_inset: f32, vertical_inset: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L152)
 
 Measured terminal cell pitch and total internal viewport insets.
 
@@ -7430,7 +7430,7 @@ Measured terminal cell pitch and total internal viewport insets.
 Terminal_Clipboard_Write_Sink :: struct {user_data: rawptr, write: Terminal_Clipboard_Write_Proc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L130)
 
 Optional display-thread clipboard write destination.
 
@@ -7442,7 +7442,7 @@ Optional display-thread clipboard write destination.
 Terminal_Command_Search_Accumulator :: struct {current: Terminal_Command_Search_Match, direction: int, block_index: int, absolute: Terminal_Command_Search_Match, relative: Terminal_Command_Search_Match}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L108)
 
 Mutable ordered candidate bounds shared while scanning one command search.
 
@@ -7454,7 +7454,7 @@ Mutable ordered candidate bounds shared while scanning one command search.
 Terminal_Command_Search_Match :: struct {block: termmodel.Command_Block, start: viewterminalmodel.Terminal_View_Position, end: viewterminalmodel.Terminal_View_Position, block_index: int, byte_offset: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L98)
 
 One candidate match ordered by command index then command-local byte offset.
 
@@ -7466,7 +7466,7 @@ One candidate match ordered by command index then command-local byte offset.
 Terminal_Command_Search_Workspace :: struct {text: [TERMINAL_COMMAND_SEARCH_TEXT_BYTE_CAPACITY]u8, boundaries: [TERMINAL_COMMAND_SEARCH_POSITION_CAPACITY]bool, positions: Terminal_Command_Search_Positions, byte_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L83)
 
 One bounded command-text candidate with grapheme-boundary view positions.
 
@@ -7478,7 +7478,7 @@ One bounded command-text candidate with grapheme-boundary view positions.
 Terminal_Command_View_Range :: struct {start: viewterminalmodel.Terminal_View_Position, end: viewterminalmodel.Terminal_View_Position, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L91)
 
 Resolved view endpoints for one semantic command or output range.
 
@@ -7490,7 +7490,7 @@ Resolved view endpoints for one semantic command or output range.
 Terminal_Completion_Preview :: struct {request_id: protocol.Request_Id, found: bool, replacement_start: int, replacement_end: int, insertion: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L37)
 
 Correlated Julia completion replacement rendered before user acceptance.
 
@@ -7502,7 +7502,7 @@ Correlated Julia completion replacement rendered before user acceptance.
 Terminal_Completion_Request :: struct {requested: bool, request_id: protocol.Request_Id, code: string, cursor_byte: int, show_candidates: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L28)
 
 Correlated completion query snapshot for one exact code/cursor state.
 
@@ -7514,7 +7514,7 @@ Correlated completion query snapshot for one exact code/cursor state.
 Terminal_Dimension_Candidate :: struct {dimensions: protocol.Terminal_Dimensions, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L160)
 
 Result of deriving one bounded cell geometry from visible pixel space.
 
@@ -7526,7 +7526,7 @@ Result of deriving one bounded cell geometry from visible pixel space.
 Terminal_Draw_Content_Context :: struct {encoder: ^native.Draw_Encoder, layout: Terminal_Draw_Layout, origin: geometry.Vector2, bounds: geometry.Rectangle, frame: input.Input_Frame, hyperlink_hover: Terminal_Link_Hit}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L240)
 
 Frame-local presentation inputs supplied by the UI-owned scroll container.
 
@@ -7538,7 +7538,7 @@ Frame-local presentation inputs supplied by the UI-owned scroll container.
 Terminal_Draw_Content_State :: struct {line_count: int, prompt_visible: bool, content_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L207)
 
 Terminal_Draw_Content_State captures output and prompt extents for one layout.
 
@@ -7550,7 +7550,7 @@ Terminal_Draw_Content_State captures output and prompt extents for one layout.
 Terminal_Draw_Layout :: struct {encoder: ^native.Draw_Encoder, padded_bounds: geometry.Rectangle, line_height: f32, font_size: f32, column_width: f32, text_size_percent: int, line_count: int, prompt_visible: bool, content_height: f32, selection: Terminal_Selection_Bounds, regular: font.Font_Face, theme: Terminal_Draw_Theme, terminal_focused: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L190)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L190)
 
 Frame-local terminal geometry and selection used by the draw pipeline.
 
@@ -7562,7 +7562,7 @@ Frame-local terminal geometry and selection used by the draw pipeline.
 Terminal_Draw_Request :: struct {bounds: geometry.Rectangle, frame: input.Input_Frame, theme: Terminal_Draw_Theme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L233)
 
 Complete frame-local request for terminal presentation.
 
@@ -7574,7 +7574,7 @@ Complete frame-local request for terminal presentation.
 Terminal_Draw_Theme :: struct {default_foreground: color.Color_RGBA8, cursor_foreground: color.Color_RGBA8, selection_foreground: color.Color_RGBA8, selection_background: color.Color_RGBA8, prompt_colors: [termmodel.Application_Prompt]color.Color_RGBA8, completion_preview: color.Color_RGBA8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L214)
 
 Frame-local semantic colors supplied by the terminal container owner.
 
@@ -7586,7 +7586,7 @@ Frame-local semantic colors supplied by the terminal container owner.
 Terminal_Frame_Update :: struct {submission: Terminal_Submission, completion: Terminal_Completion_Request, geometry_change: Terminal_Geometry_Change, hyperlink_activation: Terminal_Hyperlink_Activation}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L136)
 
 Caller-visible terminal actions produced by one complete input frame.
 
@@ -7598,7 +7598,7 @@ Caller-visible terminal actions produced by one complete input frame.
 Terminal_Geometry_Change :: struct {changed: bool, previous: protocol.Terminal_Dimensions, current: protocol.Terminal_Dimensions, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L144)
 
 One committed logical geometry transition returned to the display owner.
 
@@ -7610,7 +7610,7 @@ One committed logical geometry transition returned to the display owner.
 Terminal_Hyperlink_Activation :: struct {kind: Terminal_Link_Kind, handle: termmodel.Hyperlink_Handle, uri: [termhyperlink.HYPERLINK_URI_BYTE_CAPACITY]u8, uri_byte_count: int, requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L68)
 
 Release-confirmed request to activate one terminal hyperlink.
 
@@ -7622,7 +7622,7 @@ Release-confirmed request to activate one terminal hyperlink.
 Terminal_Hyperlink_Activation_Sink :: struct {user_data: rawptr, activate: Terminal_Hyperlink_Activation_Proc}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L121)
 
 Optional display-thread hyperlink activation destination.
 
@@ -7634,7 +7634,7 @@ Optional display-thread hyperlink activation destination.
 Terminal_Keyboard_Update :: struct {submission: Terminal_Submission, completion: Terminal_Completion_Request, cursor_moved: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L46)
 
 Internal submission, completion, and cursor effects from one keyboard frame.
 
@@ -7646,7 +7646,7 @@ Internal submission, completion, and cursor effects from one keyboard frame.
 Terminal_Line_Selection :: struct {start: int, end: int, has_selection: bool, covers_trailing_gap: bool, right_edge_x: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/selection.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/selection.odin#L10)
 
 One line's selected byte span and optional trailing virtual-space highlight.
 
@@ -7658,7 +7658,7 @@ One line's selected byte span and optional trailing virtual-space highlight.
 Terminal_Link_Hit :: struct {kind: Terminal_Link_Kind, handle: termmodel.Hyperlink_Handle, uri: [termhyperlink.HYPERLINK_URI_BYTE_CAPACITY]u8, uri_byte_count: int, line: int, column_start: int, column_end: int, identity_hash: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L56)
 
 Bounded explicit or inferred link under one eligible pointer position.
 
@@ -7670,7 +7670,7 @@ Bounded explicit or inferred link under one eligible pointer position.
 Terminal_Multiline_Prompt_Row_Draw :: struct {encoder: ^native.Draw_Encoder, term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, text: string, prompt_color: Color, position: geometry.Vector2, line: int, cursor: int, theme: Terminal_Draw_Theme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L314)
 
 Complete state for drawing one physical row of a multiline prompt.
 
@@ -7682,7 +7682,7 @@ Complete state for drawing one physical row of a multiline prompt.
 Terminal_Output_Cursor_Presentation :: struct {visible: bool, style: Terminal_Output_Cursor_Style, line: int, column: int, width: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L271)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L271)
 
 Frame-local output cursor placement in combined scrollback/grid coordinates.
 
@@ -7694,7 +7694,7 @@ Frame-local output cursor placement in combined scrollback/grid coordinates.
 Terminal_Output_Semantic_Row :: struct {logical_line_id: termmodel.Terminal_Logical_Line_Id, grapheme_offset: u32, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/output_lines.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/output_lines.odin#L11)
 
 Optional semantic provenance for one presented physical output row.
 
@@ -7706,7 +7706,7 @@ Optional semantic provenance for one presented physical output row.
 Terminal_Placement_Reflow_Context :: struct {primary: ^termgrid.Prepared_Primary_Reflow}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L179)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L179)
 
 Borrowed context used to relocate primary placement anchors through reflow.
 
@@ -7718,7 +7718,7 @@ Borrowed context used to relocate primary placement anchors through reflow.
 Terminal_Prompt_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, current_text: string, prompt_prefix: string, prompt_color: Color, position: geometry.Vector2, exclusions: Terminal_Prompt_Shape_Exclusions, theme: Terminal_Draw_Theme, highlights: []protocol.Highlight_Run, source_offset: int, palette: ^termpalette.Terminal_Palette_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L288)
 
 Complete state for drawing one prompt row and its shaped text fragments.
 
@@ -7730,7 +7730,7 @@ Complete state for drawing one prompt row and its shaped text fragments.
 Terminal_Prompt_Shape_Exclusions :: struct {cursor_start: int, cursor_end: int, selection_start: int, selection_end: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L280)
 
 Byte ranges excluded from prompt shaping by interactive overlays.
 
@@ -7742,7 +7742,7 @@ Byte ranges excluded from prompt shaping by interactive overlays.
 Terminal_Prompt_Span_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, key: font.Font_Key, text: string, position: geometry.Vector2, color: Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L365)
 
 Complete state for one bounded shaped prompt span.
 
@@ -7754,7 +7754,7 @@ Complete state for one bounded shaped prompt span.
 Terminal_Prompt_Text_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, regular: font.Font_Face, current_text: string, position: geometry.Vector2, exclusions: Terminal_Prompt_Shape_Exclusions, color: Color, highlights: []protocol.Highlight_Run, source_offset: int, palette: ^termpalette.Terminal_Palette_State, theme: Terminal_Draw_Theme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L350)
 
 Complete state for drawing shaped and fallback prompt text fragments.
 
@@ -7766,7 +7766,7 @@ Complete state for drawing shaped and fallback prompt text fragments.
 Terminal_Raster_Draw_Context :: struct {layout: Terminal_Draw_Layout, origin: geometry.Vector2, layer: Terminal_Raster_Layer, column_width: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L260)
 
 Shared layout and layer state for drawing one terminal raster placement.
 
@@ -7778,7 +7778,7 @@ Shared layout and layer state for drawing one terminal raster placement.
 Terminal_Raster_Geometry :: struct {source: termattachment.Pixel_Rectangle, destination: termattachment.Render_Rectangle, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L250)
 
 Frame-local source and destination geometry for one raster placement.
 
@@ -7790,7 +7790,7 @@ Frame-local source and destination geometry for one raster placement.
 Terminal_Selection_Bounds :: struct {start: viewterminalmodel.Terminal_View_Position, end: viewterminalmodel.Terminal_View_Position, right_edge_x: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/selection.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/selection.odin#L22)
 
 Ordered multi-line selection endpoints plus the viewport edge used for full-line spans.
 
@@ -7802,7 +7802,7 @@ Ordered multi-line selection endpoints plus the viewport edge used for full-line
 Terminal_Shaped_Output_Context :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, cells: []termgrid.Cell, position: geometry.Vector2, palette: ^termpalette.Terminal_Palette_State, column_width: f32, theme: Terminal_Draw_Theme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L339)
 
 Shared immutable inputs for one attempted shaped output chunk.
 
@@ -7814,7 +7814,7 @@ Shared immutable inputs for one attempted shaped output chunk.
 Terminal_Shaped_Run_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, cells: []termgrid.Cell, start_column: int, position: geometry.Vector2, column_width: f32, key: font.Font_Key, color: Color}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L327)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L327)
 
 Complete state for drawing one eligible shaped cell run.
 
@@ -7826,7 +7826,7 @@ Complete state for drawing one eligible shaped cell run.
 Terminal_Shaped_Run_Workspace :: struct {text_storage: [TERMINAL_SHAPING_CAPACITY]u8, cell_offsets: [TERMINAL_SHAPING_RUN_COLUMNS + 1]int, cell_columns: [TERMINAL_SHAPING_RUN_COLUMNS + 1]int, shaped_glyphs: [TERMINAL_SHAPING_CAPACITY]font.Shaped_Glyph, source_columns: [TERMINAL_SHAPING_CAPACITY]int, glyph_count: int, raster_request: font.Font_Raster_Request, raster_selection: font.Font_Raster_Selection}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L385)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L385)
 
 Fixed stack workspace for preparing one shaped terminal run without allocation.
 
@@ -7838,7 +7838,7 @@ Fixed stack workspace for preparing one shaped terminal run without allocation.
 Terminal_Single_Line_Prompt_Draw :: struct {term: ^viewterminalmodel.Terminal_State, resolver: font.Font_Resolver, layout: Terminal_Draw_Layout, position: geometry.Vector2, regular: font.Font_Face, current_text: string, prompt_prefix: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L303)
 
 Complete state for drawing one single-line prompt and its overlays.
 
@@ -7850,7 +7850,7 @@ Complete state for drawing one single-line prompt and its overlays.
 Terminal_Submission :: struct {text: string, mode: protocol.Evaluation_Mode, continuation: bool, submitted: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L20)
 
 Caller-visible evaluation submission produced by one keyboard update.
 
@@ -7862,7 +7862,7 @@ Caller-visible evaluation submission produced by one keyboard update.
 Terminal_Superseded_Display :: struct {primary: termgrid.Grid, alternate: termgrid.Grid}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L184)
 
 Superseded grid resources released after an infallible prepared publication.
 
@@ -7874,7 +7874,7 @@ Superseded grid resources released after an infallible prepared publication.
 Terminal_Syntax_Style :: struct {foreground: Color, background: Color, underline_color: Color, key: font.Font_Key, underline: protocol.Highlight_Underline, strike: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/highlighting_render.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/highlighting_render.odin#L13)
 
 Resolved decorative appearance; geometry continues to use regular monospace advances.
 
@@ -7886,7 +7886,7 @@ Resolved decorative appearance; geometry continues to use regular monospace adva
 Terminal_Text_Overlay_Draw :: struct {encoder: ^native.Draw_Encoder, resolver: font.Font_Resolver, font: font.Font_Face, text: string, position: geometry.Vector2, theme: Terminal_Draw_Theme}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L375)
 
 Shared text, placement, font, and theme for cursor and selection overlays.
 
@@ -7898,6 +7898,6 @@ Shared text, placement, font, and theme for cursor and selection overlays.
 Terminal_Update_Request :: struct {frame: input.Input_Frame, now: f64, font: font.Font_Face, bounds: geometry.Rectangle, update_geometry: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/930e279aa0384bc16a8dcf16816cbee3800f2765/src/view/terminal/types.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/terminal/types.odin#L224)
 
 Complete frame-local request for terminal input and geometry update.
