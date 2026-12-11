@@ -2,7 +2,7 @@
 
 # Odin Package `content`
 
-Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content)
+Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content)
 
 ## Related Guides
 
@@ -11,9 +11,9 @@ Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/416c
 
 ## Source Files
 
-- [`src/view/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/model.odin)
-- [`src/view/content/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin)
-- [`src/view/content/worker.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin)
+- [`src/view/content/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/model.odin)
+- [`src/view/content/service.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin)
+- [`src/view/content/worker.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin)
 
 ## Constants
 
@@ -25,7 +25,7 @@ Source: [`src/view/content`](https://github.com/derekshoneycutt/Euclid/blob/416c
 Content_Service :: model.Content_Service
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/model.odin#L39)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/model.odin#L39)
 
 View-owned coordinator state for one worker and its two stable generations.
 
@@ -39,7 +39,7 @@ View-owned coordinator state for one worker and its two stable generations.
 content_service_commit :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L291)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L291)
 
 Promote one admitted candidate and advance index and generation identities together.
 
@@ -51,7 +51,7 @@ Promote one admitted candidate and advance index and generation identities toget
 content_service_create :: proc(database_path, expected_fingerprint: string) -> ^Content_Service {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L175)
 
 Allocate and start one service at an address stable for its worker lifetime.
 
@@ -63,7 +63,7 @@ Allocate and start one service at an address stable for its worker lifetime.
 content_service_destroy :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L379)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L379)
 
 Stop, join, and release one worker before its owning allocator is destroyed.
 
@@ -75,7 +75,7 @@ Stop, join, and release one worker before its owning allocator is destroyed.
 content_service_destroy_owned :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L409)
 
 Stop and release one service created with content_service_create.
 
@@ -87,7 +87,7 @@ Stop and release one service created with content_service_create.
 content_service_discard :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L314)
 
 Discard or reverse one candidate while preserving the prior active generation.
 
@@ -99,7 +99,7 @@ Discard or reverse one candidate while preserving the prior active generation.
 content_service_finalize :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L340)
 
 Retire the previous connection after all outer reload publications succeed.
 
@@ -111,7 +111,7 @@ Retire the previous connection after all outer reload publications succeed.
 content_service_generation :: proc(service: ^Content_Service) -> ^Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L368)
 
 Return the active sealed generation only while its identity matches the index.
 
@@ -123,7 +123,7 @@ Return the active sealed generation only while its identity matches the index.
 content_service_index_generation :: proc(service: ^Content_Service) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L360)
 
 Return the immutable index generation validated during worker startup.
 
@@ -135,7 +135,7 @@ Return the immutable index generation validated during worker startup.
 content_service_init :: proc(service: ^Content_Service, database_path, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L142)
 
 Start one worker and synchronously require validated database readiness.
 
@@ -147,7 +147,7 @@ Start one worker and synchronously require validated database readiness.
 content_service_init_channels :: proc(service: ^Content_Service, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L60)
 
 Allocate bounded request, query-result, and control-result channels.
 
@@ -159,7 +159,7 @@ Allocate bounded request, query-result, and control-result channels.
 content_service_init_generations :: proc(service: ^Content_Service, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L43)
 
 Allocate and initialize the active and staged generation slots in service storage.
 
@@ -171,7 +171,7 @@ Allocate and initialize the active and staged generation slots in service storag
 content_service_init_storage :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L97)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L97)
 
 Initialize fixed service storage, both generations, and bounded channels.
 
@@ -183,7 +183,7 @@ Initialize fixed service storage, both generations, and bounded channels.
 content_service_release_allocator :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L22)
 
 Release dedicated service storage after every channel and generation borrower stops.
 
@@ -195,7 +195,7 @@ Release dedicated service storage after every channel and generation borrower st
 content_service_rollback_start :: proc(service: ^Content_Service) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L129)
 
 Join a failed startup and release all service-owned storage.
 
@@ -207,7 +207,7 @@ Join a failed startup and release all service-owned storage.
 content_service_stage :: proc(service: ^Content_Service, database_path, expected_fingerprint: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L258)
 
 Stage and validate one candidate without replacing the active catalogue.
 
@@ -219,7 +219,7 @@ Stage and validate one candidate without replacing the active catalogue.
 content_service_staged_generation :: proc(service: ^Content_Service) -> ^Content_Generation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L279)
 
 Return the sealed candidate generation only after staged admission succeeds.
 
@@ -231,7 +231,7 @@ Return the sealed candidate generation only after staged admission succeeds.
 content_service_start_worker :: proc(service: ^Content_Service) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L119)
 
 Allocate the thread handle from service storage; the worker gets a default context.
 
@@ -243,7 +243,7 @@ Allocate the thread handle from service storage; the worker gets a default conte
 content_service_try_receive :: proc(service: ^Content_Service) -> (: Search_Query_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L201)
 
 Try to receive one worker result without blocking the display owner.
 
@@ -255,7 +255,7 @@ Try to receive one worker result without blocking the display owner.
 content_service_try_receive_exercise :: proc(service: ^Content_Service) -> (: Exercise_Query_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L233)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L233)
 
 Receive one bounded exercise result without blocking the display owner.
 
@@ -267,7 +267,7 @@ Receive one bounded exercise result without blocking the display owner.
 content_service_try_submit :: proc(service: ^Content_Service, request: Search_Query_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L191)
 
 Try to submit one query without blocking the display owner.
 
@@ -279,7 +279,7 @@ Try to submit one query without blocking the display owner.
 content_service_try_submit_exercise :: proc(service: ^Content_Service, request: Exercise_Query_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L210)
 
 Submit one built-in exercise operation without blocking the display owner.
 
@@ -291,7 +291,7 @@ Submit one built-in exercise operation without blocking the display owner.
 content_stage_request_make :: proc(database_path, expected_fingerprint: string) -> (: Content_Worker_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L242)
 
 Build one bounded worker request for a candidate immutable database.
 
@@ -303,7 +303,7 @@ Build one bounded worker request for a candidate immutable database.
 content_worker_commit :: proc(service: ^Content_Service, active, staged: ^reader.Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L73)
 
 Promote one admitted candidate and retire the previous active connection.
 
@@ -315,7 +315,7 @@ Promote one admitted candidate and retire the previous active connection.
 content_worker_control_result :: proc(service: ^Content_Service, status: Search_Query_Status, generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L41)
 
 Publish one worker control result after a staged-catalogue operation.
 
@@ -327,7 +327,7 @@ Publish one worker control result after a staged-catalogue operation.
 content_worker_discard :: proc(service: ^Content_Service, active, staged: ^reader.Content_Database, committed: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L92)
 
 Retire or roll back one candidate and preserve the prior active connection.
 
@@ -339,7 +339,7 @@ Retire or roll back one candidate and preserve the prior active connection.
 content_worker_dispatch_control :: proc(service: ^Content_Service, active, staged: ^reader.Content_Database, request: ^Content_Worker_Request, candidate_committed: ^bool) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L121)
 
 Dispatch one non-query command and report whether the owner loop should stop.
 
@@ -351,7 +351,7 @@ Dispatch one non-query command and report whether the owner loop should stop.
 content_worker_entry :: proc(data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L232)
 
 Own SQLite from open through finalization on the dedicated worker thread.
 
@@ -363,7 +363,7 @@ Own SQLite from open through finalization on the dedicated worker thread.
 content_worker_execute_exercise :: proc(service: ^Content_Service, database: ^reader.Content_Database, request: Content_Worker_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L154)
 
 Execute one exercise request and publish into its separately bounded result queue.
 
@@ -375,7 +375,7 @@ Execute one exercise request and publish into its separately bounded result queu
 content_worker_execute_query :: proc(service: ^Content_Service, database: ^reader.Content_Database, query: Search_Query_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L221)
 
 Execute and publish a pointer-free result within the owning request's scratch lifetime.
 
@@ -387,7 +387,7 @@ Execute and publish a pointer-free result within the owning request's scratch li
 content_worker_finalize :: proc(service: ^Content_Service, staged: ^reader.Content_Database) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L109)
 
 Retire the previous active connection after the outer transaction publishes.
 
@@ -399,7 +399,7 @@ Retire the previous active connection after the outer transaction publishes.
 content_worker_next_request :: proc(service: ^Content_Service, coalesced: ^Search_Coalesced_Request) -> (: Content_Worker_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L180)
 
 Consume a retained control before receiving later requests from the channel.
 
@@ -411,7 +411,7 @@ Consume a retained control before receiving later requests from the channel.
 content_worker_run :: proc(service: ^Content_Service, database: ^reader.Content_Database) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L191)
 
 Run the SQLite owner loop, coalescing adjacent queries without crossing controls.
 
@@ -423,7 +423,7 @@ Run the SQLite owner loop, coalescing adjacent queries without crossing controls
 content_worker_stage :: proc(service: ^Content_Service, staged: ^reader.Content_Database, request: ^Content_Worker_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L51)
 
 Stage one immutable candidate while preserving the active query connection.
 
@@ -435,7 +435,7 @@ Stage one immutable candidate while preserving the active query connection.
 search_query_request_make :: proc(generation: u64, offset: u32, source: string) -> (: Search_Query_Request, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/service.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/service.odin#L418)
 
 Copy one bounded query into a pointer-free request value.
 
@@ -447,7 +447,7 @@ Copy one bounded query into a pointer-free request value.
 search_result_acceptance :: proc(result: ^Search_Query_Result, query_generation, index_generation: u64) -> Search_Result_Acceptance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/model.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/model.odin#L42)
 
 Validate both asynchronous generations before display-owned state replacement.
 
@@ -459,7 +459,7 @@ Validate both asynchronous generations before display-owned state replacement.
 search_worker_coalesce :: proc(service: ^Content_Service, first: Content_Worker_Request) -> Search_Coalesced_Request {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L18)
 
 Drain queued requests and retain shutdown or the newest query generation.
 
@@ -473,6 +473,6 @@ Drain queued requests and retain shutdown or the newest query generation.
 Search_Coalesced_Request :: struct {query: Content_Worker_Request, pending: Content_Worker_Request, has_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/content/worker.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/content/worker.odin#L11)
 
 Coalesced query plus an optional first control request that followed it.

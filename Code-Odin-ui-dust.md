@@ -2,25 +2,25 @@
 
 # Odin Package `ui_dust`
 
-Source: [`src/particles/ui_dust`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust)
+Source: [`src/particles/ui_dust`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust)
 
 ## Source Files
 
-- [`src/particles/ui_dust/arrival.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin)
-- [`src/particles/ui_dust/arrival_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin)
-- [`src/particles/ui_dust/effects.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin)
-- [`src/particles/ui_dust/effects_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin)
-- [`src/particles/ui_dust/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin)
-- [`src/particles/ui_dust/motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin)
-- [`src/particles/ui_dust/motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin)
-- [`src/particles/ui_dust/reclaim.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin)
-- [`src/particles/ui_dust/reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin)
-- [`src/particles/ui_dust/reveal.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin)
-- [`src/particles/ui_dust/reveal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin)
-- [`src/particles/ui_dust/slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin)
-- [`src/particles/ui_dust/slots_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin)
-- [`src/particles/ui_dust/visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility.odin)
-- [`src/particles/ui_dust/visibility_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility_test.odin)
+- [`src/particles/ui_dust/arrival.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin)
+- [`src/particles/ui_dust/arrival_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin)
+- [`src/particles/ui_dust/effects.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin)
+- [`src/particles/ui_dust/effects_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin)
+- [`src/particles/ui_dust/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin)
+- [`src/particles/ui_dust/motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin)
+- [`src/particles/ui_dust/motion_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin)
+- [`src/particles/ui_dust/reclaim.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin)
+- [`src/particles/ui_dust/reclaim_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin)
+- [`src/particles/ui_dust/reveal.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin)
+- [`src/particles/ui_dust/reveal_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin)
+- [`src/particles/ui_dust/slots.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin)
+- [`src/particles/ui_dust/slots_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin)
+- [`src/particles/ui_dust/visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility.odin)
+- [`src/particles/ui_dust/visibility_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility_test.odin)
 
 ## Constants
 
@@ -32,7 +32,7 @@ Source: [`src/particles/ui_dust`](https://github.com/derekshoneycutt/Euclid/blob
 UI_DUST_ARRIVAL_STYLE: Ui_Dust_Arrival_Style : .Falling_Ink
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L79)
 
 UI_DUST_ARRIVAL_STYLE is the fixed product arrival style. The other policies stay
 implemented and tested for comparison; debug scenarios may override the style for
@@ -46,7 +46,7 @@ one presentation runtime, but no preference or persisted setting selects it.
 UI_DUST_DRAW_IN_MAX_ROWS :: 64
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L49)
 
 Draw-in derives ink rows from fixed vertical occupancy bins over the viewport.
 
@@ -60,7 +60,7 @@ Draw-in derives ink rows from fixed vertical occupancy bins over the viewport.
 Ui_Dust_Arrival_Style :: enum u8 {Immediate, Fade, Falling_Ink, Draw_In}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L69)
 
 Ui_Dust_Arrival_Style selects how newly published structured content appears.
 
@@ -72,7 +72,7 @@ Ui_Dust_Arrival_Style selects how newly published structured content appears.
 Ui_Dust_Phase :: enum u8 {Free, Airborne_Departure, Resting_Departure, Fresh_Arrival, Reclaimed_Arrival}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L100)
 
 Ui_Dust_Phase gives each shared slot exactly one live material owner.
 
@@ -84,7 +84,7 @@ Ui_Dust_Phase gives each shared slot exactly one live material owner.
 Ui_Dust_Transition :: enum u8 {Reclaim, Independent}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L109)
 
 Ui_Dust_Transition keeps Independent available for internal comparisons.
 
@@ -98,7 +98,7 @@ Ui_Dust_Transition keeps Independent available for internal comparisons.
 ui_dust_advance :: proc(system: ^Ui_Dust_System, delta_seconds: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L103)
 
 ui_dust_advance progresses effects independently of world pause state.
 
@@ -110,7 +110,7 @@ ui_dust_advance progresses effects independently of world pause state.
 ui_dust_arrival_advance :: proc(system: ^Ui_Dust_System, delta_seconds: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L180)
 
 ui_dust_arrival_advance ages the arrival, bounding the wait for falling targets.
 
@@ -122,7 +122,7 @@ ui_dust_arrival_advance ages the arrival, bounding the wait for falling targets.
 ui_dust_arrival_alpha :: proc(system: ^Ui_Dust_System, index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L272)
 
 ui_dust_arrival_alpha returns one arrival particle's opacity in [0, 1].
 Falling particles appear after their delay and yield to the exact drawing during
@@ -136,7 +136,7 @@ handoff; draw-in accents appear at contact and fade over their short life.
 ui_dust_arrival_awaiting_targets :: proc(system: ^Ui_Dust_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L51)
 
 ui_dust_arrival_awaiting_targets reports whether falling ink or draw-in still
 needs targets from the new content's first presented frame.
@@ -149,7 +149,7 @@ needs targets from the new content's first presented frame.
 ui_dust_arrival_budget :: proc(system: ^Ui_Dust_System) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L94)
 
 ui_dust_arrival_budget returns how many arrival particles the formed style uses.
 Draw-in keeps its ink-contact accents sparse.
@@ -162,7 +162,7 @@ Draw-in keeps its ink-contact accents sparse.
 ui_dust_arrival_cancellation_retires_particles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L121)
 
 Verify departure, viewport invalidation, and reduced motion cancel formation.
 
@@ -174,7 +174,7 @@ Verify departure, viewport invalidation, and reduced motion cancel formation.
 ui_dust_arrival_converges_onto_targets :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L16)
 
 Verify particles start above their targets and land exactly on them.
 
@@ -186,7 +186,7 @@ Verify particles start above their targets and land exactly on them.
 ui_dust_arrival_deadline_and_partition_invariance :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L122)
 
 Verify full text opacity and arrival retirement at exactly 0.30 seconds.
 
@@ -198,7 +198,7 @@ Verify full text opacity and arrival retirement at exactly 0.30 seconds.
 ui_dust_arrival_duration :: proc(style: Ui_Dust_Arrival_Style) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L165)
 
 ui_dust_arrival_duration returns the full length of one arrival style.
 
@@ -210,7 +210,7 @@ ui_dust_arrival_duration returns the full length of one arrival style.
 ui_dust_arrival_fades_and_settles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L91)
 
 Verify smooth arrival opacity progresses without animation or simulation policy.
 
@@ -222,7 +222,7 @@ Verify smooth arrival opacity progresses without animation or simulation policy.
 ui_dust_arrival_finish :: proc(system: ^Ui_Dust_System, duration: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L205)
 
 ui_dust_arrival_finish records the logical endpoint, excluding coarse-frame remainder.
 
@@ -234,7 +234,7 @@ ui_dust_arrival_finish records the logical endpoint, excluding coarse-frame rema
 ui_dust_arrival_hands_off_to_drawing :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L41)
 
 Verify the handoff cross-fades particles into the exact drawing, then retires them.
 
@@ -246,7 +246,7 @@ Verify the handoff cross-fades particles into the exact drawing, then retires th
 ui_dust_arrival_is_deterministic_and_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L64)
 
 Verify formation is deterministic per generation and bounded by its own budget.
 
@@ -258,7 +258,7 @@ Verify formation is deterministic per generation and bounded by its own budget.
 ui_dust_arrival_motion :: proc(system: ^Ui_Dust_System, target: geometry.Vector2, generator: rand.Generator) -> Ui_Dust_Particle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L136)
 
 ui_dust_arrival_motion draws one particle's style-specific approach. Draw-in
 accents settle briefly onto ink exactly when the reveal front reaches it.
@@ -271,7 +271,7 @@ accents settle briefly onto ink exactly when the reveal front reaches it.
 ui_dust_arrival_position :: proc(system: ^Ui_Dust_System, index: int) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L246)
 
 ui_dust_arrival_position returns one arrival particle's pane-space center.
 The remaining offset eases out cubically, so the particle lands on its target.
@@ -284,7 +284,7 @@ The remaining offset eases out cubically, so the particle lands on its target.
 ui_dust_arrival_progress :: proc(system: ^Ui_Dust_System, index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L235)
 
 ui_dust_arrival_progress returns one arrival particle's descent progress in [0, 1].
 
@@ -296,7 +296,7 @@ ui_dust_arrival_progress returns one arrival particle's descent progress in [0, 
 ui_dust_arrival_retire_slots :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L297)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L297)
 
 ui_dust_arrival_retire_slots releases targets without touching departure slots.
 
@@ -308,7 +308,7 @@ ui_dust_arrival_retire_slots releases targets without touching departure slots.
 ui_dust_arrival_target_wait_and_coarse_retirement :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L168)
 
 Verify bounded target waiting does not spend the post-target formation budget.
 
@@ -320,7 +320,7 @@ Verify bounded target waiting does not spend the post-target formation budget.
 ui_dust_arrival_use_fade :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L58)
 
 ui_dust_arrival_use_fade degrades a waiting falling-ink or draw-in arrival to
 the fade. Used when the new content supplies no visible ink or targets never arrive.
@@ -333,7 +333,7 @@ the fade. Used when the new content supplies no visible ink or targets never arr
 ui_dust_arrival_velocity :: proc(system: ^Ui_Dust_System, index: int) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L43)
 
 ui_dust_arrival_velocity differentiates the rendered cubic offset including sway.
 The delayed trajectory has no vertical motion before release and stops at target.
@@ -346,7 +346,7 @@ The delayed trajectory has no vertical motion before release and stops at target
 ui_dust_arrival_without_targets_falls_back_to_fade :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L99)
 
 Verify content stays hidden while awaiting targets and degrades to the fade.
 
@@ -358,7 +358,7 @@ Verify content stays hidden while awaiting targets and degrades to the fade.
 ui_dust_begin_arrival :: proc(system: ^Ui_Dust_System, generation: u64, style: Ui_Dust_Arrival_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L11)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L11)
 
 ui_dust_begin_arrival starts one generation's arrival in the selected style.
 Falling ink and draw-in wait for targets from the first presented frame of the
@@ -373,7 +373,7 @@ falls back to the fade. Immediate arrival only cancels any earlier arrival.
 ui_dust_begin_departure :: proc(system: ^Ui_Dust_System, generation: u64, next_style: Ui_Dust_Arrival_Style = UI_DUST_ARRIVAL_STYLE) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L48)
 
 ui_dust_begin_departure releases forming material in Reclaim mode; Independent
 and comparison arrivals keep replacement semantics. Surplus retains its clocks.
@@ -386,7 +386,7 @@ and comparison arrivals keep replacement semantics. Surplus retains its clocks.
 ui_dust_begin_formation :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L75)
 
 ui_dust_begin_formation starts falling ink or draw-in once targets are available
 and reseeds the private arrival stream. Draw-in first builds its bands from the
@@ -401,7 +401,7 @@ ui_dust_arrival_budget particles with ui_dust_emit_arrival.
 ui_dust_blend_ink_style :: proc(particle: Ui_Dust_Particle, blend: f32) -> Ui_Dust_Ink {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L105)
 
 ui_dust_blend_ink_style blends display variants before policy selection, preserving ordinary ink.
 
@@ -413,7 +413,7 @@ ui_dust_blend_ink_style blends display variants before policy selection, preserv
 ui_dust_blend_tint :: proc(start, target: color.Color_RGBA8, blend: f32) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L146)
 
 ui_dust_blend_tint approaches destination ink without changing captured alpha.
 
@@ -425,7 +425,7 @@ ui_dust_blend_tint approaches destination ink without changing captured alpha.
 ui_dust_cancel_arrival :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L30)
 
 ui_dust_cancel_arrival shows incoming content fully and keeps outgoing dust.
 
@@ -437,7 +437,7 @@ ui_dust_cancel_arrival shows incoming content fully and keeps outgoing dust.
 ui_dust_capture_appearance :: proc(particle: ^Ui_Dust_Particle, appearance: Ui_Dust_Appearance) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L223)
 
 ui_dust_capture_appearance freezes exact visible material for its next trajectory.
 
@@ -449,7 +449,7 @@ ui_dust_capture_appearance freezes exact visible material for its next trajector
 ui_dust_claim_target :: proc(system: ^Ui_Dust_System, target_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L182)
 
 ui_dust_claim_target transfers the actual visible source without emitting a duplicate.
 
@@ -461,7 +461,7 @@ ui_dust_claim_target transfers the actual visible source without emitting a dupl
 ui_dust_context_invalidation_retires_effects :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L105)
 
 Verify reduced motion and viewport invalidation retire every active effect.
 
@@ -473,7 +473,7 @@ Verify reduced motion and viewport invalidation retire every active effect.
 ui_dust_crisp_sample_alpha :: proc(visibility: ^Ui_Dust_Crisp_Visibility, position: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility.odin#L31)
 
 ui_dust_crisp_sample_alpha mirrors the renderer's stepped draw-in feather exactly.
 
@@ -485,7 +485,7 @@ ui_dust_crisp_sample_alpha mirrors the renderer's stepped draw-in feather exactl
 ui_dust_crisp_visibility :: proc(system: ^Ui_Dust_System) -> Ui_Dust_Crisp_Visibility {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility.odin#L15)
 
 ui_dust_crisp_visibility freezes the ordinary drawing's currently revealed portion.
 
@@ -497,7 +497,7 @@ ui_dust_crisp_visibility freezes the ordinary drawing's currently revealed porti
 ui_dust_departure_coarse_frame_consumes_rest_remainder :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L44)
 
 Verify a coarse flight frame spends its full remainder fading at the floor.
 
@@ -509,7 +509,7 @@ Verify a coarse flight frame spends its full remainder fading at the floor.
 ui_dust_departure_deadline_is_height_independent :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L9)
 
 Verify every source height reaches the exact floor at the fixed deadline.
 
@@ -521,7 +521,7 @@ Verify every source height reaches the exact floor at the fixed deadline.
 ui_dust_departure_is_deterministic_and_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L30)
 
 Verify emission is deterministic, bounded by fixed capacity, and moves downward.
 
@@ -533,7 +533,7 @@ Verify emission is deterministic, bounded by fixed capacity, and moves downward.
 ui_dust_departure_motion :: proc(particle: Ui_Dust_Particle, floor_y: f32) -> (position, velocity: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L10)
 
 ui_dust_departure_motion evaluates a bounded floor trajectory and its derivative.
 Vertical Hermite motion keeps the initial downward speed where monotonicity allows;
@@ -547,7 +547,7 @@ lateral sway is integrated analytically rather than accumulated per frame.
 ui_dust_departure_partition_invariance :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L82)
 
 Verify analytic departure position, velocity and fade do not depend on frame size.
 
@@ -559,7 +559,7 @@ Verify analytic departure position, velocity and fade do not depend on frame siz
 ui_dust_departure_rests_at_floor_before_fading :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L65)
 
 Verify fragments come to rest on the viewport floor and fade after landing.
 
@@ -571,7 +571,7 @@ Verify fragments come to rest on the viewport floor and fade after landing.
 ui_dust_emit :: proc(system: ^Ui_Dust_System, position: geometry.Vector2, ink: [4]u8, coverage: u8, visible_alpha: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L67)
 
 ui_dust_emit appends one falling fragment at an ink sample's pane position.
 
@@ -583,7 +583,7 @@ ui_dust_emit appends one falling fragment at an ink sample's pane position.
 ui_dust_emit_arrival :: proc(system: ^Ui_Dust_System, target: geometry.Vector2, ink: [4]u8, coverage: u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L109)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L109)
 
 ui_dust_emit_arrival appends one particle for a fixed ink target: a falling
 particle for falling ink, or a deposition accent at the draw-in front's contact.
@@ -596,7 +596,7 @@ particle for falling ink, or a deposition accent at the draw-in front's contact.
 ui_dust_evaluate :: proc(system: ^Ui_Dust_System, reference: Ui_Dust_Slot_Ref) -> (appearance: Ui_Dust_Appearance, valid: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L69)
 
 ui_dust_evaluate copies the exact rendered appearance and instantaneous velocity.
 Generation validation prevents a superseded borrower from observing reused ink.
@@ -609,7 +609,7 @@ Generation validation prevents a superseded borrower from observing reused ink.
 ui_dust_evaluation_matches_rendered_motion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L222)
 
 Verify reusable evaluation matches motion and appearance for both fragment paths.
 
@@ -621,7 +621,7 @@ Verify reusable evaluation matches motion and appearance for both fragment paths
 ui_dust_form_targets :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L147)
 
 ui_dust_form_targets completes every claim before emitting only unmet targets.
 Claims preserve slot generations and original emission order; eviction still wins.
@@ -634,7 +634,7 @@ Claims preserve slot generations and original emission order; eviction still win
 ui_dust_incoming_alpha :: proc(system: ^Ui_Dust_System) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L216)
 
 ui_dust_incoming_alpha returns the current opacity of newly published content.
 Falling ink keeps content hidden while particles descend, then cross-fades the
@@ -649,7 +649,7 @@ through its own row bands, so its global opacity is full once formed.
 ui_dust_matching_bin :: proc(system: ^Ui_Dust_System, point: geometry.Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L7)
 
 ui_dust_matching_bin clamps pane-space material into a fixed spatial cell.
 
@@ -661,7 +661,7 @@ ui_dust_matching_bin clamps pane-space material into a fixed spatial cell.
 ui_dust_matching_build :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L18)
 
 ui_dust_matching_build indexes only visible airborne material in emission order.
 
@@ -673,7 +673,7 @@ ui_dust_matching_build indexes only visible airborne material in emission order.
 ui_dust_matching_cell :: proc(system: ^Ui_Dust_System, bin: int, target: geometry.Vector2, search: ^Ui_Dust_Match_Search) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L74)
 
 ui_dust_matching_cell considers a bounded prefix with stable physical-slot ties.
 
@@ -685,7 +685,7 @@ ui_dust_matching_cell considers a bounded prefix with stable physical-slot ties.
 ui_dust_matching_find :: proc(system: ^Ui_Dust_System, target: geometry.Vector2) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L95)
 
 ui_dust_matching_find expands two local rings before an oldest-source fallback.
 At most 25 cells and 64 candidates are visited per target, even at full capacity.
@@ -698,7 +698,7 @@ At most 25 cells and 64 candidates are visited per target, even at full capacity
 ui_dust_matching_remove :: proc(system: ^Ui_Dust_System, index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L52)
 
 ui_dust_matching_remove consumes a source from both search chains exactly once.
 
@@ -710,7 +710,7 @@ ui_dust_matching_remove consumes a source from both search chains exactly once.
 ui_dust_particle_advance :: proc(particle: ^Ui_Dust_Particle, floor_y, delta_seconds: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L133)
 
 ui_dust_particle_advance reaches the floor at the fixed deadline and consumes
 the same frame's remainder into stationary fade, independently of frame partition.
@@ -723,7 +723,7 @@ the same frame's remainder into stationary fade, independently of frame partitio
 ui_dust_particle_alpha :: proc(system: ^Ui_Dust_System, index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L154)
 
 ui_dust_particle_alpha returns one live particle's opacity in [0, 1].
 Falling fragments keep their ink opacity; resting fragments fade smoothly out.
@@ -736,7 +736,7 @@ Falling fragments keep their ink opacity; resting fragments fade smoothly out.
 ui_dust_phase_is_arrival :: proc(phase: Ui_Dust_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L4)
 
 ui_dust_phase_is_arrival identifies slots owning a formation target.
 
@@ -748,7 +748,7 @@ ui_dust_phase_is_arrival identifies slots owning a formation target.
 ui_dust_reclaim_comparison_styles_clear_replacements :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L144)
 
 Verify comparison arrivals keep replacement clearing instead of reclaim continuity.
 
@@ -760,7 +760,7 @@ Verify comparison arrivals keep replacement clearing instead of reclaim continui
 ui_dust_reclaim_continuous_takeover_and_endpoint :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L202)
 
 Verify same-slot takeover keeps visible appearance, derivative, generation and age.
 
@@ -772,7 +772,7 @@ Verify same-slot takeover keeps visible appearance, derivative, generation and a
 ui_dust_reclaim_eligible :: proc(system: ^Ui_Dust_System, reference: Ui_Dust_Slot_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L158)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L158)
 
 ui_dust_reclaim_eligible excludes assigned, settled, invisible, or stale material.
 Matching policy is separate; this predicate only defines airborne eligibility.
@@ -785,7 +785,7 @@ Matching policy is separate; this predicate only defines airborne eligibility.
 ui_dust_reclaim_excludes_ineligible_material :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L104)
 
 Verify floor, invisible, and clipped dust never supplies targets; Independent opts out.
 
@@ -797,7 +797,7 @@ Verify floor, invisible, and clipped dust never supplies targets; Independent op
 ui_dust_reclaim_interruption_preserves_visible_history :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L241)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L241)
 
 Verify replacement releases actual forming material through delay, flight and handoff.
 
@@ -809,7 +809,7 @@ Verify replacement releases actual forming material through delay, flight and ha
 ui_dust_reclaim_locality_and_distributed_visitation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L177)
 
 Verify local matching is deterministic, has stable ties, and spans target rows.
 
@@ -821,7 +821,7 @@ Verify local matching is deterministic, has stable ties, and spans target rows.
 ui_dust_reclaim_maximum_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L338)
 
 Verify full matching stays bounded and deterministic.
 
@@ -833,7 +833,7 @@ Verify full matching stays bounded and deterministic.
 ui_dust_reclaim_population_rules :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L76)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L76)
 
 Verify fewer/equal/more target populations reclaim only demand and fill shortages.
 
@@ -845,7 +845,7 @@ Verify fewer/equal/more target populations reclaim only demand and fill shortage
 ui_dust_reclaim_preserves_ink_variants_after_release :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L8)
 
 Verify material blends retain ordinary and both monochrome variants across interruption.
 
@@ -857,7 +857,7 @@ Verify material blends retain ordinary and both monochrome variants across inter
 ui_dust_reclaim_repeated_replacement_preserves_surplus :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L280)
 
 Verify repeated mid-flight claims preserve order while old surplus and floor fade age.
 
@@ -869,7 +869,7 @@ Verify repeated mid-flight claims preserve order while old surplus and floor fad
 ui_dust_reclaim_shortage_eviction_keeps_deadline :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L368)
 
 Verify claims finish before shortages can evict the oldest claimed material.
 
@@ -881,7 +881,7 @@ Verify claims finish before shortages can evict the oldest claimed material.
 ui_dust_reclaimed_motion :: proc(particle: Ui_Dust_Particle, elapsed: f32) -> (position, velocity: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion.odin#L126)
 
 ui_dust_reclaimed_motion preserves takeover position and velocity, ending at rest.
 
@@ -893,7 +893,7 @@ ui_dust_reclaimed_motion preserves takeover position and velocity, ending at res
 ui_dust_release_arrivals :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L245)
 
 ui_dust_release_arrivals abandons destinations, not visible motion or emission age.
 
@@ -905,7 +905,7 @@ ui_dust_release_arrivals abandons destinations, not visible motion or emission a
 ui_dust_reveal_accents_follow_contact :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin#L71)
 
 Verify accents deposit when the feather midpoint reaches their ink and expire.
 
@@ -917,7 +917,7 @@ Verify accents deposit when the feather midpoint reaches their ink and expire.
 ui_dust_reveal_active :: proc(system: ^Ui_Dust_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L118)
 
 ui_dust_reveal_active reports whether draw-in bands currently mask content.
 
@@ -929,7 +929,7 @@ ui_dust_reveal_active reports whether draw-in bands currently mask content.
 ui_dust_reveal_bin_height :: proc(system: ^Ui_Dust_System) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L19)
 
 ui_dust_reveal_bin_height returns the logical height covered by one bin.
 Tall panes widen bins so the fixed bin count always spans the viewport.
@@ -942,7 +942,7 @@ Tall panes widen bins so the fixed bin count always spans the viewport.
 ui_dust_reveal_build_rows :: proc(system: ^Ui_Dust_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L41)
 
 ui_dust_reveal_build_rows converts accumulated bins into scheduled bands that
 tile the viewport. Returns false when no ink was included.
@@ -955,7 +955,7 @@ tile the viewport. Returns false when no ink was included.
 ui_dust_reveal_collect_rows :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L63)
 
 ui_dust_reveal_collect_rows merges occupied bins separated by at most the row
 gap into ink rows. Rows past the fixed budget extend the final row.
@@ -968,7 +968,7 @@ gap into ink rows. Rows past the fixed budget extend the final row.
 ui_dust_reveal_contact_time :: proc(system: ^Ui_Dust_System, position: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L144)
 
 ui_dust_reveal_contact_time returns when the feather's midpoint reaches an ink
 position, inverting the row's eased sweep.
@@ -981,7 +981,7 @@ position, inverting the row's eased sweep.
 ui_dust_reveal_front :: proc(system: ^Ui_Dust_System, index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L136)
 
 ui_dust_reveal_front returns the x where one row's feathered mask begins.
 The front starts one feather left of the ink, so no ink shows at progress 0,
@@ -995,7 +995,7 @@ and ends at the ink's right edge, so all ink shows at progress 1.
 ui_dust_reveal_front_sweeps_each_row :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin#L47)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin#L47)
 
 Verify every row's front starts before its ink and finishes past it in time.
 
@@ -1007,7 +1007,7 @@ Verify every row's front starts before its ink and finishes past it in time.
 ui_dust_reveal_include :: proc(system: ^Ui_Dust_System, position: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L26)
 
 ui_dust_reveal_include accumulates one new ink sample while draw-in awaits
 targets. Samples outside the viewport clamp into its first or last bin.
@@ -1020,7 +1020,7 @@ targets. Samples outside the viewport clamp into its first or last bin.
 ui_dust_reveal_progress :: proc(system: ^Ui_Dust_System, index: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L124)
 
 ui_dust_reveal_progress returns one row's eased sweep progress in [0, 1].
 
@@ -1032,7 +1032,7 @@ ui_dust_reveal_progress returns one row's eased sweep progress in [0, 1].
 ui_dust_reveal_reset :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L7)
 
 ui_dust_reveal_reset empties every occupancy bin and forgets prior rows.
 
@@ -1044,7 +1044,7 @@ ui_dust_reveal_reset empties every occupancy bin and forgets prior rows.
 ui_dust_reveal_rows_tile_viewport :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin#L21)
 
 Verify ink bins merge into rows whose bands tile the viewport.
 
@@ -1056,7 +1056,7 @@ Verify ink bins merge into rows whose bands tile the viewport.
 ui_dust_reveal_schedule_rows :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal.odin#L95)
 
 ui_dust_reveal_schedule_rows staggers row starts with substantial overlap and
 scales sweeps by row width, so the whole reveal ends within the fixed duration.
@@ -1069,7 +1069,7 @@ scales sweeps by row width, so the whole reveal ends within the fixed duration.
 ui_dust_reveal_without_ink_falls_back_to_fade :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin#L98)
 
 Verify draw-in without any ink samples degrades to the fade.
 
@@ -1081,7 +1081,7 @@ Verify draw-in without any ink samples degrades to the fade.
 ui_dust_settle :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L8)
 
 ui_dust_settle retires every visual effect and invalidates its viewport context.
 
@@ -1093,7 +1093,7 @@ ui_dust_settle retires every visual effect and invalidates its viewport context.
 ui_dust_slot_count :: proc(system: ^Ui_Dust_System, phase: Ui_Dust_Phase, delta: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L18)
 
 ui_dust_slot_count adjusts phase totals without changing emission order.
 
@@ -1105,7 +1105,7 @@ ui_dust_slot_count adjusts phase totals without changing emission order.
 ui_dust_slot_emit :: proc(system: ^Ui_Dust_System, particle: Ui_Dust_Particle) -> Ui_Dust_Slot_Ref {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L57)
 
 ui_dust_slot_emit reuses a free slot or evicts the oldest original emission.
 A zeroed system is ready to use; no heap storage or population compaction occurs.
@@ -1118,7 +1118,7 @@ A zeroed system is ready to use; no heap storage or population compaction occurs
 ui_dust_slot_reassign :: proc(system: ^Ui_Dust_System, reference: Ui_Dust_Slot_Ref, phase: Ui_Dust_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L99)
 
 ui_dust_slot_reassign changes ownership without rejuvenating the emission.
 Leaving formation detaches its target; physical motion is the caller's policy.
@@ -1131,7 +1131,7 @@ Leaving formation detaches its target; physical motion is the caller's policy.
 ui_dust_slot_retire :: proc(system: ^Ui_Dust_System, reference: Ui_Dust_Slot_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L29)
 
 ui_dust_slot_retire detaches one live emission, clears its target, and frees it.
 Stale references cannot retire a later occupant of the same physical slot.
@@ -1144,7 +1144,7 @@ Stale references cannot retire a later occupant of the same physical slot.
 ui_dust_slot_valid :: proc(system: ^Ui_Dust_System, reference: Ui_Dust_Slot_Ref) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L9)
 
 ui_dust_slot_valid checks a borrowed slot without admitting retired generations.
 
@@ -1156,7 +1156,7 @@ ui_dust_slot_valid checks a borrowed slot without admitting retired generations.
 ui_dust_slots_arrival_eviction_keeps_handoff_bounded :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L211)
 
 Verify arrival eviction detaches targets but cannot extend the sampled-target cap.
 
@@ -1168,7 +1168,7 @@ Verify arrival eviction detaches targets but cannot extend the sampled-target ca
 ui_dust_slots_cancel_arrival_preserves_departure_holes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L247)
 
 Verify arrival cancellation retires only its slots and clears every target field.
 
@@ -1180,7 +1180,7 @@ Verify arrival cancellation retires only its slots and clears every target field
 ui_dust_slots_clear :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots.odin#L125)
 
 ui_dust_slots_clear retires all material without resetting slot generations.
 
@@ -1192,7 +1192,7 @@ ui_dust_slots_clear retires all material without resetting slot generations.
 ui_dust_slots_expiry_and_clear_preserve_generations :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L171)
 
 Verify natural expiry creates stable holes and clearing never revives references.
 
@@ -1204,7 +1204,7 @@ Verify natural expiry creates stable holes and clearing never revives references
 ui_dust_slots_reassignment_preserves_original_age :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L133)
 
 Verify phase transfer preserves age and eviction order while releasing targets.
 
@@ -1216,7 +1216,7 @@ Verify phase transfer preserves age and eviction order while releasing targets.
 ui_dust_slots_reuse_holes_before_eviction :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L91)
 
 Verify arbitrary retirement holes are reused before any occupied slot or growth.
 
@@ -1228,7 +1228,7 @@ Verify arbitrary retirement holes are reused before any occupied slot or growth.
 ui_dust_slots_wrap_in_emission_order :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L56)
 
 Verify repeated ring wrap evicts exactly the oldest live original emission.
 
@@ -1240,7 +1240,7 @@ Verify repeated ring wrap evicts exactly the oldest live original emission.
 ui_dust_smoothstep :: proc(progress: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival.odin#L313)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival.odin#L313)
 
 ui_dust_smoothstep eases a clamped unit progress value.
 
@@ -1252,7 +1252,7 @@ ui_dust_smoothstep eases a clamped unit progress value.
 ui_dust_target_include :: proc(system: ^Ui_Dust_System, position: geometry.Vector2, ink: [4]u8, coverage: u8, style: Ui_Dust_Ink = {}) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L121)
 
 ui_dust_target_include retains a destination before any fresh allocation can evict sources.
 
@@ -1264,7 +1264,7 @@ ui_dust_target_include retains a destination before any fresh allocation can evi
 ui_dust_target_visit :: proc(ordinal, span: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim.odin#L135)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim.odin#L135)
 
 ui_dust_target_visit reverses binary digits to distribute claims across document rows.
 
@@ -1276,7 +1276,7 @@ ui_dust_target_visit reverses binary digits to distribute claims across document
 ui_dust_test_appearance_near :: proc(t: ^testing.T, first, second: Ui_Dust_Appearance) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L68)
 
 Compare copied appearance with tolerances for accumulated floating-point clocks.
 
@@ -1288,7 +1288,7 @@ Compare copied appearance with tolerances for accumulated floating-point clocks.
 ui_dust_test_emit_line :: proc(system: ^Ui_Dust_System, count: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L17)
 
 Emit `count` deterministic ink samples spread across a wide source line.
 
@@ -1300,7 +1300,7 @@ Emit `count` deterministic ink samples spread across a wide source line.
 ui_dust_test_fill_reclaim_capacity :: proc(system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L319)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L319)
 
 Fill a maximum-capacity matching case and retain bounded target demand.
 
@@ -1312,7 +1312,7 @@ Fill a maximum-capacity matching case and retain bounded target demand.
 ui_dust_test_formation :: proc(system: ^Ui_Dust_System, generation: u64, target: geometry.Vector2) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/arrival_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/arrival_test.odin#L7)
 
 Start one falling-ink arrival with a single fixed target ready to descend.
 
@@ -1324,7 +1324,7 @@ Start one falling-ink arrival with a single fixed target ready to descend.
 ui_dust_test_free_chain :: proc(t: ^testing.T, system: ^Ui_Dust_System, seen: []bool) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L37)
 
 Verify free holes do not alias live slots or retain an arrival target.
 
@@ -1336,7 +1336,7 @@ Verify free holes do not alias live slots or retain an arrival target.
 ui_dust_test_phase_count :: proc(system: ^Ui_Dust_System, phase: Ui_Dust_Phase) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L54)
 
 Count one material phase without relying on physical slot density.
 
@@ -1348,7 +1348,7 @@ Count one material phase without relying on physical slot density.
 ui_dust_test_reclaim_targets :: proc(system: ^Ui_Dust_System, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reclaim_test.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reclaim_test.odin#L65)
 
 Stage a deterministic sampled line for one reclaim-capable formation.
 
@@ -1360,7 +1360,7 @@ Stage a deterministic sampled line for one reclaim-capable formation.
 ui_dust_test_reveal :: proc(system: ^Ui_Dust_System) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/reveal_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/reveal_test.odin#L8)
 
 Start one draw-in arrival over two separated ink lines of different widths.
 
@@ -1372,7 +1372,7 @@ Start one draw-in arrival over two separated ink lines of different widths.
 ui_dust_test_slot_invariants :: proc(t: ^testing.T, system: ^Ui_Dust_System) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/slots_test.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/slots_test.odin#L6)
 
 Verify every initialized slot belongs to exactly one live or free chain.
 
@@ -1384,7 +1384,7 @@ Verify every initialized slot belongs to exactly one live or free chain.
 ui_dust_test_system :: proc(viewport: geometry.Rectangle) -> ^Ui_Dust_System {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects_test.odin#L7)
 
 Create one heap-backed test system so fixed SoA storage stays off the test stack.
 
@@ -1396,7 +1396,7 @@ Create one heap-backed test system so fixed SoA storage stays off the test stack
 ui_dust_test_velocity_derivative :: proc(t: ^testing.T, system: ^Ui_Dust_System, arrival: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/motion_test.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/motion_test.odin#L192)
 
 Verify derivatives include sway by comparing against central position differences.
 
@@ -1408,7 +1408,7 @@ Verify derivatives include sway by comparing against central position difference
 ui_dust_validate_context :: proc(system: ^Ui_Dust_System, visual: Ui_Dust_Visual_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/effects.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/effects.odin#L19)
 
 ui_dust_validate_context cancels effects made stale by display changes.
 
@@ -1420,7 +1420,7 @@ ui_dust_validate_context cancels effects made stale by display changes.
 ui_dust_visibility_preserves_complementary_handoff :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility_test.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility_test.odin#L7)
 
 Verify crisp opacity and forming opacity remain complementary during handoff.
 
@@ -1432,7 +1432,7 @@ Verify crisp opacity and forming opacity remain complementary during handoff.
 ui_dust_visibility_tracks_draw_in_masks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility_test.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility_test.odin#L29)
 
 Verify draw-in departure samples mirror hidden, feathered and fully revealed ink.
 
@@ -1446,7 +1446,7 @@ Verify draw-in departure samples mirror hidden, feathered and fully revealed ink
 Ui_Dust_Appearance :: struct {position: geometry.Vector2, velocity: geometry.Vector2, tint: color.Color_RGBA8, alpha: f32, size: f32, sprite_index: u8, ink_style: Ui_Dust_Ink}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L199)
 
 Ui_Dust_Appearance is a copied visible state for drawing and future transfers.
 
@@ -1458,7 +1458,7 @@ Ui_Dust_Appearance is a copied visible state for drawing and future transfers.
 Ui_Dust_Crisp_Visibility :: struct {alpha: f32, row_count: int, rows: [UI_DUST_DRAW_IN_MAX_ROWS]Ui_Dust_Reveal_Row, fronts: [UI_DUST_DRAW_IN_MAX_ROWS]f32, progress: [UI_DUST_DRAW_IN_MAX_ROWS]f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/visibility.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/visibility.odin#L6)
 
 Ui_Dust_Crisp_Visibility retains mask opacity before a replacement releases arrivals.
 
@@ -1470,7 +1470,7 @@ Ui_Dust_Crisp_Visibility retains mask opacity before a replacement releases arri
 Ui_Dust_Ink :: struct {monochrome: color.Color_RGBA8, increased: color.Color_RGBA8, authored: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L115)
 
 Ui_Dust_Ink retains bounded display-prepared color variants through material transfers.
 
@@ -1482,7 +1482,7 @@ Ui_Dust_Ink retains bounded display-prepared color variants through material tra
 Ui_Dust_Match_Link :: struct {previous: int, next: int, older: int, newer: int, bin: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L131)
 
 Ui_Dust_Match_Link supports constant-time removal from spatial and fallback chains.
 
@@ -1494,7 +1494,7 @@ Ui_Dust_Match_Link supports constant-time removal from spatial and fallback chai
 Ui_Dust_Match_Search :: struct {tested: int, best: int, distance: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L140)
 
 Ui_Dust_Match_Search bounds candidate work for one deterministic target search.
 
@@ -1506,7 +1506,7 @@ Ui_Dust_Match_Search bounds candidate work for one deterministic target search.
 Ui_Dust_Particle :: struct {phase: Ui_Dust_Phase, pos_x: f32, pos_y: f32, vel_x: f32, vel_y: f32, start_x: f32, start_y: f32, start_velocity_x: f32, start_velocity_y: f32, flight_elapsed: f32, age: f32, rest_age: f32, life: f32, size: f32, sway_amplitude: f32, sway_frequency: f32, sway_phase: f32, target_color: color.Color_RGBA8, color: color.Color_RGBA8, ink_style: Ui_Dust_Ink, target_ink_style: Ui_Dust_Ink, dust_sprite_index: u8, target_x: f32, target_y: f32, drop: f32, lateral: f32, delay: f32, duration: f32, captured: bool, captured_alpha: f32, target_size: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L163)
 
 Ui_Dust_Particle owns one pane-space fragment and any assigned arrival target.
 `age` counts seconds since emission; `flight_elapsed` is the departure clock,
@@ -1520,7 +1520,7 @@ independent of original age. `life` is the fade duration after resting.
 Ui_Dust_Reveal_Bin :: struct {left: f32, right: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L83)
 
 Ui_Dust_Reveal_Bin accumulates the horizontal ink extent of one vertical bin.
 A bin is empty while `left > right`.
@@ -1533,7 +1533,7 @@ A bin is empty while `left > right`.
 Ui_Dust_Reveal_Row :: struct {top: f32, bottom: f32, left: f32, right: f32, start: f32, sweep: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L90)
 
 Ui_Dust_Reveal_Row is one staggered draw-in band. `top` and `bottom` tile the
 viewport; `left` and `right` bound the row's sampled ink.
@@ -1546,7 +1546,7 @@ viewport; `left` and `right` bound the row's sampled ink.
 Ui_Dust_Slot_Order :: struct {generation: u64, previous: int, next: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L154)
 
 Ui_Dust_Slot_Order links original emissions independently of phase changes.
 Links store index + 1, with zero meaning none; free slots use only `next`.
@@ -1559,7 +1559,7 @@ Links store index + 1, with zero meaning none; free slots use only `next`.
 Ui_Dust_Slot_Ref :: struct {index: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L147)
 
 Ui_Dust_Slot_Ref rejects borrowers after retirement or reuse of a physical slot.
 
@@ -1571,7 +1571,7 @@ Ui_Dust_Slot_Ref rejects borrowers after retirement or reuse of a physical slot.
 Ui_Dust_System :: struct {transition: Ui_Dust_Transition, particles: #soa[UI_DUST_TOTAL_PARTICLES]Ui_Dust_Particle, order: [UI_DUST_TOTAL_PARTICLES]Ui_Dust_Slot_Order, initialized_slots: int, free_head: int, live_head: int, live_tail: int, live_count: int, eviction_count: u64, formation_reclaimed: int, formation_fresh: int, arrival_completed_count: u64, arrival_cancelled_count: u64, arrival_completed_duration: f32, particle_count: int, rng_state: rand.Xoshiro256_Random_State, arrival_count: int, arrival_emitted: int, arrival_rng_state: rand.Xoshiro256_Random_State, targets: [UI_DUST_MAX_ARRIVAL_PARTICLES]Ui_Dust_Target, target_count: int, match_bins: [UI_DUST_MATCH_GRID * UI_DUST_MATCH_GRID]int, match_links: [UI_DUST_TOTAL_PARTICLES]Ui_Dust_Match_Link, match_head: int, reveal_bins: [UI_DUST_DRAW_IN_ROW_BINS]Ui_Dust_Reveal_Bin, reveal_rows: [UI_DUST_DRAW_IN_MAX_ROWS]Ui_Dust_Reveal_Row, reveal_row_count: int, incoming_active: bool, incoming_style: Ui_Dust_Arrival_Style, incoming_awaiting_targets: bool, incoming_wait: f32, incoming_elapsed: f32, incoming_generation: u64, viewport: geometry.Rectangle, scroll_y: f32, visual_signature: u64, viewport_initialized: bool, departure_context_pending: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L221)
 
 Ui_Dust_System owns a shared fixed pool and one arrival effect. Live slots are
 linked in original emission order; holes are reused before oldest-live eviction.
@@ -1585,7 +1585,7 @@ linked in original emission order; holes are reused before oldest-live eviction.
 Ui_Dust_Target :: struct {position: geometry.Vector2, ink: [4]u8, coverage: u8, claim: Ui_Dust_Slot_Ref, style: Ui_Dust_Ink}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L122)
 
 Ui_Dust_Target retains original ink and its precomputed display variants.
 
@@ -1597,6 +1597,6 @@ Ui_Dust_Target retains original ink and its precomputed display variants.
 Ui_Dust_Visual_Context :: struct {visible: bool, reduced_motion: bool, viewport: geometry.Rectangle, scroll_y: f32, visual_signature: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/particles/ui_dust/model.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/particles/ui_dust/model.odin#L210)
 
 Ui_Dust_Visual_Context identifies one valid visible presentation viewport.

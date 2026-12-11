@@ -2,13 +2,13 @@
 
 # Odin Package `presentation_model`
 
-Source: [`src/bridge/presentation`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation)
+Source: [`src/bridge/presentation`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation)
 
 Maximum canonical presentation source admitted by native transport.
 
 ## Source Files
 
-- [`src/bridge/presentation/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation/model.odin)
+- [`src/bridge/presentation/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation/model.odin)
 
 ## Constants
 
@@ -20,7 +20,7 @@ Maximum canonical presentation source admitted by native transport.
 PRESENTATION_MAX_COMPOSED_SOURCE_BYTES :: PRESENTATION_MAX_SOURCE_BYTES + 4 * 1024 + 2
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation/model.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation/model.odin#L7)
 
 Native compositions retain one producer body, a 4 KiB note, and their separator.
 
@@ -32,7 +32,7 @@ Native compositions retain one producer body, a 4 KiB note, and their separator.
 PRESENTATION_MAX_SOURCE_BYTES :: 32 * 1024
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation/model.odin#L4)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation/model.odin#L4)
 
 Maximum canonical presentation source admitted by native transport.
 
@@ -46,7 +46,7 @@ Maximum canonical presentation source admitted by native transport.
 Presentation_Mime :: enum u8 {Text_Plain, Text_Latex}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation/model.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation/model.odin#L10)
 
 Presentation_Mime identifies the language of canonical presentation bytes.
 
@@ -60,6 +60,6 @@ Presentation_Mime identifies the language of canonical presentation bytes.
 Presented_Text :: struct {mime: Presentation_Mime, bytes: []u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/bridge/presentation/model.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/bridge/presentation/model.odin#L16)
 
 Presented_Text borrows exact bytes from an inbox batch or an explicit owner-local source slot.

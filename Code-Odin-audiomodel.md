@@ -2,11 +2,11 @@
 
 # Odin Package `audiomodel`
 
-Source: [`src/audio/model`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/audio/model)
+Source: [`src/audio/model`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/audio/model)
 
 ## Source Files
 
-- [`src/audio/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/audio/model/model.odin)
+- [`src/audio/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/audio/model/model.odin)
 
 ## Structs
 
@@ -18,7 +18,7 @@ Source: [`src/audio/model`](https://github.com/derekshoneycutt/Euclid/blob/416c3
 Chalk_Audio_Runtime :: struct {drawing_active: bool, julia_drawing_active: bool, native_drawing_sources: [NATIVE_DRAWING_SOURCE_CAPACITY]Chalk_Drawing_Source, gain: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/audio/model/model.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/audio/model/model.odin#L12)
 
 Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
 
@@ -30,6 +30,6 @@ Chalk_Audio_Runtime retains display-independent drawing-audio policy state.
 Chalk_Drawing_Source :: struct {identity: u64, active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/audio/model/model.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/audio/model/model.odin#L6)
 
 Chalk_Drawing_Source tracks one native producer independently of Julia activity.

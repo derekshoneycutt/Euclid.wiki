@@ -2,11 +2,11 @@
 
 # Odin Package `main`
 
-Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src)
+Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src)
 
 ## Source Files
 
-- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/main.odin)
+- [`src/main.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/main.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a
 main :: proc() {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/main.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/main.odin#L34)
 
 Run the process allocation envelope and return its result to the OS.
 
@@ -30,6 +30,6 @@ Run the process allocation envelope and return its result to the OS.
 run_debug_application :: proc() -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/main.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/main.odin#L15)
 
 Run with allocation evidence enabled for debug process builds.

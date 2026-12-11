@@ -2,16 +2,16 @@
 
 # Odin Package `storage`
 
-Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage)
+Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage)
 
 ## Source Files
 
-- [`src/core/storage/arena_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin)
-- [`src/core/storage/arena_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner_test.odin)
-- [`src/core/storage/bounded_builder.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin)
-- [`src/core/storage/bounded_builder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin)
-- [`src/core/storage/tlsf_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin)
-- [`src/core/storage/tlsf_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin)
+- [`src/core/storage/arena_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin)
+- [`src/core/storage/arena_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner_test.odin)
+- [`src/core/storage/bounded_builder.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin)
+- [`src/core/storage/bounded_builder_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin)
+- [`src/core/storage/tlsf_owner.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin)
+- [`src/core/storage/tlsf_owner_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin)
 
 ## Constants
 
@@ -23,7 +23,7 @@ Source: [`src/core/storage`](https://github.com/derekshoneycutt/Euclid/blob/416c
 ARENA_OWNER_DEFAULT_RESERVATION :: uint(mem.Megabyte)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L8)
 
 Default first-block virtual-memory reservation for a growing arena owner.
 
@@ -37,7 +37,7 @@ Default first-block virtual-memory reservation for a growing arena owner.
 Bounded_Builder_Status :: enum {Ok, Invalid_Argument, Limit_Exceeded, Allocation_Failed, Sealed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L6)
 
 Report the result of a bounded builder mutation or lifecycle request.
 
@@ -51,7 +51,7 @@ Report the result of a bounded builder mutation or lifecycle request.
 Arena_Owner_Init_Proc :: proc(arena: ^vmem.Arena, reservation: uint) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L19)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L19)
 
 Initialize a supplied virtual arena with one explicit first-block reservation.
 
@@ -71,7 +71,7 @@ Returns:
 arena_owner_allocator :: proc(owner: ^Arena_Owner) -> runtime.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L92)
 
 Return the allocator for a live owner, or a zero allocator otherwise.
 
@@ -89,7 +89,7 @@ Returns:
 arena_owner_committed :: proc(owner: ^Arena_Owner) -> uint {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L235)
 
 Sum committed bytes across the live growing-arena block chain.
 
@@ -107,7 +107,7 @@ Returns:
 arena_owner_destroy :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L124)
 
 Destroy virtual storage while retaining terminal high-water diagnostics.
 
@@ -126,7 +126,7 @@ Side effects:
 arena_owner_diagnostics :: proc(owner: ^Arena_Owner) -> Arena_Owner_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L145)
 
 Snapshot current and lifetime-high arena usage for evidence and diagnostics.
 
@@ -147,7 +147,7 @@ Side effects:
 arena_owner_growing_init :: proc(arena: ^vmem.Arena, reservation: uint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L206)
 
 Adapt Odin's allocator-error result to the owner initialization contract.
 
@@ -166,7 +166,7 @@ Returns:
 arena_owner_init :: proc(owner: ^Arena_Owner, reservation := ARENA_OWNER_DEFAULT_RESERVATION) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L79)
 
 Initialize one growing arena with an explicit first-block reservation.
 
@@ -188,7 +188,7 @@ Side effects:
 arena_owner_init_with :: proc(owner: ^Arena_Owner, reservation: uint, init_proc: Arena_Owner_Init_Proc) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L176)
 
 Initialize through a supplied primitive so failure cleanup is deterministic.
 
@@ -211,7 +211,7 @@ Side effects:
 arena_owner_reset :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L107)
 
 Reset logical usage and release growth blocks while retaining the first block.
 
@@ -230,7 +230,7 @@ Side effects:
 arena_owner_sample :: proc(owner: ^Arena_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L218)
 
 Include current arena counters in the owner's lifetime high-water values.
 
@@ -248,7 +248,7 @@ Side effects:
 arena_owner_test_init_failure :: proc(arena: ^vmem.Arena, reservation: uint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner_test.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner_test.odin#L64)
 
 Supply a deterministic failed initialization for owner cleanup tests.
 
@@ -260,7 +260,7 @@ Supply a deterministic failed initialization for owner cleanup tests.
 bounded_builder_growth_capacity :: proc(current, required, maximum: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L302)
 
 Select the smallest doubled capacity that admits `required` within `maximum`.
 
@@ -272,7 +272,7 @@ Select the smallest doubled capacity that admits `required` within `maximum`.
 bounded_builder_required_count :: proc(count, additional_count, max_count: int) -> (: int, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L289)
 
 Validate checked addition against one hard logical maximum.
 
@@ -284,7 +284,7 @@ Validate checked addition against one hard logical maximum.
 bounded_builder_test_allocator :: proc(remaining_allocations: ^int) -> mem.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L124)
 
 Create an allocator using a test-owned allocation-request counter.
 
@@ -296,7 +296,7 @@ Create an allocator using a test-owned allocation-request counter.
 bounded_builder_test_allocator_proc :: proc(allocator_data: rawptr, mode: mem.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L133)
 
 Fail allocation requests after the configured test limit is exhausted.
 
@@ -308,7 +308,7 @@ Fail allocation requests after the configured test limit is exhausted.
 bounded_byte_builder_append :: proc(builder: ^Bounded_Byte_Builder, values: []u8) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L95)
 
 Append bytes transactionally while enforcing the logical limit.
 
@@ -327,7 +327,7 @@ Returns:
 bounded_byte_builder_init :: proc(builder: ^Bounded_Byte_Builder, max_count: int, owner: ^Arena_Owner) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L64)
 
 Initialize an empty bounded byte builder without allocating storage.
 
@@ -347,7 +347,7 @@ Returns:
 bounded_byte_builder_init_with_allocator :: proc(builder: ^Bounded_Byte_Builder, max_count: int, allocator: runtime.Allocator) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L73)
 
 Initialize a byte builder through a supplied allocator for failure testing.
 
@@ -359,7 +359,7 @@ Initialize a byte builder through a supplied allocator for failure testing.
 bounded_byte_builder_reserve :: proc(builder: ^Bounded_Byte_Builder, additional_count: int) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L235)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L235)
 
 Ensure one byte builder can admit an additional populated count.
 
@@ -371,7 +371,7 @@ Ensure one byte builder can admit an additional populated count.
 bounded_byte_builder_seal :: proc(builder: ^Bounded_Byte_Builder) -> (: []u8, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L117)
 
 Seal a byte builder and return its populated storage.
 
@@ -392,7 +392,7 @@ Side effects:
 bounded_element_builder_append :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), values: []Element) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L169)
 
 Append plain elements transactionally while enforcing the logical limit.
 
@@ -411,7 +411,7 @@ Returns:
 bounded_element_builder_clear :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L185)
 
 Clear populated elements while retaining reusable allocator-owned capacity.
 
@@ -426,7 +426,7 @@ Returns:
 bounded_element_builder_init :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), max_count: int, owner: ^Arena_Owner) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L138)
 
 Initialize an empty bounded plain-element builder without allocating storage.
 
@@ -446,7 +446,7 @@ Returns:
 bounded_element_builder_init_with_allocator :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), max_count: int, allocator: runtime.Allocator) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L147)
 
 Initialize a typed builder through a supplied allocator for failure testing.
 
@@ -458,7 +458,7 @@ Initialize a typed builder through a supplied allocator for failure testing.
 bounded_element_builder_reserve :: proc(builder: ^$Builder/Bounded_Element_Builder($Element), additional_count: int) -> Bounded_Builder_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L262)
 
 Ensure one typed builder can admit an additional populated count.
 
@@ -470,7 +470,7 @@ Ensure one typed builder can admit an additional populated count.
 bounded_element_builder_seal :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> (: []Element, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L221)
 
 Seal a typed builder and return its populated storage.
 
@@ -491,7 +491,7 @@ Side effects:
 bounded_element_builder_view :: proc(builder: ^$Builder/Bounded_Element_Builder($Element)) -> (: []Element, : Bounded_Builder_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L199)
 
 Return the populated prefix of an initialized reusable element builder.
 
@@ -503,7 +503,7 @@ Return the populated prefix of an initialized reusable element builder.
 max_pool_capacity :: proc() -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L542)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L542)
 
 Reserve headroom for TLSF pool overhead before asking the library estimator.
 
@@ -515,7 +515,7 @@ Reserve headroom for TLSF pool overhead before asking the library estimator.
 storage_test_arena_owner_destroy_preserves_diagnostics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner_test.odin#L44)
 
 Release all storage and retain terminal counters for teardown evidence.
 
@@ -527,7 +527,7 @@ Release all storage and retain terminal counters for teardown evidence.
 storage_test_arena_owner_rejects_initialization_failure :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner_test.odin#L9)
 
 Reject deterministic initialization failure without publishing owner state.
 
@@ -539,7 +539,7 @@ Reject deterministic initialization failure without publishing owner state.
 storage_test_arena_owner_reset_releases_growth_blocks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner_test.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner_test.odin#L21)
 
 Retain the first block, release growth blocks, and preserve peak diagnostics.
 
@@ -551,7 +551,7 @@ Retain the first block, release growth blocks, and preserve peak diagnostics.
 storage_test_bounded_byte_builder_enforces_exact_limit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L9)
 
 Verify byte builders admit the exact limit and reject one byte beyond it.
 
@@ -563,7 +563,7 @@ Verify byte builders admit the exact limit and reject one byte beyond it.
 storage_test_bounded_byte_builder_preserves_state_on_failed_growth :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L26)
 
 Verify failed growth preserves all previously admitted byte state.
 
@@ -575,7 +575,7 @@ Verify failed growth preserves all previously admitted byte state.
 storage_test_bounded_byte_builder_seals_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L48)
 
 Verify sealing publishes the populated prefix and rejects every later mutation.
 
@@ -587,7 +587,7 @@ Verify sealing publishes the populated prefix and rejects every later mutation.
 storage_test_bounded_element_builder_bounds_geometric_waste :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L69)
 
 Verify typed builders preserve values and bound abandoned geometric capacity.
 
@@ -599,7 +599,7 @@ Verify typed builders preserve values and bound abandoned geometric capacity.
 storage_test_bounded_element_builder_clear_reuses_capacity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder_test.odin#L98)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder_test.odin#L98)
 
 Verify reusable element builders clear content without abandoning capacity.
 
@@ -611,7 +611,7 @@ Verify reusable element builders clear content without abandoning capacity.
 storage_test_tlsf_owner_backing_failure_releases_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L167)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L167)
 
 Release provisional pool metadata when backing acquisition fails.
 
@@ -623,7 +623,7 @@ Release provisional pool metadata when backing acquisition fails.
 storage_test_tlsf_owner_failed_resize_keeps_old_allocation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L107)
 
 Keep a committed allocation intact when growth for its replacement fails.
 
@@ -635,7 +635,7 @@ Keep a committed allocation intact when growth for its replacement fails.
 storage_test_tlsf_owner_grows_and_preserves_live_pointers :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L15)
 
 Grow beyond the first pool without moving allocations already returned.
 
@@ -647,7 +647,7 @@ Grow beyond the first pool without moving allocations already returned.
 storage_test_tlsf_owner_metadata_failure_keeps_committed_pool :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L141)
 
 Leave the current owner usable when pool metadata allocation fails.
 
@@ -659,7 +659,7 @@ Leave the current owner usable when pool metadata allocation fails.
 storage_test_tlsf_owner_rejects_invalid_initialization :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L191)
 
 Reject invalid initialization inputs before publishing allocator state.
 
@@ -671,7 +671,7 @@ Reject invalid initialization inputs before publishing allocator state.
 storage_test_tlsf_owner_rejects_unsupported_request :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L203)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L203)
 
 Reject requests whose TLSF class slack would exceed the supported pool range.
 
@@ -683,7 +683,7 @@ Reject requests whose TLSF class slack would exceed the supported pool range.
 storage_test_tlsf_owner_resize_is_failure_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L74)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L74)
 
 Preserve old bytes when a resize must move into a newly grown pool.
 
@@ -695,7 +695,7 @@ Preserve old bytes when a resize must move into a newly grown pool.
 storage_test_tlsf_owner_reuses_freed_blocks :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L46)
 
 Reuse freed TLSF blocks over repeated fixed-shape churn.
 
@@ -707,7 +707,7 @@ Reuse freed TLSF blocks over repeated fixed-shape churn.
 tlsf_owner_alignment_valid :: proc(alignment: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L537)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L537)
 
 Validate power-of-two alignment before passing it into TLSF.
 
@@ -719,7 +719,7 @@ Validate power-of-two alignment before passing it into TLSF.
 tlsf_owner_allocate :: proc(owner: ^Tlsf_Owner, size, alignment: int, mode: runtime.Allocator_Mode, location: runtime.Source_Code_Location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L224)
 
 Reuse existing pools before transactionally admitting one sized for this request.
 
@@ -731,7 +731,7 @@ Reuse existing pools before transactionally admitting one sized for this request
 tlsf_owner_allocate_from_pools :: proc(owner: ^Tlsf_Owner, size, alignment: int, mode: runtime.Allocator_Mode, location: runtime.Source_Code_Location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L247)
 
 Try every admitted TLSF control before allocating another pool.
 
@@ -743,7 +743,7 @@ Try every admitted TLSF control before allocating another pool.
 tlsf_owner_allocate_new_pool :: proc(owner: ^Tlsf_Owner, size, alignment: int, mode: runtime.Allocator_Mode, location: runtime.Source_Code_Location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L262)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L262)
 
 Admit a request-sized pool only after it satisfies the triggering allocation.
 
@@ -755,7 +755,7 @@ Admit a request-sized pool only after it satisfies the triggering allocation.
 tlsf_owner_allocator :: proc(owner: ^Tlsf_Owner) -> runtime.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L94)
 
 Return the allocator adapter only while the owner is live.
 
@@ -767,7 +767,7 @@ Return the allocator adapter only while the owner is live.
 tlsf_owner_allocator_proc :: proc(allocator_data: rawptr, mode: runtime.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L147)
 
 Route allocator calls through the owning TLSF pool and preserve failed resizes.
 
@@ -779,7 +779,7 @@ Route allocator calls through the owning TLSF pool and preserve failed resizes.
 tlsf_owner_create_pool :: proc(owner: ^Tlsf_Owner, payload_capacity: uint) -> (: ^Tlsf_Owner_Pool, : Tlsf_Owner_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L396)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L396)
 
 Allocate pool metadata before backing so failed bookkeeping cannot admit a pool.
 
@@ -791,7 +791,7 @@ Allocate pool metadata before backing so failed bookkeeping cannot admit a pool.
 tlsf_owner_destroy :: proc(owner: ^Tlsf_Owner) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L105)
 
 Release every pool and its tracking node while retaining terminal diagnostics.
 
@@ -803,7 +803,7 @@ Release every pool and its tracking node while retaining terminal diagnostics.
 tlsf_owner_diagnostics :: proc(owner: ^Tlsf_Owner) -> Tlsf_Owner_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L129)
 
 Observe current ownership and reuse counters without exposing allocator state.
 
@@ -815,7 +815,7 @@ Observe current ownership and reuse counters without exposing allocator state.
 tlsf_owner_dispatch :: proc(owner: ^Tlsf_Owner, request: Tlsf_Owner_Request) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L171)
 
 Dispatch one operation after validating the owner exactly once.
 
@@ -827,7 +827,7 @@ Dispatch one operation after validating the owner exactly once.
 tlsf_owner_find_pool :: proc(owner: ^Tlsf_Owner, pointer: rawptr) -> ^Tlsf_Owner_Pool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L469)
 
 Find the owning TLSF control by checking stable backing ranges.
 
@@ -839,7 +839,7 @@ Find the owning TLSF control by checking stable backing ranges.
 tlsf_owner_free :: proc(owner: ^Tlsf_Owner, pool: ^Tlsf_Owner_Pool, request: Tlsf_Owner_Request) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L195)
 
 Free one allocation through the TLSF pool that owns its address.
 
@@ -851,7 +851,7 @@ Free one allocation through the TLSF pool that owns its address.
 tlsf_owner_growth_capacity :: proc(owner: ^Tlsf_Owner, size, alignment: uint) -> (: uint, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L431)
 
 Compute checked, quantum-rounded payload capacity within TLSF's supported range.
 
@@ -863,7 +863,7 @@ Compute checked, quantum-rounded payload capacity within TLSF's supported range.
 tlsf_owner_init :: proc(owner: ^Tlsf_Owner, backing_allocator: runtime.Allocator, initial_capacity := uint(TLSF_OWNER_DEFAULT_POOL_CAPACITY), growth_quantum := uint(TLSF_OWNER_DEFAULT_GROWTH_QUANTUM)) -> Tlsf_Owner_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L63)
 
 Initialize one pool from a real allocator domain owned for this store's lifetime.
 
@@ -875,7 +875,7 @@ Initialize one pool from a real allocator domain owned for this store's lifetime
 tlsf_owner_pool_allocate :: proc(pool: ^Tlsf_Owner_Pool, size, alignment: int, mode: runtime.Allocator_Mode, location: runtime.Source_Code_Location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L485)
 
 Invoke one pool allocator without changing owner-wide accounting.
 
@@ -887,7 +887,7 @@ Invoke one pool allocator without changing owner-wide accounting.
 tlsf_owner_pool_size :: proc(payload_capacity: uint) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L455)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L455)
 
 Size one caller-backed pool for its payload plus TLSF bookkeeping.
 
@@ -899,7 +899,7 @@ Size one caller-backed pool for its payload plus TLSF bookkeeping.
 tlsf_owner_query_features :: proc(old_memory: rawptr) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L214)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L214)
 
 Advertise only allocator operations implemented by this reusable owner.
 
@@ -911,7 +911,7 @@ Advertise only allocator operations implemented by this reusable owner.
 tlsf_owner_record_allocation :: proc(owner: ^Tlsf_Owner, size: uint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L512)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L512)
 
 Record a newly live allocation and update its diagnostic high-water marks.
 
@@ -923,7 +923,7 @@ Record a newly live allocation and update its diagnostic high-water marks.
 tlsf_owner_record_free :: proc(owner: ^Tlsf_Owner, size: uint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L531)
 
 Retire accounting for one allocation returned to TLSF.
 
@@ -935,7 +935,7 @@ Retire accounting for one allocation returned to TLSF.
 tlsf_owner_record_resize :: proc(owner: ^Tlsf_Owner, old_size, new_size: uint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L521)
 
 Update live bytes after an in-place resize without changing allocation count.
 
@@ -947,7 +947,7 @@ Update live bytes after an in-place resize without changing allocation count.
 tlsf_owner_release_new_allocation :: proc(owner: ^Tlsf_Owner, allocation: []u8, size, alignment: int, location: runtime.Source_Code_Location) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L496)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L496)
 
 Free a provisional replacement if the original allocation cannot be retired.
 
@@ -959,7 +959,7 @@ Free a provisional replacement if the original allocation cannot be retired.
 tlsf_owner_request_is_valid :: proc(request: Tlsf_Owner_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L334)
 
 Reject negative sizes or unsupported alignment before calling TLSF.
 
@@ -971,7 +971,7 @@ Reject negative sizes or unsupported alignment before calling TLSF.
 tlsf_owner_resize :: proc(owner: ^Tlsf_Owner, request: Tlsf_Owner_Request) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L295)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L295)
 
 Preserve the old allocation unless a replacement has been fully acquired.
 
@@ -983,7 +983,7 @@ Preserve the old allocation unless a replacement has been fully acquired.
 tlsf_owner_resize_by_replacement :: proc(owner: ^Tlsf_Owner, old_pool: ^Tlsf_Owner_Pool, request: Tlsf_Owner_Request) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L360)
 
 Move storage only after a replacement has been successfully allocated.
 
@@ -995,7 +995,7 @@ Move storage only after a replacement has been successfully allocated.
 tlsf_owner_resize_to_zero :: proc(owner: ^Tlsf_Owner, pool: ^Tlsf_Owner_Pool, request: Tlsf_Owner_Request) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L340)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L340)
 
 Reclaim an allocation resized to zero and update its owner diagnostics.
 
@@ -1007,7 +1007,7 @@ Reclaim an allocation resized to zero and update its owner diagnostics.
 tlsf_owner_test_allocator :: proc(state: ^Tlsf_Owner_Test_Allocator_State) -> runtime.Allocator {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L223)
 
 Fail deterministic backing requests while forwarding frees to the test heap.
 
@@ -1019,7 +1019,7 @@ Fail deterministic backing requests while forwarding frees to the test heap.
 tlsf_owner_test_allocator_proc :: proc(allocator_data: rawptr, mode: runtime.Allocator_Mode, size, alignment: int, old_memory: rawptr, old_size: int, location: runtime.Source_Code_Location = #caller_location) -> (: []byte, : runtime.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner_test.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner_test.odin#L232)
 
 Count allocations while preserving normal allocator alignment and release behavior.
 
@@ -1033,7 +1033,7 @@ Count allocations while preserving normal allocator alignment and release behavi
 Arena_Owner :: struct {arena: vmem.Arena, allocator: runtime.Allocator, initial_reservation: uint, peak_used: uint, peak_reserved: uint, peak_committed: uint, reset_count: u64, destroy_count: u64, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L51)
 
 Own one growing virtual arena, its allocator, and terminal lifecycle diagnostics.
 
@@ -1049,7 +1049,7 @@ Notes:
 Arena_Owner_Diagnostics :: struct {initialized: bool, initial_reservation: uint, current_used: uint, current_reserved: uint, current_committed: uint, peak_used: uint, peak_reserved: uint, peak_committed: uint, reset_count: u64, destroy_count: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/arena_owner.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/arena_owner.odin#L26)
 
 Report live and lifetime arena usage without exposing mutable owner state.
 
@@ -1065,7 +1065,7 @@ Notes:
 Bounded_Byte_Builder :: struct {allocator: runtime.Allocator, max_count: int, storage: []u8, count: int, allocated_capacity: int, sealed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L20)
 
 Build a bounded byte sequence in allocator-owned storage.
 
@@ -1082,7 +1082,7 @@ Notes:
 Bounded_Element_Builder :: struct ($Element: typeid) {allocator: runtime.Allocator, max_count: int, storage: []Element, count: int, allocated_capacity: int, sealed: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/bounded_builder.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/bounded_builder.odin#L41)
 
 Build a bounded sequence of plain values in allocator-owned storage.
 
@@ -1100,6 +1100,6 @@ Notes:
 Tlsf_Owner :: struct {first_pool: ^Tlsf_Owner_Pool, last_pool: ^Tlsf_Owner_Pool, backing_allocator: runtime.Allocator, growth_quantum: uint, current_live_bytes: uint, retained_bytes: uint, live_allocation_count: uint, pool_count: uint, peak_live_bytes: uint, peak_allocation_count: uint, growth_failure_count: uint, destroy_count: uint, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/core/storage/tlsf_owner.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/core/storage/tlsf_owner.odin#L46)
 
 Own stable TLSF controls and caller-backed pools for one reusable allocation domain.

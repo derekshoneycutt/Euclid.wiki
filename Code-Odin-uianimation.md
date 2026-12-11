@@ -2,12 +2,12 @@
 
 # Odin Package `uianimation`
 
-Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation)
+Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation)
 
 ## Source Files
 
-- [`src/view/ui/animation/animation_controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin)
-- [`src/view/ui/animation/exercise_header_layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin)
+- [`src/view/ui/animation/animation_controls.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin)
+- [`src/view/ui/animation/exercise_header_layout.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin)
 
 ## Procedures
 
@@ -19,7 +19,7 @@ Source: [`src/view/ui/animation`](https://github.com/derekshoneycutt/Euclid/blob
 animation_collection_layout_slots :: proc(world: geometry.Rectangle, membership: bool, scale: f32, slots: ^Animation_Control_Slots) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L217)
 
 Reserve one or two bottom-right slots without changing legacy star-only geometry.
 
@@ -31,7 +31,7 @@ Reserve one or two bottom-right slots without changing legacy star-only geometry
 animation_control_admit_continuation :: proc(state: ^core.Euclid_General_State, hit: Animation_Control_Hit) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1061)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1062)
 
 Admit transport intent before it mutates the selected animation lifecycle.
 
@@ -43,7 +43,7 @@ Admit transport intent before it mutates the selected animation lifecycle.
 animation_control_button_params :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, descriptor: Animation_Control_Descriptor, mouse_input: input.Input_Frame, clip: geometry.Rectangle, enabled := true) -> uiwidgets.Icon_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L354)
 
 Build shared icon-button parameters for one animation control.
 
@@ -55,7 +55,7 @@ Build shared icon-button parameters for one animation control.
 animation_control_hit_test :: proc(world_rect: geometry.Rectangle, phase: capturemodel.Gif_Capture_Phase, point: geometry.Vector2, visibility: Animation_Control_Visibility, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L245)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L246)
 
 Return the animation-control identity under one screen-space point.
 
@@ -67,7 +67,7 @@ Return the animation-control identity under one screen-space point.
 animation_control_hit_test_remaining :: proc(slots: Animation_Control_Slots, point: geometry.Vector2, visibility: Animation_Control_Visibility) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L282)
 
 Resolve visible non-eye controls after visibility and layout have been established.
 
@@ -79,7 +79,7 @@ Resolve visible non-eye controls after visibility and layout have been establish
 animation_control_hover_geometry :: proc(rectangle: geometry.Rectangle) -> Animation_Control_Hover_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L315)
 
 Tessellate a clockwise rounded boundary for a non-overlapping triangle fan.
 
@@ -91,7 +91,7 @@ Tessellate a clockwise rounded boundary for a non-overlapping triangle fan.
 animation_control_id :: proc(id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L343)
 
 Report whether one widget identity belongs to the animation overlay.
 
@@ -103,7 +103,7 @@ Report whether one widget identity belongs to the animation overlay.
 animation_control_layout_slots :: proc(world_rect: geometry.Rectangle, favorite_visible: bool, membership_visible := false, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Animation_Control_Slots {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L159)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L160)
 
 Anchor transport controls bottom-left and eligible Favorites bottom-right.
 
@@ -115,7 +115,7 @@ Anchor transport controls bottom-left and eligible Favorites bottom-right.
 animation_controls_retire_overlay :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L973)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L974)
 
 Retire hidden popup, press and tooltip owners before their controls are prepared.
 
@@ -127,7 +127,7 @@ Retire hidden popup, press and tooltip owners before their controls are prepared
 animation_controls_visible :: proc(phase: capturemodel.Gif_Capture_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L120)
 
 Report whether animation controls should be presented and interactive.
 
@@ -139,7 +139,7 @@ Report whether animation controls should be presented and interactive.
 animation_favorite_eligible :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L154)
 
 Report whether the current selection can be placed in Favorites.
 
@@ -151,7 +151,7 @@ Report whether the current selection can be placed in Favorites.
 animation_favorite_entry :: proc(set: ^collections.Set, animation_id: uuid.Identifier) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L422)
 
 Find one existing Favorites placement for the selected canonical animation.
 
@@ -163,7 +163,7 @@ Find one existing Favorites placement for the selected canonical animation.
 animation_favorite_make_mutation :: proc(set: ^collections.Set, animation_id: uuid.Identifier, entry_id: uuid.Identifier, active: bool) -> (: collections.Mutation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L548)
 
 Build an identity-qualified mutation for the current favorite membership.
 
@@ -175,7 +175,7 @@ Build an identity-qualified mutation for the current favorite membership.
 animation_favorite_new_entry_id :: proc(set: ^collections.Set) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L438)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L439)
 
 Generate a collision-checked random identity for one new placement.
 
@@ -187,7 +187,7 @@ Generate a collision-checked random identity for one new placement.
 animation_favorite_target :: proc(ji: ^bridgemodel.Euclid_Julia_Interface) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L139)
 
 Resolve the selected canonical animation eligible for Favorites membership.
 
@@ -199,7 +199,7 @@ Resolve the selected canonical animation eligible for Favorites membership.
 animation_inspection_view_glyph_points :: proc(rectangle: geometry.Rectangle, progress: f32) -> [4]geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1381)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1385)
 
 Interpolate the inspection glyph from an isometric diamond to a square.
 
@@ -211,7 +211,7 @@ Interpolate the inspection glyph from an isometric diamond to a square.
 animation_inspection_view_retire :: proc(state: ^core.Euclid_General_State, eye_available: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L947)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L948)
 
 Retire ownership when the completed-only control is no longer eligible.
 
@@ -223,7 +223,7 @@ Retire ownership when the completed-only control is no longer eligible.
 animation_inspection_view_status :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Inspection_View_Control_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L126)
 
 Resolve shared inspection-view eligibility for drawing and interaction routing.
 
@@ -235,7 +235,7 @@ Resolve shared inspection-view eligibility for drawing and interaction routing.
 apply_animation_control_hit :: proc(state: ^core.Euclid_General_State, hit: Animation_Control_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1089)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1090)
 
 Apply reset and pause requests to their display-owned animation state.
 
@@ -247,7 +247,7 @@ Apply reset and pause requests to their display-owned animation state.
 apply_animation_fast_forward :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1127)
 
 Cycle remembered speed during playback or request the held completed figure.
 
@@ -259,7 +259,7 @@ Cycle remembered speed during playback or request the held completed figure.
 cancel_gif_capture_if_paused_mid_capture :: proc(state: ^core.Euclid_General_State, ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1144)
 
 Cancel an in-flight GIF capture when refresh interrupts a paused capture.
 
@@ -271,7 +271,7 @@ Cancel an in-flight GIF capture when refresh interrupts a paused capture.
 draw_encoded_animation_control_backing :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, hovered, pressed: bool, toggle_active: bool) -> color.Color_RGBA8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1298)
 
 Draw the animation-control backing state below its existing glyph.
 
@@ -283,7 +283,7 @@ Draw the animation-control backing state below its existing glyph.
 draw_encoded_animation_control_hover :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1270)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1274)
 
 Encode one atomic rounded fill; disjoint fan triangles keep alpha uniform.
 
@@ -295,7 +295,7 @@ Encode one atomic rounded fill; disjoint fan triangles keep alpha uniform.
 draw_encoded_animation_control_panel :: proc(encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, scale := f32(1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1316)
 
 Draw matching background and border chrome for either animation-control group.
 
@@ -307,7 +307,7 @@ Draw matching background and border chrome for either animation-control group.
 draw_encoded_animation_controls :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1326)
 
 Encode the prepared overlay with font-independent transport and visibility glyphs.
 
@@ -319,7 +319,7 @@ Encode the prepared overlay with font-independent transport and visibility glyph
 draw_encoded_animation_eye :: proc(encoder: ^native.Draw_Encoder, result: uiwidgets.Icon_Button_Result, hidden: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1645)
 
 Encode a borderless eye with a diagonal slash only while controls are hidden.
 
@@ -331,7 +331,7 @@ Encode a borderless eye with a diagonal slash only while controls are hidden.
 draw_encoded_animation_inspection_view :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1358)
 
 Draw the completed-figure view control before any hidden-overlay return.
 
@@ -343,7 +343,7 @@ Draw the completed-figure view control before any hidden-overlay return.
 draw_encoded_animation_speed :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1561)
 
 Draw one compact speed button using the same slot size as restart and pause.
 
@@ -355,7 +355,7 @@ Draw one compact speed button using the same slot size as restart and pause.
 draw_encoded_animation_transport :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1538)
 
 Encode the transport panel and its restart, pause and speed controls.
 
@@ -367,7 +367,7 @@ Encode the transport panel and its restart, pause and speed controls.
 draw_encoded_completed_glyph :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, tint: color.Color_RGBA8, scale: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1584)
 
 Show fast-forward with an end stop while the control means completed form.
 
@@ -379,7 +379,7 @@ Show fast-forward with an end stop while the control means completed form.
 draw_encoded_control_glyph :: proc(encoder: ^native.Draw_Encoder, icon: uiwidgets.Icon_Button_Id, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8, favorite_active := false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1193)
 
 draw_encoded_control_glyph encodes one refresh, pause, or play symbol.
 
@@ -391,7 +391,7 @@ draw_encoded_control_glyph encodes one refresh, pause, or play symbol.
 draw_encoded_exercise_header :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Exercise_Header_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1415)
 
 Draw a bounded one-line preview and close control in the shared board-control style.
 
@@ -403,7 +403,7 @@ Draw a bounded one-line preview and close control in the shared board-control st
 draw_encoded_exercise_header_close :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, button: uiwidgets.Icon_Button_Result, slot: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1511)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1515)
 
 Draw the shared close control as an X inside its captured button geometry.
 
@@ -415,7 +415,7 @@ Draw the shared close control as an X inside its captured button geometry.
 draw_encoded_exercise_header_content :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Exercise_Header_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1461)
 
 Draw the wrapped body, its bounded viewport, and its shared scrollbar.
 
@@ -427,7 +427,7 @@ Draw the wrapped body, its bounded viewport, and its shared scrollbar.
 draw_encoded_exercise_header_disclosure :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, button: uiwidgets.Icon_Button_Result, expanded: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1489)
 
 Draw the directional chevron while preserving the registered button state.
 
@@ -439,7 +439,7 @@ Draw the directional chevron while preserving the registered button state.
 draw_encoded_exercise_header_row :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Exercise_Header_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1433)
 
 Draw a one-line preview or expanded title and the two accessible controls.
 
@@ -451,7 +451,7 @@ Draw a one-line preview or expanded title and the two accessible controls.
 draw_encoded_favorite_star :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, outline_color: color.Color_RGBA8, active: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1235)
 
 Draw one outlined or filled five-point Favorites star.
 
@@ -463,7 +463,7 @@ Draw one outlined or filled five-point Favorites star.
 draw_encoded_membership_control :: proc(encoder: ^native.Draw_Encoder, prepared: Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1672)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1676)
 
 Draw a vertical ellipsis, preserving the same backing, hit geometry and focus as other controls.
 
@@ -475,7 +475,7 @@ Draw a vertical ellipsis, preserving the same backing, hit geometry and focus as
 draw_encoded_playback_badge :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, tint: color.Color_RGBA8, rate: animationmodel.Playback_Rate) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1620)
 
 Draw a contrasting 2 or 4 inside the glyph's bottom-right circle without font residency.
 
@@ -487,7 +487,7 @@ Draw a contrasting 2 or 4 inside the glyph's bottom-right circle without font re
 draw_encoded_refresh_glyph :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, draw_color: color.Color_RGBA8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1154)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1158)
 
 draw_encoded_refresh_glyph encodes the two-arrow refresh symbol.
 
@@ -499,7 +499,7 @@ draw_encoded_refresh_glyph encodes the two-arrow refresh symbol.
 draw_encoded_speed_glyph :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, tint: color.Color_RGBA8, rate: animationmodel.Playback_Rate, scale := f32(1)) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1599)
 
 Encode crossed-out fast-forward at normal speed, otherwise an inset circular rate badge.
 
@@ -511,7 +511,7 @@ Encode crossed-out fast-forward at normal speed, otherwise an inset circular rat
 exercise_header_button_size :: proc(row_height, padding, requested: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L223)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L223)
 
 Compute a safe square button size for compact board heights.
 
@@ -523,7 +523,7 @@ Compute a safe square button size for compact board heights.
 exercise_header_expand_layout :: proc(world: geometry.Rectangle, source: string, metrics: Exercise_Header_Metrics, layout: ^Exercise_Header_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L124)
 
 Add a one-third-height scrolling viewport and measure its wrapped content.
 
@@ -535,7 +535,7 @@ Add a one-third-height scrolling viewport and measure its wrapped content.
 exercise_header_finish_layout :: proc(request: Exercise_Header_Layout_Request) -> Exercise_Header_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L86)
 
 Resolve expanded geometry after the measured preview decides disclosure visibility.
 
@@ -547,7 +547,7 @@ Resolve expanded geometry after the measured preview decides disclosure visibili
 exercise_header_layout :: proc(world: geometry.Rectangle, source: string, expanded: bool, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT) -> Exercise_Header_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L58)
 
 Measure wrapping and place the bounded prompt overlay within the board.
 
@@ -559,7 +559,7 @@ Measure wrapping and place the bounded prompt overlay within the board.
 exercise_header_layout_slots :: proc(world: geometry.Rectangle, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Exercise_Header_Slots {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L236)
 
 Build the text span used before a header has a measured source layout.
 
@@ -571,7 +571,7 @@ Build the text span used before a header has a measured source layout.
 exercise_header_metrics :: proc(control_size_percent, text_size_percent: int) -> Exercise_Header_Metrics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L193)
 
 Derive display scale and measured text metrics from the current preferences.
 
@@ -583,7 +583,7 @@ Derive display scale and measured text metrics from the current preferences.
 exercise_header_panel :: proc(world: geometry.Rectangle, metrics: Exercise_Header_Metrics, row_height, button_size: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L209)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L209)
 
 Place a row before or after disclosure visibility is known.
 
@@ -595,7 +595,7 @@ Place a row before or after disclosure visibility is known.
 exercise_header_prepare_scroll :: proc(state: ^core.Euclid_General_State, layout: Exercise_Header_Layout, mouse_input: input.Input_Frame) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L791)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L792)
 
 Prepare bounded header scrolling through the shared UI scroll-container owner.
 
@@ -607,7 +607,7 @@ Prepare bounded header scrolling through the shared UI scroll-container owner.
 exercise_header_refine_scroll_route :: proc(ui: ^viewmodel.Euclid_Ui_Runtime_State, scroll: uiwidgets.Scroll_Container_Update_Result, mouse_input: input.Input_Frame) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L829)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L830)
 
 Refine pointer and wheel ownership after the prepared scrollbar geometry is known.
 
@@ -619,7 +619,7 @@ Refine pointer and wheel ownership after the prepared scrollbar geometry is know
 exercise_header_register_prompt :: proc(state: ^core.Euclid_General_State, layout: Exercise_Header_Layout, source: string, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L857)
 
 Publish the full plain-text prompt and its current scroll range to accessibility.
 
@@ -631,7 +631,7 @@ Publish the full plain-text prompt and its current scroll range to accessibility
 exercise_header_release_close_press :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L710)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L711)
 
 Release the close button's capture before hiding the widget that owns it.
 
@@ -643,7 +643,7 @@ Release the close button's capture before hiding the widget that owns it.
 exercise_header_release_scroll :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L782)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L783)
 
 Release the shared scrollbar capture when the header collapses or becomes hidden.
 
@@ -655,7 +655,7 @@ Release the shared scrollbar capture when the header collapses or becomes hidden
 exercise_header_row_height :: proc(world: geometry.Rectangle, metrics: Exercise_Header_Metrics) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L229)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L229)
 
 Compute the collapsed row's board-clipped height before overflow is known.
 
@@ -667,7 +667,7 @@ Compute the collapsed row's board-clipped height before overflow is known.
 exercise_header_row_slots :: proc(panel: geometry.Rectangle, padding, button_size, gap: f32, overflow: bool) -> Exercise_Header_Row_Slots {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/exercise_header_layout.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/exercise_header_layout.odin#L162)
 
 Keep the preview text area clear of its disclosure and close buttons.
 
@@ -679,7 +679,7 @@ Keep the preview text area clear of its disclosure and close buttons.
 prepare_animation_control_button :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, descriptor: Animation_Control_Descriptor, mouse_input: input.Input_Frame, clip: geometry.Rectangle, enabled := true) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L398)
 
 Resolve one animation-control button and offer its label as the tooltip text.
 
@@ -693,7 +693,7 @@ A pointer press dismisses the control's tooltip until the pointer leaves it.
 prepare_animation_controls :: proc(state: ^core.Euclid_General_State, mouse_input: input.Input_Frame) -> Animation_Control_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L584)
 
 Resolve animation-control interaction and commit its actions before simulation.
 
@@ -705,7 +705,7 @@ Resolve animation-control interaction and commit its actions before simulation.
 prepare_animation_favorite_control :: proc(state: ^core.Euclid_General_State, target: ^bridgemodel.Euclid_Julia_Animation_Interface, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> (: uiwidgets.Icon_Button_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L459)
 
 Prepare the Favorites control only for a canonical eligible selection.
 
@@ -717,7 +717,7 @@ Prepare the Favorites control only for a canonical eligible selection.
 prepare_animation_inspection_view_control :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, status: viewmodel.Ui_Inspection_View_Control_Status, mouse_input: input.Input_Frame) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L637)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L638)
 
 Prepare the persistent inspection control and queue its accepted target.
 
@@ -729,7 +729,7 @@ Prepare the persistent inspection control and queue its accepted target.
 prepare_animation_membership_control :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, mouse_input: input.Input_Frame, visible: bool) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1003)
 
 Open a selection-bound destination popup from the star-adjacent ellipsis.
 
@@ -741,7 +741,7 @@ Open a selection-bound destination popup from the star-adjacent ellipsis.
 prepare_animation_overlay :: proc(state: ^core.Euclid_General_State, mouse_input: input.Input_Frame, favorite_target: ^bridgemodel.Euclid_Julia_Animation_Interface, prepared: ^Animation_Control_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L888)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L889)
 
 Prepare expanded controls and commit their transport and collection actions.
 
@@ -753,7 +753,7 @@ Prepare expanded controls and commit their transport and collection actions.
 prepare_animation_speed_control :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> (: uiwidgets.Icon_Button_Result, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L1023)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L1024)
 
 Publish current rate and disable all speed activation routes during GIF capture.
 
@@ -765,7 +765,7 @@ Publish current rate and disable all speed activation routes during GIF capture.
 prepare_animation_transport_controls :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> (: uiwidgets.Icon_Button_Result, : uiwidgets.Icon_Button_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L486)
 
 Prepare refresh and pause while the animation overlay is expanded.
 
@@ -777,7 +777,7 @@ Prepare refresh and pause while the animation overlay is expanded.
 prepare_animation_visibility_control :: proc(state: ^core.Euclid_General_State, slots: Animation_Control_Slots, mouse_input: input.Input_Frame) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L922)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L923)
 
 Toggle overlay visibility without changing playback or collection membership.
 
@@ -789,7 +789,7 @@ Toggle overlay visibility without changing playback or collection membership.
 prepare_exercise_header :: proc(state: ^core.Euclid_General_State, mouse_input: input.Input_Frame) -> Exercise_Header_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L674)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L675)
 
 Prepare the persistent header while the animation-control eye is showing it.
 
@@ -801,7 +801,7 @@ Prepare the persistent header while the animation-control eye is showing it.
 prepare_exercise_header_close :: proc(state: ^core.Euclid_General_State, layout: Exercise_Header_Layout, mouse_input: input.Input_Frame) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L769)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L770)
 
 Register the independent close button and return its pointer result.
 
@@ -813,7 +813,7 @@ Register the independent close button and return its pointer result.
 prepare_exercise_header_disclosure :: proc(state: ^core.Euclid_General_State, source: string, mouse_input: input.Input_Frame, layout: ^Exercise_Header_Layout) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L738)
 
 Register and apply disclosure activation before preparing the body viewport.
 
@@ -825,7 +825,7 @@ Register and apply disclosure activation before preparing the body viewport.
 prepare_exercise_header_layout :: proc(state: ^core.Euclid_General_State, source: string) -> Exercise_Header_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L719)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L720)
 
 Resolve the current header geometry and retire scroll capture if expansion no longer fits.
 
@@ -837,7 +837,7 @@ Resolve the current header geometry and retire scroll capture if expansion no lo
 toggle_animation_favorite :: proc(state: ^core.Euclid_General_State, animation: ^bridgemodel.Euclid_Julia_Animation_Interface) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L520)
 
 Toggle membership through the existing accepted-edit and ordered-save flow.
 
@@ -851,7 +851,7 @@ Toggle membership through the existing accepted-edit and ordered-save flow.
 Animation_Control_Descriptor :: struct {id: int, rect: geometry.Rectangle, icon_id: uiwidgets.Icon_Button_Id, toggle: bool, label: string, order: u32, expanded: bool, selected: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L108)
 
 Animation_Control_Descriptor describes one overlay button instance.
 
@@ -863,7 +863,7 @@ Animation_Control_Descriptor describes one overlay button instance.
 Animation_Control_Hit :: struct {refresh_requested: bool, toggle_pause_requested: bool, cycle_speed_requested: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L81)
 
 Actions emitted by one prepared animation-control frame.
 
@@ -875,7 +875,7 @@ Actions emitted by one prepared animation-control frame.
 Animation_Control_Hover_Geometry :: struct {center: geometry.Vector2, boundary: [ANIMATION_CONTROL_HOVER_POINTS]geometry.Vector2, radius: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L100)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L101)
 
 Convex rounded hover boundary, independent from control hit bounds.
 
@@ -887,7 +887,7 @@ Convex rounded hover boundary, independent from control hit bounds.
 Animation_Control_Preparation :: struct {visible: bool, overlay_visible: bool, exercise_header: Exercise_Header_Preparation, eye: uiwidgets.Icon_Button_Result, inspection_view: uiwidgets.Icon_Button_Result, inspection_view_status: viewmodel.Ui_Inspection_View_Control_Status, speed: uiwidgets.Icon_Button_Result, speed_locked: bool, slots: Animation_Control_Slots, refresh: uiwidgets.Icon_Button_Result, pause: uiwidgets.Icon_Button_Result, favorite_visible: bool, favorite_active: bool, favorite: uiwidgets.Icon_Button_Result, membership_visible: bool, membership: uiwidgets.Icon_Button_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L52)
 
 Prepared interaction state for the world animation controls.
 
@@ -899,7 +899,7 @@ Prepared interaction state for the world animation controls.
 Animation_Control_Slots :: struct {panel: geometry.Rectangle, favorite_panel: geometry.Rectangle, refresh: geometry.Rectangle, pause: geometry.Rectangle, favorite: geometry.Rectangle, membership: geometry.Rectangle, eye: geometry.Rectangle, inspection_view: geometry.Rectangle, speed: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L39)
 
 Fixed board-relative geometry for the animation controls.
 
@@ -911,7 +911,7 @@ Fixed board-relative geometry for the animation controls.
 Animation_Control_Visibility :: struct {favorite: bool, membership: bool, inspection_view: bool, hidden: bool, exercise_header_visible: bool, exercise_header: Exercise_Header_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L88)
 
 Overlay eligibility and session visibility shared by pointer routing.
 
@@ -923,6 +923,6 @@ Overlay eligibility and session visibility shared by pointer routing.
 Exercise_Header_Preparation :: struct {visible: bool, layout: Exercise_Header_Layout, close_button: uiwidgets.Icon_Button_Result, disclosure_button: uiwidgets.Icon_Button_Result, scroll: uiwidgets.Scroll_Container_Update_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/animation/animation_controls.odin#L71)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/animation/animation_controls.odin#L72)
 
 Prepared board header layout and close-button interaction.

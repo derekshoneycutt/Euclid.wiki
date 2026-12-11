@@ -2,13 +2,13 @@
 
 # Odin Package `presentation_importer`
 
-Source: [`src/view/presentation/importer`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer)
+Source: [`src/view/presentation/importer`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer)
 
 ## Source Files
 
-- [`src/view/presentation/importer/literal_document.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/literal_document.odin)
-- [`src/view/presentation/importer/native_tex.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin)
-- [`src/view/presentation/importer/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/runtime.odin)
+- [`src/view/presentation/importer/literal_document.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/literal_document.odin)
+- [`src/view/presentation/importer/native_tex.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin)
+- [`src/view/presentation/importer/runtime.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/runtime.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/presentation/importer`](https://github.com/derekshoneycutt/Eu
 dynview_append_text_payload :: proc(runtime: ^dynviewmodel.Dynview_System, text: string, offset_out, count_out: ^int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/runtime.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/runtime.odin#L33)
 
 Append text to bounded Dynview staging and return its span.
 
@@ -32,7 +32,7 @@ Append text to bounded Dynview staging and return its span.
 dynview_fail :: proc(runtime: ^dynviewmodel.Dynview_System, code: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/runtime.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/runtime.odin#L7)
 
 Mark the current Dynview stream and compile cache invalid.
 
@@ -44,7 +44,7 @@ Mark the current Dynview stream and compile cache invalid.
 dynview_math_import_checkpoint :: proc(runtime: ^dynviewmodel.Dynview_System) -> Dynview_Math_Import_Checkpoint {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L500)
 
 Capture mutable counters touched by one native math import transaction.
 
@@ -56,7 +56,7 @@ Capture mutable counters touched by one native math import transaction.
 dynview_math_import_rollback :: proc(runtime: ^dynviewmodel.Dynview_System, checkpoint: Dynview_Math_Import_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L517)
 
 Restore mutable counters after a rejected math import.
 
@@ -68,7 +68,7 @@ Restore mutable counters after a rejected math import.
 dynview_native_accent_mode_code :: proc(op: ^dynparse.Tex_Math_Op) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L764)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L764)
 
 Convert an accent or left-delimiter mode without conflating their enums.
 
@@ -80,7 +80,7 @@ Convert an accent or left-delimiter mode without conflating their enums.
 dynview_native_apply_program_ids :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op, command: ^dynviewmodel.Dynview_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L745)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L745)
 
 Translate semantic child roles into the renderer's command program slots.
 
@@ -92,7 +92,7 @@ Translate semantic child roles into the renderer's command program slots.
 dynview_native_apply_spans :: proc(command: ^dynviewmodel.Dynview_Command, op: ^dynparse.Tex_Math_Op, blob_offset: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L897)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L897)
 
 Rewrite all semantic text spans against the copied staging text base.
 
@@ -104,7 +104,7 @@ Rewrite all semantic text spans against the copied staging text base.
 dynview_native_command :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op) -> (: dynviewmodel.Dynview_Command, : i32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L711)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L711)
 
 Convert one parser operation and rewrite all references to staging indices.
 
@@ -116,7 +116,7 @@ Convert one parser operation and rewrite all references to staging indices.
 dynview_native_command_kind :: proc(kind: dynparse.Tex_Math_Op_Kind) -> (: dynviewmodel.Dynview_Command_Kind, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L785)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L785)
 
 Map parser operation kinds to established compile-cache command kinds.
 
@@ -128,7 +128,7 @@ Map parser operation kinds to established compile-cache command kinds.
 dynview_native_copy_document_text :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L287)
 
 Copy exact source and semantic text into staging-owned document bytes.
 
@@ -140,7 +140,7 @@ Copy exact source and semantic text into staging-owned document bytes.
 dynview_native_default_table :: proc(document: ^dyncore.Dynview_Document, op: ^dynparse.Tex_Math_Op) -> dynviewmodel.Dynview_Math_Table_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L866)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L866)
 
 Build default centered matrix metadata from retained decimal dimensions.
 
@@ -152,7 +152,7 @@ Build default centered matrix metadata from retained decimal dimensions.
 dynview_native_document_block :: proc(block: dynparse.Tex_Document_Block, document: ^dyncore.Dynview_Document, source_base, inline_base, display_row_base: int) -> (: dynviewmodel.Dynview_Document_Block, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L322)
 
 Rewrite one parser block into the staging document and source ranges.
 
@@ -164,7 +164,7 @@ Rewrite one parser block into the staging document and source ranges.
 dynview_native_document_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L164)
 
 Check exact document byte, descriptor, block, and inline capacities before mutation.
 
@@ -176,7 +176,7 @@ Check exact document byte, descriptor, block, and inline capacities before mutat
 dynview_native_document_color :: proc(color: dynparse.Tex_Document_Color) -> dynviewmodel.Dynview_Document_Color {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L485)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L485)
 
 Copy one parser color into a render-package-independent semantic wrapper.
 
@@ -188,7 +188,7 @@ Copy one parser color into a render-package-independent semantic wrapper.
 dynview_native_document_display_row :: proc(row: dynparse.Tex_Document_Display_Row, document: ^dyncore.Dynview_Document, source_base, program_base: int) -> (: dynviewmodel.Dynview_Document_Display_Row, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L361)
 
 Rewrite one parser display row into staging source and math-program offsets.
 
@@ -200,7 +200,7 @@ Rewrite one parser display row into staging source and math-program offsets.
 dynview_native_document_inline :: proc(item: dynparse.Tex_Document_Inline, document: ^dyncore.Dynview_Document, source_base, text_base, program_base: int) -> (: dynviewmodel.Dynview_Document_Inline, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L406)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L406)
 
 Rewrite one parser inline into staging byte and math-program offsets.
 
@@ -212,7 +212,7 @@ Rewrite one parser inline into staging byte and math-program offsets.
 dynview_native_document_inline_link_is_valid :: proc(item: dynparse.Tex_Document_Inline, document: dyncore.Dynview_Document) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L449)
 
 Validate one optional document-link target before offset rebasing.
 
@@ -224,7 +224,7 @@ Validate one optional document-link target before offset rebasing.
 dynview_native_document_shape :: proc(shape: dynparse.Tex_Document_Shape) -> dynviewmodel.Dynview_Document_Shape {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L462)
 
 Copy one parser shape payload without retaining parser-owned storage.
 
@@ -236,7 +236,7 @@ Copy one parser shape payload without retaining parser-owned storage.
 dynview_native_document_styles :: proc(text_style: i32) -> Dynview_Native_Math_Styles {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L114)
 
 Build the stable math style profile used by native document imports.
 
@@ -248,7 +248,7 @@ Build the stable math style profile used by native document imports.
 dynview_native_import_document :: proc(documents: ^dynviewmodel.Dynview_Document_Store, runtime: ^dynviewmodel.Dynview_System, source: string, text_style: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L63)
 
 Intern one document and replay its immutable native semantics into staging.
 
@@ -260,7 +260,7 @@ Intern one document and replay its immutable native semantics into staging.
 dynview_native_import_document_blocks :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, offsets: Dynview_Native_Document_Offsets) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L238)
 
 Copy and rewrite all document blocks into snapshot staging.
 
@@ -272,7 +272,7 @@ Copy and rewrite all document blocks into snapshot staging.
 dynview_native_import_document_inlines :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, source_offset, text_offset, program_base: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L269)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L269)
 
 Copy and rewrite all document inlines into snapshot staging.
 
@@ -284,7 +284,7 @@ Copy and rewrite all document inlines into snapshot staging.
 dynview_native_import_document_rows :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, source_offset, program_base: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L220)
 
 Copy and rewrite all technical display rows into snapshot staging.
 
@@ -296,7 +296,7 @@ Copy and rewrite all technical display rows into snapshot staging.
 dynview_native_import_document_semantics :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, program_base: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L181)
 
 Copy one complete semantic document and rewrite all ranges to staging offsets.
 
@@ -308,7 +308,7 @@ Copy one complete semantic document and rewrite all ranges to staging offsets.
 dynview_native_import_literal_document :: proc(runtime: ^dynviewmodel.Dynview_System, source: string) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/literal_document.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/literal_document.odin#L8)
 
 Import exact literal bytes as document prose, never as executable TeX syntax.
 
@@ -320,7 +320,7 @@ Import exact literal bytes as document prose, never as executable TeX syntax.
 dynview_native_import_math :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L534)
 
 Copy one resolved native math document into mutable snapshot staging atomically.
 
@@ -332,7 +332,7 @@ Copy one resolved native math document into mutable snapshot staging atomically.
 dynview_native_import_math_records :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles, blob_offset: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L592)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L592)
 
 Import native descriptors and linked programs using staging-relative indices.
 
@@ -344,7 +344,7 @@ Import native descriptors and linked programs using staging-relative indices.
 dynview_native_import_math_source :: proc(documents: ^dynviewmodel.Dynview_Document_Store, runtime: ^dynviewmodel.Dynview_System, source: string, root_style: dynparse.Tex_Math_Root_Style, text_style: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L93)
 
 Intern and replay one normalized whole-math source inside an open block.
 
@@ -356,7 +356,7 @@ Intern and replay one normalized whole-math source inside an open block.
 dynview_native_import_program :: proc(ctx: ^Dynview_Native_Math_Import, source: dynparse.Tex_Math_Program, program_id: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L679)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L679)
 
 Import one linked native program into one contiguous cache command range.
 
@@ -368,7 +368,7 @@ Import one linked native program into one contiguous cache command range.
 dynview_native_import_table_descriptors :: proc(ctx: ^Dynview_Native_Math_Import) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L620)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L620)
 
 Copy native table descriptors into the existing pointer-free cache format.
 
@@ -380,7 +380,7 @@ Copy native table descriptors into the existing pointer-free cache format.
 dynview_native_literal_inlines :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, source: string, source_offset, text_offset: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/literal_document.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/literal_document.odin#L52)
 
 Split literal prose at spaces and line breaks to preserve wrapping and source mapping.
 
@@ -392,7 +392,7 @@ Split literal prose at spaces and line breaks to preserve wrapping and source ma
 dynview_native_math_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L564)
 
 Check exact program, command, descriptor, and text capacities before mutation.
 
@@ -404,7 +404,7 @@ Check exact program, command, descriptor, and text capacities before mutation.
 dynview_native_mode_code :: proc(op: ^dynparse.Tex_Math_Op) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L773)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L773)
 
 Convert kind-specific parser modes to the established math-layout codes.
 
@@ -416,7 +416,7 @@ Convert kind-specific parser modes to the established math-layout codes.
 dynview_native_number_display_rows :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, block: dynviewmodel.Dynview_Document_Block, next_number: ^int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L384)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L384)
 
 Assign stable document-local numbers to eligible rows in one display block.
 
@@ -428,7 +428,7 @@ Assign stable document-local numbers to eligible rows in one display block.
 dynview_native_op_references_valid :: proc(document: ^dyncore.Dynview_Document, op: ^dynparse.Tex_Math_Op) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L796)
 
 Validate every program, descriptor, and semantic text reference before copy.
 
@@ -440,7 +440,7 @@ Validate every program, descriptor, and semantic text reference before copy.
 dynview_native_program_id :: proc(ctx: ^Dynview_Native_Math_Import, program_id: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L841)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L841)
 
 Rewrite one parser program id into the staging cache's program range.
 
@@ -452,7 +452,7 @@ Rewrite one parser program id into the staging cache's program range.
 dynview_native_publish_document :: proc(cache: ^dynviewmodel.Dynview_Compile_Cache, document: ^dyncore.Dynview_Document, offsets: Dynview_Native_Document_Offsets) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L301)
 
 Publish one semantic document descriptor after all child records are copied.
 
@@ -464,7 +464,7 @@ Publish one semantic document descriptor after all child records are copied.
 dynview_native_push_math_block :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, style_id: i32, plain_offset, plain_count: int) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L914)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L914)
 
 Publish one top-level math command after every semantic record is valid.
 
@@ -476,7 +476,7 @@ Publish one top-level math command after every semantic record is valid.
 dynview_native_record_capacity_available :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L573)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L573)
 
 Check exact native semantic-record capacities before importing any records.
 
@@ -488,7 +488,7 @@ Check exact native semantic-record capacities before importing any records.
 dynview_native_replay_document :: proc(runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, text_style: i32) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L139)
 
 Copy one authoritative semantic document into snapshot staging.
 
@@ -500,7 +500,7 @@ Copy one authoritative semantic document into snapshot staging.
 dynview_native_small_integer :: proc(document: ^dyncore.Dynview_Document, span: dynparse.Tex_Text_Span) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L882)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L882)
 
 Decode one parser-owned one- or two-digit table dimension span.
 
@@ -512,7 +512,7 @@ Decode one parser-owned one- or two-digit table dimension span.
 dynview_native_span_valid :: proc(offset, count, total: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L494)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L494)
 
 Validate one nonnegative offset and count against a bounded source.
 
@@ -524,7 +524,7 @@ Validate one nonnegative offset and count against a bounded source.
 dynview_native_store_status :: proc(status: dyncore.Dynview_Document_Status) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L127)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L127)
 
 Translate a document-store status without poisoning an authored fallback stream.
 
@@ -536,7 +536,7 @@ Translate a document-store status without poisoning an authored fallback stream.
 dynview_native_style_id :: proc(op: ^dynparse.Tex_Math_Op, styles: Dynview_Native_Math_Styles) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L819)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L819)
 
 Select the legacy-compatible presentation style for one semantic role.
 
@@ -548,7 +548,7 @@ Select the legacy-compatible presentation style for one semantic role.
 dynview_native_table_descriptor :: proc(source: dynparse.Tex_Table_Descriptor) -> dynviewmodel.Dynview_Math_Table_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L635)
 
 Convert one parser table descriptor to native layout-independent metadata.
 
@@ -560,7 +560,7 @@ Convert one parser table descriptor to native layout-independent metadata.
 dynview_native_table_id :: proc(ctx: ^Dynview_Native_Math_Import, op: ^dynparse.Tex_Math_Op) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L848)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L848)
 
 Resolve or append one matrix descriptor in staging-owned storage.
 
@@ -572,7 +572,7 @@ Resolve or append one matrix descriptor in staging-owned storage.
 dynview_native_table_length :: proc(source: dynparse.Tex_Table_Length) -> dynviewmodel.Dynview_Math_Length {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L659)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L659)
 
 Convert one parser table length to the existing native unit enum.
 
@@ -584,7 +584,7 @@ Convert one parser table length to the existing native unit enum.
 dynview_push_command :: proc(runtime: ^dynviewmodel.Dynview_System, command: dynviewmodel.Dynview_Command) -> i32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/runtime.odin#L18)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/runtime.odin#L18)
 
 Append one command to bounded Dynview staging.
 
@@ -598,7 +598,7 @@ Append one command to bounded Dynview staging.
 Dynview_Math_Import_Checkpoint :: struct {text_bytes_len: int, command_count: int, math_program_count: int, math_command_count: int, math_table_descriptor_count: int, document_text_count: int, document_count: int, document_block_count: int, document_inline_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L41)
 
 Mutable counters restored when one native math import is rejected.
 
@@ -610,7 +610,7 @@ Mutable counters restored when one native math import is rejected.
 Dynview_Native_Document_Offsets :: struct {source: int, text: int, block: int, inline_start: int, display_row: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L54)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L54)
 
 Group staging-relative ranges needed to publish one semantic document descriptor.
 
@@ -622,7 +622,7 @@ Group staging-relative ranges needed to publish one semantic document descriptor
 Dynview_Native_Math_Import :: struct {runtime: ^dynviewmodel.Dynview_System, document: ^dyncore.Dynview_Document, styles: Dynview_Native_Math_Styles, program_base: int, descriptor_base: int, blob_offset: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L31)
 
 Group mutable staging state used by one native math import transaction.
 
@@ -634,6 +634,6 @@ Group mutable staging state used by one native math import transaction.
 Dynview_Native_Math_Styles :: struct {text: i32, math: i32, regular: i32, mathbb: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/importer/native_tex.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/importer/native_tex.odin#L23)
 
 Group presentation choices applied while importing parser-owned math semantics.

@@ -2,16 +2,16 @@
 
 # Odin Package `viewcapture`
 
-Source: [`src/view/capture`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture)
+Source: [`src/view/capture`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture)
 
 ## Source Files
 
-- [`src/view/capture/framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin)
-- [`src/view/capture/framebuffer_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin)
-- [`src/view/capture/gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin)
-- [`src/view/capture/gif_events.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif_events.odin)
-- [`src/view/capture/png.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png.odin)
-- [`src/view/capture/png_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png_test.odin)
+- [`src/view/capture/framebuffer.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin)
+- [`src/view/capture/framebuffer_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin)
+- [`src/view/capture/gif.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin)
+- [`src/view/capture/gif_events.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif_events.odin)
+- [`src/view/capture/png.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png.odin)
+- [`src/view/capture/png_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png_test.odin)
 
 ## Procedures
 
@@ -23,7 +23,7 @@ Source: [`src/view/capture`](https://github.com/derekshoneycutt/Euclid/blob/416c
 cancel_gif_capture_with_note :: proc(state: ^core.Euclid_General_State, note: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L69)
 
 Cancel active/pending GIF capture and publish a human-readable reason.
 
@@ -35,7 +35,7 @@ Cancel active/pending GIF capture and publish a human-readable reason.
 clear_gif_status_note :: proc(gif_capture_status: ^capturemodel.Gif_Capture_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L46)
 
 Clear transient GIF status note displayed in the settings panel.
 
@@ -47,7 +47,7 @@ Clear transient GIF status note displayed in the settings panel.
 clear_last_gif_path :: proc(gif_capture_status: ^capturemodel.Gif_Capture_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L411)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L411)
 
 Clear stored UI path text for last saved GIF output.
 
@@ -59,7 +59,7 @@ Clear stored UI path text for last saved GIF output.
 framebuffer_acquire_with_operations :: proc(operations: capturemodel.Framebuffer_Capture_Operations) -> (: capturemodel.Framebuffer_Pixels, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L24)
 
 Acquire and validate one synchronous framebuffer image through injected operations.
 
@@ -71,7 +71,7 @@ Acquire and validate one synchronous framebuffer image through injected operatio
 framebuffer_capture_admits_rgba8_and_releases_once :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L189)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L189)
 
 Verify successful admission publishes dimensions, pitch, and borrowed pixels.
 
@@ -83,7 +83,7 @@ Verify successful admission publishes dimensions, pitch, and borrowed pixels.
 framebuffer_capture_failure_remains_releasable :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L285)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L285)
 
 Verify failed mutation and export remain caller-releasable without duplicate unload.
 
@@ -95,7 +95,7 @@ Verify failed mutation and export remain caller-releasable without duplicate unl
 framebuffer_capture_mutations_refresh_metadata :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L252)
 
 Verify crop and nearest-neighbor resize preserve exact top-left RGBA pixels.
 
@@ -107,7 +107,7 @@ Verify crop and nearest-neighbor resize preserve exact top-left RGBA pixels.
 framebuffer_capture_rejects_invalid_images :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L230)
 
 Verify invalid image metadata is rejected and owned data is released.
 
@@ -119,7 +119,7 @@ Verify invalid image metadata is rejected and owned data is released.
 framebuffer_capture_rejects_overlapping_acquisition :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L211)
 
 Verify overlapping acquisition cannot reset or invalidate a live capture domain.
 
@@ -131,7 +131,7 @@ Verify overlapping acquisition cannot reset or invalidate a live capture domain.
 framebuffer_crop_with_operations :: proc(capture: ^capturemodel.Framebuffer_Pixels, width, height: int, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L62)
 
 Replace one capture with a tightly packed top-left crop.
 
@@ -143,7 +143,7 @@ Replace one capture with a tightly packed top-left crop.
 framebuffer_export_with_operations :: proc(capture: ^capturemodel.Framebuffer_Pixels, path: cstring, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L128)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L128)
 
 Export one acquired framebuffer image through the current native image codec.
 
@@ -155,7 +155,7 @@ Export one acquired framebuffer image through the current native image codec.
 framebuffer_image_valid :: proc(capture: capturemodel.Framebuffer_Pixels) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L9)
 
 Return whether one image satisfies the owned top-left RGBA8 capture contract.
 
@@ -167,7 +167,7 @@ Return whether one image satisfies the owned top-left RGBA8 capture contract.
 framebuffer_release_with_operations :: proc(capture: ^capturemodel.Framebuffer_Pixels, operations: capturemodel.Framebuffer_Capture_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L44)
 
 Release one acquired framebuffer image and clear all borrowed metadata.
 
@@ -179,7 +179,7 @@ Release one acquired framebuffer image and clear all borrowed metadata.
 framebuffer_resize_with_operations :: proc(capture: ^capturemodel.Framebuffer_Pixels, width, height: int, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer.odin#L91)
 
 Replace one capture with a tightly packed nearest-neighbor resize.
 
@@ -191,7 +191,7 @@ Replace one capture with a tightly packed nearest-neighbor resize.
 framebuffer_test_allocate :: proc(user_data: rawptr, byte_count: int) -> (: []u8, : mem.Allocator_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L44)
 
 Allocate framebuffer pixels through the test operation owner.
 
@@ -203,7 +203,7 @@ Allocate framebuffer pixels through the test operation owner.
 framebuffer_test_begin :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L34)
 
 Admit one non-overlapping test capture transaction.
 
@@ -215,7 +215,7 @@ Admit one non-overlapping test capture transaction.
 framebuffer_test_export :: proc(user_data: rawptr, _: ^capturemodel.Framebuffer_Pixels, _: cstring) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L90)
 
 Return the configured export result and record the operation.
 
@@ -227,7 +227,7 @@ Return the configured export result and record the operation.
 framebuffer_test_load :: proc(user_data: rawptr) -> capturemodel.Framebuffer_Pixels {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L58)
 
 Copy the configured framebuffer pixels into owner-controlled test storage.
 
@@ -239,7 +239,7 @@ Copy the configured framebuffer pixels into owner-controlled test storage.
 framebuffer_test_operations :: proc(state: ^Framebuffer_Capture_Test_State) -> capturemodel.Framebuffer_Capture_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L99)
 
 Build deterministic native operations for framebuffer capture tests.
 
@@ -251,7 +251,7 @@ Build deterministic native operations for framebuffer capture tests.
 framebuffer_test_reset :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L75)
 
 Complete one test capture domain; individual allocations are already released.
 
@@ -263,7 +263,7 @@ Complete one test capture domain; individual allocations are already released.
 framebuffer_test_source :: proc(pixels: []u8, width, height: int) -> Framebuffer_Capture_Test_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L114)
 
 Build one valid tightly packed RGBA8 source backed by caller-owned test storage.
 
@@ -275,7 +275,7 @@ Build one valid tightly packed RGBA8 source backed by caller-owned test storage.
 framebuffer_test_unload :: proc(user_data: rawptr, capture: ^capturemodel.Framebuffer_Pixels) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L82)
 
 Release one test framebuffer allocation and record the operation.
 
@@ -287,7 +287,7 @@ Release one test framebuffer allocation and record the operation.
 gif_capture_abort_session :: proc(session: ^capturemodel.Gif_Capture_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L368)
 
 Abort active GIF capture and release any accumulated encoder output.
 
@@ -305,7 +305,7 @@ Returns:
 gif_capture_advance_armed :: proc(state: ^core.Euclid_General_State, gif_capture_status: ^capturemodel.Gif_Capture_Status, extents: capturemodel.Gif_Capture_Extents) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L332)
 
 Advance the Armed phase: begin a capture session or record the failure.
 
@@ -317,7 +317,7 @@ Advance the Armed phase: begin a capture session or record the failure.
 gif_capture_advance_recording :: proc(state: ^core.Euclid_General_State, gif_capture_status: ^capturemodel.Gif_Capture_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L347)
 
 Advance the Recording phase: finalize the file or record the failure.
 
@@ -329,7 +329,7 @@ Advance the Recording phase: finalize the file or record the failure.
 gif_capture_arm_waits_for_inspection :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L324)
 
 Hold fresh GIF arming until the inspection pose has returned to isometric.
 
@@ -341,7 +341,7 @@ Hold fresh GIF arming until the inspection pose has returned to isometric.
 gif_capture_begin_session :: proc(state: ^core.Euclid_General_State, extents: capturemodel.Gif_Capture_Extents) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L466)
 
 Initialize encoder and counters for a new GIF capture session.
 
@@ -356,7 +356,7 @@ Notes:
 gif_capture_clear_source_dimensions :: proc(session: ^capturemodel.Gif_Capture_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L32)
 
 Clear the framebuffer crop owned by a completed or aborted GIF session.
 
@@ -368,7 +368,7 @@ Clear the framebuffer crop owned by a completed or aborted GIF session.
 gif_capture_commit_staged_frame :: proc(state: ^core.Euclid_General_State, fixed_step: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L197)
 
 gif_capture_commit_staged_frame resolves and commits the prior frame interval.
 
@@ -380,7 +380,7 @@ gif_capture_commit_staged_frame resolves and commits the prior frame interval.
 gif_capture_consume_cycle_boundary :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L541)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L541)
 
 Consume one pending cycle-boundary generation marker exactly once.
 
@@ -392,7 +392,7 @@ Consume one pending cycle-boundary generation marker exactly once.
 gif_capture_destroy_session :: proc(session: ^capturemodel.Gif_Capture_Session) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L392)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L392)
 
 Destroy GIF capture session resources and detach native operations.
 
@@ -410,7 +410,7 @@ Returns:
 gif_capture_elapsed_duration_ms :: proc(seconds: f64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L181)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L181)
 
 gif_capture_elapsed_duration_ms converts monotonic elapsed seconds to GIF time.
 
@@ -422,7 +422,7 @@ gif_capture_elapsed_duration_ms converts monotonic elapsed seconds to GIF time.
 gif_capture_finalize_session :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L506)
 
 Finalize and atomically publish streaming encoder output.
 
@@ -437,7 +437,7 @@ Notes:
 gif_capture_fixed_step_duration_ms :: proc(fixed_steps: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L166)
 
 gif_capture_fixed_step_duration_ms converts deterministic progress to GIF time.
 
@@ -449,7 +449,7 @@ gif_capture_fixed_step_duration_ms converts deterministic progress to GIF time.
 gif_capture_freeze_source_dimensions :: proc(session: ^capturemodel.Gif_Capture_Session, width, height: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L24)
 
 Freeze one framebuffer crop for the complete active GIF session.
 
@@ -461,7 +461,7 @@ Freeze one framebuffer crop for the complete active GIF session.
 gif_capture_nominal_duration_ms :: proc(frame_step: int) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L192)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L192)
 
 gif_capture_nominal_duration_ms returns one frozen cadence interval.
 
@@ -473,7 +473,7 @@ gif_capture_nominal_duration_ms returns one frozen cadence interval.
 gif_capture_normalization_releases_failed_crop :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L325)
 
 Verify every normalization allocation failure releases pixels and resets the owner once.
 
@@ -485,7 +485,7 @@ Verify every normalization allocation failure releases pixels and resets the own
 gif_capture_normalization_uses_shared_framebuffer_operations :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L303)
 
 Verify GIF normalization crops, downsamples, and retains encoder dimensions.
 
@@ -497,7 +497,7 @@ Verify GIF normalization crops, downsamples, and retains encoder dimensions.
 gif_capture_normalize_pixels :: proc(frame: ^capturemodel.Framebuffer_Pixels, session: ^capturemodel.Gif_Capture_Session, downsample: int, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L111)
 
 Normalize acquired pixels in place; the caller releases them on success or failure.
 
@@ -509,7 +509,7 @@ Normalize acquired pixels in place; the caller releases them on success or failu
 gif_capture_normalized_frame_with_operations :: proc(state: ^core.Euclid_General_State, downsample: int, operations: capturemodel.Framebuffer_Capture_Operations) -> (: capturemodel.Framebuffer_Pixels, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L92)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L92)
 
 Load the framebuffer and normalize it through the supplied native operations.
 
@@ -529,7 +529,7 @@ Returns:
 gif_capture_scaled_extent :: proc(logical_extent, screen_extent, render_extent: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L436)
 
 Map one logical axis extent into framebuffer pixels using screen/render sizes.
 
@@ -541,7 +541,7 @@ Map one logical axis extent into framebuffer pixels using screen/render sizes.
 gif_capture_source_dimensions_for_framebuffer :: proc(extents: capturemodel.Gif_Capture_Extents) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L449)
 
 Scale logical world dimensions into bounded framebuffer capture dimensions.
 
@@ -553,7 +553,7 @@ Scale logical world dimensions into bounded framebuffer capture dimensions.
 gif_capture_stage_frame :: proc(state: ^core.Euclid_General_State, frame: ^capturemodel.Framebuffer_Pixels, fixed_step: u64, sampled_at: time.Tick) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L146)
 
 gif_capture_stage_frame copies one normalized frame into encoder-owned storage.
 
@@ -565,7 +565,7 @@ gif_capture_stage_frame copies one normalized frame into encoder-owned storage.
 gif_capture_stages_and_commits_fixed_step_intervals :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L350)
 
 Verify capture stages first, honors cadence, and commits forward durations.
 
@@ -577,7 +577,7 @@ Verify capture stages first, honors cadence, and commits forward durations.
 gif_capture_submit_frame :: proc(state: ^core.Euclid_General_State, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L238)
 
 Capture the current view, optionally downsample, and submit it to GIF encoder.
 
@@ -595,7 +595,7 @@ Returns:
 gif_capture_test_abort :: proc(user_data: rawptr) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L162)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L162)
 
 Clear any staged test frame during capture abort.
 
@@ -607,7 +607,7 @@ Clear any staged test frame during capture abort.
 gif_capture_test_close :: proc(user_data: rawptr) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L152)
 
 Close one test stream only after its staged frame is committed.
 
@@ -619,7 +619,7 @@ Close one test stream only after its staged frame is committed.
 gif_capture_test_commit_frame :: proc(user_data: rawptr, duration_ms: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L138)
 
 Record one duration for the currently staged test frame.
 
@@ -631,7 +631,7 @@ Record one duration for the currently staged test frame.
 gif_capture_test_encoder_operations :: proc(encoder: ^Gif_Capture_Test_Encoder) -> capturemodel.Gif_Capture_Operations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L175)
 
 Build staged encoder operations for portable GIF policy tests.
 
@@ -643,7 +643,7 @@ Build staged encoder operations for portable GIF policy tests.
 gif_capture_test_published_path :: proc(rawptr) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L170)
 
 Return a stable synthetic output path after test finalization.
 
@@ -655,7 +655,7 @@ Return a stable synthetic output path after test finalization.
 gif_capture_test_stage_frame :: proc(user_data: rawptr, _: capturemodel.Gif_Capture_Frame) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L126)
 
 Copy-free test staging records one accepted frame and rejects overlap.
 
@@ -667,7 +667,7 @@ Copy-free test staging records one accepted frame and rejects overlap.
 gif_capture_update_fixed_step :: proc(state: ^core.Euclid_General_State, extents: capturemodel.Gif_Capture_Extents) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L281)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L281)
 
 Advance GIF capture state machine on fixed-step cycle boundaries.
 
@@ -685,7 +685,7 @@ Returns:
 png_capture_admission_preserves_playback_and_path :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png_test.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png_test.odin#L14)
 
 Verify pending admission is bounded and rejects both active and requested GIF work.
 
@@ -697,7 +697,7 @@ Verify pending admission is bounded and rejects both active and requested GIF wo
 png_capture_export_transaction :: proc(status: ^capturemodel.Png_Capture_Status, transaction: ^files.Image_Output_Transaction, width, height: int, operations: capturemodel.Framebuffer_Capture_Operations) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png.odin#L38)
 
 Export to a reserved temporary file and retain its complete path only after publication.
 
@@ -709,7 +709,7 @@ Export to a reserved temporary file and retain its complete path only after publ
 png_capture_publication_and_failure_retire_pixels :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png_test.odin#L59)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png_test.odin#L59)
 
 Verify successful publication, failure retention, source cleanup and revision isolation.
 
@@ -721,7 +721,7 @@ Verify successful publication, failure retention, source cleanup and revision is
 png_capture_save :: proc(status: ^capturemodel.Png_Capture_Status, gif: capturemodel.Gif_Capture_View, width, height: int, operations: capturemodel.Framebuffer_Capture_Operations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png.odin#L10)
 
 png_capture_save exports and transactionally publishes one borrowed world-only source.
 Pixel storage belongs to operations; paths use operation scratch and never escape it.
@@ -734,7 +734,7 @@ Pixel storage belongs to operations; paths use operation scratch and never escap
 png_test_directory :: proc(t: ^testing.T) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png_test.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png_test.odin#L46)
 
 Prepare an isolated directory for testing publication with injected framebuffer calls.
 
@@ -746,7 +746,7 @@ Prepare an isolated directory for testing publication with injected framebuffer 
 png_test_failed_transaction :: proc(t: ^testing.T, status: ^capturemodel.Png_Capture_Status, source: ^Framebuffer_Capture_Test_State, directory: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/png_test.odin#L86)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/png_test.odin#L86)
 
 Exercise export and crop failure while retaining the last successful path.
 
@@ -758,7 +758,7 @@ Exercise export and crop failure while retaining the last successful path.
 record_gif_capture_transition :: proc(state: ^core.Euclid_General_State, previous, current: capturemodel.Gif_Capture_Phase) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif_events.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif_events.odin#L9)
 
 Record a required semantic event when GIF capture changes lifecycle phase.
 
@@ -770,7 +770,7 @@ Record a required semantic event when GIF capture changes lifecycle phase.
 set_gif_status_note :: proc(gif_capture_status: ^capturemodel.Gif_Capture_Status, note: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L53)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L53)
 
 Store a transient GIF status note displayed in the settings panel.
 
@@ -782,7 +782,7 @@ Store a transient GIF status note displayed in the settings panel.
 set_last_gif_path :: proc(gif_capture_status: ^capturemodel.Gif_Capture_Status, path: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/gif.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/gif.odin#L419)
 
 Store saved GIF output path into fixed UI buffer fields.
 
@@ -796,7 +796,7 @@ Store saved GIF output path into fixed UI buffer fields.
 Framebuffer_Capture_Test_State :: struct {source: []u8, width: int, height: int, pitch_bytes: int, allocator: mem.Allocator, allocation_count: int, fail_allocation_at: int, capture_active: bool, unload_count: int, reset_count: int, export_count: int, export_succeeds: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L9)
 
 Framebuffer_Capture_Test_State supplies pixels and records native operation calls.
 
@@ -808,6 +808,6 @@ Framebuffer_Capture_Test_State supplies pixels and records native operation call
 Gif_Capture_Test_Encoder :: struct {staged: bool, stage_count: int, commit_count: int, close_count: int, durations: [4]u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/capture/framebuffer_test.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/capture/framebuffer_test.odin#L25)
 
 Gif_Capture_Test_Encoder records staged and committed frames without native IO.

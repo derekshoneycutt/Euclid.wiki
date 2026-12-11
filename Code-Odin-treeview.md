@@ -2,14 +2,14 @@
 
 # Odin Package `treeview`
 
-Source: [`src/view/ui/widgets/treeview`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview)
+Source: [`src/view/ui/widgets/treeview`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview)
 
 ## Source Files
 
-- [`src/view/ui/widgets/treeview/contracts.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin)
-- [`src/view/ui/widgets/treeview/expander.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/expander.odin)
-- [`src/view/ui/widgets/treeview/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin)
-- [`src/view/ui/widgets/treeview/traversal.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin)
+- [`src/view/ui/widgets/treeview/contracts.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin)
+- [`src/view/ui/widgets/treeview/expander.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/expander.odin)
+- [`src/view/ui/widgets/treeview/frame.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin)
+- [`src/view/ui/widgets/treeview/traversal.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Source: [`src/view/ui/widgets/treeview`](https://github.com/derekshoneycutt/Eucl
 INTENT_CAPACITY :: viewmodel.UI_FOCUS_COMMAND_CAPACITY + 2
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L55)
 
 One command can emit one intent; reserve two additional pointer actions.
 
@@ -35,7 +35,7 @@ One command can emit one intent; reserve two additional pointer actions.
 Description_Status :: enum {Ok, Capacity_Exceeded, Invalid_Index, Invalid_Identity, Duplicate_Identity, Invalid_Topology}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L32)
 
 Description_Status reports admission failures explicitly before interaction begins.
 
@@ -47,7 +47,7 @@ Description_Status reports admission failures explicitly before interaction begi
 Intent_Kind :: enum {Set_Expanded, Select}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L42)
 
 Intent_Kind separates caller-owned mutation from intrinsic widget interaction.
 
@@ -59,7 +59,7 @@ Intent_Kind separates caller-owned mutation from intrinsic widget interaction.
 Intent_Status :: enum {Ok, Capacity_Exceeded, Unknown_Item, Disabled_Item, Unsupported_Action}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L69)
 
 Intent_Status rejects mutations explicitly without changing working or caller facts.
 
@@ -73,7 +73,7 @@ Intent_Status rejects mutations explicitly without changing working or caller fa
 description_index_valid :: proc(index, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L78)
 
 description_index_valid admits only the sentinel or one current node index.
 
@@ -85,7 +85,7 @@ description_index_valid admits only the sentinel or one current node index.
 description_node_status :: proc(description: Description, index: int) -> Description_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L83)
 
 description_node_status validates identities and links without mutating caller data.
 
@@ -97,7 +97,7 @@ description_node_status validates identities and links without mutating caller d
 description_status :: proc(description: Description) -> Description_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L124)
 
 description_status validates bounded, uniquely identified, fully reachable topology.
 
@@ -109,7 +109,7 @@ description_status validates bounded, uniquely identified, fully reachable topol
 description_visit :: proc(description: Description, index, parent: int, visited: ^[model.NODE_CAPACITY]bool, count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L105)
 
 description_visit validates ordered ancestry and rejects cycles or shared children.
 
@@ -121,7 +121,7 @@ description_visit validates ordered ancestry and rejects cycles or shared childr
 effectively_expanded :: proc(node: Node) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L12)
 
 effectively_expanded keeps user intent distinct from caller-forced ancestry.
 
@@ -133,7 +133,7 @@ effectively_expanded keeps user intent distinct from caller-forced ancestry.
 find_key :: proc(description: Description, key: model.Item_Key) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin#L32)
 
 find_key resolves a stable identity within already admitted frame-local storage.
 
@@ -145,7 +145,7 @@ find_key resolves a stable identity within already admitted frame-local storage.
 frame_begin :: proc(description: Description, frame: ^Frame) -> Description_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin#L6)
 
 frame_begin admits topology once, then copies facts without retaining caller arrays.
 
@@ -157,7 +157,7 @@ frame_begin admits topology once, then copies facts without retaining caller arr
 frame_description :: proc(frame: ^Frame) -> Description {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin#L22)
 
 frame_description borrows working facts only while the addressed frame remains alive.
 
@@ -169,7 +169,7 @@ frame_description borrows working facts only while the addressed frame remains a
 frame_intent_status :: proc(frame: ^Frame, intent: Intent) -> Intent_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin#L42)
 
 frame_intent_status checks capability and storage before any transactional mutation.
 
@@ -181,7 +181,7 @@ frame_intent_status checks capability and storage before any transactional mutat
 frame_issue :: proc(frame: ^Frame, intent: Intent) -> Intent_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/frame.odin#L62)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/frame.odin#L62)
 
 frame_issue preserves ordered effects locally until the caller commits the intents.
 
@@ -193,7 +193,7 @@ frame_issue preserves ordered effects locally until the caller commits the inten
 logical_append :: proc(description: Description, index: int, rows: ^Logical_Rows) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L17)
 
 logical_append walks already admitted topology without allocation or application policy.
 
@@ -205,7 +205,7 @@ logical_append walks already admitted topology without allocation or application
 logical_position :: proc(rows: ^Logical_Rows, index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L42)
 
 logical_position distinguishes an absent item from the first visible row.
 
@@ -217,7 +217,7 @@ logical_position distinguishes an absent item from the first visible row.
 logical_rows :: proc(description: Description) -> Logical_Rows {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L35)
 
 logical_rows returns current logical order after each working-frame mutation.
 
@@ -229,7 +229,7 @@ logical_rows returns current logical order after each working-frame mutation.
 resolve_active :: proc(description: Description, state: ^model.State) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L52)
 
 resolve_active prefers a visible retained item, then selection, then the first row.
 
@@ -241,7 +241,7 @@ resolve_active prefers a visible retained item, then selection, then the first r
 set_active :: proc(state: ^model.State, node: Node, reveal: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L70)
 
 set_active stores only a stable key and optionally requests navigation reveal.
 
@@ -253,7 +253,7 @@ set_active stores only a stable key and optionally requests navigation reveal.
 tree_expander_local_mouse :: proc(mouse: input.Input_Frame, scroll_offset: geometry.Vector2) -> geometry.Vector2 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/expander.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/expander.odin#L22)
 
 Convert screen-space mouse position into local expander coordinates.
 
@@ -265,7 +265,7 @@ Convert screen-space mouse position into local expander coordinates.
 update_tree_expander :: proc(params: Tree_Expander_Params) -> Tree_Expander_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/expander.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/expander.odin#L34)
 
 Resolve one tree expander interaction without issuing drawing commands.
 Click is gated by caller-provided toggle_triggered to preserve row semantics.
@@ -280,7 +280,7 @@ Click is gated by caller-provided toggle_triggered to preserve row semantics.
 Description :: struct {nodes: []Node, first_root: int, generation: u64, topology_revision: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L24)
 
 Description borrows ordered hierarchy storage until preparation and drawing finish.
 
@@ -292,7 +292,7 @@ Description borrows ordered hierarchy storage until preparation and drawing fini
 Frame :: struct {nodes: [model.NODE_CAPACITY]Node, count: int, first_root: int, generation: u64, topology_revision: u64, intents: [INTENT_CAPACITY]Intent, intent_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L58)
 
 Frame owns working facts and ordered intents, but only borrows label storage.
 
@@ -304,7 +304,7 @@ Frame owns working facts and ordered intents, but only borrows label storage.
 Intent :: struct {kind: Intent_Kind, key: model.Item_Key, expanded: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L48)
 
 Intent addresses authoritative caller state by stable key, never a borrowed pointer.
 
@@ -316,7 +316,7 @@ Intent addresses authoritative caller state by stable key, never a borrowed poin
 Logical_Rows :: struct {indices: [model.NODE_CAPACITY]int, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/traversal.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/traversal.odin#L6)
 
 Logical_Rows owns bounded preorder indices, excluding outgoing visual-only descendants.
 
@@ -328,6 +328,6 @@ Logical_Rows owns bounded preorder indices, excluding outgoing visual-only desce
 Node :: struct {key: model.Item_Key, semantic_id: viewmodel.Ui_Node_Id, capture_id: int, label: string, parent: int, first_child: int, next_sibling: int, included: bool, expanded: bool, forced_expanded: bool, selected: bool, enabled: bool, selectable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/widgets/treeview/contracts.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/widgets/treeview/contracts.odin#L7)
 
 Node borrows one label and describes caller-owned facts, not application objects.

@@ -2,12 +2,12 @@
 
 # Odin Package `presentation_source`
 
-Source: [`src/view/presentation/source`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source)
+Source: [`src/view/presentation/source`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source)
 
 ## Source Files
 
-- [`src/view/presentation/source/source.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source.odin)
-- [`src/view/presentation/source/source_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source_test.odin)
+- [`src/view/presentation/source/source.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source.odin)
+- [`src/view/presentation/source/source_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source_test.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/view/presentation/source`](https://github.com/derekshoneycutt/Eucl
 Presentation_Source_Mode :: enum u8 {Plain, Math, Document, Rejected}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source.odin#L7)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source.odin#L7)
 
 Presentation_Source_Mode selects literal, standalone-math, or document handling.
 
@@ -33,7 +33,7 @@ Presentation_Source_Mode selects literal, standalone-math, or document handling.
 presentation_literal_source :: proc(content: presentation_model.Presented_Text) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source.odin#L29)
 
 Borrow exact canonical bytes for copy text and literal parse-failure rendering.
 
@@ -45,7 +45,7 @@ Borrow exact canonical bytes for copy text and literal parse-failure rendering.
 presentation_literal_source_preserves_exact_bytes :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source_test.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source_test.odin#L23)
 
 Verify literal failure and copy policy borrow the exact canonical bytes.
 
@@ -57,7 +57,7 @@ Verify literal failure and copy policy borrow the exact canonical bytes.
 presentation_source_mode :: proc(mime: presentation_model.Presentation_Mime, source: string) -> Presentation_Source_Mode {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source.odin#L15)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source.odin#L15)
 
 Classify canonical presentation bytes without changing their source representation.
 
@@ -69,6 +69,6 @@ Classify canonical presentation bytes without changing their source representati
 presentation_source_mode_uses_mime_and_outer_delimiters :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/presentation/source/source_test.odin#L8)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/presentation/source/source_test.odin#L8)
 
 Verify MIME and complete outer delimiters jointly determine presentation mode.

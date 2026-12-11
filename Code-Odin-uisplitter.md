@@ -2,11 +2,11 @@
 
 # Odin Package `uisplitter`
 
-Source: [`src/view/ui/layout/splitter`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter)
+Source: [`src/view/ui/layout/splitter`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter)
 
 ## Source Files
 
-- [`src/view/ui/layout/splitter/splitter.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin)
+- [`src/view/ui/layout/splitter/splitter.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin)
 
 ## Procedures
 
@@ -18,7 +18,7 @@ Source: [`src/view/ui/layout/splitter`](https://github.com/derekshoneycutt/Eucli
 apply_splitter_preparation :: proc(layout: ^viewmodel.Ui_Layout_State, prepared: Splitter_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L552)
 
 apply_splitter_preparation commits prepared pane positions and ratio intent once.
 
@@ -30,7 +30,7 @@ apply_splitter_preparation commits prepared pane positions and ratio intent once
 draw_encoded_splitters :: proc(encoder: ^native.Draw_Encoder, prepared: Splitter_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L613)
 
 draw_encoded_splitters encodes current splitter feedback without changing policy.
 
@@ -42,7 +42,7 @@ draw_encoded_splitters encodes current splitter feedback without changing policy
 register_splitter_semantics :: proc(focus: ^viewmodel.Ui_Semantic_Focus_State, prepared: Splitter_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L564)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L564)
 
 register_splitter_semantics publishes unlocked axis controls from prepared facts.
 
@@ -54,7 +54,7 @@ register_splitter_semantics publishes unlocked axis controls from prepared facts
 set_splitter_positions :: proc(layout: ^viewmodel.Ui_Layout_State, press_owner: ^viewmodel.Ui_Press_Owner_State, vertical, horizontal: f32, capture_view: capturemodel.Gif_Capture_View) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L314)
 
 Atomically apply scenario-requested splitter positions through ordinary UI policy.
 
@@ -66,7 +66,7 @@ Atomically apply scenario-requested splitter positions through ordinary UI polic
 splitter_apply_drag :: proc(layout: ^viewmodel.Ui_Layout_State, press_owner: ^viewmodel.Ui_Press_Owner_State, mouse_input: input.Input_Frame, vertical, horizontal: ^f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L375)
 
 Apply the active splitter drag while preserving all pane minimums.
 
@@ -78,7 +78,7 @@ Apply the active splitter drag while preserving all pane minimums.
 splitter_apply_semantic_axis :: proc(semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, axis: Splitter_Axis, value, minimum, maximum: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L410)
 
 splitter_apply_semantic_axis resolves bounded keyboard changes for one axis.
 
@@ -90,7 +90,7 @@ splitter_apply_semantic_axis resolves bounded keyboard changes for one axis.
 splitter_axis_preparation :: proc(layout: ^viewmodel.Ui_Layout_State, axis: Splitter_Axis, shape: Splitter_Geometry, value: f32, sources: viewmodel.Ui_Control_Action_Source) -> Splitter_Axis_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L110)
 
 splitter_axis_preparation builds one axis's prepared range and geometry.
 
@@ -102,7 +102,7 @@ splitter_axis_preparation builds one axis's prepared range and geometry.
 splitter_cancel_geometry_capture :: proc(layout: ^viewmodel.Ui_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L94)
 
 splitter_cancel_geometry_capture clears transient feedback invalidated by layout changes.
 
@@ -114,7 +114,7 @@ splitter_cancel_geometry_capture clears transient feedback invalidated by layout
 splitter_clamp_horizontal :: proc(value: f32, window_height: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L261)
 
 Clamp one requested horizontal split while preserving both vertical pane minimums.
 
@@ -126,7 +126,7 @@ Clamp one requested horizontal split while preserving both vertical pane minimum
 splitter_clamp_vertical :: proc(value: f32, window_width: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L254)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L254)
 
 Clamp one requested vertical split while preserving both horizontal pane minimums.
 
@@ -138,7 +138,7 @@ Clamp one requested vertical split while preserving both horizontal pane minimum
 splitter_cursor :: proc(vertical_target, horizontal_target: f32) -> viewmodel.Ui_Cursor_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L398)
 
 Resolve one portable cursor from current splitter hover and capture targets.
 
@@ -150,7 +150,7 @@ Resolve one portable cursor from current splitter hover and capture targets.
 splitter_geometry :: proc(axis: Splitter_Axis, ctx: Splitter_Geometry_Context) -> Splitter_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L171)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L171)
 
 Build centered visible and hit rectangles for one splitter axis.
 
@@ -162,7 +162,7 @@ Build centered visible and hit rectangles for one splitter axis.
 splitter_geometry_context :: proc(mode: viewmodel.Ui_Layout_Mode, split_x, split_y: f32, window: viewmodel.Ui_Window_Metrics, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Splitter_Geometry_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L155)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L155)
 
 Assemble pane geometry facts with the default control-size scale when omitted.
 
@@ -174,7 +174,7 @@ Assemble pane geometry facts with the default control-size scale when omitted.
 splitter_hovered_axis :: proc(mouse: geometry.Vector2, ctx: Splitter_Geometry_Context) -> (: Splitter_Axis, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L215)
 
 Select the nearest hovered splitter, preferring vertical on an exact tie.
 
@@ -186,7 +186,7 @@ Select the nearest hovered splitter, preferring vertical on an exact tie.
 splitter_owns_press :: proc(owner: viewmodel.Ui_Press_Owner_State, press_id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L287)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L287)
 
 Report whether one splitter owns the shared UI press capture.
 
@@ -198,7 +198,7 @@ Report whether one splitter owns the shared UI press capture.
 splitter_positions_are_mutable :: proc(capture_view: capturemodel.Gif_Capture_View) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L246)
 
 Report whether scenario-driven splitter geometry may change now.
 
@@ -210,7 +210,7 @@ Report whether scenario-driven splitter geometry may change now.
 splitter_preparation :: proc(ctx: Splitter_Preparation_Input) -> Splitter_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L448)
 
 Prepare final splitter hit, clip, and visible geometry after interaction.
 
@@ -222,7 +222,7 @@ Prepare final splitter hit, clip, and visible geometry after interaction.
 splitter_release_capture :: proc(layout: ^viewmodel.Ui_Layout_State, press_owner: ^viewmodel.Ui_Press_Owner_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L303)
 
 Release splitter capture when geometry locks or the pointer is released.
 
@@ -234,7 +234,7 @@ Release splitter capture when geometry locks or the pointer is released.
 splitter_resolve_values :: proc(ctx: Splitter_Update_Context) -> Splitter_Value_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L466)
 
 splitter_resolve_values converges pointer and semantic axis changes.
 
@@ -246,7 +246,7 @@ splitter_resolve_values converges pointer and semantic axis changes.
 splitter_semantic_id :: proc(axis: Splitter_Axis) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L101)
 
 splitter_semantic_id returns the stable application-level axis identity.
 
@@ -258,7 +258,7 @@ splitter_semantic_id returns the stable application-level axis identity.
 splitter_store_ratios :: proc(layout: ^viewmodel.Ui_Layout_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L268)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L268)
 
 Update normalized landscape split intent from current clamped pixels.
 
@@ -270,7 +270,7 @@ Update normalized landscape split intent from current clamped pixels.
 splitter_try_capture :: proc(layout: ^viewmodel.Ui_Layout_State, press_owner: ^viewmodel.Ui_Press_Owner_State, mouse_input: input.Input_Frame, hovered_axis: Splitter_Axis, hovered: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L346)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L346)
 
 Capture the hovered splitter when no other control owns the pointer press.
 
@@ -282,7 +282,7 @@ Capture the hovered splitter when no other control owns the pointer press.
 splitter_update_fade :: proc(value, target, dt: f32) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L294)
 
 Move one hover fade toward its target without overshoot.
 
@@ -294,7 +294,7 @@ Move one hover fade toward its target without overshoot.
 splitter_update_feedback :: proc(ctx: Splitter_Update_Context) -> viewmodel.Ui_Cursor_Kind {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L504)
 
 splitter_update_feedback advances cursor and hover fades for both axes.
 
@@ -306,7 +306,7 @@ splitter_update_feedback advances cursor and hover fades for both axes.
 splitters_locked_for_gif :: proc(phase: capturemodel.Gif_Capture_Phase) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L240)
 
 Report whether GIF capture currently requires stable pane geometry.
 
@@ -318,7 +318,7 @@ Report whether GIF capture currently requires stable pane geometry.
 update_splitters :: proc(ctx: Splitter_Update_Context) -> Splitter_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L526)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L526)
 
 Update splitter capture, positions, and hover fades before layout is prepared.
 
@@ -332,7 +332,7 @@ Update splitter capture, positions, and hover fades before layout is prepared.
 Splitter_Axis_Preparation :: struct {control_geometry: viewmodel.Ui_Control_Geometry, visible_rect: geometry.Rectangle, value: f32, minimum: f32, maximum: f32, step: f32, changed: bool, sources: viewmodel.Ui_Control_Action_Source, orientation: viewmodel.Ui_Range_Orientation, opacity: f32, present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L42)
 
 Prepared geometry and visibility for one splitter axis.
 
@@ -344,7 +344,7 @@ Prepared geometry and visibility for one splitter axis.
 Splitter_Geometry :: struct {visible_rect: geometry.Rectangle, hit_rect: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L36)
 
 Visible and interactive rectangles for one pane splitter.
 
@@ -356,7 +356,7 @@ Visible and interactive rectangles for one pane splitter.
 Splitter_Geometry_Context :: struct {mode: viewmodel.Ui_Layout_Mode, split_x: f32, split_y: f32, window: viewmodel.Ui_Window_Metrics, control_size_percent: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L27)
 
 Shared pane geometry facts used to lay out and route splitter controls.
 
@@ -368,7 +368,7 @@ Shared pane geometry facts used to lay out and route splitter controls.
 Splitter_Preparation :: struct {vertical: Splitter_Axis_Preparation, horizontal: Splitter_Axis_Preparation, locked: bool, cursor: viewmodel.Ui_Cursor_Kind}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L57)
 
 Frame-local splitter geometry consumed by routing and observational drawing.
 
@@ -380,7 +380,7 @@ Frame-local splitter geometry consumed by routing and observational drawing.
 Splitter_Preparation_Input :: struct {layout: ^viewmodel.Ui_Layout_State, locked: bool, values: Splitter_Value_Result, control_size_percent: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L72)
 
 Inputs converged before preparing both splitter axes for one frame.
 
@@ -392,7 +392,7 @@ Inputs converged before preparing both splitter axes for one frame.
 Splitter_Update_Context :: struct {layout: ^viewmodel.Ui_Layout_State, press_owner: ^viewmodel.Ui_Press_Owner_State, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, mouse_input: input.Input_Frame, control_size_percent: int, dt: f32, capture_view: capturemodel.Gif_Capture_View, axis: Splitter_Axis, hovered: bool, locked: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L80)
 
 Splitter_Update_Context carries resolved frame facts through the interaction stages.
 
@@ -404,6 +404,6 @@ Splitter_Update_Context carries resolved frame facts through the interaction sta
 Splitter_Value_Result :: struct {vertical: f32, horizontal: f32, sources: viewmodel.Ui_Control_Action_Source}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/layout/splitter/splitter.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/layout/splitter/splitter.odin#L65)
 
 Splitter_Value_Result carries converged axis values and their input provenance.

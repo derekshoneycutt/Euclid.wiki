@@ -1514,6 +1514,12 @@
 - `julia_host.animation_recording_close` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-close)
 
+- `bridge_abi.animation_recording_collection_lookup` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-collection-lookup)
+
+- `julia_host.animation_recording_collection_lookup` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-collection-lookup)
+
 - `bridge_abi.animation_recording_commit` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-commit)
 
@@ -1538,11 +1544,17 @@
 - `julia_host.animation_recording_playback_admit_recipe` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-admit-recipe)
 
+- `julia_host.animation_recording_playback_admit_staged` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-admit-staged)
+
 - `julia_host.animation_recording_playback_advance_action` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-advance-action)
 
 - `julia_host.animation_recording_playback_advance_wait` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-advance-wait)
+
+- `julia_host.animation_recording_playback_apply_completed_action` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-apply-completed-action)
 
 - `bridge_abi.animation_recording_playback_cancel` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-playback-cancel)
@@ -1573,6 +1585,51 @@
 
 - `julia_host.animation_recording_playback_collect_operation` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-collect-operation)
+
+- `julia_host.animation_recording_playback_complete_circle` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-circle)
+
+- `julia_host.animation_recording_playback_complete_clear` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-clear)
+
+- `julia_host.animation_recording_playback_complete_curve` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-curve)
+
+- `julia_host.animation_recording_playback_complete_cycloid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-cycloid)
+
+- `julia_host.animation_recording_playback_complete_hyperbola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-hyperbola)
+
+- `julia_host.animation_recording_playback_complete_label` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-label)
+
+- `julia_host.animation_recording_playback_complete_line` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-line)
+
+- `julia_host.animation_recording_playback_complete_parabola` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-parabola)
+
+- `julia_host.animation_recording_playback_complete_point` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-point)
+
+- `julia_host.animation_recording_playback_complete_polygon` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-polygon)
+
+- `julia_host.animation_recording_playback_complete_region` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-region)
+
+- `julia_host.animation_recording_playback_complete_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-transform)
+
+- `julia_host.animation_recording_playback_complete_transform_kind` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-transform-kind)
+
+- `julia_host.animation_recording_playback_complete_trochoid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-trochoid)
+
+- `julia_host.animation_recording_playback_complete_visibility` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-complete-visibility)
 
 - `julia_host.animation_recording_playback_construct_region` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-construct-region)
@@ -1616,8 +1673,14 @@
 - `julia_host.animation_recording_playback_cycloid_request` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-cycloid-request)
 
+- `julia_host.animation_recording_playback_discard_operation` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-discard-operation)
+
 - `julia_host.animation_recording_playback_discard_region` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-discard-region)
+
+- `julia_host.animation_recording_playback_evaluate_completed` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-evaluate-completed)
 
 - `julia_host.animation_recording_playback_execute_action` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-execute-action)
@@ -1627,6 +1690,9 @@
 
 - `julia_host.animation_recording_playback_fixed_step` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-fixed-step)
+
+- `julia_host.animation_recording_playback_hide_completed_tools` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-hide-completed-tools)
 
 - `julia_host.animation_recording_playback_highlight_request` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-highlight-request)
@@ -1664,8 +1730,14 @@
 - `julia_host.animation_recording_playback_predict_entities` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-predict-entities)
 
+- `julia_host.animation_recording_playback_prepare_library_step` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-prepare-library-step)
+
 - `julia_host.animation_recording_playback_prepare_recipe` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-prepare-recipe)
+
+- `julia_host.animation_recording_playback_publish_completed_host` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-publish-completed-host)
 
 - `julia_host.animation_recording_playback_publish_hyperbola` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-publish-hyperbola)
@@ -1678,6 +1750,9 @@
 
 - `julia_host.animation_recording_playback_record_complete` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-record-complete)
+
+- `julia_host.animation_recording_playback_reflect_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reflect-transform)
 
 - `julia_host.animation_recording_playback_reflection_normal` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reflection-normal)
@@ -1718,6 +1793,9 @@
 - `julia_host.animation_recording_playback_resolve` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-resolve)
 
+- `julia_host.animation_recording_playback_restart` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-restart)
+
 - `julia_host.animation_recording_playback_restore_hyperbola_tool` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-restore-hyperbola-tool)
 
@@ -1732,6 +1810,12 @@
 
 - `julia_host.animation_recording_playback_reveal_region` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-reveal-region)
+
+- `julia_host.animation_recording_playback_rotate_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-rotate-transform)
+
+- `julia_host.animation_recording_playback_selection_current` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-selection-current)
 
 - `julia_host.animation_recording_playback_set_hyperbola_tool` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-set-hyperbola-tool)
@@ -1808,11 +1892,17 @@
 - `julia_host.animation_recording_playback_test_circle_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-circle-actions)
 
+- `julia_host.animation_recording_playback_test_completed_figure` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-completed-figure)
+
 - `julia_host.animation_recording_playback_test_curve_transform_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-curve-transform-actions)
 
 - `julia_host.animation_recording_playback_test_expect_circle_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-circle-actions)
+
+- `julia_host.animation_recording_playback_test_expect_completed_figure` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-completed-figure)
 
 - `julia_host.animation_recording_playback_test_expect_conics` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-conics)
@@ -1838,6 +1928,9 @@
 - `julia_host.animation_recording_playback_test_expect_trochoid_x` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-expect-trochoid-x)
 
+- `julia_host.animation_recording_playback_test_library_point` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-library-point)
+
 - `julia_host.animation_recording_playback_test_phase_four_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-phase-four-actions)
 
@@ -1856,6 +1949,12 @@
 - `julia_host.animation_recording_playback_test_wait_actions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-test-wait-actions)
 
+- `julia_host.animation_recording_playback_tick_completion_request` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-tick-completion-request)
+
+- `julia_host.animation_recording_playback_tick_execute` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-tick-execute)
+
 - `julia_host.animation_recording_playback_transform_orientation` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-transform-orientation)
 
@@ -1864,6 +1963,9 @@
 
 - `julia_host.animation_recording_playback_transform_snapshot` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-transform-snapshot)
+
+- `julia_host.animation_recording_playback_translate_transform` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-translate-transform)
 
 - `julia_host.animation_recording_playback_trochoid_request` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-playback-trochoid-request)
@@ -1924,6 +2026,18 @@
 
 - `julia_host.animation_recording_save` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-save)
+
+- `bridge_abi.animation_recording_save_collection_name` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-save-collection-name)
+
+- `julia_host.animation_recording_save_collection_name` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-save-collection-name)
+
+- `bridge_abi.animation_recording_save_collection_uuid` (`exported_abi_procedure`)
+  [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-save-collection-uuid)
+
+- `julia_host.animation_recording_save_collection_uuid` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-animation-recording-save-collection-uuid)
 
 - `bridge_abi.animation_recording_status` (`exported_abi_procedure`)
   [Reference](Code-Odin-bridge-abi#symbol-odin-odin-src-bridge-abi-procedure-animation-recording-status)
@@ -5804,6 +5918,15 @@
 - `collections.collection_edit_index` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-collection-edit-index)
 
+- `collections.collection_entry_has_duplicate_animation` (`procedure`)
+  [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-collection-entry-has-duplicate-animation)
+
+- `scenario.collection_exchange_completed` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-collection-exchange-completed)
+
+- `scenario.collection_exchange_has_phase` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-collection-exchange-has-phase)
+
 - `userdata.Collection_Export_Cursor` (`struct`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-struct-Collection-Export-Cursor)
 
@@ -5822,6 +5945,9 @@
 - `collections.collection_index_insert` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-collection-index-insert)
 
+- `OdinJuliaBridge.collection_lookup!` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-collection-lookup)
+
 - `collections.collection_name_bytes_are_valid` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-collection-name-bytes-are-valid)
 
@@ -5833,6 +5959,9 @@
 
 - `scenario.collection_note_is_ordered_on_bottom` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-collection-note-is-ordered-on-bottom)
+
+- `EuclidRepl.collection_uuid` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-collection-uuid)
 
 - `collections.collections_allocate_array` (`procedure`)
   [Reference](Code-Odin-collections#symbol-odin-odin-src-collections-procedure-collections-allocate-array)
@@ -11669,8 +11798,14 @@
 - `viewsharing.exchange_memory_destroy` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-memory-destroy)
 
+- `viewsharing.exchange_memory_prepare_export` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-memory-prepare-export)
+
 - `viewsharing.exchange_memory_prepare_import` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-memory-prepare-import)
+
+- `sharing.Exchange_Phase` (`enum`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-enum-Exchange-Phase)
 
 - `viewsharing.exchange_resolve` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-resolve)
@@ -11723,6 +11858,9 @@
 - `viewsharing.exchange_runtime_copy_selection` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-copy-selection)
 
+- `viewsharing.exchange_runtime_count_plan_recordings` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-count-plan-recordings)
+
 - `viewsharing.exchange_runtime_discard_stage` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-discard-stage)
 
@@ -11750,6 +11888,9 @@
 - `viewsharing.exchange_runtime_new_entry_id` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-new-entry-id)
 
+- `viewsharing.exchange_runtime_new_recording_id` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-new-recording-id)
+
 - `viewsharing.exchange_runtime_path_has_extension` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-path-has-extension)
 
@@ -11759,17 +11900,29 @@
 - `viewsharing.exchange_runtime_poll_task` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-poll-task)
 
+- `viewsharing.exchange_runtime_recording_definition_valid` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-recording-definition-valid)
+
+- `viewsharing.exchange_runtime_recording_seen_before` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-recording-seen-before)
+
 - `viewsharing.exchange_runtime_release_admission_after_join` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-release-admission-after-join)
 
 - `viewsharing.exchange_runtime_reload_collections` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-reload-collections)
 
+- `viewsharing.exchange_runtime_remap_recording` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-remap-recording)
+
 - `viewsharing.exchange_runtime_request_export` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-request-export)
 
 - `viewsharing.exchange_runtime_request_import` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-request-import)
+
+- `viewsharing.exchange_runtime_resolve_plan_entry_identity` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-resolve-plan-entry-identity)
 
 - `viewsharing.exchange_runtime_resolve_stage` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-runtime-resolve-stage)
@@ -11812,6 +11965,9 @@
 
 - `viewsharing.exchange_task_export` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-task-export)
+
+- `viewsharing.exchange_task_finish_export_cursor` (`procedure`)
+  [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-task-finish-export-cursor)
 
 - `viewsharing.exchange_task_finish_export_file` (`procedure`)
   [Reference](Code-Odin-viewsharing#symbol-odin-odin-src-view-sharing-procedure-exchange-task-finish-export-file)
@@ -12251,6 +12407,9 @@
 - `sharing.export_writer_entry_validate` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-entry-validate)
 
+- `sharing.export_writer_entry_validate_common` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-entry-validate-common)
+
 - `sharing.export_writer_fail` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-fail)
 
@@ -12274,6 +12433,33 @@
 
 - `sharing.export_writer_record_text` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-record-text)
+
+- `sharing.export_writer_recorded_entry` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recorded-entry)
+
+- `sharing.export_writer_recorded_entry_record` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recorded-entry-record)
+
+- `sharing.export_writer_recording_action` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-action)
+
+- `sharing.export_writer_recording_action_prefix` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-action-prefix)
+
+- `sharing.export_writer_recording_definition` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition)
+
+- `sharing.export_writer_recording_definition_metadata` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition-metadata)
+
+- `sharing.export_writer_recording_definition_record` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition-record)
+
+- `sharing.export_writer_recording_index` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-index)
+
+- `sharing.export_writer_recording_scope` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-recording-scope)
 
 - `sharing.export_writer_row` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-export-writer-row)
@@ -17552,6 +17738,9 @@
 - `recording.journal_close` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-close)
 
+- `recording.journal_collection_lookup` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-collection-lookup)
+
 - `recording.journal_commit_append` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-commit-append)
 
@@ -17563,6 +17752,9 @@
 
 - `recording.journal_complete` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-complete)
+
+- `recording.journal_complete_destination` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-complete-destination)
 
 - `recording.journal_complete_discard` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-complete-discard)
@@ -17578,6 +17770,9 @@
 
 - `recording.journal_enqueue` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-enqueue)
+
+- `recording.journal_forget_take_results` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-forget-take-results)
 
 - `recording.journal_has_internal_request_capacity` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-has-internal-request-capacity)
@@ -17632,6 +17827,15 @@
 
 - `recording.journal_save` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-save)
+
+- `recording.journal_save_collection_name` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-save-collection-name)
+
+- `recording.journal_save_collection_uuid` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-save-collection-uuid)
+
+- `recording.journal_save_destination_locked` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-save-destination-locked)
 
 - `recording.journal_schedule_failure_discard` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-journal-schedule-failure-discard)
@@ -18475,6 +18679,12 @@
 
 - `uilibrary.library_collection_note_edit` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-edit)
+
+- `uilibrary.library_collection_note_matches_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-matches-selection)
+
+- `uilibrary.library_collection_note_owns_recording` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-owns-recording)
 
 - `uilibrary.library_collection_note_prepare_retirement` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-prepare-retirement)
@@ -20462,6 +20672,9 @@
 - `native_accessibility.native_publication_two_thousand_edits_reuse_live_pressure` (`procedure`)
   [Reference](Code-Odin-native-accessibility#symbol-odin-odin-src-view-native-accessibility-procedure-native-publication-two-thousand-edits-reuse-live-pressure)
 
+- `julia_host.native_recording_line_first_visible_sample_does_not_flash` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-line-first-visible-sample-does-not-flash)
+
 - `julia_host.native_recording_playback_advances_more_than_thirty_two_waits_and_pauses` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-advances-more-than-thirty-two-waits-and-pauses)
 
@@ -20470,6 +20683,15 @@
 
 - `julia_host.native_recording_playback_cancels_circle_region_reveal` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-cancels-circle-region-reveal)
+
+- `julia_host.native_recording_playback_completes_after_timed_run` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-completes-after-timed-run)
+
+- `julia_host.native_recording_playback_ignores_tree_navigation` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-ignores-tree-navigation)
+
+- `julia_host.native_recording_playback_loops_after_unpaused_hold` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-loops-after-unpaused-hold)
 
 - `julia_host.native_recording_playback_preserves_both_reflection_directions` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-preserves-both-reflection-directions)
@@ -20492,8 +20714,14 @@
 - `julia_host.native_recording_playback_replays_pentagon_and_vertex_group_transform` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-replays-pentagon-and-vertex-group-transform)
 
+- `julia_host.native_recording_playback_restarts_after_mid_action_completion` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-restarts-after-mid-action-completion)
+
 - `julia_host.native_recording_playback_status_abi_layout_is_stable` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-playback-status-abi-layout-is-stable)
+
+- `julia_host.native_recording_show_completed_reveals_figure_and_hides_compass` (`procedure`)
+  [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-recording-show-completed-reveals-figure-and-hides-compass)
 
 - `julia_host.native_reflected_marker_publishes_real_arc` (`procedure`)
   [Reference](Code-Odin-julia-host#symbol-odin-odin-src-bridge-host-procedure-native-reflected-marker-publishes-real-arc)
@@ -20704,6 +20932,9 @@
 
 - `viewevidence.observe_library_storage` (`procedure`)
   [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-observe-library-storage)
+
+- `viewevidence.observe_recording_exchange_state` (`procedure`)
+  [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-observe-recording-exchange-state)
 
 - `viewevidence.observe_simulation_executor` (`procedure`)
   [Reference](Code-Odin-viewevidence#symbol-odin-odin-src-view-evidence-procedure-observe-simulation-executor)
@@ -21389,6 +21620,9 @@
 - `recording.playback_activate` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-activate)
 
+- `recording.playback_admit_staged_recording_load` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-admit-staged-recording-load)
+
 - `viewgraphics.playback_apply_command` (`procedure`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-procedure-playback-apply-command)
 
@@ -21413,6 +21647,9 @@
 - `recording.playback_complete_action` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-complete-action)
 
+- `recording.playback_complete_completion_locked` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-complete-completion-locked)
+
 - `recording.playback_complete_load` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-complete-load)
 
@@ -21430,6 +21667,9 @@
 
 - `recording.playback_mark_loading` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-mark-loading)
+
+- `recording.playback_next_request_id` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-next-request-id)
 
 - `viewgraphics.playback_pause` (`procedure`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-procedure-playback-pause)
@@ -21452,6 +21692,9 @@
 - `animation.playback_rate_next` (`procedure`)
   [Reference](Code-Odin-animation#symbol-odin-odin-src-core-animation-procedure-playback-rate-next)
 
+- `recording.playback_request_completion_locked` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-request-completion-locked)
+
 - `recording.Playback_Request_Identity` (`struct`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-struct-Playback-Request-Identity)
 
@@ -21461,8 +21704,23 @@
 - `recording.playback_request_load` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-request-load)
 
+- `recording.playback_request_recording_load` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-request-recording-load)
+
+- `recording.playback_request_recording_restart` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-request-recording-restart)
+
+- `recording.playback_reset_after_request` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-reset-after-request)
+
+- `recording.playback_reset_run_locked` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-reset-run-locked)
+
 - `viewgraphics.playback_resume` (`procedure`)
   [Reference](Code-Odin-viewgraphics#symbol-odin-odin-src-view-terminal-graphics-procedure-playback-resume)
+
+- `recording.playback_stage_recording_load` (`procedure`)
+  [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-stage-recording-load)
 
 - `recording.playback_status` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-playback-status)
@@ -22564,6 +22822,9 @@
 
 - `viewpresentation.presentation_record_semantic_published` (`procedure`)
   [Reference](Code-Odin-viewpresentation#symbol-odin-odin-src-view-presentation-procedure-presentation-record-semantic-published)
+
+- `viewpresentation.presentation_recording_note_follows_playback_placement` (`procedure`)
+  [Reference](Code-Odin-viewpresentation#symbol-odin-odin-src-view-presentation-procedure-presentation-recording-note-follows-playback-placement)
 
 - `uipresentation.presentation_rect_union` (`procedure`)
   [Reference](Code-Odin-uipresentation#symbol-odin-odin-src-view-ui-presentation-procedure-presentation-rect-union)
@@ -23861,6 +24122,9 @@
 - `recording.recording_pen_highlight_valid` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-pen-highlight-valid)
 
+- `scenario.recording_playback_has_status` (`procedure`)
+  [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-recording-playback-has-status)
+
 - `OdinJuliaBridge.recording_playback_status` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-recording-playback-status)
 
@@ -23914,6 +24178,9 @@
 
 - `recording.recording_read_vector` (`procedure`)
   [Reference](Code-Odin-recording#symbol-odin-odin-src-animation-recording-procedure-recording-read-vector)
+
+- `EuclidRepl.recording_result_destination` (`function`)
+  [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-result-destination)
 
 - `EuclidRepl.recording_rollback_info` (`function`)
   [Reference](Code-Julia-EuclidRepl#symbol-julia-EuclidRepl-function-recording-rollback-info)
@@ -24869,6 +25136,12 @@
 - `OdinJuliaBridge.save_recording!` (`function`)
   [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-save-recording)
 
+- `OdinJuliaBridge.save_recording_collection_name!` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-save-recording-collection-name)
+
+- `OdinJuliaBridge.save_recording_collection_uuid!` (`function`)
+  [Reference](Code-Julia-OdinJuliaBridge#symbol-julia-OdinJuliaBridge-function-save-recording-collection-uuid)
+
 - `uigif.Saved_Path_Input` (`struct`)
   [Reference](Code-Odin-uigif#symbol-odin-odin-src-view-ui-gif-struct-Saved-Path-Input)
 
@@ -25157,6 +25430,9 @@
 - `viewscenario.scenario_empty_collections_assertion` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-empty-collections-assertion)
 
+- `viewscenario.scenario_exchange_control` (`procedure`)
+  [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-exchange-control)
+
 - `viewscenario.scenario_expand_exercise_header` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-expand-exercise-header)
 
@@ -25361,6 +25637,9 @@
 - `scenario.scenario_key_payload_fields_are_valid` (`procedure`)
   [Reference](Code-Odin-scenario#symbol-odin-odin-src-evidence-scenario-procedure-scenario-key-payload-fields-are-valid)
 
+- `viewscenario.scenario_library_addressed_action` (`procedure`)
+  [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-library-addressed-action)
+
 - `viewscenario.scenario_library_apply` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-library-apply)
 
@@ -25426,6 +25705,12 @@
 
 - `viewscenario.scenario_record_issued_action` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-record-issued-action)
+
+- `viewscenario.scenario_recording_placement_key` (`procedure`)
+  [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-recording-placement-key)
+
+- `viewscenario.scenario_recording_semantic_select` (`procedure`)
+  [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-recording-semantic-select)
 
 - `view.scenario_reload_action_targets_next_runtime_generation` (`procedure`)
   [Reference](Code-Odin-view#symbol-odin-odin-src-view-procedure-scenario-reload-action-targets-next-runtime-generation)
@@ -25537,6 +25822,9 @@
 
 - `viewscenario.scenario_select_animation` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-select-animation)
+
+- `viewscenario.scenario_select_recording_placement` (`procedure`)
+  [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-select-recording-placement)
 
 - `viewscenario.scenario_set_exercise_header` (`procedure`)
   [Reference](Code-Odin-viewscenario#symbol-odin-odin-src-view-scenario-procedure-scenario-set-exercise-header)
@@ -28088,9 +28376,6 @@
 - `viewpreferences.settings_save_collection_note_edit` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-edit)
 
-- `viewpreferences.settings_save_collection_note_eligible_animation` (`procedure`)
-  [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-eligible-animation)
-
 - `viewpreferences.settings_save_collection_note_flush` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-flush)
 
@@ -28105,6 +28390,9 @@
 
 - `viewpreferences.settings_save_collection_note_owner_matches` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-owner-matches)
+
+- `viewpreferences.settings_save_collection_note_placement` (`procedure`)
+  [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-placement)
 
 - `viewpreferences.settings_save_collection_note_queue_write` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-collection-note-queue-write)
@@ -28129,6 +28417,9 @@
 
 - `viewpreferences.settings_save_log_failure` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-log-failure)
+
+- `viewpreferences.settings_save_log_recording_failure` (`procedure`)
+  [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-log-recording-failure)
 
 - `viewpreferences.settings_save_mark_payload_submitted` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-mark-payload-submitted)
@@ -28189,6 +28480,9 @@
 
 - `viewpreferences.settings_save_recording_task` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-recording-task)
+
+- `viewpreferences.settings_save_refresh_recording_collection` (`procedure`)
+  [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-refresh-recording-collection)
 
 - `viewpreferences.settings_save_remember_failure` (`procedure`)
   [Reference](Code-Odin-viewpreferences#symbol-odin-odin-src-view-preferences-procedure-settings-save-remember-failure)
@@ -29405,6 +29699,12 @@
 - `sharing.sharing_block_end` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-block-end)
 
+- `sharing.sharing_block_end_recording` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-block-end-recording)
+
+- `sharing.sharing_block_payload_prepare` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-block-payload-prepare)
+
 - `sharing.sharing_collection_close` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-collection-close)
 
@@ -29449,6 +29749,12 @@
 
 - `sharing.sharing_entry_validate` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-entry-validate)
+
+- `sharing.sharing_entry_validate_animation` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-entry-validate-animation)
+
+- `sharing.sharing_entry_validate_recording` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-entry-validate-recording)
 
 - `sharing.sharing_frame_push` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-frame-push)
@@ -29495,6 +29801,9 @@
 - `sharing.sharing_name_valid` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-name-valid)
 
+- `sharing.sharing_note_block_prepare` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-note-block-prepare)
+
 - `sharing.sharing_note_capacity_validate` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-note-capacity-validate)
 
@@ -29540,11 +29849,47 @@
 - `sharing.sharing_record_type` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-record-type)
 
+- `sharing.sharing_recording_action_block_prepare` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-action-block-prepare)
+
+- `sharing.sharing_recording_action_descriptor` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-action-descriptor)
+
+- `sharing.sharing_recording_action_prepare` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-action-prepare)
+
+- `sharing.sharing_recording_action_skip` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-action-skip)
+
+- `sharing.sharing_recording_definition_record` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-record)
+
+- `sharing.sharing_recording_definition_stage_invalid` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-stage-invalid)
+
+- `sharing.sharing_recording_definition_stage_valid` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-stage-valid)
+
+- `sharing.sharing_recording_index` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recording-index)
+
+- `sharing.sharing_recordings_finalize` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize)
+
+- `sharing.sharing_recordings_finalize_collections` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize-collections)
+
+- `sharing.sharing_recordings_finalize_definitions` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize-definitions)
+
 - `sharing.sharing_reserved_members_validate` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-reserved-members-validate)
 
 - `sharing.sharing_rule_from_syntax` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-rule-from-syntax)
+
+- `sharing.sharing_schema_record_dispatch` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-schema-record-dispatch)
 
 - `sharing.sharing_scope_end` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-sharing-scope-end)
@@ -30365,8 +30710,20 @@
 - `sharing.Staged_Document` (`struct`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-struct-Staged-Document)
 
+- `sharing.staged_document_allocate_fixed` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-staged-document-allocate-fixed)
+
+- `sharing.staged_document_allocate_recordings` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-staged-document-allocate-recordings)
+
 - `sharing.staged_document_init` (`procedure`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-staged-document-init)
+
+- `sharing.staged_document_limits_valid` (`procedure`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-procedure-staged-document-limits-valid)
+
+- `sharing.Staged_Recording` (`struct`)
+  [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-struct-Staged-Recording)
 
 - `sharing.Staging_Workspace` (`struct`)
   [Reference](Code-Odin-sharing#symbol-odin-odin-src-sharing-struct-Staging-Workspace)
@@ -30641,6 +30998,9 @@
 - `userdata.store_decode_collection_entry` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-entry)
 
+- `userdata.store_decode_collection_entry_name` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-entry-name)
+
 - `userdata.store_decode_collection_note` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-collection-note)
 
@@ -30655,6 +31015,9 @@
 
 - `userdata.store_decode_nullable_entry_name` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-nullable-entry-name)
+
+- `userdata.store_decode_recording_title` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-recording-title)
 
 - `userdata.store_decode_setting_row` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-decode-setting-row)
@@ -30692,6 +31055,9 @@
 - `userdata.store_export_abort` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-abort)
 
+- `userdata.store_export_add_discovered_recording` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-add-discovered-recording)
+
 - `userdata.store_export_begin` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-begin)
 
@@ -30700,6 +31066,9 @@
 
 - `userdata.store_export_decode_entry` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-entry)
+
+- `userdata.store_export_decode_entry_identity` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-entry-identity)
 
 - `userdata.store_export_decode_metadata` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-metadata)
@@ -30713,6 +31082,18 @@
 - `userdata.store_export_decode_optional_name` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-optional-name)
 
+- `userdata.store_export_decode_recording_action` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-recording-action)
+
+- `userdata.store_export_decode_recording_definition` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-decode-recording-definition)
+
+- `userdata.store_export_discover_collection_recordings` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-discover-collection-recordings)
+
+- `userdata.store_export_discover_recordings` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-discover-recordings)
+
 - `userdata.store_export_end` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-end)
 
@@ -30721,6 +31102,9 @@
 
 - `userdata.store_export_finalize_statements` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-finalize-statements)
+
+- `userdata.store_export_finish_recording_actions` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-finish-recording-actions)
 
 - `userdata.store_export_integer` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-integer)
@@ -30743,11 +31127,26 @@
 - `userdata.store_export_next_entry` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-entry)
 
+- `userdata.store_export_next_recording` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-recording)
+
+- `userdata.store_export_next_recording_action` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-recording-action)
+
+- `userdata.store_export_next_recording_definition` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-next-recording-definition)
+
 - `userdata.store_export_prepare` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-prepare)
 
+- `userdata.store_export_start_recording_actions` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-start-recording-actions)
+
 - `userdata.store_export_statement_failure` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-statement-failure)
+
+- `userdata.store_export_step_recording_action` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-step-recording-action)
 
 - `userdata.store_export_validate_selection` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-export-validate-selection)
@@ -30782,6 +31181,12 @@
 - `userdata.store_import_collections_internal` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-collections-internal)
 
+- `userdata.store_import_entry_kind_valid` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-entry-kind-valid)
+
+- `userdata.store_import_entry_parent_valid` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-entry-parent-valid)
+
 - `userdata.store_import_entry_valid` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-entry-valid)
 
@@ -30791,6 +31196,9 @@
 - `userdata.store_import_insert_collection` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-collection)
 
+- `userdata.store_import_insert_collections_entries` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-collections-entries)
+
 - `userdata.store_import_insert_entries` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-entries)
 
@@ -30799,6 +31207,9 @@
 
 - `userdata.store_import_insert_plan` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-plan)
+
+- `userdata.store_import_insert_recordings` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-insert-recordings)
 
 - `userdata.store_import_next_order` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-import-next-order)
@@ -30977,6 +31388,15 @@
 - `userdata.store_recording_journal_error` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-error)
 
+- `userdata.store_recording_journal_execute_lookup` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-execute-lookup)
+
+- `userdata.store_recording_journal_execute_save` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-execute-save)
+
+- `userdata.store_recording_journal_execute_save_uuid` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-execute-save-uuid)
+
 - `userdata.store_recording_journal_finalize` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-finalize)
 
@@ -31012,6 +31432,9 @@
 
 - `userdata.store_recording_journal_task_is_valid` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-journal-task-is-valid)
+
+- `userdata.store_recording_statements_closed` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-recording-statements-closed)
 
 - `userdata.store_replace_collections` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-replace-collections)
@@ -31238,6 +31661,48 @@
 - `userdata.store_user_recording_begin` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-begin)
 
+- `userdata.store_user_recording_collection_lookup` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-lookup)
+
+- `userdata.store_user_recording_collection_lookup_execute` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-lookup-execute)
+
+- `userdata.store_user_recording_collection_lookup_row` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-lookup-row)
+
+- `userdata.store_user_recording_collection_resolve_id` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-resolve-id)
+
+- `userdata.store_user_recording_collection_resolve_id_execute` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-resolve-id-execute)
+
+- `userdata.store_user_recording_collection_resolve_id_row` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-resolve-id-row)
+
+- `userdata.store_user_recording_collection_root_order` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-root-order)
+
+- `userdata.store_user_recording_collection_save` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save)
+
+- `userdata.store_user_recording_collection_save_after_destination` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-after-destination)
+
+- `userdata.store_user_recording_collection_save_by_name` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-by-name)
+
+- `userdata.store_user_recording_collection_save_by_name_transaction` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-by-name-transaction)
+
+- `userdata.store_user_recording_collection_save_preflight` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-preflight)
+
+- `userdata.store_user_recording_collection_save_preflight_name` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-preflight-name)
+
+- `userdata.store_user_recording_collection_save_transaction` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-collection-save-transaction)
+
 - `userdata.store_user_recording_commit` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-commit)
 
@@ -31250,11 +31715,29 @@
 - `userdata.store_user_recording_delete` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-delete)
 
+- `userdata.store_user_recording_fresh_ids` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-fresh-ids)
+
+- `userdata.store_user_recording_identity` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-identity)
+
 - `userdata.store_user_recording_insert_action` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-insert-action)
 
+- `userdata.store_user_recording_insert_collection_actions` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-insert-collection-actions)
+
+- `userdata.store_user_recording_insert_collection_definition` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-insert-collection-definition)
+
+- `userdata.store_user_recording_insert_collection_placement` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-insert-collection-placement)
+
 - `userdata.store_user_recording_insert_definition` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-insert-definition)
+
+- `userdata.store_user_recording_journal_copy_destination` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-journal-copy-destination)
 
 - `userdata.store_user_recording_load_source` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-load-source)
@@ -31270,6 +31753,21 @@
 
 - `userdata.store_user_recording_read_actions` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-actions)
+
+- `userdata.store_user_recording_read_actions_by_id` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-actions-by-id)
+
+- `userdata.store_user_recording_read_by_id` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-by-id)
+
+- `userdata.store_user_recording_read_by_id_definition` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-by-id-definition)
+
+- `userdata.store_user_recording_read_by_id_execute` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-by-id-execute)
+
+- `userdata.store_user_recording_read_by_id_step` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-by-id-step)
 
 - `userdata.store_user_recording_read_named` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-read-named)
@@ -31291,6 +31789,12 @@
 
 - `userdata.store_user_recording_step_write` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-step-write)
+
+- `userdata.store_user_recording_terminal_identity` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-recording-terminal-identity)
+
+- `userdata.store_user_terminal_recording_insert` (`procedure`)
+  [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-user-terminal-recording-insert)
 
 - `userdata.store_validate_database_identity` (`procedure`)
   [Reference](Code-Odin-userdata#symbol-odin-odin-src-persistence-userdata-procedure-store-validate-database-identity)
@@ -36725,6 +37229,9 @@
 - `uilibrary.tree_item_is_keyboard_active` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-item-is-keyboard-active)
 
+- `uilibrary.tree_item_is_recording` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-item-is-recording)
+
 - `uilibrary.tree_item_is_visible` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-item-is-visible)
 
@@ -36859,6 +37366,9 @@
 
 - `uilibrary.tree_prepare_layout_scratch` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-prepare-layout-scratch)
+
+- `uilibrary.tree_prepare_recording_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-prepare-recording-selection)
 
 - `uilibrary.tree_prepare_semantic_set_facts` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-prepare-semantic-set-facts)
@@ -37102,6 +37612,9 @@
 
 - `uilibrary.tree_request_placement_selection` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-request-placement-selection)
+
+- `uilibrary.tree_request_recording_placement_selection` (`procedure`)
+  [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-request-recording-placement-selection)
 
 - `uilibrary.tree_resolve_active_node` (`procedure`)
   [Reference](Code-Odin-uilibrary#symbol-odin-odin-src-view-ui-library-procedure-tree-resolve-active-node)

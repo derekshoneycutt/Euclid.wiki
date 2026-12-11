@@ -4,7 +4,7 @@
 
 Generated API documentation extracted from source comments without executing modules.
 
-- [Odin-Julia bridge](Code-Bridge) (131)
+- [Odin-Julia bridge](Code-Bridge) (134)
 - [Odin packages](Code-Odin) (147)
 - [Julia modules](Code-Julia) (5)
 - [All documented symbols](Code-Symbols)

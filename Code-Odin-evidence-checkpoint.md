@@ -2,7 +2,7 @@
 
 # Odin Package `evidence_checkpoint`
 
-Source: [`src/evidence/checkpoint`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint)
+Source: [`src/evidence/checkpoint`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint)
 
 Package evidence_checkpoint owns fixed-capacity Euclid state snapshots.
 
@@ -12,7 +12,7 @@ their contents through generational handles.
 
 ## Source Files
 
-- [`src/evidence/checkpoint/checkpoint.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin)
+- [`src/evidence/checkpoint/checkpoint.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin)
 
 ## Constants
 
@@ -24,7 +24,7 @@ their contents through generational handles.
 CHECKPOINT_STORE_CAPACITY :: 8
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L10)
 
 Maximum resident snapshots and copied points per snapshot.
 
@@ -38,7 +38,7 @@ Maximum resident snapshots and copied points per snapshot.
 store_get :: proc(store: ^Store, handle: Handle) -> (: ^Snapshot, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L147)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L147)
 
 Resolve a current handle to checkpoint storage owned by the store.
 
@@ -63,7 +63,7 @@ Notes:
 store_put :: proc(store: ^Store, snapshot: Snapshot, required: bool) -> Handle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L107)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L107)
 
 Copy a snapshot into the next circular slot.
 
@@ -90,7 +90,7 @@ Side effects:
 Entry :: struct {snapshot: Snapshot, generation: u16, occupied: bool, required: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L75)
 
 Store-owned slot containing one snapshot and its overwrite policy.
 
@@ -105,7 +105,7 @@ sticky, even when the replacement itself is optional.
 Handle :: struct {slot: u16, generation: u16}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L17)
 
 Generational reference to one currently resident checkpoint slot.
 
@@ -120,7 +120,7 @@ that slot stale. The zero handle does not identify an initialized entry.
 Point :: struct {x: f32, y: f32, z: f32, brush_size: f32, index: i32, active_child: i32, visible: bool, has_position: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L27)
 
 Pointer-free point state copied from the authoritative shape world.
 
@@ -136,7 +136,7 @@ only when has_position is true.
 Snapshot :: struct {fixed_step: u64, simulation_time: f32, runtime_generation: u64, animation_generation: u64, animation_tick_sequence: u64, point_count: int, constraint_count: int, active_constraint_count: int, points: [CHECKPOINT_POINT_CAPACITY]Point}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L52)
 
 Self-contained Euclid state captured after the simulation task fence joins.
 
@@ -154,7 +154,7 @@ constraint records are not copied into the checkpoint.
 Store :: struct {entries: [CHECKPOINT_STORE_CAPACITY]Entry, next_slot: int, required_evidence_lost: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/checkpoint/checkpoint.odin#L87)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/checkpoint/checkpoint.odin#L87)
 
 Fixed circular checkpoint store with sticky required-evidence loss.
 

@@ -2,12 +2,12 @@
 
 # Odin Package `operations`
 
-Source: [`src/animation/operations`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations)
+Source: [`src/animation/operations`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations)
 
 ## Source Files
 
-- [`src/animation/operations/operation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin)
-- [`src/animation/operations/operation_storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin)
+- [`src/animation/operations/operation_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin)
+- [`src/animation/operations/operation_storage_test.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin)
 
 ## Constants
 
@@ -19,7 +19,7 @@ Source: [`src/animation/operations`](https://github.com/derekshoneycutt/Euclid/b
 Active_Operation_Polygon_Trace :: modifier.Polygon_Trace
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L78)
 
 Immutable ordered polygon points copied into the native operation owner.
 
@@ -33,7 +33,7 @@ Immutable ordered polygon points copied into the native operation owner.
 Active_Operation_Consumer :: enum u8 {Julia, Native}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L38)
 
 Active_Operation_Consumer identifies the owner responsible for each retained result.
 
@@ -47,7 +47,7 @@ Active_Operation_Consumer identifies the owner responsible for each retained res
 active_operation_accept_progress :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle, elapsed: f64) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1060)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1060)
 
 Accept candidate elapsed time only after its scene transaction has committed.
 
@@ -59,7 +59,7 @@ Accept candidate elapsed time only after its scene transaction has committed.
 active_operation_acknowledge_outcome :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1324)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1324)
 
 Release one in-flight outcome only after its consumer acknowledges receipt.
 
@@ -71,7 +71,7 @@ Release one in-flight outcome only after its consumer acknowledges receipt.
 active_operation_acknowledge_outcome_identity :: proc(storage: ^Active_Operation_Storage, identity: Active_Operation_Outcome_Identity) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1339)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1339)
 
 Resolve a receipt by its full copied correlation identity, not its reused slot.
 
@@ -83,7 +83,7 @@ Resolve a receipt by its full copied correlation identity, not its reused slot.
 active_operation_admit :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1202)
 
 Mark a reserved execution slot live after admission.
 
@@ -95,7 +95,7 @@ Mark a reserved execution slot live after admission.
 active_operation_cancel :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1133)
 
 Cancel a live operation, releasing claims but preserving its correlated outcome.
 
@@ -107,7 +107,7 @@ Cancel a live operation, releasing claims but preserving its correlated outcome.
 active_operation_claim_set_contains :: proc(claims: []Active_Operation_Claim, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L907)
 
 Find one nonzero modifier entity in its bounded claim set.
 
@@ -119,7 +119,7 @@ Find one nonzero modifier entity in its bounded claim set.
 active_operation_claim_set_valid :: proc(claims: []Active_Operation_Claim) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L953)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L953)
 
 Validate a copied bounded claim set and reject duplicate or empty identities.
 
@@ -131,7 +131,7 @@ Validate a copied bounded claim set and reject duplicate or empty identities.
 active_operation_claims_conflict :: proc(storage: ^Active_Operation_Storage, claims: []Active_Operation_Claim, excluded: Active_Operation_Handle = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L986)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L986)
 
 Test a proposed claim set against every live or reserved operation.
 
@@ -143,7 +143,7 @@ Test a proposed claim set against every live or reserved operation.
 active_operation_claims_cover_modifier :: proc(request: modifier.Modifier_Request, claims: []Active_Operation_Claim) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L886)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L886)
 
 Require claims for modifier entities and resolved compass joints.
 
@@ -155,7 +155,7 @@ Require claims for modifier entities and resolved compass joints.
 active_operation_clear_execution_sidecars :: proc(storage: ^Active_Operation_Storage, slot: ^Active_Operation_Execution_Slot) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1236)
 
 Release cold records while preserving each independent slot generation.
 
@@ -167,7 +167,7 @@ Release cold records while preserving each independent slot generation.
 active_operation_consume_native_outcome :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) -> (: Active_Operation_Outcome, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1102)
 
 Consume and release one native-owned result exactly once on the display owner.
 
@@ -179,7 +179,7 @@ Consume and release one native-owned result exactly once on the display owner.
 active_operation_entity_claim_conflicts :: proc(storage: ^Active_Operation_Storage, entity: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1017)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1017)
 
 Check whether one authoritative entity is currently claimed by an operation.
 
@@ -191,7 +191,7 @@ Check whether one authoritative entity is currently claimed by an operation.
 active_operation_group_claims_covered :: proc(group: Active_Operation_Group_Transform, claims: []Active_Operation_Claim) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L836)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L836)
 
 Require claims for every target and the optional analytic host.
 
@@ -203,7 +203,7 @@ Require claims for every target and the optional analytic host.
 active_operation_group_orientation_valid :: proc(group: Active_Operation_Group_Transform) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L807)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L807)
 
 Require a normalized analytic orientation only when the host rotates with the group.
 
@@ -215,7 +215,7 @@ Require a normalized analytic orientation only when the host rotates with the gr
 active_operation_group_sample_requests :: proc(group: Active_Operation_Group_Transform, template: modifier.Modifier_Request, elapsed: f32, requests: ^[ACTIVE_OPERATION_GROUP_TARGET_CAPACITY + 1]modifier.Modifier_Request, request_count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L849)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L849)
 
 Expand one copied rigid transform into an ordered atomic scene sample.
 
@@ -227,7 +227,7 @@ Expand one copied rigid transform into an ordered atomic scene sample.
 active_operation_group_transform_valid :: proc(group: Active_Operation_Group_Transform, request: modifier.Modifier_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L778)
 
 Validate the bounded activation snapshot and optional analytic orientation.
 
@@ -239,7 +239,7 @@ Validate the bounded activation snapshot and optional analytic orientation.
 active_operation_initialize_cold_slots :: proc(storage: ^Active_Operation_Storage, locators: Active_Operation_Reservation_Locators, request: Active_Operation_Reservation_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L585)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L585)
 
 Initialize reusable payload, target, and claim records from checked locators.
 
@@ -251,7 +251,7 @@ Initialize reusable payload, target, and claim records from checked locators.
 active_operation_initialize_control_slot :: proc(storage: ^Active_Operation_Storage, locators: Active_Operation_Reservation_Locators, request: Active_Operation_Reservation_Request) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L613)
 
 Initialize correlated lifecycle controls for one reserved execution.
 
@@ -263,7 +263,7 @@ Initialize correlated lifecycle controls for one reserved execution.
 active_operation_initialize_modifier_reservation :: proc(storage: ^Active_Operation_Storage, locators: Active_Operation_Reservation_Locators, outcome_handle: Active_Operation_Outcome_Handle, submission: Active_Operation_Submission_Request) -> Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L921)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L921)
 
 Copy the recipe and claims into previously checked slots without further failure.
 
@@ -275,7 +275,7 @@ Copy the recipe and claims into previously checked slots without further failure
 active_operation_initialize_reservation :: proc(storage: ^Active_Operation_Storage, locators: Active_Operation_Reservation_Locators, request: Active_Operation_Reservation_Request) -> Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L557)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L557)
 
 Populate all previously checked reservation slots and return their handles.
 
@@ -287,7 +287,7 @@ Populate all previously checked reservation slots and return their handles.
 active_operation_mark_outcome_sent :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1309)
 
 Mark one published outcome in flight without releasing its independent slot.
 
@@ -299,7 +299,7 @@ Mark one published outcome in flight without releasing its independent slot.
 active_operation_modifier_request_valid :: proc(storage: ^Active_Operation_Storage, submission: Active_Operation_Submission_Request) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L687)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L687)
 
 Validate typed input and all external identity fields before reservation.
 
@@ -311,7 +311,7 @@ Validate typed input and all external identity fields before reservation.
 active_operation_observe :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle) -> (: Active_Operation_Progress, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1041)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1041)
 
 Return accepted progress and recipe metadata for one current operation handle.
 
@@ -323,7 +323,7 @@ Return accepted progress and recipe metadata for one current operation handle.
 active_operation_polygon_claims_covered :: proc(host: u64, trace: Active_Operation_Polygon_Trace, claims: []Active_Operation_Claim) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L762)
 
 Require a claim for the polygon host and every ordered defining point.
 
@@ -335,7 +335,7 @@ Require a claim for the polygon host and every ordered defining point.
 active_operation_polygon_trace_valid :: proc(trace: Active_Operation_Polygon_Trace) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L734)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L734)
 
 Validate the ordered, bounded polygon targets retained by a native trace.
 
@@ -347,7 +347,7 @@ Validate the ordered, bounded polygon targets retained by a native trace.
 active_operation_position_finite :: proc(position: geometry.Vector3) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L826)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L826)
 
 Reject non-finite activation positions before they reach native scene commands.
 
@@ -359,7 +359,7 @@ Reject non-finite activation positions before they reach native scene commands.
 active_operation_publish_outcome :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle, outcome: Active_Operation_Outcome_State) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1290)
 
 Publish a terminal outcome and preserve it until explicit consumer delivery.
 
@@ -371,7 +371,7 @@ Publish a terminal outcome and preserve it until explicit consumer delivery.
 active_operation_read_outcome :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) -> (: Active_Operation_Outcome, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1079)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1079)
 
 Copy one terminal outcome without releasing its delivery reservation.
 
@@ -383,7 +383,7 @@ Copy one terminal outcome without releasing its delivery reservation.
 active_operation_release_execution :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1218)
 
 Release execution and cold control slots without discarding a live outcome.
 
@@ -395,7 +395,7 @@ Release execution and cold control slots without discarding a live outcome.
 active_operation_request_identity_unique :: proc(storage: ^Active_Operation_Storage, request_id: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L969)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L969)
 
 Reject duplicate external correlations while any execution or outcome remains live.
 
@@ -407,7 +407,7 @@ Reject duplicate external correlations while any execution or outcome remains li
 active_operation_reserve :: proc(storage: ^Active_Operation_Storage, kind: u16, request_id: u64, session_generation: u64) -> (: Active_Operation_Reservation, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L635)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L635)
 
 Reserve execution, cold records, controls, and outcome in one transaction.
 
@@ -419,7 +419,7 @@ Reserve execution, cold records, controls, and outcome in one transaction.
 active_operation_reserve_locators :: proc(storage: ^Active_Operation_Storage, locators: ^Active_Operation_Reservation_Locators) -> Active_Operation_Status {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L467)
 
 Reserve each cold region in one bounded admission transaction.
 
@@ -431,7 +431,7 @@ Reserve each cold region in one bounded admission transaction.
 active_operation_reserve_modifier :: proc(storage: ^Active_Operation_Storage, submission: Active_Operation_Submission_Request) -> (: Active_Operation_Reservation, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L662)
 
 Reserve copied modifier inputs, claims, execution, and outcome as one operation.
 
@@ -443,7 +443,7 @@ Reserve copied modifier inputs, claims, execution, and outcome as one operation.
 active_operation_reserve_outcome :: proc(storage: ^Active_Operation_Storage, correlation: u64) -> (: Active_Operation_Outcome_Handle, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L430)
 
 Reserve a correlated outcome slot independently of execution-slot reuse.
 
@@ -455,7 +455,7 @@ Reserve a correlated outcome slot independently of execution-slot reuse.
 active_operation_retire_animation_generation :: proc(storage: ^Active_Operation_Storage, animation_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1149)
 
 Retire a generation only after its lifecycle transaction has committed.
 
@@ -467,7 +467,7 @@ Retire a generation only after its lifecycle transaction has committed.
 active_operation_retire_session :: proc(storage: ^Active_Operation_Storage, session_generation: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1168)
 
 Retire one Terminal session's operations after the close boundary commits.
 
@@ -479,7 +479,7 @@ Retire one Terminal session's operations after the close boundary commits.
 active_operation_storage_destroy :: proc(storage: ^Active_Operation_Storage) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L264)
 
 Release logical records and fixed storage metadata while retaining no live generation.
 
@@ -491,7 +491,7 @@ Release logical records and fixed storage metadata while retaining no live gener
 active_operation_storage_diagnostics :: proc(storage: ^Active_Operation_Storage) -> Active_Operation_Diagnostics {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L272)
 
 Return a bounded snapshot of live, reserved, and cold occupied slots.
 
@@ -503,7 +503,7 @@ Return a bounded snapshot of live, reserved, and cold occupied slots.
 active_operation_storage_init :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L252)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L252)
 
 Initialize the fixed storage in place without allocating backing memory.
 
@@ -515,7 +515,7 @@ Initialize the fixed storage in place without allocating backing memory.
 active_operation_submission_payload_valid :: proc(submission: Active_Operation_Submission_Request, claims: []Active_Operation_Claim) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L703)
 
 Validate the typed operation payload against the copied claim set.
 
@@ -527,7 +527,7 @@ Validate the typed operation payload against the copied claim set.
 count_claim_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L325)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L325)
 
 Count occupied claim slots for one bounded diagnostics snapshot.
 
@@ -539,7 +539,7 @@ Count occupied claim slots for one bounded diagnostics snapshot.
 count_control_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L336)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L336)
 
 Count occupied control slots for one bounded diagnostics snapshot.
 
@@ -551,7 +551,7 @@ Count occupied control slots for one bounded diagnostics snapshot.
 count_execution_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L289)
 
 Advance the execution counts in a bounded diagnostics snapshot.
 
@@ -563,7 +563,7 @@ Advance the execution counts in a bounded diagnostics snapshot.
 count_outcome_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L347)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L347)
 
 Count occupied outcome slots for one bounded diagnostics snapshot.
 
@@ -575,7 +575,7 @@ Count occupied outcome slots for one bounded diagnostics snapshot.
 count_payload_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L303)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L303)
 
 Count occupied cold payload slots for one bounded diagnostics snapshot.
 
@@ -587,7 +587,7 @@ Count occupied cold payload slots for one bounded diagnostics snapshot.
 count_target_diagnostics :: proc(storage: ^Active_Operation_Storage, diagnostics: ^Active_Operation_Diagnostics) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L314)
 
 Count occupied target slots for one bounded diagnostics snapshot.
 
@@ -599,7 +599,7 @@ Count occupied target slots for one bounded diagnostics snapshot.
 find_free_claim :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L397)
 
 Find the first free claim slot by ascending stable index.
 
@@ -611,7 +611,7 @@ Find the first free claim slot by ascending stable index.
 find_free_control :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L408)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L408)
 
 Find the first free control slot by ascending stable index.
 
@@ -623,7 +623,7 @@ Find the first free control slot by ascending stable index.
 find_free_execution :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L364)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L364)
 
 Find the first free execution slot by ascending stable index.
 
@@ -635,7 +635,7 @@ Find the first free execution slot by ascending stable index.
 find_free_outcome :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L419)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L419)
 
 Find the first free outcome slot by ascending stable index.
 
@@ -647,7 +647,7 @@ Find the first free outcome slot by ascending stable index.
 find_free_payload :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L375)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L375)
 
 Find the first free payload slot by ascending stable index.
 
@@ -659,7 +659,7 @@ Find the first free payload slot by ascending stable index.
 find_free_target :: proc(storage: ^Active_Operation_Storage) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L386)
 
 Find the first free target slot by ascending stable index.
 
@@ -671,7 +671,7 @@ Find the first free target slot by ascending stable index.
 has_exhausted_free_claim :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L537)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L537)
 
 Detect exhausted claim identities when no reusable slot remains.
 
@@ -683,7 +683,7 @@ Detect exhausted claim identities when no reusable slot remains.
 has_exhausted_free_control :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L547)
 
 Detect exhausted control identities when no reusable slot remains.
 
@@ -695,7 +695,7 @@ Detect exhausted control identities when no reusable slot remains.
 has_exhausted_free_execution :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L507)
 
 Detect exhausted execution identities when no reusable slot remains.
 
@@ -707,7 +707,7 @@ Detect exhausted execution identities when no reusable slot remains.
 has_exhausted_free_outcome :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L457)
 
 Distinguish exhausted outcome identities from ordinary capacity pressure.
 
@@ -719,7 +719,7 @@ Distinguish exhausted outcome identities from ordinary capacity pressure.
 has_exhausted_free_payload :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L517)
 
 Detect exhausted payload identities when no reusable slot remains.
 
@@ -731,7 +731,7 @@ Detect exhausted payload identities when no reusable slot remains.
 has_exhausted_free_target :: proc(storage: ^Active_Operation_Storage) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L527)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L527)
 
 Detect exhausted target identities when no reusable slot remains.
 
@@ -743,7 +743,7 @@ Detect exhausted target identities when no reusable slot remains.
 next_slot_generation :: proc(generation: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L358)
 
 Increment a slot generation without permitting the zero sentinel.
 
@@ -755,7 +755,7 @@ Increment a slot generation without permitting the zero sentinel.
 operation_storage_animation_retirement_cancels_matching_generation :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L521)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L521)
 
 Retire only the requested animation generation and preserve canceled outcomes.
 
@@ -767,7 +767,7 @@ Retire only the requested animation generation and preserve canceled outcomes.
 operation_storage_circle_modifier_requires_compass_claims :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L289)
 
 Validate compass sentinel entities through their explicit physical-joint claims.
 
@@ -779,7 +779,7 @@ Validate compass sentinel entities through their explicit physical-joint claims.
 operation_storage_cold_capacity_failures_are_atomic :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L476)
 
 Exercise exact cold-region backpressure and verify no partial reservation escapes.
 
@@ -791,7 +791,7 @@ Exercise exact cold-region backpressure and verify no partial reservation escape
 operation_storage_cold_generations :: proc(storage: ^Active_Operation_Storage, slot: Active_Operation_Execution_Slot) -> Operation_Storage_Test_Generations {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L140)
 
 Snapshot independent cold-slot generations before releasing execution.
 
@@ -803,7 +803,7 @@ Snapshot independent cold-slot generations before releasing execution.
 operation_storage_copies_bounded_group_transform :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L589)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L589)
 
 Verify group starts, orientation, claims, and all sample requests are copied.
 
@@ -815,7 +815,7 @@ Verify group starts, orientation, claims, and all sample requests are copied.
 operation_storage_copies_bounded_polygon_trace :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L661)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L661)
 
 Verify native polygon traces retain their ordered fixed-capacity targets.
 
@@ -827,7 +827,7 @@ Verify native polygon traces retain their ordered fixed-capacity targets.
 operation_storage_destroy_clears_live_logical_records :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L206)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L206)
 
 Test teardown clears live execution and outcome handles.
 
@@ -839,7 +839,7 @@ Test teardown clears live execution and outcome handles.
 operation_storage_expect_capacity_rejection :: proc(t: ^testing.T, storage: ^Active_Operation_Storage, expected: Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L509)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L509)
 
 Assert cold capacity failure leaves execution and outcome reservations untouched.
 
@@ -851,7 +851,7 @@ Assert cold capacity failure leaves execution and outcome reservations untouched
 operation_storage_expect_cold_generations_advanced :: proc(t: ^testing.T, storage: ^Active_Operation_Storage, slot: Active_Operation_Execution_Slot, generations: Operation_Storage_Test_Generations) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L152)
 
 Verify every reused cold locator receives a fresh nonwrapping generation.
 
@@ -863,7 +863,7 @@ Verify every reused cold locator receives a fresh nonwrapping generation.
 operation_storage_expect_retained_outcome :: proc(t: ^testing.T, storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L330)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L330)
 
 Check outcome correlation, duplicate request rejection, and explicit acknowledgment.
 
@@ -875,7 +875,7 @@ Check outcome correlation, duplicate request rejection, and explicit acknowledgm
 operation_storage_generation_exhaustion_is_explicit :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L460)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L460)
 
 Refuse to wrap a free slot generation and distinguish it from ordinary fullness.
 
@@ -887,7 +887,7 @@ Refuse to wrap a free slot generation and distinguish it from ordinary fullness.
 operation_storage_initialization_capacity_and_diagnostics :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L16)
 
 Test fixed initialization, capacity, and bounded diagnostics.
 
@@ -899,7 +899,7 @@ Test fixed initialization, capacity, and bounded diagnostics.
 operation_storage_modifier_claims_and_outcome_survive_execution_reuse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L228)
 
 Verify copied modifier claims, candidate progress, and correlated outcome lifetime.
 
@@ -911,7 +911,7 @@ Verify copied modifier claims, candidate progress, and correlated outcome lifeti
 operation_storage_outcome_acknowledgment_rejects_reused_slot_receipts :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L405)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L405)
 
 A delayed receipt cannot release a newly reused outcome slot.
 
@@ -923,7 +923,7 @@ A delayed receipt cannot release a newly reused outcome slot.
 operation_storage_outcome_acknowledgment_requires_exact_identity :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L366)
 
 Exact-generation receipts release outcomes; stale and duplicate receipts are inert.
 
@@ -935,7 +935,7 @@ Exact-generation receipts release outcomes; stale and duplicate receipts are ine
 operation_storage_outcome_survives_execution_slot_reuse :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L104)
 
 Test that an outcome remains deliverable after its execution slot is reused.
 
@@ -947,7 +947,7 @@ Test that an outcome remains deliverable after its execution slot is reused.
 operation_storage_reservation_releases_reuse_and_rejects_stale_handles :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L69)
 
 Test stale and reusable execution generations plus independent outcome delivery.
 
@@ -959,7 +959,7 @@ Test stale and reusable execution generations plus independent outcome delivery.
 operation_storage_reservation_rolls_back_at_outcome_exhaustion :: proc(t: ^testing.T) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L168)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L168)
 
 Test that outcome exhaustion rejects before publishing partial execution records.
 
@@ -971,7 +971,7 @@ Test that outcome exhaustion rejects before publishing partial execution records
 operation_storage_retirement_test_reserve :: proc(storage: ^Active_Operation_Storage, request_id, session_generation, animation_generation: u64) -> (: Active_Operation_Reservation, : Active_Operation_Status) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L558)
 
 Prepare one reserved operation for generation-retirement tests.
 
@@ -983,7 +983,7 @@ Prepare one reserved operation for generation-retirement tests.
 operation_storage_test_publish_sent_outcome :: proc(storage: ^Active_Operation_Storage) -> Active_Operation_Reservation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L444)
 
 Publish one sent outcome with the common test correlation generations.
 
@@ -995,7 +995,7 @@ Publish one sent outcome with the common test correlation generations.
 operation_storage_test_release_initial_reservation :: proc(t: ^testing.T, storage: ^Active_Operation_Storage) -> (: Active_Operation_Handle, : Active_Operation_Outcome_Handle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage_test.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage_test.odin#L50)
 
 Release one operation and verify its former execution handle is stale.
 
@@ -1007,7 +1007,7 @@ Release one operation and verify its former execution handle is stale.
 valid_execution_handle :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Handle) -> ^Active_Operation_Execution_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1187)
 
 Resolve a live execution handle without accepting stale generations.
 
@@ -1019,7 +1019,7 @@ Resolve a live execution handle without accepting stale generations.
 valid_outcome_handle :: proc(storage: ^Active_Operation_Storage, handle: Active_Operation_Outcome_Handle) -> ^Active_Operation_Outcome_Slot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L1275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L1275)
 
 Resolve an occupied outcome handle without accepting stale generations.
 
@@ -1033,7 +1033,7 @@ Resolve an occupied outcome handle without accepting stale generations.
 Active_Operation_Group_Target :: struct {entity: u64, start_position: geometry.Vector3}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L63)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L63)
 
 One activation-time point captured by a bounded rigid-transform operation.
 
@@ -1045,7 +1045,7 @@ One activation-time point captured by a bounded rigid-transform operation.
 Active_Operation_Group_Transform :: struct {count: int, targets: [ACTIVE_OPERATION_GROUP_TARGET_CAPACITY]Active_Operation_Group_Target, orientation_entity: u64, orientation: [4]f32, oriented: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L69)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L69)
 
 Immutable group inputs copied from Julia into one atomic active operation.
 
@@ -1057,7 +1057,7 @@ Immutable group inputs copied from Julia into one atomic active operation.
 Active_Operation_Progress :: struct {modifier_request: modifier.Modifier_Request, group_transform: Active_Operation_Group_Transform, polygon_trace: Active_Operation_Polygon_Trace, elapsed: f64, duration: f64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L108)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L108)
 
 Accepted execution progress and its copied immutable modifier recipe.
 
@@ -1069,7 +1069,7 @@ Accepted execution progress and its copied immutable modifier recipe.
 Active_Operation_Storage :: struct {execution_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Execution_Slot, payload_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Payload_Slot, target_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Target_Slot, claim_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Claim_Slot, control_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Control_Slot, outcome_slots: [ACTIVE_OPERATION_SLOT_COUNT]Active_Operation_Outcome_Slot, scratch: [ACTIVE_OPERATION_SCRATCH_BYTES]u8, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L240)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L240)
 
 Fixed display-owned storage for bounded native active operations.
 
@@ -1081,6 +1081,6 @@ Fixed display-owned storage for bounded native active operations.
 Active_Operation_Submission_Request :: struct {kind: u16, request_id: u64, session_generation: u64, runtime_generation: u64, animation_generation: u64, consumer: Active_Operation_Consumer, modifier_request: modifier.Modifier_Request, group_transform: Active_Operation_Group_Transform, polygon_trace: Active_Operation_Polygon_Trace, claim_count: int, claims: [ACTIVE_OPERATION_CLAIMS_PER_SLOT]Active_Operation_Claim}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/animation/operations/operation_storage.odin#L93)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/animation/operations/operation_storage.odin#L93)
 
 Fixed-capacity input for one atomic copied modifier admission.

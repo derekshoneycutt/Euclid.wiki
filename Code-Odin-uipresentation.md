@@ -2,13 +2,13 @@
 
 # Odin Package `uipresentation`
 
-Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation)
+Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation)
 
 ## Source Files
 
-- [`src/view/ui/presentation/presentation_visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/presentation_visibility.odin)
-- [`src/view/ui/presentation/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin)
-- [`src/view/ui/presentation/transition_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin)
+- [`src/view/ui/presentation/presentation_visibility.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/presentation_visibility.odin)
+- [`src/view/ui/presentation/text_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin)
+- [`src/view/ui/presentation/transition_draw.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin)
 
 ## Procedures
 
@@ -20,7 +20,7 @@ Source: [`src/view/ui/presentation`](https://github.com/derekshoneycutt/Euclid/b
 draw_encoded_presentation_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L655)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L653)
 
 draw_encoded_presentation_geometry encodes panel and cached non-glyph content.
 
@@ -32,7 +32,7 @@ draw_encoded_presentation_geometry encodes panel and cached non-glyph content.
 draw_encoded_presentation_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L726)
 
 Draw clipped Dynview or fallback content, then its prepared scrollbar overlay.
 
@@ -44,7 +44,7 @@ Draw clipped Dynview or fallback content, then its prepared scrollbar overlay.
 prepare_presentation_content_interaction :: proc(state: ^core.Euclid_General_State, request: Presentation_Content_Interaction) -> ui_dynview.Dynview_Selection_View {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1182)
 
 Resolve copy and selection interaction against prepared presentation layout.
 
@@ -56,7 +56,7 @@ Resolve copy and selection interaction against prepared presentation layout.
 prepare_presentation_interaction :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame, keyboard_enabled: bool) -> Presentation_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1461)
 
 Resolve post-layout presentation interaction before rendering.
 
@@ -68,7 +68,7 @@ Resolve post-layout presentation interaction before rendering.
 prepare_presentation_scroll :: proc(state: ^core.Euclid_General_State, text_panel: geometry.Rectangle, content_height: f32, scroll_step: f32, mouse_input: input.Input_Frame) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L871)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L869)
 
 Update and commit the presentation scroll container.
 
@@ -80,7 +80,7 @@ Update and commit the presentation scroll container.
 prepare_presentation_visual :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle) -> Presentation_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L544)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L542)
 
 prepare_presentation_visual borrows current content without selection or scroll mutations.
 
@@ -92,7 +92,7 @@ prepare_presentation_visual borrows current content without selection or scroll 
 presentation_activate_link :: proc(state: ^core.Euclid_General_State, target_offset, target_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1363)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1361)
 
 Primary activation either requests the existing popup or launches the chosen default.
 
@@ -104,7 +104,7 @@ Primary activation either requests the existing popup or launches the chosen def
 presentation_apply_note_order :: proc(state: ^core.Euclid_General_State, parent, id: viewmodel.Ui_Node_Id, label: string, result: ^uiwidgets.Checkbox_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1032)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1030)
 
 Converge pointer and semantic toggles through the ordinary persisted note revision.
 
@@ -116,7 +116,7 @@ Converge pointer and semantic toggles through the ordinary persisted note revisi
 presentation_cancel_geometry_capture :: proc(presentation: ^viewmodel.Ui_Presentation_Interaction_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/presentation_visibility.odin#L9)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/presentation_visibility.odin#L9)
 
 presentation_cancel_geometry_capture ends scroll and selection drags on invalidation.
 
@@ -128,7 +128,7 @@ presentation_cancel_geometry_capture ends scroll and selection drags on invalida
 presentation_current_link :: proc(state: ^core.Euclid_General_State, id: viewmodel.Ui_Node_Id) -> (: Presentation_Visible_Link, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L302)
 
 Resolve a visible, revision-qualified link against the current note-aware layout.
 
@@ -140,7 +140,7 @@ Resolve a visible, revision-qualified link against the current note-aware layout
 presentation_current_note_layout :: proc(state: ^core.Euclid_General_State, text_panel: geometry.Rectangle) -> Presentation_Note_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L689)
 
 Resolve the current note mode without mutating scroll, splitter, or input state.
 
@@ -152,7 +152,7 @@ Resolve the current note mode without mutating scroll, splitter, or input state.
 presentation_draw_dust :: proc(encoder: ^native.Draw_Encoder, params: Presentation_Effects_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L136)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L136)
 
 presentation_draw_dust stages live outgoing and incoming fragments and commits
 one atlas dust draw. The draw inherits the active pane scissor through the
@@ -166,7 +166,7 @@ shared dust pipeline.
 presentation_draw_dust_clipped :: proc(encoder: ^native.Draw_Encoder, viewport: geometry.Rectangle, params: Presentation_Effects_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L58)
 
 presentation_draw_dust_clipped overlays particles without masking non-ink Terminal content.
 
@@ -178,7 +178,7 @@ presentation_draw_dust_clipped overlays particles without masking non-ink Termin
 presentation_draw_effects :: proc(encoder: ^native.Draw_Encoder, viewport: geometry.Rectangle, params: Presentation_Effects_Draw_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L44)
 
 presentation_draw_effects reveals new content and renders pane-clipped dust.
 
@@ -190,7 +190,7 @@ presentation_draw_effects reveals new content and renders pane-clipped dust.
 presentation_draw_fade_mask :: proc(encoder: ^native.Draw_Encoder, dust: ^uidust.Ui_Dust_System, viewport: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L121)
 
 presentation_draw_fade_mask exposes structured content over a fixed layout.
 
@@ -202,7 +202,7 @@ presentation_draw_fade_mask exposes structured content over a fixed layout.
 presentation_draw_link_indicators :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L427)
 
 Draw a non-document adornment; copy and semantic text remain unchanged.
 
@@ -214,7 +214,7 @@ Draw a non-document adornment; copy and semantic text remain unchanged.
 presentation_draw_note_done :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L823)
 
 Draw the local Done control independently of the Library drawer visibility.
 
@@ -226,7 +226,7 @@ Draw the local Done control independently of the Library drawer visibility.
 presentation_draw_note_editor :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L779)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L777)
 
 Draw the multiline editor and its locally reachable Done action.
 
@@ -238,7 +238,7 @@ Draw the multiline editor and its locally reachable Done action.
 presentation_draw_note_footer_focus :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, presentation: Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L794)
 
 Keep both placement-qualified footer controls visibly focused during keyboard use.
 
@@ -250,7 +250,7 @@ Keep both placement-qualified footer controls visibly focused during keyboard us
 presentation_draw_note_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, layout: ^Presentation_Note_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L703)
 
 Encode the distinct background and splitter surfaces for the active note mode.
 
@@ -262,7 +262,7 @@ Encode the distinct background and splitter surfaces for the active note mode.
 presentation_draw_reveal_feather :: proc(encoder: ^native.Draw_Encoder, row: uidust.Ui_Dust_Reveal_Row, front: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L104)
 
 presentation_draw_reveal_feather approximates a soft front with stepped
 translucent strips whose coverage rises toward the opaque cover.
@@ -275,7 +275,7 @@ translucent strips whose coverage rises toward the opaque cover.
 presentation_draw_reveal_mask :: proc(encoder: ^native.Draw_Encoder, dust: ^uidust.Ui_Dust_System, viewport: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L72)
 
 presentation_draw_reveal_mask covers each unfinished draw-in row from its
 feathered front to the pane's right edge. Rows tile the viewport, so content
@@ -289,7 +289,7 @@ without ink samples still waits for its band.
 presentation_dust_instance :: proc(params: Presentation_Dust_Instance_Params) -> native.Dust_Instance {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L172)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L172)
 
 presentation_dust_instance converts one pane fragment into a dust atlas instance.
 
@@ -301,7 +301,7 @@ presentation_dust_instance converts one pane fragment into a dust atlas instance
 presentation_finish_link_press :: proc(state: ^core.Euclid_General_State, request: Presentation_Content_Interaction, content: ui_dynview.Dynview_Selection_Content, point: geometry.Vector2) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1246)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1244)
 
 Route a pointer activation only when press and release identify the same measured link.
 
@@ -313,7 +313,7 @@ Route a pointer activation only when press and release identify the same measure
 presentation_indicator_hit_target :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle, point: geometry.Vector2) -> Presentation_Link_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1302)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1300)
 
 Resolve a chevron before text, including a small vertically expanded hit area.
 
@@ -325,7 +325,7 @@ Resolve a chevron before text, including a small vertically expanded hit area.
 presentation_ink_alpha :: proc(user_data: rawptr, position: geometry.Vector2) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L33)
 
 presentation_ink_alpha exposes only the currently revealed crisp glyph ink.
 
@@ -337,7 +337,7 @@ presentation_ink_alpha exposes only the currently revealed crisp glyph ink.
 presentation_interaction_views :: proc(layout: Presentation_Interaction_Layout) -> Presentation_Interaction_Views {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1391)
 
 Intersect document content with the stationary reading or authoring viewport.
 
@@ -349,7 +349,7 @@ Intersect document content with the stationary reading or authoring viewport.
 presentation_intersection :: proc(content, viewport: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1169)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1167)
 
 Restrict one scrolled content region to the viewport that owns its surface.
 
@@ -361,7 +361,7 @@ Restrict one scrolled content region to the viewport that owns its surface.
 presentation_launch_link :: proc(state: ^core.Euclid_General_State, target: Presentation_Link_Target, destination: exerciseheader.Link_Destination) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1382)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1380)
 
 Launch an already validated link without consulting the user's primary-action preference.
 
@@ -373,7 +373,7 @@ Launch an already validated link without consulting the user's primary-action pr
 presentation_link_already_registered :: proc(offsets, counts: []int, target_offset, target_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L354)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L352)
 
 Return whether an equal target has already been registered this frame.
 
@@ -385,7 +385,7 @@ Return whether an equal target has already been registered this frame.
 presentation_link_at_pointer :: proc(state: ^core.Euclid_General_State, point: geometry.Vector2) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L337)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L335)
 
 Use the same clipped glyph hit-test for the popup and ordinary activation.
 
@@ -397,7 +397,7 @@ Use the same clipped glyph hit-test for the popup and ordinary activation.
 presentation_link_bounds :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle, target_offset, target_count: int) -> (: geometry.Rectangle, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L363)
 
 Aggregate exact visible glyph bounds for one link and intersect its viewport.
 
@@ -409,7 +409,7 @@ Aggregate exact visible glyph bounds for one link and intersect its viewport.
 presentation_link_hit_target :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle, point: geometry.Vector2) -> Presentation_Link_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1330)
 
 Find one link only inside its measured, clipped glyph or indicator geometry.
 
@@ -421,7 +421,7 @@ Find one link only inside its measured, clipped glyph or indicator geometry.
 presentation_link_indicator :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle, index: int) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L394)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L392)
 
 Fit one decoration at the end of the label without covering the next inline item.
 
@@ -433,7 +433,7 @@ Fit one decoration at the end of the label without covering the next inline item
 presentation_link_label :: proc(state: ^core.Euclid_General_State, target_offset, target_count: int, buffer: []u8) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L456)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L454)
 
 Copy the ordinary semantic label into bounded stack storage for accessibility.
 
@@ -445,7 +445,7 @@ Copy the ordinary semantic label into bounded stack storage for accessibility.
 presentation_link_press_release_matches :: proc(check: Presentation_Link_Activation_Check) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1292)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1290)
 
 Require a same-revision, same-link click with neither drag nor text selection.
 
@@ -457,7 +457,7 @@ Require a same-revision, same-link click with neither drag nor text selection.
 presentation_link_semantic_id :: proc(state: ^core.Euclid_General_State, target_offset: int) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L292)
 
 Build one stable focus identity from the current compiled-document generation.
 
@@ -469,7 +469,7 @@ Build one stable focus identity from the current compiled-document generation.
 presentation_link_target_uri :: proc(state: ^core.Euclid_General_State, target_offset, target_count: int) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L478)
 
 Resolve a target span only while its current semantic document remains authoritative.
 
@@ -481,7 +481,7 @@ Resolve a target span only while its current semantic document remains authorita
 presentation_note_edit_layout :: proc(panel: geometry.Rectangle, ratio: f32, text_percent: int) -> Presentation_Note_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L152)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L150)
 
 Build one compact split with bounded, non-overlapping original and editor regions.
 
@@ -493,7 +493,7 @@ Build one compact split with bounded, non-overlapping original and editor region
 presentation_note_input_params :: proc(state: ^core.Euclid_General_State, parent: viewmodel.Ui_Node_Id, layout: Presentation_Note_Layout, frame: input.Input_Frame, buffer: []u8) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1116)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1114)
 
 Bind stable semantic identity and bounded editing storage for one frame.
 
@@ -505,7 +505,7 @@ Bind stable semantic identity and bounded editing storage for one frame.
 presentation_note_is_current :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L129)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L129)
 
 presentation_note_is_current rejects notes owned by another selection or generation.
 
@@ -517,7 +517,7 @@ presentation_note_is_current rejects notes owned by another selection or generat
 presentation_note_original_split_height :: proc(available, ratio: f32, text_percent: int) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L505)
 
 Keep both split regions usable when the viewport can fit their minimum heights.
 
@@ -529,7 +529,7 @@ Keep both split regions usable when the viewport can fit their minimum heights.
 presentation_note_reading_layout :: proc(panel: geometry.Rectangle, original_height: f32) -> Presentation_Note_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L519)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L517)
 
 Reading uses the published composition in one stationary presentation viewport.
 
@@ -541,7 +541,7 @@ Reading uses the published composition in one stationary presentation viewport.
 presentation_note_splitter_update :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame) -> Presentation_Note_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L903)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L901)
 
 Capture the internal horizontal splitter without touching pane-layout state.
 
@@ -553,7 +553,7 @@ Capture the internal horizontal splitter without touching pane-layout state.
 presentation_note_text :: proc(state: ^core.Euclid_General_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L142)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L140)
 
 presentation_note_text borrows only the selected placement's animation-owned bytes.
 
@@ -565,7 +565,7 @@ presentation_note_text borrows only the selected placement's animation-owned byt
 presentation_original_content_height :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, text: string) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L530)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L528)
 
 Measure only the unchanged predefined presentation before adding a note section.
 
@@ -577,7 +577,7 @@ Measure only the unchanged predefined presentation before adding a note section.
 presentation_prepare_interaction_layout :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, mouse_input: input.Input_Frame) -> Presentation_Interaction_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1425)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1423)
 
 Prepare note-aware content and scroll bounds for one interactive frame.
 
@@ -589,7 +589,7 @@ Prepare note-aware content and scroll bounds for one interactive frame.
 presentation_prepare_note_done :: proc(state: ^core.Euclid_General_State, layout: Presentation_Note_Layout, frame: input.Input_Frame, parent: viewmodel.Ui_Node_Id, editor: ^Presentation_Note_Editor_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1072)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1070)
 
 Prepare and activate the editor's durable-completion control.
 
@@ -601,7 +601,7 @@ Prepare and activate the editor's durable-completion control.
 presentation_prepare_note_editor :: proc(state: ^core.Euclid_General_State, layout: Presentation_Note_Layout, frame: input.Input_Frame) -> Presentation_Note_Editor_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L969)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L967)
 
 Prepare both editor controls against the active placement's animation-owned bytes.
 
@@ -613,7 +613,7 @@ Prepare both editor controls against the active placement's animation-owned byte
 presentation_prepare_note_mode :: proc(state: ^core.Euclid_General_State, layout: Presentation_Note_Layout, frame: input.Input_Frame) -> Presentation_Note_Editor_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1511)
 
 Prepare active editing or retire stale pointer geometry when returning to reading.
 
@@ -625,7 +625,7 @@ Prepare active editing or retire stale pointer geometry when returning to readin
 presentation_prepare_note_order :: proc(state: ^core.Euclid_General_State, layout: Presentation_Note_Layout, frame: input.Input_Frame, parent: viewmodel.Ui_Node_Id) -> uiwidgets.Checkbox_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L998)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L996)
 
 Publish the placement-qualified reading-order toggle beside the editor's Done action.
 
@@ -637,7 +637,7 @@ Publish the placement-qualified reading-order toggle beside the editor's Done ac
 presentation_prepare_visual_selection :: proc(state: ^core.Euclid_General_State, preparation: ^Presentation_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L583)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L581)
 
 Derive clipped selection views from a fully prepared non-interactive presentation.
 
@@ -649,7 +649,7 @@ Derive clipped selection views from a fully prepared non-interactive presentatio
 presentation_rect_union :: proc(left, right: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L490)
 
 Union two positive-area screen-space rectangles.
 
@@ -661,7 +661,7 @@ Union two positive-area screen-space rectangles.
 presentation_register_document_link :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle, target: Presentation_Link_Target) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L254)
 
 Register one target identity after deriving its measured label and visible bounds.
 
@@ -673,7 +673,7 @@ Register one target identity after deriving its measured label and visible bound
 presentation_register_document_links :: proc(state: ^core.Euclid_General_State, view: ui_dynview.Dynview_Selection_View, clip: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L217)
 
 Register measured document links as focusable controls and route activations.
 
@@ -685,7 +685,7 @@ Register measured document links as focusable controls and route activations.
 presentation_register_note_editor_panel :: proc(state: ^core.Euclid_General_State, layout: Presentation_Note_Layout) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L942)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L940)
 
 Register the editor parent before publishing its input and local Done child.
 
@@ -697,7 +697,7 @@ Register the editor parent before publishing its input and local Done child.
 presentation_scroll_is_available :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L846)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L844)
 
 Report whether the display currently owns a non-Terminal presentation surface.
 
@@ -709,7 +709,7 @@ Report whether the display currently owns a non-Terminal presentation surface.
 presentation_semantic_id :: proc(state: ^core.Euclid_General_State) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L609)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L607)
 
 presentation_semantic_id identifies one compiled document generation.
 
@@ -721,7 +721,7 @@ presentation_semantic_id identifies one compiled document generation.
 presentation_update_selection_mouse :: proc(state: ^core.Euclid_General_State, request: Presentation_Content_Interaction, content: ui_dynview.Dynview_Selection_Content) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L1202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L1200)
 
 Route pointer selection through the single composed document viewport.
 
@@ -733,7 +733,7 @@ Route pointer selection through the single composed document viewport.
 register_presentation_semantics :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L621)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L619)
 
 register_presentation_semantics publishes the focused document surface.
 
@@ -745,7 +745,7 @@ register_presentation_semantics publishes the focused document surface.
 set_presentation_scroll_position :: proc(state: ^core.Euclid_General_State, requested_y: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L856)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L854)
 
 Apply a requested presentation scroll before the next layout interaction pass.
 
@@ -757,7 +757,7 @@ Apply a requested presentation scroll before the next layout interaction pass.
 ui_presentation_is_visible :: proc(presentation: ^viewmodel.Ui_Presentation_Interaction_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/presentation_visibility.odin#L17)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/presentation_visibility.odin#L17)
 
 Report the display-owned presentation visibility published for this frame.
 
@@ -769,7 +769,7 @@ Report the display-owned presentation visibility published for this frame.
 ui_presentation_owns_capture :: proc(owner: viewmodel.Ui_Press_Owner_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/presentation_visibility.odin#L23)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/presentation_visibility.odin#L23)
 
 Return whether shared capture belongs to hidden Presentation or Terminal UI.
 
@@ -783,7 +783,7 @@ Return whether shared capture belongs to hidden Presentation or Terminal UI.
 Presentation_Content_Interaction :: struct {scroll: uiwidgets.Scroll_Container_Update_Result, view_text: string, selection_view: ui_dynview.Dynview_Selection_View, original_screen: geometry.Rectangle, mouse_input: input.Input_Frame, keyboard_enabled: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L104)
 
 Presentation_Content_Interaction groups one prepared interaction request.
 
@@ -795,7 +795,7 @@ Presentation_Content_Interaction groups one prepared interaction request.
 Presentation_Effects_Draw_Params :: struct {dust: ^uidust.Ui_Dust_System, dust_atlas: rawptr, monochrome: bool, effective_contrast: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/transition_draw.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/transition_draw.odin#L14)
 
 Presentation_Effects_Draw_Params groups display-owned effect draw inputs.
 
@@ -807,7 +807,7 @@ Presentation_Effects_Draw_Params groups display-owned effect draw inputs.
 Presentation_Interaction_Layout :: struct {text_panel: geometry.Rectangle, view_text: string, note_layout: Presentation_Note_Layout, scroll: uiwidgets.Scroll_Container_Update_Result, text_percent: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L114)
 
 Presentation_Interaction_Layout holds one frame's scroll and note geometry.
 
@@ -819,7 +819,7 @@ Presentation_Interaction_Layout holds one frame's scroll and note geometry.
 Presentation_Interaction_Views :: struct {selection: ui_dynview.Dynview_Selection_View, original_screen: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L123)
 
 Presentation_Interaction_Views contains the composed document's selection viewport.
 
@@ -831,7 +831,7 @@ Presentation_Interaction_Views contains the composed document's selection viewpo
 Presentation_Link_Activation_Check :: struct {pressed: bool, press_revision: u64, content_revision: u64, press_offset: int, press_count: int, release_offset: int, release_count: int, distance_squared: f32, selection_active: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L42)
 
 Presentation_Link_Activation_Check captures one measured pointer click.
 
@@ -843,7 +843,7 @@ Presentation_Link_Activation_Check captures one measured pointer click.
 Presentation_Link_Hit :: struct {offset: int, count: int, hit: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L55)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L55)
 
 Presentation_Link_Hit is a link identity only when hit is true.
 
@@ -855,7 +855,7 @@ Presentation_Link_Hit is a link identity only when hit is true.
 Presentation_Link_Target :: struct {offset: int, count: int, index: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L29)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L29)
 
 Presentation_Link_Target identifies one unique link in the compiled document.
 
@@ -867,7 +867,7 @@ Presentation_Link_Target identifies one unique link in the compiled document.
 Presentation_Note_Editor_Preparation :: struct {input_params: uiwidgets.Input_Box_Params, input: uiwidgets.Input_Box_Result, done_params: uiwidgets.Text_Button_Params, done: uiwidgets.Text_Button_Result, order: uiwidgets.Checkbox_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L95)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L95)
 
 Presentation_Note_Editor_Preparation borrows one frame's local editing controls.
 
@@ -879,7 +879,7 @@ Presentation_Note_Editor_Preparation borrows one frame's local editing controls.
 Presentation_Note_Layout :: struct {active: bool, editing: bool, original_panel: geometry.Rectangle, splitter: geometry.Rectangle, editor_panel: geometry.Rectangle, editor_clip: geometry.Rectangle, done_rect: geometry.Rectangle, order_rect: geometry.Rectangle, original_content_height: f32, content_height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L81)
 
 Presentation_Note_Layout keeps one reading viewport or an original/editor split.
 
@@ -891,7 +891,7 @@ Presentation_Note_Layout keeps one reading viewport or an original/editor split.
 Presentation_Preparation :: struct {active: bool, text_panel: geometry.Rectangle, view_text: string, scroll: uiwidgets.Scroll_Container_Update_Result, selection_view: ui_dynview.Dynview_Selection_View, note_layout: Presentation_Note_Layout, note_input_params: uiwidgets.Input_Box_Params, note_input: uiwidgets.Input_Box_Result, note_done_params: uiwidgets.Text_Button_Params, note_done: uiwidgets.Text_Button_Result, note_order: uiwidgets.Checkbox_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L66)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L66)
 
 Prepared post-layout interaction state for one non-Terminal presentation.
 
@@ -903,6 +903,6 @@ Prepared post-layout interaction state for one non-Terminal presentation.
 Presentation_Visible_Link :: struct {target: Presentation_Link_Target, bounds: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/presentation/text_panel.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/presentation/text_panel.odin#L36)
 
 A resolved target and its clipped bounds in the current presentation layout.

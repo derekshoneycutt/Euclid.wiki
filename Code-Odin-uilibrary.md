@@ -2,23 +2,23 @@
 
 # Odin Package `uilibrary`
 
-Source: [`src/view/ui/library`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library)
+Source: [`src/view/ui/library`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library)
 
 ## Source Files
 
-- [`src/view/ui/library/actions.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin)
-- [`src/view/ui/library/actions_semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin)
-- [`src/view/ui/library/collection_note.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin)
-- [`src/view/ui/library/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin)
-- [`src/view/ui/library/custom_entries.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin)
-- [`src/view/ui/library/delete.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin)
-- [`src/view/ui/library/entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin)
-- [`src/view/ui/library/library_search.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin)
-- [`src/view/ui/library/name_target.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/name_target.odin)
-- [`src/view/ui/library/reorder_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin)
-- [`src/view/ui/library/tree_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin)
-- [`src/view/ui/library/tree_preparation.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin)
-- [`src/view/ui/library/tree_transition.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin)
+- [`src/view/ui/library/actions.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin)
+- [`src/view/ui/library/actions_semantics.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin)
+- [`src/view/ui/library/collection_note.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin)
+- [`src/view/ui/library/collections.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin)
+- [`src/view/ui/library/custom_entries.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin)
+- [`src/view/ui/library/delete.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin)
+- [`src/view/ui/library/entry_name.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin)
+- [`src/view/ui/library/library_search.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin)
+- [`src/view/ui/library/name_target.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/name_target.odin)
+- [`src/view/ui/library/reorder_motion.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin)
+- [`src/view/ui/library/tree_panel.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin)
+- [`src/view/ui/library/tree_preparation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin)
+- [`src/view/ui/library/tree_transition.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin)
 
 ## Procedures
 
@@ -30,7 +30,7 @@ Source: [`src/view/ui/library`](https://github.com/derekshoneycutt/Euclid/blob/4
 apply_pending_tree_reveal :: proc(params: Tree_List_Params, content_height: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2260)
 
 Resolve and consume one stable tree reveal request when its row is visible.
 
@@ -42,7 +42,7 @@ Resolve and consume one stable tree reveal request when its row is visible.
 apply_tree_hit :: proc(params: Tree_List_Params, hit: Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2224)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2297)
 
 Apply selection/expand hits and sync related UI state.
 
@@ -54,7 +54,7 @@ Apply selection/expand hits and sync related UI state.
 commit_tree_scroll :: proc(params: Tree_List_Params, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2387)
 
 Commit tree scroll drag state from one update result.
 
@@ -66,7 +66,7 @@ Commit tree scroll drag state from one update result.
 count_visible_tree_rows_all_roots :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, policy: Tree_Visibility_Policy = {}) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1266)
 
 Count visible rows for all root trees with expansion state.
 
@@ -78,7 +78,7 @@ Count visible rows for all root trees with expansion state.
 count_visible_tree_rows_limited :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, node: ^bridgemodel.Euclid_Julia_Animation_Interface, remaining: int, policy: Tree_Visibility_Policy = {}) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1237)
 
 Count visible rows recursively with recursion guard limit.
 
@@ -90,7 +90,7 @@ Count visible rows recursively with recursion guard limit.
 draw_encoded_library_search_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Library_Search_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L454)
 
 draw_encoded_library_search_geometry renders the fixed search-control chrome.
 
@@ -102,7 +102,7 @@ draw_encoded_library_search_geometry renders the fixed search-control chrome.
 draw_encoded_library_search_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: Library_Search_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L467)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L467)
 
 draw_encoded_library_search_text renders placeholder and verified correction text.
 
@@ -114,7 +114,7 @@ draw_encoded_library_search_text renders placeholder and verified correction tex
 draw_encoded_prepared_tree :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: ^Tree_List_Preparation, text: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L58)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L58)
 
 draw_encoded_prepared_tree shares full-size row positions and clips across both passes.
 
@@ -126,7 +126,7 @@ draw_encoded_prepared_tree shares full-size row positions and clips across both 
 draw_encoded_prepared_tree_label :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row, row_geometry: viewmodel.Ui_Control_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L164)
 
 Draw the accepted label or active editor within its row's inherited clip.
 
@@ -138,7 +138,7 @@ Draw the accepted label or active editor within its row's inherited clip.
 draw_encoded_prepared_tree_row :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row, row_geometry: viewmodel.Ui_Control_Geometry, text: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L141)
 
 draw_encoded_prepared_tree_row shares one inherited clip between row and drawer.
 
@@ -150,7 +150,7 @@ draw_encoded_prepared_tree_row shares one inherited clip between row and drawer.
 draw_encoded_search_action :: proc(encoder: ^native.Draw_Encoder, rectangle: geometry.Rectangle, clear: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L434)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L434)
 
 draw_encoded_search_action draws the passive magnifier or active clear icon.
 
@@ -162,7 +162,7 @@ draw_encoded_search_action draws the passive magnifier or active clear icon.
 draw_encoded_tree_actions_geometry :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L883)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L881)
 
 draw_encoded_tree_actions_geometry renders disclosure and attached button surfaces.
 
@@ -174,7 +174,7 @@ draw_encoded_tree_actions_geometry renders disclosure and attached button surfac
 draw_encoded_tree_actions_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L1013)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L1011)
 
 draw_encoded_tree_actions_text emits labels only while the drawer accepts actions.
 
@@ -186,7 +186,7 @@ draw_encoded_tree_actions_text emits labels only while the drawer accepts action
 draw_encoded_tree_geometry :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1194)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1195)
 
 draw_encoded_tree_geometry encodes visible catalogue chrome without text.
 
@@ -198,7 +198,7 @@ draw_encoded_tree_geometry encodes visible catalogue chrome without text.
 draw_encoded_tree_row :: proc(ctx: Encoded_Tree_Walk_Context, item: ^viewmodel.Ui_Tree_Item, depth: int, row_y: f32, expanded: bool = false) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1150)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1151)
 
 Draw the visible row background, focus outline, and disclosure control.
 
@@ -210,7 +210,7 @@ Draw the visible row background, focus outline, and disclosure control.
 draw_encoded_tree_text :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1202)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1203)
 
 draw_encoded_tree_text emits the visible catalogue labels.
 
@@ -222,7 +222,7 @@ draw_encoded_tree_text emits the visible catalogue labels.
 draw_tree_actions_button_label :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, bounds: viewmodel.Ui_Control_Geometry, label: string, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L1068)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L1066)
 
 draw_tree_actions_button_label centers one bounded label and dims disabled actions.
 
@@ -234,7 +234,7 @@ draw_tree_actions_button_label centers one bounded label and dims disabled actio
 draw_tree_actions_button_surface :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, result: uiwidgets.Text_Button_Result, enabled: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L999)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L997)
 
 draw_tree_actions_button_surface preserves borderless button fills and enabled feedback.
 
@@ -246,7 +246,7 @@ draw_tree_actions_button_surface preserves borderless button fills and enabled f
 draw_tree_actions_drawer_surfaces :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L907)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L905)
 
 draw_tree_actions_drawer_surfaces extends the selected row's fill through its drawer.
 
@@ -258,7 +258,7 @@ draw_tree_actions_drawer_surfaces extends the selected row's fill through its dr
 draw_tree_actions_note_labels :: proc(state: ^core.Euclid_General_State, encoder: ^native.Draw_Encoder, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L1050)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L1048)
 
 Draw the placement-specific note authoring label.
 
@@ -270,7 +270,7 @@ Draw the placement-specific note authoring label.
 draw_tree_actions_note_surfaces :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L941)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L939)
 
 Encode note-mode emphasis and the prepared reading-order checkbox.
 
@@ -282,7 +282,7 @@ Encode note-mode emphasis and the prepared reading-order checkbox.
 draw_tree_actions_toggle :: proc(encoder: ^native.Draw_Encoder, rect: geometry.Rectangle, result: uiwidgets.Icon_Button_Result, style: Tree_Action_Toggle_Style) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L957)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L955)
 
 draw_tree_actions_toggle contrasts the row action with its selected or open backing.
 
@@ -294,7 +294,7 @@ draw_tree_actions_toggle contrasts the row action with its selected or open back
 expanded_first_child :: proc(node: ^bridgemodel.Euclid_Julia_Animation_Interface, policy: Tree_Visibility_Policy = {}) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L986)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L987)
 
 Return canonical children only when their parent is logically expanded.
 
@@ -306,7 +306,7 @@ Return canonical children only when their parent is logically expanded.
 finish_tree_interaction :: proc(params: Tree_List_Params, hit: Tree_Hit, prepared: ^Tree_List_Preparation) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2405)
 
 finish_tree_interaction applies hits, publishes semantics, and releases capture.
 
@@ -318,7 +318,7 @@ finish_tree_interaction applies hits, publishes semantics, and releases capture.
 library_collection_name_prefill :: proc(set: ^collections.Set, id: uuid.Identifier) -> Library_Entry_Name_Prefill {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/name_target.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/name_target.odin#L10)
 
 Borrow accepted mandatory text only from the current writable collection owner.
 
@@ -330,7 +330,7 @@ Borrow accepted mandatory text only from the current writable collection owner.
 library_collection_note_begin_editing :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L139)
 
 Begin editing the exact user-collection animation placement selected in Library.
 
@@ -342,7 +342,7 @@ Begin editing the exact user-collection animation placement selected in Library.
 library_collection_note_done :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L155)
 
 Request a durable flush before the authoring surface is retired.
 
@@ -354,9 +354,33 @@ Request a durable flush before the authoring surface is retired.
 library_collection_note_edit :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L160)
 
 Record one accepted active-editor text revision with the shared save owner.
+
+<a id="symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-matches-selection"></a>
+
+### `library_collection_note_matches_selection`
+
+```odin
+library_collection_note_matches_selection :: proc(state: ^core.Euclid_General_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L76)
+
+Match the exact placement and its committed scene owner independently of note lifetime.
+
+<a id="symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-owns-recording"></a>
+
+### `library_collection_note_owns_recording`
+
+```odin
+library_collection_note_owns_recording :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L68)
+
+Match the note owner to the active recording, even before its scene commits.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-library-collection-note-prepare-retirement"></a>
 
@@ -366,7 +390,7 @@ Record one accepted active-editor text revision with the shared save owner.
 library_collection_note_prepare_retirement :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L96)
 
 Keep the active animation generation alive until its latest note revision is durable.
 
@@ -378,7 +402,7 @@ Keep the active animation generation alive until its latest note revision is dur
 library_collection_note_refresh_generation :: proc(state: ^core.Euclid_General_State, note: ^viewmodel.Ui_Library_Collection_Note) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L48)
 
 Reload only a clean note whose placement still owns the active animation.
 
@@ -390,7 +414,7 @@ Reload only a clean note whose placement still owns the active animation.
 library_collection_note_service :: proc(state: ^core.Euclid_General_State, delta_seconds: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L13)
 
 Advance note debounce and reload a clean active note after generation changes.
 
@@ -402,7 +426,7 @@ Advance note debounce and reload a clean active note after generation changes.
 library_collection_note_toggle_order :: proc(state: ^core.Euclid_General_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L144)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L165)
 
 Persist a changed reading-order preference through the same note revision.
 
@@ -414,7 +438,7 @@ Persist a changed reading-order preference through the same note revision.
 library_collection_note_write_is_in_flight :: proc(state: ^core.Euclid_General_State, note: ^viewmodel.Ui_Library_Collection_Note) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collection_note.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collection_note.odin#L124)
 
 Avoid submitting a duplicate revision while its immutable snapshot is active.
 
@@ -426,7 +450,7 @@ Avoid submitting a duplicate revision while its immutable snapshot is active.
 library_entry_name_accept_local :: proc(draft: ^viewmodel.Ui_Library_Entry_Name_Draft, normalized: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L358)
 
 Retain the normalized draft after a no-op or successful local admission.
 
@@ -438,7 +462,7 @@ Retain the normalized draft after a no-op or successful local admission.
 library_entry_name_begin :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier, prefill: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L112)
 
 Begin editing a custom head or writable Library placement without resetting its draft.
 
@@ -450,7 +474,7 @@ Begin editing a custom head or writable Library placement without resetting its 
 library_entry_name_commit :: proc(state: ^core.Euclid_General_State, draft: ^viewmodel.Ui_Library_Entry_Name_Draft, normalized: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L284)
 
 Commit one normalized value and retain failures without changing accepted state.
 
@@ -462,7 +486,7 @@ Commit one normalized value and retain failures without changing accepted state.
 library_entry_name_edit :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier, value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L221)
 
 Replace the owned text immediately and restart its idle-admission deadline.
 
@@ -474,7 +498,7 @@ Replace the owned text immediately and restart its idle-admission deadline.
 library_entry_name_flush :: proc(state: ^core.Euclid_General_State, expected_entry_id: uuid.Identifier = {}) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L256)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L256)
 
 Admit an edited draft now while keeping its placement and input state alive.
 
@@ -486,7 +510,7 @@ Admit an edited draft now while keeping its placement and input state alive.
 library_entry_name_initialize_draft :: proc(draft: ^viewmodel.Ui_Library_Entry_Name_Draft, entry_id: uuid.Identifier, prefill_result: Library_Entry_Name_Prefill, prefill: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L138)
 
 Initialize the single editor from an owner-resolved typed name target.
 
@@ -498,7 +522,7 @@ Initialize the single editor from an owner-resolved typed name target.
 library_entry_name_input_params :: proc(params: Tree_List_Params, entry_id: uuid.Identifier, rect, clip_rect: geometry.Rectangle, frame: input.Input_Frame) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L45)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L45)
 
 library_entry_name_input_params binds the single editor to its placement-owned draft.
 
@@ -510,7 +534,7 @@ library_entry_name_input_params binds the single editor to its placement-owned d
 library_entry_name_matches_accepted :: proc(draft: ^viewmodel.Ui_Library_Entry_Name_Draft, normalized: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L350)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L350)
 
 Compare normalized text to the last locally accepted optional override.
 
@@ -522,7 +546,7 @@ Compare normalized text to the last locally accepted optional override.
 library_entry_name_mutation :: proc(state: ^core.Euclid_General_State, draft: ^viewmodel.Ui_Library_Entry_Name_Draft, normalized: string) -> (: collections.Mutation, : collections.Mutation_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/name_target.odin#L60)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/name_target.odin#L60)
 
 Build the owner's immutable rename, retaining the mandatory-name head policy.
 
@@ -534,7 +558,7 @@ Build the owner's immutable rename, retaining the mandatory-name head policy.
 library_entry_name_resolve_prefill :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier, prefill: string) -> Library_Entry_Name_Prefill {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L166)
 
 Validate the prefill and resolve mandatory collection or optional placement text.
 
@@ -546,7 +570,7 @@ Validate the prefill and resolve mandatory collection or optional placement text
 library_entry_name_semantic_descriptor :: proc(params: Tree_List_Params, entry_id: uuid.Identifier, draft: ^viewmodel.Ui_Library_Entry_Name_Draft) -> viewmodel.Ui_Editable_Text_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L89)
 
 library_entry_name_semantic_descriptor binds text actions to one placement identity.
 
@@ -558,7 +582,7 @@ library_entry_name_semantic_descriptor binds text actions to one placement ident
 library_entry_name_service :: proc(state: ^core.Euclid_General_State, elapsed_seconds: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L311)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L311)
 
 Service idle time independently of Library drawing and flush at the deadline.
 
@@ -570,7 +594,7 @@ Service idle time independently of Library drawing and flush at the deadline.
 library_entry_name_target_error :: proc(set: ^collections.Set, draft: ^viewmodel.Ui_Library_Entry_Name_Draft) -> collections.Policy_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/name_target.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/name_target.odin#L42)
 
 Revalidate the typed editor owner without interpreting a collection UUID as a placement.
 
@@ -582,7 +606,7 @@ Revalidate the typed editor owner without interpreting a collection UUID as a pl
 library_entry_name_trimmed_range :: proc(value: string) -> (: int, : int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L329)
 
 Trim Unicode whitespace at both ends without allocating or splitting UTF-8.
 
@@ -594,7 +618,7 @@ Trim Unicode whitespace at both ends without allocating or splitting UTF-8.
 library_entry_name_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L30)
 
 library_entry_name_visible exposes only the selected, logically open Library field.
 
@@ -606,7 +630,7 @@ library_entry_name_visible exposes only the selected, logically open Library fie
 library_placement_name_prefill :: proc(set: ^collections.Set, entry_id: uuid.Identifier) -> Library_Entry_Name_Prefill {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/entry_name.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/entry_name.odin#L186)
 
 Resolve accepted placement text only for an editable qualified owner.
 
@@ -618,7 +642,7 @@ Resolve accepted placement text only for an editable qualified owner.
 library_search_apply_input :: proc(search: ^viewmodel.Library_Search_State, result: uiwidgets.Input_Box_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L207)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L207)
 
 library_search_apply_input commits edit and immediate-submit intent.
 
@@ -630,7 +654,7 @@ library_search_apply_input commits edit and immediate-submit intent.
 library_search_apply_suggestion :: proc(search: ^viewmodel.Library_Search_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L230)
 
 library_search_apply_suggestion replaces the query and requests immediate search.
 
@@ -642,7 +666,7 @@ library_search_apply_suggestion replaces the query and requests immediate search
 library_search_clear_query :: proc(search: ^viewmodel.Library_Search_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L222)
 
 library_search_clear_query invalidates work and restores ordinary tree behavior.
 
@@ -654,7 +678,7 @@ library_search_clear_query invalidates work and restores ordinary tree behavior.
 library_search_input_descriptor :: proc(state: ^core.Euclid_General_State, search: ^viewmodel.Library_Search_State) -> viewmodel.Ui_Editable_Text_Descriptor {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L187)
 
 Snapshot the current query as the editable semantic descriptor.
 
@@ -666,7 +690,7 @@ Snapshot the current query as the editable semantic descriptor.
 library_search_input_params :: proc(state: ^core.Euclid_General_State, layout: Library_Search_Layout, frame: input.Input_Frame, clip_rect: geometry.Rectangle) -> uiwidgets.Input_Box_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L149)
 
 library_search_input_params borrows bounded query storage for one editable frame.
 
@@ -678,7 +702,7 @@ library_search_input_params borrows bounded query storage for one editable frame
 library_search_input_rect :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L140)
 
 library_search_input_rect resolves the routed text-control rectangle.
 
@@ -690,7 +714,7 @@ library_search_input_rect resolves the routed text-control rectangle.
 library_search_layout :: proc(panel: geometry.Rectangle, show_suggestion: bool, text_size_percent := theme.TEXT_SIZE_DEFAULT_PERCENT, control_size_percent := theme.CONTROL_SIZE_DEFAULT_PERCENT) -> Library_Search_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L65)
 
 library_search_layout reserves correction rows only while a suggestion is visible.
 
@@ -702,7 +726,7 @@ library_search_layout reserves correction rows only while a suggestion is visibl
 library_search_status_text :: proc(state: ^core.Euclid_General_State, search: ^viewmodel.Library_Search_State, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L257)
 
 library_search_status_text formats one bounded meaningful search milestone.
 
@@ -714,7 +738,7 @@ library_search_status_text formats one bounded meaningful search milestone.
 library_search_suggestion_label :: proc(state: ^core.Euclid_General_State, suggestion: string, storage: []u8) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L244)
 
 library_search_suggestion_label builds the bounded spoken correction target.
 
@@ -726,7 +750,7 @@ library_search_suggestion_label builds the bounded spoken correction target.
 library_search_visible :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L134)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L134)
 
 library_search_visible reports whether the editable control belongs to composition.
 
@@ -738,7 +762,7 @@ library_search_visible reports whether the editable control belongs to compositi
 prepare_library_clear :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame, layout: Library_Search_Layout) -> uiwidgets.Icon_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L329)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L329)
 
 prepare_library_clear resolves, registers, and applies the Clear action.
 
@@ -750,7 +774,7 @@ prepare_library_clear resolves, registers, and applies the Clear action.
 prepare_library_search :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame) -> Library_Search_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L404)
 
 prepare_library_search resolves input, clear, and suggestion interactions.
 
@@ -762,7 +786,7 @@ prepare_library_search resolves input, clear, and suggestion interactions.
 prepare_library_search_status :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L283)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L283)
 
 prepare_library_search_status publishes bounded result and error feedback.
 
@@ -774,7 +798,7 @@ prepare_library_search_status publishes bounded result and error feedback.
 prepare_library_search_visual :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle) -> Library_Search_Preparation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L49)
 
 prepare_library_search_visual borrows current text without editing or publishing controls.
 
@@ -786,7 +810,7 @@ prepare_library_search_visual borrows current text without editing or publishing
 prepare_library_suggestion :: proc(state: ^core.Euclid_General_State, panel: geometry.Rectangle, frame: input.Input_Frame, layout: Library_Search_Layout) -> uiwidgets.Text_Button_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L362)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L362)
 
 prepare_library_suggestion resolves one visible correction action.
 
@@ -798,7 +822,7 @@ prepare_library_suggestion resolves one visible correction action.
 prepare_library_unicode_status :: proc(state: ^core.Euclid_General_State, prepared: uiwidgets.Input_Box_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L304)
 
 prepare_library_unicode_status exposes the offered replacement without a Tab stop.
 
@@ -810,7 +834,7 @@ prepare_library_unicode_status exposes the offered replacement without a Tab sto
 prepare_tree_list_panel :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2496)
 
 Resolve tree scrolling and row interaction into caller-owned frame storage.
 
@@ -822,7 +846,7 @@ Resolve tree scrolling and row interaction into caller-owned frame storage.
 prepare_tree_visual :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L571)
 
 prepare_tree_visual settles hidden Library content without commands, semantics, or scrolling.
 
@@ -834,7 +858,7 @@ prepare_tree_visual settles hidden Library content without commands, semantics, 
 register_tree_item_semantics :: proc(ctx: Tree_Semantic_Context, projection: ^viewmodel.Ui_Tree_Projection, row: ^viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2063)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2136)
 
 register_tree_item_semantics publishes one visible branch without allocation.
 
@@ -846,7 +870,7 @@ register_tree_item_semantics publishes one visible branch without allocation.
 register_tree_semantics :: proc(params: Tree_List_Params, scroll: uiwidgets.Scroll_Container_Update_Result, active: ^viewmodel.Ui_Tree_Item, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2079)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2152)
 
 register_tree_semantics publishes one Tab stop and its visible descendants.
 
@@ -858,7 +882,7 @@ register_tree_semantics publishes one Tab stop and its visible descendants.
 release_tree_list_capture :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2396)
 
 Release completed list-item capture after tree interaction.
 
@@ -870,7 +894,7 @@ Release completed list-item capture after tree interaction.
 selected_animation_title :: proc(state: ^core.Euclid_General_State) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1212)
 
 Borrow the interface-owned title through preparation and deferred accordion drawing.
 Materialization copied it out of content storage; interface retirement, not
@@ -884,7 +908,7 @@ content-generation retirement, ends this borrow.
 set_selected_animation :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, selected: ^bridgemodel.Euclid_Julia_Animation_Interface) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1725)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1784)
 
 Mark one canonical animation selected and clear selection on other registry nodes.
 
@@ -896,7 +920,7 @@ Mark one canonical animation selected and clear selection on other registry node
 tree_actions_ancestors_expanded :: proc(projection: ^viewmodel.Ui_Tree_Projection, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L216)
 
 tree_actions_ancestors_expanded rejects controls hidden by either collection branch.
 
@@ -908,7 +932,7 @@ tree_actions_ancestors_expanded rejects controls hidden by either collection bra
 tree_actions_apply_command :: proc(params: Tree_List_Params, command: viewmodel.Ui_Focus_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L166)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L160)
 
 tree_actions_apply_command converges keyboard and native intents with owned mutations.
 
@@ -920,7 +944,7 @@ tree_actions_apply_command converges keyboard and native intents with owned muta
 tree_actions_apply_commands :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L304)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L298)
 
 tree_actions_apply_commands revalidates each queued action after earlier mutations.
 
@@ -932,7 +956,7 @@ tree_actions_apply_commands revalidates each queued action after earlier mutatio
 tree_actions_apply_hit :: proc(params: Tree_List_Params, hit: Tree_Hit, prepared: ^Tree_List_Preparation) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L49)
 
 Apply action hits in owner order and retire frame-borrowed pointers before topology refresh.
 
@@ -944,7 +968,7 @@ Apply action hits in owner order and retire frame-borrowed pointers before topol
 tree_actions_button_params :: proc(params: Tree_List_Params, id: int, bounds: viewmodel.Ui_Control_Geometry, enabled: bool, allow_clicks: bool) -> uiwidgets.Text_Button_Params {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L708)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L706)
 
 tree_actions_button_params keeps interaction geometry and disabled policy aligned.
 
@@ -956,7 +980,7 @@ tree_actions_button_params keeps interaction geometry and disabled policy aligne
 tree_actions_cancel_clipped_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, layout: viewmodel.Ui_Tree_Actions_Layout, clip: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L747)
 
 tree_actions_cancel_clipped_capture prevents releases through a hidden drawer tail.
 
@@ -968,7 +992,7 @@ tree_actions_cancel_clipped_capture prevents releases through a hidden drawer ta
 tree_actions_cancel_closed_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, layout: viewmodel.Ui_Tree_Actions_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L737)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L735)
 
 tree_actions_cancel_closed_capture cancels controls as soon as closing begins.
 
@@ -980,7 +1004,7 @@ tree_actions_cancel_closed_capture cancels controls as soon as closing begins.
 tree_actions_cancel_context_capture :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L122)
 
 tree_actions_cancel_context_capture releases only action-widget press ownership.
 
@@ -992,7 +1016,7 @@ tree_actions_cancel_context_capture releases only action-widget press ownership.
 tree_actions_cancel_hidden_capture :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L762)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L760)
 
 tree_actions_cancel_hidden_capture drops a gesture whose control left shared geometry.
 
@@ -1004,7 +1028,7 @@ tree_actions_cancel_hidden_capture drops a gesture whose control left shared geo
 tree_actions_capture_matches :: proc(owner: viewmodel.Ui_Press_Owner_State, layout: viewmodel.Ui_Tree_Actions_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L789)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L787)
 
 tree_actions_capture_matches recognizes only this row's three transient controls.
 
@@ -1016,7 +1040,7 @@ tree_actions_capture_matches recognizes only this row's three transient controls
 tree_actions_capture_visible :: proc(owner: viewmodel.Ui_Press_Owner_State, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L798)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L796)
 
 tree_actions_capture_visible admits only the clipped rectangle owning a gesture.
 
@@ -1028,7 +1052,7 @@ tree_actions_capture_visible admits only the clipped rectangle owning a gesture.
 tree_actions_close_context :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, state: ^core.Euclid_General_State = nil) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L133)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L131)
 
 tree_actions_close_context flushes an owned name before discarding drawer state.
 
@@ -1040,7 +1064,7 @@ tree_actions_close_context flushes an owned name before discarding drawer state.
 tree_actions_command_item :: proc(params: Tree_List_Params, target: viewmodel.Ui_Node_Id) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L82)
 
 tree_actions_command_item rejects stale, hidden, or deselected action identities.
 
@@ -1052,7 +1076,7 @@ tree_actions_command_item rejects stale, hidden, or deselected action identities
 tree_actions_command_item_base :: proc(params: Tree_List_Params, target: viewmodel.Ui_Node_Id) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L114)
 
 Validate the stable action identity and its placement-kind relationship.
 
@@ -1064,7 +1088,7 @@ Validate the stable action identity and its placement-kind relationship.
 tree_actions_command_visible :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item, action: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L226)
 
 tree_actions_command_visible rechecks current clipping and drawer admission.
 
@@ -1076,7 +1100,7 @@ tree_actions_command_visible rechecks current clipping and drawer admission.
 tree_actions_content_bounds :: proc(row: viewmodel.Ui_Tree_Prepared_Row, action: u64) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L267)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L261)
 
 Share action geometry between command admission, reveal and focus rendering.
 
@@ -1088,7 +1112,7 @@ Share action geometry between command admission, reveal and focus rendering.
 tree_actions_control_id :: proc(index, action: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L553)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L551)
 
 tree_actions_control_id assigns each current projection slot a distinct gesture identity.
 
@@ -1100,7 +1124,7 @@ tree_actions_control_id assigns each current projection slot a distinct gesture 
 tree_actions_control_id_owned :: proc(id: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L558)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L556)
 
 tree_actions_control_id_owned identifies the bounded ID band reserved for this drawer.
 
@@ -1112,7 +1136,7 @@ tree_actions_control_id_owned identifies the bounded ID band reserved for this d
 tree_actions_control_states :: proc(bounds, clip: geometry.Rectangle, enabled: bool) -> viewmodel.Ui_Node_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L450)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L444)
 
 tree_actions_control_states excludes clipped and disabled controls from interaction.
 
@@ -1124,7 +1148,7 @@ tree_actions_control_states excludes clipped and disabled controls from interact
 tree_actions_current_height :: proc(motion: ^viewmodel.Ui_Tree_Actions_Motion, key: uuid.Identifier) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L280)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L278)
 
 tree_actions_current_height returns sampled drawer extent for one owner identity.
 
@@ -1136,7 +1160,7 @@ tree_actions_current_height returns sampled drawer extent for one owner identity
 tree_actions_dispatch_command :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item, command: viewmodel.Ui_Focus_Command) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L176)
 
 Dispatch a validated visible intent to the collection or drawer owner.
 
@@ -1148,7 +1172,7 @@ Dispatch a validated visible intent to the collection or drawer owner.
 tree_actions_dispatch_head_command :: proc(params: Tree_List_Params, id: uuid.Identifier, action: u64, kind: viewmodel.Ui_Focus_Command_Kind) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L207)
 
 Create/delete own their admission paths while sharing focus-reveal policy.
 
@@ -1160,7 +1184,7 @@ Create/delete own their admission paths while sharing focus-reveal policy.
 tree_actions_draw_focus :: proc(encoder: ^native.Draw_Encoder, runtime: ^viewmodel.Euclid_Ui_Runtime_State, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L662)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L656)
 
 tree_actions_draw_focus outlines only the keyboard-focused current action.
 
@@ -1172,7 +1196,7 @@ tree_actions_draw_focus outlines only the keyboard-focused current action.
 tree_actions_eligible :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, selected_item_id: uuid.Identifier, search_active: bool, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L163)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L161)
 
 Admit selected creation, custom disclosure, Favorites, or writable custom placements.
 
@@ -1184,7 +1208,7 @@ Admit selected creation, custom disclosure, Favorites, or writable custom placem
 tree_actions_focus_toggle :: proc(params: Tree_List_Params, entry_id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L50)
 
 tree_actions_focus_toggle preserves input origin when an action becomes unavailable.
 
@@ -1196,7 +1220,7 @@ tree_actions_focus_toggle preserves input origin when an action becomes unavaila
 tree_actions_full_height :: proc(panel_width: f32, depth: int, scale := f32(1), include_notes := false) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L259)
 
 tree_actions_full_height chooses one bounded button arrangement for this pane width.
 
@@ -1208,7 +1232,7 @@ tree_actions_full_height chooses one bounded button arrangement for this pane wi
 tree_actions_known_action :: proc(action: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L138)
 
 Keep the public Library action vocabulary explicit, including destructive controls.
 
@@ -1220,7 +1244,7 @@ Keep the public Library action vocabulary explicit, including destructive contro
 tree_actions_label_clip :: proc(layout: viewmodel.Ui_Tree_Actions_Layout, bounds, clip: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L565)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L563)
 
 tree_actions_label_clip returns the reserved-name area in screen coordinates.
 
@@ -1232,7 +1256,7 @@ tree_actions_label_clip returns the reserved-name area in screen coordinates.
 tree_actions_layout :: proc(ctx: Tree_Geometry_Context, item: ^viewmodel.Ui_Tree_Item, depth: int, content_y: f32) -> viewmodel.Ui_Tree_Actions_Layout {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L399)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L397)
 
 tree_actions_layout prepares shared content-space geometry for every consumer.
 
@@ -1244,7 +1268,7 @@ tree_actions_layout prepares shared content-space geometry for every consumer.
 tree_actions_layout_buttons :: proc(set: ^collections.Set, projection: ^viewmodel.Ui_Tree_Projection, item: ^viewmodel.Ui_Tree_Item, layout: ^viewmodel.Ui_Tree_Actions_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L442)
 
 tree_actions_layout_buttons prepares responsive action rectangles and endpoint states.
 
@@ -1256,7 +1280,7 @@ tree_actions_layout_buttons prepares responsive action rectangles and endpoint s
 tree_actions_layout_move_rectangles :: proc(layout: ^viewmodel.Ui_Tree_Actions_Layout, inner: geometry.Rectangle, available, scale: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L479)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L477)
 
 Arrange sibling move buttons horizontally or vertically for the available width.
 
@@ -1268,7 +1292,7 @@ Arrange sibling move buttons horizontally or vertically for the available width.
 tree_actions_layout_note_buttons :: proc(projection: ^viewmodel.Ui_Tree_Projection, item: ^viewmodel.Ui_Tree_Item, layout: ^viewmodel.Ui_Tree_Actions_Layout, inner: geometry.Rectangle, available: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L510)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L508)
 
 Place the note authoring action in the drawer's responsive row arrangement.
 
@@ -1280,7 +1304,7 @@ Place the note authoring action in the drawer's responsive row arrangement.
 tree_actions_move :: proc(params: Tree_List_Params, entry_id: uuid.Identifier, direction: collections.Move_Direction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L849)
 
 tree_actions_move submits a fresh immutable swap through the durable mutation queue.
 
@@ -1292,7 +1316,7 @@ tree_actions_move submits a fresh immutable swap through the durable mutation qu
 tree_actions_move_command_visible :: proc(params: Tree_List_Params, row: ^viewmodel.Ui_Tree_Prepared_Row, action: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L284)
 
 tree_actions_move_command_visible admits only an enabled, clipped move button.
 
@@ -1304,7 +1328,7 @@ tree_actions_move_command_visible admits only an enabled, clipped move button.
 tree_actions_move_is_admitted :: proc(params: Tree_List_Params, entry_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L823)
 
 tree_actions_move_is_admitted checks the selected, open writable placement.
 
@@ -1316,7 +1340,7 @@ tree_actions_move_is_admitted checks the selected, open writable placement.
 tree_actions_move_mutation :: proc(set: ^collections.Set, id: uuid.Identifier, direction: collections.Move_Direction) -> (: collections.Mutation, : collections.Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/name_target.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/name_target.odin#L27)
 
 Build a scope-qualified placement move or an adjacent custom-head swap.
 
@@ -1328,7 +1352,7 @@ Build a scope-qualified placement move or an adjacent custom-head swap.
 tree_actions_neighbor_exists :: proc(set: ^collections.Set, entry_id: uuid.Identifier, direction: collections.Move_Direction) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L534)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L532)
 
 tree_actions_neighbor_exists derives disabled state from the authoritative sibling model.
 
@@ -1340,7 +1364,7 @@ tree_actions_neighbor_exists derives disabled state from the authoritative sibli
 tree_actions_note_activate :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L77)
 
 tree_actions_note_activate starts or flushes the selected placement's editor.
 
@@ -1352,7 +1376,7 @@ tree_actions_note_activate starts or flushes the selected placement's editor.
 tree_actions_note_button_label :: proc(state: ^core.Euclid_General_State, status: viewmodel.Ui_Collection_Note_Status, editing: bool) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L110)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L108)
 
 tree_actions_note_button_label selects loading, failure, or edit-mode wording.
 
@@ -1364,7 +1388,7 @@ tree_actions_note_button_label selects loading, failure, or edit-mode wording.
 tree_actions_note_owner_matches :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L91)
 
 tree_actions_note_owner_matches qualifies active note state by placement and generation.
 
@@ -1376,7 +1400,7 @@ tree_actions_note_owner_matches qualifies active note state by placement and gen
 tree_actions_note_ready_matches :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L149)
 
 tree_actions_note_ready_matches accepts only the loaded owner for this live generation.
 
@@ -1388,9 +1412,9 @@ tree_actions_note_ready_matches accepts only the loaded owner for this live gene
 tree_actions_notes_eligible :: proc(set: ^collections.Set, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L34)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L34)
 
-tree_actions_notes_eligible admits only animation placements in user collections.
+Admit note actions only for eligible user collection placements.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-tree-actions-placement-eligible"></a>
 
@@ -1400,7 +1424,7 @@ tree_actions_notes_eligible admits only animation placements in user collections
 tree_actions_placement_eligible :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L184)
 
 Resolve the owning head before admitting controls for a visible placement.
 
@@ -1412,7 +1436,7 @@ Resolve the owning head before admitting controls for a visible placement.
 tree_actions_pointer_focus :: proc(params: Tree_List_Params, row: viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L639)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L633)
 
 tree_actions_pointer_focus focuses the exact action press without selecting its row.
 
@@ -1424,7 +1448,7 @@ tree_actions_pointer_focus focuses the exact action press without selecting its 
 tree_actions_prepare_controls :: proc(params: Tree_List_Params, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation, ctx: Tree_Walk_Context, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L603)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L601)
 
 tree_actions_prepare_controls resolves owned pointer gestures against prepared clips.
 
@@ -1436,7 +1460,7 @@ tree_actions_prepare_controls resolves owned pointer gestures against prepared c
 tree_actions_prepare_focus :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L335)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L329)
 
 tree_actions_prepare_focus reveals newly addressed controls, never ordinary scrolls.
 
@@ -1448,7 +1472,7 @@ tree_actions_prepare_focus reveals newly addressed controls, never ordinary scro
 tree_actions_prepare_move_buttons :: proc(params: Tree_List_Params, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation, ctx: Tree_Walk_Context, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L671)
 
 tree_actions_prepare_move_buttons hit tests the drawer's two ordinary text controls.
 
@@ -1460,7 +1484,7 @@ tree_actions_prepare_move_buttons hit tests the drawer's two ordinary text contr
 tree_actions_prepare_move_focus :: proc(params: Tree_List_Params, target: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L397)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L391)
 
 tree_actions_prepare_move_focus preserves only currently enabled move-button focus.
 
@@ -1472,7 +1496,7 @@ tree_actions_prepare_move_focus preserves only currently enabled move-button foc
 tree_actions_prepare_note_controls :: proc(params: Tree_List_Params, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation, ctx: Tree_Walk_Context, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L647)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L645)
 
 Prepare placement-specific note actions without borrowing note text into the tree.
 
@@ -1484,7 +1508,7 @@ Prepare placement-specific note actions without borrowing note text into the tre
 tree_actions_prepare_note_focus :: proc(params: Tree_List_Params, target: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L365)
 
 Expand and retain enough drawer extent when focus enters either note control.
 
@@ -1496,7 +1520,7 @@ Expand and retain enough drawer extent when focus enters either note control.
 tree_actions_publish :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L616)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L610)
 
 tree_actions_publish registers controls once, after final topology and geometry settle.
 
@@ -1508,7 +1532,7 @@ tree_actions_publish registers controls once, after final topology and geometry 
 tree_actions_publish_button :: proc(params: Tree_List_Params, id: viewmodel.Ui_Node_Id, bounds: viewmodel.Ui_Control_Geometry, enabled: bool, label: string) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L463)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L457)
 
 tree_actions_publish_button publishes a truthful final-frame ordinary action.
 
@@ -1520,7 +1544,7 @@ tree_actions_publish_button publishes a truthful final-frame ordinary action.
 tree_actions_publish_create :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item, geometry: viewmodel.Ui_Control_Geometry) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L539)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L533)
 
 Publish creation independently of the disclosure and drawer semantic subtree.
 
@@ -1532,7 +1556,7 @@ Publish creation independently of the disclosure and drawer semantic subtree.
 tree_actions_publish_moves :: proc(params: Tree_List_Params, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L553)
 
 tree_actions_publish_moves keeps closed buttons absent and endpoints non-actionable.
 
@@ -1544,7 +1568,7 @@ tree_actions_publish_moves keeps closed buttons absent and endpoints non-actiona
 tree_actions_publish_note_controls :: proc(params: Tree_List_Params, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32, clip: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L586)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L580)
 
 Publish the placement-qualified authoring control.
 
@@ -1556,7 +1580,7 @@ Publish the placement-qualified authoring control.
 tree_actions_publish_row :: proc(params: Tree_List_Params, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L482)
 
 tree_actions_publish_row copies placement-qualified disclosure and drawer semantics.
 
@@ -1568,7 +1592,7 @@ tree_actions_publish_row copies placement-qualified disclosure and drawer semant
 tree_actions_reconcile :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L229)
 
 tree_actions_reconcile closes an owner that no longer matches current UI context.
 
@@ -1580,7 +1604,7 @@ tree_actions_reconcile closes an owner that no longer matches current UI context
 tree_actions_record_move :: proc(hit: ^Tree_Hit, entry_id: uuid.Identifier, direction: collections.Move_Direction) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L727)
 
 tree_actions_record_move captures only the stable owner and typed direction.
 
@@ -1592,7 +1616,7 @@ tree_actions_record_move captures only the stable owner and typed direction.
 tree_actions_refresh_projection :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L316)
 
 tree_actions_refresh_projection reacquires row pointers at the current durable revision.
 
@@ -1604,7 +1628,7 @@ tree_actions_refresh_projection reacquires row pointers at the current durable r
 tree_actions_repair_context_focus :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L37)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L37)
 
 tree_actions_repair_context_focus repairs only focus owned by a retired drawer.
 
@@ -1616,7 +1640,7 @@ tree_actions_repair_context_focus repairs only focus owned by a retired drawer.
 tree_actions_repair_move_focus :: proc(params: Tree_List_Params, entry_id: uuid.Identifier, direction: collections.Move_Direction) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L65)
 
 tree_actions_repair_move_focus retains an interior action or returns to disclosure.
 
@@ -1628,7 +1652,7 @@ tree_actions_repair_move_focus retains an interior action or returns to disclosu
 tree_actions_reveal_focus :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L421)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L415)
 
 tree_actions_reveal_focus scrolls the addressed action rectangle into the list viewport.
 
@@ -1640,7 +1664,7 @@ tree_actions_reveal_focus scrolls the addressed action rectangle into the list v
 tree_actions_sample :: proc(ctx: Tree_Geometry_Context, item: ^viewmodel.Ui_Tree_Item) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L288)
 
 tree_actions_sample advances the selected drawer using the shared disclosure policy.
 
@@ -1652,7 +1676,7 @@ tree_actions_sample advances the selected drawer using the shared disclosure pol
 tree_actions_sample_motion :: proc(motion: ^viewmodel.Ui_Tree_Actions_Motion, target: f32, now_seconds: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L318)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L316)
 
 Sample a disclosure transition while retaining its starting and target extents.
 
@@ -1664,7 +1688,7 @@ Sample a disclosure transition while retaining its starting and target extents.
 tree_actions_screen_clip :: proc(row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L591)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L589)
 
 tree_actions_screen_clip clips controls to drawer extent, ancestry, and viewport.
 
@@ -1676,7 +1700,7 @@ tree_actions_screen_clip clips controls to drawer extent, ancestry, and viewport
 tree_actions_screen_rect :: proc(rect, panel: geometry.Rectangle, scroll_y: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L578)
 
 tree_actions_screen_rect translates content-space control geometry after scrolling.
 
@@ -1688,7 +1712,7 @@ tree_actions_screen_rect translates content-space control geometry after scrolli
 tree_actions_semantic_id :: proc(params: Tree_List_Params, entry_id: uuid.Identifier, action: u64) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions_semantics.odin#L25)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions_semantics.odin#L25)
 
 tree_actions_semantic_id qualifies controls by placement and content lifetime.
 
@@ -1700,7 +1724,7 @@ tree_actions_semantic_id qualifies controls by placement and content lifetime.
 tree_actions_toggle :: proc(params: Tree_List_Params, entry_id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L346)
 
 tree_actions_toggle starts or reverses motion only for the current selected entry.
 
@@ -1712,7 +1736,7 @@ tree_actions_toggle starts or reverses motion only for the current selected entr
 tree_actions_toggle_drawer :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L366)
 
 Transition an admitted drawer and synchronize its editor and focus lifetime.
 
@@ -1724,7 +1748,7 @@ Transition an admitted drawer and synchronize its editor and focus lifetime.
 tree_apply_child_command :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1608)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1609)
 
 Apply child navigation or expansion through the shared projection.
 
@@ -1736,7 +1760,7 @@ Apply child navigation or expansion through the shared projection.
 tree_apply_inspection_selection :: proc(state: ^core.Euclid_General_State, placement_id, animation_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1738)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1797)
 
 Revalidate and commit a placement after its copied continuation returns.
 
@@ -1748,7 +1772,7 @@ Revalidate and commit a placement after its copied continuation returns.
 tree_apply_parent_command :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1596)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1597)
 
 Apply parent navigation or collapse to one placement.
 
@@ -1760,7 +1784,7 @@ Apply parent navigation or collapse to one placement.
 tree_apply_prepared_entry_name_input :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L372)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L372)
 
 tree_apply_prepared_entry_name_input commits editor changes and frame-local draw state.
 
@@ -1772,7 +1796,7 @@ tree_apply_prepared_entry_name_input commits editor changes and frame-local draw
 tree_apply_semantic_command :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item, command: viewmodel.Ui_Focus_Command) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1855)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1928)
 
 Apply one addressed command without conflating placement selection and playback.
 
@@ -1784,7 +1808,7 @@ Apply one addressed command without conflating placement selection and playback.
 tree_apply_semantic_commands :: proc(params: Tree_List_Params) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1938)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2011)
 
 Consume current semantic commands against the combined row hierarchy.
 
@@ -1796,7 +1820,7 @@ Consume current semantic commands against the combined row hierarchy.
 tree_apply_structure_command :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item, kind: viewmodel.Ui_Focus_Command_Kind) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1629)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1630)
 
 Apply expansion intents to any structural or animation placement.
 
@@ -1808,7 +1832,7 @@ Apply expansion intents to any structural or animation placement.
 tree_apply_visual_reveal :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L492)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L492)
 
 tree_apply_visual_reveal honors keyboard/external reveal using fractional visual positions.
 
@@ -1820,7 +1844,7 @@ tree_apply_visual_reveal honors keyboard/external reveal using fractional visual
 tree_cancel_geometry_capture :: proc(tree: ^viewmodel.Ui_Library_Tree_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L187)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L188)
 
 tree_cancel_geometry_capture ends a tree scrollbar drag invalidated by layout changes.
 
@@ -1832,7 +1856,7 @@ tree_cancel_geometry_capture ends a tree scrollbar drag invalidated by layout ch
 tree_cancel_hidden_capture :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L412)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L412)
 
 tree_cancel_hidden_capture releases rows removed or clipped by an immediate topology change.
 
@@ -1844,7 +1868,7 @@ tree_cancel_hidden_capture releases rows removed or clipped by an immediate topo
 tree_cancel_occluded_row_capture :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation, foreground: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L296)
 
 tree_cancel_occluded_row_capture retires captures hidden by the moving foreground.
 
@@ -1856,7 +1880,7 @@ tree_cancel_occluded_row_capture retires captures hidden by the moving foregroun
 tree_collection_create :: proc(params: Tree_List_Params) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L247)
 
 Accept one selected-root creation, then reveal its empty drawer without playback.
 
@@ -1868,7 +1892,7 @@ Accept one selected-root creation, then reveal its empty drawer without playback
 tree_collection_delete :: proc(params: Tree_List_Params, id: uuid.Identifier, multiple_pointer_click: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L36)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L36)
 
 Arm first; every repeated activation restarts the quiet interval across all input origins.
 
@@ -1880,7 +1904,7 @@ Arm first; every repeated activation restarts the quiet interval across all inpu
 tree_collection_delete_apply_motion :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L151)
 
 Shift the whole prepared block, including hit targets and semantic rectangles, once per layout.
 
@@ -1892,7 +1916,7 @@ Shift the whole prepared block, including hit targets and semantic rectangles, o
 tree_collection_delete_draw :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L221)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L221)
 
 Draw deletion separately from routine ordering and retain a text-plus-outline armed warning.
 
@@ -1904,7 +1928,7 @@ Draw deletion separately from routine ordering and retain a text-plus-outline ar
 tree_collection_delete_layout :: proc(layout: ^viewmodel.Ui_Tree_Actions_Layout, inner: geometry.Rectangle, item_index: int, scale: f32 = 1) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L21)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L21)
 
 Place deletion on its own full-width row below routine ordering controls.
 
@@ -1916,7 +1940,7 @@ Place deletion on its own full-width row below routine ordering controls.
 tree_collection_delete_message :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, id: uuid.Identifier) -> content.Content_Message_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L122)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L122)
 
 Return the explicit text warning; color and shake never carry confirmation alone.
 
@@ -1928,7 +1952,7 @@ Return the explicit text warning; color and shake never carry confirmation alone
 tree_collection_delete_prepare :: proc(params: Tree_List_Params, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation, ctx: Tree_Walk_Context, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L193)
 
 Hit-test the published delete rectangle through the ordinary text-button capture owner.
 
@@ -1940,7 +1964,7 @@ Hit-test the published delete rectangle through the ordinary text-button capture
 tree_collection_delete_prepare_focus :: proc(params: Tree_List_Params, target: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L131)
 
 A closed drawer retires delete focus; an open one reveals its full destructive row.
 
@@ -1952,7 +1976,7 @@ A closed drawer retires delete focus; an open one reveals its full destructive r
 tree_collection_delete_publish :: proc(params: Tree_List_Params, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L177)
 
 Publish the destructive control only for a logically open custom head.
 
@@ -1964,7 +1988,7 @@ Publish the destructive control only for a logically open custom head.
 tree_collection_delete_quiet :: proc(previous, now: f64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L70)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L70)
 
 Strictly exceed the last-attempt boundary; backward samples never confirm.
 
@@ -1976,7 +2000,7 @@ Strictly exceed the last-attempt boundary; backward samples never confirm.
 tree_collection_delete_reconcile :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L102)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L102)
 
 Context loss invalidates destructive intent even when a failed editor flush retains a drawer.
 
@@ -1988,7 +2012,7 @@ Context loss invalidates destructive intent even when a failed editor flush reta
 tree_collection_delete_submit :: proc(params: Tree_List_Params, id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/delete.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/delete.odin#L75)
 
 Flush accepted naming first; rejected flush or queue admission leaves the armed owner intact.
 
@@ -2000,7 +2024,7 @@ Flush accepted naming first; rejected flush or queue admission leaves the armed 
 tree_collection_has_entries :: proc(set: ^collections.Set, id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L13)
 
 Test whether an optional system head has any retained placements.
 
@@ -2012,7 +2036,7 @@ Test whether an optional system head has any retained placements.
 tree_collection_label :: proc(set: ^collectionmodel.Set, key: uuid.Identifier) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1074)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1075)
 
 Borrow the durable collection name while retaining the fixed Favorites label.
 
@@ -2024,7 +2048,7 @@ Borrow the durable collection name while retaining the fixed Favorites label.
 tree_collection_new_id :: proc(params: Tree_List_Params) -> (: uuid.Identifier, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L225)
 
 Generate a secure UUID that cannot alias data or a current catalogue control.
 
@@ -2036,7 +2060,7 @@ Generate a secure UUID that cannot alias data or a current catalogue control.
 tree_collection_note_apply_pending_selection :: proc(state: ^core.Euclid_General_State) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1821)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1882)
 
 Apply a deferred tree selection only after its captured note revision is durable.
 
@@ -2048,7 +2072,7 @@ Apply a deferred tree selection only after its captured note revision is durable
 tree_collection_note_prepare_selection :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1837)
 
 Check note durability before a placement can replace the selected animation.
 
@@ -2057,12 +2081,12 @@ Check note durability before a placement can replace the selected animation.
 ### `tree_collection_note_select`
 
 ```odin
-tree_collection_note_select :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier) -> bool {...}
+tree_collection_note_select :: proc(state: ^core.Euclid_General_State, entry_id: uuid.Identifier, preserve_recording := false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1855)
 
-Load only an eligible selected placement and retain a dirty owner on failure.
+Bind an eligible placement note, or keep the playing recording's note during navigation.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-tree-collection-order-workspace"></a>
 
@@ -2072,7 +2096,7 @@ Load only an eligible selected placement and retain a dirty owner on failure.
 tree_collection_order_workspace :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L46)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L46)
 
 Sort custom collection indexes into reusable, display-owned preparation storage.
 
@@ -2084,7 +2108,7 @@ Sort custom collection indexes into reusable, display-owned preparation storage.
 tree_collection_reveal_created :: proc(params: Tree_List_Params, id: uuid.Identifier) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L279)
 
 Transfer selection and focus only after the head and replay operation are accepted.
 
@@ -2096,7 +2120,7 @@ Transfer selection and focus only after the head and replay operation are accept
 tree_commit_placement_selection :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item, reconcile_actions: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1759)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1818)
 
 Apply tree-only presentation state after the canonical animation selection commits.
 
@@ -2108,7 +2132,7 @@ Apply tree-only presentation state after the canonical animation selection commi
 tree_draw_prepared_row :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row, index: int, text: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L103)
 
 tree_draw_prepared_row omits fully clipped rows and preserves reorder occlusion.
 
@@ -2120,7 +2144,7 @@ tree_draw_prepared_row omits fully clipped rows and preserves reorder occlusion.
 tree_draw_reorder_layer :: proc(ctx: Encoded_Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row, bounds: viewmodel.Ui_Control_Geometry, text: bool, occlusion: geometry.Rectangle) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L119)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L119)
 
 tree_draw_reorder_layer clips background geometry and text around the opaque moving block.
 
@@ -2132,7 +2156,7 @@ tree_draw_reorder_layer clips background geometry and text around the opaque mov
 tree_entry_name_gate_hit :: proc(params: Tree_List_Params, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2366)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2439)
 
 tree_entry_name_gate_hit preserves a dirty draft before selection or branch retirement.
 
@@ -2144,7 +2168,7 @@ tree_entry_name_gate_hit preserves a dirty draft before selection or branch reti
 tree_entry_name_input_geometry :: proc(params: Tree_List_Params, ctx: Tree_Walk_Context, row: viewmodel.Ui_Tree_Prepared_Row) -> Tree_Entry_Name_Input_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L393)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L393)
 
 tree_entry_name_input_geometry derives shared clipped bounds for the inline field.
 
@@ -2156,7 +2180,7 @@ tree_entry_name_input_geometry derives shared clipped bounds for the inline fiel
 tree_entry_name_is_descendant :: proc(params: Tree_List_Params, ancestor: ^viewmodel.Ui_Tree_Item, entry_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1894)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1967)
 
 tree_entry_name_is_descendant tests one bounded parent chain by placement UUID.
 
@@ -2168,7 +2192,7 @@ tree_entry_name_is_descendant tests one bounded parent chain by placement UUID.
 tree_expand_reveal_ancestors :: proc(projection: ^viewmodel.Ui_Tree_Projection, target_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2173)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2246)
 
 Expand only the ancestors needed to make one stable target row visible.
 
@@ -2180,7 +2204,7 @@ Expand only the ancestors needed to make one stable target row visible.
 tree_finalize_list_panel :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2452)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2525)
 
 Finalize scrolling and interaction after command-driven layout preparation.
 
@@ -2192,7 +2216,7 @@ Finalize scrolling and interaction after command-driven layout preparation.
 tree_find_stable_id :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, stable_id: uuid.Identifier) -> ^bridgemodel.Euclid_Julia_Animation_Interface {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1026)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1027)
 
 tree_find_stable_id resolves one permanent animation identity.
 
@@ -2204,7 +2228,7 @@ tree_find_stable_id resolves one permanent animation identity.
 tree_frame_context :: proc(params: Tree_List_Params) -> Tree_Frame_Context {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L265)
 
 tree_frame_context resolves application-owned facts for narrow tree geometry.
 
@@ -2216,7 +2240,7 @@ tree_frame_context resolves application-owned facts for narrow tree geometry.
 tree_item_animation_label :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, item: ^viewmodel.Ui_Tree_Item, unavailable: string) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1113)
 
 Resolve an animation label from a bounded canonical name or current Julia node.
 
@@ -2228,7 +2252,7 @@ Resolve an animation label from a bounded canonical name or current Julia node.
 tree_item_depth :: proc(projection: ^viewmodel.Ui_Tree_Projection, item: ^viewmodel.Ui_Tree_Item) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/actions.odin#L334)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/actions.odin#L332)
 
 tree_item_depth resolves one bounded item's indentation from its projection chain.
 
@@ -2240,7 +2264,7 @@ tree_item_depth resolves one bounded item's indentation from its projection chai
 tree_item_is_effectively_expanded :: proc(policy: Tree_Visibility_Policy, item: viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L924)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L925)
 
 tree_item_is_effectively_expanded derives required search paths without mutation.
 
@@ -2252,9 +2276,21 @@ tree_item_is_effectively_expanded derives required search paths without mutation
 tree_item_is_keyboard_active :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1138)
 
 tree_item_is_keyboard_active preserves the canonical-item focus query contract.
+
+<a id="symbol-odin-odin-src-view-ui-library-procedure-tree-item-is-recording"></a>
+
+### `tree_item_is_recording`
+
+```odin
+tree_item_is_recording :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1917)
+
+Return whether one projected item resolves to a durable recording placement.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-tree-item-is-visible"></a>
 
@@ -2264,7 +2300,7 @@ tree_item_is_keyboard_active preserves the canonical-item focus query contract.
 tree_item_is_visible :: proc(policy: Tree_Visibility_Policy, item: viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L903)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L904)
 
 tree_item_is_visible applies the same search policy to layout and interaction.
 
@@ -2276,7 +2312,7 @@ tree_item_is_visible applies the same search policy to layout and interaction.
 tree_item_label :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, item: ^viewmodel.Ui_Tree_Item, collections: ^collectionmodel.Set = nil) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1043)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1044)
 
 tree_item_label resolves a frame-borrowed label without storing content pointers.
 
@@ -2288,7 +2324,7 @@ tree_item_label resolves a frame-borrowed label without storing content pointers
 tree_item_semantic_id :: proc(node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1014)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1015)
 
 tree_item_semantic_id preserves canonical animation identity for existing callers.
 
@@ -2300,7 +2336,7 @@ tree_item_semantic_id preserves canonical animation identity for existing caller
 tree_item_semantic_publication :: proc(ctx: Tree_Semantic_Context, projection: ^viewmodel.Ui_Tree_Projection, item: ^viewmodel.Ui_Tree_Item, depth: int, policy: Tree_Visibility_Policy) -> Tree_Item_Semantic_Publication {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2021)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2094)
 
 Prepare the semantic states and sibling position for one visible item.
 
@@ -2312,7 +2348,7 @@ Prepare the semantic states and sibling position for one visible item.
 tree_item_set_facts :: proc(projection: ^viewmodel.Ui_Tree_Projection, policy_input: Tree_Visibility_Policy, first: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1958)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2031)
 
 Compute logical sibling positions once for the complete sibling chain.
 
@@ -2324,7 +2360,7 @@ Compute logical sibling positions once for the complete sibling chain.
 tree_layout_append :: proc(ctx: Tree_Layout_Context, row: viewmodel.Ui_Tree_Prepared_Row) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L413)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L413)
 
 tree_layout_append walks a subtree iteratively beneath inherited reveal geometry.
 
@@ -2336,7 +2372,7 @@ tree_layout_append walks a subtree iteratively beneath inherited reveal geometry
 tree_layout_append_roots :: proc(ctx: Tree_Geometry_Context, layout: ^viewmodel.Ui_Tree_Prepared_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L546)
 
 Append ordered roots after bottom-up measurement has fixed their extents.
 
@@ -2348,7 +2384,7 @@ Append ordered roots after bottom-up measurement has fixed their extents.
 tree_layout_enter_frame :: proc(ctx: Tree_Layout_Context, frame: ^viewmodel.Ui_Tree_Traversal_Frame, item: ^viewmodel.Ui_Tree_Item, stack_count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L341)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L341)
 
 tree_layout_enter_frame appends one admitted node and retains child geometry.
 
@@ -2360,7 +2396,7 @@ tree_layout_enter_frame appends one admitted node and retains child geometry.
 tree_layout_find :: proc(layout: ^viewmodel.Ui_Tree_Prepared_Layout, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> ^viewmodel.Ui_Tree_Prepared_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L16)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L16)
 
 tree_layout_find locates a frame-borrowed row without confusing logical and visual order.
 
@@ -2372,7 +2408,7 @@ tree_layout_find locates a frame-borrowed row without confusing logical and visu
 tree_layout_find_item :: proc(layout: ^viewmodel.Ui_Tree_Prepared_Layout, item: ^viewmodel.Ui_Tree_Item) -> ^viewmodel.Ui_Tree_Prepared_Row {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L30)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L30)
 
 tree_layout_find_item resolves a prepared row by its display-owned placement.
 
@@ -2384,7 +2420,7 @@ tree_layout_find_item resolves a prepared row by its display-owned placement.
 tree_layout_prepare :: proc(ctx: Tree_Geometry_Context, admission: Tree_Motion_Admission, layout: ^viewmodel.Ui_Tree_Prepared_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L480)
 
 tree_layout_prepare resets and fills one caller-owned frame layout.
 
@@ -2396,7 +2432,7 @@ tree_layout_prepare resets and fills one caller-owned frame layout.
 tree_layout_prepare_mode :: proc(ctx: Tree_Geometry_Context, admission: Tree_Motion_Admission, layout: ^viewmodel.Ui_Tree_Prepared_Layout, scratch: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L517)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L517)
 
 tree_layout_prepare_mode selects stable frame rows or independent scratch rows.
 
@@ -2408,7 +2444,7 @@ tree_layout_prepare_mode selects stable frame rows or independent scratch rows.
 tree_layout_prepare_workspaces :: proc(projection: ^viewmodel.Ui_Tree_Projection, motion: ^viewmodel.Ui_Tree_Motion, layout: ^viewmodel.Ui_Tree_Prepared_Layout, scratch: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L488)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L488)
 
 tree_layout_prepare_workspaces admits all reusable storage before borrowing it.
 
@@ -2420,7 +2456,7 @@ tree_layout_prepare_workspaces admits all reusable storage before borrowing it.
 tree_layout_push_child :: proc(ctx: Tree_Layout_Context, frame: ^viewmodel.Ui_Tree_Traversal_Frame, child_index, stack_count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L386)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L386)
 
 tree_layout_push_child advances a parent and admits its next visible child.
 
@@ -2432,7 +2468,7 @@ tree_layout_push_child advances a parent and admits its next visible child.
 tree_layout_step :: proc(ctx: Tree_Layout_Context, stack_count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L323)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L323)
 
 tree_layout_step enters or advances one explicit depth-first frame.
 
@@ -2444,7 +2480,7 @@ tree_layout_step enters or advances one explicit depth-first frame.
 tree_motion_admission :: proc(params: Tree_List_Params, geometry_ctx: Tree_Geometry_Context) -> Tree_Motion_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L294)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L294)
 
 tree_motion_admission snapshots revisions and policy for one prepared tree frame.
 
@@ -2456,7 +2492,7 @@ tree_motion_admission snapshots revisions and policy for one prepared tree frame
 tree_motion_admit :: proc(ctx: Tree_Geometry_Context) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L243)
 
 tree_motion_admit retargets changed explicit topology from the last sampled geometry.
 
@@ -2468,7 +2504,7 @@ tree_motion_admit retargets changed explicit topology from the last sampled geom
 tree_motion_anchor :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L433)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L433)
 
 tree_motion_anchor stores the initiating parent's screen offset, not child visibility.
 
@@ -2480,7 +2516,7 @@ tree_motion_anchor stores the initiating parent's screen offset, not child visib
 tree_motion_anchor_action :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item, kind: viewmodel.Ui_Focus_Command_Kind) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L448)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L448)
 
 tree_motion_anchor_action samples before any addressed structural mutation.
 
@@ -2492,7 +2528,7 @@ tree_motion_anchor_action samples before any addressed structural mutation.
 tree_motion_apply_anchor :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L531)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L531)
 
 tree_motion_apply_anchor defers to explicit wheel/drag input and ordinary row reveal.
 
@@ -2504,7 +2540,7 @@ tree_motion_apply_anchor defers to explicit wheel/drag input and ordinary row re
 tree_motion_index :: proc(motion: ^viewmodel.Ui_Tree_Motion, key: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L56)
 
 tree_motion_index resolves one retained identity without generation-owned pointers.
 
@@ -2516,7 +2552,7 @@ tree_motion_index resolves one retained identity without generation-owned pointe
 tree_motion_item_extent :: proc(ctx: Tree_Geometry_Context, item: ^viewmodel.Ui_Tree_Item) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L234)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L234)
 
 tree_motion_item_extent combines row, attached actions, and descendant reveal.
 
@@ -2528,7 +2564,7 @@ tree_motion_item_extent combines row, attached actions, and descendant reveal.
 tree_motion_measure_roots :: proc(ctx: Tree_Geometry_Context) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L218)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L218)
 
 tree_motion_measure_roots samples every visible root without native recursion.
 
@@ -2540,7 +2576,7 @@ tree_motion_measure_roots samples every visible root without native recursion.
 tree_motion_measure_step :: proc(ctx: Tree_Geometry_Context, stack_count: int) -> viewmodel.Ui_Tree_Traversal_Step {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L132)
 
 tree_motion_measure_step advances one bottom-up extent frame.
 
@@ -2552,7 +2588,7 @@ tree_motion_measure_step advances one bottom-up extent frame.
 tree_motion_measure_subtree :: proc(ctx: Tree_Geometry_Context, root_index: int) -> (: f32, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L185)
 
 tree_motion_measure_subtree samples descendant extents with owner-backed frames.
 
@@ -2564,7 +2600,7 @@ tree_motion_measure_subtree samples descendant extents with owner-backed frames.
 tree_motion_needs_reset :: proc(motion: ^viewmodel.Ui_Tree_Motion, current: Tree_Motion_Admission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L68)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L68)
 
 tree_motion_needs_reset rejects incompatible retained geometry and motion policy.
 
@@ -2576,7 +2612,7 @@ tree_motion_needs_reset rejects incompatible retained geometry and motion policy
 tree_motion_release_anchor :: proc(params: Tree_List_Params, scroll: uiwidgets.Scroll_Container_Update_Result) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L552)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L552)
 
 tree_motion_release_anchor prevents compensation from competing with ordinary scrolling.
 
@@ -2588,7 +2624,7 @@ tree_motion_release_anchor prevents compensation from competing with ordinary sc
 tree_motion_reset :: proc(ctx: Tree_Geometry_Context, admission: Tree_Motion_Admission) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L82)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L82)
 
 tree_motion_reset initializes every admitted identity and snaps logical topology.
 
@@ -2600,7 +2636,7 @@ tree_motion_reset initializes every admitted identity and snaps logical topology
 tree_motion_running :: proc(motion: ^viewmodel.Ui_Tree_Motion) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L561)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L561)
 
 tree_motion_running reports whether any admitted branch has an unfinished deadline.
 
@@ -2612,7 +2648,7 @@ tree_motion_running reports whether any admitted branch has an unfinished deadli
 tree_motion_sample_branch :: proc(branch: ^viewmodel.Ui_Tree_Branch_Motion, full_height: f32, now: f64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L114)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L114)
 
 tree_motion_sample_branch follows changing child extents without extending its deadline.
 
@@ -2624,7 +2660,7 @@ tree_motion_sample_branch follows changing child extents without extending its d
 tree_motion_settle_navigation :: proc(params: Tree_List_Params) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L466)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L466)
 
 tree_motion_settle_navigation finishes only the ancestors needed by the requested row.
 
@@ -2636,7 +2672,7 @@ tree_motion_settle_navigation finishes only the ancestors needed by the requeste
 tree_node_is_effectively_expanded :: proc(policy: Tree_Visibility_Policy, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L965)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L966)
 
 Preserve the canonical branch expansion query for search and legacy tests.
 
@@ -2648,7 +2684,7 @@ Preserve the canonical branch expansion query for search and legacy tests.
 tree_node_is_visible :: proc(policy: Tree_Visibility_Policy, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L947)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L948)
 
 Keep canonical search helpers for existing library-specific queries.
 
@@ -2660,7 +2696,7 @@ Keep canonical search helpers for existing library-specific queries.
 tree_placement_custom_label :: proc(collections: ^collectionmodel.Set, key: uuid.Identifier) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1090)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1091)
 
 Resolve the latest custom label for a placement while its collection owner lives.
 
@@ -2672,7 +2708,7 @@ Resolve the latest custom label for a placement while its collection owner lives
 tree_placement_is_keyboard_active :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1124)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1125)
 
 tree_item_is_keyboard_active reports visible focus for one roving descendant.
 
@@ -2684,7 +2720,7 @@ tree_item_is_keyboard_active reports visible focus for one roving descendant.
 tree_placement_press_id :: proc(item: ^viewmodel.Ui_Tree_Item) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1226)
 
 Build a frame-local capture id for one retained projection slot.
 
@@ -2696,7 +2732,7 @@ Build a frame-local capture id for one retained projection slot.
 tree_placement_semantic_id :: proc(item: ^viewmodel.Ui_Tree_Item) -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1002)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1003)
 
 tree_item_semantic_id identifies one placement by its stable item key.
 
@@ -2708,7 +2744,7 @@ tree_item_semantic_id identifies one placement by its stable item key.
 tree_prepare_entry_name_input :: proc(params: Tree_List_Params, ctx: Tree_Walk_Context, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L343)
 
 tree_prepare_entry_name_input edits only the selected logical row's prepared field.
 
@@ -2720,7 +2756,7 @@ tree_prepare_entry_name_input edits only the selected logical row's prepared fie
 tree_prepare_layout :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L444)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L444)
 
 tree_prepare_layout samples into caller-owned storage shared by all consumers.
 
@@ -2732,9 +2768,21 @@ tree_prepare_layout samples into caller-owned storage shared by all consumers.
 tree_prepare_layout_scratch :: proc(params: Tree_List_Params, layout: ^viewmodel.Ui_Tree_Prepared_Layout) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L462)
 
 tree_prepare_layout_scratch isolates command checks from finalized frame rows.
+
+<a id="symbol-odin-odin-src-view-ui-library-procedure-tree-prepare-recording-selection"></a>
+
+### `tree_prepare_recording_selection`
+
+```odin
+tree_prepare_recording_selection :: proc(state: ^core.Euclid_General_State) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1730)
+
+Restore ordinary playback controls for a newly selected native recording.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-tree-prepare-semantic-set-facts"></a>
 
@@ -2744,7 +2792,7 @@ tree_prepare_layout_scratch isolates command checks from finalized frame rows.
 tree_prepare_semantic_set_facts :: proc(projection: ^viewmodel.Ui_Tree_Projection, policy: Tree_Visibility_Policy) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2115)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2188)
 
 Compute sibling facts once per sibling chain, independent of painted-row clipping.
 
@@ -2756,7 +2804,7 @@ Compute sibling facts once per sibling chain, independent of painted-row clippin
 tree_prepared_row_height :: proc(row: viewmodel.Ui_Tree_Prepared_Row) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L52)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L52)
 
 Resolve a retained row height while preserving legacy base-sized test fixtures.
 
@@ -2768,7 +2816,7 @@ Resolve a retained row height while preserving legacy base-sized test fixtures.
 tree_pressed_item :: proc(owner: viewmodel.Ui_Press_Owner_State, mouse_input: input.Input_Frame, hovered: ^viewmodel.Ui_Tree_Item) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2410)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2483)
 
 Return the hovered row only while it owns the held primary pointer press.
 
@@ -2780,7 +2828,7 @@ Return the hovered row only while it owns the held primary pointer press.
 tree_projection_add :: proc(projection: ^viewmodel.Ui_Tree_Projection, previous: ^viewmodel.Ui_Tree_Projection, request: Tree_Projection_Add_Request) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L220)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L221)
 
 Add one projection item while preserving its prior session expansion choice.
 
@@ -2792,7 +2840,7 @@ Add one projection item while preserving its prior session expansion choice.
 tree_projection_add_animation :: proc(staged, previous: ^viewmodel.Ui_Tree_Projection, node: ^bridgemodel.Euclid_Julia_Animation_Interface) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L853)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L854)
 
 Append one canonical animation while retaining its previous display expansion.
 
@@ -2804,7 +2852,7 @@ Append one canonical animation while retaining its previous display expansion.
 tree_projection_add_custom_entries :: proc(projection: ^viewmodel.Ui_Tree_Projection, previous: ^viewmodel.Ui_Tree_Projection, ji: ^bridgemodel.Euclid_Julia_Interface, set: ^collections.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L10)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L10)
 
 Add stored custom groups and placements to a newly staged projection.
 
@@ -2816,7 +2864,7 @@ Add stored custom groups and placements to a newly staged projection.
 tree_projection_add_custom_entry :: proc(projection: ^viewmodel.Ui_Tree_Projection, previous: ^viewmodel.Ui_Tree_Projection, ji: ^bridgemodel.Euclid_Julia_Interface, entry: collections.Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L49)
 
 Create one detached custom node, retaining canonical target labels when available.
 
@@ -2828,7 +2876,7 @@ Create one detached custom node, retaining canonical target labels when availabl
 tree_projection_add_custom_heads :: proc(projection, previous: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, root: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L24)
 
 Restore custom heads in durable order, including independently named empty heads.
 
@@ -2840,7 +2888,7 @@ Restore custom heads in durable order, including independently named empty heads
 tree_projection_add_favorite_entries :: proc(projection, previous: ^viewmodel.Ui_Tree_Projection, ji: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^collectionmodel.Set, favorites_index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L299)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L300)
 
 tree_projection_add_favorite_entries preserves durable sibling order in the projection.
 
@@ -2852,7 +2900,7 @@ tree_projection_add_favorite_entries preserves durable sibling order in the proj
 tree_projection_add_favorites :: proc(projection: ^viewmodel.Ui_Tree_Projection, previous: ^viewmodel.Ui_Tree_Projection, ji: ^bridgemodel.Euclid_Julia_Interface, snapshot: ^collectionmodel.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L257)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L258)
 
 Keep Collections reachable even before the first durable destination exists.
 
@@ -2864,7 +2912,7 @@ Keep Collections reachable even before the first durable destination exists.
 tree_projection_add_registry :: proc(params: Tree_List_Params, previous: ^viewmodel.Ui_Tree_Projection, staged: ^viewmodel.Ui_Tree_Projection, has_terminal, has_builder: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L820)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L821)
 
 Append canonical nodes and insert Favorites after Builder or Terminal.
 
@@ -2876,7 +2924,7 @@ Append canonical nodes and insert Favorites after Builder or Terminal.
 tree_projection_begin :: proc(params: Tree_List_Params, old: ^viewmodel.Ui_Tree_Projection, staged: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L779)
 
 Initialize a separate owner for one failure-atomic catalogue generation.
 
@@ -2888,7 +2936,7 @@ Initialize a separate owner for one failure-atomic catalogue generation.
 tree_projection_custom_entry_count :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L35)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L35)
 
 Count only entries owned by user collections and absent from the projection.
 
@@ -2900,7 +2948,7 @@ Count only entries owned by user collections and absent from the projection.
 tree_projection_custom_heads_order_changed :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L121)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L121)
 
 Detect custom head order changes before accepted root links are rewritten.
 
@@ -2912,7 +2960,7 @@ Detect custom head order changes before accepted root links are rewritten.
 tree_projection_custom_node_is_stale :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L231)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L235)
 
 Check whether one custom node or any owning custom ancestor disappeared.
 
@@ -2924,7 +2972,7 @@ Check whether one custom node or any owning custom ancestor disappeared.
 tree_projection_custom_sibling_order_changed :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, parent_index, count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L145)
 
 Compare one current sibling chain with the model's sorted entry indexes.
 
@@ -2936,7 +2984,7 @@ Compare one current sibling chain with the model's sorted entry indexes.
 tree_projection_find :: proc(projection: ^viewmodel.Ui_Tree_Projection, key: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L194)
 
 Resolve one stable UUID through the projection-owned index.
 
@@ -2948,7 +2996,7 @@ Resolve one stable UUID through the projection-owned index.
 tree_projection_item_at_row :: proc(projection: ^viewmodel.Ui_Tree_Projection, target_row: int, policy_input: Tree_Visibility_Policy) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1403)
 
 tree_projection_item_at_row resolves a row in the shared visible preorder.
 
@@ -2960,7 +3008,7 @@ tree_projection_item_at_row resolves a row in the shared visible preorder.
 tree_projection_item_at_row_limited :: proc(ctx: Tree_Projection_Walk_Context, index, target_row: int, row: ^int, remaining: int) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1429)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1430)
 
 Resolve one preorder position without exposing topology storage to navigation.
 
@@ -2972,7 +3020,7 @@ Resolve one preorder position without exposing topology storage to navigation.
 tree_projection_link :: proc(projection: ^viewmodel.Ui_Tree_Projection, index, parent: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L200)
 
 Link an initialized item into its parent or the ordered root list.
 
@@ -2984,7 +3032,7 @@ Link an initialized item into its parent or the ordered root list.
 tree_projection_link_custom_entries :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, update_revision: bool = false) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L79)
 
 Rebuild custom child links from the model's independent sibling orders.
 
@@ -2996,7 +3044,7 @@ Rebuild custom child links from the model's independent sibling orders.
 tree_projection_link_custom_heads :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L103)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L103)
 
 Restore the durable custom head order after the optional Favorites head.
 
@@ -3008,7 +3056,7 @@ Restore the durable custom head order after the optional Favorites head.
 tree_projection_link_custom_siblings :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, scope: collections.Placement_Identity, parent_index: int, update_revision: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L112)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L116)
 
 Link one ordered sibling scope without flattening nested groups.
 
@@ -3020,7 +3068,7 @@ Link one ordered sibling scope without flattening nested groups.
 tree_projection_place_favorites_first :: proc(projection: ^viewmodel.Ui_Tree_Projection, root, favorites: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L199)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L199)
 
 Place Favorites before custom heads without disturbing their linked order.
 
@@ -3032,7 +3080,7 @@ Place Favorites before custom heads without disturbing their linked order.
 tree_projection_prepare :: proc(params: Tree_List_Params) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L332)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L333)
 
 Prepare the next display-owned projection before publishing any changed state.
 
@@ -3044,7 +3092,7 @@ Prepare the next display-owned projection before publishing any changed state.
 tree_projection_prepare_new_generation :: proc(params: Tree_List_Params, old: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L361)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L362)
 
 Build and publish a replacement projection without exposing partial state.
 
@@ -3056,7 +3104,7 @@ Build and publish a replacement projection without exposing partial state.
 tree_projection_prepare_same_generation :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L388)
 
 Reconcile collection edits while retaining the current generation's nodes.
 
@@ -3068,7 +3116,7 @@ Reconcile collection edits while retaining the current generation's nodes.
 tree_projection_reconcile_add_custom :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L270)
 
 Stage missing custom entries before appending them to the accepted projection.
 
@@ -3080,7 +3128,7 @@ Stage missing custom entries before appending them to the accepted projection.
 tree_projection_reconcile_add_missing :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, root, favorites, ordered_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L520)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L521)
 
 Allocate absent Favorites nodes before changing the currently published topology.
 
@@ -3092,7 +3140,7 @@ Allocate absent Favorites nodes before changing the currently published topology
 tree_projection_reconcile_apply :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, ordered_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L431)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L432)
 
 Add or retire placement records before restoring their authoritative order.
 
@@ -3104,7 +3152,7 @@ Add or retire placement records before restoring their authoritative order.
 tree_projection_reconcile_attach_shells :: proc(projection: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L598)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L599)
 
 Attach newly staged collection shells and restore their disclosure state.
 
@@ -3116,7 +3164,7 @@ Attach newly staged collection shells and restore their disclosure state.
 tree_projection_reconcile_collections :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L403)
 
 Patch external collection revisions without recreating unaffected nodes.
 
@@ -3128,7 +3176,7 @@ Patch external collection revisions without recreating unaffected nodes.
 tree_projection_reconcile_commit_nodes :: proc(projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item, node_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L582)
 
 Index and append all validated detached records to reserved projection storage.
 
@@ -3140,7 +3188,7 @@ Index and append all validated detached records to reserved projection storage.
 tree_projection_reconcile_custom_entries :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L184)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L188)
 
 Reconcile custom identities locally while preserving addresses of every survivor.
 
@@ -3152,7 +3200,7 @@ Reconcile custom identities locally while preserving addresses of every survivor
 tree_projection_reconcile_custom_heads :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L73)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L73)
 
 Admit externally loaded custom heads together before linking their durable order.
 
@@ -3164,7 +3212,7 @@ Admit externally loaded custom heads together before linking their durable order
 tree_projection_reconcile_favorite_order :: proc(projection: ^viewmodel.Ui_Tree_Projection, snapshot: ^collectionmodel.Set, favorites: int, ordered_count: int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L723)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L724)
 
 Reorder the existing Favorites nodes to match durable sibling order.
 
@@ -3176,7 +3224,7 @@ Reorder the existing Favorites nodes to match durable sibling order.
 tree_projection_reconcile_favorites :: proc(projection: ^viewmodel.Ui_Tree_Projection, snapshot: ^collectionmodel.Set, ordered_count: int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L484)
 
 Restore Favorites sibling order or retire its empty optional shell.
 
@@ -3188,7 +3236,7 @@ Restore Favorites sibling order or retire its empty optional shell.
 tree_projection_reconcile_finish :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, ordered_count: int, changed: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L458)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L459)
 
 Publish ordering, shell retirement, and the accepted collection revision.
 
@@ -3200,7 +3248,7 @@ Publish ordering, shell retirement, and the accepted collection revision.
 tree_projection_reconcile_free_nodes :: proc(projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item, node_count: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L691)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L692)
 
 Release detached topology records after failed reconciliation admission.
 
@@ -3212,7 +3260,7 @@ Release detached topology records after failed reconciliation admission.
 tree_projection_reconcile_make_placements :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item, node_count: ^int, ordered_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L657)
 
 Prepare missing placement nodes with canonical labels from the current registry.
 
@@ -3224,7 +3272,7 @@ Prepare missing placement nodes with canonical labels from the current registry.
 tree_projection_reconcile_make_shells :: proc(projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item, node_count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L633)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L634)
 
 Prepare the optional Favorites head while retaining the permanent root.
 
@@ -3236,7 +3284,7 @@ Prepare the optional Favorites head while retaining the permanent root.
 tree_projection_reconcile_nodes_are_unique :: proc(projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item, node_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L613)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L614)
 
 Reject collisions before any detached reconciliation node is published.
 
@@ -3248,7 +3296,7 @@ Reject collisions before any detached reconciliation node is published.
 tree_projection_reconcile_order_changed :: proc(projection: ^viewmodel.Ui_Tree_Projection, snapshot: ^collectionmodel.Set, favorites, ordered_count: int) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L752)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L753)
 
 Check whether current sibling links differ from authoritative saved order.
 
@@ -3260,7 +3308,7 @@ Check whether current sibling links differ from authoritative saved order.
 tree_projection_reconcile_ordered_count :: proc(snapshot: ^collectionmodel.Set, projection: ^viewmodel.Ui_Tree_Projection) -> (: int, : collectionmodel.Policy_Error) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L418)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L419)
 
 Reserve reusable sibling indexes and produce the current authoritative order.
 
@@ -3272,7 +3320,7 @@ Reserve reusable sibling indexes and produce the current authoritative order.
 tree_projection_reconcile_publish_missing :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, ordered_count, missing: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L547)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L548)
 
 Build detached missing records, then append them without further allocation.
 
@@ -3284,7 +3332,7 @@ Build detached missing records, then append them without further allocation.
 tree_projection_reconcile_remove_missing :: proc(projection: ^viewmodel.Ui_Tree_Projection, snapshot: ^collectionmodel.Set) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L703)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L704)
 
 Remove placements no longer present in the committed Favorites collection.
 
@@ -3296,7 +3344,7 @@ Remove placements no longer present in the committed Favorites collection.
 tree_projection_reconcile_remove_shell :: proc(projection: ^viewmodel.Ui_Tree_Projection) -> (: bool, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L501)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L502)
 
 Preserve disclosure state while removing an empty Favorites shell.
 
@@ -3308,7 +3356,7 @@ Preserve disclosure state while removing an empty Favorites shell.
 tree_projection_reconcile_remove_stale_custom :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L205)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L209)
 
 Remove stale custom leaves before their missing groups and collection heads.
 
@@ -3320,7 +3368,7 @@ Remove stale custom leaves before their missing groups and collection heads.
 tree_projection_reconcile_stage_custom :: proc(params: Tree_List_Params, projection: ^viewmodel.Ui_Tree_Projection, nodes: []^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L292)
 
 Fill a detached batch and publish it only after identity validation succeeds.
 
@@ -3332,7 +3380,7 @@ Fill a detached batch and publish it only after identity validation succeeds.
 tree_projection_registry_info :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, has_terminal, has_builder: ^bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L805)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L806)
 
 Validate the registry bound and report native insertion points.
 
@@ -3344,7 +3392,7 @@ Validate the registry bound and report native insertion points.
 tree_projection_repair_selection :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, staged: ^viewmodel.Ui_Tree_Projection) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L880)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L881)
 
 Clear display identities whose items no longer exist in the staged topology.
 
@@ -3356,7 +3404,7 @@ Clear display identities whose items no longer exist in the staged topology.
 tree_projection_sort_custom_sibling_indexes :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, collection_id, parent_id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L161)
 
 Sort one collection-parent scope in reusable projection storage.
 
@@ -3368,7 +3416,7 @@ Sort one collection-parent scope in reusable projection storage.
 tree_projection_stage_custom_entry :: proc(projection: ^viewmodel.Ui_Tree_Projection, ji: ^bridgemodel.Euclid_Julia_Interface, entry: collections.Entry, nodes: []^viewmodel.Ui_Tree_Item, count: ^int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/custom_entries.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/custom_entries.odin#L319)
 
 Create and retain one detached custom entry in the reconciliation batch.
 
@@ -3380,7 +3428,7 @@ Create and retain one detached custom entry in the reconciliation batch.
 tree_projection_stage_custom_head_nodes :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, count: int, nodes: []^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L161)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L161)
 
 Fill and validate a detached head batch before publishing accepted node records.
 
@@ -3392,7 +3440,7 @@ Fill and validate a detached head batch before publishing accepted node records.
 tree_projection_stage_custom_heads :: proc(projection: ^viewmodel.Ui_Tree_Projection, set: ^collections.Set, count, missing: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/collections.odin#L146)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/collections.odin#L146)
 
 Allocate all absent heads before changing any accepted topology links.
 
@@ -3404,7 +3452,7 @@ Allocate all absent heads before changing any accepted topology links.
 tree_projection_visible_count :: proc(projection: ^viewmodel.Ui_Tree_Projection, policy_input: Tree_Visibility_Policy) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1462)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1463)
 
 Count all visible rows using the caller-owned expansion state.
 
@@ -3416,7 +3464,7 @@ Count all visible rows using the caller-owned expansion state.
 tree_projection_visible_count_limited :: proc(projection: ^viewmodel.Ui_Tree_Projection, index: int, policy: Tree_Visibility_Policy, remaining: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1481)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1482)
 
 Count one visible subtree without exceeding the admitted topology bound.
 
@@ -3428,7 +3476,7 @@ Count one visible subtree without exceeding the admitted topology bound.
 tree_projection_visible_row :: proc(projection: ^viewmodel.Ui_Tree_Projection, target: ^viewmodel.Ui_Tree_Item, policy_input: Tree_Visibility_Policy) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1342)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1343)
 
 tree_resolve_active_node restores a visible UUID or chooses selected then first.
 tree_projection_visible_row resolves the logical preorder position of one item.
@@ -3441,7 +3489,7 @@ tree_projection_visible_row resolves the logical preorder position of one item.
 tree_projection_visible_row_limited :: proc(ctx: Tree_Projection_Walk_Context, index: int, target: ^viewmodel.Ui_Tree_Item, row: ^int, remaining: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1368)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1369)
 
 Walk one visible subtree while respecting caller expansion and search policy.
 
@@ -3453,7 +3501,7 @@ Walk one visible subtree while respecting caller expansion and search policy.
 tree_publish_item_semantics :: proc(ctx: Tree_Semantic_Context, publication: Tree_Item_Semantic_Publication, row: ^viewmodel.Ui_Tree_Prepared_Row) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1985)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2058)
 
 Publish one visible tree node using its computed parent, state, and geometry.
 
@@ -3465,7 +3513,7 @@ Publish one visible tree node using its computed parent, state, and geometry.
 tree_refresh_hit_preparation :: proc(params: Tree_List_Params, hit: Tree_Hit, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2460)
 
 tree_refresh_hit_preparation settles changed topology before final semantic publication.
 
@@ -3477,7 +3525,7 @@ tree_refresh_hit_preparation settles changed topology before final semantic publ
 tree_refresh_preparation :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L225)
 
 tree_refresh_preparation keeps range, visual height, and scrollbar aligned after toggling.
 
@@ -3489,7 +3537,7 @@ tree_refresh_preparation keeps range, visual height, and scrollbar aligned after
 tree_register_semantic_control :: proc(params: Tree_List_Params, scroll: uiwidgets.Scroll_Container_Update_Result, tree_id, active_id: viewmodel.Ui_Node_Id) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2199)
 
 tree_register_semantic_control publishes the stable tree container contract.
 
@@ -3501,7 +3549,7 @@ tree_register_semantic_control publishes the stable tree container contract.
 tree_reorder_admission :: proc(params: Tree_List_Params) -> Tree_Reorder_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L101)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L101)
 
 tree_reorder_admission resolves discontinuity facts at the panel boundary.
 
@@ -3513,7 +3561,7 @@ tree_reorder_admission resolves discontinuity facts at the panel boundary.
 tree_reorder_apply :: proc(motion: ^viewmodel.Ui_Tree_Reorder_Motion, drawer: ^viewmodel.Ui_Tree_Actions_Motion, current: Tree_Reorder_Admission, now: f64, layout: ^viewmodel.Ui_Tree_Prepared_Layout) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L143)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L143)
 
 tree_reorder_apply samples positions once per timestamp without moving ancestor clips.
 
@@ -3525,7 +3573,7 @@ tree_reorder_apply samples positions once per timestamp without moving ancestor 
 tree_reorder_block_clip :: proc(row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L200)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L200)
 
 tree_reorder_block_clip bounds the opaque foreground row and drawer in screen space.
 
@@ -3537,7 +3585,7 @@ tree_reorder_block_clip bounds the opaque foreground row and drawer in screen sp
 tree_reorder_capture :: proc(params: Tree_List_Params, result: ^viewmodel.Ui_Tree_Reorder_Motion) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L24)
 
 tree_reorder_capture samples placement positions before an attempted mutation.
 
@@ -3549,7 +3597,7 @@ tree_reorder_capture samples placement positions before an attempted mutation.
 tree_reorder_command_visible :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L238)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L238)
 
 tree_reorder_command_visible rechecks current visual admission before native selection.
 
@@ -3561,7 +3609,7 @@ tree_reorder_command_visible rechecks current visual admission before native sel
 tree_reorder_compatible :: proc(motion: ^viewmodel.Ui_Tree_Reorder_Motion, drawer: ^viewmodel.Ui_Tree_Actions_Motion, current: Tree_Reorder_Admission) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L117)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L117)
 
 tree_reorder_compatible rejects discontinuities without treating an accepted swap as one.
 
@@ -3573,7 +3621,7 @@ tree_reorder_compatible rejects discontinuities without treating an accepted swa
 tree_reorder_foreground :: proc(motion: ^viewmodel.Ui_Tree_Reorder_Motion, layout: ^viewmodel.Ui_Tree_Prepared_Layout) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L185)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L185)
 
 tree_reorder_foreground finds the selected visual block during a running exchange.
 
@@ -3585,7 +3633,7 @@ tree_reorder_foreground finds the selected visual block during a running exchang
 tree_reorder_foreground_hit :: proc(params: Tree_List_Params, ctx: Tree_Walk_Context, prepared: ^Tree_List_Preparation, foreground: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L279)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L279)
 
 tree_reorder_foreground_hit suppresses pointer updates behind the moving row.
 
@@ -3597,7 +3645,7 @@ tree_reorder_foreground_hit suppresses pointer updates behind the moving row.
 tree_reorder_index :: proc(motion: ^viewmodel.Ui_Tree_Reorder_Motion, id: uuid.Identifier) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L132)
 
 tree_reorder_index resolves retained positions solely by placement identity.
 
@@ -3609,7 +3657,7 @@ tree_reorder_index resolves retained positions solely by placement identity.
 tree_reorder_owner_is_custom :: proc(projection: ^viewmodel.Ui_Tree_Projection, index: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L65)
 
 Find the owning custom head for either a head or a nested placement selection.
 
@@ -3621,7 +3669,7 @@ Find the owning custom head for either a head or a nested placement selection.
 tree_reorder_row_in_scope :: proc(projection: ^viewmodel.Ui_Tree_Projection, item: ^viewmodel.Ui_Tree_Item, custom: bool) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L79)
 
 Capture all rows in custom branches so expanded descendants follow their moving head.
 
@@ -3633,7 +3681,7 @@ Capture all rows in custom branches so expanded descendants follow their moving 
 tree_reorder_translate_row :: proc(row: ^viewmodel.Ui_Tree_Prepared_Row, offset: f32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L174)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L174)
 
 tree_reorder_translate_row keeps a placement, disclosure, and attached drawer together.
 
@@ -3645,7 +3693,7 @@ tree_reorder_translate_row keeps a placement, disclosure, and attached drawer to
 tree_reorder_visible_geometry :: proc(motion: ^viewmodel.Ui_Tree_Reorder_Motion, layout: ^viewmodel.Ui_Tree_Prepared_Layout, row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) -> viewmodel.Ui_Control_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L210)
 
 tree_reorder_visible_geometry excludes foreground occlusion from addressed row admission.
 
@@ -3657,7 +3705,7 @@ tree_reorder_visible_geometry excludes foreground occlusion from addressed row a
 tree_request_animation_placement_selection :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item, reconcile_actions: bool) -> viewmodel.Ui_Inspection_View_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1692)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1751)
 
 Resolve and admit one animation placement after note and entry-name guards.
 
@@ -3669,9 +3717,21 @@ Resolve and admit one animation placement after note and entry-name guards.
 tree_request_placement_selection :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item, reconcile_actions := false) -> viewmodel.Ui_Inspection_View_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1673)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1674)
 
 Route one placement selection without replacing display state during automatic return.
+
+<a id="symbol-odin-odin-src-view-ui-library-procedure-tree-request-recording-placement-selection"></a>
+
+### `tree_request_recording_placement_selection`
+
+```odin
+tree_request_recording_placement_selection :: proc(state: ^core.Euclid_General_State, item: ^viewmodel.Ui_Tree_Item, reconcile_actions: bool) -> viewmodel.Ui_Inspection_View_Admission {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1696)
+
+Admit a recorded placement and load it by recording UUID through the worker lane.
 
 <a id="symbol-odin-odin-src-view-ui-library-procedure-tree-resolve-active-node"></a>
 
@@ -3681,7 +3741,7 @@ Route one placement selection without replacing display state during automatic r
 tree_resolve_active_node :: proc(params: Tree_List_Params) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1508)
 
 Restore active placement, then selected placement, then the first visible item.
 
@@ -3693,7 +3753,7 @@ Restore active placement, then selected placement, then the first visible item.
 tree_reveal_intersection :: proc(first, second: geometry.Rectangle) -> geometry.Rectangle {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L316)
 
 tree_reveal_intersection composes tree ancestry without growing the native scissor stack.
 
@@ -3705,7 +3765,7 @@ tree_reveal_intersection composes tree ancestry without growing the native sciss
 tree_reveal_scroll :: proc(current_scroll: f32, row_index: int, viewport_height, content_height: f32, row_height := f32(theme.TREE_ROW_HEIGHT)) -> f32 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2153)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2226)
 
 Return the smallest clamped scroll that fully reveals one tree row.
 
@@ -3717,7 +3777,7 @@ Return the smallest clamped scroll that fully reveals one tree row.
 tree_row_is_revealed :: proc(row: viewmodel.Ui_Tree_Prepared_Row) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L42)
 
 tree_row_is_revealed excludes rows beyond the inherited descendant reveal.
 
@@ -3729,7 +3789,7 @@ tree_row_is_revealed excludes rows beyond the inherited descendant reveal.
 tree_row_screen_geometry :: proc(row: viewmodel.Ui_Tree_Prepared_Row, panel: geometry.Rectangle, scroll_y: f32) -> viewmodel.Ui_Control_Geometry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L584)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L584)
 
 tree_row_screen_geometry intersects row ancestry with the final scrolled viewport.
 
@@ -3741,7 +3801,7 @@ tree_row_screen_geometry intersects row ancestry with the final scrolled viewpor
 tree_select_item :: proc(params: Tree_List_Params, item: ^viewmodel.Ui_Tree_Item) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1652)
 
 Select one placement while resolving playback only through its canonical target.
 
@@ -3753,7 +3813,7 @@ Select one placement while resolving playback only through its canonical target.
 tree_semantic_command_target :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item, target: viewmodel.Ui_Node_Id) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1916)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1989)
 
 Resolve semantic item IDs against the current combined projection.
 
@@ -3765,7 +3825,7 @@ Resolve semantic item IDs against the current combined projection.
 tree_semantic_id :: proc() -> viewmodel.Ui_Node_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L997)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L998)
 
 tree_semantic_id identifies the Library tree independently of its rows.
 
@@ -3777,7 +3837,7 @@ tree_semantic_id identifies the Library tree independently of its rows.
 tree_semantic_navigation_target :: proc(params: Tree_List_Params, active: ^viewmodel.Ui_Tree_Item, kind: viewmodel.Ui_Focus_Command_Kind) -> ^viewmodel.Ui_Tree_Item {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1567)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1568)
 
 Resolve one tree navigation command against the combined projection.
 
@@ -3789,7 +3849,7 @@ Resolve one tree navigation command against the combined projection.
 tree_set_active_item :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, item: ^viewmodel.Ui_Tree_Item, reveal: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1535)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1536)
 
 Commit roving placement identity and optional reveal intent.
 
@@ -3801,7 +3861,7 @@ Commit roving placement identity and optional reveal intent.
 tree_set_active_node :: proc(runtime: ^viewmodel.Euclid_Ui_Runtime_State, node: ^bridgemodel.Euclid_Julia_Animation_Interface, reveal: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1551)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1552)
 
 tree_set_active_node preserves canonical animation focus callers.
 
@@ -3813,7 +3873,7 @@ tree_set_active_node preserves canonical animation focus callers.
 tree_update_prepared_row :: proc(params: Tree_List_Params, ctx: Tree_Walk_Context, row: ^viewmodel.Ui_Tree_Prepared_Row, prepared: ^Tree_List_Preparation, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L312)
 
 tree_update_prepared_row keeps row capture and drawer admission on the same viewport.
 
@@ -3825,7 +3885,7 @@ tree_update_prepared_row keeps row capture and drawer admission on the same view
 tree_update_prepared_rows :: proc(params: Tree_List_Params, prepared: ^Tree_List_Preparation) -> Tree_Hit {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L242)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L242)
 
 tree_update_prepared_rows admits only logical revealed rows and cancels hidden releases.
 
@@ -3837,7 +3897,7 @@ tree_update_prepared_rows admits only logical revealed rows and cancels hidden r
 tree_update_scroll :: proc(params: Tree_List_Params, content_height: f32) -> uiwidgets.Scroll_Container_Update_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_preparation.odin#L198)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_preparation.odin#L198)
 
 tree_update_scroll resolves ordinary scrolling against current animated content extent.
 
@@ -3849,7 +3909,7 @@ tree_update_scroll resolves ordinary scrolling against current animated content 
 tree_visible_row :: proc(ji: ^bridgemodel.Euclid_Julia_Interface, target: ^bridgemodel.Euclid_Julia_Animation_Interface, policy: Tree_Visibility_Policy = {}) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1315)
 
 Find a target's row across all visible root trees.
 
@@ -3861,7 +3921,7 @@ Find a target's row across all visible root trees.
 tree_visible_row_limited :: proc(ctx: Tree_Visible_Row_Context, node: ^bridgemodel.Euclid_Julia_Animation_Interface, row: ^int, remaining: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L1284)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L1285)
 
 Find a target's row in one visible depth-first tree branch.
 
@@ -3873,7 +3933,7 @@ Find a target's row in one visible depth-first tree branch.
 update_tree_node_expander_hit :: proc(ctx: Tree_Walk_Context, node: ^viewmodel.Ui_Tree_Item, icon_rect: geometry.Rectangle, toggle_triggered: bool, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2243)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2316)
 
 Resolve one node expander and record its hover and toggle identities.
 
@@ -3885,7 +3945,7 @@ Resolve one node expander and record its hover and toggle identities.
 update_tree_node_row :: proc(ctx: Tree_Walk_Context, node: ^viewmodel.Ui_Tree_Item, depth: int, row_rect: geometry.Rectangle, hit: ^Tree_Hit) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L2272)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L2345)
 
 Resolve one tree row and capture selection, hover, and toggle identities.
 
@@ -3899,7 +3959,7 @@ Resolve one tree row and capture selection, hover, and toggle identities.
 Encoded_Tree_Walk_Context :: struct {state: ^core.Euclid_General_State, ji: ^bridgemodel.Euclid_Julia_Interface, encoder: ^native.Draw_Encoder, panel: geometry.Rectangle, row_height: f32, scroll_y: f32, content_y: ^f32, visibility: Tree_Visibility_Policy, pressed_node: ^viewmodel.Ui_Tree_Item, entry_name_input: ^uiwidgets.Input_Box_Result, entry_name_params: ^uiwidgets.Input_Box_Params, entry_name_prepared: bool, actions_toggle: uiwidgets.Icon_Button_Result, actions_up: uiwidgets.Text_Button_Result, actions_down: uiwidgets.Text_Button_Result, actions_notes: uiwidgets.Text_Button_Result, actions_delete: uiwidgets.Text_Button_Result, reorder_foreground_index: int, reorder_occlusion: geometry.Rectangle, render_only: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L150)
 
 Encoded_Tree_Walk_Context groups shared geometry for tree drawing.
 
@@ -3911,7 +3971,7 @@ Encoded_Tree_Walk_Context groups shared geometry for tree drawing.
 Library_Search_Layout :: struct {input: geometry.Rectangle, text_input: geometry.Rectangle, action: geometry.Rectangle, suggestion_prompt: geometry.Rectangle, suggestion: geometry.Rectangle, tree: geometry.Rectangle}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L31)
 
 Library_Search_Layout fixes search controls above the remaining tree viewport.
 
@@ -3923,7 +3983,7 @@ Library_Search_Layout fixes search controls above the remaining tree viewport.
 Library_Search_Preparation :: struct {layout: Library_Search_Layout, input: uiwidgets.Input_Box_Result, clear: uiwidgets.Icon_Button_Result, suggestion: uiwidgets.Text_Button_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/library_search.odin#L41)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/library_search.odin#L41)
 
 Library_Search_Preparation retains one frame's search control geometry and state.
 
@@ -3935,7 +3995,7 @@ Library_Search_Preparation retains one frame's search control geometry and state
 Tree_Frame_Context :: struct {geometry: Tree_Geometry_Context, admission: Tree_Motion_Admission}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L44)
 
 Tree_Frame_Context composes coordinator facts once at the panel boundary.
 
@@ -3947,7 +4007,7 @@ Tree_Frame_Context composes coordinator facts once at the panel boundary.
 Tree_Geometry_Context :: struct {ji: ^bridgemodel.Euclid_Julia_Interface, projection: ^viewmodel.Ui_Tree_Projection, motion: ^viewmodel.Ui_Tree_Motion, drawer: ^viewmodel.Ui_Tree_Actions_Motion, collections: ^collections.Set, selected_item_id: uuid.Identifier, search_active: bool, visibility: Tree_Visibility_Policy, panel: geometry.Rectangle, row_height: f32, now_seconds: f64, reduce_motion: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L28)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L28)
 
 Tree_Geometry_Context borrows only the bounded state used by tree layout.
 
@@ -3959,7 +4019,7 @@ Tree_Geometry_Context borrows only the bounded state used by tree layout.
 Tree_Item_Semantic_Publication :: struct {item: ^viewmodel.Ui_Tree_Item, label: string, depth: int, item_id: viewmodel.Ui_Node_Id, parent_id: viewmodel.Ui_Node_Id, states: viewmodel.Ui_Node_State, actions: viewmodel.Ui_Node_Action_Set, position: u32, size: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L67)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L68)
 
 Prepared facts for publishing one tree item's semantics.
 
@@ -3971,7 +4031,7 @@ Prepared facts for publishing one tree item's semantics.
 Tree_Layout_Context :: struct {geometry: Tree_Geometry_Context, layout: ^viewmodel.Ui_Tree_Prepared_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L50)
 
 Tree_Layout_Context shares one bounded output and retained motion for a DFS.
 
@@ -3983,7 +4043,7 @@ Tree_Layout_Context shares one bounded output and retained motion for a DFS.
 Tree_List_Params :: struct {label: string, general_state: ^core.Euclid_General_State, ji: ^bridgemodel.Euclid_Julia_Interface, collections: ^collectionmodel.Set, collections_revision: u64, ui_runtime: ^viewmodel.Euclid_Ui_Runtime_State, list_panel: geometry.Rectangle, mouse_input: input.Input_Frame, scroll_y: ^f32, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, visibility: Tree_Visibility_Policy, reduce_motion: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L114)
 
 Inputs for one tree list panel frame, grouped so the call passes one value.
 
@@ -3995,7 +4055,7 @@ Inputs for one tree list panel frame, grouped so the call passes one value.
 Tree_List_Preparation :: struct {scroll: uiwidgets.Scroll_Container_Update_Result, content_height: f32, cancel_geometry_capture: bool, hovered_node: ^viewmodel.Ui_Tree_Item, hovered_expander_node: ^viewmodel.Ui_Tree_Item, pressed_node: ^viewmodel.Ui_Tree_Item, entry_name_input: uiwidgets.Input_Box_Result, entry_name_params: uiwidgets.Input_Box_Params, entry_name_prepared: bool, actions_toggle: uiwidgets.Icon_Button_Result, actions_up: uiwidgets.Text_Button_Result, actions_down: uiwidgets.Text_Button_Result, actions_notes: uiwidgets.Text_Button_Result, actions_delete: uiwidgets.Text_Button_Result, layout: viewmodel.Ui_Tree_Prepared_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L94)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L95)
 
 Prepared tree scrolling and bounded hover identities for observational drawing.
 
@@ -4007,7 +4067,7 @@ Prepared tree scrolling and bounded hover identities for observational drawing.
 Tree_Motion_Admission :: struct {generation: u64, topology_revision: u64, query_revision: u64, search_generation: u64, search_active: bool, count: int, panel: geometry.Rectangle, row_height: f32, reduce_motion: bool, programmatic_reveal: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_transition.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_transition.odin#L14)
 
 Tree_Motion_Admission snapshots facts that can invalidate retained branch motion.
 
@@ -4019,7 +4079,7 @@ Tree_Motion_Admission snapshots facts that can invalidate retained branch motion
 Tree_Projection_Walk_Context :: struct {projection: ^viewmodel.Ui_Tree_Projection, policy: Tree_Visibility_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L88)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L89)
 
 Tree_Projection_Walk_Context keeps bounded searches within one topology.
 
@@ -4031,7 +4091,7 @@ Tree_Projection_Walk_Context keeps bounded searches within one topology.
 Tree_Reorder_Admission :: struct {generation: u64, topology_revision: u64, owner: uuid.Identifier, panel: geometry.Rectangle, drawer_height: f32, search_active: bool, library_active: bool, reduce_motion: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/reorder_motion.odin#L12)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/reorder_motion.odin#L12)
 
 Tree_Reorder_Admission holds current facts that can interrupt a sampled swap.
 
@@ -4043,7 +4103,7 @@ Tree_Reorder_Admission holds current facts that can interrupt a sampled swap.
 Tree_Semantic_Context :: struct {tree: ^viewmodel.Ui_Library_Tree_State, reorder: ^viewmodel.Ui_Tree_Reorder_Motion, semantic_focus: ^viewmodel.Ui_Semantic_Focus_State, ji: ^bridgemodel.Euclid_Julia_Interface, collections: ^collectionmodel.Set, policy: Tree_Visibility_Policy, tree_id: viewmodel.Ui_Node_Id, panel: geometry.Rectangle, row_height: f32, scroll_y: f32, row: ^int, layout: ^viewmodel.Ui_Tree_Prepared_Layout}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L51)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L52)
 
 Tree_Semantic_Context groups current geometry for bounded item registration.
 
@@ -4055,7 +4115,7 @@ Tree_Semantic_Context groups current geometry for bounded item registration.
 Tree_Visibility_Policy :: struct {search: ^viewmodel.Library_Search_State, projection: ^viewmodel.Ui_Tree_Projection}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L39)
 
 Tree_Visibility_Policy supplies one coherent ordinary or search-filtered topology.
 
@@ -4067,7 +4127,7 @@ Tree_Visibility_Policy supplies one coherent ordinary or search-filtered topolog
 Tree_Visible_Node_Context :: struct {ji: ^bridgemodel.Euclid_Julia_Interface, target_row: int, row: ^int, policy: Tree_Visibility_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L80)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L81)
 
 Tree_Visible_Node_Context groups one bounded visible-row lookup.
 
@@ -4079,7 +4139,7 @@ Tree_Visible_Node_Context groups one bounded visible-row lookup.
 Tree_Visible_Row_Context :: struct {ji: ^bridgemodel.Euclid_Julia_Interface, target: ^bridgemodel.Euclid_Julia_Animation_Interface, policy: Tree_Visibility_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L45)
 
 Tree_Visible_Row_Context groups invariant state for one bounded row search.
 
@@ -4091,6 +4151,6 @@ Tree_Visible_Row_Context groups invariant state for one bounded row search.
 Tree_Walk_Context :: struct {ji: ^bridgemodel.Euclid_Julia_Interface, tree: ^viewmodel.Ui_Library_Tree_State, interaction: ^viewmodel.Ui_Shared_Interaction_State, panel: geometry.Rectangle, row_height: f32, scroll_y: f32, allow_clicks: bool, mouse_input: input.Input_Frame, scroll_offset: geometry.Vector2, interaction_space_rect: geometry.Rectangle, font: view_font.Font_Face, font_resolver: view_font.Font_Resolver, hovered_node: ^viewmodel.Ui_Tree_Item, hovered_expander_node: ^viewmodel.Ui_Tree_Item, visibility: Tree_Visibility_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/ui/library/tree_panel.odin#L130)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/ui/library/tree_panel.odin#L131)
 
 Immutable inputs shared by recursive tree row updates.

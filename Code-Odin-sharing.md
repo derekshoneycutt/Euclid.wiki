@@ -2,13 +2,13 @@
 
 # Odin Package `sharing`
 
-Source: [`src/sharing`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing)
+Source: [`src/sharing`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing)
 
 ## Source Files
 
-- [`src/sharing/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin)
-- [`src/sharing/schema.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin)
-- [`src/sharing/writer.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin)
+- [`src/sharing/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin)
+- [`src/sharing/schema.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin)
+- [`src/sharing/writer.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin)
 
 ## Constants
 
@@ -20,9 +20,23 @@ Source: [`src/sharing`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc
 Export_Sink :: syntax.Output_Sink
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L27)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L38)
 
 Export_Sink receives complete chunks and owns no document memory.
+
+## Enums
+
+<a id="symbol-odin-odin-src-sharing-enum-Exchange-Phase"></a>
+
+### `Exchange_Phase`
+
+```odin
+Exchange_Phase :: enum u8 {Idle, Draining_For_Export, Exporting, Parsing, Staged, Draining_For_Commit, Committing}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L43)
+
+Shared exchange lifecycle values published in display evidence.
 
 ## Procedures
 
@@ -34,7 +48,7 @@ Export_Sink receives complete chunks and owns no document memory.
 bytes_have_carriage_return :: proc(value: []u8) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L489)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L758)
 
 Detect carriage returns that cannot be represented by this delimiter writer.
 
@@ -46,7 +60,7 @@ Detect carriage returns that cannot be represented by this delimiter writer.
 export_append_unsigned :: proc(destination: []u8, value: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L376)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L609)
 
 Append one nonnegative decimal integer into fixed caller storage.
 
@@ -58,7 +72,7 @@ Append one nonnegative decimal integer into fixed caller storage.
 export_note_delimiter_collides :: proc(payload: []u8, terminator: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L475)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L744)
 
 Test delimiter collisions using exact, unnormalized whole lines.
 
@@ -70,7 +84,7 @@ Test delimiter collisions using exact, unnormalized whole lines.
 export_scope_id :: proc(scope: ^Export_Scope) -> string {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L604)
 
 Return the UTF-8 document-local ID of a fixed export scope.
 
@@ -82,7 +96,7 @@ Return the UTF-8 document-local ID of a fixed export scope.
 export_writer_begin_record :: proc(writer: ^syntax.Writer) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L464)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L733)
 
 Begin one record and write a static JSON fragment.
 
@@ -94,7 +108,7 @@ Begin one record and write a static JSON fragment.
 export_writer_close_collection :: proc(writer: ^Export_Writer) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L417)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L686)
 
 Close the current collection after checking the cursor's declared row count.
 
@@ -106,7 +120,7 @@ Close the current collection after checking the cursor's declared row count.
 export_writer_collection :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L139)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L167)
 
 Start a collection and retain its expected entry count.
 
@@ -118,7 +132,7 @@ Start a collection and retain its expected entry count.
 export_writer_collection_record :: proc(writer: ^syntax.Writer, id, name: string, open_scope: bool) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L198)
 
 Serialize one collection record, opening a scope only for nonempty collections.
 
@@ -130,7 +144,7 @@ Serialize one collection record, opening a scope only for nonempty collections.
 export_writer_collection_scope :: proc(collection_number: int) -> Export_Scope {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L395)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L628)
 
 Construct the collection scope ID cN in fixed storage.
 
@@ -142,7 +156,7 @@ Construct the collection scope ID cN in fixed storage.
 export_writer_end_scope :: proc(writer: ^Export_Writer) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L436)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L705)
 
 Emit the matching end record and pop the scope stack.
 
@@ -154,7 +168,7 @@ Emit the matching end record and pop the scope stack.
 export_writer_entry :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L197)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L225)
 
 Close prior entry scopes to the requested parent depth before writing a row.
 
@@ -166,7 +180,7 @@ Close prior entry scopes to the requested parent depth before writing a row.
 export_writer_entry_position :: proc(writer: ^Export_Writer, depth: int) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L260)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L454)
 
 Close sibling and child scopes until the requested parent scope is current.
 
@@ -178,7 +192,7 @@ Close sibling and child scopes until the requested parent scope is current.
 export_writer_entry_record :: proc(writer: ^syntax.Writer, row: Export_Row, scope: ^Export_Scope) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L275)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L469)
 
 Serialize an animation entry with a stable readable document-local ID.
 
@@ -190,7 +204,7 @@ Serialize an animation entry with a stable readable document-local ID.
 export_writer_entry_scope :: proc(collection_number, entry_number: int) -> Export_Scope {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L404)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L673)
 
 Construct a collection-qualified entry scope ID cN-eN in fixed storage.
 
@@ -202,9 +216,21 @@ Construct a collection-qualified entry scope ID cN-eN in fixed storage.
 export_writer_entry_validate :: proc(writer: ^Export_Writer, row: Export_Row, name: ^[SHARING_MAX_NAME_BYTES]u8, note: ^[SHARING_MAX_NOTE_BYTES]u8) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L230)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L410)
 
 Validate one row against its collection, text, identity, and output limits.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-entry-validate-common"></a>
+
+### `export_writer_entry_validate_common`
+
+```odin
+export_writer_entry_validate_common :: proc(writer: ^Export_Writer, row: Export_Row, name: ^[SHARING_MAX_NAME_BYTES]u8, note: ^[SHARING_MAX_NOTE_BYTES]u8) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L425)
+
+Validate entry text, hierarchy, and limits shared by built-in and recorded entries.
 
 <a id="symbol-odin-odin-src-sharing-procedure-export-writer-fail"></a>
 
@@ -214,7 +240,7 @@ Validate one row against its collection, text, identity, and output limits.
 export_writer_fail :: proc(writer: ^Export_Writer, failure: Export_Writer_Error) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L773)
 
 Preserve the first failure across writer layers.
 
@@ -226,7 +252,7 @@ Preserve the first failure across writer layers.
 export_writer_finish :: proc(writer: ^Export_Writer) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L123)
 
 Close all scopes, verify row counts, and flush the sink's final chunk.
 
@@ -235,10 +261,10 @@ Close all scopes, verify row counts, and flush the sink's final chunk.
 ### `export_writer_header`
 
 ```odin
-export_writer_header :: proc(writer: ^syntax.Writer) -> Export_Writer_Error {...}
+export_writer_header :: proc(writer: ^syntax.Writer, has_recordings: bool) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L144)
 
 Emit the versioned schema header and declare the supported hierarchy capability.
 
@@ -247,10 +273,10 @@ Emit the versioned schema header and declare the supported hierarchy capability.
 ### `export_writer_init`
 
 ```odin
-export_writer_init :: proc(writer: ^Export_Writer, sink: ^Export_Sink, limits := DEFAULT_SHARING_LIMITS) -> Export_Writer_Error {...}
+export_writer_init :: proc(writer: ^Export_Writer, sink: ^Export_Sink, limits := DEFAULT_SHARING_LIMITS, has_recordings := false) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L70)
 
 Initialize a non-allocating file writer and emit its schema-1 header.
 
@@ -262,7 +288,7 @@ Initialize a non-allocating file writer and emit its schema-1 header.
 export_writer_note :: proc(writer: ^Export_Writer, row: Export_Row, scope: ^Export_Scope) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L554)
 
 Serialize one exact LaTeX note block with a collision-free readable delimiter.
 
@@ -274,7 +300,7 @@ Serialize one exact LaTeX note block with a collision-free readable delimiter.
 export_writer_note_terminator :: proc(destination: []u8, scope: Export_Scope, suffix: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L586)
 
 Construct a readable note terminator from the entry ID and optional collision suffix.
 
@@ -286,7 +312,7 @@ Construct a readable note terminator from the entry ID and optional collision su
 export_writer_ready :: proc(writer: ^Export_Writer) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L499)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L768)
 
 Return whether a non-failed, unfinished writer can accept another row.
 
@@ -298,9 +324,117 @@ Return whether a non-failed, unfinished writer can accept another row.
 export_writer_record_text :: proc(writer: ^syntax.Writer, value: string) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L469)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L738)
 
 Write a static JSON fragment into the open record.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recorded-entry"></a>
+
+### `export_writer_recorded_entry`
+
+```odin
+export_writer_recorded_entry :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L373)
+
+Serialize a placement that references a document-local recording ID.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recorded-entry-record"></a>
+
+### `export_writer_recorded_entry_record`
+
+```odin
+export_writer_recorded_entry_record :: proc(writer: ^syntax.Writer, row: Export_Row, scope: ^Export_Scope, recording_index: int) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L506)
+
+Serialize a recorded entry with a document-local recording reference.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-action"></a>
+
+### `export_writer_recording_action`
+
+```odin
+export_writer_recording_action :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L348)
+
+Emit exactly one 512-byte counted payload block for a recording action.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-action-prefix"></a>
+
+### `export_writer_recording_action_prefix`
+
+```odin
+export_writer_recording_action_prefix :: proc(destination: []u8, scope: ^Export_Scope) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L657)
+
+Build the JSON prefix shared by all counted recording action blocks.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition"></a>
+
+### `export_writer_recording_definition`
+
+```odin
+export_writer_recording_definition :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L258)
+
+Register and emit one document-local recording definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition-metadata"></a>
+
+### `export_writer_recording_definition_metadata`
+
+```odin
+export_writer_recording_definition_metadata :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L324)
+
+Emit format and action-count members for a recording definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-definition-record"></a>
+
+### `export_writer_recording_definition_record`
+
+```odin
+export_writer_recording_definition_record :: proc(writer: ^Export_Writer, row: Export_Row, scope: ^Export_Scope, title: string) -> Export_Writer_Error {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L288)
+
+Serialize a validated recording definition into the open document.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-index"></a>
+
+### `export_writer_recording_index`
+
+```odin
+export_writer_recording_index :: proc(writer: ^Export_Writer, recording_id: uuid.Identifier) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L646)
+
+Resolve a source UUID to its document-local recording position.
+
+<a id="symbol-odin-odin-src-sharing-procedure-export-writer-recording-scope"></a>
+
+### `export_writer_recording_scope`
+
+```odin
+export_writer_recording_scope :: proc(recording_number: int) -> Export_Scope {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L637)
+
+Construct a document-local recording ID in fixed storage.
 
 <a id="symbol-odin-odin-src-sharing-procedure-export-writer-row"></a>
 
@@ -310,7 +444,7 @@ Write a static JSON fragment into the open record.
 export_writer_row :: proc(writer: ^Export_Writer, row: Export_Row) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L84)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L99)
 
 Write one collection or depth-first entry row without retaining it.
 
@@ -322,7 +456,7 @@ Write one collection or depth-first entry row without retaining it.
 export_writer_string_member :: proc(writer: ^syntax.Writer, prefix, value: string) -> Export_Writer_Error {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L312)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L545)
 
 Write a JSON string member after its serialized key prefix.
 
@@ -334,7 +468,7 @@ Write a JSON string member after its serialized key prefix.
 reader_feed :: proc(reader: ^Reader, bytes: []u8, is_final: bool) -> (consumed: int, failure: Sharing_Rule) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L160)
 
 Feed arbitrary input chunks until all bytes are consumed or the parser needs more.
 
@@ -346,7 +480,7 @@ Feed arbitrary input chunks until all bytes are consumed or the parser needs mor
 reader_init :: proc(reader: ^Reader, workspace: Staging_Workspace, document: ^Staged_Document, limits := DEFAULT_SHARING_LIMITS) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L90)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L110)
 
 Initialize schema validation over owner-provided staging and parser memory.
 
@@ -358,7 +492,7 @@ Initialize schema validation over owner-provided staging and parser memory.
 sharing_block_begin :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L504)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L584)
 
 Choose bounded note delivery or discard for an emitted block descriptor.
 
@@ -370,9 +504,33 @@ Choose bounded note delivery or discard for an emitted block descriptor.
 sharing_block_end :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L641)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1018)
 
 Validate and copy completed note bytes into the document allocator.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-block-end-recording"></a>
+
+### `sharing_block_end_recording`
+
+```odin
+sharing_block_end_recording :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L807)
+
+Decode and append exactly one 512-byte action to its staged definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-block-payload-prepare"></a>
+
+### `sharing_block_payload_prepare`
+
+```odin
+sharing_block_payload_prepare :: proc(reader: ^Reader, event: syntax.Event, kind: string, present: bool) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L594)
+
+Select note, recording, or unknown block delivery after scope checks.
 
 <a id="symbol-odin-odin-src-sharing-procedure-sharing-collection-close"></a>
 
@@ -382,7 +540,7 @@ Validate and copy completed note bytes into the document allocator.
 sharing_collection_close :: proc(reader: ^Reader, collection_index, entry_start: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1068)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1449)
 
 Finalize a collection's entry slice and its empty/importable state.
 
@@ -394,7 +552,7 @@ Finalize a collection's entry slice and its empty/importable state.
 sharing_collection_close_entries :: proc(reader: ^Reader, collection_index: int) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1085)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1466)
 
 Refresh the collection's importability after entry-level changes.
 
@@ -406,7 +564,7 @@ Refresh the collection's importability after entry-level changes.
 sharing_collection_entry_start :: proc(reader: ^Reader, index: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1507)
 
 Find the entry range start used for collection-local duplicate checks.
 
@@ -418,7 +576,7 @@ Find the entry range start used for collection-local duplicate checks.
 sharing_collection_name_validate :: proc(reader: ^Reader, record: json.Object) -> Collection_Name {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L322)
 
 Validate the optional collection name and select its local rejection rule.
 
@@ -430,7 +588,7 @@ Validate the optional collection name and select its local rejection rule.
 sharing_collection_record :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L266)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L298)
 
 Stage a root collection and open its optional scope.
 
@@ -442,7 +600,7 @@ Stage a root collection and open its optional scope.
 sharing_collection_reject :: proc(reader: ^Reader, collection_index: int, failure: Collection_Failure) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1486)
 
 Retain a collection-local diagnostic while allowing other collections to stage.
 
@@ -454,7 +612,7 @@ Retain a collection-local diagnostic while allowing other collections to stage.
 sharing_collection_stage :: proc(reader: ^Reader, event: syntax.Event, id: string, name: Collection_Name) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L315)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L347)
 
 Retain the collection and record invalid names as collection-local diagnostics.
 
@@ -466,7 +624,7 @@ Retain the collection and record invalid names as collection-local diagnostics.
 sharing_document_id_add :: proc(reader: ^Reader, id: string) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1137)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1518)
 
 Retain a unique document ID in the staging allocator.
 
@@ -478,7 +636,7 @@ Retain a unique document ID in the staging allocator.
 sharing_entry_append :: proc(reader: ^Reader, event: syntax.Event, collection_index: int) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L378)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L407)
 
 Validate and retain an entry before exposing it through the staged collection.
 
@@ -490,7 +648,7 @@ Validate and retain an entry before exposing it through the staged collection.
 sharing_entry_commit :: proc(reader: ^Reader, event: syntax.Event, collection_index: int, values: Entry_Values) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L409)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L438)
 
 Retain the validated entry and update its owning collection.
 
@@ -502,7 +660,7 @@ Retain the validated entry and update its owning collection.
 sharing_entry_is_duplicate :: proc(reader: ^Reader, start, end: int, animation_id: uuid.Identifier) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L493)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L573)
 
 Detect duplicate animation IDs within the current collection range.
 
@@ -514,7 +672,7 @@ Detect duplicate animation IDs within the current collection range.
 sharing_entry_name :: proc(record: json.Object, maximum: int) -> (: string, : Sharing_Rule) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L476)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L556)
 
 Validate an optional entry name and return its local diagnostic rule.
 
@@ -526,7 +684,7 @@ Validate an optional entry name and return its local diagnostic rule.
 sharing_entry_record :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L353)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L383)
 
 Enforce collection-local entry ordering and document bounds.
 
@@ -538,9 +696,33 @@ Enforce collection-local entry ordering and document bounds.
 sharing_entry_validate :: proc(reader: ^Reader, event: syntax.Event) -> Entry_Values {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L449)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L479)
 
 Validate an entry's UUID, optional name, and required document ID.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-entry-validate-animation"></a>
+
+### `sharing_entry_validate_animation`
+
+```odin
+sharing_entry_validate_animation :: proc(reader: ^Reader, event: syntax.Event, animation_text: string) -> Entry_Values {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L529)
+
+Validate a built-in animation placement UUID.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-entry-validate-recording"></a>
+
+### `sharing_entry_validate_recording`
+
+```odin
+sharing_entry_validate_recording :: proc(reader: ^Reader, event: syntax.Event, recording_text: string) -> Entry_Values {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L496)
+
+Validate and copy a document-local recording placement reference.
 
 <a id="symbol-odin-odin-src-sharing-procedure-sharing-frame-push"></a>
 
@@ -550,7 +732,7 @@ Validate an entry's UUID, optional name, and required document ID.
 sharing_frame_push :: proc(reader: ^Reader, kind: Schema_Frame_Kind, collection_index, entry_index: int, id: string) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1039)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1420)
 
 Push a scope only after its document-local structural ID is retained.
 
@@ -562,7 +744,7 @@ Push a scope only after its document-local structural ID is retained.
 sharing_header_capabilities :: proc(reader: ^Reader, record: json.Object) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L910)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1288)
 
 Validate supported and duplicate required capabilities, preserving unknown names.
 
@@ -574,7 +756,7 @@ Validate supported and duplicate required capabilities, preserving unknown names
 sharing_header_minimum_schema :: proc(record: json.Object, schema: int) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L891)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1269)
 
 Validate an optional minimum compatible schema version.
 
@@ -586,7 +768,7 @@ Validate an optional minimum compatible schema version.
 sharing_header_timestamp :: proc(record: json.Object) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L940)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1321)
 
 Validate the optional creation timestamp without coercing other JSON types.
 
@@ -598,7 +780,7 @@ Validate the optional creation timestamp without coercing other JSON types.
 sharing_header_validate :: proc(reader: ^Reader, record: json.Object) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L870)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1248)
 
 Validate the schema version, required capabilities, and optional timestamp.
 
@@ -610,7 +792,7 @@ Validate the schema version, required capabilities, and optional timestamp.
 sharing_inside_skipped_scope :: proc(reader: ^Reader) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1210)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1591)
 
 Report whether the current scope suppresses all descendant content.
 
@@ -622,7 +804,7 @@ Report whether the current scope suppresses all descendant content.
 sharing_month_days :: proc(year, month: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1023)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1404)
 
 Return the number of calendar days in a validated month.
 
@@ -634,9 +816,21 @@ Return the number of calendar days in a validated month.
 sharing_name_valid :: proc(value: string, maximum: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1196)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1577)
 
 Enforce the byte limit, valid UTF-8, and NUL-free names.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-note-block-prepare"></a>
+
+### `sharing_note_block_prepare`
+
+```odin
+sharing_note_block_prepare :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L615)
+
+Deliver a note block or skip it according to the staged note state.
 
 <a id="symbol-odin-odin-src-sharing-procedure-sharing-note-capacity-validate"></a>
 
@@ -646,7 +840,7 @@ Enforce the byte limit, valid UTF-8, and NUL-free names.
 sharing_note_capacity_validate :: proc(reader: ^Reader, event: syntax.Event, entry_index: int) -> Note_Validation_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L595)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L973)
 
 Reject duplicate or oversized note blocks before consuming their payloads.
 
@@ -658,7 +852,7 @@ Reject duplicate or oversized note blocks before consuming their payloads.
 sharing_note_options :: proc(reader: ^Reader, event: syntax.Event) -> Note_Options {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L559)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L938)
 
 Validate the note MIME and optional placement flag.
 
@@ -670,7 +864,7 @@ Validate the note MIME and optional placement flag.
 sharing_note_prepare :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L915)
 
 Validate note metadata and reserve the current entry for one block.
 
@@ -682,7 +876,7 @@ Validate note metadata and reserve the current entry for one block.
 sharing_note_reject :: proc(reader: ^Reader, event: syntax.Event, reason: Collection_Reason, rule: Sharing_Rule) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L627)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1005)
 
 Mark note-local schema failures on the owning collection without aborting staging.
 
@@ -694,7 +888,7 @@ Mark note-local schema failures on the owning collection without aborting stagin
 sharing_omit_current_entry :: proc(reader: ^Reader, line: int) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L806)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1184)
 
 Omit the current entry when unsupported content is scoped to that entry.
 
@@ -706,7 +900,7 @@ Omit the current entry when unsupported content is scoped to that entry.
 sharing_reader_event :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L208)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L228)
 
 Dispatch syntax events to the schema state machine and finalize valid input.
 
@@ -718,7 +912,7 @@ Dispatch syntax events to the schema state machine and finalize valid input.
 sharing_reader_fail :: proc(reader: ^Reader, rule: Sharing_Rule, line: int, scope_id: string, detail := "") -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1226)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1607)
 
 Mark staged content non-importable and retain a bounded failure diagnostic.
 
@@ -730,7 +924,7 @@ Mark staged content non-importable and retain a bounded failure diagnostic.
 sharing_reader_next_event :: proc(reader: ^Reader, bytes: []u8, is_final: bool) -> Reader_Feed_Step {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L176)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L198)
 
 Pull a queued syntax event or feed bytes until the next event is available.
 
@@ -742,7 +936,7 @@ Pull a queued syntax event or feed bytes until the next event is available.
 sharing_record :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L253)
 
 Validate the schema header once, then route later records by their type.
 
@@ -754,7 +948,7 @@ Validate the schema header once, then route later records by their type.
 sharing_record_begin :: proc(record: json.Object) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1186)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1567)
 
 Return whether a record explicitly opens a scope.
 
@@ -766,7 +960,7 @@ Return whether a record explicitly opens a scope.
 sharing_record_integer :: proc(record: json.Object, key: string) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1175)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1556)
 
 Read a nonnegative integer member representable by the host int type.
 
@@ -778,7 +972,7 @@ Read a nonnegative integer member representable by the host int type.
 sharing_record_string :: proc(record: json.Object, key: string) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1165)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1546)
 
 Read a string member only when it is present and has the correct JSON type.
 
@@ -790,9 +984,141 @@ Read a string member only when it is present and has the correct JSON type.
 sharing_record_type :: proc(record: json.Object) -> (: string, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1541)
 
 Read the optional record type without coercing JSON values.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-action-block-prepare"></a>
+
+### `sharing_recording_action_block_prepare`
+
+```odin
+sharing_recording_action_block_prepare :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L630)
+
+Deliver an exact recording action block or skip an invalid definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-action-descriptor"></a>
+
+### `sharing_recording_action_descriptor`
+
+```odin
+sharing_recording_action_descriptor :: proc(reader: ^Reader, event: syntax.Event, record: json.Object, local_id: string) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L750)
+
+Validate the exact counted form for one recording action block.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-action-prepare"></a>
+
+### `sharing_recording_action_prepare`
+
+```odin
+sharing_recording_action_prepare :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L767)
+
+Validate one exact counted recording action block and select its staged definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-action-skip"></a>
+
+### `sharing_recording_action_skip`
+
+```odin
+sharing_recording_action_skip :: proc(reader: ^Reader, event: syntax.Event, local_id: string, rule: Sharing_Rule) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L795)
+
+Skip a block for an unknown or already-invalid recording definition.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-record"></a>
+
+### `sharing_recording_definition_record`
+
+```odin
+sharing_recording_definition_record :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L647)
+
+Stage a recording definition once and reserve a bounded action-pool slice.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-stage-invalid"></a>
+
+### `sharing_recording_definition_stage_invalid`
+
+```odin
+sharing_recording_definition_stage_invalid :: proc(reader: ^Reader, event: syntax.Event, local_id: string, values: Recording_Definition_Invalid_Values) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L683)
+
+Stage an invalid definition locally so only its referenced placements are blocked.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-definition-stage-valid"></a>
+
+### `sharing_recording_definition_stage_valid`
+
+```odin
+sharing_recording_definition_stage_valid :: proc(reader: ^Reader, event: syntax.Event, local_id: string, values: Recording_Definition_Valid_Values) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L716)
+
+Stage a valid definition and reserve its exact action-pool segment.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recording-index"></a>
+
+### `sharing_recording_index`
+
+```odin
+sharing_recording_index :: proc(document: ^Staged_Document, local_id: string) -> int {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L839)
+
+Resolve an exact document-local recording ID from staged definitions.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize"></a>
+
+### `sharing_recordings_finalize`
+
+```odin
+sharing_recordings_finalize :: proc(reader: ^Reader) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L853)
+
+Finalize action counts and cross-action references, then reject dependent collections.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize-collections"></a>
+
+### `sharing_recordings_finalize_collections`
+
+```odin
+sharing_recordings_finalize_collections :: proc(reader: ^Reader) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L882)
+
+Reject collections whose retained placements reference missing or invalid definitions.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-recordings-finalize-definitions"></a>
+
+### `sharing_recordings_finalize_definitions`
+
+```odin
+sharing_recordings_finalize_definitions :: proc(reader: ^Reader) {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L864)
+
+Validate counts and codec references once after every action block has arrived.
 
 <a id="symbol-odin-odin-src-sharing-procedure-sharing-reserved-members-validate"></a>
 
@@ -802,7 +1128,7 @@ Read the optional record type without coercing JSON values.
 sharing_reserved_members_validate :: proc(record: json.Object) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L847)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1225)
 
 Validate reserved forward-compatibility fields wherever a record uses them.
 
@@ -814,9 +1140,21 @@ Validate reserved forward-compatibility fields wherever a record uses them.
 sharing_rule_from_syntax :: proc(rule: syntax.Rule) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin#L219)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L307)
 
 Map syntax diagnostics to the public collections-reader rule vocabulary.
+
+<a id="symbol-odin-odin-src-sharing-procedure-sharing-schema-record-dispatch"></a>
+
+### `sharing_schema_record_dispatch`
+
+```odin
+sharing_schema_record_dispatch :: proc(reader: ^Reader, event: syntax.Event, kind: string) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L278)
+
+Dispatch one validated schema record to its flat type handler.
 
 <a id="symbol-odin-odin-src-sharing-procedure-sharing-scope-end"></a>
 
@@ -826,7 +1164,7 @@ Map syntax diagnostics to the public collections-reader rule vocabulary.
 sharing_scope_end :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1060)
 
 Close the matching schema scope and publish the collection's entry slice.
 
@@ -838,7 +1176,7 @@ Close the matching schema scope and publish the collection's entry slice.
 sharing_skip_open_scope :: proc(reader: ^Reader, event: syntax.Event) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L825)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1203)
 
 Consume descendants of an ignored scope without promoting their contents.
 
@@ -850,7 +1188,7 @@ Consume descendants of an ignored scope without promoting their contents.
 sharing_syntax_action_result :: proc(reader: ^Reader, diagnostic: syntax.Diagnostic, line: int) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1597)
 
 Convert a failed syntax block action into a schema-level diagnostic.
 
@@ -862,7 +1200,7 @@ Convert a failed syntax block action into a schema-level diagnostic.
 sharing_timestamp_digits_valid :: proc(value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L976)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1357)
 
 Validate numeric timestamp fields while skipping RFC 3339 separators.
 
@@ -874,7 +1212,7 @@ Validate numeric timestamp fields while skipping RFC 3339 separators.
 sharing_timestamp_suffix_valid :: proc(suffix: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L989)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1370)
 
 Validate fractional seconds and the trailing UTC offset.
 
@@ -886,7 +1224,7 @@ Validate fractional seconds and the trailing UTC offset.
 sharing_timestamp_valid :: proc(value: string) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L951)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1332)
 
 Validate the calendar date, clock, fractional seconds, and RFC 3339 zone.
 
@@ -898,7 +1236,7 @@ Validate the calendar date, clock, fractional seconds, and RFC 3339 zone.
 sharing_two_digits :: proc(value: string) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L1018)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1399)
 
 Convert a validated pair of decimal digits into its integer value.
 
@@ -910,7 +1248,7 @@ Convert a validated pair of decimal digits into its integer value.
 sharing_unknown_content :: proc(reader: ^Reader, record: json.Object, kind: string, line: int, block: bool) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L729)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1107)
 
 Apply failure-scope policy to unsupported records and literal blocks.
 
@@ -922,7 +1260,7 @@ Apply failure-scope policy to unsupported records and literal blocks.
 sharing_unknown_failure_scope :: proc(reader: ^Reader, record: json.Object, kind: string, line: int, block: bool) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L749)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1127)
 
 Apply failure-scope policy after optional-content handling.
 
@@ -934,7 +1272,7 @@ Apply failure-scope policy after optional-content handling.
 sharing_unknown_record :: proc(reader: ^Reader, event: syntax.Event, kind: string) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L699)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1077)
 
 Apply optional-content policy to an unknown record and its scope.
 
@@ -946,7 +1284,7 @@ Apply optional-content policy to an unknown record and its scope.
 sharing_unknown_scope_open :: proc(reader: ^Reader, record: json.Object, line: int, block: bool) -> Unknown_Scope_Result {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L781)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L1159)
 
 Push a skipped scope when unsupported content is explicitly scoped.
 
@@ -958,9 +1296,33 @@ Push a skipped scope when unsupported content is explicitly scoped.
 staged_diagnostic_add :: proc(document: ^Staged_Document, line: int, rule: Sharing_Rule, scope_id := "", detail := "") {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin#L195)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L283)
 
 Retain a diagnostic in fixed storage and count any overflow.
+
+<a id="symbol-odin-odin-src-sharing-procedure-staged-document-allocate-fixed"></a>
+
+### `staged_document_allocate_fixed`
+
+```odin
+staged_document_allocate_fixed :: proc(document: ^Staged_Document, allocator: mem.Allocator) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L232)
+
+Allocate all fixed staging arrays with the caller's owning allocator.
+
+<a id="symbol-odin-odin-src-sharing-procedure-staged-document-allocate-recordings"></a>
+
+### `staged_document_allocate_recordings`
+
+```odin
+staged_document_allocate_recordings :: proc(document: ^Staged_Document, allocator: mem.Allocator) -> Sharing_Rule {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L260)
+
+Allocate bounded recording definitions and their decoded action pool.
 
 <a id="symbol-odin-odin-src-sharing-procedure-staged-document-init"></a>
 
@@ -970,9 +1332,21 @@ Retain a diagnostic in fixed storage and count any overflow.
 staged_document_init :: proc(document: ^Staged_Document, allocator: mem.Allocator, limits := DEFAULT_SHARING_LIMITS) -> Sharing_Rule {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin#L156)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L199)
 
 Initialize bounded staging arrays from the caller's lifetime-owned allocator.
+
+<a id="symbol-odin-odin-src-sharing-procedure-staged-document-limits-valid"></a>
+
+### `staged_document_limits_valid`
+
+```odin
+staged_document_limits_valid :: proc(document: ^Staged_Document, limits: Sharing_Limits) -> bool {...}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L217)
+
+Reject limits that cannot be represented by the bounded staging model.
 
 ## Structs
 
@@ -984,7 +1358,7 @@ Initialize bounded staging arrays from the caller's lifetime-owned allocator.
 Collection_Failure :: struct {reason: Collection_Reason, rule: Sharing_Rule, line: int, scope_id: string, detail: string}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L81)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L101)
 
 Retain a collection-local diagnostic while allowing other collections to stage.
 
@@ -993,10 +1367,10 @@ Retain a collection-local diagnostic while allowing other collections to stage.
 ### `Export_Row`
 
 ```odin
-Export_Row :: struct {kind: Export_Row_Kind, animation_id: uuid.Identifier, depth: int, name: [SHARING_MAX_NAME_BYTES]u8, name_length: int, note: [SHARING_MAX_NOTE_BYTES]u8, note_length: int, has_note: bool, notes_on_top: bool, entry_count: int}
+Export_Row :: struct {kind: Export_Row_Kind, animation_id: uuid.Identifier, depth: int, name: [SHARING_MAX_NAME_BYTES]u8, name_length: int, note: [SHARING_MAX_NOTE_BYTES]u8, note_length: int, has_note: bool, notes_on_top: bool, entry_count: int, recording_id: uuid.Identifier, recording_title: [SHARING_MAX_NAME_BYTES]u8, recording_title_length: int, recording_action_count: int, recording_action_format_version: u16, recording_action: [recording.RECORDING_ACTION_ENCODED_BYTES]u8, recording_action_present: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L13)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L17)
 
 Export_Row is one streamed collection or animation entry.
 
@@ -1005,10 +1379,10 @@ Export_Row is one streamed collection or animation entry.
 ### `Export_Writer`
 
 ```odin
-Export_Writer :: struct {syntax_writer: syntax.Writer, limits: Sharing_Limits, scopes: [SHARING_MAX_SCOPE_DEPTH]Export_Scope, scope_count: int, collection_count: int, collection_entries_expected: int, collection_entries_written: int, entry_count: int, document_entry_count: int, finished: bool, error: Export_Writer_Error}
+Export_Writer :: struct {syntax_writer: syntax.Writer, limits: Sharing_Limits, scopes: [SHARING_MAX_SCOPE_DEPTH]Export_Scope, scope_count: int, collection_count: int, collection_entries_expected: int, collection_entries_written: int, entry_count: int, document_entry_count: int, finished: bool, error: Export_Writer_Error, recording_ids: [16_384]uuid.Identifier, recording_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/writer.odin#L42)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/writer.odin#L53)
 
 Export_Writer owns only fixed scope state and borrows its output sink.
 
@@ -1017,10 +1391,10 @@ Export_Writer owns only fixed scope state and borrows its output sink.
 ### `Reader`
 
 ```odin
-Reader :: struct {syntax_reader: syntax.Reader, workspace: Staging_Workspace, document: ^Staged_Document, limits: Sharing_Limits, frames: [SHARING_MAX_SCOPE_DEPTH]Schema_Frame, frame_count: int, header_seen: bool, block_note_pending: bool, block_note_entry: int, block_note_mime: Note_Mime, block_notes_on_top: bool, header_detail: [64]u8, header_detail_length: int, failed: bool, finished: bool, failure: Sharing_Rule}
+Reader :: struct {syntax_reader: syntax.Reader, workspace: Staging_Workspace, document: ^Staged_Document, limits: Sharing_Limits, frames: [SHARING_MAX_SCOPE_DEPTH]Schema_Frame, frame_count: int, header_seen: bool, recordings_declared: bool, block_note_pending: bool, block_note_entry: int, block_note_mime: Note_Mime, block_notes_on_top: bool, block_recording_pending: bool, block_recording_index: int, header_detail: [64]u8, header_detail_length: int, failed: bool, finished: bool, failure: Sharing_Rule}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/schema.odin#L24)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/schema.odin#L25)
 
 Reader validates schema 1 while the syntax layer incrementally emits records.
 
@@ -1029,12 +1403,24 @@ Reader validates schema 1 while the syntax layer incrementally emits records.
 ### `Staged_Document`
 
 ```odin
-Staged_Document :: struct {allocator: mem.Allocator, limits: Sharing_Limits, collections: []Staged_Collection, collection_count: int, entries_storage: []Staged_Entry, entry_total: int, seen_ids: []string, seen_id_count: int, diagnostics: [STAGED_DIAGNOSTIC_CAPACITY]Staged_Diagnostic, diagnostic_count: int, diagnostic_overflow: int, skipped_optional: int, valid: bool, initialized: bool}
+Staged_Document :: struct {allocator: mem.Allocator, limits: Sharing_Limits, collections: []Staged_Collection, collection_count: int, entries_storage: []Staged_Entry, entry_total: int, recordings: []Staged_Recording, recording_count: int, recording_actions: []recording.Recording_Action, recording_action_total: int, seen_ids: []string, seen_id_count: int, diagnostics: [STAGED_DIAGNOSTIC_CAPACITY]Staged_Diagnostic, diagnostic_count: int, diagnostic_overflow: int, skipped_optional: int, valid: bool, initialized: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin#L131)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L170)
 
 Staged_Document retains only values copied into its owner's allocator.
+
+<a id="symbol-odin-odin-src-sharing-struct-Staged-Recording"></a>
+
+### `Staged_Recording`
+
+```odin
+Staged_Recording :: struct {local_id: string, title: string, format_version: u16, action_count: int, actions: []recording.Recording_Action, staged_action_count: int, valid: bool, line: int}
+```
+
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L140)
+
+Staged_Recording retains one document-local definition and its decoded action pool slice.
 
 <a id="symbol-odin-odin-src-sharing-struct-Staging-Workspace"></a>
 
@@ -1044,6 +1430,6 @@ Staged_Document retains only values copied into its owner's allocator.
 Staging_Workspace :: struct {line_buffer: []u8, json_scratch: []u8, block_buffer: []u8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/sharing/model.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/sharing/model.odin#L192)
 
 Staging_Workspace borrows fixed input, JSON, and one-block destination buffers.

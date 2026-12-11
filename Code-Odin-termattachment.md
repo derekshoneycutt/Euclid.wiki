@@ -2,14 +2,14 @@
 
 # Odin Package `termattachment`
 
-Source: [`src/terminal/attachment`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment)
+Source: [`src/terminal/attachment`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment)
 
 ## Source Files
 
-- [`src/terminal/attachment/animation.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin)
-- [`src/terminal/attachment/attachment.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin)
-- [`src/terminal/attachment/kitty_animation.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin)
-- [`src/terminal/attachment/store.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin)
+- [`src/terminal/attachment/animation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin)
+- [`src/terminal/attachment/attachment.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin)
+- [`src/terminal/attachment/kitty_animation.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin)
+- [`src/terminal/attachment/store.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin)
 
 ## Constants
 
@@ -21,7 +21,7 @@ Source: [`src/terminal/attachment`](https://github.com/derekshoneycutt/Euclid/bl
 Placement_Relocate_Handler :: #type proc(user_data: rawptr, geometry: Placement_Geometry) -> (: Placement_Geometry, : bool)
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L358)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L358)
 
 Callback that maps one captured placement geometry into replacement topology.
 
@@ -33,7 +33,7 @@ Callback that maps one captured placement geometry into replacement topology.
 Raster_Draw_Handler :: #type proc(user_data: rawptr, request: Raster_Draw_Request) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L348)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L348)
 
 Draw one measured raster placement without mutating terminal state.
 
@@ -57,7 +57,7 @@ Notes:
 Residency_Evict_Handler :: #type proc(user_data: rawptr, attachment_id: Attachment_Id) -> bool
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L138)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L138)
 
 Destroy one display-owned native resource before releasing its residency entry.
 
@@ -82,7 +82,7 @@ Side effects:
 Admission_Outcome :: enum u8 {Admitted, Invalid, Capacity_Exceeded, Byte_Limit_Exceeded, Pixel_Limit_Exceeded, Allocation_Failed, No_Evictable_Entry}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L211)
 
 Result of admitting an object into one bounded store.
 
@@ -94,7 +94,7 @@ Result of admitting an object into one bounded store.
 Animation_Mutation_Outcome :: enum u8 {Found, Stale, Invalid, Not_Found, Capacity_Exceeded, Allocation_Failed}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L201)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L201)
 
 Result of mutating a prepared attachment generation.
 
@@ -106,7 +106,7 @@ Result of mutating a prepared attachment generation.
 Cursor_Policy :: enum u8 {Protocol_Default, Preserve, Advance}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L65)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L65)
 
 Policy for terminal cursor movement after creating a placement.
 
@@ -118,7 +118,7 @@ Policy for terminal cursor movement after creating a placement.
 Handle_Outcome :: enum u8 {Found, Stale}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L222)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L222)
 
 Result of resolving or mutating a generational handle.
 
@@ -130,7 +130,7 @@ Result of resolving or mutating a generational handle.
 Lifecycle_Policy :: enum u8 {Addressable, Cursor_Anchored}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L72)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L72)
 
 Policy controlling replacement, deletion, and terminal-row retention.
 
@@ -142,7 +142,7 @@ Policy controlling replacement, deletion, and terminal-row retention.
 Payload_Kind :: enum u8 {Raster}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L38)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L38)
 
 Semantic payload representation independent of its transport protocol.
 
@@ -154,7 +154,7 @@ Semantic payload representation independent of its transport protocol.
 Protocol_Origin :: enum u8 {Kitty, Sixel, Iterm2}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L43)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L43)
 
 Source protocol or internal producer that created an attachment.
 
@@ -166,7 +166,7 @@ Source protocol or internal producer that created an attachment.
 Raster_Format :: enum u8 {Rgb8, Rgba8, Indexed8}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L78)
 
 CPU payload format resolved without exposing a native rendering resource.
 
@@ -178,7 +178,7 @@ CPU payload format resolved without exposing a native rendering resource.
 Screen_Identity :: enum u8 {Primary, Alternate}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L50)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L50)
 
 Primitive screen identity that avoids a dependency on the terminal grid package.
 
@@ -190,7 +190,7 @@ Primitive screen identity that avoids a dependency on the terminal grid package.
 Sizing_Mode :: enum u8 {Intrinsic_Centered, Fit, Fill, Explicit_Pixels, Explicit_Cells}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L56)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L56)
 
 Policy for mapping intrinsic content into an allocated rectangle.
 
@@ -204,7 +204,7 @@ Policy for mapping intrinsic content into an allocated rectangle.
 animation_allocate :: proc(store: ^Store, reservation: Animation_Reservation) -> Animation_Allocation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L104)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L104)
 
 Allocate exact animation buffers transactionally from recyclable store memory.
 
@@ -219,7 +219,7 @@ Returns:
 animation_duration_from_units :: proc(value, units_per_second: u64, limits: Limits) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L22)
 
 Convert one source-format duration to normalized bounded nanoseconds.
 
@@ -240,7 +240,7 @@ Returns:
 animation_frames_valid :: proc(entry: ^Attachment_Entry, limits: Limits) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L191)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L191)
 
 Validate one complete full-canvas frame table and calculate its cycle duration.
 
@@ -252,7 +252,7 @@ Validate one complete full-canvas frame table and calculate its cycle duration.
 animation_preparation_buffer :: proc(store: ^Store, id: Attachment_Id) -> (: Animation_Preparation, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L177)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L177)
 
 Borrow exact mutable animation destinations while one pending generation is pinned.
 
@@ -264,7 +264,7 @@ Borrow exact mutable animation destinations while one pending generation is pinn
 animation_preparation_publish :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L211)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L211)
 
 Publish one joined animation only after validating every frame and duration atomically.
 
@@ -276,7 +276,7 @@ Publish one joined animation only after validating every frame and duration atom
 animation_reject :: proc(store: ^Store, outcome: Admission_Outcome) -> (: Attachment_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L125)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L125)
 
 Record one rejected animation reservation and return its original outcome.
 
@@ -288,7 +288,7 @@ Record one rejected animation reservation and return its original outcome.
 animation_reservation_valid :: proc(store: ^Store, reservation: Animation_Reservation) -> (: int, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L64)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L64)
 
 Validate one animation reservation and return its exact retained CPU charge.
 
@@ -300,7 +300,7 @@ Validate one animation reservation and return its exact retained CPU charge.
 animation_reserve :: proc(store: ^Store, reservation: Animation_Reservation) -> (: Attachment_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L141)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L141)
 
 Reserve exact recyclable pixels and descriptors for one pending animation generation.
 
@@ -318,7 +318,7 @@ Side effects:
 animation_retained_byte_count :: proc(reservation: Animation_Reservation) -> (: int, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L40)
 
 Validate one animation reservation and return its exact retained CPU charge.
 
@@ -330,7 +330,7 @@ Validate one animation reservation and return its exact retained CPU charge.
 animation_view :: proc(store: ^Store, id: Attachment_Id) -> (: Animation_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L232)
 
 Borrow one immutable normalized animation and mark its attachment recently used.
 
@@ -342,7 +342,7 @@ Borrow one immutable normalized animation and mark its attachment recently used.
 attachment_admission_valid :: proc(store: ^Store, metadata: Attachment_Metadata, payload_byte_count, payload_stride: int, payload_format: Raster_Format) -> Admission_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L401)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L401)
 
 Validate attachment dimensions and raster storage before allocation.
 
@@ -368,7 +368,7 @@ Notes:
 attachment_admit :: proc(store: ^Store, admission: Attachment_Admission) -> (: Attachment_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L600)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L600)
 
 Validate and copy one immutable raster into a reusable attachment slot.
 
@@ -396,7 +396,7 @@ Notes:
 attachment_entry :: proc(store: ^Store, id: Attachment_Id) -> (: ^Attachment_Entry, : Handle_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L316)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L316)
 
 Resolve one attachment capability against its reusable slot generation.
 
@@ -422,7 +422,7 @@ Notes:
 attachment_entry_commit :: proc(store: ^Store, slot: int, candidate: Attachment_Entry) -> Attachment_Id {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L562)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L562)
 
 Commit one fully allocated attachment entry into its acquired reusable slot.
 
@@ -434,7 +434,7 @@ Commit one fully allocated attachment entry into its acquired reusable slot.
 attachment_entry_remove :: proc(store: ^Store, slot: int, evicted: bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L477)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L477)
 
 Release one known-active attachment slot while preserving its generation.
 
@@ -459,7 +459,7 @@ Notes:
 attachment_evict_one :: proc(store: ^Store) -> (: Attachment_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L508)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L508)
 
 Evict one oldest attachment not retained by any ownership mechanism.
 
@@ -481,7 +481,7 @@ Side effects:
 attachment_eviction_candidate :: proc(store: ^Store) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L442)
 
 Find the oldest attachment whose CPU payload may be evicted.
 
@@ -500,7 +500,7 @@ Returns:
 attachment_metrics :: proc(store: ^Store, id: Attachment_Id) -> (: Intrinsic_Metrics, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L829)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L829)
 
 Borrow immutable intrinsic metrics for one live attachment generation.
 
@@ -515,7 +515,7 @@ Returns:
 attachment_payload :: proc(store: ^Store, id: Attachment_Id) -> (: Payload_View, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L808)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L808)
 
 Borrow one immutable payload and mark its attachment recently used.
 
@@ -541,7 +541,7 @@ Notes:
 attachment_pin :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L876)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L876)
 
 Add one attachment pin for checkpoint or asynchronous preparation ownership.
 
@@ -566,7 +566,7 @@ Notes:
 attachment_preparation_buffer :: proc(store: ^Store, id: Attachment_Id) -> (: []u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L705)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L705)
 
 Borrow the exclusive mutable output buffer of one pending preparation generation.
 
@@ -590,7 +590,7 @@ Notes:
 attachment_preparation_publish :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L727)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L727)
 
 Publish one joined preparation result as the generation's immutable payload.
 
@@ -613,7 +613,7 @@ Side effects:
 attachment_preparation_release :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L748)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L748)
 
 Release one joined or unsubmitted preparation without publishing its bytes.
 
@@ -632,7 +632,7 @@ Returns:
 attachment_prepared_id_at :: proc(store: ^Store, slot: int) -> (: Attachment_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L778)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L778)
 
 Return the prepared live attachment generation occupying one bounded table slot.
 
@@ -651,7 +651,7 @@ Notes:
 attachment_removal_requested :: proc(store: ^Store, id: Attachment_Id) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L765)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L765)
 
 Report whether one live generation awaits owner-side native-resource teardown.
 
@@ -666,7 +666,7 @@ Returns:
 attachment_remove :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L923)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L923)
 
 Remove one attachment after every retaining owner has released it.
 
@@ -689,7 +689,7 @@ Side effects:
 attachment_reserve :: proc(store: ^Store, reservation: Attachment_Reservation) -> (: Attachment_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L653)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L653)
 
 Reserve one immutable attachment generation and exact worker output buffer.
 
@@ -714,7 +714,7 @@ Side effects:
 attachment_set_protocol_retained :: proc(store: ^Store, id: Attachment_Id, retained: bool) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L851)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L851)
 
 Change whether protocol identity retains an attachment without placements.
 
@@ -738,7 +738,7 @@ Side effects:
 attachment_slot_acquire :: proc(store: ^Store, payload_byte_count: int) -> (: int, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L536)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L536)
 
 Make CPU-budget room and return an inactive attachment slot.
 
@@ -761,7 +761,7 @@ Side effects:
 attachment_unpin :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L898)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L898)
 
 Release one attachment pin without permitting counter underflow.
 
@@ -784,7 +784,7 @@ Side effects:
 kitty_animation_allocate :: proc(store: ^Store, entry: ^Attachment_Entry, frame_count, canvas_byte_count: int) -> Kitty_Animation_Allocation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L49)
 
 Reserve CPU quota and allocate exact replacement pixels and descriptors.
 
@@ -796,7 +796,7 @@ Reserve CPU quota and allocate exact replacement pixels and descriptors.
 kitty_animation_apply_composition :: proc(source_pixels, destination_pixels: []u8, canvas_width, canvas_byte_count: int, composition: Kitty_Frame_Composition) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L387)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L387)
 
 Apply one frame-to-frame rectangle operation to replacement storage.
 
@@ -808,7 +808,7 @@ Apply one frame-to-frame rectangle operation to replacement storage.
 kitty_animation_apply_patch :: proc(canvas: []u8, canvas_width: int, mutation: Kitty_Frame_Mutation) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L182)
 
 Composite one raw RGB/RGBA patch into a complete destination canvas.
 
@@ -820,7 +820,7 @@ Composite one raw RGB/RGBA patch into a complete destination canvas.
 kitty_animation_blend_pixel :: proc(destination: []u8, source: []u8) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L160)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L160)
 
 Blend one straight-alpha source pixel over one straight-alpha destination.
 
@@ -832,7 +832,7 @@ Blend one straight-alpha source pixel over one straight-alpha destination.
 kitty_animation_build_replacement :: proc(store: ^Store, entry: ^Attachment_Entry, mutation: Kitty_Frame_Mutation, plan: Kitty_Frame_Plan) -> (: Kitty_Animation_Allocation, : Animation_Mutation_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L305)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L305)
 
 Build one complete replacement candidate without changing store accounting.
 
@@ -844,7 +844,7 @@ Build one complete replacement candidate without changing store accounting.
 kitty_animation_canvas_byte_count :: proc(entry: ^Attachment_Entry) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L33)
 
 Return the exact full-canvas byte count for one live raster entry.
 
@@ -856,7 +856,7 @@ Return the exact full-canvas byte count for one live raster entry.
 kitty_animation_commit :: proc(store: ^Store, entry: ^Attachment_Entry, allocation: Kitty_Animation_Allocation, cycle_duration_ns: u64) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L338)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L338)
 
 Atomically install replacement animation storage without changing generation.
 
@@ -868,7 +868,7 @@ Atomically install replacement animation storage without changing generation.
 kitty_animation_compose :: proc(store: ^Store, id: Attachment_Id, composition: Kitty_Frame_Composition) -> Animation_Mutation_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L442)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L442)
 
 Atomically compose one checked source-frame rectangle into a destination frame.
 
@@ -880,7 +880,7 @@ Atomically compose one checked source-frame rectangle into a destination frame.
 kitty_animation_composition_valid :: proc(composition: Kitty_Frame_Composition, width, height: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L430)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L430)
 
 Atomically compose one checked source-frame rectangle into a destination frame.
 
@@ -892,7 +892,7 @@ Atomically compose one checked source-frame rectangle into a destination frame.
 kitty_animation_control :: proc(store: ^Store, id: Attachment_Id, control: Kitty_Animation_Control) -> Animation_Mutation_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L571)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L571)
 
 Mutate one frame gap and loop policy without changing canvas storage.
 
@@ -904,7 +904,7 @@ Mutate one frame gap and loop policy without changing canvas storage.
 kitty_animation_copy_composition_base :: proc(store: ^Store, entry: ^Attachment_Entry, allocation: ^Kitty_Animation_Allocation, frame_count, canvas_byte_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L416)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L416)
 
 Atomically compose one checked source-frame rectangle into a destination frame.
 
@@ -916,7 +916,7 @@ Atomically compose one checked source-frame rectangle into a destination frame.
 kitty_animation_copy_existing :: proc(allocation: ^Kitty_Animation_Allocation, entry: ^Attachment_Entry, old_frame_count, canvas_byte_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L118)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L118)
 
 Copy all existing canvases and descriptors into replacement storage.
 
@@ -928,7 +928,7 @@ Copy all existing canvases and descriptors into replacement storage.
 kitty_animation_copy_retained_frames :: proc(entry: ^Attachment_Entry, allocation: ^Kitty_Animation_Allocation, compaction: Kitty_Frame_Compaction) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L480)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L480)
 
 Copy retained root/selected frames into replacement storage and total duration.
 
@@ -940,7 +940,7 @@ Copy retained root/selected frames into replacement storage and total duration.
 kitty_animation_copy_root :: proc(destination: []u8, entry: ^Attachment_Entry) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L89)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L89)
 
 Copy one static RGB/RGBA root into a full-canvas RGBA destination.
 
@@ -952,7 +952,7 @@ Copy one static RGB/RGBA root into a full-canvas RGBA destination.
 kitty_animation_cycle_duration :: proc(store: ^Store, frames: []Animation_Frame) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L239)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L239)
 
 Sum one candidate timeline without overflow or total-duration policy violation.
 
@@ -964,7 +964,7 @@ Sum one candidate timeline without overflow or total-duration policy violation.
 kitty_animation_delete_frames :: proc(store: ^Store, id: Attachment_Id, frame_number: int, all: bool) -> Animation_Mutation_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L506)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L506)
 
 Atomically remove one non-root frame or every non-root animation frame.
 
@@ -976,7 +976,7 @@ Atomically remove one non-root frame or every non-root animation frame.
 kitty_animation_duration :: proc(mutation: Kitty_Frame_Mutation) -> (: u64, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L213)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L213)
 
 Convert a Kitty frame gap to a retained duration, preserving gapless negatives.
 
@@ -988,7 +988,7 @@ Convert a Kitty frame gap to a retained duration, preserving gapless negatives.
 kitty_animation_duration_valid :: proc(store: ^Store, duration_ns: u64) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L232)
 
 Validate one normalized frame duration against store policy.
 
@@ -1000,7 +1000,7 @@ Validate one normalized frame duration against store policy.
 kitty_animation_fill :: proc(canvas: []u8, rgba: u32) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L145)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L145)
 
 Fill one canvas with a packed `0xRRGGBBAA` Kitty background color.
 
@@ -1012,7 +1012,7 @@ Fill one canvas with a packed `0xRRGGBBAA` Kitty background color.
 kitty_animation_frame_index :: proc(frame_number, frame_count: int) -> (: int, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L44)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L44)
 
 Validate a one-based frame number against one candidate timeline.
 
@@ -1024,7 +1024,7 @@ Validate a one-based frame number against one candidate timeline.
 kitty_animation_frame_plan :: proc(store: ^Store, entry: ^Attachment_Entry, mutation: Kitty_Frame_Mutation) -> Kitty_Frame_Plan {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L253)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L253)
 
 Resolve frame indexes and checked canvas geometry before allocating replacement data.
 
@@ -1036,7 +1036,7 @@ Resolve frame indexes and checked canvas geometry before allocating replacement 
 kitty_animation_initialize_target :: proc(allocation: ^Kitty_Animation_Allocation, mutation: Kitty_Frame_Mutation, plan: Kitty_Frame_Plan) -> []u8 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L288)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L288)
 
 Build one complete replacement candidate without changing store accounting.
 
@@ -1048,7 +1048,7 @@ Build one complete replacement candidate without changing store accounting.
 kitty_animation_mutate_frame :: proc(store: ^Store, id: Attachment_Id, mutation: Kitty_Frame_Mutation) -> Animation_Mutation_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L360)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L360)
 
 Create or edit one Kitty frame through a complete transactional storage swap.
 
@@ -1060,7 +1060,7 @@ Create or edit one Kitty frame through a complete transactional storage swap.
 kitty_animation_release :: proc(store: ^Store, allocation: Kitty_Animation_Allocation) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L225)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L225)
 
 Release one uncommitted replacement allocation.
 
@@ -1072,7 +1072,7 @@ Release one uncommitted replacement allocation.
 kitty_animation_update_frame_gap :: proc(store: ^Store, entry: ^Attachment_Entry, control: Kitty_Animation_Control) -> Animation_Mutation_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L546)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L546)
 
 Validate and update one frame's duration while preserving cycle bounds.
 
@@ -1084,7 +1084,7 @@ Validate and update one frame's duration while preserving cycle bounds.
 limits_default :: proc() -> Limits {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L371)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L371)
 
 Return the initial bounded resource policy for terminal graphics.
 
@@ -1104,7 +1104,7 @@ Notes:
 limits_valid :: proc(limits: Limits) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L149)
 
 Report whether all configured occupancy and resource limits are usable.
 
@@ -1123,7 +1123,7 @@ Returns:
 placement_admit :: proc(store: ^Store, metadata: Placement_Metadata) -> (: Placement_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L969)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L969)
 
 Admit one placement and retain its referenced attachment generation.
 
@@ -1148,7 +1148,7 @@ Side effects:
 placement_available_slot :: proc(store: ^Store) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L946)
 
 Return the first inactive placement slot, or negative one when the table is full.
 
@@ -1160,7 +1160,7 @@ Return the first inactive placement slot, or negative one when the table is full
 placement_checkpoint_capture :: proc(checkpoint: ^Placement_Checkpoint, store: ^Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1454)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1454)
 
 Capture the complete placement table and pin every referenced payload.
 
@@ -1183,7 +1183,7 @@ Side effects:
 placement_checkpoint_clear :: proc(checkpoint: ^Placement_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1373)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1373)
 
 Release every attachment pin owned by one placement checkpoint.
 
@@ -1201,7 +1201,7 @@ Side effects:
 placement_checkpoint_collect :: proc(checkpoint: ^Placement_Checkpoint, screen: Screen_Identity, output: []Placement_Metadata) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1077)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1077)
 
 Copy captured placements for one screen into caller-owned frame storage.
 
@@ -1217,7 +1217,7 @@ Returns:
 placement_checkpoint_copy :: proc(destination, source: ^Placement_Checkpoint) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1483)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1483)
 
 Copy one valid placement capture into another checkpoint bound to the same store.
 
@@ -1232,7 +1232,7 @@ Returns:
 placement_checkpoint_destroy :: proc(checkpoint: ^Placement_Checkpoint) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1432)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1432)
 
 Release checkpoint pins and fixed mirror storage.
 
@@ -1250,7 +1250,7 @@ Side effects:
 placement_checkpoint_init :: proc(checkpoint: ^Placement_Checkpoint, store: ^Store, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1398)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1398)
 
 Allocate reusable mirrors for one store's complete placement table.
 
@@ -1273,7 +1273,7 @@ Side effects:
 placement_checkpoint_relocate :: proc(checkpoint: ^Placement_Checkpoint, screen: Screen_Identity, user_data: rawptr, relocate: Placement_Relocate_Handler) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1507)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1507)
 
 Relocate or deactivate captured placements for one screen without touching live state.
 
@@ -1285,7 +1285,7 @@ Relocate or deactivate captured placements for one screen without touching live 
 placement_checkpoint_restore :: proc(checkpoint: ^Placement_Checkpoint, store: ^Store) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1549)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1549)
 
 Restore captured placement generations and their attachment references.
 
@@ -1308,7 +1308,7 @@ Side effects:
 placement_entry :: proc(store: ^Store, id: Placement_Id) -> (: ^Placement_Entry, : Handle_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L343)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L343)
 
 Resolve one placement capability against its reusable slot generation.
 
@@ -1330,7 +1330,7 @@ Side effects:
 placement_metadata :: proc(store: ^Store, id: Placement_Id) -> (: Placement_Metadata, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1019)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1019)
 
 Borrow immutable placement metadata for one live generation.
 
@@ -1352,7 +1352,7 @@ Side effects:
 placement_remove :: proc(store: ^Store, id: Placement_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1123)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1123)
 
 Remove one placement and release its attachment reference.
 
@@ -1377,7 +1377,7 @@ Side effects:
 placements_collect :: proc(store: ^Store, screen: Screen_Identity, output: []Placement_Metadata) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1040)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1040)
 
 Copy live placements for one screen into caller-owned frame storage.
 
@@ -1400,7 +1400,7 @@ Notes:
 placements_remove_attachment :: proc(store: ^Store, attachment_id: Attachment_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1149)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1149)
 
 Remove every placement referencing one exact attachment generation.
 
@@ -1418,7 +1418,7 @@ Side effects:
 placements_remove_column :: proc(store: ^Store, screen: Screen_Identity, column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1321)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1321)
 
 Remove placements beginning at one terminal column on one screen.
 
@@ -1430,7 +1430,7 @@ Remove placements beginning at one terminal column on one screen.
 placements_remove_position :: proc(store: ^Store, screen: Screen_Identity, logical_row: i64, column: int) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1236)
 
 Remove placements anchored at one exact screen, logical row, and column.
 
@@ -1442,7 +1442,7 @@ Remove placements anchored at one exact screen, logical row, and column.
 placements_remove_resident_position_origin_except :: proc(store: ^Store, target: Placement_Geometry, origin: Protocol_Origin, retained_attachment_id: Attachment_Id) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1261)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1261)
 
 Remove resident placements of one protocol origin superseded at an exact position.
 
@@ -1454,7 +1454,7 @@ Remove resident placements of one protocol origin superseded at an exact positio
 placements_remove_row :: proc(store: ^Store, screen: Screen_Identity, logical_row: i64) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1182)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1182)
 
 Remove every placement anchored to one logical row on one screen.
 
@@ -1477,7 +1477,7 @@ Side effects:
 placements_remove_row_range :: proc(store: ^Store, screen: Screen_Identity, first_row, last_row: i64) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1296)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1296)
 
 Remove placements anchored within one inclusive logical-row interval.
 
@@ -1489,7 +1489,7 @@ Remove placements anchored within one inclusive logical-row interval.
 placements_remove_screen :: proc(store: ^Store, screen: Screen_Identity) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1215)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1215)
 
 Remove every placement owned by one terminal screen.
 
@@ -1511,7 +1511,7 @@ Side effects:
 placements_remove_z_index :: proc(store: ^Store, screen: Screen_Identity, z_index: i32) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1344)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1344)
 
 Remove placements with one exact z-index on one screen.
 
@@ -1523,7 +1523,7 @@ Remove placements with one exact z-index on one screen.
 residency_admit :: proc(store: ^Store, id: Attachment_Id, byte_count: int, evict_handler: Residency_Evict_Handler = nil, user_data: rawptr = nil) -> Residency_Admission {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1871)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1871)
 
 Reserve bounded GPU bytes for one live attachment generation.
 
@@ -1554,7 +1554,7 @@ Notes:
 residency_commit :: proc(store: ^Store, attachment: ^Attachment_Entry, id: Attachment_Id, byte_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1833)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1833)
 
 Commit a new exact-generation residency entry and its aggregate accounting.
 
@@ -1566,7 +1566,7 @@ Commit a new exact-generation residency entry and its aggregate accounting.
 residency_entry :: proc(store: ^Store, id: Attachment_Id) -> ^Residency_Entry {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1728)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1728)
 
 Resolve GPU accounting for one exact attachment generation.
 
@@ -1589,7 +1589,7 @@ Notes:
 residency_eviction_candidate :: proc(store: ^Store) -> (: Attachment_Id, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1751)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1751)
 
 Find the oldest resident attachment not protected by a placement or pin.
 
@@ -1612,7 +1612,7 @@ Side effects:
 residency_make_room :: proc(store: ^Store, byte_count: int, evict_handler: Residency_Evict_Handler, user_data: rawptr) -> (: int, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1796)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1796)
 
 Destroy eligible native resources until one GPU admission fits its budget.
 
@@ -1642,7 +1642,7 @@ Notes:
 residency_remove :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1932)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1932)
 
 Release GPU accounting after the display owner destroys a native resource.
 
@@ -1668,7 +1668,7 @@ Notes:
 residency_touch :: proc(store: ^Store, id: Attachment_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1946)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1946)
 
 Mark one exact native residency as used by the current display frame.
 
@@ -1683,7 +1683,7 @@ Returns:
 residency_update_existing :: proc(store: ^Store, resident: ^Residency_Entry, byte_count: int) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1819)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1819)
 
 Update byte accounting for an already resident exact attachment generation.
 
@@ -1695,7 +1695,7 @@ Update byte accounting for an already resident exact attachment generation.
 store_allocate_tables :: proc(candidate: ^Store, limits: Limits, table_allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L170)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L170)
 
 Allocate fixed store tables transactionally into an initialized candidate.
 
@@ -1707,7 +1707,7 @@ Allocate fixed store tables transactionally into an initialized candidate.
 store_destroy :: proc(store: ^Store) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L264)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L264)
 
 Release all owned payload, transfer, and fixed table allocations.
 
@@ -1730,7 +1730,7 @@ Notes:
 store_init :: proc(store: ^Store, limits: Limits, allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L247)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L247)
 
 Allocate one registry with a shared free-capable allocator.
 
@@ -1753,7 +1753,7 @@ Notes:
 store_init_with_allocators :: proc(store: ^Store, limits: Limits, table_allocator, payload_allocator: mem.Allocator) -> bool {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L216)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L216)
 
 Allocate every fixed entry table with distinct table and payload ownership.
 
@@ -1781,7 +1781,7 @@ Notes:
 store_next_generation :: proc(generation: u64) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L164)
 
 Return the next nonzero generation for one reusable store slot.
 
@@ -1793,7 +1793,7 @@ Return the next nonzero generation for one reusable store slot.
 store_next_sequence :: proc(store: ^Store) -> u64 {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L293)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L293)
 
 Advance the owner sequence used for deterministic oldest-first eviction.
 
@@ -1815,7 +1815,7 @@ Side effects:
 transfer_append :: proc(store: ^Store, id: Transfer_Id, source: []u8) -> Admission_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1656)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1656)
 
 Append bytes to an existing transfer without growing its reservation.
 
@@ -1840,7 +1840,7 @@ Side effects:
 transfer_available_slot :: proc(store: ^Store) -> int {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1581)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1581)
 
 Return the first inactive transfer slot, or negative one when the table is full.
 
@@ -1852,7 +1852,7 @@ Return the first inactive transfer slot, or negative one when the table is full.
 transfer_begin :: proc(store: ^Store, origin: Protocol_Origin, byte_capacity: int) -> (: Transfer_Id, : Admission_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1604)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1604)
 
 Reserve exact mutable storage for one bounded encoded transfer.
 
@@ -1877,7 +1877,7 @@ Side effects:
 transfer_bytes :: proc(store: ^Store, id: Transfer_Id) -> (: []u8, : bool) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1682)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1682)
 
 Borrow the initialized prefix of one active transfer.
 
@@ -1900,7 +1900,7 @@ Notes:
 transfer_entry :: proc(store: ^Store, id: Transfer_Id) -> (: ^Transfer_Entry, : Handle_Outcome) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L370)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L370)
 
 Resolve one transfer capability against its reusable slot generation.
 
@@ -1922,7 +1922,7 @@ Side effects:
 transfer_remove :: proc(store: ^Store, id: Transfer_Id) -> Handle_Outcome {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L1702)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L1702)
 
 Finish or abort one transfer and invalidate its issued capability.
 
@@ -1947,7 +1947,7 @@ Side effects:
 Animation_Allocation :: struct {pixels: []u8, frames: []Animation_Frame, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/animation.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/animation.odin#L6)
 
 Exact recyclable buffers allocated together for one pending animation.
 
@@ -1959,7 +1959,7 @@ Exact recyclable buffers allocated together for one pending animation.
 Animation_Frame :: struct {pixels: Payload_Range, duration_ns: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L126)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L126)
 
 Immutable normalized frame descriptor independent of source protocol syntax.
 
@@ -1971,7 +1971,7 @@ Immutable normalized frame descriptor independent of source protocol syntax.
 Animation_Preparation :: struct {pixels: []u8, frames: []Animation_Frame}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L151)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L151)
 
 Exclusive mutable destinations borrowed by one animation preparation task.
 
@@ -1983,7 +1983,7 @@ Exclusive mutable destinations borrowed by one animation preparation task.
 Animation_Reservation :: struct {metadata: Attachment_Metadata, frame_count: int, payload_byte_count: int, temporary_decode_byte_count: int, repeat_count: u32, infinite: bool, protocol_retained: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L140)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L140)
 
 Complete caller-owned input for one pending full-canvas animation reservation.
 
@@ -1995,7 +1995,7 @@ Complete caller-owned input for one pending full-canvas animation reservation.
 Animation_Timeline :: struct {frame_count: int, cycle_duration_ns: u64, repeat_count: u32, infinite: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L132)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L132)
 
 Immutable loop and frame-range contract for one published attachment timeline.
 
@@ -2007,7 +2007,7 @@ Immutable loop and frame-range contract for one published attachment timeline.
 Animation_View :: struct {pixels: []u8, frames: []Animation_Frame, timeline: Animation_Timeline}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L157)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L157)
 
 Borrowed immutable normalized animation resolved from one live generation.
 
@@ -2019,7 +2019,7 @@ Borrowed immutable normalized animation resolved from one live generation.
 Attachment_Admission :: struct {metadata: Attachment_Metadata, payload: []u8, payload_format: Raster_Format, payload_stride: int, protocol_retained: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L85)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L85)
 
 Complete caller-owned input for one immutable attachment admission.
 
@@ -2031,7 +2031,7 @@ Complete caller-owned input for one immutable attachment admission.
 Attachment_Entry :: struct {generation: u64, active: bool, metadata: Attachment_Metadata, payload: []u8, payload_format: Raster_Format, payload_stride: int, animation_frames: []Animation_Frame, animation_timeline: Animation_Timeline, cpu_byte_count: int, animation_decode_byte_count: int, prepared: bool, removal_requested: bool, placement_reference_count: int, pin_count: int, protocol_retained: bool, last_used: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L6)
 
 Immutable owned bytes and metadata for one admitted attachment generation.
 
@@ -2043,7 +2043,7 @@ Immutable owned bytes and metadata for one admitted attachment generation.
 Attachment_Id :: struct {slot: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L20)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L20)
 
 Generational identity for one immutable attachment lifetime.
 
@@ -2055,7 +2055,7 @@ Generational identity for one immutable attachment lifetime.
 Attachment_Metadata :: struct {kind: Payload_Kind, origin: Protocol_Origin, metrics: Intrinsic_Metrics, fallback: Fallback_Text}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L250)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L250)
 
 Immutable metadata shared by every placement of one payload.
 
@@ -2067,7 +2067,7 @@ Immutable metadata shared by every placement of one payload.
 Attachment_Reservation :: struct {metadata: Attachment_Metadata, payload_byte_count: int, payload_format: Raster_Format, payload_stride: int, protocol_retained: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L99)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L99)
 
 Complete caller-owned input for one asynchronous raster preparation reservation.
 
@@ -2079,7 +2079,7 @@ Complete caller-owned input for one asynchronous raster preparation reservation.
 Fallback_Text :: struct {bytes: [FALLBACK_TEXT_BYTE_CAPACITY]u8, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L244)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L244)
 
 Bounded semantic fallback retained with an attachment.
 
@@ -2091,7 +2091,7 @@ Bounded semantic fallback retained with an attachment.
 Intrinsic_Metrics :: struct {width: int, height: int, has_baseline: bool, baseline_from_top: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L236)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L236)
 
 Immutable natural measurement and optional semantic alignment metadata.
 
@@ -2103,7 +2103,7 @@ Immutable natural measurement and optional semantic alignment metadata.
 Kitty_Animation_Allocation :: struct {pixels: []u8, frames: []Animation_Frame, byte_count: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L6)
 
 Transactional replacement storage for one mutable Kitty timeline.
 
@@ -2115,7 +2115,7 @@ Transactional replacement storage for one mutable Kitty timeline.
 Kitty_Animation_Control :: struct {frame_number: int, gap_ms: i32, gap_specified: bool, loop_count: u32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L193)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L193)
 
 Timeline timing and loop controls applied atomically to one Kitty attachment.
 
@@ -2127,7 +2127,7 @@ Timeline timing and loop controls applied atomically to one Kitty attachment.
 Kitty_Frame_Compaction :: struct {old_frame_count: int, canvas_byte_count: int, remove_index: int, all: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L14)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L14)
 
 Bounds and selection policy for compaction after deleting animation frames.
 
@@ -2139,7 +2139,7 @@ Bounds and selection policy for compaction after deleting animation frames.
 Kitty_Frame_Composition :: struct {source_frame: int, destination_frame: int, source_x: int, source_y: int, destination_x: int, destination_y: int, width: int, height: int, overwrite: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L180)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L180)
 
 One transactional Kitty frame-to-frame rectangle composition.
 
@@ -2151,7 +2151,7 @@ One transactional Kitty frame-to-frame rectangle composition.
 Kitty_Frame_Mutation :: struct {pixels: []u8, format: Raster_Format, width: int, height: int, destination_x: int, destination_y: int, base_frame: int, edit_frame: int, gap_ms: i32, gap_specified: bool, background_rgba: u32, overwrite: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L164)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L164)
 
 One transactional Kitty frame upload or edit against a live attachment.
 
@@ -2163,7 +2163,7 @@ One transactional Kitty frame upload or edit against a live attachment.
 Kitty_Frame_Plan :: struct {canvas_byte_count: int, old_frame_count: int, target_index: int, frame_count: int, base_index: int, width: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/kitty_animation.odin#L22)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/kitty_animation.odin#L22)
 
 Validated indexes and geometry for one transactional Kitty frame mutation.
 
@@ -2175,7 +2175,7 @@ Validated indexes and geometry for one transactional Kitty frame mutation.
 Limits :: struct {attachment_capacity: int, placement_capacity: int, transfer_capacity: int, transfer_byte_limit: int, dimension_limit: int, image_pixel_limit: int, cpu_byte_limit: int, gpu_byte_limit: int, animated_attachment_limit: int, animation_frame_limit: int, animation_decode_byte_limit: int, animation_min_frame_duration_ns: u64, animation_max_frame_duration_ns: u64, animation_duration_ns_limit: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L289)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L289)
 
 Centralized resource and occupancy policy for attachment stores.
 
@@ -2187,7 +2187,7 @@ Centralized resource and occupancy policy for attachment stores.
 Payload_Range :: struct {offset: int, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L120)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L120)
 
 Offset and byte count within one attachment-owned recyclable payload.
 
@@ -2199,7 +2199,7 @@ Offset and byte count within one attachment-owned recyclable payload.
 Payload_View :: struct {bytes: []u8, format: Raster_Format, stride: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L113)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L113)
 
 Borrowed immutable payload resolved from one live attachment generation.
 
@@ -2211,7 +2211,7 @@ Borrowed immutable payload resolved from one live attachment generation.
 Pixel_Rectangle :: struct {x: int, y: int, width: int, height: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L228)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L228)
 
 Inclusive-origin, exclusive-size pixel rectangle within one payload.
 
@@ -2223,7 +2223,7 @@ Inclusive-origin, exclusive-size pixel rectangle within one payload.
 Placement_Checkpoint :: struct {store: ^Store, allocator: mem.Allocator, placements: []Placement_Entry, pinned_attachments: []Attachment_Id, placement_count: int, pin_count: int, valid: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L111)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L111)
 
 Reusable exact placement-table snapshot that pins every captured payload.
 
@@ -2235,7 +2235,7 @@ Reusable exact placement-table snapshot that pins every captured payload.
 Placement_Entry :: struct {generation: u64, active: bool, metadata: Placement_Metadata}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L33)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L33)
 
 One terminal-owned placement and its reusable generation.
 
@@ -2247,7 +2247,7 @@ One terminal-owned placement and its reusable generation.
 Placement_Geometry :: struct {screen: Screen_Identity, logical_row: i64, column: int, column_span: int, row_span: int, pixel_width: int, pixel_height: int, content_offset_x: int, content_offset_y: int, source: Pixel_Rectangle, sizing: Sizing_Mode, z_index: i32, cursor: Cursor_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L258)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L258)
 
 Cell and pixel geometry for one terminal-owned presentation.
 
@@ -2259,7 +2259,7 @@ Cell and pixel geometry for one terminal-owned presentation.
 Placement_Id :: struct {slot: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L26)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L26)
 
 Generational identity for one placement lifetime.
 
@@ -2271,7 +2271,7 @@ Generational identity for one placement lifetime.
 Placement_Metadata :: struct {attachment_id: Attachment_Id, geometry: Placement_Geometry, lifecycle: Lifecycle_Policy}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L282)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L282)
 
 Complete immutable placement contract referencing one attachment lifetime.
 
@@ -2283,7 +2283,7 @@ Complete immutable placement contract referencing one attachment lifetime.
 Raster_Draw_Request :: struct {attachment_id: Attachment_Id, source: Pixel_Rectangle, destination: Render_Rectangle, clip: Render_Rectangle, z_index: i32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L322)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L322)
 
 Complete immutable draw request without native graphics resource types.
 
@@ -2295,7 +2295,7 @@ Complete immutable draw request without native graphics resource types.
 Raster_Renderer :: struct {user_data: rawptr, draw: Raster_Draw_Handler}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L352)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L352)
 
 Borrowing renderer capability implemented by a display-owned resource cache.
 
@@ -2307,7 +2307,7 @@ Borrowing renderer capability implemented by a display-owned resource cache.
 Render_Rectangle :: struct {x: f32, y: f32, width: f32, height: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L314)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L314)
 
 Frame-local pixel geometry supplied to an application-owned raster renderer.
 
@@ -2319,7 +2319,7 @@ Frame-local pixel geometry supplied to an application-owned raster renderer.
 Residency_Admission :: struct {outcome: Admission_Outcome, eviction_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L105)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L105)
 
 Result of reserving GPU residency, including an optional eviction candidate.
 
@@ -2331,7 +2331,7 @@ Result of reserving GPU residency, including an optional eviction candidate.
 Residency_Entry :: struct {attachment_id: Attachment_Id, byte_count: int, resident: bool, last_used: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L49)
 
 GPU byte accounting for an attachment whose native resource lives elsewhere.
 
@@ -2343,7 +2343,7 @@ GPU byte accounting for an attachment whose native resource lives elsewhere.
 Store :: struct {table_allocator: mem.Allocator, payload_allocator: mem.Allocator, limits: Limits, attachments: []Attachment_Entry, placements: []Placement_Entry, transfers: []Transfer_Entry, residency: []Residency_Entry, attachment_count: int, placement_count: int, transfer_count: int, animated_attachment_count: int, cpu_byte_count: int, gpu_byte_count: int, animation_decode_byte_count: int, sequence: u64, diagnostics: Store_Diagnostics}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L78)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L78)
 
 Fixed-occupancy terminal attachment registry with explicit byte ownership.
 
@@ -2355,7 +2355,7 @@ Fixed-occupancy terminal attachment registry with explicit byte ownership.
 Store_Diagnostics :: struct {attachment_admission_count: u64, attachment_rejection_count: u64, attachment_eviction_count: u64, animation_admission_count: u64, animation_rejection_count: u64, placement_admission_count: u64, placement_rejection_count: u64, transfer_admission_count: u64, transfer_rejection_count: u64, stale_handle_count: u64, cpu_evicted_bytes: u64, gpu_evicted_bytes: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L57)
 
 Cumulative content-free outcomes for one registry lifetime.
 
@@ -2367,7 +2367,7 @@ Cumulative content-free outcomes for one registry lifetime.
 Transfer_Entry :: struct {generation: u64, active: bool, origin: Protocol_Origin, bytes: []u8, count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/store.odin#L40)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/store.odin#L40)
 
 Mutable bounded transfer storage that has not become an immutable payload.
 
@@ -2379,6 +2379,6 @@ Mutable bounded transfer storage that has not become an immutable payload.
 Transfer_Id :: struct {slot: int, generation: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/terminal/attachment/attachment.odin#L32)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/terminal/attachment/attachment.odin#L32)
 
 Generational identity for one encoded transfer lifetime.

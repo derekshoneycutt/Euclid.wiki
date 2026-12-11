@@ -2,11 +2,11 @@
 
 # Odin Package `sharingmodel`
 
-Source: [`src/view/sharing/model`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model)
+Source: [`src/view/sharing/model`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model)
 
 ## Source Files
 
-- [`src/view/sharing/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin)
+- [`src/view/sharing/model/model.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin)
 
 ## Structs
 
@@ -18,7 +18,7 @@ Source: [`src/view/sharing/model`](https://github.com/derekshoneycutt/Euclid/blo
 Exchange_Resolved_Collection :: struct {source_index: int, resolved_entry_count: int, omitted_entry_count: int, importable: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin#L75)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin#L67)
 
 Exchange_Resolved_Collection records one eligible staged collection and its omissions.
 
@@ -30,7 +30,7 @@ Exchange_Resolved_Collection records one eligible staged collection and its omis
 Exchange_Resolved_Entry :: struct {collection_index: int, source_entry_index: int, parent_entry_index: int, sibling_order: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin#L83)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin#L75)
 
 Exchange_Resolved_Entry stores source and promoted-parent indices without allocation.
 
@@ -39,10 +39,10 @@ Exchange_Resolved_Entry stores source and promoted-parent indices without alloca
 ### `Exchange_Runtime`
 
 ```odin
-Exchange_Runtime :: struct {phase: Exchange_Phase, arena: storage.Arena_Owner, payload: Exchange_Task_Payload, handle: taskpool.Task_Handle, task_active: bool, edit_admission_blocked: bool, collection_edit_locked: bool, restore_note_editing: bool, resolved_collections: []Exchange_Resolved_Collection, resolved_entries: []Exchange_Resolved_Entry, resolved_entry_to_plan: []int, resolved_collection_count: int, resolved_entry_count: int, left_out_entry_count: int, selected_import_collections: [EXCHANGE_SELECTION_CAPACITY]bool, selected_import_count: int, exported_collection_count: int, imported_collection_count: int}
+Exchange_Runtime :: struct {phase: sharing.Exchange_Phase, arena: storage.Arena_Owner, payload: Exchange_Task_Payload, handle: taskpool.Task_Handle, task_active: bool, edit_admission_blocked: bool, collection_edit_locked: bool, restore_note_editing: bool, resolved_collections: []Exchange_Resolved_Collection, resolved_entries: []Exchange_Resolved_Entry, resolved_entry_to_plan: []int, resolved_collection_count: int, resolved_entry_count: int, left_out_entry_count: int, selected_import_collections: [EXCHANGE_SELECTION_CAPACITY]bool, selected_import_count: int, exported_collection_count: int, imported_collection_count: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin#L91)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin#L83)
 
 Exchange_Runtime owns task payload, staged arena data, and the admission lock.
 
@@ -51,10 +51,10 @@ Exchange_Runtime owns task payload, staged arena data, and the admission lock.
 ### `Exchange_Task_Payload`
 
 ```odin
-Exchange_Task_Payload :: struct {kind: Exchange_Task_Kind, store: ^userdata.Store, path: [EXCHANGE_PATH_CAPACITY]u8, path_length: int, chunk: [EXCHANGE_CHUNK_CAPACITY]u8, persistence_row: userdata.Collection_Export_Row, writer_row: sharing.Export_Row, selected_ids: [EXCHANGE_SELECTION_CAPACITY]uuid.Identifier, selected_count: int, staged: ^sharing.Staged_Document, workspace: sharing.Staging_Workspace, plan: ^userdata.Collection_Import_Plan, cancel_requested: i32, result: Exchange_Task_Result}
+Exchange_Task_Payload :: struct {kind: Exchange_Task_Kind, store: ^userdata.Store, path: [EXCHANGE_PATH_CAPACITY]u8, path_length: int, chunk: [EXCHANGE_CHUNK_CAPACITY]u8, persistence_row: userdata.Collection_Export_Row, writer_row: sharing.Export_Row, selected_ids: [EXCHANGE_SELECTION_CAPACITY]uuid.Identifier, selected_count: int, staged: ^sharing.Staged_Document, workspace: sharing.Staging_Workspace, plan: ^userdata.Collection_Import_Plan, export_cursor: ^userdata.Collection_Export_Cursor, export_work: rawptr, cancel_requested: i32, result: Exchange_Task_Result}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin#L57)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin#L47)
 
 Exchange_Task_Payload is display-prepared, task-owned until the handle is joined.
 
@@ -66,6 +66,6 @@ Exchange_Task_Payload is display-prepared, task-owned until the handle is joined
 Exchange_Task_Result :: struct {kind: Exchange_Task_Result_Kind, store_error: userdata.Store_Error, sharing_rule: sharing.Sharing_Rule, bytes_processed: int}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/view/sharing/model/model.odin#L49)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/view/sharing/model/model.odin#L39)
 
 Exchange_Task_Result is the joined worker outcome copied by the display owner.

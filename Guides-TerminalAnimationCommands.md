@@ -399,9 +399,17 @@ Playback requires a committed saved take, clears the Terminal-managed scene, and
 actions through native operations. It uses fresh shape identities and respects the
 ordinary simulation pause and cancellation behavior.
 
+Terminal playback runs once. A recording selected from a Library Collection holds its
+final figure briefly, then replays from the baseline. While paused, **Show Completed**
+holds the final figure; **Play** then restarts the take. Play from an ordinary pause
+instead resumes where the recording stopped. Selecting a Collection folder leaves
+the current animation playing and keeps its View text.
+
 Names are matched exactly and case-sensitively. Saving under an existing name atomically
 replaces that saved take; `"Example"` and `"example"` are separate names. An unsaved take
 belongs to the current Terminal session and is discarded when that session ends.
+Selecting another animation ends the session; returning to Terminal starts a fresh
+session in which you can record a new take.
 
 ## Exercise Instructions
 
@@ -448,6 +456,6 @@ or an animation.
 
 For runtime details and related facilities, see
 [Terminal Architecture](Guides-TerminalArchitecture). The
-[Terminal helper definitions](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/euclidrepl.jl) and
-[whole-shape motion definitions](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/repl_transforms.jl)
+[Terminal helper definitions](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/euclidrepl.jl) and
+[whole-shape motion definitions](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/repl_transforms.jl)
 are the source for this reference.

@@ -2,12 +2,12 @@
 
 # Odin Package `observe`
 
-Source: [`src/evidence/observe`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe)
+Source: [`src/evidence/observe`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe)
 
 ## Source Files
 
-- [`src/evidence/observe/library_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/library_storage.odin)
-- [`src/evidence/observe/observe.odin`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin)
+- [`src/evidence/observe/library_storage.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/library_storage.odin)
+- [`src/evidence/observe/observe.odin`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin)
 
 ## Enums
 
@@ -19,7 +19,7 @@ Source: [`src/evidence/observe`](https://github.com/derekshoneycutt/Euclid/blob/
 Scenario_Lifecycle :: enum u8 {Inactive, Running, Passed, Failed, Inconclusive}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L309)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L319)
 
 Stable scenario lifecycle independent of parser and runner storage.
 
@@ -33,7 +33,7 @@ Stable scenario lifecycle independent of parser and runner storage.
 allocation :: proc(domain: ^allocation_evidence.Domain) -> allocation_evidence.Snapshot {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L707)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L719)
 
 Copy one allocation domain at its owner-controlled synchronization point.
 
@@ -54,7 +54,7 @@ Notes:
 display :: proc(source: ^Display_Source) -> Display {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L607)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L617)
 
 Copy display-owned Euclid truth without advancing any subsystem.
 
@@ -76,7 +76,7 @@ Notes:
 julia_host :: proc(service: ^bridgemodel.Julia_Runtime_Service) -> Julia_Host {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L651)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L663)
 
 Copy Julia-host state at its owner or post-publication synchronization boundary.
 
@@ -97,7 +97,7 @@ Notes:
 observe_display_capture :: proc(source: ^Display_Source, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L435)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L445)
 
 Copy independent capture policy and encoder state without requiring UI storage.
 
@@ -109,7 +109,7 @@ Copy independent capture policy and encoder state without requiring UI storage.
 observe_display_julia_service :: proc(service: ^bridgemodel.Julia_Runtime_Service, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L365)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L375)
 
 Copy Julia-service fields into an in-progress display observation.
 
@@ -121,7 +121,7 @@ Copy Julia-service fields into an in-progress display observation.
 observe_display_layout :: proc(source: ^Display_Source, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L423)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L433)
 
 Copy pane scroll and split positions independently of optional transport storage.
 
@@ -133,7 +133,7 @@ Copy pane scroll and split positions independently of optional transport storage
 observe_display_particles :: proc(particles: ^particlemodel.Particle_System, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L545)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L555)
 
 Copy synchronized particle diagnostics and classify current dust populations.
 
@@ -145,7 +145,7 @@ Copy synchronized particle diagnostics and classify current dust populations.
 observe_display_playback :: proc(source: ^Display_Source, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L402)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L412)
 
 Observe transport intent and the capture-adjusted rate without changing playback.
 
@@ -157,7 +157,7 @@ Observe transport intent and the capture-adjusted rate without changing playback
 observe_display_preferences :: proc(runtime: ^preferencesmodel.Settings_Save_Runtime, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L486)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L496)
 
 Copy joined persistence counters without exposing worker payload or store pointers.
 
@@ -169,7 +169,7 @@ Copy joined persistence counters without exposing worker payload or store pointe
 observe_display_settings :: proc(source: ^Display_Source, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L457)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L467)
 
 Copy display-owned intent and joined persistence counters, never live task results.
 
@@ -181,7 +181,7 @@ Copy display-owned intent and joined persistence counters, never live task resul
 observe_display_telemetry :: proc(runtime: ^telemetrymodel.Runtime, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L500)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L510)
 
 Copy the last submitted renderer metrics from their display-owned telemetry record.
 
@@ -193,7 +193,7 @@ Copy the last submitted renderer metrics from their display-owned telemetry reco
 observe_display_terminal :: proc(terminal: ^viewterminalmodel.Terminal_State, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L580)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L590)
 
 Copy Terminal lifecycle and useful-preview readiness without retaining editor bytes.
 
@@ -205,7 +205,7 @@ Copy Terminal lifecycle and useful-preview readiness without retaining editor by
 observe_display_tree :: proc(library: ^viewmodel.Ui_Library_State, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L513)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L523)
 
 Copy pointer-free tree reveal and scrolling facts at the display observation boundary.
 
@@ -217,7 +217,7 @@ Copy pointer-free tree reveal and scrolling facts at the display observation bou
 observe_display_ui :: proc(source: ^Display_Source, result: ^Display) {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L383)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L393)
 
 Copy display-owned interaction and layout state into an in-progress observation.
 
@@ -229,7 +229,7 @@ Copy display-owned interaction and layout state into an in-progress observation.
 simulation :: proc(source: ^Simulation_Source) -> Simulation {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L685)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L697)
 
 Copy simulation producer rings after fixed-step and preparation joins.
 
@@ -250,7 +250,7 @@ Notes:
 trace_state :: proc(ring: ^evidence_trace.Ring) -> Trace_State {...}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L351)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L361)
 
 Copy one ring's scalar state at its owner or synchronized boundary.
 
@@ -270,10 +270,10 @@ Notes:
 ### `Display`
 
 ```odin
-Display :: struct {settings_preferences: settings.Preferences, settings_save_status: preferencesmodel.Settings_Save_Status, settings_store_available: bool, settings_save_active: bool, settings_pending_count: int, settings_save_commit_count: u64, settings_save_failure_count: u64, settings_save_owner_execution_count: u64, window_width: int, window_height: int, accordion_transition_running: bool, accordion_selected: viewmodel.Ui_Accordion_Section, accordion_reveal_heights: [4]f32, tree_transition_count: int, tree_visual_height: f32, tree_scroll_y: f32, collection_note_ready: bool, collection_note_editing: bool, collection_note_dirty: bool, collection_note_notes_on_top: bool, collection_delete_armed: bool, collection_delete_ready: bool, interface_reduce_motion: bool, presentation_visible: bool, presentation_effects: Presentation_Effects, inspection_view_progress: f32, inspection_view_target_progress: f32, inspection_view_moving: bool, fixed_step: u64, simulation_time: f32, simulation_paused: bool, animation_policy_paused: bool, construction_paused: bool, animation_completed: bool, animation_completion_pending: bool, animation_completion_failed: bool, animation_controls_hidden: bool, exercise_header_visible: bool, exercise_header_expanded: bool, exercise_header_scroll_clamped: bool, exercise_header_scroll_at_limit: bool, animation_playback_rate: animationmodel.Playback_Rate, animation_effective_rate: animationmodel.Playback_Rate, runtime_lifecycle: bridgemodel.Julia_Lifecycle_State, runtime_generation: u64, active_runtime_request_id: u64, failed_runtime_request_count: u64, runtime_request_saturation_count: u64, terminal_ready: bool, terminal_idle: bool, terminal_interactive: bool, terminal_continuation: bool, terminal_completion_ready: bool, graphics_transfer_admission_count: u64, graphics_transfer_rejection_count: u64, graphics_decode_count: u64, graphics_failure_count: u64, graphics_cancellation_count: u64, graphics_publication_count: u64, graphics_stale_completion_count: u64, graphics_eviction_count: u64, graphics_draw_count: u64, graphics_draw_rejection_count: u64, graphics_cpu_byte_count: int, graphics_gpu_byte_count: int, graphics_animation_decode_byte_count: int, graphics_animated_attachment_count: int, graphics_animation_admission_count: u64, graphics_animation_rejection_count: u64, graphics_gif_preflight_acceptance_count: u64, graphics_gif_preflight_rejection_count: u64, graphics_queue_full_count: u64, graphics_playback_transition_count: u64, graphics_playback_completion_count: u64, graphics_playback_upload_failure_count: u64, graphics_playback_stale_count: u64, graphics_visibility_pause_count: u64, graphics_visibility_resume_count: u64, animation_generation: u64, animation_tick_sequence: u64, animation_last_committed_sequence: u64, animation_tick_pending: bool, animation_ticks_dropped: u64, point_count: int, constraint_count: int, particle_count: int, dust_live_count: int, dust_airborne_count: int, dust_grounded_count: int, dust_peak_speed_sq: f32, dust_kinetic_measure: f32, dust_field_solve_node_count: int, dust_tool_contact_overflow_count: int, dust_tool_contact_coalesced_count: u64, dust_tool_contact_sample_count: u64, dust_tool_contact_field_node_visit_count: u64, dust_rendered_count: int, dynview_enabled: bool, dynview_pending_invalidation_mask: u32, view_text_scroll_y: f32, view_text_scroll_max: f32, vertical_split_x: f32, horizontal_split_y: f32, colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, gif_capture_active: bool, gif_capture_phase: capturemodel.Gif_Capture_Phase, gif_captured_frames: int, png_capture_phase: capturemodel.Png_Capture_Phase, png_save_count: u64, png_width: int, png_height: int, png_available: bool, library_search_idle: bool, library_search_has_matches: bool, tooltip_visible: bool, required_evidence_complete: bool, trace: Trace_State}
+Display :: struct {settings_preferences: settings.Preferences, settings_save_status: preferencesmodel.Settings_Save_Status, settings_store_available: bool, settings_save_active: bool, settings_pending_count: int, settings_save_commit_count: u64, settings_save_failure_count: u64, settings_save_owner_execution_count: u64, window_width: int, window_height: int, accordion_transition_running: bool, accordion_selected: viewmodel.Ui_Accordion_Section, accordion_reveal_heights: [4]f32, tree_transition_count: int, tree_visual_height: f32, tree_scroll_y: f32, collection_note_ready: bool, collection_note_editing: bool, collection_note_dirty: bool, collection_note_notes_on_top: bool, collection_delete_armed: bool, collection_delete_ready: bool, interface_reduce_motion: bool, presentation_visible: bool, presentation_effects: Presentation_Effects, inspection_view_progress: f32, inspection_view_target_progress: f32, inspection_view_moving: bool, fixed_step: u64, simulation_time: f32, simulation_paused: bool, animation_policy_paused: bool, construction_paused: bool, animation_completed: bool, animation_completion_pending: bool, animation_completion_failed: bool, animation_controls_hidden: bool, exercise_header_visible: bool, exercise_header_expanded: bool, exercise_header_scroll_clamped: bool, exercise_header_scroll_at_limit: bool, animation_playback_rate: animationmodel.Playback_Rate, animation_effective_rate: animationmodel.Playback_Rate, runtime_lifecycle: bridgemodel.Julia_Lifecycle_State, runtime_generation: u64, active_runtime_request_id: u64, failed_runtime_request_count: u64, runtime_request_saturation_count: u64, terminal_ready: bool, terminal_idle: bool, terminal_interactive: bool, terminal_continuation: bool, terminal_completion_ready: bool, graphics_transfer_admission_count: u64, graphics_transfer_rejection_count: u64, graphics_decode_count: u64, graphics_failure_count: u64, graphics_cancellation_count: u64, graphics_publication_count: u64, graphics_stale_completion_count: u64, graphics_eviction_count: u64, graphics_draw_count: u64, graphics_draw_rejection_count: u64, graphics_cpu_byte_count: int, graphics_gpu_byte_count: int, graphics_animation_decode_byte_count: int, graphics_animated_attachment_count: int, graphics_animation_admission_count: u64, graphics_animation_rejection_count: u64, graphics_gif_preflight_acceptance_count: u64, graphics_gif_preflight_rejection_count: u64, graphics_queue_full_count: u64, graphics_playback_transition_count: u64, graphics_playback_completion_count: u64, graphics_playback_upload_failure_count: u64, graphics_playback_stale_count: u64, graphics_visibility_pause_count: u64, graphics_visibility_resume_count: u64, animation_generation: u64, animation_tick_sequence: u64, animation_last_committed_sequence: u64, animation_tick_pending: bool, animation_ticks_dropped: u64, point_count: int, transform_count: int, arc_count: int, constraint_count: int, particle_count: int, recording_playback_status: int, construction_compass_visible: bool, recording_playback_action_count: int, recording_playback_cursor: int, exchange_phase: sharing.Exchange_Phase, exported_collection_count: int, imported_collection_count: int, dust_live_count: int, dust_airborne_count: int, dust_grounded_count: int, dust_peak_speed_sq: f32, dust_kinetic_measure: f32, dust_field_solve_node_count: int, dust_tool_contact_overflow_count: int, dust_tool_contact_coalesced_count: u64, dust_tool_contact_sample_count: u64, dust_tool_contact_field_node_visit_count: u64, dust_rendered_count: int, dynview_enabled: bool, dynview_pending_invalidation_mask: u32, view_text_scroll_y: f32, view_text_scroll_max: f32, vertical_split_x: f32, horizontal_split_y: f32, colored_vertex_count: u32, colored_index_count: u32, curve_candidate_point_count: u32, curve_retained_point_count: u32, curve_retention_ratio: f32, colored_primitive_overflow_count: u32, gif_capture_active: bool, gif_capture_phase: capturemodel.Gif_Capture_Phase, gif_captured_frames: int, png_capture_phase: capturemodel.Png_Capture_Phase, png_save_count: u64, png_width: int, png_height: int, png_available: bool, library_search_idle: bool, library_search_has_matches: bool, tooltip_visible: bool, required_evidence_complete: bool, trace: Trace_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L79)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L80)
 
 Pointer-free snapshot of state authoritative to the display owner.
 
@@ -289,7 +289,7 @@ display producer ring's sticky required-evidence state.
 Display_Source :: struct {fixed_step: u64, simulation_time: f32, ui_layout: ^viewmodel.Ui_Layout_State, ui_library: ^viewmodel.Ui_Library_State, ui_presentation: ^viewmodel.Ui_Presentation_Interaction_State, ui_preferences: ^viewmodel.Ui_Preference_State, ui_playback: ^viewmodel.Ui_Playback_Control_State, inspection_view_progress: f32, inspection_view_target_progress: f32, inspection_view_moving: bool, ui_tooltip: ^viewmodel.Ui_Tooltip_State, ui_platform_reduce_motion: bool, presentation_effects: Presentation_Effects, preferences_runtime: ^preferencesmodel.Settings_Save_Runtime, telemetry: ^telemetrymodel.Runtime, gif_capture: ^capturemodel.Gif_Capture_Session, gif_capture_status: ^capturemodel.Gif_Capture_Status, png_capture_status: ^capturemodel.Png_Capture_Status, terminal: ^viewterminalmodel.Terminal_State, dynview: ^dynviewmodel.Dynview_System, shape_world: ^shapemodel.Shape_World, particle_system: ^particlemodel.Particle_System, julia_service: ^bridgemodel.Julia_Runtime_Service, required_evidence_complete: bool, evidence_ring: ^evidence_trace.Ring}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L232)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L242)
 
 Borrowed owner-model components used to assemble one display observation.
 
@@ -303,7 +303,7 @@ Callers must keep every non-nil component stable for the duration of display.
 Julia_Host :: struct {lifecycle: bridgemodel.Julia_Lifecycle_State, runtime_generation: u64, active_request_id: u64, active_request_kind: bridgemodel.Julia_Request_Kind, failed_request_count: u64, request_saturation_count: u64, animation_generation: u64, animation_tick_sequence: u64, animation_last_committed_sequence: u64, animation_tick_pending: bool, animation_ticks_submitted: u64, animation_ticks_committed: u64, animation_ticks_coalesced: u64, animation_ticks_stale: u64, animation_ticks_dropped: u64, trace: Trace_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L265)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L275)
 
 Pointer-free snapshot of state authoritative to the Julia host owner.
 
@@ -319,7 +319,7 @@ outcomes without exposing the service's mutable queues.
 Library_Storage :: struct {display: storage.Tlsf_Owner_Diagnostics, projection: storage.Tlsf_Owner_Diagnostics, search: storage.Tlsf_Owner_Diagnostics, semantic: [2]storage.Tlsf_Owner_Diagnostics, replay: storage.Tlsf_Owner_Diagnostics, native: storage.Tlsf_Owner_Diagnostics, collection_count: int, placement_count: int, projection_count: int, topology_build_count: u64, semantic_text_bytes: int, native_control_count: int, native_text_bytes: int, native_toolkit_updates: u64, native_toolkit_nodes: u64, replay_joined: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/library_storage.odin#L6)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/library_storage.odin#L6)
 
 Independent TLSF samples; retained free-list backing is not resettable arena usage.
 
@@ -331,7 +331,7 @@ Independent TLSF samples; retained free-list backing is not resettable arena usa
 Presentation_Effects :: struct {publication_pending: bool, surface: fontmodel.Font_Ink_Surface, surface_switch_count: u64, arrival_selection: uidust.Ui_Dust_Arrival_Style, arrival_style: uidust.Ui_Dust_Arrival_Style, arrival_active: bool, arrival_awaiting_targets: bool, arrival_particle_count: int, departure_particle_count: int, transition: uidust.Ui_Dust_Transition, airborne_count: int, resting_count: int, reclaimed_count: int, fresh_count: int, live_count: int, eviction_count: u64, formation_reclaimed: int, formation_fresh: int, arrival_elapsed: f32, arrival_duration: f32, arrival_completed_count: u64, arrival_cancelled_count: u64, arrival_completed_duration: f32}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L48)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L49)
 
 Pointer-free snapshot of pane-local Dynview, Terminal, and History dust.
 
@@ -348,7 +348,7 @@ is the logical effect endpoint, excluding a coarse frame's unused remainder.
 Scenario :: struct {lifecycle: Scenario_Lifecycle, current_step: u32, step_count: u32, assertion_count: u32, failure_count: u32, deadline_ns: u64, required_evidence_complete: bool}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L326)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L336)
 
 Pointer-free scenario progress copied at the runner ownership boundary.
 
@@ -363,7 +363,7 @@ active monotonic wait deadline, or zero when no bounded wait is active.
 Simulation :: struct {particle: Trace_State, constraint: Trace_State, shape_cache: Trace_State, dynview: Trace_State}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L290)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L300)
 
 Producer-ring summaries made stable by simulation and preparation joins.
 
@@ -375,7 +375,7 @@ Producer-ring summaries made stable by simulation and preparation joins.
 Simulation_Source :: struct {particle: ^evidence_trace.Ring, constraint: ^evidence_trace.Ring, shape_cache: ^evidence_trace.Ring, dynview: ^evidence_trace.Ring}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L301)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L311)
 
 Borrowed producer rings made stable by simulation and preparation joins.
 
@@ -387,7 +387,7 @@ Borrowed producer rings made stable by simulation and preparation joins.
 Trace_State :: struct {producer: evidence_trace.Producer, evidence_complete: bool, event_count: int, pending_drops: u64, next_sequence: u64}
 ```
 
-[Source](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/evidence/observe/observe.odin#L31)
+[Source](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/evidence/observe/observe.odin#L32)
 
 Point-in-time summary of one producer-owned evidence ring.
 

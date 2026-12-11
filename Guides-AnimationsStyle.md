@@ -130,8 +130,8 @@ order and transitions; reusable content must not introduce a shared lifecycle or
 generic animation runner.
 
 Reusable motion lives in the sysimage-owned `EuclidAnimations` module. Its entry
-point is [`animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/animations.jl), which includes
-[`animations/`](https://github.com/derekshoneycutt/Euclid/blob/416c31edc02e5167a5db35d82035cfb2073bd62c/src/julia/animations/). These helpers receive explicit
+point is [`animations.jl`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/animations.jl), which includes
+[`animations/`](https://github.com/derekshoneycutt/Euclid/blob/311354d59bad1f0fed2d7ca75fb77c7d379119c9/src/julia/animations/). These helpers receive explicit
 phase-local elapsed time, duration, geometry, and native identities. They perform
 one motion or drawing step and do not own clocks, phase succession, reset,
 publication, or catalogue registration.
